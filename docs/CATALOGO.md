@@ -4,8 +4,8 @@ Objetivo: diez piezas originales de diferentes áreas antes de la etapa final de
 
 | ID provisional | Área | Tema | Recurso científico visual | Estado |
 |---|---|---|---|---|
-| EP001 | Control | Péndulo invertido | Simulación de estabilización | Prototipo narrado, cuarentena |
-| EP002 | Electrónica | Carga de un capacitor | Ecuación RC y respuesta temporal | Implementación y validación experimental |
+| EP001 | Control | Péndulo invertido y PID | Simulación angular y acciones P, I, D | Vista previa v0.7; narración pendiente |
+| EP002 | Electrónica | Circuitos RC, RL y RLC | Orden dinámico, EDO y amortiguamiento | Vista previa v0.7; narración pendiente |
 | EP003 | Matemáticas | Atractor de Lorenz | Trayectorias con condiciones iniciales cercanas | Candidato |
 | EP004 | Control | Filtro de Kalman | Estimación de posición con medición ruidosa | Candidato |
 | EP005 | Comunicaciones | Muestreo y aliasing | Señales vs. frecuencia de muestreo | Candidato |

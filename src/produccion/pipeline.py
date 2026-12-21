@@ -30,6 +30,10 @@ CATALOGO = {
                              "src.render", "44,42,42,42,42,42,44,43"),
     "rc_carga": Tema("EP002", "episodes/EP002/subtitles/guion.srt",
                      "src.produccion.temas.rc", "44,42,42,42,42,42,44,43"),
+    "pendulo_pid": Tema("EP001", "episodes/EP001/versiones/v0.7/subtitles/guion.srt",
+                         "src.produccion.temas.pid", ",".join(["42"]*12)),
+    "circuitos_rc_rl_rlc": Tema("EP002", "episodes/EP002/versiones/v0.7/subtitles/guion.srt",
+                              "src.produccion.temas.rlc", ",".join(["42"]*14)),
 }
 
 
@@ -45,7 +49,7 @@ def montar_validar(clave, salida):
     render = importlib.import_module(tema.render)
     ejecutar(salida / "seleccion", salida / "montaje", render, tema.video)
     resultado = verificar_paquete(salida, RAIZ / tema.guion, tema.video,
-                                  tipo=f"validacion_software_{tema.episodio.lower()}")
+                                  tipo=f"validacion_software_{tema.episodio.lower()}", duracion_limites=(25, 120) if clave in ("pendulo_pid", "circuitos_rc_rl_rlc") else (25, 55))
     resultado.update(tema=clave, episodio=tema.episodio, archivo=tema.video)
     (salida / "validacion.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=2),
                                            encoding="utf-8")

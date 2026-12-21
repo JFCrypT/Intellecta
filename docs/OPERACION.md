@@ -111,3 +111,6 @@ gh run list --workflow validacion-audiovisual.yml --limit 5
 ```
 
 El workflow sigue siendo manual y no publica nada. El caso anterior permanece disponible con tema=pendulo_invertido. El caso RC utiliza el catálogo común. Si el ASR informa ediciones, falla la validación aun cuando exista un MP4 de cuarentena; no se reemplaza por otro contenido. El cómputo remoto se realiza en GitHub exclusivamente con fines de validación del software.
+
+## Revisiones v0.7
+Casos de validación de software `pendulo_pid` y `circuitos_rc_rl_rlc` disponibles en `validacion-audiovisual.yml`. Despachar uno por vez con `-f confirmar=true -f tema=...` solo tras comprobar cuota y límite de gasto. La generación real de voz y ASR aún no se han ejecutado para estos guiones. Los MP4 de vista previa no son publicables.

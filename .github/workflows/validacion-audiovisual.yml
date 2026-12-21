@@ -8,6 +8,8 @@ on:
         options:
           - pendulo_invertido
           - rc_carga
+          - pendulo_pid
+          - circuitos_rc_rl_rlc
         default: pendulo_invertido
       confirmar:
         description: "Confirmo presupuesto cero efectivo y validación de software"

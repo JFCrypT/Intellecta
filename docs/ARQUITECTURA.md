@@ -53,3 +53,6 @@ GitHub Actions se propone para compilación, pruebas y reproducción del prototi
 El planificador editorial autónomo y el panel de pedidos manuales alimentan una cola común, distinta de la cola de publicación. Prioridad manual estricta, FIFO dentro de cada categoría, una sola reserva activa y sin interrupción de trabajos en curso. La selección de prioridad no depende del texto. Las condiciones de calidad siguen siendo las mismas para cualquier origen. Ver [pedidos prioritarios](PEDIDOS_PRIORITARIOS.md). El worker temático general no está conectado.
 
 La decisión v0.6 restringe el piloto a las herramientas ya disponibles y no elige un nuevo proveedor. Para los límites y tareas pendientes, ver [infraestructura](INFRAESTRUCTURA.md).
+
+## Audio v0.7
+`src/audio/musica.py` genera la cortina y mezcla con ducking; `src/voz/montaje.py` conserva pistas separadas. Los casos científicos históricos se preservan y se añaden dos revisiones con sus propios guiones.

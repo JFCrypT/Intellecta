@@ -1,4 +1,4 @@
-# Estado de Intellecta · v0.6
+# Estado de Intellecta · v0.7
 
 Fecha: 21/12/2026. Estado: prototipo, publicación real deshabilitada.
 
@@ -59,3 +59,6 @@ El caso DEMO utiliza filtros ficticios y produce identificadores simulados. Los 
 - El dashboard conserva la prioridad de pedidos manuales; la conexión con investigación y generación de guiones arbitrarios permanece pendiente.
 
 **Evidencia EP002:** montaje remoto ejecutado con tomas sintetizadas, algunas reutilizadas del primer intento y otras regeneradas tras revisión del guion; 29,5667 s, 887 fotogramas, 1080 × 1920, 30 fps, H.264/AAC. Formato, sincronización y decodificación correctos. ASR: 2 ediciones/80 palabras (2,5%); una de ellas es «cinco» frente a «5», otra «tensión» frente a «atención». No se declara aprobada la voz, el acento, la licencia ni el umbral visual. MP4 en cuarentena. Se superaron 60 pruebas de software con medios históricos presentes, y actionlint validó ambos workflows. El nuevo caso RC en GitHub aún no se ha ejecutado.
+
+### v0.7
+67 pruebas de software superadas. Vistas previas EP001 PID (72 s) y EP002 RC/RL/RLC (84 s) renderizadas y decodificadas, sin narración nueva por falta de acceso a los pesos. Mezcla probada con voz histórica; no aprobación perceptiva. Validación GitHub de las revisiones pendiente. Ver docs/evidencias/v0.7 y REVISION_EPISODIOS_v0.7.md.

@@ -34,7 +34,7 @@ def exigir(condicion, motivo):
         raise ValueError(motivo)
 
 
-def verificar_paquete(raiz, guion, nombre_video="Intellecta_EP001_narrado.mp4", tipo="validacion_software_ep001"):
+def verificar_paquete(raiz, guion, nombre_video="Intellecta_EP001_narrado.mp4", tipo="validacion_software_ep001", duracion_limites=(25,55)):
     exigir(Path(nombre_video).name == nombre_video and nombre_video.endswith(".mp4"), "Nombre de archivo inválido")
     raiz, guion = Path(raiz), Path(guion)
     montaje = raiz / "montaje"
@@ -92,7 +92,7 @@ def verificar_paquete(raiz, guion, nombre_video="Intellecta_EP001_narrado.mp4", 
     duracion = float(probe["format"]["duration"])
     exigir(int(v["nb_frames"]) == cursor and abs(duracion-cursor/30) <= .07,
            "Duración del video no coincide con el plan")
-    exigir(25 <= duracion <= 55, "Duración fuera del intervalo del caso de prueba")
+    exigir(duracion_limites[0] <= duracion <= duracion_limites[1], "Duración fuera del intervalo del caso de prueba")
     subprocess.run(["ffmpeg","-v","error","-xerror","-i",str(video),"-f","null","-"],check=True)
     with video.open("rb") as f:
         sha = hashlib.file_digest(f,"sha256").hexdigest()

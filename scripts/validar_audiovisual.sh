@@ -5,7 +5,7 @@ cd "$(dirname "$0")/.."
 MODELOS="${1:-build/voz/modelos}"
 DESTINO="${2:-build/validacion-audiovisual}"
 TEMA="${3:-pendulo_invertido}"
-case "$TEMA" in pendulo_invertido|rc_carga) ;; *) echo "Caso no implementado" >&2; exit 2;; esac
+case "$TEMA" in pendulo_invertido|rc_carga|pendulo_pid|circuitos_rc_rl_rlc) ;; *) echo "Caso no implementado" >&2; exit 2;; esac
 if [ -e "$DESTINO" ]; then
     echo "El destino de evidencia ya existe; usar una ruta nueva." >&2
     exit 1

@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:06,000
+¿Cómo evitás que un péndulo invertido se caiga?
+
+2
+00:00:06,000 --> 00:00:12,000
+Sin control, una inclinación mínima crece por efecto de la gravedad.
+
+3
+00:00:12,000 --> 00:00:18,000
+Medimos el ángulo y lo comparamos con la vertical.
+
+4
+00:00:18,000 --> 00:00:24,000
+Un PID combina tres acciones: proporcional, integral y derivativa.
+
+5
+00:00:24,000 --> 00:00:30,000
+La proporcional aumenta la fuerza cuando aumenta el error.
+
+6
+00:00:30,000 --> 00:00:36,000
+La integral acumula el error a lo largo del tiempo.
+
+7
+00:00:36,000 --> 00:00:42,000
+La derivativa responde a la velocidad de cambio del error.
+
+8
+00:00:42,000 --> 00:00:48,000
+Sumamos las tres acciones y movemos el carro para corregir la inclinación.
+
+9
+00:00:48,000 --> 00:00:54,000
+Mirá cómo el ángulo vuelve hacia cero en esta simulación.
+
+10
+00:00:54,000 --> 00:01:00,000
+Las ganancias importan: un ajuste incorrecto puede causar oscilaciones o inestabilidad.
+
+11
+00:01:00,000 --> 00:01:06,000
+Este PID regula el ángulo, no la posición del carro.
+
+12
+00:01:06,000 --> 00:01:12,000
+Medir, comparar y actuar: así funciona la realimentación.

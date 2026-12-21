@@ -11,3 +11,6 @@ El propietario indica evitar nuevas suscripciones y continuar con los recursos e
 La voz objetivo es masculina rioplatense sin clonación. Los pedidos manuales ingresados en el dashboard tienen prioridad FIFO sobre los candidatos automáticos pendientes, sin interrumpir un trabajo activo. El prompt libre no autoriza publicación ni gastos, y no debe ejecutarse como código. Pendiente la conexión del planificador para temas arbitrarios.
 
 La creación del correo dedicado, Instagram y TikTok permanece reservada para la etapa final.
+
+## v0.7 — audio y duración
+Música de fondo original obligatoria salvo justificación editorial; ducking y voz masculina rioplatense. Objetivos de duración y referencias en IDENTIDAD_AUDIOVISUAL.md. EP001 se revisa hacia PID y EP002 integra RC, RL y RLC. Sin suscripciones nuevas.

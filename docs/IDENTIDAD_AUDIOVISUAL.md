@@ -1,0 +1,19 @@
+# Identidad audiovisual y duración
+
+Decisión v0.7 (21/12/2026): narrador masculino rioplatense sin clonación, cortina instrumental original y subtítulos. La música es un componente de producción, no un sustituto de la voz. El módulo `src/audio/musica.py` sintetiza acordes, arpegios y pulsos a 100 BPM sin muestras de terceros. La envolvente de actividad vocal atenúa el fondo, con anticipación y liberación suavizadas. Se conserva la voz como prioridad. Objetivo inicial de narración alrededor de −16 LUFS y música 18–24 dB por debajo durante el habla; medir y ajustar perceptivamente. El montaje aplica loudnorm con techo objetivo −1,5 dBTP, pero debe comprobarse el pico del AAC final. No se afirma una aprobación perceptiva ni garantía de ausencia de reclamos automatizados.
+
+## Duración
+
+Buffer documenta 3 s a 15 min para Reels y 3 s a 10 min para TikTok; la API de Meta documenta mínimo 3 s. TikTok Creator Rewards exige contenido original de más de un minuto, además de otros requisitos y disponibilidad regional. No se presupone elegibilidad argentina. Revalidar límites de cuenta e integración al lanzamiento.
+
+Objetivos editoriales, no límites de plataforma: curiosidades 20–40 s, conceptos 40–60 s, ingeniería 60–90 s, temas complejos 90–120 s. EP001 y EP002 apuntan a 65–90 s. La duración final depende de tomas reales y del tiempo necesario para comprender gráficos; no agregar relleno. Los casos históricos conservan su intervalo de validación 25–55 s. Las revisiones admiten hasta 120 s; la planificación reserva al menos 5,5 s por escena para lectura. Ajustar tras escucha y revisión móvil.
+
+## Referencias consultadas
+
+- Meta, especificaciones Reels: https://www.postman.com/meta/instagram/documentation/6yqw8pt/instagram-api
+- Buffer, requisitos de video: https://support.buffer.com/articles/sharing-videos-through-buffer-LOe2p2rnAI
+- TikTok, Creator Rewards: https://support.tiktok.com/es/business-and-creator/creator-rewards-program/how-is-the-creator-rewards-program-different-from-the-tiktok-creator-fund
+- Jonny Hyman, Veritasium Scores: https://jonnyhyman.com/projects/music/veritasiums — criterio de acompañamiento emocional sin distraer del aprendizaje.
+- Epidemic Sound, catálogo Science Experiments: https://www.epidemicsound.com/music/themes/technology/science-experiments/ — referencia descriptiva de electrónica ambiental, pulsos y synthwave; no se descargaron ni reutilizaron pistas.
+
+Se consultaron descripciones y documentación, no se realizó análisis acústico directo de videos ajenos ni se midieron sus métricas. La cortina propia es experimental.

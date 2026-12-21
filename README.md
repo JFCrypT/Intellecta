@@ -98,13 +98,14 @@ Intellecta/
 ├── .github/workflows/        # Validaciones remotas de software y audiovisual
 ├── docs/                     # Arquitectura, decisiones, operación y estado
 ├── episodes/                 # Evidencias versionadas de producción
-│   ├── EP001/                # Péndulo invertido
-│   └── EP002/                # Circuito RC
+│   ├── EP001/                # Péndulo invertido y control PID
+│   └── EP002/                # Circuitos RC, RL y RLC
 ├── references/               # Referencia audiovisual (no incluida en Git)
 ├── scripts/                  # Preparación y automatización de entornos remotos
 ├── src/
 │   ├── operacion/            # Persistencia, cola y dashboard
 │   ├── produccion/           # Catálogo temático, montaje y validación audiovisual
+│   ├── audio/                # Cortina original y mezcla con ducking
 │   ├── voz/                  # Síntesis, montaje y reconocimiento
 │   └── render.py             # Primer motor procedural
 ├── tests/                    # Pruebas automatizadas
@@ -139,12 +140,14 @@ El último comando importa la evidencia real archivada y ejecuta un escenario fi
 - [Infraestructura online](docs/INFRAESTRUCTURA.md): distinción entre integración continua y producción, criterios de elección y costos.
 - [Pedidos prioritarios](docs/PEDIDOS_PRIORITARIOS.md): prompts manuales, reglas de cola e integración del dashboard.
 - [Catálogo piloto](docs/CATALOGO.md): episodios y candidatos de producción.
+- [Identidad audiovisual y duración](docs/IDENTIDAD_AUDIOVISUAL.md).
+- [Revisión científica de episodios](docs/REVISION_EPISODIOS_v0.7.md).
 - [Identidad sonora](docs/VOZ_MASCULINA.md): selección masculina rioplatense y validación.
 - [Evidencia del piloto inicial](docs/EP001_v0.1.md) y [prueba narrada histórica](docs/VOZ_ORPHEUS.md).
 - [Registro de cambios](docs/CHANGELOG.md).
 
 ## Estado de desarrollo
 
-Intellecta se encuentra en fase de prototipo funcional. Ya se han ejecutado remotamente pruebas de animación, síntesis vocal experimental, montaje y controles técnicos del primer video. El catálogo de software se amplía a dos temas científicos: péndulo invertido y circuito RC. La cola y la supervisión son prototipos de integración, sin publicación real. La aprobación audiovisual, los derechos de uso comercial y la infraestructura recurrente siguen siendo condiciones de lanzamiento.
+Intellecta se encuentra en fase de prototipo funcional. Ya se han ejecutado remotamente pruebas de animación, síntesis vocal experimental, montaje y controles técnicos del primer video. El catálogo de software se amplía a dos temas científicos: péndulo invertido con PID y circuitos RC, RL y RLC; se conservan los casos históricos. Las revisiones v0.7 tienen guiones y vistas previas musicales, con narración nueva pendiente. La cola y la supervisión son prototipos de integración, sin publicación real. La aprobación audiovisual, los derechos de uso comercial y la infraestructura recurrente siguen siendo condiciones de lanzamiento.
 
 No se han creado cuentas de publicación, contratado servicios pagos ni activado Modal. Las tareas acotadas soportadas por ChatGPT se evaluarán como mecanismo de apoyo editorial; no se supone que equivalgan a un servidor permanente o a una API ilimitada. El repositorio privado se utiliza para desarrollo; el funcionamiento autónomo de producción se habilitará únicamente tras validar todos los requisitos científicos, técnicos, legales y operativos.

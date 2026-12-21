@@ -1,0 +1,15 @@
+{
+  "estado": "cuarentena",
+  "narracion_nueva": false,
+  "fotogramas_originales_por_segundo": 15,
+  "sha256": "70513a3cd0da3ec0a86c69581a6f65bdba9b4192fc23e5dcb86f855c55dfea16",
+  "duracion_s": 72.0,
+  "decodificacion": true,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "codec_name": "h264",
+    "nb_frames": "2160"
+  }
+}

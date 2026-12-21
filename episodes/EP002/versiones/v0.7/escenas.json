@@ -1,0 +1,58 @@
+[
+  {
+    "titulo": "TRES CIRCUITOS",
+    "formula": "RC · RL · RLC"
+  },
+  {
+    "titulo": "ENERGÍA Y ESTADO",
+    "formula": "Capacitores e inductores"
+  },
+  {
+    "titulo": "RC · CAPACITOR",
+    "formula": "E = C·v² / 2"
+  },
+  {
+    "titulo": "RC · PRIMER ORDEN",
+    "formula": "RC·dvC/dt + vC = Vs"
+  },
+  {
+    "titulo": "RC · CONSTANTE DE TIEMPO",
+    "formula": "τ = R·C"
+  },
+  {
+    "titulo": "RL · INDUCTOR",
+    "formula": "E = L·i² / 2"
+  },
+  {
+    "titulo": "RL · PRIMER ORDEN",
+    "formula": "L·di/dt + R·i = Vs"
+  },
+  {
+    "titulo": "RL · CONSTANTE DE TIEMPO",
+    "formula": "τ = L/R"
+  },
+  {
+    "titulo": "RLC · DOS ESTADOS",
+    "formula": "vC e i"
+  },
+  {
+    "titulo": "RLC · SEGUNDO ORDEN",
+    "formula": "LC·d²vC/dt² + RC·dvC/dt + vC = Vs"
+  },
+  {
+    "titulo": "AMORTIGUAMIENTO",
+    "formula": "R modifica los polos"
+  },
+  {
+    "titulo": "¿QUÉ DETERMINA EL ORDEN?",
+    "formula": "Estados independientes"
+  },
+  {
+    "titulo": "NO ES SOLO CONTAR",
+    "formula": "La topología puede imponer restricciones"
+  },
+  {
+    "titulo": "RESUMEN",
+    "formula": "RC: 1 · RL: 1 · RLC: 2"
+  }
+]

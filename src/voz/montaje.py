@@ -34,7 +34,7 @@ def escribir_wav(path, audio):
         f.writeframes((np.clip(audio, -1, 1) * 32767).astype("<i2").tobytes())
 
 
-def planificar(cues, voces):
+def planificar(cues, voces, minimo_escena=0):
     if len(cues) != len(voces):
         raise ValueError("Cantidad de frases no coincide con el guion.")
     plan, pistas = [], []
@@ -49,7 +49,7 @@ def planificar(cues, voces):
         # Ajustar volumen por frase sin recortar picos.
         voz = voz * min(.115 / rms, .82 / pico)
         antes = round(.12 * SR)
-        n = max(math.ceil((len(voz) + antes + .23 * SR) / (SR / FPS)), 1)
+        n = max(math.ceil((len(voz) + antes + .23 * SR) / (SR / FPS)), math.ceil(minimo_escena * FPS), 1)
         bloque = np.zeros(n * (SR // FPS), dtype=np.float32)
         bloque[antes:antes+len(voz)] = voz
         plan.append({"indice": i, "original_inicio_s": a, "original_fin_s": b,
@@ -76,13 +76,12 @@ def ejecutar(voces_dir, salida, render=None, nombre_video="Intellecta_EP001_narr
     salida.mkdir(parents=True, exist_ok=True)
     voces = [leer_wav(voces_dir / f"voz_{i:02}.wav")
              for i in range(1, len(render.CUES) + 1)]
-    plan, narracion = planificar(render.CUES, voces)
+    plan, narracion = planificar(render.CUES, voces, getattr(render, "MINIMO_ESCENA", 0))
     escribir_wav(salida / "narracion.wav", narracion)
     total = plan[-1]["fin_cuadro"] / FPS
-    t = np.arange(len(narracion)) / SR
-    fade = np.minimum(np.minimum(t/.8, (total-t)/.8), 1).clip(0, 1)
-    fondo = (.012*np.sin(2*np.pi*110*t)+.006*np.sin(2*np.pi*164.81*t)) * fade
-    mezcla = narracion + fondo
+    from src.audio.musica import mezclar
+    mezcla, fondo = mezclar(narracion, SR)
+    escribir_wav(salida / "musica.wav", fondo)
     escribir_wav(salida / "mezcla.wav", mezcla)
     if float(np.max(abs(mezcla))) >= 1:
         raise ValueError("La mezcla presenta saturación.")
@@ -101,7 +100,7 @@ def ejecutar(voces_dir, salida, render=None, nombre_video="Intellecta_EP001_narr
            "-framerate", str(FPS), "-i", "-", "-i", str(salida / "mezcla.wav"),
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
            "-threads", "4", "-af", "loudnorm=I=-16:TP=-1.5:LRA=7", "-ar", "48000",
-           "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", str(mp4)]
+           "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", "-shortest", str(mp4)]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     try:
         for item in plan:

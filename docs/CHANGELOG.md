@@ -50,3 +50,7 @@
 - Se incorpora el episodio RC serie y un catálogo de dos modelos de animación; el pipeline común selecciona explícitamente el tema.
 - Se amplía la normalización ASR para porcentajes enteros equivalentes y se conserva el bloqueo de publicación.
 - Se actualizan README, documentación de infraestructura, estado y decisiones del proyecto.
+
+## v0.7
+- Revisiones científicas PID y RC/RL/RLC; música procedural, ducking, duración y nuevos casos de validación.
+- Vistas previas musicales verificadas; síntesis de nuevos guiones pendiente.
