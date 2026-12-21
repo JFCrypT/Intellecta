@@ -1,33 +1,138 @@
-# Intellecta — MVP v0.1 / EP001
+# Intellecta
 
-Sistema autónomo de producción científica y tecnológica para Instagram y TikTok.
-Fecha: 2026-12-21. Estado: cuarentena, no publicar.
+**Sistema autónomo de divulgación científica, ingeniería y tecnología.**
 
-## Resultado
-Animación procedimental original del péndulo invertido, 1080×1920, 30 fps, 34 s, H.264/AAC, 1020 cuadros. Sonido ambiente sintetizado, sin voz; textos incrustados y SRT con tiempos editoriales provisionales. No constituye el video final exigido por el prompt maestro. No se crearon cuentas ni se contrató ningún servicio. Renderizado en el entorno remoto de ChatGPT, no en hardware del propietario. El entorno es efímero, no un runtime recurrente validado.
+Intellecta es una plataforma de software para investigar, diseñar, producir y distribuir videos educativos originales en español. Está orientada a estudiantes, profesionales, docentes y público general, inicialmente en Argentina y América Latina. Su propósito es explicar conceptos complejos mediante simulaciones, animaciones dinámicas y narración accesible, sin sacrificar el rigor científico.
 
-## Reproducción (en cómputo remoto autorizado)
-Python y FFmpeg con libx264/AAC, fuentes Inter Regular y Bold (configurar INTELLECTA_FONT_DIR para su ruta). Instalar requirements.txt en el entorno remoto. Ejecutar `python src/render.py --preview` para imágenes y `python src/render.py` para MP4, audio, SRT y simulación. Las salidas nuevas se escriben en `build/EP001/`, fuera del versionado. El episodio original permanece intacto en `episodes/EP001/`. Se puede elegir otro destino con `--output-dir`. El script no descarga recursos ni realiza publicación. La licencia de la tipografía Inter es SIL OFL; no se distribuyen sus archivos. No se utilizó música ni material gráfico de terceros.
+La arquitectura está concebida para operar íntegramente en infraestructura online, sin depender de la disponibilidad de una computadora, servidor doméstico o dispositivo físico del propietario. Los únicos destinos de publicación previstos son **Instagram Reels y TikTok**.
 
-## Modelo y validación
-Carro de masa M=1 kg, masa puntual m=0,2 kg, varilla ideal sin masa de longitud l=0,65 m, gravedad 9,81 m/s². θ desde la vertical superior, positivo hacia la derecha. Estado [x, dx/dt, θ, dθ/dt]. Modelo ideal sin fricción, saturación ni ruido. Fuerza horizontal u. Ecuaciones: (M+m) x'' + ml cos(θ) θ'' − ml sin(θ) θ'^2 = u; l θ'' + cos(θ) x'' = g sin(θ). Control LQR calculado a partir de la linealización y aplicado al modelo no lineal mediante u=−Kz. No se afirma estabilidad global ni validación experimental. Las dos pruebas parten de idéntico estado inicial; reinicio explícito en pantalla. La escala temporal de reproducción cambia para facilitar la explicación. Ver `episodes/EP001/qa/simulacion_qa.json` y `episodes/EP001/simulation/simulacion.csv`. Los cinco asserts se ejecutaron con éxito. Referencias conceptuales para revisión: MIT Underactuated Robotics, capítulo Acrobot (https://underactuated.mit.edu/acrobot.html), y University of Michigan CTMS, Inverted Pendulum: System Modeling (https://ctms.engin.umich.edu/CTMS/index.php?example=InvertedPendulum&section=SystemModeling). No se verificó tendencia editorial: selección impuesta por sección 12 del prompt.
+## Objetivos
 
-## Narración y limitaciones
-El entorno no contiene Piper ni ONNX Runtime; la conexión al repositorio Hugging Face falló por resolución DNS. El sintetizador eSpeak presente no lista una voz es-AR. No se usa acento sustituto. Daniela de Piper no se aprueba mientras sus derechos comerciales no estén confirmados de manera inequívoca. Azure/ElevenLabs requieren verificar derechos, acceso y límites de gasto antes de activarlos. Descript conectado (consulta de espacio exitosa), pero no se ha acreditado voz de catálogo es-AR, licencia y costo cero para este trabajo. No se realizó síntesis vocal allí. No se ha efectuado escucha ni evaluación de acento. El subtitulado es de guion, no sincronizado a una voz real. La revisión visual por fotogramas no reemplaza la aprobación comparativa del umbral POC ni prueba en interfaces móviles reales. No se evaluó runtime persistente, costos recurrentes, cuotas ni almacenamiento externo. No se mide costo de energía del proveedor.
+- Automatizar el proceso editorial y audiovisual, desde la detección de oportunidades hasta la producción, publicación y análisis de resultados.
+- Generar recursos originales a partir de modelos matemáticos, simulaciones físicas, diagramas y animaciones procedimentales, complementados con herramientas generativas cuando aporten valor.
+- Mantener una identidad visual coherente y narración sintética **masculina rioplatense**, sin clonación de voz.
+- Verificar exactitud científica, originalidad, licencias y calidad audiovisual antes de autorizar una pieza.
+- Adaptar progresivamente la estrategia editorial y audiovisual mediante realimentación de métricas verificables.
+- Operar con costos controlados, priorizando software abierto, servicios gratuitos y recursos ya disponibles; no activar facturación sin autorización.
 
-## Plan
-A: revisar POC y documento rector, realizado. B: simulación/render/montaje preliminar realizados; TTS, sincronización y QA audiovisual final bloqueados. C: implementar persistencia, cola, adaptador de publicación simulado, dashboard protegido y pruebas de recuperación; pendiente. D: producir catálogo de diez videos y validar umbral visual, pendiente. E: marca, correo y cuentas al final, pendiente. F: integrar publicación y métricas reales con autorización; pendiente. G: lanzar con al menos siete días en cola y realimentación; pendiente. No se declara autónomo el sistema hasta validar todos los pasos.
+## Áreas de divulgación
 
-## Control de calidad
-`episodes/EP001/estado.json` documenta el bloqueo y hash del archivo. No se debe cambiar publish_allowed a true hasta aprobar narración argentina, licencia, subtítulos sincronizados, comparación visual con el POC y control editorial. La salida preliminar no es publicable aunque pase el control de formato y simulación.
+| Área | Temáticas |
+|---|---|
+| Matemáticas | Álgebra, análisis, geometría, probabilidad, cálculo numérico, ecuaciones diferenciales y problemas abiertos. |
+| Sistemas de control | Modelado, estabilidad, realimentación, PID, LQR, observadores, filtros de Kalman y control avanzado. |
+| Electrónica | Circuitos, señales, sensores, actuadores, comunicaciones, instrumentación y automatización. |
+| Sistemas embebidos | Microcontroladores, firmware, IoT, adquisición de datos y control de sistemas físicos. |
+| Informática | Programación, algoritmos, arquitectura, sistemas operativos, redes, criptografía y seguridad informática. |
+| Inteligencia artificial | Aprendizaje automático, redes neuronales, modelos de lenguaje, agentes y aplicaciones científicas. |
+
+## Arquitectura
+
+El sistema se organiza como una cadena de componentes especializados, coordinados mediante estados persistentes y contratos de datos. Los adaptadores permiten sustituir motores y proveedores sin modificar la estrategia editorial ni los criterios de calidad.
+
+```mermaid
+flowchart TD
+    A[Investigación y tendencias] --> B[Selección editorial]
+    B --> C[Validación científica]
+    C --> D[Guion y storyboard]
+    D --> E[Simulación y animación]
+    D --> F[Síntesis vocal rioplatense]
+    E --> G[Montaje y subtítulos]
+    F --> G
+    G --> H{Control de calidad}
+    H -->|No aprobado| I[Cuarentena]
+    H -->|Aprobado| J[Cola de publicación]
+    J --> K[Instagram Reels]
+    J --> L[TikTok]
+    K --> M[Análisis de métricas]
+    L --> M
+    M --> B
+    N[(Persistencia e historial)] --- B
+    N --- H
+    N --- J
+    N --- M
+    O[Dashboard privado] --- N
+```
+
+El diagrama representa la **arquitectura objetivo**, no una afirmación de que todas las integraciones estén operativas.
+
+### Producción audiovisual
+
+La base científica utiliza Python, NumPy y SciPy para cálculo, modelado y simulación; Pillow y FFmpeg permiten generar y montar animaciones originales. La arquitectura admite incorporar motores 2D/3D como Manim o Blender y recursos generativos sujetos a evaluación.
+
+La voz se sintetiza en infraestructura remota a partir de un modelo de catálogo, sin grabaciones del propietario. Los videos tienen formato vertical 9:16, resolución objetivo 1080 × 1920, 30 fps, H.264/MP4, audio AAC y subtítulos sincronizados. Deben igualar o superar la referencia visual del proyecto, con controles de legibilidad móvil, dinámica física, narración y sonoridad.
+
+### Orquestación, calidad y supervisión
+
+Python coordina la lógica de negocio. SQLite persiste registros versionados, eventos y la cola del primer prototipo; FastAPI ofrece una interfaz privada de supervisión. El diseño incluye reintentos limitados, claves de idempotencia, recuperación de trabajos y pausa global. Los filtros críticos bloquean la publicación cuando falta evidencia.
+
+El almacenamiento y los adaptadores de publicación real, métricas y programación recurrente se incorporarán después de validar la infraestructura online y las políticas de las plataformas.
+
+### Realimentación editorial
+
+La audiencia y las plataformas componen la planta de un sistema adaptativo: las métricas constituyen las observaciones, y los cambios de tema, gancho, duración, identidad visual, ritmo y horario constituyen las acciones de control. Se compararán piezas de características equivalentes, se documentarán hipótesis de mejora y se preservarán los umbrales de rigor, calidad y costo.
+
+## Tecnologías
+
+| Función | Componentes |
+|---|---|
+| Investigación y apoyo editorial | ChatGPT/Codex, fuentes científicas y técnicas autorizadas |
+| Cálculo y animación | Python, NumPy, SciPy, Pillow |
+| Voz experimental | Orpheus Rioplatense, llama.cpp, SNAC |
+| Transcripción y montaje | Faster Whisper, FFmpeg, FFprobe |
+| Persistencia y lógica de operación | SQLite, Python |
+| Dashboard | FastAPI, HTML, CSS y JavaScript |
+| Integración continua | GitHub Actions; flujo manual de validación, pendiente de ejecución en GitHub |
+| Publicación y métricas | Adaptadores simulados; integración real futura para Instagram y TikTok |
 
 ## Organización del repositorio
 
-- `docs/`: documento rector y registro de cambios.
-- `src/`: código fuente del motor audiovisual.
-- `episodes/EP001/`: evidencia del primer piloto, con metadatos, simulación, subtítulos, QA, storyboard y medios separados.
-- `references/`: POC audiovisual original aportado por el propietario.
-- `tests/`: verificaciones reproducibles.
-- `build/`: salidas de nuevas ejecuciones, no versionadas.
+```text
+Intellecta/
+├── .github/workflows/        # Validación remota del software
+├── docs/                     # Arquitectura, decisiones, operación y estado
+├── episodes/                 # Evidencias versionadas de producción
+│   └── EP001/                # Primer episodio piloto
+├── references/               # Referencia audiovisual (no incluida en Git)
+├── scripts/                  # Preparación y automatización de entornos remotos
+├── src/
+│   ├── operacion/            # Persistencia, cola y dashboard
+│   ├── voz/                  # Síntesis, montaje y reconocimiento
+│   └── render.py             # Primer motor procedural
+├── tests/                    # Pruebas automatizadas
+├── requirements.txt          # Producción científica y visual
+├── requirements-voz.txt      # Dependencias de voz
+└── requirements-operacion.txt # Supervisión y pruebas de operación
+```
 
-Los MP4 y WAV se incluyen en el ZIP, pero se excluyen de Git. Los metadatos, subtítulos, CSV, storyboard y resultados QA sí se versionan. El repositorio no contiene secretos. Para verificar el paquete completo en un entorno remoto con FFprobe disponible, ejecutar `python -m unittest discover -s tests -v`. La prueba del archivo audiovisual se omite si los medios no están presentes (por ejemplo, en un clon de Git sin almacenamiento multimedia). Las pruebas no aprueban el contenido para publicación.
+Los videos, audios, pesos de modelos, bases operativas, credenciales y archivos temporales no se versionan en Git. Las versiones de guion, metadatos, comprobaciones de calidad, referencias, resultados y documentación sí se conservan. Los medios se entregan por separado hasta validar almacenamiento remoto durable.
+
+## Validación y ejecución
+
+El software está destinado a entornos de cómputo **remotos autorizados**. La computadora del administrador solo se utiliza para revisión y gestión del repositorio.
+
+En un entorno remoto con Python 3.12 y FFmpeg:
+
+```bash
+python -m pip install -r requirements.txt -r requirements-operacion.txt
+python -m unittest discover -s tests -v
+python -m src.operacion.piloto
+```
+
+El último comando importa la evidencia real archivada y ejecuta un escenario ficticio de integración. Nunca publica contenido ni utiliza credenciales de redes sociales. Para el flujo remoto de GitHub, la reproducción audiovisual, las dependencias de voz y el dashboard autenticado, consultar la documentación de operación.
+
+## Documentación
+
+- [Prompt maestro v2.1](docs/Prompt_Maestro_v2.1.md): misión, premisas y arquitectura objetivo.
+- [Arquitectura técnica](docs/ARQUITECTURA.md): componentes, datos, interfaces y límites.
+- [Estado del proyecto](docs/ESTADO.md): avances verificados y bloqueos vigentes.
+- [Operación remota](docs/OPERACION.md): instalación remota, validación y supervisión.
+- [Identidad sonora](docs/VOZ_MASCULINA.md): selección masculina rioplatense y validación.
+- [Evidencia del piloto inicial](docs/EP001_v0.1.md) y [prueba narrada histórica](docs/VOZ_ORPHEUS.md).
+- [Registro de cambios](docs/CHANGELOG.md).
+
+## Estado de desarrollo
+
+Intellecta se encuentra en fase de prototipo funcional. Ya se han ejecutado remotamente pruebas de animación, síntesis vocal experimental, montaje y controles técnicos del primer video. La cola y la supervisión son prototipos de integración, sin publicación real. La aprobación audiovisual, los derechos de uso comercial y la infraestructura recurrente siguen siendo condiciones de lanzamiento.
+
+No se han creado cuentas de publicación ni contratado servicios pagos. El repositorio privado se utiliza para desarrollo; el funcionamiento autónomo de producción se habilitará únicamente tras validar todos los requisitos científicos, técnicos, legales y operativos.

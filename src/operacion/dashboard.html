@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Intellecta · Supervisión</title>
+<style>
+:root{color-scheme:dark;--fondo:#0c1f2b;--panel:#142f3c;--texto:#f5f2e9;--acento:#24dccc;--muted:#9cb5c0}*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--texto);font:15px system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:32px 20px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}h1{letter-spacing:.1em;font-size:25px;margin:0}h2{font-size:18px;margin:0 0 16px}.sub{color:var(--muted);margin:4px 0}.aviso{border-left:3px solid #ffb547;padding:12px 16px;background:#25353c;margin:24px 0}.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}.panel,.tarjeta{background:var(--panel);border:1px solid #31525f;border-radius:12px;padding:20px}.panel{margin-top:20px;overflow:auto}.numero{font-size:30px;font-weight:700;color:var(--acento)}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:12px 10px;border-bottom:1px solid #31525f}th{color:var(--muted);font-weight:500}button{background:var(--acento);color:#092026;font:inherit;font-weight:650;border:0;border-radius:8px;padding:11px 16px;cursor:pointer}button:disabled{opacity:.5}#error{color:#ffb547}footer{color:var(--muted);margin-top:20px}
+</style></head><body><main>
+<header><div><h1>INTELLECTA</h1><p class="sub">Supervisión de producción</p></div><button id="pausa" disabled>Consultar estado</button></header>
+<div class="aviso">Entorno de prueba · Las publicaciones y los recibos de la cola son simulados. No se contactan redes sociales.</div>
+<p id="error" role="alert"></p>
+<div class="tarjetas"><div class="tarjeta">Versiones reales<div class="numero" id="reales">—</div></div><div class="tarjeta">En cuarentena<div class="numero" id="cuarentena">—</div></div><div class="tarjeta">Trabajos pendientes<div class="numero" id="pendientes">—</div></div><div class="tarjeta">Recibos simulados<div class="numero" id="recibos">—</div></div></div>
+<section class="panel"><h2>Catálogo</h2><table><thead><tr><th>Identificador</th><th>Tema</th><th>Estado</th><th>Filtros aprobados</th></tr></thead><tbody id="episodios"></tbody></table></section>
+<section class="panel"><h2>Cola de publicación simulada</h2><table><thead><tr><th>Episodio</th><th>Plataforma</th><th>Estado</th><th>Intentos</th></tr></thead><tbody id="trabajos"></tbody></table></section>
+<section class="panel"><h2>Actividad reciente</h2><table><thead><tr><th>Fecha</th><th>Evento</th><th>Referencia</th></tr></thead><tbody id="eventos"></tbody></table></section>
+<footer>Instagram · TikTok / Integraciones reales deshabilitadas</footer>
+</main><script>
+const el=id=>document.getElementById(id); let pausado=false;
+function filas(id,datos){el(id).replaceChildren(...datos.map(f=>{let tr=document.createElement('tr');for(let x of f){let td=document.createElement('td');td.textContent=x;tr.append(td)}return tr}))}
+const estado=s=>s.replaceAll('_',' ');
+async function actualizar(){
+try{let r=await fetch('/api/resumen');if(!r.ok)throw Error('No se pudo consultar el estado');let d=await r.json();
+pausado=d.pausa;el('pausa').textContent=pausado?'Reanudar cola simulada':'Pausar cola simulada';el('pausa').disabled=false;
+el('reales').textContent=d.episodios.filter(e=>!e.es_simulacion).length;el('cuarentena').textContent=d.episodios.filter(e=>e.estado==='cuarentena').length;
+el('pendientes').textContent=d.trabajos.filter(t=>['pendiente','en_curso'].includes(t.estado)).length;el('recibos').textContent=d.recibos_simulados;
+filas('episodios',d.episodios.map(e=>[e.id,e.titulo+(e.es_simulacion?' (simulado)':''),estado(e.estado),Object.values(e.filtros).filter(v=>v===true).length+'/'+Object.keys(e.filtros).length]));
+filas('trabajos',d.trabajos.map(t=>[t.episodio,t.plataforma,estado(t.estado),t.intentos+'/'+t.max_intentos]));
+filas('eventos',d.eventos.slice(0,10).map(e=>[new Date(e.fecha*1000).toLocaleString('es-AR'),estado(e.tipo),e.referencia.slice(0,24)]));el('error').textContent='';
+}catch(e){el('error').textContent=e.message;el('pausa').disabled=true}}
+el('pausa').onclick=async()=>{el('pausa').disabled=true;try{let r=await fetch('/api/pausa/'+(!pausado),{method:'POST',headers:{'X-Intellecta':'supervision'}});if(!r.ok)throw Error('No se pudo cambiar la pausa');await actualizar()}catch(e){el('error').textContent=e.message;el('pausa').disabled=false}};
+actualizar();setInterval(actualizar,10000);
+</script></body></html>

@@ -1,0 +1,22 @@
+{
+  "version": "v0.2",
+  "state": "cuarentena",
+  "voice_inference_pass": true,
+  "asr_text_normalized_wer": 0,
+  "asr_reference_words": 53,
+  "accent_listening_pass": null,
+  "commercial_voice_license_pass": null,
+  "subtitle_sync_phrase_level_pass": true,
+  "video_format_pass": true,
+  "decode_pass": true,
+  "visual_threshold_pass": null,
+  "publish_allowed": false,
+  "bytes": 1732030,
+  "sha256": "def3fc1faf84138fa87a6ed46c98a8484c7e6cbccbc31f8d95141e8ac03eb6f1",
+  "duration_s": 25.166666666666668,
+  "frames": 755,
+  "selected_voice_generation_seconds": 97.62,
+  "selected_voice_duration_s": 22.28,
+  "runtime": "entorno remoto efímero de ChatGPT; CPU, sin API TTS paga",
+  "cost_additional_committed": 0
+}

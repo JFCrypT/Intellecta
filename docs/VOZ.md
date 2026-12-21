@@ -1,4 +1,5 @@
 # Motor de voz — evaluación inicial
+> Registro histórico del adaptador SURUS: su API sigue bloqueada; el candidato actual usa síntesis remota directa.
 Fecha: 21/12/2026
 
 ## Decisión provisional

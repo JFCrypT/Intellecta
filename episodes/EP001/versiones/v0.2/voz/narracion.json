@@ -1,0 +1,92 @@
+{
+  "modelo": "mradermacher/Llama-3.2-3B-Orpheus-Rioplatense-1795-GGUF",
+  "sha256_modelo": "21f2e560a03a4ced4465b35aeb17ce79213ed0877eaf7b9e3999e8293153a63e",
+  "fragmentos": [
+    {
+      "texto": "¿Cómo evitás que este péndulo se caiga?",
+      "voz_solicitada": "female",
+      "semilla": 43,
+      "tokens": 371,
+      "duracion_s": 2.28,
+      "tiempo_s": 13.538,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false,
+      "indice": 1
+    },
+    {
+      "texto": "Sin control, una pequeña inclinación crece.",
+      "voz_solicitada": "female",
+      "tokens": 434,
+      "duracion_s": 3.02,
+      "tiempo_s": 14.016,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "La gravedad lo aleja del equilibrio.",
+      "voz_solicitada": "female",
+      "tokens": 336,
+      "duracion_s": 2.28,
+      "tiempo_s": 11.162,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "Medimos posición, inclinación y sus velocidades.",
+      "voz_solicitada": "female",
+      "tokens": 357,
+      "duracion_s": 3.28,
+      "tiempo_s": 11.963,
+      "pico": 0.9000000357627869,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "El controlador calcula la fuerza necesaria.",
+      "voz_solicitada": "female",
+      "tokens": 301,
+      "duracion_s": 2.38,
+      "tiempo_s": 9.64,
+      "pico": 0.9000000357627869,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "El carro se mueve para recuperar el equilibrio.",
+      "voz_solicitada": "female",
+      "tokens": 385,
+      "duracion_s": 2.62,
+      "tiempo_s": 11.079,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "Mirá cómo el ángulo converge hacia cero.",
+      "voz_solicitada": "female",
+      "semilla": 43,
+      "tokens": 371,
+      "duracion_s": 2.44,
+      "tiempo_s": 11.649,
+      "pico": 0.9000000357627869,
+      "fin_token": true,
+      "publicacion_permitida": false,
+      "indice": 7
+    },
+    {
+      "texto": "Eso es realimentación: medir, calcular y actuar.",
+      "voz_solicitada": "female",
+      "semilla": 44,
+      "tokens": 448,
+      "duracion_s": 3.98,
+      "tiempo_s": 14.573,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    }
+  ],
+  "publicacion_permitida": false
+}

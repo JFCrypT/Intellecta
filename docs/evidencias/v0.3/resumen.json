@@ -1,0 +1,208 @@
+{
+  "modo": "simulacion",
+  "publicacion_real_habilitada": false,
+  "pausa": false,
+  "episodios": [
+    {
+      "id": "DEMO-001",
+      "titulo": "Caso ficticio de integración",
+      "version": "prueba",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "estado": "publicado",
+      "filtros": {
+        "acento_argentino": true,
+        "cientifico": true,
+        "cumplimiento": true,
+        "formato": true,
+        "licencias": true,
+        "originalidad": true,
+        "sincronizacion": true,
+        "umbral_visual": true
+      },
+      "es_simulacion": true,
+      "evidencia": {
+        "advertencia": "Filtros ficticios; no es contenido real"
+      }
+    },
+    {
+      "id": "EP001-v0.2",
+      "titulo": "Péndulo invertido",
+      "version": "v0.2",
+      "sha256": "def3fc1faf84138fa87a6ed46c98a8484c7e6cbccbc31f8d95141e8ac03eb6f1",
+      "estado": "cuarentena",
+      "filtros": {
+        "acento_argentino": null,
+        "cientifico": null,
+        "cumplimiento": null,
+        "formato": true,
+        "licencias": null,
+        "originalidad": null,
+        "sincronizacion": true,
+        "umbral_visual": null
+      },
+      "es_simulacion": false,
+      "evidencia": {
+        "estado_archivado": {
+          "accent_listening_pass": null,
+          "asr_reference_words": 53,
+          "asr_text_normalized_wer": 0,
+          "bytes": 1732030,
+          "commercial_voice_license_pass": null,
+          "cost_additional_committed": 0,
+          "decode_pass": true,
+          "duration_s": 25.166666666666668,
+          "frames": 755,
+          "publish_allowed": false,
+          "runtime": "entorno remoto efímero de ChatGPT; CPU, sin API TTS paga",
+          "selected_voice_duration_s": 22.28,
+          "selected_voice_generation_seconds": 97.62,
+          "sha256": "def3fc1faf84138fa87a6ed46c98a8484c7e6cbccbc31f8d95141e8ac03eb6f1",
+          "state": "cuarentena",
+          "subtitle_sync_phrase_level_pass": true,
+          "version": "v0.2",
+          "video_format_pass": true,
+          "visual_threshold_pass": null,
+          "voice_inference_pass": true
+        },
+        "media_verificada": true,
+        "referencia": "episodes/EP001/versiones/v0.2/estado.json"
+      }
+    },
+    {
+      "id": "EP001-v0.3",
+      "titulo": "Péndulo invertido",
+      "version": "v0.3",
+      "sha256": "b69d2611def0de16a0a02d0c610c30fb8a1c5ba952536b6525a82eb769f35f13",
+      "estado": "cuarentena",
+      "filtros": {
+        "acento_argentino": null,
+        "cientifico": null,
+        "cumplimiento": null,
+        "formato": true,
+        "licencias": null,
+        "originalidad": null,
+        "sincronizacion": true,
+        "umbral_visual": null
+      },
+      "es_simulacion": false,
+      "evidencia": {
+        "estado_archivado": {
+          "accent_listening_pass": null,
+          "archivo_video": "Intellecta_EP001_narrador_masculino.mp4",
+          "asr_reference_words": 53,
+          "asr_text_normalized_wer": 0.0,
+          "bytes": 1755876,
+          "commercial_voice_license_pass": null,
+          "cost_additional_committed": 0,
+          "decode_pass": true,
+          "duration_s": 25.233333333333334,
+          "frames": 757,
+          "publish_allowed": false,
+          "runtime": "CPU remota efímera ChatGPT, sin API TTS paga",
+          "selected_voice_duration_s": 22.3,
+          "selected_voice_generation_seconds": 106.447,
+          "sha256": "b69d2611def0de16a0a02d0c610c30fb8a1c5ba952536b6525a82eb769f35f13",
+          "state": "cuarentena",
+          "subtitle_sync_phrase_level_pass": true,
+          "version": "v0.3",
+          "video_format_pass": true,
+          "visual_threshold_pass": null,
+          "voice_inference_pass": true,
+          "voz_solicitada": "male"
+        },
+        "media_verificada": true,
+        "referencia": "episodes/EP001/versiones/v0.3/estado.json"
+      }
+    }
+  ],
+  "trabajos": [
+    {
+      "id": "b0685aac7448bb149e688bbdd0c0fe3aa1eaa3b2ff95bdaee672d69f7c7f45f5",
+      "episodio": "DEMO-001",
+      "plataforma": "instagram",
+      "estado": "completado",
+      "intentos": 1,
+      "max_intentos": 3,
+      "disponible": 1797889598.4348712,
+      "error": null,
+      "resultado": "SIMULADO-instagram-b0685aac7448bb14"
+    },
+    {
+      "id": "ea138664c5b71ffbdf9189153f154ab62d84ec8346314835e4002ea870073f1e",
+      "episodio": "DEMO-001",
+      "plataforma": "tiktok",
+      "estado": "completado",
+      "intentos": 1,
+      "max_intentos": 3,
+      "disponible": 1797889598.437075,
+      "error": null,
+      "resultado": "SIMULADO-tiktok-ea138664c5b71ffb"
+    }
+  ],
+  "recibos_simulados": 2,
+  "eventos": [
+    {
+      "id": 9,
+      "fecha": 1797889598.4485075,
+      "tipo": "completado_simulado",
+      "referencia": "ea138664c5b71ffbdf9189153f154ab62d84ec8346314835e4002ea870073f1e",
+      "detalle": "{\"resultado\": \"SIMULADO-tiktok-ea138664c5b71ffb\"}"
+    },
+    {
+      "id": 8,
+      "fecha": 1797889598.4447732,
+      "tipo": "reserva",
+      "referencia": "ea138664c5b71ffbdf9189153f154ab62d84ec8346314835e4002ea870073f1e",
+      "detalle": "{\"intento\": 1}"
+    },
+    {
+      "id": 7,
+      "fecha": 1797889598.4428022,
+      "tipo": "completado_simulado",
+      "referencia": "b0685aac7448bb149e688bbdd0c0fe3aa1eaa3b2ff95bdaee672d69f7c7f45f5",
+      "detalle": "{\"resultado\": \"SIMULADO-instagram-b0685aac7448bb14\"}"
+    },
+    {
+      "id": 6,
+      "fecha": 1797889598.439088,
+      "tipo": "reserva",
+      "referencia": "b0685aac7448bb149e688bbdd0c0fe3aa1eaa3b2ff95bdaee672d69f7c7f45f5",
+      "detalle": "{\"intento\": 1}"
+    },
+    {
+      "id": 5,
+      "fecha": 1797889598.437117,
+      "tipo": "programado_simulado",
+      "referencia": "ea138664c5b71ffbdf9189153f154ab62d84ec8346314835e4002ea870073f1e",
+      "detalle": "{\"plataforma\": \"tiktok\"}"
+    },
+    {
+      "id": 4,
+      "fecha": 1797889598.4349186,
+      "tipo": "programado_simulado",
+      "referencia": "b0685aac7448bb149e688bbdd0c0fe3aa1eaa3b2ff95bdaee672d69f7c7f45f5",
+      "detalle": "{\"plataforma\": \"instagram\"}"
+    },
+    {
+      "id": 3,
+      "fecha": 1797889598.4328556,
+      "tipo": "episodio_registrado",
+      "referencia": "DEMO-001",
+      "detalle": "{\"estado\": \"calidad_aprobada\"}"
+    },
+    {
+      "id": 2,
+      "fecha": 1797889598.4306169,
+      "tipo": "episodio_registrado",
+      "referencia": "EP001-v0.3",
+      "detalle": "{\"estado\": \"cuarentena\"}"
+    },
+    {
+      "id": 1,
+      "fecha": 1797889598.4273074,
+      "tipo": "episodio_registrado",
+      "referencia": "EP001-v0.2",
+      "detalle": "{\"estado\": \"cuarentena\"}"
+    }
+  ]
+}

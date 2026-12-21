@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,333
+¿Cómo evitás que este péndulo se caiga?
+
+2
+00:00:02,333 --> 00:00:05,733
+Sin control, una pequeña inclinación crece.
+
+3
+00:00:05,733 --> 00:00:08,367
+La gravedad lo aleja del equilibrio.
+
+4
+00:00:08,367 --> 00:00:12,733
+Medimos posición, inclinación y sus velocidades.
+
+5
+00:00:12,733 --> 00:00:15,767
+El controlador calcula la fuerza necesaria.
+
+6
+00:00:15,767 --> 00:00:18,667
+El carro se mueve para recuperar el equilibrio.
+
+7
+00:00:18,667 --> 00:00:21,367
+Mirá cómo el ángulo converge hacia cero.
+
+8
+00:00:21,367 --> 00:00:25,233
+Eso es realimentación: medir, calcular y actuar.

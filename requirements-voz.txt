@@ -1,0 +1,4 @@
+llama-cpp-python==0.3.38
+torch==2.7.1
+snac==1.2.1
+faster-whisper==1.2.1

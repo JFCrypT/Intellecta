@@ -1,0 +1,95 @@
+{
+  "modelo": "mradermacher/Llama-3.2-3B-Orpheus-Rioplatense-1795-GGUF",
+  "sha256_modelo": "21f2e560a03a4ced4465b35aeb17ce79213ed0877eaf7b9e3999e8293153a63e",
+  "fragmentos": [
+    {
+      "texto": "¿Cómo evitás que este péndulo se caiga?",
+      "voz_solicitada": "male",
+      "semilla": 43,
+      "tokens": 357,
+      "duracion_s": 1.94,
+      "tiempo_s": 18.785,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "Sin control, una pequeña inclinación crece.",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 364,
+      "duracion_s": 3.02,
+      "tiempo_s": 17.043,
+      "pico": 0.9000000357627869,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "La gravedad lo aleja del equilibrio.",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 273,
+      "duracion_s": 2.28,
+      "tiempo_s": 9.683,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "Medimos posición, inclinación y sus velocidades.",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 525,
+      "duracion_s": 4.0,
+      "tiempo_s": 18.608,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "El controlador calcula la fuerza necesaria.",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 357,
+      "duracion_s": 2.68,
+      "tiempo_s": 10.743,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "El carro se mueve para recuperar el equilibrio.",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 399,
+      "duracion_s": 2.54,
+      "tiempo_s": 19.733,
+      "pico": 0.9000000357627869,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "Mirá cómo el ángulo converge hacia cero.",
+      "voz_solicitada": "male",
+      "semilla": 43,
+      "tokens": 245,
+      "duracion_s": 2.16,
+      "tiempo_s": 7.869,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "Eso es realimentación: medir, calcular y actuar.",
+      "voz_solicitada": "male",
+      "semilla": 44,
+      "tokens": 385,
+      "duracion_s": 3.46,
+      "tiempo_s": 12.38,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    }
+  ],
+  "publicacion_permitida": false
+}

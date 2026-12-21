@@ -1,0 +1,52 @@
+# Operación y validación remotas
+
+## Prueba automatizada en GitHub Actions
+
+El workflow `validacion.yml` se dispara manualmente y no por cada push. El run usa un runner estándar Linux de GitHub, no el equipo del propietario. Antes de iniciarlo:
+
+1. Revisar la disponibilidad de uso incluido para Actions en la cuenta propietaria.
+2. Confirmar que no existe método de pago habilitado para excedentes, o configurar un límite efectivo de USD 0 de gasto adicional con detención del uso al agotarlo. Un timeout no sustituye el límite de gasto. No iniciar si no se puede acreditar esta protección.
+3. Confirmar que el repositorio continúa siendo privado, y que Actions está habilitado.
+4. Configurar una variable de repositorio `INTELLECTA_PRESUPUESTO_CERO` con valor `confirmado` únicamente después de los pasos anteriores.
+
+En la terminal del administrador, desde la raíz del repositorio:
+
+```bash
+gh variable set INTELLECTA_PRESUPUESTO_CERO --body confirmado
+gh workflow run validacion.yml --ref main
+gh run list --workflow validacion.yml --limit 5
+```
+
+Usar el identificador de la ejecución que devuelve la lista:
+
+```bash
+gh run watch ID_EJECUCION --exit-status
+gh run download ID_EJECUCION -n evidencia-validacion -D evidencia-validacion
+```
+
+La ejecución instala dependencias de validación, corre pruebas y genera el resumen de la simulación, limitado a un único trabajo concurrente. Se guardan evidencias durante un día. No se descargan pesos neurales ni se publica contenido en esa prueba. En Git los medios están excluidos, por lo que la prueba del MP4 archivado se omite cuando no está presente. Una ejecución exitosa solo valida ese flujo.
+
+Fuentes oficiales sobre uso y condiciones:
+- https://docs.github.com/en/billing/reference/product-usage-included
+- https://docs.github.com/en/billing/concepts/product-billing/github-actions
+- https://docs.github.com/en/actions/reference/runners/github-hosted-runners
+
+## Prueba de producción y voz
+
+Ver VOZ_MASCULINA.md y VOZ_ORPHEUS.md (esta última archiva la toma femenina histórica). Ejecutar solamente en entornos remotos autorizados. No convertir aún GitHub Actions en el runtime recurrente. No introducir una dependencia del equipo del propietario.
+
+## Dashboard de supervisión (prototipo)
+
+En el entorno remoto:
+
+```bash
+python -m pip install -r requirements-operacion.txt
+python -m src.operacion.piloto
+export INTELLECTA_DASHBOARD_CLAVE="$(python -c 'import secrets; print(secrets.token_urlsafe(32))')"
+export INTELLECTA_DB=build/operacion/piloto.sqlite3
+python -m uvicorn src.operacion.dashboard:desde_entorno --factory --host 127.0.0.1 --port 8000
+```
+
+Acceso mediante túnel privado o mecanismo de previsualización autorizado del entorno remoto; usuario `intellecta`, contraseña definida como secreto. No mostrar ni copiar el secreto al repositorio. Para un despliegue persistente, configurar autenticación y TLS, almacenamiento durable, copias de seguridad y vigilancia.
+
+El tablero muestra casos reales en cuarentena, trabajos y recibos **simulados**, intentos, eventos y pausa global. Pausar bloquea nuevas reservas y la acción ficticia; permite completar la conciliación de recibos ya persistidos. La base no se guarda en Git. El proceso no contiene adaptadores que puedan publicar en redes sociales.

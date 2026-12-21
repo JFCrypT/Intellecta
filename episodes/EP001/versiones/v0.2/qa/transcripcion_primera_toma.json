@@ -1,0 +1,63 @@
+{
+  "modelo": "Systran/faster-whisper-small",
+  "fragmentos": [
+    {
+      "indice": 1,
+      "guion": "¿Cómo evitás que este péndulo se caiga?",
+      "reconocido": "Comoditas que este pérdulo se caiga.",
+      "ediciones": 3,
+      "palabras": 7
+    },
+    {
+      "indice": 2,
+      "guion": "Sin control, una pequeña inclinación crece.",
+      "reconocido": "Sin control, una pequeña inclinación crece.",
+      "ediciones": 0,
+      "palabras": 6
+    },
+    {
+      "indice": 3,
+      "guion": "La gravedad lo aleja del equilibrio.",
+      "reconocido": "La gravedad lo aleja del equilibrio.",
+      "ediciones": 0,
+      "palabras": 6
+    },
+    {
+      "indice": 4,
+      "guion": "Medimos posición, inclinación y sus velocidades.",
+      "reconocido": "medimos posición, inclinación y sus velocidades.",
+      "ediciones": 0,
+      "palabras": 6
+    },
+    {
+      "indice": 5,
+      "guion": "El controlador calcula la fuerza necesaria.",
+      "reconocido": "El controlador calcula la fuerza necesaria.",
+      "ediciones": 0,
+      "palabras": 6
+    },
+    {
+      "indice": 6,
+      "guion": "El carro se mueve para recuperar el equilibrio.",
+      "reconocido": "El carro se mueve para recuperar el equilibrio.",
+      "ediciones": 0,
+      "palabras": 8
+    },
+    {
+      "indice": 7,
+      "guion": "Mirá cómo el ángulo converge hacia cero.",
+      "reconocido": "Mirá cómo el ámbulo con verde hace acero.",
+      "ediciones": 5,
+      "palabras": 7
+    },
+    {
+      "indice": 8,
+      "guion": "Eso es realimentación: medir, calcular y actuar.",
+      "reconocido": "Eso es relinvación, medir, calcular y actuar.",
+      "ediciones": 1,
+      "palabras": 7
+    }
+  ],
+  "wer": 0.16981132075471697,
+  "acento_verificado": false
+}

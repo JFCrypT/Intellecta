@@ -7,3 +7,21 @@
 - Las nuevas ejecuciones escriben en build/EP001/ para no modificar las evidencias originales.
 - Se agregó .gitignore y pruebas de integridad del piloto.
 - No se modificó el video preliminar, la simulación archivada ni el estado de cuarentena. La narración argentina permanece pendiente.
+
+## v0.2 — producción narrada experimental
+
+- Se ejecutó Orpheus Rioplatense en CPU remota con voz femenina provisional.
+- Se generaron ocho WAV, montaje a 30 FPS, subtítulos y control de transcripción aproximado.
+- Se conservaron evidencias separadas en episodes/EP001/versiones/v0.2/.
+- El video permanece en cuarentena por evaluación de voz, licencias y calidad.
+
+## v0.3 — documentación, operación e identidad masculina
+
+- Se rehízo el README como presentación general del proyecto y su arquitectura objetivo.
+- Se separó la documentación del episodio, la arquitectura y el estado operativo.
+- Se fijó voz masculina rioplatense como objetivo editorial y se cambió el identificador de síntesis por defecto a male.
+- Se incorporó prototipo SQLite de catálogo, eventos, cola, reservas, reintentos e idempotencia simulada.
+- Se agregó dashboard privado FastAPI con pausa y pruebas de autorización.
+- Se agregó workflow de validación remota manual, deshabilitado de forma predeterminada hasta acreditar protección ante cargos.
+- No se desplegó infraestructura permanente ni se crearon cuentas de publicación.
+- Se generó el episodio con narrador masculino, selección de tomas por ASR y nueva evidencia de montaje en episodes/EP001/versiones/v0.3/.

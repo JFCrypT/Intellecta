@@ -1,0 +1,33 @@
+# Estado de Intellecta · v0.3
+
+Fecha: 21/12/2026. Estado: prototipo, publicación real deshabilitada.
+
+| Área | Estado comprobado |
+|---|---|
+| Repositorio | Paquetes de implementación v0.1 y v0.2 entregados; no se inspeccionó el GitHub privado. |
+| Motor audiovisual | Render remoto del primer episodio, MP4 1080 × 1920, 30 fps, síntesis de voz experimental y subtítulos. |
+| Identidad sonora | Por decisión del propietario, masculina rioplatense; la muestra femenina anterior queda descartada como voz de publicación. |
+| Calidad y licencia | Acento, naturalidad, licencia comercial, umbral visual y prueba móvil pendientes. |
+| Persistencia y cola | Implementadas y probadas en SQLite con dos plataformas simuladas, bloqueo de contenido real, expiración de reservas y reintentos. |
+| Dashboard | Implementado y probado con autenticación, consulta de datos y pausa; no desplegado permanentemente. |
+| GitHub Actions | Workflow manual preparado; no ejecutado en GitHub. Su activación depende de confirmar límite efectivo de cero gasto adicional. |
+| Producción recurrente | No desplegada; almacenamiento durable, orquestación de producción general y selección de runtime pendientes. |
+| Catálogo, publicación y métricas | Pendientes; sin correo, cuentas ni integraciones reales. |
+
+El caso DEMO utiliza filtros ficticios y produce identificadores simulados. Los estados del episodio real no se modifican por la simulación. Los informes originales se conservan en episodes/. No habilitar publicación hasta aprobar todos los filtros.
+
+## Próximos hitos
+
+- Aprobar narrador masculino rioplatense y derechos de uso.
+- Probar el flujo de validación en GitHub, comprobar capacidad de cómputo y almacenamiento remoto para trabajo recurrente.
+- Generalizar el pipeline audiovisual y crear catálogo piloto de diez piezas.
+- Completar cola de producción, almacenamiento y dashboard privado desplegado.
+- Finalizar marca, correo y cuentas solo al llegar a la etapa autorizada; después validar publicación y métricas reales.
+
+### Evidencia nueva de v0.3
+
+- Narración condicionada con `male`, ocho frases; las 53 palabras normalizadas coinciden con el reconocimiento ASR de las tomas finalmente seleccionadas.
+- MP4 final nuevo: 1080 × 1920, 30 FPS, 757 fotogramas, 25,23 s, H.264/AAC; decodificación completa verificada. Estado: cuarentena.
+- Pruebas de backend y controles del dashboard ejecutados con éxito. No se completó la comprobación visual interactiva porque Chromium no tiene el ejecutable interno disponible en el entorno remoto. No se afirma una prueba de frontend en navegador.
+- El test doble de la cola dejó exactamente dos recibos ficticios; ambas versiones reales del episodio permanecen en cuarentena.
+- Se comprobó la resolución de las dependencias declaradas mediante pip dry-run, no se ejecutó el workflow de GitHub.
