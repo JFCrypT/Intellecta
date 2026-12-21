@@ -63,7 +63,11 @@ class Orpheus:
         from llama_cpp import Llama
         from snac import SNAC
         self.torch = torch
-        hilos = hilos or min(8, os.cpu_count() or 1)
+        disponibles = len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else (os.cpu_count() or 1)
+        limite = int(os.environ.get("INTELLECTA_HILOS", "8"))
+        if limite < 1 or (hilos is not None and hilos < 1):
+            raise ValueError("Límite de hilos inválido")
+        hilos = min(hilos or limite, limite, disponibles)
         torch.set_num_threads(hilos)
         verificar_hash(pesos, SHA_MODELO)
         verificar_hash(Path(snac_dir) / "pytorch_model.bin", SHA_SNAC)

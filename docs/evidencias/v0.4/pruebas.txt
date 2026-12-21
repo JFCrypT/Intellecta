@@ -1,0 +1,48 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_media_integrity (test_ep001.TestEP001.test_media_integrity) ... ok
+test_quarantine (test_ep001.TestEP001.test_quarantine) ... ok
+test_scientific_evidence (test_ep001.TestEP001.test_scientific_evidence) ... ok
+test_estado_y_transcripcion (test_ep001_v03.TestEP001v03.test_estado_y_transcripcion) ... ok
+test_hash_media (test_ep001_v03.TestEP001v03.test_hash_media) ... ok
+test_sincronizacion (test_ep001_v03.TestEP001v03.test_sincronizacion) ... ok
+test_alineamiento (test_montaje_voz.TestMontaje.test_alineamiento) ... ok
+test_distancia (test_montaje_voz.TestMontaje.test_distancia) ... ok
+test_marca (test_montaje_voz.TestMontaje.test_marca) ... ok
+test_silencio (test_montaje_voz.TestMontaje.test_silencio) ... ok
+test_dashboard_autenticacion_y_pausa (test_operacion.PruebasOperacion.test_dashboard_autenticacion_y_pausa) ... ok
+test_ep001_cuarentena (test_operacion.PruebasOperacion.test_ep001_cuarentena) ... ok
+test_error_permanente (test_operacion.PruebasOperacion.test_error_permanente) ... ok
+test_filtro_pendiente (test_operacion.PruebasOperacion.test_filtro_pendiente) ... ok
+test_filtros_incompletos (test_operacion.PruebasOperacion.test_filtros_incompletos) ... ok
+test_idempotencia_y_doble_plataforma (test_operacion.PruebasOperacion.test_idempotencia_y_doble_plataforma) ... ok
+test_pausa_y_reanudacion (test_operacion.PruebasOperacion.test_pausa_y_reanudacion) ... ok
+test_plataforma_no_admitida (test_operacion.PruebasOperacion.test_plataforma_no_admitida) ... ok
+test_rechaza_clave_debil (test_operacion.PruebasOperacion.test_rechaza_clave_debil) ... ok
+test_reclamo_concurrente (test_operacion.PruebasOperacion.test_reclamo_concurrente) ... ok
+test_recuperacion_antes_de_accion (test_operacion.PruebasOperacion.test_recuperacion_antes_de_accion) ... ok
+test_recuperacion_despues_de_accion_sin_duplicar (test_operacion.PruebasOperacion.test_recuperacion_despues_de_accion_sin_duplicar) ... ok
+test_registro_inmutable (test_operacion.PruebasOperacion.test_registro_inmutable) ... ok
+test_reintento_backoff_y_tope (test_operacion.PruebasOperacion.test_reintento_backoff_y_tope) ... ok
+test_sin_publicacion_real_aun_aprobado (test_operacion.PruebasOperacion.test_sin_publicacion_real_aun_aprobado) ... ok
+test_paquete_incompleto_rechazado (test_validacion_audiovisual.PruebasValidacionAudiovisual.test_paquete_incompleto_rechazado) ... ok
+test_prueba_integral_archivada (test_validacion_audiovisual.PruebasValidacionAudiovisual.test_prueba_integral_archivada) ... ok
+test_rechaza_alteracion_de_guion (test_validacion_audiovisual.PruebasValidacionAudiovisual.test_rechaza_alteracion_de_guion) ... ok
+test_srt_orden_correcto (test_validacion_audiovisual.PruebasValidacionAudiovisual.test_srt_orden_correcto) ... ok
+test_srt_orden_invalido (test_validacion_audiovisual.PruebasValidacionAudiovisual.test_srt_orden_invalido) ... ok
+test_codigo_fuera_de_rango (test_voz_orpheus.TestOrpheus.test_codigo_fuera_de_rango) ... ok
+test_distribucion (test_voz_orpheus.TestOrpheus.test_distribucion) ... ok
+test_dos_grupos (test_voz_orpheus.TestOrpheus.test_dos_grupos) ... ok
+test_identidad_masculina (test_voz_orpheus.TestOrpheus.test_identidad_masculina) ... ok
+test_incompleto (test_voz_orpheus.TestOrpheus.test_incompleto) ... ok
+test_catalogo_y_cache (test_voz_surus.TestSurus.test_catalogo_y_cache) ... ok
+test_modelo_no_disponible (test_voz_surus.TestSurus.test_modelo_no_disponible) ... ok
+test_presupuesto_bloqueado (test_voz_surus.TestSurus.test_presupuesto_bloqueado) ... ok
+test_respuesta_invalida (test_voz_surus.TestSurus.test_respuesta_invalida) ... ok
+test_wav_directo (test_voz_surus.TestSurus.test_wav_directo) ... ok
+test_wav_json (test_voz_surus.TestSurus.test_wav_json) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.822s
+
+OK

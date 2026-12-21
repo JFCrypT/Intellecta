@@ -1,0 +1,57 @@
+name: Validación audiovisual end-to-end de Intellecta
+on:
+  workflow_dispatch:
+    inputs:
+      confirmar:
+        description: "Confirmo presupuesto cero efectivo y validación de software"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: intellecta-validacion-remota
+  cancel-in-progress: false
+jobs:
+  validar:
+    if: vars.INTELLECTA_PRESUPUESTO_CERO == 'confirmado' && inputs.confirmar
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      INTELLECTA_HILOS: '2'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Preparar herramientas y tipografía del runner
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-inter
+          echo "INTELLECTA_FONT_DIR=$(bash scripts/preparar_fuentes.sh)" >> "$GITHUB_ENV"
+      - name: Instalar dependencias CPU
+        run: bash scripts/preparar_dependencias_remotas.sh
+      - name: Descargar y verificar pesos de la prueba
+        run: bash scripts/descargar_modelos_voz.sh
+      - name: Validar síntesis, animación, montaje y controles técnicos
+        run: bash scripts/validar_audiovisual.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: evidencia-audiovisual
+          path: |
+            build/validacion-audiovisual/montaje/Intellecta_EP001_narrado.mp4
+            build/validacion-audiovisual/montaje/subtitulos.srt
+            build/validacion-audiovisual/montaje/sincronizacion.json
+            build/validacion-audiovisual/seleccion/seleccion.json
+            build/validacion-audiovisual/seleccion/narracion.json
+            build/validacion-audiovisual/validacion.json
+            build/validacion-audiovisual/produccion.txt
+            build/validacion-audiovisual/qa.txt
+            build/validacion-audiovisual/tiempo.txt
+            build/validacion-audiovisual/dependencias.txt
+          retention-days: 1
+          if-no-files-found: warn

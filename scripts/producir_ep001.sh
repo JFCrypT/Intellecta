@@ -8,7 +8,7 @@ DESTINO="${2:-build/EP001/v0.3}"
 mkdir -p "$DESTINO"
 python -m src.voz.orpheus --pesos "$MODELOS/model.gguf" --snac "$MODELOS/snac" \
     --srt episodes/EP001/subtitles/subtitulos.srt --salida "$DESTINO/inicial" \
-    --voz male --semillas 43,42,42,42,42,42,43,44
+    --voz male --semillas 44,42,42,42,42,42,44,43
 python -m src.voz.seleccion --pesos "$MODELOS/model.gguf" --snac "$MODELOS/snac" \
-    --asr "$MODELOS/whisper-small" --origen "$DESTINO/inicial" --salida "$DESTINO/seleccion" --intentos 3
+    --asr "$MODELOS/whisper-small" --origen "$DESTINO/inicial" --salida "$DESTINO/seleccion" --intentos 2
 python -m src.voz.montaje --voces "$DESTINO/seleccion" --salida "$DESTINO/montaje"

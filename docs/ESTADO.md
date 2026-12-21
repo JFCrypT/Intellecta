@@ -31,3 +31,11 @@ El caso DEMO utiliza filtros ficticios y produce identificadores simulados. Los 
 - Pruebas de backend y controles del dashboard ejecutados con éxito. No se completó la comprobación visual interactiva porque Chromium no tiene el ejecutable interno disponible en el entorno remoto. No se afirma una prueba de frontend en navegador.
 - El test doble de la cola dejó exactamente dos recibos ficticios; ambas versiones reales del episodio permanecen en cuarentena.
 - Se comprobó la resolución de las dependencias declaradas mediante pip dry-run, no se ejecutó el workflow de GitHub.
+
+### v0.4 — validación reproducible del software
+
+- El nuevo workflow end-to-end prueba el caso EP001; no realiza publicación. Se ha comprobado sintácticamente con actionlint 1.7.12, pero no se ha ejecutado aún en GitHub por falta de autenticación en el entorno remoto de ChatGPT. El propietario ejecutará el workflow con su sesión CLI, luego de confirmar la protección de gasto.
+- Modal se evalúa para el runtime recurrente, separado de GitHub Actions. No hay cuenta, gasto ni despliegue de Modal confirmado.
+- La preferencia sonora continúa siendo masculina rioplatense; no se modifica el umbral de calidad ni se libera el episodio de cuarentena.
+- Se ejecutó efectivamente el nuevo script completo en infraestructura remota de ChatGPT con afinidad de dos CPU; 244 s, pesos ya descargados y comprobados, sin costo adicional comprometido. Se obtuvieron 786 cuadros (26,2 s), 53 palabras normalizadas sin ediciones y decodificación correcta. La prueba no incluye descarga, instalación ni medición de consumo real en proveedores externos. Las dependencias efectivamente usadas están en docs/evidencias/v0.4/entorno.json y pueden diferir de una instalación nueva.
+- 41 pruebas automatizadas superadas con medios presentes, incluida validación integral de evidencia y rechazo de alteración del guion. El estado de publicación sigue siendo cuarentena.

@@ -50,3 +50,41 @@ python -m uvicorn src.operacion.dashboard:desde_entorno --factory --host 127.0.0
 Acceso mediante túnel privado o mecanismo de previsualización autorizado del entorno remoto; usuario `intellecta`, contraseña definida como secreto. No mostrar ni copiar el secreto al repositorio. Para un despliegue persistente, configurar autenticación y TLS, almacenamiento durable, copias de seguridad y vigilancia.
 
 El tablero muestra casos reales en cuarentena, trabajos y recibos **simulados**, intentos, eventos y pausa global. Pausar bloquea nuevas reservas y la acción ficticia; permite completar la conciliación de recibos ya persistidos. La base no se guarda en Git. El proceso no contiene adaptadores que puedan publicar en redes sociales.
+
+## Validación audiovisual end-to-end en GitHub Actions (v0.4)
+
+El workflow `validacion-audiovisual.yml` es una **prueba de integración del software**, limitada al caso EP001. Solo ejecutarlo después de que la validación corta haya terminado correctamente, con presupuesto cero efectivo verificado. Se usa un runner estándar Linux, un trabajo a la vez y timeout de 30 minutos. No hay cron, publicación social, entrenamiento, almacenamiento de modelos en Git ni cache de pesos por defecto. GitHub Actions no sustituye un servidor de producción genérico; respetar sus condiciones de uso.
+
+Después de integrar v0.4 en la rama predeterminada, desde la terminal del administrador:
+
+```bash
+gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true
+gh run list --workflow validacion-audiovisual.yml --limit 5
+```
+
+Usar el ID real del run:
+
+```bash
+gh run watch ID_EJECUCION --exit-status
+gh run download ID_EJECUCION -n evidencia-audiovisual -D evidencia-audiovisual
+```
+
+El workflow instala Python 3.12, FFmpeg, Inter y dependencias CPU; descarga pesos públicos y confirma sus hashes SHA-256 (incluido ASR fijado por revisión), sintetiza voz masculina, selecciona frases mediante ASR con reintentos limitados, renderiza y valida formato, texto, sincronización, duración, decodificación y hash. Los modelos no se publican como artefactos. El MP4 de prueba y la evidencia se conservan por un día en el repositorio privado. Si el control ASR no coincide, el job falla y el resultado queda en cuarentena.
+
+No se acredita calidad perceptiva, licencia comercial ni umbral visual mediante esta prueba. La variable de GitHub es solo una confirmación operacional: no impone por sí misma un límite de facturación.
+
+### Ejecución equivalente en otro entorno remoto autorizado
+
+Con Python 3.12, FFmpeg, curl y fuentes Inter instalados:
+
+```bash
+bash scripts/preparar_dependencias_remotas.sh
+export INTELLECTA_FONT_DIR="$(bash scripts/preparar_fuentes.sh)"
+bash scripts/descargar_modelos_voz.sh
+bash scripts/validar_audiovisual.sh
+```
+
+Estos comandos no deben ejecutarse en la notebook del propietario. Usar un nuevo directorio de resultados para cada prueba; el script no sobrescribe evidencia existente.
+
+Condiciones de Actions:
+https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#actions

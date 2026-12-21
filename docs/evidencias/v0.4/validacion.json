@@ -1,0 +1,20 @@
+{
+  "tipo": "validacion_software_ep001",
+  "estado": "cuarentena",
+  "video_sha256": "ce75330127cd1beccd4508756ac6c70c3e63811ac40c2b5f17b49878d37d4c7b",
+  "bytes": 1776921,
+  "duracion_s": 26.2,
+  "fotogramas": 786,
+  "palabras_asr": 53,
+  "ediciones_asr": 0,
+  "wer_normalizado": 0.0,
+  "formato_pass": true,
+  "sincronizacion_pass": true,
+  "decodificacion_pass": true,
+  "transcripcion_normalizada_pass": true,
+  "voz_solicitada": "male",
+  "acento_verificado": false,
+  "licencia_comercial_verificada": false,
+  "umbral_visual_aprobado": false,
+  "publicacion_permitida": false
+}

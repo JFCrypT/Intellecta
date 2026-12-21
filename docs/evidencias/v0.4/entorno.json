@@ -1,0 +1,24 @@
+{
+  "fecha": "2026-12-21",
+  "entorno": "CPU remoto efímero de ChatGPT",
+  "afinidad_cpu": [
+    0,
+    1
+  ],
+  "limite_hilos_tts": 2,
+  "pesos": "reutilizados y verificados SHA-256",
+  "tiempo_s": 244,
+  "costo_incremental_comprometido_usd": 0,
+  "github_actions_ejecutado": false,
+  "incluye_instalacion_o_descarga": false,
+  "nota": "No se midió RAM máxima ni facturación de Modal o GitHub.",
+  "dependencias": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "Pillow": "13.0.0",
+    "llama-cpp-python": "0.3.38",
+    "torch": "2.7.1+cpu",
+    "snac": "1.2.1",
+    "faster-whisper": "1.2.1"
+  }
+}

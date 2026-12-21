@@ -1,0 +1,82 @@
+[
+  {
+    "indice": 1,
+    "original_inicio_s": 0,
+    "original_fin_s": 4,
+    "inicio_cuadro": 0,
+    "fin_cuadro": 69,
+    "voz_inicio_s": 0.12,
+    "voz_fin_s": 2.06,
+    "texto": "¿Cómo evitás que este péndulo se caiga?"
+  },
+  {
+    "indice": 2,
+    "original_inicio_s": 4,
+    "original_fin_s": 8,
+    "inicio_cuadro": 69,
+    "fin_cuadro": 171,
+    "voz_inicio_s": 2.42,
+    "voz_fin_s": 5.4399999999999995,
+    "texto": "Sin control, una pequeña inclinación crece."
+  },
+  {
+    "indice": 3,
+    "original_inicio_s": 8,
+    "original_fin_s": 12,
+    "inicio_cuadro": 171,
+    "fin_cuadro": 250,
+    "voz_inicio_s": 5.82,
+    "voz_fin_s": 8.1,
+    "texto": "La gravedad lo aleja del equilibrio."
+  },
+  {
+    "indice": 4,
+    "original_inicio_s": 12,
+    "original_fin_s": 16,
+    "inicio_cuadro": 250,
+    "fin_cuadro": 381,
+    "voz_inicio_s": 8.453333333333333,
+    "voz_fin_s": 12.453333333333333,
+    "texto": "Medimos posición, inclinación y sus velocidades."
+  },
+  {
+    "indice": 5,
+    "original_inicio_s": 16,
+    "original_fin_s": 20,
+    "inicio_cuadro": 381,
+    "fin_cuadro": 472,
+    "voz_inicio_s": 12.819999999999999,
+    "voz_fin_s": 15.5,
+    "texto": "El controlador calcula la fuerza necesaria."
+  },
+  {
+    "indice": 6,
+    "original_inicio_s": 20,
+    "original_fin_s": 24,
+    "inicio_cuadro": 472,
+    "fin_cuadro": 559,
+    "voz_inicio_s": 15.853333333333332,
+    "voz_fin_s": 18.39333333333333,
+    "texto": "El carro se mueve para recuperar el equilibrio."
+  },
+  {
+    "indice": 7,
+    "original_inicio_s": 24,
+    "original_fin_s": 29,
+    "inicio_cuadro": 559,
+    "fin_cuadro": 649,
+    "voz_inicio_s": 18.753333333333334,
+    "voz_fin_s": 21.39333333333333,
+    "texto": "Mirá cómo el ángulo converge hacia cero."
+  },
+  {
+    "indice": 8,
+    "original_inicio_s": 29,
+    "original_fin_s": 34,
+    "inicio_cuadro": 649,
+    "fin_cuadro": 786,
+    "voz_inicio_s": 21.753333333333334,
+    "voz_fin_s": 25.953333333333333,
+    "texto": "Eso es realimentación: medir, calcular y actuar."
+  }
+]

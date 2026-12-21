@@ -25,3 +25,12 @@
 - Se agregó workflow de validación remota manual, deshabilitado de forma predeterminada hasta acreditar protección ante cargos.
 - No se desplegó infraestructura permanente ni se crearon cuentas de publicación.
 - Se generó el episodio con narrador masculino, selección de tomas por ASR y nueva evidencia de montaje en episodes/EP001/versiones/v0.3/.
+
+## v0.4 — validación audiovisual reproducible
+
+- Workflow manual de integración audiovisual con timeout y doble confirmación presupuestaria.
+- Acciones oficiales fijadas por SHA de releases comprobados mediante la API de GitHub.
+- Descarga y reuso de modelos con verificación de hashes, fijación explícita del snapshot ASR, límite configurado de hilos CPU y preparación automatizada de dependencias y tipografía.
+- Prueba integral de formato, texto, sincronización, duración, decodificación y hash de video; cuarentena obligatoria.
+- Separación formal entre validación GitHub Actions y futuro entorno de producción recurrente; Modal identificado como candidato sin desplegar ni contratar.
+- Prueba end-to-end ejecutada en entorno remoto con afinidad de dos CPU: 244 s, 53/53 palabras normalizadas, MP4 de 26,2 s; cuarentena.

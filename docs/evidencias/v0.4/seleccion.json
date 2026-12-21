@@ -1,0 +1,175 @@
+{
+  "fragmentos": [
+    {
+      "indice": 1,
+      "tomas": [
+        {
+          "semilla": 44,
+          "guion": "¿Cómo evitás que este péndulo se caiga?",
+          "reconocido": "¿Cómo evitas que este péndulo se caiga?",
+          "ediciones": 0,
+          "palabras": 7
+        }
+      ],
+      "seleccion": {
+        "semilla": 44,
+        "guion": "¿Cómo evitás que este péndulo se caiga?",
+        "reconocido": "¿Cómo evitas que este péndulo se caiga?",
+        "ediciones": 0,
+        "palabras": 7
+      }
+    },
+    {
+      "indice": 2,
+      "tomas": [
+        {
+          "semilla": 42,
+          "guion": "Sin control, una pequeña inclinación crece.",
+          "reconocido": "Sin control, una pequeña inclinación crece.",
+          "ediciones": 0,
+          "palabras": 6
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "Sin control, una pequeña inclinación crece.",
+        "reconocido": "Sin control, una pequeña inclinación crece.",
+        "ediciones": 0,
+        "palabras": 6
+      }
+    },
+    {
+      "indice": 3,
+      "tomas": [
+        {
+          "semilla": 42,
+          "guion": "La gravedad lo aleja del equilibrio.",
+          "reconocido": "la gravedad lo aleja del equilibrio.",
+          "ediciones": 0,
+          "palabras": 6
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "La gravedad lo aleja del equilibrio.",
+        "reconocido": "la gravedad lo aleja del equilibrio.",
+        "ediciones": 0,
+        "palabras": 6
+      }
+    },
+    {
+      "indice": 4,
+      "tomas": [
+        {
+          "semilla": 42,
+          "guion": "Medimos posición, inclinación y sus velocidades.",
+          "reconocido": "medimos posición, inclinación y sus velocidades.",
+          "ediciones": 0,
+          "palabras": 6
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "Medimos posición, inclinación y sus velocidades.",
+        "reconocido": "medimos posición, inclinación y sus velocidades.",
+        "ediciones": 0,
+        "palabras": 6
+      }
+    },
+    {
+      "indice": 5,
+      "tomas": [
+        {
+          "semilla": 42,
+          "guion": "El controlador calcula la fuerza necesaria.",
+          "reconocido": "El controlador calcula la fuerza necesaria.",
+          "ediciones": 0,
+          "palabras": 6
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "El controlador calcula la fuerza necesaria.",
+        "reconocido": "El controlador calcula la fuerza necesaria.",
+        "ediciones": 0,
+        "palabras": 6
+      }
+    },
+    {
+      "indice": 6,
+      "tomas": [
+        {
+          "semilla": 42,
+          "guion": "El carro se mueve para recuperar el equilibrio.",
+          "reconocido": "El carro se mueve para recuperar el equilibrio.",
+          "ediciones": 0,
+          "palabras": 8
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "El carro se mueve para recuperar el equilibrio.",
+        "reconocido": "El carro se mueve para recuperar el equilibrio.",
+        "ediciones": 0,
+        "palabras": 8
+      }
+    },
+    {
+      "indice": 7,
+      "tomas": [
+        {
+          "semilla": 44,
+          "guion": "Mirá cómo el ángulo converge hacia cero.",
+          "reconocido": "Mirá cómo el ángulo converge hacia cero.",
+          "ediciones": 0,
+          "palabras": 7
+        }
+      ],
+      "seleccion": {
+        "semilla": 44,
+        "guion": "Mirá cómo el ángulo converge hacia cero.",
+        "reconocido": "Mirá cómo el ángulo converge hacia cero.",
+        "ediciones": 0,
+        "palabras": 7
+      }
+    },
+    {
+      "indice": 8,
+      "tomas": [
+        {
+          "semilla": 43,
+          "guion": "Eso es realimentación: medir, calcular y actuar.",
+          "reconocido": "Eso es la alimentación, medir, calcular y actuar.",
+          "ediciones": 2,
+          "palabras": 7
+        },
+        {
+          "semilla": 42,
+          "guion": "Eso es realimentación: medir, calcular y actuar.",
+          "reconocido": "Eso es reglimentación, medir, calcular y actuar.",
+          "ediciones": 1,
+          "palabras": 7
+        },
+        {
+          "semilla": 44,
+          "guion": "Eso es realimentación: medir, calcular y actuar.",
+          "reconocido": "Eso es realimentación, medir, calcular y actuar.",
+          "ediciones": 0,
+          "palabras": 7
+        }
+      ],
+      "seleccion": {
+        "semilla": 44,
+        "guion": "Eso es realimentación: medir, calcular y actuar.",
+        "reconocido": "Eso es realimentación, medir, calcular y actuar.",
+        "ediciones": 0,
+        "palabras": 7
+      }
+    }
+  ],
+  "palabras": 53,
+  "ediciones": 0,
+  "wer": 0.0,
+  "acento_verificado": false,
+  "publicacion_permitida": false
+}

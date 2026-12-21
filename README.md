@@ -82,14 +82,14 @@ La audiencia y las plataformas componen la planta de un sistema adaptativo: las 
 | Transcripción y montaje | Faster Whisper, FFmpeg, FFprobe |
 | Persistencia y lógica de operación | SQLite, Python |
 | Dashboard | FastAPI, HTML, CSS y JavaScript |
-| Integración continua | GitHub Actions; flujo manual de validación, pendiente de ejecución en GitHub |
+| Integración continua | GitHub Actions; pruebas manuales de software y audiovisual, pendientes de ejecución en GitHub |
 | Publicación y métricas | Adaptadores simulados; integración real futura para Instagram y TikTok |
 
 ## Organización del repositorio
 
 ```text
 Intellecta/
-├── .github/workflows/        # Validación remota del software
+├── .github/workflows/        # Validaciones remotas de software y audiovisual
 ├── docs/                     # Arquitectura, decisiones, operación y estado
 ├── episodes/                 # Evidencias versionadas de producción
 │   └── EP001/                # Primer episodio piloto
@@ -97,6 +97,7 @@ Intellecta/
 ├── scripts/                  # Preparación y automatización de entornos remotos
 ├── src/
 │   ├── operacion/            # Persistencia, cola y dashboard
+│   ├── produccion/           # Validación integral de artefactos audiovisuales
 │   ├── voz/                  # Síntesis, montaje y reconocimiento
 │   └── render.py             # Primer motor procedural
 ├── tests/                    # Pruebas automatizadas
@@ -127,6 +128,7 @@ El último comando importa la evidencia real archivada y ejecuta un escenario fi
 - [Arquitectura técnica](docs/ARQUITECTURA.md): componentes, datos, interfaces y límites.
 - [Estado del proyecto](docs/ESTADO.md): avances verificados y bloqueos vigentes.
 - [Operación remota](docs/OPERACION.md): instalación remota, validación y supervisión.
+- [Infraestructura online](docs/INFRAESTRUCTURA.md): distinción entre integración continua y producción, criterios de elección y costos.
 - [Identidad sonora](docs/VOZ_MASCULINA.md): selección masculina rioplatense y validación.
 - [Evidencia del piloto inicial](docs/EP001_v0.1.md) y [prueba narrada histórica](docs/VOZ_ORPHEUS.md).
 - [Registro de cambios](docs/CHANGELOG.md).
