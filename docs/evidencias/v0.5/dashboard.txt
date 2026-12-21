@@ -1,0 +1,1 @@
+PASS: navegador autenticado, ingreso de pedidos, prioridad FIFO manual, persistencia tras recarga, pausa/reanudación, cancelación y vista móvil sin desborde horizontal. Datos ficticios.

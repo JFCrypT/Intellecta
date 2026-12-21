@@ -47,3 +47,7 @@ Dashboard con autenticación HTTP Basic, contraseña desde variable de entorno, 
 ## Infraestructura
 
 GitHub Actions se propone para compilación, pruebas y reproducción del prototipo por trabajos explícitos; no se presupone un servidor continuo, ni se activa un cron recurrente. La infraestructura estable se seleccionará tras verificar capacidad, permisos, costos, persistencia y condiciones del proveedor.
+
+## Cola prioritaria de producción (v0.5)
+
+El planificador editorial autónomo y el panel de pedidos manuales alimentan una cola común, distinta de la cola de publicación. Prioridad manual estricta, FIFO dentro de cada categoría, una sola reserva activa y sin interrupción de trabajos en curso. La selección de prioridad no depende del texto. Las condiciones de calidad siguen siendo las mismas para cualquier origen. Ver [pedidos prioritarios](PEDIDOS_PRIORITARIOS.md). El worker temático general no está conectado.

@@ -39,3 +39,11 @@ El caso DEMO utiliza filtros ficticios y produce identificadores simulados. Los 
 - La preferencia sonora continúa siendo masculina rioplatense; no se modifica el umbral de calidad ni se libera el episodio de cuarentena.
 - Se ejecutó efectivamente el nuevo script completo en infraestructura remota de ChatGPT con afinidad de dos CPU; 244 s, pesos ya descargados y comprobados, sin costo adicional comprometido. Se obtuvieron 786 cuadros (26,2 s), 53 palabras normalizadas sin ediciones y decodificación correcta. La prueba no incluye descarga, instalación ni medición de consumo real en proveedores externos. Las dependencias efectivamente usadas están en docs/evidencias/v0.4/entorno.json y pueden diferir de una instalación nueva.
 - 41 pruebas automatizadas superadas con medios presentes, incluida validación integral de evidencia y rechazo de alteración del guion. El estado de publicación sigue siendo cuarentena.
+
+### v0.5 — pedidos prioritarios
+
+- El administrador informó que los commits v0.3 (`b1f0cd8`) y v0.4 (`4524ffe`) se enviaron a GitHub, y que ambos workflows fueron despachados: validación corta run `50910671605`, validación audiovisual run `50910877047`. En la salida aportada figuraban en curso; no se conoce aún su conclusión.
+- Se agregó formulario de prompts manuales, prioridad estricta no expropiativa, FIFO, cancelación de pendientes, idempotencia de envío, reserva única y recuperación. La cola editorial futura y los pedidos manuales comparten el mismo contrato.
+- Se verificó la interfaz en Chromium remoto de escritorio y móvil con datos ficticios. Ingreso de pedidos, prioridad, recarga, pausa/reanudación y cancelación correctos.
+- El worker temático recurrente aún no está conectado y el dashboard no se ha desplegado de manera permanente. No se declara generación automática desde prompts reales ni publicación real.
+- 55 pruebas automatizadas superadas con los medios archivados presentes; 14 nuevas pruebas centradas en pedidos prioritarios.

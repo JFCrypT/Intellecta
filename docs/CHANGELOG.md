@@ -34,3 +34,10 @@
 - Prueba integral de formato, texto, sincronización, duración, decodificación y hash de video; cuarentena obligatoria.
 - Separación formal entre validación GitHub Actions y futuro entorno de producción recurrente; Modal identificado como candidato sin desplegar ni contratar.
 - Prueba end-to-end ejecutada en entorno remoto con afinidad de dos CPU: 244 s, 53/53 palabras normalizadas, MP4 de 26,2 s; cuarentena.
+
+## v0.5 — videos a pedido
+
+- Cola persistente de producción separada de publicación; prioridad manual FIFO no expropiativa y reserva única.
+- Formulario de prompt libre en el dashboard autenticado, próximo video, trabajo activo, cola, historial y cancelación.
+- Pruebas de concurrencia, reintentos, persistencia, seguridad del API y navegación real del dashboard (datos ficticios).
+- Registro de los dos workflows despachados por el administrador; resultados aún no informados.

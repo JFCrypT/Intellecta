@@ -88,3 +88,15 @@ Estos comandos no deben ejecutarse en la notebook del propietario. Usar un nuevo
 
 Condiciones de Actions:
 https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#actions
+
+### Videos a pedido
+
+El dashboard v0.5 registra prompts libres en una cola SQLite persistente. No requiere reiniciar ni borrar la base de versiones anteriores: las tablas nuevas se crean al iniciar el panel. Ver PEDIDOS_PRIORITARIOS.md para reglas de prioridad y límites. El botón guarda el pedido real, pero no hay un worker temático general conectado aún; no interpreta el prompt como una orden de publicar.
+
+Validación visual opcional en un entorno remoto de pruebas con Playwright y un Chromium compatible ya disponibles:
+
+```bash
+python -m scripts.verificar_dashboard --chromium /ruta/remota/chromium
+```
+
+Usa una base temporal y datos ficticios. No instala el navegador ni realiza ninguna publicación.

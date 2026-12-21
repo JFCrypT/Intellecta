@@ -1,29 +1,86 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Intellecta · Supervisión</title>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intellecta · Supervisión</title>
 <style>
-:root{color-scheme:dark;--fondo:#0c1f2b;--panel:#142f3c;--texto:#f5f2e9;--acento:#24dccc;--muted:#9cb5c0}*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--texto);font:15px system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:32px 20px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}h1{letter-spacing:.1em;font-size:25px;margin:0}h2{font-size:18px;margin:0 0 16px}.sub{color:var(--muted);margin:4px 0}.aviso{border-left:3px solid #ffb547;padding:12px 16px;background:#25353c;margin:24px 0}.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}.panel,.tarjeta{background:var(--panel);border:1px solid #31525f;border-radius:12px;padding:20px}.panel{margin-top:20px;overflow:auto}.numero{font-size:30px;font-weight:700;color:var(--acento)}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:12px 10px;border-bottom:1px solid #31525f}th{color:var(--muted);font-weight:500}button{background:var(--acento);color:#092026;font:inherit;font-weight:650;border:0;border-radius:8px;padding:11px 16px;cursor:pointer}button:disabled{opacity:.5}#error{color:#ffb547}footer{color:var(--muted);margin-top:20px}
-</style></head><body><main>
+:root{color-scheme:dark;--fondo:#0c1f2b;--panel:#142f3c;--texto:#f5f2e9;--acento:#24dccc;--muted:#9cb5c0;--borde:#31525f;--aviso:#ffb547}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--texto);font:15px system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:30px 20px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}h1{letter-spacing:.1em;font-size:25px;margin:0}h2{font-size:18px;margin:0 0 16px}h3{font-size:15px;margin:0 0 10px}.sub{color:var(--muted);margin:4px 0}.aviso{border-left:3px solid var(--aviso);padding:12px 16px;background:#25353c;margin:24px 0}.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.panel,.tarjeta{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:20px}.panel{margin-top:20px;overflow:auto}.numero{font-size:30px;font-weight:700;color:var(--acento)}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:12px 10px;border-bottom:1px solid var(--borde);vertical-align:top}th{color:var(--muted);font-weight:500}button{background:var(--acento);color:#092026;font:inherit;font-weight:650;border:0;border-radius:8px;padding:11px 16px;cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}button.secundario{background:#1a3b49;border:1px solid #4b6974;color:var(--texto);padding:7px 10px;font-size:13px;white-space:nowrap}#error,.error{color:var(--aviso)}footer{color:var(--muted);margin-top:20px}
+.pedidos{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:22px}.separador{border-left:1px solid var(--borde);padding-left:22px}.etiqueta{display:inline-block;color:var(--acento);background:#123f43;border:1px solid #286969;border-radius:5px;padding:3px 7px;font-size:12px;white-space:nowrap}.automatico{color:var(--muted);background:transparent;border-color:var(--borde)}label{display:block;font-weight:600;margin:10px 0 8px}textarea{display:block;width:100%;min-height:130px;resize:vertical;border:1px solid #4a6a78;border-radius:9px;background:#0b202a;color:var(--texto);padding:13px;font:inherit;line-height:1.5}textarea:focus,button:focus-visible{outline:2px solid var(--acento);outline-offset:2px}.acciones{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}.contador{font-size:13px;color:var(--muted)}.estado-pedido{min-height:1.4em;margin:12px 0 0;overflow-wrap:anywhere}.caja-proximo{background:#0d2631;border:1px solid var(--borde);border-radius:9px;padding:14px;margin:8px 0 18px;overflow-wrap:anywhere}.caja-proximo p{margin:.5em 0}.vacio{color:var(--muted)}.prompt{white-space:pre-wrap;overflow-wrap:anywhere;max-width:420px;min-width:130px}details summary{cursor:pointer;overflow-wrap:anywhere;color:var(--texto)}details p{color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere}.tabla{overflow-x:auto}.texto-pequeno{font-size:13px;color:var(--muted);line-height:1.5}.estado-actual{font-weight:650;color:var(--acento)}@media(max-width:720px){main{padding:20px 12px}.panel{padding:16px}.pedidos{grid-template-columns:1fr}.separador{border-left:none;padding:16px 0 0;border-top:1px solid var(--borde)}td,th{padding:10px 7px}.acciones button{width:100%}.tabla-produccion table,.tabla-produccion tbody,.tabla-produccion tr,.tabla-produccion td{display:block;width:100%}.tabla-produccion thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.tabla-produccion tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;padding:12px 0;border-bottom:1px solid var(--borde)}.tabla-produccion td{border:0;padding:3px 0}.tabla-produccion td:nth-child(3){grid-column:1/-1}.tabla-produccion td:nth-child(5){text-align:right}.tabla-produccion td:first-child::before{content:"Orden: ";color:var(--muted)}.tabla-produccion td.vacio{grid-column:1/-1}}
+</style>
+</head>
+<body><main>
 <header><div><h1>INTELLECTA</h1><p class="sub">Supervisión de producción</p></div><button id="pausa" disabled>Consultar estado</button></header>
-<div class="aviso">Entorno de prueba · Las publicaciones y los recibos de la cola son simulados. No se contactan redes sociales.</div>
+<div class="aviso">Entorno de prueba · Los pedidos se guardan de forma persistente. El generador temático recurrente y la publicación real todavía no están conectados.</div>
 <p id="error" role="alert"></p>
-<div class="tarjetas"><div class="tarjeta">Versiones reales<div class="numero" id="reales">—</div></div><div class="tarjeta">En cuarentena<div class="numero" id="cuarentena">—</div></div><div class="tarjeta">Trabajos pendientes<div class="numero" id="pendientes">—</div></div><div class="tarjeta">Recibos simulados<div class="numero" id="recibos">—</div></div></div>
-<section class="panel"><h2>Catálogo</h2><table><thead><tr><th>Identificador</th><th>Tema</th><th>Estado</th><th>Filtros aprobados</th></tr></thead><tbody id="episodios"></tbody></table></section>
-<section class="panel"><h2>Cola de publicación simulada</h2><table><thead><tr><th>Episodio</th><th>Plataforma</th><th>Estado</th><th>Intentos</th></tr></thead><tbody id="trabajos"></tbody></table></section>
-<section class="panel"><h2>Actividad reciente</h2><table><thead><tr><th>Fecha</th><th>Evento</th><th>Referencia</th></tr></thead><tbody id="eventos"></tbody></table></section>
+<div class="tarjetas">
+<div class="tarjeta">Pedidos manuales pendientes<div class="numero" id="manuales">—</div></div>
+<div class="tarjeta">Producción activa<div class="numero" id="activas">—</div></div>
+<div class="tarjeta">Versiones en cuarentena<div class="numero" id="cuarentena">—</div></div>
+<div class="tarjeta">Recibos simulados<div class="numero" id="recibos">—</div></div>
+</div>
+<section class="panel">
+<div class="pedidos">
+<div>
+<h2>Generar video a pedido</h2>
+<p class="sub">Los pedidos manuales tienen prioridad sobre la generación automática. No interrumpen un video que ya está en producción.</p>
+<form id="form-pedido">
+<label for="prompt">Prompt del video</label>
+<textarea id="prompt" name="prompt" maxlength="8000" required placeholder="Ej.: Explicá cómo funciona un filtro de Kalman con una simulación de un sistema de navegación. Incluí un gráfico de las mediciones y la estimación."></textarea>
+<div class="acciones"><span class="contador" id="contador">0 / 8000</span><button id="enviar" type="submit" disabled>Agregar pedido prioritario</button></div>
+<p id="estado-pedido" class="estado-pedido" role="status" aria-live="polite"></p>
+</form>
+</div>
+<div class="separador">
+<h3>En producción</h3>
+<div class="caja-proximo" id="activo"><span class="vacio">Consultando…</span></div>
+<h3>Próximo video</h3>
+<div class="caja-proximo" id="proximo"><span class="vacio">Consultando…</span></div>
+<p class="texto-pequeno">Cada tema pasa por investigación, guion, generación audiovisual y control de calidad. El pedido no habilita la publicación automática.</p>
+</div>
+</div>
+</section>
+<section class="panel"><h2>Cola de producción</h2><div class="tabla tabla-produccion"><table><thead><tr><th>Orden</th><th>Prioridad</th><th>Pedido</th><th>Estado</th><th>Acción</th></tr></thead><tbody id="solicitudes"></tbody></table></div></section>
+<section class="panel"><h2>Historial de producción</h2><div class="tabla"><table><thead><tr><th>Referencia</th><th>Pedido</th><th>Estado</th><th>Intentos</th></tr></thead><tbody id="historial"></tbody></table></div></section>
+<section class="panel"><h2>Catálogo</h2><div class="tabla"><table><thead><tr><th>Identificador</th><th>Tema</th><th>Estado</th><th>Filtros aprobados</th></tr></thead><tbody id="episodios"></tbody></table></div></section>
+<section class="panel"><h2>Cola de publicación simulada</h2><div class="tabla"><table><thead><tr><th>Episodio</th><th>Plataforma</th><th>Estado</th><th>Intentos</th></tr></thead><tbody id="trabajos"></tbody></table></div></section>
+<section class="panel"><h2>Actividad reciente</h2><div class="tabla"><table><thead><tr><th>Fecha</th><th>Evento</th><th>Referencia</th></tr></thead><tbody id="eventos"></tbody></table></div></section>
 <footer>Instagram · TikTok / Integraciones reales deshabilitadas</footer>
-</main><script>
-const el=id=>document.getElementById(id); let pausado=false;
-function filas(id,datos){el(id).replaceChildren(...datos.map(f=>{let tr=document.createElement('tr');for(let x of f){let td=document.createElement('td');td.textContent=x;tr.append(td)}return tr}))}
+</main>
+<script>
+const el=id=>document.getElementById(id);
+let pausado=false, listo=false, enviando=false, clavePendiente=null, promptAnterior=null;
 const estado=s=>s.replaceAll('_',' ');
+const etiquetaOrigen=o=>{let x=document.createElement('span');x.className='etiqueta'+(o==='automatico'?' automatico':'');x.textContent=o==='manual'?'Manual · Prioritario':'Automático';return x};
+function filas(id,datos,columnas){el(id).replaceChildren(...datos.map(f=>{let tr=document.createElement('tr');for(let x of f){let td=document.createElement('td');if(x instanceof Node)td.append(x);else td.textContent=x;tr.append(td)}return tr}));if(!datos.length&&columnas){let tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=columnas;td.className='vacio';td.textContent='Sin registros';tr.append(td);el(id).append(tr)}}
+function detallePedido(t){let d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=t.prompt.length>105?t.prompt.slice(0,105)+'…':t.prompt;p.textContent=t.prompt;d.className='prompt';d.append(s,p);return d}
+function caja(id,t,ausente){let box=el(id);box.replaceChildren();if(!t){let p=document.createElement('span');p.className='vacio';p.textContent=ausente;box.append(p);return}let p=document.createElement('p');p.textContent=t.referencia+' · '+(t.prompt.length>140?t.prompt.slice(0,140)+'…':t.prompt);box.append(etiquetaOrigen(t.origen),p)}
+function generarClave(){return Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('')}
+function habilitar(){el('enviar').disabled=!listo||enviando||!el('prompt').value.trim()}
+function cancelar(t){let b=document.createElement('button');b.type='button';b.className='secundario';b.textContent='Cancelar';b.onclick=async()=>{if(!confirm('¿Cancelar '+t.referencia+'?'))return;b.disabled=true;try{let r=await fetch('/api/produccion/'+t.id+'/cancelar',{method:'POST',headers:{'X-Intellecta':'supervision'}});if(!r.ok)throw Error('No se pudo cancelar el pedido');await actualizar()}catch(e){el('error').textContent=e.message;b.disabled=false}};return b}
 async function actualizar(){
-try{let r=await fetch('/api/resumen');if(!r.ok)throw Error('No se pudo consultar el estado');let d=await r.json();
-pausado=d.pausa;el('pausa').textContent=pausado?'Reanudar cola simulada':'Pausar cola simulada';el('pausa').disabled=false;
-el('reales').textContent=d.episodios.filter(e=>!e.es_simulacion).length;el('cuarentena').textContent=d.episodios.filter(e=>e.estado==='cuarentena').length;
-el('pendientes').textContent=d.trabajos.filter(t=>['pendiente','en_curso'].includes(t.estado)).length;el('recibos').textContent=d.recibos_simulados;
-filas('episodios',d.episodios.map(e=>[e.id,e.titulo+(e.es_simulacion?' (simulado)':''),estado(e.estado),Object.values(e.filtros).filter(v=>v===true).length+'/'+Object.keys(e.filtros).length]));
-filas('trabajos',d.trabajos.map(t=>[t.episodio,t.plataforma,estado(t.estado),t.intentos+'/'+t.max_intentos]));
-filas('eventos',d.eventos.slice(0,10).map(e=>[new Date(e.fecha*1000).toLocaleString('es-AR'),estado(e.tipo),e.referencia.slice(0,24)]));el('error').textContent='';
-}catch(e){el('error').textContent=e.message;el('pausa').disabled=true}}
+try{let [r,p]=await Promise.all([fetch('/api/resumen'),fetch('/api/produccion')]);if(!r.ok||!p.ok)throw Error('No se pudo consultar el estado');let [d,q]=await Promise.all([r.json(),p.json()]);
+pausado=d.pausa;el('pausa').textContent=pausado?'Reanudar sistema':'Pausar sistema';el('pausa').disabled=false;
+el('manuales').textContent=q.pendientes.filter(t=>t.origen==='manual').length;el('activas').textContent=q.activa?1:0;
+el('cuarentena').textContent=d.episodios.filter(e=>e.estado==='cuarentena').length;el('recibos').textContent=d.recibos_simulados;
+caja('activo',q.activa,'Ningún video en producción');caja('proximo',q.pendientes[0],pausado?'Sistema pausado':'Cola vacía');
+filas('solicitudes',q.pendientes.map((t,i)=>[String(i+1),etiquetaOrigen(t.origen),detallePedido(t),t.disponible*1000>Date.now()?'En espera de reintento':'Pendiente',cancelar(t)]),5);
+filas('historial',q.historial.map(t=>[t.referencia,detallePedido(t),estado(t.estado),t.intentos+'/'+t.max_intentos]),4);
+filas('episodios',d.episodios.map(e=>[e.id,e.titulo+(e.es_simulacion?' (simulado)':''),estado(e.estado),Object.values(e.filtros).filter(v=>v===true).length+'/'+Object.keys(e.filtros).length]),4);
+filas('trabajos',d.trabajos.map(t=>[t.episodio,t.plataforma,estado(t.estado),t.intentos+'/'+t.max_intentos]),4);
+filas('eventos',d.eventos.slice(0,10).map(e=>[new Date(e.fecha*1000).toLocaleString('es-AR'),estado(e.tipo),e.referencia.slice(0,24)]),3);el('error').textContent='';listo=true;habilitar()
+}catch(e){el('error').textContent=e.message;el('pausa').disabled=true;listo=false;habilitar()}}
+el('prompt').addEventListener('input',()=>{el('contador').textContent=el('prompt').value.length+' / 8000';habilitar()});
+el('form-pedido').onsubmit=async e=>{e.preventDefault();if(enviando||!listo)return;let texto=el('prompt').value.trim();if(!texto)return;
+if(promptAnterior!==texto||!clavePendiente){clavePendiente=generarClave();promptAnterior=texto}
+enviando=true;el('prompt').disabled=true;habilitar();el('estado-pedido').className='estado-pedido';el('estado-pedido').textContent='Guardando pedido…';
+try{let r=await fetch('/api/produccion/pedidos',{method:'POST',headers:{'Content-Type':'application/json','X-Intellecta':'supervision'},body:JSON.stringify({prompt:texto,clave:clavePendiente})});if(!r.ok)throw Error('No se pudo guardar. Reintentá sin modificar el texto.');
+let t=await r.json();el('estado-pedido').textContent=t.referencia+' registrado con prioridad manual.';el('prompt').value='';el('contador').textContent='0 / 8000';clavePendiente=null;promptAnterior=null;await actualizar();
+}catch(e){el('estado-pedido').className='estado-pedido error';el('estado-pedido').textContent=e.message}
+finally{enviando=false;el('prompt').disabled=false;habilitar()}};
 el('pausa').onclick=async()=>{el('pausa').disabled=true;try{let r=await fetch('/api/pausa/'+(!pausado),{method:'POST',headers:{'X-Intellecta':'supervision'}});if(!r.ok)throw Error('No se pudo cambiar la pausa');await actualizar()}catch(e){el('error').textContent=e.message;el('pausa').disabled=false}};
 actualizar();setInterval(actualizar,10000);
-</script></body></html>
+</script>
+</body>
+</html>

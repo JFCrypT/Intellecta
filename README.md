@@ -33,7 +33,10 @@ El sistema se organiza como una cadena de componentes especializados, coordinado
 ```mermaid
 flowchart TD
     A[Investigación y tendencias] --> B[Selección editorial]
-    B --> C[Validación científica]
+    B --> P[Cola prioritaria de producción]
+    O[Dashboard privado] --> R[Pedido manual]
+    R --> P
+    P --> C[Investigación y validación científica]
     C --> D[Guion y storyboard]
     D --> E[Simulación y animación]
     D --> F[Síntesis vocal rioplatense]
@@ -51,7 +54,8 @@ flowchart TD
     N --- H
     N --- J
     N --- M
-    O[Dashboard privado] --- N
+    O --- N
+    N --- P
 ```
 
 El diagrama representa la **arquitectura objetivo**, no una afirmación de que todas las integraciones estén operativas.
@@ -65,6 +69,8 @@ La voz se sintetiza en infraestructura remota a partir de un modelo de catálogo
 ### Orquestación, calidad y supervisión
 
 Python coordina la lógica de negocio. SQLite persiste registros versionados, eventos y la cola del primer prototipo; FastAPI ofrece una interfaz privada de supervisión. El diseño incluye reintentos limitados, claves de idempotencia, recuperación de trabajos y pausa global. Los filtros críticos bloquean la publicación cuando falta evidencia.
+
+La cola de producción unificada permite registrar pedidos manuales en el dashboard. Tienen prioridad sobre los candidatos automáticos pendientes, preservando el trabajo activo y el orden de ingreso de los demás pedidos manuales. Toda pieza solicitada debe superar los mismos controles de investigación y calidad. La conexión del worker temático general permanece pendiente.
 
 El almacenamiento y los adaptadores de publicación real, métricas y programación recurrente se incorporarán después de validar la infraestructura online y las políticas de las plataformas.
 
@@ -129,6 +135,7 @@ El último comando importa la evidencia real archivada y ejecuta un escenario fi
 - [Estado del proyecto](docs/ESTADO.md): avances verificados y bloqueos vigentes.
 - [Operación remota](docs/OPERACION.md): instalación remota, validación y supervisión.
 - [Infraestructura online](docs/INFRAESTRUCTURA.md): distinción entre integración continua y producción, criterios de elección y costos.
+- [Pedidos prioritarios](docs/PEDIDOS_PRIORITARIOS.md): prompts manuales, reglas de cola e integración del dashboard.
 - [Identidad sonora](docs/VOZ_MASCULINA.md): selección masculina rioplatense y validación.
 - [Evidencia del piloto inicial](docs/EP001_v0.1.md) y [prueba narrada histórica](docs/VOZ_ORPHEUS.md).
 - [Registro de cambios](docs/CHANGELOG.md).
