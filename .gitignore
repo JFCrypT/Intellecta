@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Credenciales
+.env
+.env.*
+!.env.example
+secrets/
+
+# Archivos temporales
+*.tmp
+*.log
+.cache/
+
+# Bases de datos operativas
+*.db
+*.sqlite
+*.sqlite3
+
+# Renderizados y medios
+/build/
+*.mp4
+*.wav
+*.mp3

@@ -1,0 +1,20 @@
+{
+  "state": "cuarentena",
+  "video_format_pass": true,
+  "decode_pass": true,
+  "scientific_numeric_pass": true,
+  "voice_pass": false,
+  "commercial_voice_license_pass": false,
+  "subtitle_sync_to_voice_pass": false,
+  "visual_threshold_pass": null,
+  "publish_allowed": false,
+  "bytes": 6313586,
+  "sha256": "fd83b4dc75f26a2b4e1fc59dfaae1a7a10ce64cd4795206f19542df0456e3cbc",
+  "render_seconds": 16.413,
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pillow": "12.3.0"
+  }
+}

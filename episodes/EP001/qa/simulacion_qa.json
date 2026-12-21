@@ -1,0 +1,78 @@
+{
+  "model": "point mass, massless rod, no friction; ideal full-state feedback",
+  "parameters": {
+    "M_kg": 1.0,
+    "m_kg": 0.2,
+    "l_m": 0.65,
+    "g_m_s2": 9.81,
+    "Q": [
+      [
+        5.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        55.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        3.0
+      ]
+    ],
+    "R": [
+      [
+        0.5
+      ]
+    ]
+  },
+  "K": [
+    [
+      -3.162277660168394,
+      -4.86641463340963,
+      -45.40287595987656,
+      -11.112799322279587
+    ]
+  ],
+  "closed_poles": [
+    [
+      -5.763237443050006,
+      0.0
+    ],
+    [
+      -4.275335352654873,
+      0.0
+    ],
+    [
+      -1.0958134564270414,
+      0.8579890942536573
+    ],
+    [
+      -1.0958134564270414,
+      -0.8579890942536573
+    ]
+  ],
+  "initial_angle_deg": 8,
+  "open_angle_at_0_7s_deg": 71.46526281329048,
+  "closed_angle_at_7s_deg": -0.00680197562278065,
+  "closed_max_cart_m": 0.2891149234863113,
+  "closed_max_force_N": 6.339437402995415,
+  "tests": {
+    "controllability_rank_4": true,
+    "stable_closed_poles": true,
+    "open_diverges": true,
+    "closed_converges": true,
+    "finite_states": true
+  }
+}
