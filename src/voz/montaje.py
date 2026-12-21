@@ -1,4 +1,4 @@
-"""Monta EP001 con las frases reales y vuelve a muestrear la simulación a 30 fps."""
+"""Monta episodios con las frases reales y vuelve a muestrear la simulación a 30 fps."""
 import argparse
 import json
 import math
@@ -66,8 +66,11 @@ def planificar(cues, voces):
     return plan, np.concatenate(pistas)
 
 
-def ejecutar(voces_dir, salida):
-    from src import render
+def ejecutar(voces_dir, salida, render=None, nombre_video="Intellecta_EP001_narrado.mp4"):
+    if render is None:
+        from src import render
+    if Path(nombre_video).name != nombre_video or not nombre_video.endswith(".mp4"):
+        raise ValueError("Nombre de archivo inválido")
 
     inicio = time.monotonic()
     salida.mkdir(parents=True, exist_ok=True)
@@ -92,7 +95,7 @@ def ejecutar(voces_dir, salida):
     (salida / "subtitulos.srt").write_text("\n\n".join(srt) + "\n", encoding="utf-8")
     (salida / "sincronizacion.json").write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    mp4 = salida / "Intellecta_EP001_narrado.mp4"
+    mp4 = salida / nombre_video
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
            "-f", "rawvideo", "-pixel_format", "rgb24", "-video_size", f"{render.W}x{render.H}",
            "-framerate", str(FPS), "-i", "-", "-i", str(salida / "mezcla.wav"),

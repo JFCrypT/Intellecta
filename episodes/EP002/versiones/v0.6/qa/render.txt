@@ -1,0 +1,8 @@
+{
+  "duracion_s": 29.566666666666666,
+  "cuadros": 887,
+  "render_s": 14.276,
+  "decodificacion": true,
+  "publicacion_permitida": false
+}
+{'tipo': 'validacion_software_ep002', 'estado': 'cuarentena', 'video_sha256': '9f2cc54da6c10b963d2c314551bdb001b02d96f9687ab441de4e6270830c2ab3', 'bytes': 1704988, 'duracion_s': 29.566667, 'fotogramas': 887, 'palabras_asr': 80, 'ediciones_asr': 2, 'wer_normalizado': 0.025, 'formato_pass': True, 'sincronizacion_pass': True, 'decodificacion_pass': True, 'transcripcion_normalizada_pass': False, 'voz_solicitada': 'male', 'acento_verificado': False, 'licencia_comercial_verificada': False, 'umbral_visual_aprobado': False, 'publicacion_permitida': False, 'tema': 'rc_carga', 'episodio': 'EP002', 'archivo': 'Intellecta_EP002_narrado.mp4'}

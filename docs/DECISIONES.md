@@ -1,0 +1,13 @@
+# Decisiones vigentes
+
+Complemento operativo del Prompt Maestro v2.1. No altera su misión ni permite obviar sus filtros.
+
+## 21/12/2026 — infraestructura y presupuesto
+
+El propietario indica evitar nuevas suscripciones y continuar con los recursos existentes. Se pospone el candidato Modal y cualquier contratación adicional. ChatGPT/Codex se utiliza para investigación, dirección, desarrollo y ejecución remota por trabajo; GitHub conserva el código y Actions valida el software conforme a sus condiciones. No se presume que ChatGPT permita mantener un servicio permanente o que GitHub Actions pueda sustituirlo. El backend y dashboard online persistentes, la programación autónoma de producción y la publicación siguen sujetos a comprobación.
+
+## Identidad y pedidos
+
+La voz objetivo es masculina rioplatense sin clonación. Los pedidos manuales ingresados en el dashboard tienen prioridad FIFO sobre los candidatos automáticos pendientes, sin interrumpir un trabajo activo. El prompt libre no autoriza publicación ni gastos, y no debe ejecutarse como código. Pendiente la conexión del planificador para temas arbitrarios.
+
+La creación del correo dedicado, Instagram y TikTok permanece reservada para la etapa final.

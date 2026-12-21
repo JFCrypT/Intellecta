@@ -100,3 +100,14 @@ python -m scripts.verificar_dashboard --chromium /ruta/remota/chromium
 ```
 
 Usa una base temporal y datos ficticios. No instala el navegador ni realiza ninguna publicación.
+
+## Segundo caso de prueba (v0.6)
+
+En GitHub Actions, con protección efectiva de gasto confirmada y únicamente para validar el software:
+
+```bash
+gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=rc_carga
+gh run list --workflow validacion-audiovisual.yml --limit 5
+```
+
+El workflow sigue siendo manual y no publica nada. El caso anterior permanece disponible con tema=pendulo_invertido. El caso RC utiliza el catálogo común. Si el ASR informa ediciones, falla la validación aun cuando exista un MP4 de cuarentena; no se reemplaza por otro contenido. El cómputo remoto se realiza en GitHub exclusivamente con fines de validación del software.

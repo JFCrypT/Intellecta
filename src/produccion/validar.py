@@ -34,11 +34,12 @@ def exigir(condicion, motivo):
         raise ValueError(motivo)
 
 
-def verificar_paquete(raiz, guion):
+def verificar_paquete(raiz, guion, nombre_video="Intellecta_EP001_narrado.mp4", tipo="validacion_software_ep001"):
+    exigir(Path(nombre_video).name == nombre_video and nombre_video.endswith(".mp4"), "Nombre de archivo inválido")
     raiz, guion = Path(raiz), Path(guion)
     montaje = raiz / "montaje"
     seleccion = raiz / "seleccion"
-    video = montaje / "Intellecta_EP001_narrado.mp4"
+    video = montaje / nombre_video
     originales = leer_srt(guion)
     srt = leer_srt(montaje / "subtitulos.srt")
     plan = leer_json(montaje / "sincronizacion.json")
@@ -95,7 +96,7 @@ def verificar_paquete(raiz, guion):
     subprocess.run(["ffmpeg","-v","error","-xerror","-i",str(video),"-f","null","-"],check=True)
     with video.open("rb") as f:
         sha = hashlib.file_digest(f,"sha256").hexdigest()
-    return {"tipo":"validacion_software_ep001","estado":"cuarentena",
+    return {"tipo":tipo,"estado":"cuarentena",
             "video_sha256":sha,"bytes":video.stat().st_size,"duracion_s":duracion,
             "fotogramas":cursor,"palabras_asr":palabras,"ediciones_asr":errores,
             "wer_normalizado":errores/palabras,

@@ -1,5 +1,7 @@
 # Intellecta — Prompt maestro v2.1
 
+> Adenda operativa del 21/12/2026: sin nuevas suscripciones. Se pospone Modal; se priorizan ChatGPT y GitHub existentes con sus límites reales. Los pedidos manuales del dashboard son prioritarios sin interrumpir la producción activa, y la voz objetivo es masculina rioplatense. Ver [decisiones vigentes](DECISIONES.md). El cuerpo original del documento rector se conserva a continuación.
+
 ## 1. Identidad y misión
 
 Intellecta (escrito con dos L) es un canal de divulgación científico-tecnológica en español, orientado inicialmente a Argentina y América Latina, con posible expansión posterior al inglés.

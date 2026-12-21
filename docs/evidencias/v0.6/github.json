@@ -1,0 +1,10 @@
+{
+  "origen": "salida de CLI aportada por el propietario, no consulta independiente",
+  "commit_reportado": "0ab05fa",
+  "runs": [
+    {"id": "50910671605", "status": "completed", "conclusion": "success"},
+    {"id": "50910877047", "status": "completed", "conclusion": "success"}
+  ],
+  "artefactos_inspeccionados": false,
+  "facturacion_verificada": false
+}

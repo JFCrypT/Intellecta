@@ -1,0 +1,95 @@
+{
+  "modelo": "mradermacher/Llama-3.2-3B-Orpheus-Rioplatense-1795-GGUF",
+  "sha256_modelo": "21f2e560a03a4ced4465b35aeb17ce79213ed0877eaf7b9e3999e8293153a63e",
+  "fragmentos": [
+    {
+      "texto": "¿Por qué la tensión no cambia de golpe?",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 245,
+      "duracion_s": 2.22,
+      "tiempo_s": 19.355,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "Al cerrar el interruptor, circula corriente por la resistencia.",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 357,
+      "duracion_s": 3.4,
+      "tiempo_s": 11.098,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "La tensión entre las placas sube de forma exponencial.",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 406,
+      "duracion_s": 3.18,
+      "tiempo_s": 65.141,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "La resistencia y la capacidad fijan la constante de tiempo.",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 371,
+      "duracion_s": 3.44,
+      "tiempo_s": 12.044,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "En una constante de tiempo, llega al sesenta y tres por ciento del valor final.",
+      "voz_solicitada": "male",
+      "semilla": 45,
+      "tokens": 532,
+      "duracion_s": 5.18,
+      "tiempo_s": 22.968,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "La corriente disminuye a medida que aumenta la tensión.",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 301,
+      "duracion_s": 2.86,
+      "tiempo_s": 8.481,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "A cinco constantes de tiempo, supera el noventa y nueve por ciento.",
+      "voz_solicitada": "male",
+      "semilla": 44,
+      "tokens": 385,
+      "duracion_s": 3.54,
+      "tiempo_s": 11.589,
+      "pico": 0.9000000357627869,
+      "fin_token": true,
+      "publicacion_permitida": false
+    },
+    {
+      "texto": "Si aumentás la resistencia, la carga demora más.",
+      "voz_solicitada": "male",
+      "semilla": 42,
+      "tokens": 378,
+      "duracion_s": 2.84,
+      "tiempo_s": 21.103,
+      "pico": 0.8999999761581421,
+      "fin_token": true,
+      "publicacion_permitida": false
+    }
+  ],
+  "publicacion_permitida": false
+}

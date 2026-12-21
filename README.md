@@ -4,7 +4,7 @@
 
 Intellecta es una plataforma de software para investigar, diseñar, producir y distribuir videos educativos originales en español. Está orientada a estudiantes, profesionales, docentes y público general, inicialmente en Argentina y América Latina. Su propósito es explicar conceptos complejos mediante simulaciones, animaciones dinámicas y narración accesible, sin sacrificar el rigor científico.
 
-La arquitectura está concebida para operar íntegramente en infraestructura online, sin depender de la disponibilidad de una computadora, servidor doméstico o dispositivo físico del propietario. Los únicos destinos de publicación previstos son **Instagram Reels y TikTok**.
+La arquitectura está concebida para operar íntegramente en infraestructura online, sin depender de la disponibilidad de una computadora, servidor doméstico o dispositivo físico del propietario. En el piloto se trabaja con los recursos existentes de ChatGPT y el repositorio GitHub; se descartan nuevas suscripciones y no se ha elegido un runtime permanente. Los únicos destinos de publicación previstos son **Instagram Reels y TikTok**.
 
 ## Objetivos
 
@@ -72,7 +72,7 @@ Python coordina la lógica de negocio. SQLite persiste registros versionados, ev
 
 La cola de producción unificada permite registrar pedidos manuales en el dashboard. Tienen prioridad sobre los candidatos automáticos pendientes, preservando el trabajo activo y el orden de ingreso de los demás pedidos manuales. Toda pieza solicitada debe superar los mismos controles de investigación y calidad. La conexión del worker temático general permanece pendiente.
 
-El almacenamiento y los adaptadores de publicación real, métricas y programación recurrente se incorporarán después de validar la infraestructura online y las políticas de las plataformas.
+El almacenamiento y los adaptadores de publicación real, métricas y programación recurrente se incorporarán después de validar la infraestructura online y las políticas de las plataformas. GitHub Actions se limita a la validación del software; no se utiliza como servidor permanente ni como factoría comercial recurrente.
 
 ### Realimentación editorial
 
@@ -88,7 +88,7 @@ La audiencia y las plataformas componen la planta de un sistema adaptativo: las 
 | Transcripción y montaje | Faster Whisper, FFmpeg, FFprobe |
 | Persistencia y lógica de operación | SQLite, Python |
 | Dashboard | FastAPI, HTML, CSS y JavaScript |
-| Integración continua | GitHub Actions; pruebas manuales de software y audiovisual, pendientes de ejecución en GitHub |
+| Integración continua | GitHub Actions; dos workflows manuales completados con éxito, según el reporte del administrador |
 | Publicación y métricas | Adaptadores simulados; integración real futura para Instagram y TikTok |
 
 ## Organización del repositorio
@@ -98,12 +98,13 @@ Intellecta/
 ├── .github/workflows/        # Validaciones remotas de software y audiovisual
 ├── docs/                     # Arquitectura, decisiones, operación y estado
 ├── episodes/                 # Evidencias versionadas de producción
-│   └── EP001/                # Primer episodio piloto
+│   ├── EP001/                # Péndulo invertido
+│   └── EP002/                # Circuito RC
 ├── references/               # Referencia audiovisual (no incluida en Git)
 ├── scripts/                  # Preparación y automatización de entornos remotos
 ├── src/
 │   ├── operacion/            # Persistencia, cola y dashboard
-│   ├── produccion/           # Validación integral de artefactos audiovisuales
+│   ├── produccion/           # Catálogo temático, montaje y validación audiovisual
 │   ├── voz/                  # Síntesis, montaje y reconocimiento
 │   └── render.py             # Primer motor procedural
 ├── tests/                    # Pruebas automatizadas
@@ -131,17 +132,19 @@ El último comando importa la evidencia real archivada y ejecuta un escenario fi
 ## Documentación
 
 - [Prompt maestro v2.1](docs/Prompt_Maestro_v2.1.md): misión, premisas y arquitectura objetivo.
+- [Decisiones vigentes](docs/DECISIONES.md): criterios operativos que complementan el documento rector.
 - [Arquitectura técnica](docs/ARQUITECTURA.md): componentes, datos, interfaces y límites.
 - [Estado del proyecto](docs/ESTADO.md): avances verificados y bloqueos vigentes.
 - [Operación remota](docs/OPERACION.md): instalación remota, validación y supervisión.
 - [Infraestructura online](docs/INFRAESTRUCTURA.md): distinción entre integración continua y producción, criterios de elección y costos.
 - [Pedidos prioritarios](docs/PEDIDOS_PRIORITARIOS.md): prompts manuales, reglas de cola e integración del dashboard.
+- [Catálogo piloto](docs/CATALOGO.md): episodios y candidatos de producción.
 - [Identidad sonora](docs/VOZ_MASCULINA.md): selección masculina rioplatense y validación.
 - [Evidencia del piloto inicial](docs/EP001_v0.1.md) y [prueba narrada histórica](docs/VOZ_ORPHEUS.md).
 - [Registro de cambios](docs/CHANGELOG.md).
 
 ## Estado de desarrollo
 
-Intellecta se encuentra en fase de prototipo funcional. Ya se han ejecutado remotamente pruebas de animación, síntesis vocal experimental, montaje y controles técnicos del primer video. La cola y la supervisión son prototipos de integración, sin publicación real. La aprobación audiovisual, los derechos de uso comercial y la infraestructura recurrente siguen siendo condiciones de lanzamiento.
+Intellecta se encuentra en fase de prototipo funcional. Ya se han ejecutado remotamente pruebas de animación, síntesis vocal experimental, montaje y controles técnicos del primer video. El catálogo de software se amplía a dos temas científicos: péndulo invertido y circuito RC. La cola y la supervisión son prototipos de integración, sin publicación real. La aprobación audiovisual, los derechos de uso comercial y la infraestructura recurrente siguen siendo condiciones de lanzamiento.
 
-No se han creado cuentas de publicación ni contratado servicios pagos. El repositorio privado se utiliza para desarrollo; el funcionamiento autónomo de producción se habilitará únicamente tras validar todos los requisitos científicos, técnicos, legales y operativos.
+No se han creado cuentas de publicación, contratado servicios pagos ni activado Modal. Las tareas acotadas soportadas por ChatGPT se evaluarán como mecanismo de apoyo editorial; no se supone que equivalgan a un servidor permanente o a una API ilimitada. El repositorio privado se utiliza para desarrollo; el funcionamiento autónomo de producción se habilitará únicamente tras validar todos los requisitos científicos, técnicos, legales y operativos.

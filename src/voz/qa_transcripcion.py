@@ -9,7 +9,27 @@ from pathlib import Path
 import numpy as np
 
 
+def _entero_es(n):
+    unidades = ("cero","uno","dos","tres","cuatro","cinco","seis","siete","ocho","nueve",
+                "diez","once","doce","trece","catorce","quince","dieciseis","diecisiete",
+                "dieciocho","diecinueve","veinte","veintiuno","veintidos","veintitres",
+                "veinticuatro","veinticinco","veintiseis","veintisiete","veintiocho","veintinueve")
+    if n < 30:
+        return unidades[n]
+    if n == 100:
+        return "cien"
+    decenas = ("","","","treinta","cuarenta","cincuenta","sesenta","setenta","ochenta","noventa")
+    d, u = divmod(n, 10)
+    return decenas[d] + (" y " + unidades[u] if u else "")
+
+
 def normalizar(s):
+    # ASR puede escribir porcentajes enteros como cifras o palabras. No se
+    # alteran decimales, valores fuera del intervalo ni otros números.
+    def porcentaje(m):
+        n = int(m.group(1))
+        return _entero_es(n) + " por ciento" if n <= 100 else m.group(0)
+    s = re.sub(r"(?<![\w.,-])(\d{1,3})\s*%", porcentaje, s)
     plano = "".join(c for c in unicodedata.normalize("NFKD", s.lower())
                     if not unicodedata.combining(c))
     return re.findall(r"\w+", plano)

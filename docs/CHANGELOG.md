@@ -41,3 +41,12 @@
 - Formulario de prompt libre en el dashboard autenticado, próximo video, trabajo activo, cola, historial y cancelación.
 - Pruebas de concurrencia, reintentos, persistencia, seguridad del API y navegación real del dashboard (datos ficticios).
 - Registro de los dos workflows despachados por el administrador; resultados aún no informados.
+
+
+## v0.6 — catálogo multitemático y reutilización de recursos
+
+- Se registra la finalización exitosa de las dos validaciones GitHub, comunicada por el administrador.
+- Se pospone Modal y se explicitan los límites de ChatGPT y GitHub Actions. Sin nuevas suscripciones.
+- Se incorpora el episodio RC serie y un catálogo de dos modelos de animación; el pipeline común selecciona explícitamente el tema.
+- Se amplía la normalización ASR para porcentajes enteros equivalentes y se conserva el bloqueo de publicación.
+- Se actualizan README, documentación de infraestructura, estado y decisiones del proyecto.

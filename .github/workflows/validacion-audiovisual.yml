@@ -2,6 +2,13 @@ name: Validación audiovisual end-to-end de Intellecta
 on:
   workflow_dispatch:
     inputs:
+      tema:
+        description: "Caso de prueba científico del software"
+        type: choice
+        options:
+          - pendulo_invertido
+          - rc_carga
+        default: pendulo_invertido
       confirmar:
         description: "Confirmo presupuesto cero efectivo y validación de software"
         type: boolean
@@ -20,6 +27,7 @@ jobs:
       INTELLECTA_HILOS: '2'
       OMP_NUM_THREADS: '2'
       OPENBLAS_NUM_THREADS: '2'
+      INTELLECTA_TEMA: ${{ inputs.tema }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -37,13 +45,13 @@ jobs:
       - name: Descargar y verificar pesos de la prueba
         run: bash scripts/descargar_modelos_voz.sh
       - name: Validar síntesis, animación, montaje y controles técnicos
-        run: bash scripts/validar_audiovisual.sh
+        run: bash scripts/validar_audiovisual.sh build/voz/modelos build/validacion-audiovisual "$INTELLECTA_TEMA"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: evidencia-audiovisual
           path: |
-            build/validacion-audiovisual/montaje/Intellecta_EP001_narrado.mp4
+            build/validacion-audiovisual/montaje/Intellecta_EP*_narrado.mp4
             build/validacion-audiovisual/montaje/subtitulos.srt
             build/validacion-audiovisual/montaje/sincronizacion.json
             build/validacion-audiovisual/seleccion/seleccion.json

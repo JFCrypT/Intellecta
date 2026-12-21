@@ -1,0 +1,82 @@
+[
+  {
+    "indice": 1,
+    "original_inicio_s": 0.0,
+    "original_fin_s": 4.5,
+    "inicio_cuadro": 0,
+    "fin_cuadro": 78,
+    "voz_inicio_s": 0.12,
+    "voz_fin_s": 2.34,
+    "texto": "¿Por qué la tensión no cambia de golpe?"
+  },
+  {
+    "indice": 2,
+    "original_inicio_s": 4.5,
+    "original_fin_s": 9.0,
+    "inicio_cuadro": 78,
+    "fin_cuadro": 191,
+    "voz_inicio_s": 2.72,
+    "voz_fin_s": 6.12,
+    "texto": "Al cerrar el interruptor, circula corriente por la resistencia."
+  },
+  {
+    "indice": 3,
+    "original_inicio_s": 9.0,
+    "original_fin_s": 13.5,
+    "inicio_cuadro": 191,
+    "fin_cuadro": 297,
+    "voz_inicio_s": 6.486666666666666,
+    "voz_fin_s": 9.666666666666666,
+    "texto": "La tensión entre las placas sube de forma exponencial."
+  },
+  {
+    "indice": 4,
+    "original_inicio_s": 13.5,
+    "original_fin_s": 18.0,
+    "inicio_cuadro": 297,
+    "fin_cuadro": 411,
+    "voz_inicio_s": 10.02,
+    "voz_fin_s": 13.46,
+    "texto": "La resistencia y la capacidad fijan la constante de tiempo."
+  },
+  {
+    "indice": 5,
+    "original_inicio_s": 18.0,
+    "original_fin_s": 22.5,
+    "inicio_cuadro": 411,
+    "fin_cuadro": 577,
+    "voz_inicio_s": 13.819999999999999,
+    "voz_fin_s": 19.0,
+    "texto": "En una constante de tiempo, llega al sesenta y tres por ciento del valor final."
+  },
+  {
+    "indice": 6,
+    "original_inicio_s": 22.5,
+    "original_fin_s": 27.0,
+    "inicio_cuadro": 577,
+    "fin_cuadro": 674,
+    "voz_inicio_s": 19.353333333333335,
+    "voz_fin_s": 22.213333333333335,
+    "texto": "La corriente disminuye a medida que aumenta la tensión."
+  },
+  {
+    "indice": 7,
+    "original_inicio_s": 27.0,
+    "original_fin_s": 31.5,
+    "inicio_cuadro": 674,
+    "fin_cuadro": 791,
+    "voz_inicio_s": 22.586666666666666,
+    "voz_fin_s": 26.126666666666665,
+    "texto": "A cinco constantes de tiempo, supera el noventa y nueve por ciento."
+  },
+  {
+    "indice": 8,
+    "original_inicio_s": 31.5,
+    "original_fin_s": 36.0,
+    "inicio_cuadro": 791,
+    "fin_cuadro": 887,
+    "voz_inicio_s": 26.486666666666668,
+    "voz_fin_s": 29.326666666666668,
+    "texto": "Si aumentás la resistencia, la carga demora más."
+  }
+]

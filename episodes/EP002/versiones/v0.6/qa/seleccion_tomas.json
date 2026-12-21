@@ -1,0 +1,182 @@
+{
+  "fragmentos": [
+    {
+      "indice": 1,
+      "tomas": [
+        {
+          "semilla": 42,
+          "guion": "¿Por qué la tensión no cambia de golpe?",
+          "reconocido": "¿Por qué la atención no cambia de golpe?",
+          "ediciones": 1,
+          "palabras": 8
+        },
+        {
+          "semilla": 43,
+          "guion": "¿Por qué la tensión no cambia de golpe?",
+          "reconocido": "¿Por qué la atención no cambia de golpe?",
+          "ediciones": 1,
+          "palabras": 8
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "¿Por qué la tensión no cambia de golpe?",
+        "reconocido": "¿Por qué la atención no cambia de golpe?",
+        "ediciones": 1,
+        "palabras": 8
+      }
+    },
+    {
+      "indice": 2,
+      "tomas": [
+        {
+          "semilla": 42,
+          "guion": "Al cerrar el interruptor, circula corriente por la resistencia.",
+          "reconocido": "Al cerrar el interruptor, circula corriente por la resistencia.",
+          "ediciones": 0,
+          "palabras": 9
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "Al cerrar el interruptor, circula corriente por la resistencia.",
+        "reconocido": "Al cerrar el interruptor, circula corriente por la resistencia.",
+        "ediciones": 0,
+        "palabras": 9
+      }
+    },
+    {
+      "indice": 3,
+      "tomas": [
+        {
+          "semilla": 42,
+          "guion": "La tensión entre las placas sube de forma exponencial.",
+          "reconocido": "La tensión entre las placas sube de forma exponencial.",
+          "ediciones": 0,
+          "palabras": 9
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "La tensión entre las placas sube de forma exponencial.",
+        "reconocido": "La tensión entre las placas sube de forma exponencial.",
+        "ediciones": 0,
+        "palabras": 9
+      }
+    },
+    {
+      "indice": 4,
+      "tomas": [
+        {
+          "semilla": 42,
+          "guion": "La resistencia y la capacidad fijan la constante de tiempo.",
+          "reconocido": "La resistencia y la capacidad fijan la constante de tiempo.",
+          "ediciones": 0,
+          "palabras": 10
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "La resistencia y la capacidad fijan la constante de tiempo.",
+        "reconocido": "La resistencia y la capacidad fijan la constante de tiempo.",
+        "ediciones": 0,
+        "palabras": 10
+      }
+    },
+    {
+      "indice": 5,
+      "tomas": [
+        {
+          "semilla": 45,
+          "guion": "En una constante de tiempo, llega al sesenta y tres por ciento del valor final.",
+          "reconocido": "En una constante de tiempo llega al 63% del valor final.",
+          "ediciones": 0,
+          "palabras": 15
+        }
+      ],
+      "seleccion": {
+        "semilla": 45,
+        "guion": "En una constante de tiempo, llega al sesenta y tres por ciento del valor final.",
+        "reconocido": "En una constante de tiempo llega al 63% del valor final.",
+        "ediciones": 0,
+        "palabras": 15
+      }
+    },
+    {
+      "indice": 6,
+      "tomas": [
+        {
+          "semilla": 42,
+          "guion": "La corriente disminuye a medida que aumenta la tensión.",
+          "reconocido": "La corriente disminuye a medida que aumenta la tensión.",
+          "ediciones": 0,
+          "palabras": 9
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "La corriente disminuye a medida que aumenta la tensión.",
+        "reconocido": "La corriente disminuye a medida que aumenta la tensión.",
+        "ediciones": 0,
+        "palabras": 9
+      }
+    },
+    {
+      "indice": 7,
+      "tomas": [
+        {
+          "semilla": 44,
+          "guion": "A cinco constantes de tiempo, supera el noventa y nueve por ciento.",
+          "reconocido": "a 5 constantes de tiempo supera el 99%.",
+          "ediciones": 1,
+          "palabras": 12
+        },
+        {
+          "semilla": 42,
+          "guion": "A cinco constantes de tiempo, supera el noventa y nueve por ciento.",
+          "reconocido": "A 5 constantes de tiempo supera el 99%.",
+          "ediciones": 1,
+          "palabras": 12
+        }
+      ],
+      "seleccion": {
+        "semilla": 44,
+        "guion": "A cinco constantes de tiempo, supera el noventa y nueve por ciento.",
+        "reconocido": "a 5 constantes de tiempo supera el 99%.",
+        "ediciones": 1,
+        "palabras": 12
+      }
+    },
+    {
+      "indice": 8,
+      "tomas": [
+        {
+          "semilla": 43,
+          "guion": "Si aumentás la resistencia, la carga demora más.",
+          "reconocido": "Si aumentan los resistencias, la carga demora más.",
+          "ediciones": 3,
+          "palabras": 8
+        },
+        {
+          "semilla": 42,
+          "guion": "Si aumentás la resistencia, la carga demora más.",
+          "reconocido": "Si aumentas la resistencia, la carga demora más.",
+          "ediciones": 0,
+          "palabras": 8
+        }
+      ],
+      "seleccion": {
+        "semilla": 42,
+        "guion": "Si aumentás la resistencia, la carga demora más.",
+        "reconocido": "Si aumentas la resistencia, la carga demora más.",
+        "ediciones": 0,
+        "palabras": 8
+      }
+    }
+  ],
+  "palabras": 80,
+  "ediciones": 2,
+  "wer": 0.025,
+  "acento_verificado": false,
+  "publicacion_permitida": false
+}

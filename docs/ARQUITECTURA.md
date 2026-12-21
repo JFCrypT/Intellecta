@@ -16,8 +16,8 @@
 | Investigación | Fuentes autorizadas → candidato y referencias | Proceso asistido; automatización futura |
 | Dirección y validación | Candidato → guion, fuentes, storyboard, evidencia científica | Proceso asistido; validación del piloto archivada |
 | TTS | Frases → WAV por frase y metadatos | Orpheus experimental en CPU remota; SURUS bloqueado |
-| Animación | Modelo y storyboard → fotogramas | Motor procedimental específico EP001; generalización futura |
-| Montaje | Fotogramas y frases → MP4, SRT, datos de sincronización | Implementado para EP001 |
+| Animación | Modelo y storyboard → fotogramas | Motores procedimentales EP001 y EP002, catálogo explícito; temas arbitrarios pendientes |
+| Montaje | Fotogramas y frases → MP4, SRT, datos de sincronización | Implementado para dos temas, con un contrato común |
 | QA | Artefactos y evidencias → filtros críticos | Controles técnicos implementados, revisión perceptiva/legal pendiente |
 | Coordinación | Registro de episodio + filtros → trabajo y eventos | SQLite v0.3, prototipo de cola simulada |
 | Publicación | Trabajo autorizado → recibo por plataforma | Exclusivamente simulada |
@@ -51,3 +51,5 @@ GitHub Actions se propone para compilación, pruebas y reproducción del prototi
 ## Cola prioritaria de producción (v0.5)
 
 El planificador editorial autónomo y el panel de pedidos manuales alimentan una cola común, distinta de la cola de publicación. Prioridad manual estricta, FIFO dentro de cada categoría, una sola reserva activa y sin interrupción de trabajos en curso. La selección de prioridad no depende del texto. Las condiciones de calidad siguen siendo las mismas para cualquier origen. Ver [pedidos prioritarios](PEDIDOS_PRIORITARIOS.md). El worker temático general no está conectado.
+
+La decisión v0.6 restringe el piloto a las herramientas ya disponibles y no elige un nuevo proveedor. Para los límites y tareas pendientes, ver [infraestructura](INFRAESTRUCTURA.md).

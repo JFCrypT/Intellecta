@@ -1,16 +1,16 @@
-# Estado de Intellecta · v0.3
+# Estado de Intellecta · v0.6
 
 Fecha: 21/12/2026. Estado: prototipo, publicación real deshabilitada.
 
 | Área | Estado comprobado |
 |---|---|
-| Repositorio | Paquetes de implementación v0.1 y v0.2 entregados; no se inspeccionó el GitHub privado. |
+| Repositorio | Commit v0.5 `0ab05fa` en main según salida CLI del propietario; sin acceso directo de escritura al repositorio privado. |
 | Motor audiovisual | Render remoto del primer episodio, MP4 1080 × 1920, 30 fps, síntesis de voz experimental y subtítulos. |
 | Identidad sonora | Por decisión del propietario, masculina rioplatense; la muestra femenina anterior queda descartada como voz de publicación. |
 | Calidad y licencia | Acento, naturalidad, licencia comercial, umbral visual y prueba móvil pendientes. |
 | Persistencia y cola | Implementadas y probadas en SQLite con dos plataformas simuladas, bloqueo de contenido real, expiración de reservas y reintentos. |
 | Dashboard | Implementado y probado con autenticación, consulta de datos y pausa; no desplegado permanentemente. |
-| GitHub Actions | Workflow manual preparado; no ejecutado en GitHub. Su activación depende de confirmar límite efectivo de cero gasto adicional. |
+| GitHub Actions | Dos workflows manuales completados con conclusión success, según salida CLI del propietario. No implica que se hayan aprobado licencias, costo real ni artefactos descargados. |
 | Producción recurrente | No desplegada; almacenamiento durable, orquestación de producción general y selección de runtime pendientes. |
 | Catálogo, publicación y métricas | Pendientes; sin correo, cuentas ni integraciones reales. |
 
@@ -35,7 +35,7 @@ El caso DEMO utiliza filtros ficticios y produce identificadores simulados. Los 
 ### v0.4 — validación reproducible del software
 
 - El nuevo workflow end-to-end prueba el caso EP001; no realiza publicación. Se ha comprobado sintácticamente con actionlint 1.7.12, pero no se ha ejecutado aún en GitHub por falta de autenticación en el entorno remoto de ChatGPT. El propietario ejecutará el workflow con su sesión CLI, luego de confirmar la protección de gasto.
-- Modal se evalúa para el runtime recurrente, separado de GitHub Actions. No hay cuenta, gasto ni despliegue de Modal confirmado.
+- Modal se evaluó históricamente como candidato separado de GitHub Actions. Decisión v0.6: posponerlo; sin cuenta, gasto ni despliegue.
 - La preferencia sonora continúa siendo masculina rioplatense; no se modifica el umbral de calidad ni se libera el episodio de cuarentena.
 - Se ejecutó efectivamente el nuevo script completo en infraestructura remota de ChatGPT con afinidad de dos CPU; 244 s, pesos ya descargados y comprobados, sin costo adicional comprometido. Se obtuvieron 786 cuadros (26,2 s), 53 palabras normalizadas sin ediciones y decodificación correcta. La prueba no incluye descarga, instalación ni medición de consumo real en proveedores externos. Las dependencias efectivamente usadas están en docs/evidencias/v0.4/entorno.json y pueden diferir de una instalación nueva.
 - 41 pruebas automatizadas superadas con medios presentes, incluida validación integral de evidencia y rechazo de alteración del guion. El estado de publicación sigue siendo cuarentena.
@@ -47,3 +47,15 @@ El caso DEMO utiliza filtros ficticios y produce identificadores simulados. Los 
 - Se verificó la interfaz en Chromium remoto de escritorio y móvil con datos ficticios. Ingreso de pedidos, prioridad, recarga, pausa/reanudación y cancelación correctos.
 - El worker temático recurrente aún no está conectado y el dashboard no se ha desplegado de manera permanente. No se declara generación automática desde prompts reales ni publicación real.
 - 55 pruebas automatizadas superadas con los medios archivados presentes; 14 nuevas pruebas centradas en pedidos prioritarios.
+
+
+### v0.6 — catálogo multitemático y política de infraestructura
+
+- Decisión del administrador: evitar nuevas suscripciones. ChatGPT y GitHub existentes son los recursos de partida; no hay cuenta ni despliegue de Modal. Tampoco se crearán correo o redes en esta etapa.
+- El propietario confirmó mediante `gh run view` que ambas ejecuciones de integración `50910671605` y `50910877047` concluyeron con `status=completed` y `conclusion=success`. Se registra su reporte, sin afirmar acceso directo a los artefactos ni a la facturación.
+- GitHub Actions queda limitado a validar el software. No se utilizarán runners como servidor o aplicación serverless recurrente. La infraestructura persistente aún no está acreditada; la autonomía total es objetivo, no estado actual.
+- Se incorpora un catálogo explícito de dos temas y un pipeline común de síntesis, selección, montaje y verificación. Esto no es un generador de temas arbitrarios: un tema no implementado se rechaza sin producir un sustituto.
+- Se incorpora animación original RC serie, comparación de resistencia, tensión y corriente calculadas y subtítulos sincronizados. La normalización ASR reconoce porcentajes enteros escritos como cifras o palabras sin igualar cantidades distintas.
+- El dashboard conserva la prioridad de pedidos manuales; la conexión con investigación y generación de guiones arbitrarios permanece pendiente.
+
+**Evidencia EP002:** montaje remoto ejecutado con tomas sintetizadas, algunas reutilizadas del primer intento y otras regeneradas tras revisión del guion; 29,5667 s, 887 fotogramas, 1080 × 1920, 30 fps, H.264/AAC. Formato, sincronización y decodificación correctos. ASR: 2 ediciones/80 palabras (2,5%); una de ellas es «cinco» frente a «5», otra «tensión» frente a «atención». No se declara aprobada la voz, el acento, la licencia ni el umbral visual. MP4 en cuarentena. Se superaron 60 pruebas de software con medios históricos presentes, y actionlint validó ambos workflows. El nuevo caso RC en GitHub aún no se ha ejecutado.
