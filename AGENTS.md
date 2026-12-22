@@ -24,4 +24,4 @@ Antes de trabajar, leer íntegramente `docs/Intellecta_Prompt_Maestro_v3.0.md`, 
 
 - Notación gráfica de ecuaciones (22/12, 14:26 AR): reservar el punto centrado «·» para multiplicación matemática; separar títulos, etiquetas, parámetros independientes y ejemplos mediante dos puntos, punto y coma, comas inequívocas o saltos de línea. Aplicar en EP030 y los episodios siguientes, verificar en fotogramas y QA.
 
-- EP030, 22/12, 14:30 AR: el dueño aprobó PR #45 y pidió escena adicional Arduino UNO/Serial Plotter; mostrarla por separado antes de producir versión ampliada. Usar datos simulados y código didáctico propio, no firmware experimental privado.
+- EP030, 22/12, 14:30 AR: el dueño aprobó PR #45 y pidió escena adicional Arduino UNO/Serial Plotter; mostrada por separado y aprobada a las 14:36:42 AR. Separar panel de resultados numéricos del bloque de código, incluida toda pieza futura; continuar QA y publicación autónomos. Usar datos simulados y código didáctico propio, no firmware experimental privado.
