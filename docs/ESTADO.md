@@ -15,7 +15,7 @@
 
 ## Próximos hitos
 
-1. Ambos destinos de EP032 verificados. EP029 sigue postergado, siguiente elegible según el orden vigente si no hay una nueva instrucción; exige aprobación visual al retomar. No se inicia producción en esta actualización.
+1. Ambos destinos de EP032 verificados. Por decisión expresa del propietario, EP030 es el único activo: nuevo guion, simulación y fotogramas para aprobación expresa antes de voz/montaje. EP029 queda diferido con PR #37 intacto hasta nueva indicación. Continúa 2/29 originales, lote 3/5.
 2. Mantener y ampliar catálogo musical aprobado hasta mínimo diez pistas distintas, mismo criterio de calidad y licencias.
 3. Entregar primer ZIP cuando haya cinco finales aprobados no entregados, con independencia de sus IDs; mantener recibos, métricas y la estrategia orgánica sin promociones pagas.
 4. Mejorar persistencia y recuperación de la producción vigente con los recursos autorizados, sin depender del equipo del propietario. El dashboard se mantiene reservado y no es un hito activo.

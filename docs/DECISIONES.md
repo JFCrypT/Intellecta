@@ -95,3 +95,7 @@ Confirmación de las 04:38: la regla es permanente para todos los videos. Respet
 ## 2026-12-22, 12:51 AR · Cambio de video
 
 El propietario eligió comparar únicamente la programación Ladder/ST del mismo tanque automático de EP021, sin PID ni repetición de la introducción. Se abre EP032 como adicional y único activo, con fotogramas para aprobación previa. EP029 queda postergado con code/docs del PR #37 y antecedentes preservados; se retomará después de EP032 salvo nueva instrucción. No cambia el hito de los 29 originales ni el conteo actual 2/5. Cuando se apruebe EP032, sumará al lote de cinco de forma independiente del hito 29.
+
+## 2026-12-22, 13:38 AR · Pasar a Ziegler–Nichols
+
+El propietario optó expresamente por EP030 después de la publicación de EP032. EP030 es el único activo; comparar los dos métodos clásicos sobre una misma planta térmica simulada. EP029 queda diferido hasta nueva indicación con PR #37 y antecedentes preservados, sin renumerar. No cambian los 29 IDs del hito (2/29 aprobados), ni el lote 3/5. No iniciar voz ni montaje hasta aprobar expresamente los fotogramas de EP030.
