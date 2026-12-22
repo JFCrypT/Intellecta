@@ -1,0 +1,34 @@
+{
+  "id": "CS006",
+  "version": "v1",
+  "estado": "candidato técnico; pendiente aprobación visual de José",
+  "formato": "PNG 1080×1350 RGB 4:5",
+  "publicado": false,
+  "paginas": 3,
+  "archivos": {
+    "generar.py": {
+      "sha256": "26977423c0c70c383cce1585ed3bf695788ec91c0f94be8decdc9b455e30f69f",
+      "bytes": 8807
+    },
+    "test_cs006.py": {
+      "sha256": "bbe514c957e0b30054386dab53b08de4565225818147f1c5a1d24bbe8ccc5a6b",
+      "bytes": 2177
+    },
+    "QA.md": {
+      "sha256": "378876e474b8c06068201029d8af77f08702cd7299dd6b1f07cd8adbf4168639",
+      "bytes": 3655
+    },
+    "CS006_01.png": {
+      "sha256": "99fd2854b301ce849f46733ed4a2c199174bd130d875076836ee97b23d7b583d",
+      "bytes": 102708
+    },
+    "CS006_02.png": {
+      "sha256": "0531f5c1f5b433de985d8c87f2bb577a41f9a8b64fa92f0be38b54ce82891062",
+      "bytes": 103310
+    },
+    "CS006_03.png": {
+      "sha256": "bef9df6679298f0b66ddb368c611b055fa619e911991eff07aff7e6976560dfb",
+      "bytes": 123292
+    }
+  }
+}

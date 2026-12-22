@@ -1,0 +1,29 @@
+{
+  "id": "CS014",
+  "version": "v1.0",
+  "estado": "candidata para aprobación visual; no publicar",
+  "archivos": [
+    {
+      "nombre": "CS014_01.png",
+      "sha256": "0b1ca9a3dd2aa3c1f062684b0db5fbda999da3ad2423cde5a1b94342c29c27ed",
+      "bytes": 94427
+    },
+    {
+      "nombre": "CS014_02.png",
+      "sha256": "e3f4b5e8f70454e4980a78b1405c841884f0064dd48c119ae538f628f64897f9",
+      "bytes": 89121
+    },
+    {
+      "nombre": "CS014_03.png",
+      "sha256": "49cf6a495d13aa532ede37a81626559ac451901623e6b57abf9d3c829661d553",
+      "bytes": 88989
+    },
+    {
+      "nombre": "CS014_04.png",
+      "sha256": "7d72724855584a72030bb6b56fe7afa23ec7025623d26439e5c43faef6da80aa",
+      "bytes": 95396
+    }
+  ],
+  "formato": "1080x1350 RGB PNG",
+  "pruebas": "Ver QA técnico de cada carpeta. Control de formato, tamaño, integridad y orden completo."
+}

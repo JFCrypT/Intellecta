@@ -1,0 +1,42 @@
+{
+  "id": "CS011",
+  "version": "candidata-1",
+  "estado": "pendiente aprobación visual; sin publicación",
+  "tamano_png": [
+    1080,
+    1350
+  ],
+  "archivos": [
+    {
+      "archivo": "generar.py",
+      "sha256": "4d788c8202930d401e9429b4a87ab810729794287f1121364c59ebc7653dd7b4",
+      "bytes": 8296
+    },
+    {
+      "archivo": "QA.md",
+      "sha256": "8c6e044627106e257dc67c0b7ec4444f90476968ee9028868b71c50079cf50d6",
+      "bytes": 4020
+    },
+    {
+      "archivo": "CS011_01.png",
+      "sha256": "81f9a7acfd3d193ea6ad413da7d8983689fe181638c5ab20933f81e2589423a2",
+      "bytes": 96138
+    },
+    {
+      "archivo": "CS011_02.png",
+      "sha256": "b187765889974803cb1e64455d3a526371ed2057f2bfe48c108e70d39c2196e4",
+      "bytes": 91660
+    },
+    {
+      "archivo": "CS011_03.png",
+      "sha256": "ca8b9491ac177da6cb3c79bba14c5d174c1aac67b57b4711c3a98f773e794a35",
+      "bytes": 109229
+    },
+    {
+      "archivo": "CS011_04.png",
+      "sha256": "ca7932a100e91786214910cb764226c8d1ac55316d83ab71c166796a1ec2e04c",
+      "bytes": 97777
+    }
+  ],
+  "plantilla_sha256": "fdf5fc862451100af58e27f287bce23ae6cda7c86d723b7372441641c9b9233f"
+}

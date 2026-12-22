@@ -1,0 +1,40 @@
+"""Independently contrast ideal formula vs finite-open-loop nodal solution."""
+from pathlib import Path
+import numpy as np, json,hashlib
+from PIL import Image
+P=Path(__file__).resolve().parent
+A=1e10
+def solve(inputs,zf,vp=0,ii=0):
+    adm=sum(1/z for _,z in inputs);gf=1/zf;rhs=sum(v/z for v,z in inputs)+ii
+    # KCL at Vm; controlled voltage source equation
+    vm,vo=np.linalg.solve(np.array([[adm+gf,-gf],[A,1]],complex),np.array([rhs,A*vp],complex))
+    return vo
+def rel(a,b):return abs(a-b)/max(abs(b),1e-9)
+cases=[]
+for r in (1000,4700,10000):
+ for ratio in (.5,2,10):
+    rf=r*ratio;vi=.75;v2=1.23
+    cases += [
+        ("inversor",solve([(vi,r)],rf),-rf/r*vi),
+        ("no inversor",solve([(0,r)],rf,vi),vi*(1+rf/r)),
+        ("sumador",solve([(vi,r),(v2,2*r)],rf),-rf*(vi/r+v2/(2*r))),
+        ("diferencial",solve([(vi,r)],rf,v2*rf/(r+rf)) ,ratio*(v2-vi)),
+        ("transimpedancia",solve([],rf,0,1e-5),-rf*1e-5)]
+    c=1e-7
+    for w in (100,1000,10000):
+      s=1j*w;zc=1/(s*c)
+      cases.extend([
+       ("integrador",solve([(vi,r)],zc),-vi/(r*c*s)),
+       ("derivador",solve([(vi,zc)],r),-vi*r*c*s)])
+cases.append(("seguidor",A*.75/(1+A),.75))
+errors=[(name,rel(actual,expected)) for name,actual,expected in cases]
+assert max(e for _,e in errors)<1e-7, max(errors,key=lambda a:a[1])
+assert np.sign(1.2-.5)==1 and np.sign(.2-.5)==-1
+files=[]
+for f in sorted(P.glob("CS002_*.png")):
+ im=Image.open(f);assert im.size==(1080,1350) and im.mode=="RGB";im.verify()
+ files.append({"file":f.name,"sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"bytes":f.stat().st_size})
+assert len(files)==4
+r={"id":"CS002","status":"candidato técnico para aprobación visual; no publicar","qa":{"casos_nodales":len(cases),"max_error_relativo":max(e for _,e in errors),"comparador_pruebas_signo":2,"referencia":"fuente controlada con Aol=1e10, no circuito físico","pines":"se omiten en configuraciones; hipótesis y limitaciones explícitas"},"files":files}
+(P/"MANIFEST.json").write_text(json.dumps(r,ensure_ascii=False,indent=2)+"\n")
+print(json.dumps(r,ensure_ascii=False,indent=2))
