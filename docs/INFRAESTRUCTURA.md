@@ -1,34 +1,20 @@
-# Infraestructura online: decisión técnica v0.6
+# Infraestructura online vigente · 22/12/2026
 
-## Decisión vigente
+Operar con los recursos ya autorizados, sin nuevas suscripciones, anuncios o servicios pagos. No usar el hardware ni la computadora del propietario. Ante límites de capacidad, persistir el estado y comunicar el bloqueo; no cambiar las restricciones sin autorización.
 
-Por indicación del administrador (21/12/2026), no incorporar nuevas suscripciones. Continuar con ChatGPT y GitHub existentes. Modal queda pospuesto, sin cuenta, despliegue, compromiso económico ni dependencia de código. No se utilizará el hardware del propietario.
-
-## Funciones y límites
-
-| Componente | Función actual | Pendiente |
+| Componente | Uso verificado | Límite operativo |
 |---|---|---|
-| ChatGPT/Codex | Investigación, guion, desarrollo, render remoto por trabajo y revisión | Probar continuidad entre ejecuciones, recuperación y tareas acotadas |
-| GitHub | Versionado de código y evidencia técnica | Acceso autorizado y automatización de mantenimiento |
-| GitHub Actions | Validaciones reproducibles del software | Comparar nuevos casos, revisar cuotas y artefactos |
-| SQLite/FastAPI | Cola, pedidos prioritarios y dashboard prototipo | Runtime protegido y persistente |
-| Almacenamiento audiovisual | Entregas de medios por separado y evidencia versionada | Durabilidad y recuperación online verificadas |
-| Publicación y métricas | Adaptadores simulados | Integraciones oficiales, en la última etapa |
+| Dot Cloud | CPU remota, Python y FFmpeg para síntesis, animación, montaje y QA de EP001. | Ejecución por trabajo; no asumir disco persistente, GPU, disponibilidad continua ni API ilimitada. Guardar puntos de recuperación autorizados. |
+| Ciclos programados | Ocho ventanas flexibles diarias (Argentina), con avance y recuperación del único episodio activo. | No son garantía de horario ni de producción desatendida de punta a punta. Evitar superposición de trabajos. |
+| GitHub público | Fuente de verdad de código, documentación, evidencias textuales e instrucciones. | No subir pesos, MP4, audios, imágenes de evidencia privada, secretos o diagnósticos con datos de terceros. Los recursos de marca oficiales explícitamente autorizados son distintos de medios de producción. |
+| GitHub Actions | Pruebas del software y recibos simulados. | Usar solo tras verificar gasto adicional cero. No alojar producción ni distribuir contenido. El workflow audiovisual histórico exportaba MP4/WAV/SRT; la corrección separada limita los artefactos a JSON/TXT explícitos. No se ejecutó por esta revisión; no despachar automáticamente. |
+| Almacenamiento audiovisual privado | Guardar medios y QA para recuperar trabajos y entregar un ZIP por cada cinco finales; cuatro al cierre inicial. | Separado de GitHub; registrar SHA-256 y conservar respaldos autorizados sin prometer persistencia de scratch. |
+| Buffer web (Free) | Cuentas oficiales conectadas; EP001 enviado una vez y verificado en [Instagram](https://www.instagram.com/reel/DhPVB3cAnew/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7721999769891147028) el 22/12/2026. | El envío real opera vía web autorizada y confirmación nativa; no prueba una integración del backend ni un servicio de publicación desatendida. |
+| SQLite / FastAPI | Cola de pedidos, simulaciones y dashboard de pruebas. | Loopback y acceso privado de prueba; no hospedado permanentemente ni conectado a un worker de render general. |
+| Métricas | Consultas nativas y métricas disponibles en Buffer. | Telemetría limitada y sin pipeline estable verificado. No suponer que un campo ausente vale cero ni contratar analítica para completar huecos. |
 
-GitHub Actions no es un servidor de producción de contenidos. Sus condiciones limitan el uso de runners alojados al ciclo de vida del software y restringen usos propios de aplicaciones serverless y distribución de contenido. Consultar [términos oficiales](https://docs.github.com/es/site-policy/github-terms/github-terms-for-additional-products-and-features#actions) y [facturación](https://docs.github.com/en/billing/concepts/product-billing/github-actions). Mantener las ejecuciones manuales, con guardas de presupuesto y evidencia efímera para pruebas.
+[Operación vigente](OPERACION.md) explica ciclos, mecanismos de comprobación y los pasos ya utilizados. Consultar los [términos de GitHub Actions](https://docs.github.com/es/site-policy/github-terms/github-terms-for-additional-products-and-features#actions), [facturación](https://docs.github.com/en/billing/concepts/product-billing/github-actions) y [plan y condiciones de Buffer](https://support.buffer.com/en-us/articles/buffer-pricing-and-features-6pJrOPuzIt) para sus límites vigentes, sin cambiar de plan.
 
-Las tareas programadas de ChatGPT podrán utilizarse para investigación y análisis acotados dentro de las capacidades efectivamente disponibles. No equivalen a una API ilimitada ni se presupone almacenamiento durable de una sesión. No automatizar la interfaz web ni simular integraciones.
+## Evidencia anterior
 
-## Evidencia
-
-El administrador informó dos ejecuciones exitosas en GitHub Actions: 50910671605 y 50910877047. Se validó la operación remota declarada de los workflows. No se inspeccionaron sus artefactos, costo de facturación ni permisos de forma independiente.
-
-El benchmark de v0.4, ejecutado en CPU remota de ChatGPT, duró 244 s sin descarga ni instalación; 786 cuadros y 53 palabras normalizadas sin discrepancias. Las pruebas no constituyen un SLA ni acreditan producción permanente.
-
-## Criterio de avance
-
-- Desarrollar y probar un catálogo de diez videos, con evidencias y medios separados de código.
-- Evaluar continuidad de tareas y persistencia de resultados en los recursos disponibles.
-- Conectar el generador temático con la cola de pedidos prioritarios, con autenticación, recuperación y límites.
-- No activar publicación hasta cumplir los filtros científicos, técnicos, legales y presupuestarios, y completar las pruebas de integración oficial.
-- Si los recursos existentes no permiten un requisito, informar el bloqueo y no contratar servicios ni usar equipos físicos como solución implícita.
+En v0.6 se registraron los runs históricos 50910671605 y 50910877047 informados como exitosos por el administrador, sin inspección independiente de artefactos o facturación. El benchmark de v0.4 en CPU remota (244 s, 786 cuadros, 53 palabras normalizadas) pertenece a un piloto anterior, no al EP001 publicado de 66 s. No extrapolar esa prueba a un SLA, a un catálogo final o al establecimiento de métricas automatizadas.
