@@ -86,3 +86,8 @@ Sustituye cualquier lectura anterior de «sin aprobación individual» que elimi
 ## 22/12/2026 · 04:27 (Argentina) — conformidad con la revisión de EP021
 
 El propietario expresó conformidad con la dirección del corte privado de revisión de EP021 (73 s, SHA-256 `6e0a27e2b24088caa9b6d2f536dd111386f15245708faa0a0781f4b4de5dab48`). Autorizó corregir autónomamente lo necesario según sus criterios y publicar el corte definitivo en Instagram y TikTok una vez superados los controles vigentes, sin otra confirmación rutinaria. Esta conformidad no aprueba por sí sola el audio, el QA técnico, los derechos ni el corte definitivo; tampoco confirma publicación. Se mantienen el QA y la aprobación visual previa para futuros episodios. [Registro de EP021](../episodes/EP021/produccion/LEEME.md).
+
+## 22/12/2026 · 04:32, 04:37 y 04:38 (Argentina) — consultas y progreso por etapas
+
+Mantener en el chat privado un mensaje editable de progreso para cada video de Intellecta, sin excepciones, con una lista de etapas, barra, fecha y hora de Argentina. Editar el mismo mensaje al confirmar cambios significativos y crear uno nuevo para el siguiente episodio elegible. El porcentaje es el número de hitos verificados sobre diez, no tiempo transcurrido, esfuerzo ni ETA. Una consulta de estado no implica apuro ni cambia el ritmo o los controles. La barra sigue los [diez hitos verificables](OPERACION.md#seguimiento-en-chat). Se mantiene la aprobación visual previa, el QA final y la reserva del dashboard.
+Confirmación de las 04:38: la regla es permanente para todos los videos. Respetar el ZIP por lote de cinco; el MP4 individual se envía si se solicita.
