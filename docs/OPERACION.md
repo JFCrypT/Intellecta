@@ -8,6 +8,15 @@
 - **Salida del episodio:** aprobar solo tras QA documentado y gestionar de inmediato su publicación en ambas cuentas verificadas, sin esperar a completar un lote. Después de registrar confirmación o impedimento por plataforma se puede pasar al siguiente episodio elegible según las instrucciones vigentes. Aplicar primero el orden explícito del propietario en [Catálogo](CATALOGO.md); para otros pedidos manuales elegibles rige FIFO y ninguno interrumpe el activo por sí mismo.
 - Versionar las decisiones nuevas del propietario en `AGENTS.md`, el Prompt Maestro y documentos pertinentes, conservando el historial.
 
+## Aprobación visual previa del propietario
+
+1. Para el episodio elegible, preparar guion/SRT, storyboard y renderer. Renderizar y comprobar fotogramas representativos de la apertura, el fenómeno o demostración y las escenas técnicas que definen el diseño.
+2. Enviar los fotogramas por vía privada, indicar el episodio y la versión y pedir una aprobación explícita. Registrar commit, hash del guion y de la versión visual, fecha de aprobación (Argentina) y evidencia del envío. No subir imágenes, audio ni video del episodio a GitHub; conservar evidencias de medios en almacenamiento privado. Sin visto bueno, no sintetizar voz ni montar el final y no pasar a otro episodio.
+3. Si el propietario pide cambios, corregir el guion/SRT o renderer según corresponda, mostrar las vistas revisadas y esperar aprobación de esa versión. No sintetizar la versión que se rechazó. Después del visto bueno, reutilizar solo tomas cuyo texto y contexto sean compatibles; sintetizar las que cambiaron.
+4. Completar automáticamente narración, sincronización, QA y publicación según las reglas vigentes. La aprobación visual no aprueba el audio, los derechos o el resultado técnico. No pedir otra decisión rutinaria por tomas, mezcla, subtítulos o publicación si el diseño visual aprobado no cambia.
+
+EP021 ya tiene aprobado el diseño del tanque automático de dos sensores; ver [registro de aprobación](../episodes/EP021/produccion/LEEME.md). Continuar únicamente esa versión, no repetir la solicitud ni volver a la versión con pulsador.
+
 ## Reproducir y verificar EP001 en Dot Cloud
 
 Usar la [ficha de fuentes y derechos](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md), los pesos locales fijados y los procedimientos en [voz](VOZ_MASCULINA.md) y [QA final de EP001](../episodes/EP001/produccion/QA_FINAL_EP001.md). No usar el corte de revisión anterior como corte final. Ejemplos desde raíz en el entorno remoto, con rutas reales privadas:

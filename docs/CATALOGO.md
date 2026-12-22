@@ -4,7 +4,7 @@
 
 ## Orden de producción vigente · 22/12/2026, 03:02 AR
 
-Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. El arranque de EP021 queda condicionado a verificar el reemplazo de EP001 en TikTok; hasta entonces no se inicia otro episodio. Una vez habilitado, EP021 será el único activo.
+Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. El reemplazo de EP001 en TikTok está verificado. EP021 es el único episodio activo; su diseño visual está aprobado y la narración se ajusta al guion corregido. No iniciar otro episodio por anticipado.
 
 EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031.
 
@@ -30,7 +30,7 @@ EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → 
 | EP018 | Matemáticas | Conjetura de Poincaré | Lazos y geometría de variedades | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP019 | Ciberseguridad industrial | IT vs. OT | Oficina frente a planta industrial | Guion editorial v0.11; render y narración pendientes | Alta |
 | EP020 | Ciberseguridad industrial | Complejidad de OT | Disponibilidad, seguridad física y legado | Guion editorial v0.11; render y narración pendientes | Alta |
-| EP021 | Automatización / OT | PLC: qué es y cómo se programa | E/S, ciclo, Ladder y Structured Text | Guion editorial v0.11; render y narración pendientes | Alta |
+| EP021 | Automatización / OT | PLC: qué es y cómo se programa | E/S, ciclo, Ladder y ST con tanque automático | Fotogramas aprobados; SRT vigente y narración en regeneración; montaje, QA y publicación pendientes | Alta |
 | EP022 | Ciberseguridad industrial | SCADA | Supervisión, alarmas, tendencias y consignas | Guion editorial v0.11; render y narración pendientes | Alta |
 | EP023 | Ciberseguridad industrial | Infraestructuras críticas | Servicios esenciales y dependencias | Guion editorial v0.11; render y narración pendientes | Alta |
 | EP024 | IA / matemáticas | IA y verificación formal | Enunciado, prueba, kernel y revisión | Guion editorial v0.11; render y narración pendientes | Normal |
