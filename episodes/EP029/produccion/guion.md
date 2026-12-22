@@ -2,7 +2,7 @@
 
 **Estado:** guion, simulación y fotogramas de revisión técnica. La aprobación visual expresa del propietario es condición previa a narrar y montar; esta revisión no implica aprobación de video ni publicación. Se conserva el [borrador histórico v0.9](../versiones/v0.9/guion.md).
 
-**Guion canónico:** [`guion.srt`](guion.srt), 15 escenas × 6 s = 90 s nominales. Período del controlador simulado, duración del ensayo y duración editorial son distintos. Los 150 s de la planta se muestran acelerados y se estudian tramos diferentes en distintas escenas.
+**Guion canónico:** [`guion.srt`](guion.srt), 14 escenas × 6 s = 84 s nominales. Período del controlador simulado, duración del ensayo y duración editorial son distintos. Los 150 s de la planta se muestran acelerados y se estudian tramos diferentes en distintas escenas.
 
 ## Modelo y resultados reproducibles
 
@@ -14,7 +14,13 @@ Tasa del controlador: Ts = 0,5 s. Potencia mantenida entre muestras. Con la sali
 
 Resultados calculados en este caso: pico **80,13 °C** a 47,5 s con integración condicional y **88,76 °C** a 25,5 s sin ella; ambos convergen hacia 80 °C y 60 % de potencia. No es garantía general de estabilidad, sobreimpulso ni seguridad. El ejemplo de control nunca sustituye protecciones térmicas independientes.
 
-[Bloque ST didáctico](PID_Didactico.st) y [redes Ladder ejecutables en el simulador](../../../src/produccion/temas/pid_horno_ld.py): mismas variables, período y orden. En Ladder se muestran redes LD didácticas de inicialización, SUB/MUL/DIV, candidato integral, tres ramas de comparaciones en paralelo (dos comparaciones en serie por rama), MOVE condicional, ADD/LIMIT y MOVE de memoria. ST presenta los mismos pasos, con la condición completa: no hay una bandera sin definir. La tarea se ejecuta para Ts positivo; el proyecto no afirma compilación ni prueba en PLC real. Las etiquetas exactas, habilitaciones de bloques y asociación de E/S dependen del fabricante. La representación no es plano de cableado.
+### Enfoque elegido: bloque PID integrado
+
+El propietario pidió volver a mostrar la implementación industrial mediante un bloque PID integrado, comparando la misma interfaz en LD y ST. `FB_PID` es un nombre genérico didáctico, no una biblioteca existente; `PID_Horno` es una instancia con memoria entre ejecuciones. En LD, la tarea periódica ejecuta la red sin un contacto artificial; EN/ENO representa ejecución y los pines dedicados transportan números. `U` es una salida REAL asociada a `Potencia`, no una bobina. En ST, `:=` pasa las entradas y `=>` asocia la salida. Se elige una de las dos llamadas: ejecutar ambas sobre la misma instancia duplicaría el cálculo.
+
+Los pines, formato de ganancias, modo de operación y opciones de anti-windup reales dependen del fabricante. El pin ilustrativo `AntiWindup` activa integración condicional **en este modelo**, sin atribuir ese mecanismo a todos los equipos. Configurar `Ts` no programa la tarea: la tarea debe operar con el mismo período. No se afirma compilación, firmware ni conexión con un PLC real.
+
+Se conserva la implementación manual como antecedente técnico: [ST didáctico](PID_Didactico.st), [redes numéricas simuladas](../../../src/produccion/temas/pid_horno_ld.py) y PR #34–35. No corresponde al enfoque visual actual. Las aprobaciones antiguas no habilitan voz ni montaje para esta versión.
 
 ## Storyboard
 
@@ -25,14 +31,13 @@ Resultados calculados en este caso: pico **80,13 °C** a 47,5 s con integración
 5. D sobre la medición y signo de su contribución.
 6. Tarea de 0,5 s y retención de la orden: gráfica escalonada de la potencia.
 7. Dos respuestas del mismo horno (único cambio: integración condicional).
-8. Ladder: comparar Ts > 0, bobina de habilitación y contacto NO, arranque NC y redes aritméticas para E/P/D.
-9. Ladder: DeltaI, ICandidato y salida bruta provisional; comparadores con bobinas de límites y signos.
-10. Ladder: dos contactos por rama, tres ramas paralelas, bobina PuedeIntegrar y red NO que gobierna MOVE.
-11. Ladder: suma, LIMIT y MOVE de PV a memoria.
-12. ST: inicialización y asignaciones de E, P y D.
-13. ST: comparación de límites y signos, expresión booleana e IF equivalente.
-14. ST: LIMIT y persistencia de PV para la próxima muestra.
-15. Alcance de la simulación y protecciones independientes.
+8. Configurar bloque, ganancias, límites y anti-windup; memoria de instancia.
+9. Ladder: tarea periódica, red y entradas SP/PV.
+10. Ladder: parámetros y salida REAL Potencia, sin bobina.
+11. ST: llamada a PID_Horno y los mismos pines por nombre.
+12. ST: asociación de la salida U a Potencia.
+13. Contrapunto LD/ST: una llamada por muestra, no ambas; mismo cálculo.
+14. Alcance de la simulación y protecciones independientes.
 
 ## Fuentes primarias
 

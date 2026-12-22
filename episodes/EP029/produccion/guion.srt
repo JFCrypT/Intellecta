@@ -28,32 +28,28 @@ Mismas ganancias: con anti-windup, la temperatura se pasa menos de la consigna.
 
 8
 00:00:42,000 --> 00:00:48,000
-En Ladder, un contacto habilita los bloques. Los bloques hacen las restas, multiplicaciones y divisiones del PID.
+Configurás una instancia del bloque PID con las tres ganancias, los límites y el anti-windup que admita el fabricante.
 
 9
 00:00:48,000 --> 00:00:54,000
-Calculás la integral candidata sin guardarla. Los comparadores ponen banderas si supera un límite o si el incremento es positivo o negativo.
+En Ladder, ponés el bloque en la red y conectás la consigna y la temperatura medida a sus entradas.
 
 10
 00:00:54,000 --> 00:01:00,000
-En Ladder, los contactos normalmente abiertos leen el bit; los cerrados lo niegan. Las tres ramas gobiernan la bobina de permiso.
+Conectás la salida a la orden de potencia. Es un número, no una bobina. La tarea marca el período.
 
 11
 00:01:00,000 --> 00:01:06,000
-Un contacto de permiso deja guardar la integral. La potencia es un número, no una bobina: se limita y se guarda la medición.
+En texto estructurado, llamás al mismo bloque por el nombre de su instancia y le pasás los parámetros.
 
 12
 00:01:06,000 --> 00:01:12,000
-En texto estructurado, los bloques se vuelven asignaciones. Error, P y D usan las mismas variables.
+La salida se asocia a Potencia. Cambia la forma de conectar, no lo que calcula el bloque.
 
 13
 00:01:12,000 --> 00:01:18,000
-En texto estructurado, las banderas son booleanas. La misma condición combina NOT, AND y OR antes de guardar la integral.
+Elegís Ladder o texto estructurado. El bloque guarda la integral y la medición anterior entre muestras.
 
 14
 00:01:18,000 --> 00:01:24,000
-Limitás la suma y guardás la medición. Cambia la forma de programar, no el algoritmo.
-
-15
-00:01:24,000 --> 00:01:30,000
 Acá todo es una simulación. Un horno real necesita ajuste, validación y protecciones térmicas independientes.

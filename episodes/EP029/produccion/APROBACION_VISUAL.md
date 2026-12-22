@@ -1,6 +1,6 @@
 # EP029 · Aprobación visual anterior (histórica)
 
-> El propietario solicitó luego una comparación detallada entre redes Ladder y Structured Text. Esta aprobación certifica solamente los artefactos anteriores indicados abajo; no habilita voz ni montaje de los nuevos. Mostrar y obtener aprobación expresa de los nuevos fotogramas antes de retomar.
+> El propietario prefirió finalmente comparar en Ladder y ST un bloque PID integrado. La revisión actual requiere nuevos fotogramas y aprobación expresa; el presente registro es histórico y no habilita voz ni montaje de la versión nueva.
 
 **Aprobado explícitamente por el propietario el 22/12/2026 a las 11:05:49 de Argentina (14:05:49 UTC).** La revisión del PID en PLC para el horno simulado muestra Ladder y Structured Text. Se aprobó el juego revisado de fotogramas, no el montaje, la narración, el QA final ni la publicación. Los fotogramas se enviaron por vía privada y no se versionan en GitHub.
 

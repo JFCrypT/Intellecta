@@ -4,7 +4,7 @@
 
 ## Orden de producción vigente · 22/12/2026, 03:02 AR
 
-Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. EP001 y EP021 están publicados en ambos destinos. EP029 es el único activo; su revisión visual ya tiene visto bueno explícito antes de la voz y el montaje definitivo. No iniciar otro episodio por anticipado.
+Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. EP001 y EP021 están publicados en ambos destinos. EP029 es el único activo; su revisión del bloque integrado está pendiente de aprobación visual expresa. No iniciar otro episodio por anticipado.
 
 EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031.
 
@@ -38,7 +38,7 @@ EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → 
 | EP026 | Ciberseguridad industrial | Segmentación industrial | Zonas, conductos y DMZ | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP027 | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP028 | Ciberseguridad industrial | Safety vs. Security | Riesgos accidentales y deliberados | Guion editorial v0.11; render y narración pendientes | Normal |
-| EP029 | Automatización / control | PID en PLC | Horno industrial simulado: cálculo LD por bloques, contactos NO/NC y bobinas BOOL, con ST equivalente | Nueva revisión comparativa; pendiente aprobación visual expresa, antes de retomar voz y montaje | Alta |
+| EP029 | Automatización / control | PID en PLC | Horno industrial simulado: configurar y conectar la misma instancia de bloque PID integrado en LD y ST | Nueva revisión comparativa; pendiente aprobación visual expresa, antes de retomar voz y montaje | Alta |
 
 ## Episodios adicionales (fuera del cómputo de los 29 iniciales)
 
