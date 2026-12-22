@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:06,000
+¿Podés programar el mismo tanque en Ladder y texto estructurado? Sí. Mirá qué cambia y qué se mantiene.
+
+2
+00:00:06,000 --> 00:00:12,000
+Nivel bajo vale uno por debajo del mínimo. Nivel alto vale uno desde que el agua alcanza el máximo.
+
+3
+00:00:12,000 --> 00:00:18,000
+En Ladder, el contacto abierto lee el bit. El cerrado lo niega. Nivel alto está antes de las dos ramas.
+
+4
+00:00:18,000 --> 00:00:24,000
+Por debajo del mínimo, la rama de nivel bajo activa la bobina interna que indica que estamos llenando.
+
+5
+00:00:24,000 --> 00:00:30,000
+Al subir entre los sensores, nivel bajo se apaga. Pero la rama de memoria mantiene activa la bobina.
+
+6
+00:00:30,000 --> 00:00:36,000
+Al llegar al máximo, el PLC lee nivel alto. El contacto cerrado corta las dos ramas y se pierde la memoria.
+
+7
+00:00:36,000 --> 00:00:42,000
+La segunda red lee la memoria recién calculada y escribe la salida de la válvula. No son el mismo bit.
+
+8
+00:00:42,000 --> 00:00:48,000
+En texto estructurado programás dos asignaciones: primero actualizás la memoria y después copiás ese resultado a la válvula.
+
+9
+00:00:48,000 --> 00:00:54,000
+El contacto cerrado se traduce en NOT. La serie se traduce en AND y las ramas paralelas, en OR.
+
+10
+00:00:54,000 --> 00:01:00,000
+En la primera asignación, la derecha lee la memoria anterior. En la segunda, la válvula recibe la nueva.
+
+11
+00:01:00,000 --> 00:01:06,000
+Al comparar cada lectura con el mismo estado anterior, los dos programas dan la misma orden.
+
+12
+00:01:06,000 --> 00:01:12,000
+Entre los sensores, si la válvula estaba cerrada, sigue cerrada. Si estaba llenando, sigue abierta.
+
+13
+00:01:12,000 --> 00:01:18,000
+El máximo tiene prioridad. Si los dos bits se contradicen, el modelo cierra, pero eso no reemplaza protecciones reales.
