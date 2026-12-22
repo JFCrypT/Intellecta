@@ -42,24 +42,27 @@ for n in [2,4,8]:
         v=np.ones_like(s)
         for om,q in biquad_params(p):v*=sk(s,1/(om*C),C,q,hp)
         report[f"butter_n{n}_HP{hp}"]=check(v,zpk(s,z,p,k))
-# State variable, verify example f0=1591.55 Hz and normalized Q
-wi=1/(10e3*10e-9);H,B,L=sv(s,wi,1)
-p=s/wi;D=p*p+p+1
-report['BP_orden2']=check(B,p/D);report['BS_orden2']=check(-H-L,(p*p+1)/D)
-# BP and BS stages from lowpass prototype n=2,4. Use weighted notch and G specified.
-for n in [2,4]:
-    for bt in ['bandpass','bandstop']:
-        z,p,k=signal.butter(n,[.5*w0,2*w0],bt,analog=True,output='zpk')
-        v=np.ones_like(s)
-        for om,q in biquad_params(p):
-            assert q>1/3
-            Rtop=(3*q-1)*1e4; c=1/(om*1e4)
-            assert np.isclose(1/(1e4*c),om) and np.isclose((1+Rtop/1e4)/3,q)
-            H,B,L=sv(s,om,q);v*=B if bt=='bandpass' else -H-(w0/om)**2*L
-        if bt=='bandpass':v*=1.5**n
-        report[f"{bt}_orden{2*n}"]=check(v,zpk(s,z,p,k))
-        _,h=signal.freqs_zpk(z,p,k,worN=np.array([.5*w0,2*w0]))
-        assert np.allclose(20*np.log10(abs(h)),-3.0102999566,atol=1e-8)
+# Course unity-gain band-pass nodal equations in normalized p=sRC.
+# a: input resistance, 1/R feedback resistor, shunt C, series C to b.
+p=s/(1/(10e3*10e-9))
+bp=[];bs=[]
+for x in p:
+    bp.append(np.linalg.solve([[2+2*x,-1-x],[-x,x+.5]],[1,0])[1])
+    # twin T: midpoint of R, midpoint of C, common output.
+    bs.append(np.linalg.solve([[2+2*x,0,-1-2*x],[0,2*x+2,-x],[-1,-x,1+x]],[1,x,0])[2])
+bp=np.array(bp);bs=np.array(bs)
+# Verify against closed form derived from independent nodal equations.
+report["BP_SK_2"]=check(bp,p/(p*p+2*p+1))
+report["BS_SK_2"]=check(bs,(p*p+1)/(p*p+2*p+1))
+# Course bandpass cascade with noncoincident cutoffs and additive order.
+for n in [1,2,4]:
+    lo=signal.butter(n,2*w0,"lowpass",analog=True,output="zpk")
+    hi=signal.butter(n,.5*w0,"highpass",analog=True,output="zpk")
+    combo=(*[np.concatenate([lo[i],hi[i]]) for i in (0,1)],lo[2]*hi[2])
+    actual=zpk(s,*lo)*zpk(s,*hi);expected=zpk(s,*combo)
+    assert len(combo[1])==2*n
+    report[f"LP_HP_orden{2*n}"]=check(actual,expected)
+    report[f"notch_cascada_orden{2*n}"]=check(bs**n,((p*p+1)/(p*p+2*p+1))**n)
 # Chebyshev I attenuation stage scaling, normalized to 0 dB max passband.
 for n in [4,8]:
     z,p,k=signal.cheby1(n,1,w0,analog=True,output='zpk')
@@ -74,5 +77,5 @@ for path in files:
     im=Image.open(path);im.verify();assert im.size==(1080,1350) and path.stat().st_size<8_000_000
     manifest[path.name]={"bytes":path.stat().st_size,"sha256":hashlib.sha256(path.read_bytes()).hexdigest()}
 (o/"QA_NUMERICO.json").write_text(json.dumps({"pruebas":len(report),"error_absoluto_max":max(report.values()),"diferencias":report},indent=2)+"\n")
-(o/"MANIFEST.json").write_text(json.dumps({"id":"CS001","estado":"candidato privado para aprobación","version":"v1","archivos":manifest},indent=2)+"\n")
+(o/"MANIFEST.json").write_text(json.dumps({"id":"CS001","estado":"candidato privado para aprobación","version":"v2-catedra","archivos":manifest},indent=2)+"\n")
 print(len(report),"comparaciones numéricas correctas; error máximo",max(report.values()),"; 10 PNG verificados.")

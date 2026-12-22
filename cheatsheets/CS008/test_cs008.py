@@ -13,13 +13,14 @@ def test():
         AND,OR,XOR,NA,NO,XN=e
         assert (NA,NO,XN)==(1-AND,1-OR,1-XOR)
         assert XOR==int(a!=b) and XN==int(a==b)
+        assert (AND,OR,XOR)==(int(a+b==2),int(a+b>=1),int(a+b==1))
         assert NAND(a,a)==NOR(a,a)==1-a
         assert NAND(NAND(a,b),NAND(a,b))==AND
         assert NAND(NAND(a,a),NAND(b,b))==OR
         assert NOR(NOR(a,b),NOR(a,b))==OR
         assert NOR(NOR(a,a),NOR(b,b))==AND
-    for n in range(1,3):
+    for n in range(1,4):
         p=Path(__file__).parent/f"CS008_{n:02}.png"
         with Image.open(p) as im:assert im.size==(1080,1350) and im.mode=="RGB";im.verify()
-    print("PASS: 24/24 resultados de compuertas, NOT y complementariedad, construcción NOT/AND/OR con cada NAND y NOR, 2 PNG.")
+    print("PASS: 24/24 resultados de compuertas, NOT y complementariedad, construcción NOT/AND/OR con cada NAND y NOR, 3 PNG.")
 if __name__=="__main__":test()

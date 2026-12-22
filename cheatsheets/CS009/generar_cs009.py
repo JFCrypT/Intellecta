@@ -89,7 +89,7 @@ def info(d,rect,title,formula,body):
       text(d,(x,y),a,30,TEAL,True);y+=42
     return wrapped(d,(x,y+4),body,rect[2]-x-25,26,FG)
 # RC
-im,d=page(CS,"Circuito RC serie","01: primer orden, salida en el capacitor",1,4,"CIRCUITOS")
+im,d=page(CS,"Circuito RC serie","01: primer orden, salida en el capacitor",1,5,"CIRCUITOS")
 box(d,(60,258,1020,592),"Ley de tensiones de Kirchhoff")
 circuit(d,"RC",379)
 text(d,(560,331),"Vi = R·i + vC",31,TEAL,True)
@@ -103,10 +103,10 @@ plot(d,(158,754,978,920),5,1.1,[(x,1-np.exp(-x),TEAL,False),(x,np.exp(-x),BLUE,F
 legend(d,180,682,[("Carga: 0 → V",TEAL)],24);legend(d,570,682,[("Descarga: V → 0",BLUE)],24)
 box(d,(60,1036,1020,1252),"Para un escalón constante Vi = V (t ≥ 0)")
 text(d,(85,1103),"vC(t) = V + [vC(0) − V]·exp(−t/τ)",33,TEAL,True)
-wrapped(d,(85,1152),"Ejemplo: R = 10 kΩ; C = 100 µF → τ = 1 s. El capacitor alcanza el 63,2 % del cambio en una constante de tiempo.",900,26,FG)
+wrapped(d,(85,1152),"Ejemplo: R = 10 kΩ; C = 100 µF → τ = 1 s. vC(0−) = vC(0+); en τ se alcanza el 63,2 % del cambio.",900,26,FG)
 export(im,CS,1,OUT)
 # RL
-im,d=page(CS,"Circuito RL serie","02: primer orden, salida en la corriente",2,4,"CIRCUITOS")
+im,d=page(CS,"Circuito RL serie","02: primer orden, salida en la corriente",2,5,"CIRCUITOS")
 box(d,(60,258,1020,592),"Ley de tensiones de Kirchhoff")
 circuit(d,"RL",379)
 text(d,(560,331),"Vi = R·i + vL",31,TEAL,True)
@@ -119,10 +119,10 @@ plot(d,(158,754,978,920),5,1.1,[(x,1-np.exp(-x),TEAL,False),(x,np.exp(-x),BLUE,F
 legend(d,180,682,[("i/(V/R)",TEAL)],24);legend(d,425,682,[("vL/V",BLUE)],24)
 box(d,(60,1036,1020,1252),"Para un escalón constante Vi = V (t ≥ 0)")
 text(d,(85,1103),"i(t) = V/R + [i(0) − V/R]·exp(−t/τ)",33,TEAL,True)
-wrapped(d,(85,1152),"Ejemplo: L = 100 mH; R = 10 Ω → τ = 10 ms. La corriente alcanza el 63,2 % del cambio en una constante de tiempo.",900,26,FG)
+wrapped(d,(85,1152),"Ejemplo: L = 100 mH; R = 10 Ω → τ = 10 ms. iL(0−) = iL(0+); en τ se alcanza el 63,2 % del cambio.",900,26,FG)
 export(im,CS,2,OUT)
 # RLC model
-im,d=page(CS,"Circuito RLC serie","03: segundo orden, salida en el capacitor",3,4,"CIRCUITOS")
+im,d=page(CS,"Circuito RLC serie","03: segundo orden, salida en el capacitor",3,5,"CIRCUITOS")
 box(d,(60,258,1020,579),"Ley de tensiones y variables de estado")
 circuit(d,"RLC",384,True)
 text(d,(730,349),"Vi = R·i + vL + vC",25,TEAL,True)
@@ -137,14 +137,14 @@ text(d,(85,727),"H(s) = vC(s)/Vi(s) = 1/(LC·s² + RC·s + 1)",31,FG,True)
 wrapped(d,(85,791),"La función de transferencia supone condiciones iniciales nulas. Dos elementos independientes almacenan energía: L y C.",902,26,FG)
 box(d,(60,893,1020,1252),"Forma estándar")
 text(d,(85,958),"Ecuación característica normalizada:",26,MUTED)
-text(d,(85,1000),"s² + 2ζωn·s + ωn² = 0",37,TEAL,True)
-text(d,(85,1061),"ωn = 1/√(LC)  [rad/s]",31,FG,True)
+text(d,(85,1000),"s² + 2αs + ω₀² = 0",37,TEAL,True)
+text(d,(85,1061),"ω₀ = 1/√(LC)  [rad/s]",31,FG,True)
 text(d,(585,1061),"ζ = (R/2)√(C/L)",31,FG,True)
-text(d,(85,1115),"α = R/(2L) = ζωn  [1/s]",29,BLUE,True)
-wrapped(d,(85,1173),"ωn: frecuencia natural; ζ: coeficiente de amortiguamiento adimensional. Para R, L y C positivos, los polos son estables.",900,26,FG)
+text(d,(85,1115),"α = R/(2L) = ζω₀  [1/s]",29,BLUE,True)
+wrapped(d,(85,1173),"ω₀ (= ωn): frecuencia natural; ζ: coeficiente de amortiguamiento adimensional. Para R, L y C positivos, los polos son estables.",900,26,FG)
 export(im,CS,3,OUT)
 # RLC damping
-im,d=page(CS,"Amortiguamiento del RLC","04: del régimen oscilatorio al sobreamortiguado",4,4,"CIRCUITOS")
+im,d=page(CS,"Amortiguamiento del RLC","04: del régimen oscilatorio al sobreamortiguado",4,5,"CIRCUITOS")
 box(d,(60,258,1020,665),"Escalón unitario: misma L y C, distinta R")
 theta=np.linspace(0,10,500)
 def step(z,t):
@@ -158,11 +158,36 @@ plot(d,(152,405,972,574),10,2.1,[(theta,step(.25,theta),TEAL,False),(theta,step(
 legend(d,150,329,[("ζ = 0 (ideal)",MUTED)],23);legend(d,390,329,[("0,25",TEAL)],23);legend(d,565,329,[("1",GOLD)],23);legend(d,720,329,[("2",BLUE)],23)
 box(d,(60,681,1020,1031),"Polos y resistencia crítica")
 text(d,(85,745),"Rcrit = 2√(L/C)",36,TEAL,True)
-rules=[("R = 0","Sin amortiguamiento; oscilación persistente",MUTED),("0 < R < Rcrit","Subamortiguado; ωd = ωn√(1−ζ²)",TEAL),("R = Rcrit","Críticamente amortiguado; polo doble",GOLD),("R > Rcrit","Sobreamortiguado; dos polos reales",BLUE)]
+rules=[("R = 0","Sin amortiguamiento; oscilación persistente",MUTED),("0 < R < Rcrit","Subamortiguado; ωd = √(ω₀² − α²)",TEAL),("R = Rcrit","Críticamente amortiguado; polo doble",GOLD),("R > Rcrit","Sobreamortiguado; dos polos reales",BLUE)]
 y=807
 for k,body,c in rules:
     text(d,(85,y),k,25,c,True);text(d,(380,y),body,25,FG);y+=50
 box(d,(60,1048,1020,1252),"Ejemplo: L = 100 mH; C = 100 µF")
-text(d,(85,1113),"ωn ≈ 316,23 rad/s     Rcrit ≈ 63,25 Ω",31,TEAL,True)
+text(d,(85,1113),"ω₀ ≈ 316,23 rad/s     Rcrit ≈ 63,25 Ω",31,TEAL,True)
 wrapped(d,(85,1166),"R ≈ 15,81 Ω → ζ = 0,25; R ≈ 63,25 Ω → ζ = 1; R ≈ 126,49 Ω → ζ = 2. Las curvas fueron calculadas para este modelo.",902,26,FG)
 export(im,CS,4,OUT)
+
+# Parallel equivalent course distinguishes series versus parallel damping.
+im,d=page(CS,"RLC paralelo","05: ecuación natural y respuesta total",5,5,"CIRCUITOS")
+box(d,(60,258,1020,690),"RLC paralelo ideal: sin excitación externa")
+yt=400;yb=575
+wire(d,(170,yt),(510,yt));wire(d,(170,yb),(510,yb))
+# Vertical resistor as rectangle with leads
+wire(d,(170,yt),(170,460));d.rectangle((158,460,182,514),outline=FG,fill=PANEL,width=3);wire(d,(170,514),(170,yb))
+text(d,(136,486),"R",27,FG,True,"rm")
+coil_v(d,340,yt,yb);cap_v(d,510,yt,yb)
+for x in (170,340,510):
+ for yy in (yt,yb):d.ellipse((x-5,yy-5,x+5,yy+5),fill=TEAL)
+gnd(d,340,yb);text(d,(545,425),"+",25,TEAL,True);text(d,(545,477),"v(t)",25,TEAL,True);text(d,(545,537),"−",25,TEAL,True)
+text(d,(650,365),"KCL:",30,TEAL,True)
+text(d,(650,418),"v/R + iL + C dv/dt = 0",25,FG,True)
+text(d,(650,479),"α = 1/(2RC)",34,TEAL,True)
+text(d,(650,535),"ω₀ = 1/√(LC)",30,FG,True)
+text(d,(85,628),"d²v/dt² + 2α·dv/dt + ω₀²·v = 0",30,TEAL,True)
+box(d,(60,710,1020,1000),"Polos: serie y paralelo")
+text(d,(85,780),"s = −α ± √(α² − ω₀²)",37,TEAL,True)
+wrapped(d,(85,836),"α² > ω₀²: sobreamortiguado. α² = ω₀²: crítico. α² < ω₀²: subamortiguado (si α > 0). La resistencia crítica depende de la conexión.",905,27)
+text(d,(85,945),"Serie: Rcrit = 2√(L/C)     Paralelo: Rcrit = ½√(L/C)",29,GOLD,True)
+box(d,(60,1017,1020,1252),"Respuesta total = natural + forzada")
+wrapped(d,(85,1082),"Natural: solución homogénea. Forzada: una solución particular. Las constantes de la solución total se fijan con vC(0+) e iL(0+), iguales a sus valores en 0− si no hay impulsos ideales.",900,27)
+export(im,CS,5,OUT)

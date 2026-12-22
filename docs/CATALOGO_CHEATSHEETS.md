@@ -12,7 +12,7 @@ Decisión del propietario, 22/12/2026 16:02 AR: incorporar imágenes educativas 
 
 ## Orden vigente confirmado por el propietario, 22/12/2026 16:05–16:06 AR
 
-**Reserva candidata v1.0 histórica:** 14 IDs, 53 PNG presentados a las 17:27 AR, sin aprobación. A las 19:54 AR el propietario pidió revisión integral; la versión está en corrección y no se publica. Se amplía la reserva a 16 IDs. Los generadores y manifiestos están en [cheatsheets/](../cheatsheets/README.md); los medios permanecen en respaldo privado. La v1 de CS001 tenía 10 páginas; no publicar hasta aprobación expresa de la nueva versión.
+**Reserva candidata v1.0 histórica:** 14 IDs, 53 PNG presentados a las 17:27 AR, sin aprobación. A las 19:54 AR el propietario pidió revisión integral; la versión está en corrección y no se publica. Se amplía la reserva a 16 IDs. Los generadores y manifiestos están en [cheatsheets/](../cheatsheets/README.md); los medios permanecen en respaldo privado. CS001 v2 tiene 10 páginas; no publicar hasta aprobación expresa de la versión revisada.
 
 | ID | Tema | Contenido de referencia |
 | --- | --- | --- |
@@ -30,8 +30,8 @@ Decisión del propietario, 22/12/2026 16:02 AR: incorporar imágenes educativas 
 | CS012 | Criptografía | Simétrica, asimétrica, intercambio de claves: objetivos, primitivas y usos; no equivalencias engañosas. |
 | CS013 | TCP/IP | Capas, protocolos, unidades de datos y recorrido de una comunicación. |
 | CS014 | Activaciones en redes neuronales | Sigmoide, tanh, ReLU y otras: expresión, gráfica, derivada y aplicaciones típicas. |
-| CS015 | Modelo de pequeña señal BJT | Configuraciones y variantes estudiadas en Electrónica I; fuentes del examen y recuperatorio. Pendiente de revisión y producción. |
-| CS016 | Modelo de pequeña señal MOSFET | Configuraciones y variantes estudiadas en Electrónica I; fuentes del examen y recuperatorio. Pendiente de revisión y producción. |
+| CS015 | Modelo de pequeña señal BJT | Configuraciones y variantes estudiadas en Electrónica I; fuentes del examen y recuperatorio. Candidata de 8 láminas, QA verificado, pendiente aprobación visual. |
+| CS016 | Modelo de pequeña señal MOSFET | Configuraciones y variantes estudiadas en Electrónica I; fuentes del examen y recuperatorio. Candidata de 8 láminas, QA verificado, pendiente aprobación visual. |
 
 ## CS001 · Filtros activos (primero)
 
@@ -62,3 +62,7 @@ Por indicación del propietario 16:10 AR, insertar antes de sistemas de primer y
 ## Criterio de fuentes vigente
 
 22/12/2026, 19:54–19:55 AR: el propietario indicó revisar todas las láminas y futuros contenidos contra el material de cátedra pertinente y sus ejercicios de examen/recuperatorio. Priorizar las topologías, nomenclatura y métodos efectivamente estudiados. En CS001 representar explícitamente la construcción pasa-banda mediante cascada pasa-altos + pasa-bajos Sallen–Key (por ejemplo cuarto + cuarto = octavo orden, con bandas solapadas); rehacer discrepancias. CS002 se rige por el material de amplificadores operacionales de Teoría de Circuitos. Contrastar con fuentes técnicas y pruebas independientes, explicar toda discrepancia y no afirmar cotejo si el material no está disponible. Emplear esquemas originales, no publicar material privado de cátedra ni informes personales. Agregar CS015 pequeña señal BJT y CS016 pequeña señal MOSFET con las configuraciones/modelos tratados en el examen y recuperatorio. La v1 de CS001–CS014 no está aprobada; suspender publicación e inicio de EP014 hasta correcciones, presentación y aprobación visual de CS001. La cadencia 3+1 no cambia.
+
+## Estado de revisión gráfica (22/12/2026, 20:00 AR)
+
+Revisión de cátedra completada: reserva CS001–CS016 de 74 PNG, 16 piezas; corregidos CS001, CS002, CS008, CS009 y CS010; nuevas CS015–CS016. Las otras nueve piezas mantienen su versión. Cotejo de fuentes y límites explícitos en AUDITORIA_CATEDRA.md. 43 PNG de piezas modificadas/nuevas regenerados con SHA idéntico; 74 PNG decodificados y verificados. No se publicó ni se aprobó ninguna lámina; esperar revisión visual de la versión vigente.
