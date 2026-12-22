@@ -8,21 +8,22 @@ Intellecta investiga, diseña, produce y distribuye videos educativos originales
 
 ## Estado operativo
 
-Actualización: **22/12/2026**. Primer episodio **aprobado y publicado en ambas redes (1/29)**.
+Actualización: **22/12/2026**. Dos episodios **aprobados y publicados en ambas redes (2/29)**: EP001 y EP021. Próximo elegible: EP029.
 
 | Hito | Estado comprobado |
 |---|---|
 | EP001: Péndulo invertido y PID | 66 s, 1080 × 1920, 30 fps, H.264/AAC; QA científico, visual, técnico, documental de derechos y perceptivo automatizado aprobados. |
-| Instagram | [EP001 publicado](https://www.instagram.com/reel/DhPVB3cAnew/). |
-| TikTok | [EP001 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370), reemplazo vigente de las 03:02 (Argentina), visibilidad Everyone. |
+| EP021: PLC y tanque autónomo | 73,50 s, 1080 × 1920, 30 fps, H.264/AAC; QA aprobado, sin afirmar escucha humana. |
+| Instagram | [EP001 publicado](https://www.instagram.com/reel/DhPVB3cAnew/); [EP021 publicado](https://www.instagram.com/reel/DhPkRKoPxt7/). |
+| TikTok | [EP001 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370), reemplazo vigente de las 03:02 (Argentina), visibilidad Everyone; [EP021 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401), Everyone. |
 | Voz | Orpheus Rioplatense 1795, GGUF Q4_K_M, voz de catálogo masculina `male`, inferencia remota. |
-| Música | *Newer Wave* de Kevin MacLeod, recorte de 66 s CC BY 4.0 aprobado; completar al menos diez pistas diferentes durante el catálogo. |
+| Música | Recortes de *Newer Wave* (Kevin MacLeod, EP001) y *Twilight Echo (No Synth Lead)* (Scott Buckley, EP021), CC BY 4.0; completar al menos diez pistas durante el catálogo. |
 | Identidad | Isotipo de doble L, avatares y bienvenida pública en ambas plataformas. |
-| Pruebas | 103 ejecutadas: 100 pasan y 3 se omiten por medios históricos ausentes. |
-| Producción activa | EP021: PLC y tanque automático, con fotogramas aprobados y narración en regeneración; no final ni publicado. Luego EP029 PID en PLC y EP030 Ziegler–Nichols. EP002 queda postergado, con su avance preservado. Ver el [orden completo](docs/CATALOGO.md). |
-| Entrega | Un ZIP privado de recursos y videos nuevos por cada cinco finales aprobados. 1/5 acumulado; ningún lote definitivo entregado todavía. |
+| Pruebas | Última suite para el renderer de EP021: 116 ejecutadas, 113 pasan y 3 se omiten. |
+| Siguiente episodio | EP029: PID en PLC. Enviar fotogramas y esperar aprobación visual antes de sintetizar voz o montar. EP030 sigue en el orden vigente; EP002 queda postergado. Ver [catálogo](docs/CATALOGO.md). |
+| Entrega | Un ZIP privado de recursos y videos nuevos por cada cinco finales aprobados. 2/5 acumulados; ningún lote definitivo entregado todavía. |
 
-La producción, la aprobación autónoma y la publicación real de EP001 fueron verificadas. No se afirma todavía una operación desatendida continua, un servidor permanente o métricas de rendimiento maduras. El dashboard queda como documentación y prototipo reservado en el repositorio, no como servicio ni tarea de despliegue. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y [control de calidad de EP001](episodes/EP001/produccion/QA_FINAL_EP001.md).
+La producción, la aprobación autónoma y la publicación real de EP001 y EP021 fueron verificadas. No se afirma todavía una operación desatendida continua, un servidor permanente o métricas de rendimiento maduras. El dashboard queda como documentación y prototipo reservado en el repositorio, no como servicio ni tarea de despliegue. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y controles de [EP001](episodes/EP001/produccion/QA_FINAL_EP001.md) y [EP021](episodes/EP021/produccion/QA_FINAL_EP021.md).
 
 [Créditos públicos por episodio](CREDITOS.md): fuentes, autores, licencias y cambios de música. Las descripciones de redes solo indican título y autor de la música; la atribución completa se verifica en el video o en otro mecanismo permitido por licencia y destino. Las etiquetas obligatorias de IA se conservan.
 

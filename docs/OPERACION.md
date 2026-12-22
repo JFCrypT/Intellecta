@@ -32,7 +32,7 @@ Marcar solo estados comprobados en la versión vigente; una etapa en curso no su
 3. Si el propietario pide cambios, corregir el guion/SRT o renderer según corresponda, mostrar las vistas revisadas y esperar aprobación de esa versión. No sintetizar la versión que se rechazó. Después del visto bueno, reutilizar solo tomas cuyo texto y contexto sean compatibles; sintetizar las que cambiaron.
 4. Completar automáticamente narración, sincronización, QA y publicación según las reglas vigentes. La aprobación visual no aprueba el audio, los derechos o el resultado técnico. No pedir otra decisión rutinaria por tomas, mezcla, subtítulos o publicación si el diseño visual aprobado no cambia.
 
-EP021 ya tiene aprobado el diseño del tanque automático de dos sensores; ver [registro de aprobación](../episodes/EP021/produccion/LEEME.md). Continuar únicamente esa versión, no repetir la solicitud ni volver a la versión con pulsador.
+EP021 ya se completó y se verificó en las dos redes: [registro de aprobación y recibos](../episodes/EP021/produccion/LEEME.md). Para EP029, siguiente elegible, aplicar el visto bueno visual antes de sintetizar o montar.
 
 ## Reproducir y verificar EP001 en Dot Cloud
 

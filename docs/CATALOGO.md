@@ -1,10 +1,10 @@
 # Catálogo editorial de Intellecta — estado vigente 22/12/2026
 
-29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **1/29 aprobados y publicados en ambos destinos**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
+29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **2/29 aprobados y publicados en ambos destinos (EP001 y EP021)**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
 
 ## Orden de producción vigente · 22/12/2026, 03:02 AR
 
-Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. El reemplazo de EP001 en TikTok está verificado. EP021 es el único episodio activo; su diseño visual está aprobado y la narración se ajusta al guion corregido. No iniciar otro episodio por anticipado.
+Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. EP001 y EP021 están publicados en ambos destinos. EP029 es el único siguiente elegible; requiere visto bueno explícito de fotogramas antes de la voz o el montaje definitivo. No iniciar otro episodio por anticipado.
 
 EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031.
 
@@ -30,7 +30,7 @@ EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → 
 | EP018 | Matemáticas | Conjetura de Poincaré | Lazos y geometría de variedades | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP019 | Ciberseguridad industrial | IT vs. OT | Oficina frente a planta industrial | Guion editorial v0.11; render y narración pendientes | Alta |
 | EP020 | Ciberseguridad industrial | Complejidad de OT | Disponibilidad, seguridad física y legado | Guion editorial v0.11; render y narración pendientes | Alta |
-| EP021 | Automatización / OT | PLC: qué es y cómo se programa | E/S, ciclo, Ladder y ST con tanque automático | Fotogramas aprobados; SRT vigente y narración en regeneración; montaje, QA y publicación pendientes | Alta |
+| EP021 | Automatización / OT | PLC: qué es y cómo se programa | E/S, ciclo, Ladder y ST con tanque automático | [Final aprobado](../episodes/EP021/produccion/QA_FINAL_EP021.md) y publicado en [Instagram](https://www.instagram.com/reel/DhPkRKoPxt7/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401); 73,50 s | Alta |
 | EP022 | Ciberseguridad industrial | SCADA | Supervisión, alarmas, tendencias y consignas | Guion editorial v0.11; render y narración pendientes | Alta |
 | EP023 | Ciberseguridad industrial | Infraestructuras críticas | Servicios esenciales y dependencias | Guion editorial v0.11; render y narración pendientes | Alta |
 | EP024 | IA / matemáticas | IA y verificación formal | Enunciado, prueba, kernel y revisión | Guion editorial v0.11; render y narración pendientes | Normal |
