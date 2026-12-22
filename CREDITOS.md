@@ -1,0 +1,20 @@
+# Créditos públicos de Intellecta
+
+Cada episodio incluye aquí la información completa de atribución. Los títulos, autores y enlaces permiten identificar las fuentes y sus condiciones. Una licencia de una obra de terceros no se extiende automáticamente a todo el episodio de Intellecta.
+
+## EP001 · Péndulo invertido y controlador PID
+
+### Música
+
+- **Obra:** *Newer Wave* (ISRC USUAN2000024).
+- **Autor:** Kevin MacLeod (incompetech.com).
+- **Fuente:** [ficha oficial de Newer Wave](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000024).
+- **Licencia:** [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+- **Cambios:** Intellecta usó los primeros 66 s, los recortó y mezcló en mono, con atenuación de fondo durante la narración y fundidos.
+- **Crédito:** «Newer Wave», Kevin MacLeod (incompetech.com), CC BY 4.0. Recorte y mezcla: Intellecta.
+
+### Fuentes y otros créditos
+
+- Referencia pedagógica: [University of Michigan, Control Tutorials for MATLAB and Simulink: Inverted Pendulum – PID Controller Design](https://ctms.engin.umich.edu/CTMS/?example=InvertedPendulum&section=ControlPID). La simulación, el guion y la animación de este video son de Intellecta.
+- Narración: [Orpheus Rioplatense 1795](https://huggingface.co/marianbasti/Llama-3.2-3B-Orpheus-Rioplatense-1795), con [cuantización de mradermacher](https://huggingface.co/mradermacher/Llama-3.2-3B-Orpheus-Rioplatense-1795-GGUF). Corpus de entrenamiento publicado: [OpenSLR SLR61](https://www.openslr.org/61/), Google / Guevara-Rukoz et al., [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). El episodio no incorpora grabaciones del corpus.
+- [Fuentes y derechos del episodio](episodes/EP001/produccion/FUENTES_Y_DERECHOS.md) y [revisión del corte final](episodes/EP001/produccion/QA_FINAL_EP001.md).
