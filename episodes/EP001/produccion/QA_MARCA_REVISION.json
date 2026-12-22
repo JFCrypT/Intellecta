@@ -1,0 +1,345 @@
+{
+  "episodio": "EP001",
+  "version": "revision_privada_marca",
+  "fecha": "2026-12-22",
+  "estado": "cuarentena",
+  "archivo": {
+    "nombre": "Intellecta_EP001_PID_marca_revision.mp4",
+    "sha256": "6ad3c5717771f2c6aee506e9494bf21f94f64d9dd76b62c1c9c26b17ce578e7e",
+    "bytes": 3263976,
+    "duracion_s": 66,
+    "imagenes": 1980,
+    "resolucion_px": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "video": "h264",
+    "pix_fmt": "yuv420p",
+    "audio": "aac",
+    "audio_hz": 48000,
+    "audio_canales": 1,
+    "decodificacion_integral_ok": true
+  },
+  "identidad_acustica_con_revision_previa": {
+    "sha256_mp4_previo": "6b11e707633b121579c45a6efbcafb17afe7b6be932bb0d0ea553fecb8fe6737",
+    "metodo": "MD5 del stream AAC de cada MP4 con FFmpeg en modo stream copy; el hash de cada contenedor es diferente.",
+    "md5_aac_en_ambos": "9958643b6226e1245d0c2e3b1a4a81b9",
+    "audio_sin_cambios_detectados": true
+  },
+  "revision_visual": {
+    "estado": "aprobada",
+    "escenas_inspeccionadas": 12,
+    "alcance": "inspección de marca, legibilidad y montaje visual de esta revisión; no acredita aprobación auditiva ni final"
+  },
+  "verificacion_audio_tecnica": {
+    "asr_palabras_guion_normalizado": 111,
+    "asr_palabras_coincidentes": 111,
+    "sonoridad_mezcla_lufs_integrada": -18,
+    "pico_verdadero_dbtp": -1.24,
+    "diferencia_rms_db_voz_menos_musica_con_voz_activa": 23.94,
+    "muestras_recortadas_voz": 0,
+    "rango_mediana_f0_por_frase_hz": [
+      106.2,
+      130.1
+    ],
+    "rango_palabras_por_minuto_por_frase": [
+      112.5,
+      225.6
+    ],
+    "frases": [
+      {
+        "indice": 1,
+        "words": 8,
+        "duration_s": 2.5,
+        "wpm": 192,
+        "rms_db": -18.8,
+        "peak_db": -3.9,
+        "f0_median_hz": 130.1,
+        "f0_voiced_windows": 94
+      },
+      {
+        "indice": 2,
+        "words": 11,
+        "duration_s": 3.86,
+        "wpm": 171,
+        "rms_db": -18.9,
+        "peak_db": -1.7,
+        "f0_median_hz": 126.3,
+        "f0_voiced_windows": 142
+      },
+      {
+        "indice": 3,
+        "words": 9,
+        "duration_s": 3.16,
+        "wpm": 170.9,
+        "rms_db": -18.8,
+        "peak_db": -3.6,
+        "f0_median_hz": 122.8,
+        "f0_voiced_windows": 118
+      },
+      {
+        "indice": 4,
+        "words": 9,
+        "duration_s": 4.8,
+        "wpm": 112.5,
+        "rms_db": -20.2,
+        "peak_db": -1.7,
+        "f0_median_hz": 130.1,
+        "f0_voiced_windows": 156
+      },
+      {
+        "indice": 5,
+        "words": 9,
+        "duration_s": 3.16,
+        "wpm": 170.9,
+        "rms_db": -21.3,
+        "peak_db": -1.7,
+        "f0_median_hz": 110.1,
+        "f0_voiced_windows": 112
+      },
+      {
+        "indice": 6,
+        "words": 10,
+        "duration_s": 2.66,
+        "wpm": 225.6,
+        "rms_db": -18.8,
+        "peak_db": -2.2,
+        "f0_median_hz": 126,
+        "f0_voiced_windows": 110
+      },
+      {
+        "indice": 7,
+        "words": 10,
+        "duration_s": 4.02,
+        "wpm": 149.3,
+        "rms_db": -18.9,
+        "peak_db": -1.7,
+        "f0_median_hz": 110.1,
+        "f0_voiced_windows": 149
+      },
+      {
+        "indice": 8,
+        "words": 12,
+        "duration_s": 3.78,
+        "wpm": 190.5,
+        "rms_db": -20,
+        "peak_db": -1.7,
+        "f0_median_hz": 113.2,
+        "f0_voiced_windows": 132
+      },
+      {
+        "indice": 9,
+        "words": 10,
+        "duration_s": 3.92,
+        "wpm": 153.1,
+        "rms_db": -18.8,
+        "peak_db": -2.6,
+        "f0_median_hz": 106.2,
+        "f0_voiced_windows": 143
+      },
+      {
+        "indice": 10,
+        "words": 5,
+        "duration_s": 1.62,
+        "wpm": 185.2,
+        "rms_db": -18.8,
+        "peak_db": -2.4,
+        "f0_median_hz": 123.7,
+        "f0_voiced_windows": 49
+      },
+      {
+        "indice": 11,
+        "words": 10,
+        "duration_s": 3.98,
+        "wpm": 150.8,
+        "rms_db": -19.2,
+        "peak_db": -1.7,
+        "f0_median_hz": 107.1,
+        "f0_voiced_windows": 138
+      },
+      {
+        "indice": 12,
+        "words": 8,
+        "duration_s": 4.2,
+        "wpm": 114.3,
+        "rms_db": -21.2,
+        "peak_db": -1.7,
+        "f0_median_hz": 116.5,
+        "f0_voiced_windows": 138
+      }
+    ]
+  },
+  "dnsmos_p835": {
+    "modelo": "microsoft/DNS-Challenge DNSMOS P.835",
+    "revision": "785ab12275d5cf9341c5e946b0eee9f8825ece3b",
+    "voz_con_pausas_cortas": {
+      "ventanas": 34,
+      "SIG_promedio": 3.6334418190215474,
+      "BAK_promedio": 4.155888273242993,
+      "OVRL_promedio": 3.4046628027204524,
+      "OVRL_minimo": 3.2705669732881155,
+      "OVRL_p10": 3.316449391466111
+    },
+    "control_ruido_sintetico_no_publicable": {
+      "ventanas": 34,
+      "SIG_promedio": 3.3597407884289665,
+      "BAK_promedio": 1.5671364574392281,
+      "OVRL_promedio": 1.8278257842514183,
+      "OVRL_minimo": 1.7086862110372836,
+      "OVRL_p10": 1.7608139134003733
+    },
+    "limitaciones": "Predicción de percepción de calidad, no gusto, acento, identidad ni escucha humana; escalas aproximadas 1–5. No se comparan tomas con pausa larga."
+  },
+  "commonaccent_exploratorio": {
+    "metodo": "Encoder del checkpoint con carga estricta tras adaptación de nombres de weight normalization; remuestreo mono a 16 kHz. Clasificador reconstruido de los pesos con dos capas 1024×1024 y activaciones hipotéticas. El YAML publicado no es compatible con el cabezal. La figura 2 del artículo ilustra FFN/GELU; no verifica el grafo publicado. Se ensayaron ReLU, GELU, identidad y tanh sobre dos controles públicos y cuatro grupos de tres tomas.",
+    "fuente_modelo": "https://huggingface.co/Jzuluaga/accent-id-commonaccent_xlsr-es-spanish",
+    "fuente_articulo": "https://www.isca-archive.org/interspeech_2023/zuluagagomez23_interspeech.html",
+    "calibracion_validada": false,
+    "inferencia_exploratoria_no_validada": {
+      "mexico": {
+        "identidad": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 1,
+          "rio": 0
+        },
+        "relu": {
+          "top": "MEXICO",
+          "p": 0.864,
+          "rio": 0.025
+        },
+        "gelu": {
+          "top": "MEXICO",
+          "p": 0.925,
+          "rio": 0.013
+        },
+        "tanh": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 0.74,
+          "rio": 0.01
+        }
+      },
+      "spain": {
+        "identidad": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 1,
+          "rio": 0
+        },
+        "relu": {
+          "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+          "p": 0.802,
+          "rio": 0.042
+        },
+        "gelu": {
+          "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+          "p": 0.925,
+          "rio": 0.016
+        },
+        "tanh": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 0.862,
+          "rio": 0.015
+        }
+      },
+      "EP001_1-3": {
+        "identidad": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 1,
+          "rio": 0
+        },
+        "relu": {
+          "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+          "p": 0.803,
+          "rio": 0.803
+        },
+        "gelu": {
+          "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+          "p": 0.916,
+          "rio": 0.916
+        },
+        "tanh": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 0.791,
+          "rio": 0.005
+        }
+      },
+      "EP001_4-6": {
+        "identidad": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 1,
+          "rio": 0
+        },
+        "relu": {
+          "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+          "p": 0.742,
+          "rio": 0.742
+        },
+        "gelu": {
+          "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+          "p": 0.915,
+          "rio": 0.915
+        },
+        "tanh": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 0.809,
+          "rio": 0.005
+        }
+      },
+      "EP001_7-9": {
+        "identidad": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 1,
+          "rio": 0
+        },
+        "relu": {
+          "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+          "p": 0.855,
+          "rio": 0.855
+        },
+        "gelu": {
+          "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+          "p": 0.922,
+          "rio": 0.922
+        },
+        "tanh": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 0.765,
+          "rio": 0.005
+        }
+      },
+      "EP001_10-12": {
+        "identidad": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 1,
+          "rio": 0
+        },
+        "relu": {
+          "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+          "p": 0.792,
+          "rio": 0.792
+        },
+        "gelu": {
+          "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+          "p": 0.922,
+          "rio": 0.922
+        },
+        "tanh": {
+          "top": "CHILENO CHILE CUYO",
+          "p": 0.765,
+          "rio": 0.006
+        }
+      }
+    },
+    "limitacion": "Cabezal incompatible con configuración publicada. Activaciones hipotéticas no acreditan clasificación; no usar para aprobar.",
+    "reconstruccion_alternativa_control": {
+      "metodo": "FFN temporal Linear–GELU–Linear antes del agrupamiento temporal, aproxima el orden de la figura 2",
+      "controles_mexico_y_espana_correctos": false,
+      "valor_para_aprobar": "ninguno"
+    }
+  },
+  "pendientes": [
+    "escucha perceptiva real de acento, naturalidad, pronunciación y mezcla final",
+    "validación de condiciones aplicables a la publicación antes de publicar"
+  ],
+  "publicacion_autorizada_por_qa": false
+}
