@@ -80,7 +80,7 @@ def lazo(d,f):
     txt(d,(530,1312),'REALIMENTACIÓN',23,MUTED,anchor='mm')
 
 
-def frame(t):
+def frame(t, *, credito_musica=None):
     i=min(len(CUES)-1,max(0,int(t/6))); f=np.clip(t/6-i,0,1); abierto=i<2
     st=float(np.interp(t,[0,6,12],[0,.40,.7])) if abierto else float(np.interp(t,[12,18,24,30,36,42,48,54,60,66,72],[0,.08,.18,.35,.65,1,2.5,8,10,11,12]))
     z=(O if abierto else C)(st); x,v,a,w,q=z; u=acciones(z) if not abierto else np.zeros(3); col=AMBER if abierto else TEAL
@@ -100,6 +100,8 @@ def frame(t):
         lazo(d,f)
     else:
         ts=np.linspace(0,st,120); ys=np.rad2deg((O if abierto else C)(ts)[2]);grafico(d,.7 if abierto else 12,1050,ts,ys,(-10,80) if abierto else (-10,10),'ÁNGULO θ [°]',col)
-    if i==11:
-        txt(d,(72,1720),'Música: Electric Dreams · Scott Buckley · CC BY 4.0',23,MUTED)
+    if i==11 and credito_musica:
+        texto = f'Música: {credito_musica}'
+        for j, linea_credito in enumerate(wrap(texto,936,23)):
+            txt(d,(72,1720+j*28),linea_credito,23,MUTED)
     progreso(d,t,DURATION);return im
