@@ -17,18 +17,22 @@
     "ai_generated": true,
     "verificacion": "Buffer Sent y Go to Live Post; Reel abierto directamente en Instagram, cuenta y descripción correctas, etiqueta AI content.",
     "metricas": null,
-    "descripcion_vigente": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com). Créditos: https://github.com/JFCrypT/Intellecta/blob/main/CREDITOS.md\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
+    "descripcion_vigente": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com).\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
     "edicion_descripcion": {
       "estado": "editada_verificada",
       "solicitud": "2026-12-22, 02:49–02:50 (Argentina): conservar gancho, explicación, pregunta y hashtags; reemplazar solo el crédito por título, autor y enlace. No incluir mención de voz sintética ni texto CC BY en la descripción; conservar la etiqueta de IA.",
       "verificacion_local": "2026-12-22, 02:51–02:52 (Argentina)",
-      "evidencia": "Se recargó el mismo Reel: se observó Edited, la descripción modificada y la etiqueta AI content. No se volvió a publicar."
+      "evidencia": "Se recargó el mismo Reel: se observó Edited, la descripción modificada y la etiqueta AI content. No se volvió a publicar.",
+      "descripcion_resultante": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com). Créditos: https://github.com/JFCrypT/Intellecta/blob/main/CREDITOS.md\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido"
     },
     "solicitud_descripcion_0255": {
-      "estado": "sin_confirmar",
+      "estado": "editada_verificada",
       "fecha_local": "2026-12-22, 02:54–02:55 (Argentina)",
       "descripcion_objetivo": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
-      "alcance": "Reemplazar solo la línea de música por título y autor. Sin texto ni URL de créditos, sin licencia ni mención de voz sintética en la descripción; mantener etiqueta de IA. Esta solicitud no sustituye la descripción vigente verificada hasta comprobar el cambio."
+      "alcance": "Reemplazar solo la línea de música por título y autor. Sin texto ni URL de créditos, sin licencia ni mención de voz sintética en la descripción; mantener etiqueta de IA. Esta solicitud no sustituye la descripción vigente verificada hasta comprobar el cambio.",
+      "verificacion_local": "2026-12-22, 02:56–03:00 (Argentina)",
+      "descripcion_verificada": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com).\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
+      "evidencia": "Se recargó el mismo Reel. Se observaron Edited y AI content. Gancho, explicación, pregunta y cinco hashtags quedaron idénticos. No se volvió a publicar."
     }
   },
   "tiktok": {
@@ -48,10 +52,11 @@
       "evidencia": "TikTok Studio web mostraba Pin, Download y Delete, sin acción de edición. El perfil pidió CAPTCHA, que se reinició dos veces sin dejar avanzar. Se pidió al titular realizar la sustitución en la app si aparece Editar publicación. No se eliminó ni duplicó el video."
     },
     "solicitud_descripcion_0255": {
-      "estado": "sin_confirmar",
+      "estado": "pendiente_sin_editar",
       "fecha_local": "2026-12-22, 02:54–02:55 (Argentina)",
       "descripcion_objetivo": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
-      "alcance": "Reemplazar solo la línea de música por título y autor. Sin texto ni URL de créditos, sin licencia ni mención de voz sintética en la descripción; mantener etiqueta de IA. Esta solicitud no sustituye la descripción vigente verificada hasta comprobar el cambio."
+      "alcance": "Reemplazar solo la línea de música por título y autor. Sin texto ni URL de créditos, sin licencia ni mención de voz sintética en la descripción; mantener etiqueta de IA. Esta solicitud no sustituye la descripción vigente verificada hasta comprobar el cambio.",
+      "evidencia": "TikTok Studio web no ofreció editar y el CAPTCHA del perfil se reinició dos veces sin progreso. Buffer documenta que no edita publicaciones enviadas. Upload-Post no incluye TikTok en su plan gratuito y no se comprobó una función de edición del video existente; no se contrató. La edición queda a cargo de Intellecta si se habilita un acceso legítimo; no repetir el intento bloqueado, delegarlo al titular, borrar ni volver a publicar."
     }
   },
   "publicidad_paga": false,
