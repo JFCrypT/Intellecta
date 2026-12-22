@@ -240,7 +240,9 @@
     "instagram": "pendiente_de_confirmar",
     "tiktok": "pendiente_de_confirmar",
     "ep002_iniciado": false,
-    "no_equivale_a_recibo": true
+    "no_equivale_a_recibo": true,
+    "estado_al_registrar_qa": true,
+    "registro_actual_posterior": "PUBLICACION.json"
   },
   "asr_aac_atenuado": {
     "model": "Systran/faster-whisper-small",

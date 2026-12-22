@@ -1,0 +1,33 @@
+{
+  "episodio": "EP001",
+  "version": "Newer Wave atenuada",
+  "sha256_mp4_aprobado": "7d570c661ce8f86f02ae3c3b21ade73c2232036dc66cadf04f18ef00738635a6",
+  "duracion_s": 66,
+  "cuenta": "@intellecta.knowledge",
+  "fecha_envio_local": "2026-12-22T02:43:00-03:00",
+  "precision_fecha": "minuto",
+  "integracion": "Buffer Free, navegador cloud, publicación inmediata en lote de dos destinos",
+  "descripcion": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (recorte y mezcla). Narración sintética.\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
+  "instagram": {
+    "estado": "publicado_verificado",
+    "id_publico": "DhPVB3cAnew",
+    "url": "https://www.instagram.com/reel/DhPVB3cAnew/",
+    "envios": 1,
+    "tipo": "Reel",
+    "ai_generated": true,
+    "verificacion": "Buffer Sent y Go to Live Post; Reel abierto directamente en Instagram, cuenta y descripción correctas, etiqueta AI content.",
+    "metricas": null
+  },
+  "tiktok": {
+    "estado": "publicado_verificado",
+    "id_publico": "7721999769891147028",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7721999769891147028",
+    "envios": 1,
+    "visibilidad": "Everyone",
+    "ai_generated_configurado": true,
+    "verificacion": "Buffer Sent y Go to Live Post; TikTok Studio confirmó 01:06, Everyone, cuenta, fecha y descripción.",
+    "metricas_inmediatas": {"vistas": 0, "likes": 0, "comentarios": 0}
+  },
+  "publicidad_paga": false,
+  "medios_en_git": false
+}

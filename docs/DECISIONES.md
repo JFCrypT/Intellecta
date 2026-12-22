@@ -2,9 +2,9 @@
 
 Complemento operativo del Prompt Maestro v3.0. No altera su misión ni permite obviar sus filtros.
 
-## 21/12/2026 — infraestructura y presupuesto
+## 21/12/2026 — infraestructura y presupuesto (antecedente)
 
-El propietario indica evitar nuevas suscripciones y continuar con los recursos existentes. Se pospone el candidato Modal y cualquier contratación adicional. ChatGPT/Codex se utiliza para investigación, dirección, desarrollo y ejecución remota por trabajo; GitHub conserva el código y Actions valida el software conforme a sus condiciones. No se presume que ChatGPT permita mantener un servicio permanente o que GitHub Actions pueda sustituirlo. El backend y dashboard online persistentes, la programación autónoma de producción y la publicación siguen sujetos a comprobación.
+El propietario indicó evitar nuevas suscripciones y continuar con los recursos existentes. Los proveedores de infraestructura evaluados y no utilizados quedan como antecedentes, no parte de la arquitectura operativa. ChatGPT/Codex se utiliza para investigación, dirección, desarrollo y ejecución remota por trabajo; GitHub conserva el código y Actions valida el software conforme a sus condiciones. No se presume que ChatGPT permita mantener un servicio permanente o que GitHub Actions pueda sustituirlo. El backend y dashboard online persistentes, la programación autónoma de producción y la publicación siguen sujetos a comprobación.
 
 ## Identidad y pedidos
 
@@ -12,7 +12,7 @@ La voz objetivo es masculina rioplatense sin clonación. Los pedidos manuales in
 
 Los cambios de cuentas, autenticación y permisos requieren autorización según corresponda; la publicación de episodios necesita integraciones oficiales verificadas.
 
-## v0.7 — audio y duración
+## v0.7 — audio y duración (histórico; reemplazado por v0.10)
 Música de fondo original obligatoria salvo justificación editorial; ducking y voz masculina rioplatense. Objetivos de duración y referencias en IDENTIDAD_AUDIOVISUAL.md. EP001 se revisa hacia PID y EP002 integra RC, RL y RLC. Sin suscripciones nuevas.
 
 ## v0.8 — sonido y agenda científica
@@ -45,8 +45,14 @@ Cada decisión nueva del propietario se incorpora al Prompt Maestro, `AGENTS.md`
 
 Conservar Orpheus Rioplatense 1795, GGUF Q4_K_M, `male`, en inferencia remota directa. No cambiar de modelo ni proveedor; si una toma falla, se corrige y reprocesa con el mismo motor. La [revisión de fuentes y derechos de EP001](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md) permite evaluar la compatibilidad comercial con los términos públicos, sin certificar condiciones de acceso no inspeccionadas, semejanza acústica ni QA perceptivo.
 
-### v0.11 — preparación, no lanzamiento
+### v0.11 — preparación, no lanzamiento (histórico)
 
 - Estructura única `episodes/EPxxx/`, sin carpeta paralela de audiovisuales. Medios ignorados por extensión; `final/` se reserva para entregas aprobadas.
 - Catálogo inicial obligatorio: 29 episodios completos. Música synthwave variada con mínimo diez pistas distintas aprobadas. Voz masculina rioplatense indispensable.
 - Los 29 guiones están presentes como material editorial; tres tienen renderer vigente. No se generó ninguna nueva narración ni MP4 final. Pesos inaccesibles en esta sesión; derechos de voz y pistas, escucha y QA pendientes. No desplegar ni publicar.
+
+## 22/12/2026 — publicación comprobada y revisión de documentación
+
+EP001 aprobó por QA perceptivo automatizado real de audio (no escucha humana) triangulado con controles científicos, técnicos, ASR, visuales y derechos. Se corrigió música y mezcla: Newer Wave, Kevin MacLeod, CC BY 4.0; el recorte usado en EP001 está aprobado y no acredita automáticamente toda la pista para otros videos. El 22/12 a las 02:43 se publicó y verificó en Instagram y TikTok mediante Buffer Free. [Recibos](PUBLICACIONES.md). No duplicar.
+
+El propietario ordenó revisar integralmente README y documentación luego de publicar, eliminar obsolescencias de la operación vigente y recién continuar EP002. Mantener documentos históricos claramente rotulados. Ziegler–Nichols para sintonización PID queda en pendientes como EP030 fuera de los 29 iniciales, sin alterar EP002. Dot Cloud y Buffer Free son herramientas realmente usadas; GitHub Actions solo valida, dashboard aún prototipo no hospedado. El código de simulación no publica.

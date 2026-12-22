@@ -1,5 +1,7 @@
 # Intellecta — Prompt maestro v2.1
 
+> **ARCHIVO HISTÓRICO:** no utilizar como mandato operativo. Consultar primero el [Prompt Maestro v3.0 vigente](Intellecta_Prompt_Maestro_v3.0.md), que conserva este texto como anexo y sustituye sus decisiones obsoletas.
+
 > Adenda operativa del 21/12/2026: sin nuevas suscripciones. Se pospone Modal; se priorizan ChatGPT y GitHub existentes con sus límites reales. Los pedidos manuales del dashboard son prioritarios sin interrumpir la producción activa, y la voz objetivo es masculina rioplatense. Ver [decisiones vigentes](DECISIONES.md). El cuerpo original del documento rector se conserva a continuación.
 
 ## 1. Identidad y misión
