@@ -2,11 +2,11 @@
 
 29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **2/29 aprobados y publicados en ambos destinos (EP001 y EP021)**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
 
-## Orden de producción vigente · 22/12/2026, 03:02 AR
+## Orden de producción vigente · 22/12/2026, 13:38 AR
 
-Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. EP001, EP021 y EP032 están publicados en ambos destinos. EP029 permanece postergado, con el PR #37 preservado, y es el siguiente elegible si no hay nueva instrucción. No iniciar otro episodio por anticipado.
+Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021 y EP032 están publicados en ambos destinos. EP030 es el único activo; EP029 se difiere hasta nueva indicación, con el PR #37 preservado.
 
-EP021 → EP032 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031.
+EP021 → EP032 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031. EP029 queda diferido fuera de la cola automática.
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
@@ -38,13 +38,13 @@ EP021 → EP032 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → 
 | EP026 | Ciberseguridad industrial | Segmentación industrial | Zonas, conductos y DMZ | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP027 | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP028 | Ciberseguridad industrial | Safety vs. Security | Riesgos accidentales y deliberados | Guion editorial v0.11; render y narración pendientes | Normal |
-| EP029 | Automatización / control | PID en PLC | Horno industrial simulado: mismo bloque PID integrado, con permiso por contactos y bobina en LD y condición IF equivalente en ST | Postergado por EP032; conservar PR #37 y requerir aprobación al retomar | Alta |
+| EP029 | Automatización / control | PID en PLC | Horno industrial simulado: mismo bloque PID integrado, con permiso por contactos y bobina en LD y condición IF equivalente en ST | Diferido hasta instrucción expresa; conservar PR #37 y requerir aprobación al retomar | Alta |
 
 ## Episodios adicionales (fuera del cómputo de los 29 iniciales)
 
 | ID reservado | Área | Tema | Alcance propuesto | Estado |
 |---|---|---|---|---|
-| EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de controladores PID | Comparar los métodos de respuesta al escalón y ganancia última en una simulación educativa; discutir límites prácticos, márgenes y precauciones. Validar fuentes originales y supuestos cuando se produzca. | Pendiente, sin guion ni render; adelantado a continuación de EP029. |
+| EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de PID | Curva de reacción y ganancia última sobre una misma planta térmica simulada; comparar límites y dos ajustes clásicos | Activo: guion, simulación y fotogramas pendientes de aprobación visual |
 | EP031 | Electrónica | Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | Comparar bandas de paso y rechazo y respuestas en frecuencia; ejemplos por validar al producir. | Pendiente nuevo, sin guion ni render; al final del orden vigente. |
 | EP032 | Automatización / control | El mismo tanque en Ladder y ST, sin PID | Programar contactos, ramas, memoria y salida; ST equivalente del tanque de EP021 | [QA final aprobado](../episodes/EP032/produccion/QA_FINAL_EP032.md), [publicado en ambas redes](../episodes/EP032/produccion/PUBLICACION.json); adicional fuera del hito 29 |
 
