@@ -32,7 +32,7 @@ Marcar solo estados comprobados en la versión vigente; una etapa en curso no su
 3. Si el propietario pide cambios, corregir el guion/SRT o renderer según corresponda, mostrar las vistas revisadas y esperar aprobación de esa versión. No sintetizar la versión que se rechazó. Después del visto bueno, reutilizar solo tomas cuyo texto y contexto sean compatibles; sintetizar las que cambiaron.
 4. Completar automáticamente narración, sincronización, QA y publicación según las reglas vigentes. La aprobación visual no aprueba el audio, los derechos o el resultado técnico. No pedir otra decisión rutinaria por tomas, mezcla, subtítulos o publicación si el diseño visual aprobado no cambia.
 
-EP021 ya se completó y se verificó en las dos redes: [registro de aprobación y recibos](../episodes/EP021/produccion/LEEME.md). Para EP029, siguiente elegible, aplicar el visto bueno visual antes de sintetizar o montar.
+EP021 ya se completó y se verificó en las dos redes: [registro de aprobación y recibos](../episodes/EP021/produccion/LEEME.md). EP032 y EP030 ya publicados. Antes de EP014, producir reserva CS001–CS014 para aprobación privada y publicar CS001 cuando corresponda; para cada video aplicar visto bueno visual antes de sintetizar o montar.
 
 ## Reproducir y verificar EP001 en Dot Cloud
 
@@ -126,4 +126,4 @@ La descarga y descompresión son para revisión y resguardo; la producción sigu
 
 ## Operación de piezas gráficas: 3 videos + 1 cheat sheet
 
-Aplicar [catálogo gráfico, ciclo y control visual](CATALOGO_CHEATSHEETS.md). Comprobar foto/post nativo en ambos destinos, anotar IDs, URLs, visibilidad, hash de imagen, descripción, fecha y estado; no contar el envío de Buffer como confirmación por sí solo. Usar canal oficial gratuito que admita el formato. Mantener respaldo privado PNG, no versionar los productos, no duplicar ni contabilizar como video. Si una plataforma no admite imagen, investigar alternativa autorizada y documentar bloqueo, no inventar recibos. EP030 en producción no se interrumpe.
+Aplicar [catálogo gráfico, ciclo y control visual](CATALOGO_CHEATSHEETS.md). Comprobar foto/post nativo en ambos destinos, anotar IDs, URLs, visibilidad, hash de imagen, descripción, fecha y estado; no contar el envío de Buffer como confirmación por sí solo. Usar canal oficial gratuito que admita el formato. Mantener respaldo privado PNG, no versionar los productos, no duplicar ni contabilizar como video. Si una plataforma no admite imagen, investigar alternativa autorizada y documentar bloqueo, no inventar recibos. EP030 cerrado el 22/12 a las 17:17 AR: reserva gráfica habilitada; próxima publicación CS001 tras aprobación.
