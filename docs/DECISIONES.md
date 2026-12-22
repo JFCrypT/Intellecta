@@ -57,8 +57,14 @@ EP001 aprobó por QA perceptivo automatizado real de audio (no escucha humana) t
 
 El propietario ordenó revisar integralmente README y documentación luego de publicar, eliminar obsolescencias de la operación vigente y recién continuar EP002. Mantener documentos históricos claramente rotulados. Ziegler–Nichols para sintonización PID queda en pendientes como EP030 fuera de los 29 iniciales, sin alterar EP002. Dot Cloud y Buffer Free son herramientas realmente usadas; GitHub Actions solo valida, dashboard aún prototipo no hospedado. El código de simulación no publica.
 
-## 22/12/2026 · 02:49–02:50 (Argentina) — descripciones y créditos públicos
+## 22/12/2026 · 02:49–02:50 (Argentina) — descripciones y créditos públicos (histórico; sustituido a las 02:54–02:55)
 
 Por decisión del propietario (22/12/2026), las descripciones de Instagram y TikTok no mencionan voz sintética ni escriben «CC BY». Mantener gancho, explicación, pregunta y hashtags existentes; cuando haya música, incluir título, autor y el [enlace público de créditos](https://github.com/JFCrypT/Intellecta/blob/main/CREDITOS.md). La ficha pública de cada episodio debe estar disponible antes de publicar; conserva fuente, licencia, enlace y cambios. Usar los créditos en el video cuando la licencia o el destino lo exijan. No omitir las etiquetas de IA obligatorias ni cambiar otros elementos de una publicación ya autorizada.
 
 Para EP001 corresponde «Newer Wave», Kevin MacLeod (incompetech.com). La edición de una descripción se verifica en cada plataforma y se registra por separado del recibo original; esta decisión no confirma que la edición ya se haya aplicado.
+
+## 22/12/2026 · 02:54–02:55 (Argentina) — descripciones sin texto de créditos
+
+Por decisión del propietario (22/12/2026, 02:54–02:55, Argentina), las descripciones de Instagram y TikTok conservan gancho, explicación, pregunta y hashtags; cuando haya música, su única línea es «Música: título, autor», sin texto «Créditos», URL de créditos, «CC BY» ni mención de voz sintética. La atribución completa debe quedar legible en el video o en otro mecanismo admitido por la licencia y la plataforma: conservar autor, título, procedencia, licencia con su URI y cambios, además del registro público CREDITOS.md. Si una licencia exige atribución en la descripción y no permite una alternativa válida, elegir otra pista compatible, sin suscribirse ni comprar nada. Mantener las etiquetas de IA obligatorias de la plataforma.
+
+Para EP001 la línea solicitada queda exactamente `Música: «Newer Wave», Kevin MacLeod`. No borrar la ficha pública de derechos, cambiar la publicación ni duplicarla; cualquier edición real se verifica y registra por destino.

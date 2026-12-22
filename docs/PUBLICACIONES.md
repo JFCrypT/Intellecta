@@ -18,6 +18,8 @@ La descripción original del envío se conserva en el [registro JSON](../episode
 - **Instagram: editada y verificada a las 02:51–02:52.** Se recargó el mismo Reel y se observó `Edited` y la etiqueta `AI content`. Se conservó el texto original salvo la línea: «Música: «Newer Wave», Kevin MacLeod (incompetech.com). Créditos: https://github.com/JFCrypT/Intellecta/blob/main/CREDITOS.md». El recibo y la URL no cambiaron.
 - **TikTok: publicado, Everyone; la descripción sigue sin cambios.** TikTok Studio web ofreció `Pin`, `Download` y `Delete`, pero no edición. El perfil pidió un CAPTCHA que se reinició dos veces sin permitir avanzar. Se pidió al titular que, si la app ofrece «Editar publicación», cambie esa línea y conserve el resto y la etiqueta de IA. No se borró ni se duplicó el video.
 
+**Segunda solicitud (02:54–02:55):** el texto objetivo de ambos destinos es `Música: «Newer Wave», Kevin MacLeod`, sin bloque o enlace de créditos en la descripción, sin texto de licencia ni mención de voz sintética y sin alterar el resto o el etiquetado de IA. [La ficha pública de derechos](../CREDITOS.md) se conserva. El apartado anterior documenta la primera solicitud y la primera edición comprobada; no acredita que la segunda edición se haya realizado.
+
 **Revisión integral del proyecto completada:** [PR #13](https://github.com/JFCrypT/Intellecta/pull/13), [PR #14](https://github.com/JFCrypT/Intellecta/pull/14) y [PR #15](https://github.com/JFCrypT/Intellecta/pull/15); 100 pruebas aprobadas y 3 omitidas (103 en total). No se inició un nuevo episodio en esta actualización.
 
 ## Bienvenida y perfiles

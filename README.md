@@ -24,7 +24,7 @@ Actualización: **22/12/2026**. Primer episodio **aprobado y publicado en ambas 
 
 La producción, la aprobación autónoma y la publicación real de EP001 fueron verificadas. No se afirma todavía una operación desatendida continua, un servidor permanente, un dashboard alojado en internet o métricas de rendimiento maduras. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y [control de calidad de EP001](episodes/EP001/produccion/QA_FINAL_EP001.md).
 
-[Créditos públicos por episodio](CREDITOS.md): fuentes, autores, licencias y cambios de música.
+[Créditos públicos por episodio](CREDITOS.md): fuentes, autores, licencias y cambios de música. Las descripciones de redes solo indican título y autor de la música; la atribución completa se verifica en el video o en otro mecanismo permitido por licencia y destino. Las etiquetas obligatorias de IA se conservan.
 
 ## Objetivos
 
