@@ -8,22 +8,24 @@ Intellecta investiga, diseña, produce y distribuye videos educativos originales
 
 ## Estado operativo
 
-Actualización: **22/12/2026**. Dos episodios **aprobados y publicados en ambas redes (2/29)**: EP001 y EP021. Próximo elegible: EP029.
+Actualización: **22/12/2026**. Cuatro episodios **aprobados y publicados en ambas redes**: EP001, EP021, EP032 y EP030, de los cuales 2/29 pertenecen al catálogo inicial. Antes del próximo video EP014, preparar la reserva gráfica CS001–CS014.
 
 | Hito | Estado comprobado |
 |---|---|
 | EP001: Péndulo invertido y PID | 66 s, 1080 × 1920, 30 fps, H.264/AAC; QA científico, visual, técnico, documental de derechos y perceptivo automatizado aprobados. |
 | EP021: PLC y tanque autónomo | 73,50 s, 1080 × 1920, 30 fps, H.264/AAC; QA aprobado, sin afirmar escucha humana. |
-| Instagram | [EP001 publicado](https://www.instagram.com/reel/DhPVB3cAnew/); [EP021 publicado](https://www.instagram.com/reel/DhPkRKoPxt7/). |
-| TikTok | [EP001 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370), reemplazo vigente de las 03:02 (Argentina), visibilidad Everyone; [EP021 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401), Everyone. |
+| EP032: PLC, Ladder y ST | 86,40 s; mismo tanque, lógica equivalente en ambos lenguajes, sin PID. [QA](episodes/EP032/produccion/QA_FINAL_EP032.md). |
+| EP030: Ziegler–Nichols | 109,97 s; dos métodos independientes, tablas Ogata y ejemplo Arduino simulado. [QA](episodes/EP030/produccion/QA_FINAL_EP030.md). |
+| Instagram | [EP001 publicado](https://www.instagram.com/reel/DhPVB3cAnew/); [EP021 publicado](https://www.instagram.com/reel/DhPkRKoPxt7/); [EP032](https://www.instagram.com/reel/DhQfnf7NpZH/); [EP030](https://www.instagram.com/reel/DhQ44hxhlAI/). |
+| TikTok | [EP001 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370), reemplazo vigente de las 03:02 (Argentina), visibilidad Everyone; [EP021 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401); [EP032](https://www.tiktok.com/@intellecta.knowledge/video/7722167689719893269); [EP030](https://www.tiktok.com/@intellecta.knowledge/video/7722224533574339860), Everyone. |
 | Voz | Orpheus Rioplatense 1795, GGUF Q4_K_M, voz de catálogo masculina `male`, inferencia remota. |
-| Música | Recortes de *Newer Wave* (Kevin MacLeod, EP001) y *Twilight Echo (No Synth Lead)* (Scott Buckley, EP021), CC BY 4.0; completar al menos diez pistas durante el catálogo. |
+| Música | Recortes de *Newer Wave* (Kevin MacLeod, EP001) y *Twilight Echo (No Synth Lead)* (Scott Buckley, EP021), *Neon* (Scott Buckley, EP032) y *Electric Dreams* (Scott Buckley, EP030), CC BY 4.0; completar al menos diez pistas durante el catálogo. |
 | Identidad | Isotipo de doble L, avatares y bienvenida pública en ambas plataformas. |
-| Pruebas | Última suite para el renderer de EP021: 116 ejecutadas, 113 pasan y 3 se omiten. |
-| Siguiente episodio | EP029: PID en PLC. Enviar fotogramas y esperar aprobación visual antes de sintetizar voz o montar. EP030 sigue en el orden vigente; EP002 queda postergado. Ver [catálogo](docs/CATALOGO.md). |
-| Entrega | Un ZIP privado de recursos y videos nuevos por cada cinco finales aprobados. 2/5 acumulados; ningún lote definitivo entregado todavía. |
+| Pruebas | Validación de EP030: 134 pruebas aprobadas, incluyendo modelo y ejemplo C++ con Serial simulado; no ensayo físico. |
+| Siguiente episodio | EP014 tras reserva gráfica CS001–CS014 (primera lámina CS001 filtros activos, luego tres videos por lámina). EP029 diferido. Enviar fotogramas y esperar aprobación visual. Ver [catálogo](docs/CATALOGO.md) y [catálogo gráfico](docs/CATALOGO_CHEATSHEETS.md). |
+| Entrega | Un ZIP privado de recursos y videos nuevos por cada cinco finales aprobados. 4/5 acumulados; ningún lote definitivo entregado todavía. |
 
-La producción, la aprobación autónoma y la publicación real de EP001 y EP021 fueron verificadas. No se afirma todavía una operación desatendida continua, un servidor permanente o métricas de rendimiento maduras. El dashboard queda como documentación y prototipo reservado en el repositorio, no como servicio ni tarea de despliegue. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y controles de [EP001](episodes/EP001/produccion/QA_FINAL_EP001.md) y [EP021](episodes/EP021/produccion/QA_FINAL_EP021.md).
+La producción, la aprobación autónoma y la publicación real de EP001, EP021, EP032 y EP030 fueron verificadas. No se afirma todavía una operación desatendida continua, un servidor permanente o métricas de rendimiento maduras. El dashboard queda como documentación y prototipo reservado en el repositorio, no como servicio ni tarea de despliegue. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y controles de [EP001](episodes/EP001/produccion/QA_FINAL_EP001.md) y [EP021](episodes/EP021/produccion/QA_FINAL_EP021.md).
 
 [Créditos públicos por episodio](CREDITOS.md): fuentes, autores, licencias y cambios de música. Las descripciones de redes solo indican título y autor de la música; la atribución completa se verifica en el video o en otro mecanismo permitido por licencia y destino. Las etiquetas obligatorias de IA se conservan.
 
