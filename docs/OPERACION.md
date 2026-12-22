@@ -8,6 +8,23 @@
 - **Salida del episodio:** aprobar solo tras QA documentado y gestionar de inmediato su publicación en ambas cuentas verificadas, sin esperar a completar un lote. Después de registrar confirmación o impedimento por plataforma se puede pasar al siguiente episodio elegible según las instrucciones vigentes. Aplicar primero el orden explícito del propietario en [Catálogo](CATALOGO.md); para otros pedidos manuales elegibles rige FIFO y ninguno interrumpe el activo por sí mismo.
 - Versionar las decisiones nuevas del propietario en `AGENTS.md`, el Prompt Maestro y documentos pertinentes, conservando el historial.
 
+## Seguimiento en chat
+
+Mantener en el chat privado un mensaje editable de progreso para cada video de Intellecta, sin excepciones, con una lista de etapas, barra, fecha y hora de Argentina. Editar el mismo mensaje al confirmar cambios significativos y crear uno nuevo para el siguiente episodio elegible. El porcentaje es el número de hitos verificados sobre diez, no tiempo transcurrido, esfuerzo ni ETA. Una consulta de estado no implica apuro ni cambia el ritmo o los controles. No crear un dashboard web ni desbloquear otra producción para actualizarlo.
+
+1. Guion/SRT preparado.
+2. Fotogramas y diseño visual aprobados explícitamente por el propietario.
+3. Narración inicial completa.
+4. Música seleccionada.
+5. Render de revisión generado.
+6. Narración corregida y tomas seleccionadas.
+7. Montaje definitivo generado.
+8. QA final superado.
+9. MP4 entregado por vía privada: individual si se solicitó, o en su ZIP de lote conforme a la regla vigente.
+10. Publicación confirmada en ambas redes.
+
+Marcar solo estados comprobados en la versión vigente; una etapa en curso no suma. Si una corrección invalida la evidencia de una etapa, volver a marcarla pendiente y actualizar la barra. Para publicar, ambos recibos independientes deben estar confirmados para completar el décimo hito. La entrega por lote no obliga a enviar cada MP4 por separado ni frena la publicación autónoma ya aprobada. No apurar ni omitir el QA por una consulta de estado.
+
 ## Aprobación visual previa del propietario
 
 1. Para el episodio elegible, preparar guion/SRT, storyboard y renderer. Renderizar y comprobar fotogramas representativos de la apertura, el fenómeno o demostración y las escenas técnicas que definen el diseño.
