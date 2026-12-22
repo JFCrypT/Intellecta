@@ -137,8 +137,22 @@ Tras aplicar el ZIP sobre v0.8, verificar presupuesto efectivo y cuota disponibl
 El caso transformada_laplace apunta al nuevo guion de ocho escenas. La validación audiovisual existente todavía utiliza el motor musical histórico, no una pista synthwave aprobada. No considerar su salida lista para publicación. No lanzar nuevas pruebas de render solo para evaluar música hasta incorporar y revisar una pista autorizada.
 
 
-## Entrega única
-Descomprimir el ZIP en la raíz del repositorio. `audiovisuales/` está ignorada; no usar `git add -f` para los medios. Las rutas históricas de los fixtures se conservan para pruebas de regresión. Comprobar que `git ls-files -- audiovisuales/` no devuelve rutas. Si existen medios ya indexados de versiones anteriores, `.gitignore` no los desindexa por sí solo. No hay entrega semanal automatizada todavía.
+## Entregas de lotes y sincronización local
+
+- Entregar por vía privada un ZIP en cuanto se aprueben cinco nuevos episodios finales. Completar el catálogo inicial con un lote de cuatro. El resumen semanal de producción, publicaciones y métricas no adjunta otro ZIP con los mismos episodios.
+- El ZIP solo lleva medios, recursos audiovisuales y evidencia del lote bajo `episodes/EPxxx/final/`. No incluye código, borradores, modelos ni archivos de entregas anteriores.
+- Antes de enviar, verificar integridad, ausencia de rutas inseguras, contenido esperado y SHA-256. Registrar IDs de episodios y de entrega, hashes y constancia de envío para evitar duplicados. No forzar la inclusión de archivos de `final/` con `git add -f`; el contenido versionado llega por GitHub.
+- Al entregar, identificar el nombre exacto del ZIP real. El propietario puede actualizar su copia y abrir ese ZIP desde la raíz del proyecto, sin sobrescribir archivos locales. Después de descargarlo, reemplazar el valor de `ZIP_DESCARGADO` por la ruta absoluta real del archivo: usar `$HOME/Descargas`, `$HOME/Downloads` u otra carpeta solo si ahí se guardó. Si `git pull` no puede avanzar limpiamente, detenerse y no forzar un merge ni descomprimir.
+
+```bash
+ZIP_DESCARGADO="/ruta/real/al/archivo-que-descargaste.zip"
+test -f "$ZIP_DESCARGADO" &&
+  cd "$HOME/Documents/Proyectos/Intellecta" &&
+  git pull --ff-only origin main &&
+  unzip -n "$ZIP_DESCARGADO" -d .
+```
+
+La descarga y descompresión son para revisión y resguardo; la producción sigue online.
 
 
 ### v0.11 — preparación, no lanzamiento

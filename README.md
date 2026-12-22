@@ -122,7 +122,7 @@ Intellecta/
 └── requirements-operacion.txt # Supervisión y pruebas de operación
 ```
 
-Cada episodio reúne su guion, recursos y versiones en `episodes/EPxxx/`. Los MP4 y audios generados permanecen en esa misma estructura local y están excluidos de Git por extensión. Los resultados finales futuros se guardarán en `episodes/EPxxx/final/`, también ignorada. Los pesos, credenciales y bases operativas se mantienen fuera de Git. El catálogo piloto exige los 29 videos completos, voz masculina rioplatense, música synthwave (mínimo diez pistas distintas aprobadas) y subtítulos sincronizados. Se entrega un único ZIP por versión; la generación recurrente y entrega automática no están implementadas.
+Cada episodio reúne su guion, recursos y versiones en `episodes/EPxxx/`. Los MP4 y audios generados permanecen en esa misma estructura local y están excluidos de Git por extensión. Los resultados finales futuros se guardarán en `episodes/EPxxx/final/`, también ignorada. Los pesos, credenciales y bases operativas se mantienen fuera de Git. El catálogo piloto exige los 29 videos completos, voz masculina rioplatense, música synthwave (mínimo diez pistas distintas aprobadas) y subtítulos sincronizados. Cada cinco videos nuevos aprobados se entrega un solo ZIP privado de medios y recursos, sin código; el catálogo inicial cierra con un último lote de cuatro. La sincronización y los formatos se describen en [Operación](docs/OPERACION.md#entregas-de-lotes-y-sincronización-local).
 
 ## Validación y ejecución
 
@@ -163,7 +163,7 @@ No se han creado cuentas de publicación, contratado servicios pagos ni activado
 
 ## Entregas y catálogo inicial
 
-Antes de iniciar la operación autónoma deben completarse y aprobarse los 29 episodios iniciales. Actualmente ninguno está aprobado; existen videos históricos de EP001, EP002 y EP011. Una vez validado el sistema, el objetivo es entregar semanalmente un ZIP único con videos nuevos, eventuales cambios del sistema y un informe de producción y métricas, sin solicitud manual. La periodicidad y notificación deberán verificarse antes de habilitarlas.
+Antes de lanzar la publicación deben completarse y aprobarse los 29 episodios iniciales. Está configurado un esquema de ocho ciclos flexibles por día en Argentina; no está demostrada todavía la producción desatendida de punta a punta. El agente decide la aprobación rutinaria de cada pieza con evidencia científica, visual, auditiva, técnica y legal; si falla un control, corrige y vuelve a evaluar. Las entregas no esperan al catálogo completo: salen por lotes de cinco videos aprobados (cuatro en el cierre inicial). Se mantiene el resumen semanal, sin duplicar archivos ZIP.
 
 ### Estado de la preparación v0.11
 

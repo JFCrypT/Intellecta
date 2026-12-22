@@ -1,6 +1,6 @@
 # Catálogo editorial de Intellecta — v0.11 — preparación
 
-29 episodios con IDs estables; catálogo inicial a completar antes de habilitar la operación autónoma, según la última instrucción del propietario. El estado de cada pieza se refiere a su versión vigente. **0/29 aprobados para publicación**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
+29 episodios con IDs estables; catálogo inicial a completar antes de habilitar la publicación, según la última instrucción del propietario. El estado de cada pieza se refiere a su versión vigente. **0/29 aprobados para publicación**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
@@ -39,4 +39,4 @@
 - Resolver narración y música antes de completar los tres primeros casos implementados. Los tres anuncios matemáticos tienen máxima prioridad editorial; verificar fuentes y alcance antes de publicar, sin confundir anuncios con reconocimiento oficial. Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md).
 - Conservar IDs, aplicar los filtros científicos y audiovisuales a todos los episodios; priorizar pedidos manuales FIFO para el siguiente trabajo sin interrumpir uno activo.
 - El catálogo de software implementado no es todavía un motor capaz de producir cualquier tema. No sustituir pedidos por temas no solicitados.
-- Entrega única ZIP. Cada episodio contiene su guion, evidencias y medios locales en `episodes/EPxxx/`; nunca duplicar en una segunda carpeta.
+- Entrega privada al reunir cinco videos nuevos finales aprobados, y de cuatro para cerrar el catálogo inicial. Cada ZIP contiene solo los medios y recursos del lote bajo `episodes/EPxxx/final/`, sin código, borradores ni duplicados. El resumen semanal no vuelve a empaquetar lotes.

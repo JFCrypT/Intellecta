@@ -1,6 +1,6 @@
 # Decisiones vigentes
 
-Complemento operativo del Prompt Maestro v2.1. No altera su misión ni permite obviar sus filtros.
+Complemento operativo del Prompt Maestro v3.0. No altera su misión ni permite obviar sus filtros.
 
 ## 21/12/2026 — infraestructura y presupuesto
 
@@ -24,8 +24,11 @@ Voz masculina rioplatense obligatoria. Música más alegre, dinámica y equilibr
 Synthwave variada; las cortinas anteriores se descartan para publicación. Selección de música con licencia comercial comprobada y atribución. Ecuaciones esenciales, ejemplos visuales, sin desarrollo exhaustivo. Voz masculina rioplatense obligatoria.
 
 
-## Entregas consolidadas
-Un único ZIP con código, documentación y medios locales en `audiovisuales/` excluidos de Git. Completar los 29 episodios iniciales antes del arranque. Entrega automática semanal prevista tras verificar el sistema y notificaciones; no está operativa.
+## 22/12/2026 — ciclos, QA y entregas
+
+Ocho ciclos diarios flexibles (Argentina: 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00 y 21:00 aproximadamente). El agente aprueba con evidencia científica, técnica, perceptiva y legal; si falla un control o no puede comprobarlo, rechaza/reprocesa o deja en cuarentena. No hay aprobación rutinaria por parte del propietario.
+
+Entregar sin esperar al catálogo completo un ZIP privado por cada cinco videos nuevos finales aprobados, también después del catálogo inicial. El catálogo de 29 cierra con un lote de cuatro. Solo medios y recursos de esos episodios bajo `episodes/EPxxx/final/`, sin código. Registrar IDs y SHA-256; mantener el resumen semanal sin ZIP duplicado. Esta decisión sustituye el paquete inicial consolidado y el ZIP semanal de instrucciones anteriores.
 
 
 ### v0.11 — preparación, no lanzamiento
