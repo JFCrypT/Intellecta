@@ -111,3 +111,7 @@ El propietario pidió contrastar el método clásico con Ogata y fuentes externa
 ## 2026-12-22, 14:26 AR · Punto centrado sin ambigüedad
 
 El propietario observó que el punto centrado usado para separar etiquetas como «ejemplo 2» puede interpretarse como producto. Reservar el signo «·» para multiplicación; usar dos puntos, punto y coma o saltos de línea para etiquetas y parámetros independientes. Aplicado a EP030, sin cambiar los cálculos, el SRT o el orden. Regla para futuras piezas; mostrar fotogramas corregidos para aprobación.
+
+## 2026-12-22, 14:30 AR · EP030: aplicación Arduino
+
+El propietario aprobó visualmente los fotogramas de PR #45 a las 14:30:16 AR y solicitó una escena adicional de aplicación en Arduino, inspirada en su proyecto de péndulo. Mantener aprobados los fotogramas anteriores y mostrar la escena nueva: UNO ilustrado, Serial Plotter recreado con datos simulados del método 2, cinco picos y fragmento C++ de sintonización. No divulgar datos/código privados ni representar una medición física. Aprobación de esta escena antes de narrar y montar la versión ampliada.

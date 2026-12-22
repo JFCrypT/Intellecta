@@ -19,6 +19,7 @@ HEAD=(
  ("Método 2: ajuste PID","GANANCIA ÚLTIMA: Ogata, tabla 8-2"),
  ("Método 2: ganancias PID","Conversión a forma paralela"),
  ("Método 2: implementación","Ganancias sintonizadas en el algoritmo PID"),
+ ("Ejemplo: Arduino UNO","Cálculo del período y sintonización PID"),
  ("Dos métodos independientes","Primero lazo abierto; segundo lazo cerrado"),
  ("Punto de partida, no receta","Validar desempeño, límites y seguridad"),
 )
@@ -193,6 +194,67 @@ def _implementacion(d):
         txt(d,(100,555+74*j),line,39,WHITE if line else MUTED,True)
     _nota(d,f"Kp = {_f(r.kp)}; Ki = {_f(r.ki,3)}; Kd = {_f(r.kd,3)}","I: integral del error; D: derivada del error.")
 
+def _arduino(d,p):
+    # Ilustración vectorial de UNO y recreación del gráfico con datos de G2.
+    caja(d,(72,413,998,765),PANEL)
+    txt(d,(100,434),"ARDUINO UNO",27,TEAL,True)
+    txt(d,(532,434),"SERIAL PLOTTER (recreación)",24,TEAL,True)
+    # PCB, conectores y encapsulados; no es fotografía de un equipo real.
+    d.rounded_rectangle((105,492,468,715),radius=18,fill="#177F91",outline="#5BDBDF",width=3)
+    for x,y in ((123,510),(449,510),(123,698),(449,698)):
+        d.ellipse((x-8,y-8,x+8,y+8),fill="#D6DEE0",outline="#344D54",width=2)
+    d.rectangle((95,520,151,593),fill="#BACBD2",outline="#476774",width=3)
+    d.rectangle((96,647,151,688),fill="#172126",outline="#5D7378",width=3)
+    d.ellipse((108,658,136,678),fill="#080F17")
+    for x1,x2,y in ((172,285,510),(302,443,510),(189,302,686),(324,443,686)):
+        d.rounded_rectangle((x1,y,x2,y+15),radius=3,fill="#172126")
+        for x in range(x1+8,x2-4,14):d.rectangle((x,y+4,x+6,y+10),fill="#D0B477")
+    d.rounded_rectangle((269,576,413,628),radius=4,fill="#172126",outline="#60747B",width=1)
+    for x in range(277,409,12):
+        d.rectangle((x,566,x+4,576),fill="#C4C9C8")
+        d.rectangle((x,628,x+4,638),fill="#C4C9C8")
+    txt(d,(341,603),"ATmega",17,WHITE,True,anchor="mm")
+    d.rounded_rectangle((170,586,219,621),radius=3,fill="#26333B")
+    d.rectangle((169,643,219,655),fill="#C8CDD0")
+    txt(d,(170,545),"UNO",29,WHITE,True)
+    for j,(x,lab) in enumerate(((231,"ON"),(254,"TX"),(277,"RX"))):
+        d.rectangle((x,646,x+11,654),fill=TEAL if j==0 or int(p*12)%2==j-1 else "#627B70")
+        txt(d,(x-3,659),lab,12,WHITE)
+    # Cable USB hacia recreación de pantalla.
+    linea(d,[(95,553),(80,553),(80,478),(486,478),(486,585),(518,585)],MUTED,3)
+    caja(d,(520,490,970,710),"#06151F")
+    xa,xb,ya,yb=540,951,674,519
+    for i in range(5):
+        x=xa+(xb-xa)*i/4;linea(d,[(x,yb),(x,ya)],DIM,1)
+    for i in range(3):
+        y=yb+(ya-yb)*i/2;linea(d,[(xa,y),(xb,y)],DIM,1)
+    def xy(t,y):return xa+(xb-xa)*t/12,ya-(ya-yb)*y/1.9
+    # Display complete sample trace; reveal markers incrementally.
+    linea(d,[xy(float(t),float(y)) for t,y in zip(m.TS,m.YS) if t<=12],AMBER,3)
+    for j,i in enumerate(m.PICOS):
+        if p>=j*.13:
+            x,y=xy(float(m.TS[i]),float(m.YS[i]))
+            d.ellipse((x-4,y-4,x+4,y+4),fill=TEAL,outline=WHITE)
+            txt(d,(x,y-8),str(j+1),16,TEAL,True,anchor="ms")
+    txt(d,(535,722),"Datos simulados; Ts = 5 ms",23,MUTED)
+    # Fragmento real de C++ correspondiente al sketch del ejemplo.
+    caja(d,(72,786,998,1345),PANEL)
+    txt(d,(100,805),"C++ PARA ARDUINO (fragmento)",27,TEAL,True)
+    code=(
+        "const float Ts = 0.005;",
+        f"const int n1 = {m.PICOS[0]}, n5 = {m.PICOS[-1]};",
+        "const float Ku = 10.0;",
+        "float Tu = (n5 - n1)*Ts/4.0;",
+        "float Kp = 0.6*Ku;",
+        "float Ti = Tu/2.0;  float Td = Tu/8.0;",
+        "float Ki = Kp/Ti;   float Kd = Kp*Td;",
+    )
+    for j,line in enumerate(code):
+        txt(d,(100,854+j*55),line,33,WHITE if j<3 else (TEAL if j==3 else AZUL),True)
+    txt(d,(100,1250),f"Tu = {_f(m.TU_MEDIDO,4)} s; Kp = {_f(m.ULTIMA.kp)}",32,WHITE,True)
+    txt(d,(100,1292),f"Ki = {_f(m.ULTIMA.ki,3)}; Kd = {_f(m.ULTIMA.kd,3)}",26,MUTED,True)
+
+
 def _introduccion(d):
     for j,(titulo,sub,detalle,color) in enumerate((
         ("1: CURVA DE REACCIÓN","Lazo abierto","Escalón → L, T → ajuste PID",AZUL),
@@ -220,7 +282,7 @@ def _cierre(d):
 def frame(t):
     t=max(0.,float(t));i=min(len(CUES)-1,int(t//6));p=min(.9999,t/6-i)
     im=base("EP. 030","30 / CONTROL",*HEAD[i],CUES[i][2]);d=ImageDraw.Draw(im)
-    if i in (0,11):
+    if i in (0,12):
         _introduccion(d)
     elif i in (1,2):
         _diagrama(d,False);_abierto(d,p,i==2)
@@ -232,6 +294,8 @@ def frame(t):
         _diagrama(d,True);_critico(d,p,i)
     elif i==10:
         _implementacion(d)
+    elif i==11:
+        _arduino(d,p)
     else:
         _cierre(d)
     progreso(d,t,DURATION);return im

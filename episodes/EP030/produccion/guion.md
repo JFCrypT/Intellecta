@@ -1,6 +1,6 @@
 # EP030 · Los dos métodos clásicos de Ziegler–Nichols
 
-[Guion SRT](guion.srt), 13 escenas × 6 s (78 s nominales). Único episodio activo; revisión tipográfica posterior al PR #44, sin aprobación visual todavía. Se reserva el punto centrado para productos; etiquetas y valores independientes se separan con dos puntos o punto y coma. Dos ensayos didácticos independientes con plantas normalizadas distintas y datos simulados; no se presentan resultados físicos, datos privados ni código de terceros. Sin TTS/montaje/publicación antes de la aprobación visual expresa.
+[Guion SRT](guion.srt), 14 escenas × 6 s (84 s nominales). Único episodio activo; base PR #45 aprobada visualmente el 22/12/2026 14:30 AR; escena Arduino adicional pendiente de aprobación. Se reserva el punto centrado para productos; etiquetas y valores independientes se separan con dos puntos o punto y coma. Dos ensayos didácticos independientes con plantas normalizadas distintas y datos simulados; no se presentan resultados físicos, datos privados ni código de terceros. Sin TTS/montaje/publicación antes de la aprobación visual expresa.
 
 ## Método 1 · Curva de reacción en lazo abierto
 
@@ -16,6 +16,10 @@ Resultados calculados con precisión completa: Kp=5,504144; Ti=1,610944 s; Td=0,
 4. Aplicar la fila PID de la tabla 8-2: Kp=0,6Ku; Ti=Tu/2; Td=Tu/8. En forma paralela Ki=Kp/Ti=1,2Ku/Tu y Kd=Kp·Td=0,075Ku·Tu. Estos son los valores finales, no las constantes del ensayo P.
 
 Ejemplo independiente simulado G2(s)=6/[(s+1)(s+2)(s+3)]. Ecuación característica bajo control P: s³+6s²+11s+6(1+Kp), con estabilidad para 0≤Kp<10; frontera en Ku=10 por Routh, raíces −6 y ±j√11. Tu analítico=1,89445165 s. Graficar respuestas exactas al escalón con Kp=6 (amortiguada) y Kp=10 (sostenida, después de transitorio); el valor fijo 6 es un ejemplo de ensayo previo, no un salto prescrito. Muestras simuladas a 5 ms, cinco picos detectados en índices 599, 978, 1357, 1735, 2114, Tu medido=1,893750 s. Se usan los parámetros derivados del período medido: Kp=6; Ti=0,946875 s; Td=0,23671875 s; Ki=6,336634 s⁻¹ y Kd=1,420313 s. Los pseudocódigos muestran exclusivamente fórmulas universales y datos de este modelo, no firmware de equipo real. Ganancias con variables normalizadas. Traducir a unidades y escalas físicas antes de aplicar cualquier ajuste.
+
+## Escena adicional: Arduino UNO y Serial Plotter
+
+Por solicitud del propietario, se incorpora una escena de aplicación con placa ilustrada, recreación del Serial Plotter a partir de la respuesta simulada G2, cinco picos seleccionados y fragmento C++ basado en el [sketch didáctico](arduino/arduino.ino). El código calcula Tu=(2114−599)·0,005/4 y las ganancias posteriores. Se ejecutó el sketch en C++ de escritorio con un sustituto mínimo de Serial: Tu=1,893750 s, Kp=6, Ki=6,336634 y Kd=1,420312 (redondeo float); no se compiló para AVR ni se probó en una placa física. El ejemplo contiene únicamente datos simulados públicos de este episodio; no incluye datos ni firmware del proyecto privado ni pretende ser un controlador físico completo. En este ejemplo se introducen los índices leídos de los picos; el sketch imprime los resultados, no adquiere datos de una planta.
 
 ## Referencias y verificación
 
