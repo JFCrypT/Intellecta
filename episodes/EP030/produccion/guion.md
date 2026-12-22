@@ -1,25 +1,29 @@
-# EP030 · Dos métodos de Ziegler–Nichols para ajustar PID
+# EP030 · Los dos métodos clásicos de Ziegler–Nichols
 
-Guion canónico [SRT](guion.srt), 13 escenas × 6 s, 78 s nominales. Único episodio activo. Fotogramas para revisión; no narrar, elegir pista, montar ni publicar antes de la aprobación visual expresa y los controles aplicables. Toda la planta es una simulación educativa incremental alrededor de un punto de operación, sin una instalación real.
+[Guion SRT](guion.srt), 13 escenas × 6 s (78 s nominales). Único episodio activo; revisión posterior al PR #43, sin aprobación visual todavía. Dos ensayos didácticos independientes con plantas normalizadas distintas y datos simulados; no se presentan resultados físicos, datos privados ni código de terceros. Sin TTS/montaje/publicación antes de la aprobación visual expresa.
 
-## Método 1 · Curva de reacción (lazo abierto)
+## Método 1 · Curva de reacción en lazo abierto
 
-`G(s)=K exp(−Ls)/(1+Ts)`, K = 2 °C por punto porcentual de mando, L = 1 s, T = 5 s. Un escalón abierto de +5 puntos porcentuales produce ΔT final de +10 °C. Pendiente en el arranque de esta FOPDT exacta: 10 °C / 5 s. Su tangente derecha parte del quiebre en t=L y alcanza el valor final en t=L+T; la distancia entre cortes es T. Para una curva suave de reacción de una planta real, el procedimiento clásico usa la tangente en la máxima pendiente, sin confundirlo con una medición de este ejemplo.
+Se aplica un escalón unitario a la planta estable G1(s)=1/(s+1)^3. Respuesta y(t)=1−exp(−t)(1+t+t²/2). La curva es sigmoidea y su máxima pendiente ocurre en t=2 s, con R=2exp(−2). La tangente corta y=0 en L=(9−exp(2))/2=0,805472 s y y=1 en L+T=4,5 s; T=exp(2)/2=3,694528 s. Son parámetros aparentes para aproximar la curva, no un retardo físico puro. La planta tiene ganancia estática unitaria, de modo que las reglas PID de la tabla 8-1 de Ogata se leen literalmente: Kp=1,2T/L, Ti=2L, Td=0,5L. Para una respuesta que no admita curva de reacción en S, no aplicar indiscriminadamente. En forma paralela Ki=Kp/Ti y Kd=Kp·Td.
 
-Regla PID clásica en forma ideal/no interactiva: `Kp = 1,2 T/(KL)`, `Ti = 2L`, `Td = L/2`. Aquí: 3 pto/°C, 2 s, 0,5 s.
+Resultados calculados con precisión completa: Kp=5,504144; Ti=1,610944 s; Td=0,402736 s; Ki=3,416720 s⁻¹; Kd=2,216717 s. No confundir el coeficiente 1,2 del método 1 con el 0,6 del método 2.
 
-## Método 2 · Ganancia última (lazo cerrado)
+## Método 2 · Ganancia última en lazo cerrado
 
-Lazo cerrado, realimentación unitaria, integral y derivada apagadas, sin saturación. Primera raíz positiva de `ωL + atan(ωT) = π`, `Ku = sqrt(1+(ωT)^2)/K`, `Pu = 2π/ω`. El seno/coseno normalizado mostrado es el **modo crítico analítico**, no datos medidos, respuesta al escalón ni ciclo límite por saturación. Amplitud arbitraria. Solo aparece en la frontera ideal, no se debe confundir con una oscilación transitoria ni se pide provocar oscilaciones en equipo real.
+1. Anular I y D: Ki=Kd=0; equivalente Ti=∞, Td=0.
+2. Mantener realimentación negativa unitaria, iniciar con acción proporcional pequeña e incrementar sólo Kp entre ensayos hasta detectar oscilaciones sostenidas (ni decrecientes ni crecientes). Su ganancia es Ku. Si no existe tal respuesta, no se aplica el método clásico.
+3. Medir el período Tu de esa oscilación; promediar varios ciclos, por ejemplo (t5−t1)/4. La notación de Ogata Kcr, Pcr equivale a Ku, Tu.
+4. Aplicar la fila PID de la tabla 8-2: Kp=0,6Ku; Ti=Tu/2; Td=Tu/8. En forma paralela Ki=Kp/Ti=1,2Ku/Tu y Kd=Kp·Td=0,075Ku·Tu. Estos son los valores finales, no las constantes del ensayo P.
 
-Valor calculado: ωu = 1,688683 rad/s, Ku = 4,251212 pto/°C, Pu = 3,720761 s. Regla PID: `Kp = 0,6Ku`, `Ti = Pu/2`, `Td = Pu/8`: 2,550727 pto/°C; 1,860381 s; 0,465095 s.
+Ejemplo independiente simulado G2(s)=6/[(s+1)(s+2)(s+3)]. Ecuación característica bajo control P: s³+6s²+11s+6(1+Kp), con estabilidad para 0≤Kp<10; frontera en Ku=10 por Routh, raíces −6 y ±j√11. Tu analítico=1,89445165 s. Graficar respuestas exactas al escalón con Kp=6 (amortiguada) y Kp=10 (sostenida, después de transitorio); el valor fijo 6 es un ejemplo de ensayo previo, no un salto prescrito. Muestras simuladas a 5 ms, cinco picos detectados en índices 599, 978, 1357, 1735, 2114, Tu medido=1,893750 s. Se usan los parámetros derivados del período medido: Kp=6; Ti=0,946875 s; Td=0,23671875 s; Ki=6,336634 s⁻¹ y Kd=1,420313 s. Los pseudocódigos muestran exclusivamente fórmulas universales y datos de este modelo, no firmware de equipo real. Ganancias con variables normalizadas. Traducir a unidades y escalas físicas antes de aplicar cualquier ajuste.
 
-Conversión de parámetros desde `C(s)=Kp(1+1/(Ti·s)+Td·s)` a forma paralela: `Ki = Kp/Ti` en pto/(°C·s), `Kd = Kp·Td` en pto·s/°C. No usar directo en un controlador serie ni confundir Ki/Kd con tiempos.
+## Referencias y verificación
 
-## Comparación calculada y límites
+- Katsuhiko Ogata, *Ingeniería de control moderna*, 5.ª ed., sec. 8-2, pp. 569–571, tablas 8-1 y 8-2 y figs. 8-3 a 8-5. Regla exacta en los ejemplos normalizados. [Texto del libro](https://ingenierovizcaino.com/material/libros/sd/ingenieria-de-control-moderna-ogata-5ed.pdf#page=582).
+- [KU Leuven, Control Systems and Applications, §5.8](https://modeling-and-simulation-book-fet-edu-em-control--aa8411c2554302.pages.gitlab.kuleuven.be/Content/Control/4_Ziegler-Nichols.html): ambas tablas clásicas y procedimientos.
+- [University of Notre Dame, AME40453, Experiment C3, Part V, 2020](https://www3.nd.edu/~prumbach/AME40453/C3/S20_C3_procedure.pdf#page=5): Ki=Kd=0 durante ensayos de Kp, oscilación periódica, medición de Tu y forma paralela exacta.
+- [NI LabVIEW, Ziegler–Nichols autotuning](https://www.ni.com/docs/sw-UG/bundle/labview/page/ziegler-nichols-autotuning-method.html): corrobora el enfoque de ganancia y período últimos; sus variantes usan coeficientes distintos/redondeados (p. ej. 0,12 en lugar de 0,125). No mezclar esas variantes con las reglas clásicas de Ogata.
+- [Ziegler y Nichols, 1942](https://doi.org/10.1115/1.4019264); [Åström y Hägglund, 2004](https://doi.org/10.1016/j.jprocont.2004.01.002).
+- El procedimiento experimental y la distinción entre tiempos y ganancias fueron contrastados privadamente con el ejemplo de Arduino indicado por el propietario. No versionar ni publicar sus datos experimentales o firmware privados.
 
-Misma planta, +1 °C de consigna, derivada sobre la **medición** con filtro N=10 (sin salto directo en D por la consigna), retención exacta de planta, retardo puro representado por pasos y discretización h=0,005 s; mando incremental no saturado. El caso no representa una receta de equipo. Asentamiento: primera entrada permanente a la banda de ±2 % dentro de la ventana simulada de 50 s. Curva de reacción: pico 1,6466 °C (+64,66 %), 9,85 s. Ganancia última: pico 1,5646 °C (+56,46 %), 9,535 s. Al reducir el paso a la mitad las conclusiones no cambian. Estos números son específicos de modelo e implementación, no garantías universales.
-
-Storyboard revisado por el propietario el 22/12, 14:13 AR: 1, introducción; 2–5, método 1 completo (escalón, ganancia, tangente y regla PID exclusiva); 6–9, método 2 completo (lazo sólo P, modo crítico, período último y regla PID exclusiva); 10, conversión ideal/paralela; 11–12, comparación posterior; 13, límites. No presentar las reglas como un método unificado. La versión anterior (PR #42) queda preservada, sin aprobación visual. La revisión requiere nueva aprobación visual expresa. No asumir robustez ni resultados con saturación, retardo no modelado o ruido. No inducir oscilaciones en equipos reales; validación y protecciones de ingeniería quedan fuera del alcance.
-
-Fuentes primarias: [Ziegler y Nichols, 1942](https://doi.org/10.1115/1.4019264); [Åström y Hägglund, 2004](https://doi.org/10.1016/j.jprocont.2004.01.002). Modelo, gráficas y números son propios, no reproducciones de figuras fuente.
+No afirmar optimalidad, estabilidad automática, ni margen universal. Los resultados de los ensayos e identificación sí son calculados. El video no demuestra el desempeño de un PID final en una planta física; se requiere validación de respuesta, escalas, filtros, limitaciones y seguridad antes de una aplicación real.
