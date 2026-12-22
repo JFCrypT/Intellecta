@@ -43,3 +43,10 @@ class TestZN(unittest.TestCase):
         self.assertIn("Ki = 0, Kd = 0",v.HEAD[5][1])
         self.assertIn("tabla 8-1",v.HEAD[3][1])
         self.assertIn("tabla 8-2",v.HEAD[8][1])
+
+    def test_punto_centrado_reservado_a_producto(self):
+        from pathlib import Path
+        source=Path(v.__file__).read_text()
+        lineas=[line for line in source.splitlines() if "·" in line]
+        self.assertTrue(lineas)
+        self.assertTrue(all("Kd·s" in line or "Kp · Td" in line for line in lineas))

@@ -107,3 +107,7 @@ El propietario indicó explicar ambos métodos de Ziegler–Nichols por separado
 ## 2026-12-22, 14:19–14:22 AR · Ogata y procedimiento experimental de Ziegler–Nichols
 
 El propietario pidió contrastar el método clásico con Ogata y fuentes externas y revisar la secuencia de su ejemplo Arduino. Se conserva el orden de episodios. Sustituir PR #43 por dos ensayos independientes: curva de reacción en S de planta unitaria y búsqueda de ganancia última con Ki=Kd=0, aumentar sólo Kp hasta oscilación sostenida, medir Tu y registrar Ku; sólo después calcular Kp=0,6Ku, Ti=Tu/2, Td=Tu/8 y ganancias paralelas. Contrastado con Ogata, KU Leuven y University of Notre Dame. Usar ejemplos y datos propios simulados; no divulgar datos o código privado. La versión anterior no fue aprobada: solicitar aprobación visual de esta revisión.
+
+## 2026-12-22, 14:26 AR · Punto centrado sin ambigüedad
+
+El propietario observó que el punto centrado usado para separar etiquetas como «ejemplo 2» puede interpretarse como producto. Reservar el signo «·» para multiplicación; usar dos puntos, punto y coma o saltos de línea para etiquetas y parámetros independientes. Aplicado a EP030, sin cambiar los cálculos, el SRT o el orden. Regla para futuras piezas; mostrar fotogramas corregidos para aprobación.

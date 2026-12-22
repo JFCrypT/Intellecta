@@ -1,6 +1,6 @@
 # EP030 · Los dos métodos clásicos de Ziegler–Nichols
 
-[Guion SRT](guion.srt), 13 escenas × 6 s (78 s nominales). Único episodio activo; revisión posterior al PR #43, sin aprobación visual todavía. Dos ensayos didácticos independientes con plantas normalizadas distintas y datos simulados; no se presentan resultados físicos, datos privados ni código de terceros. Sin TTS/montaje/publicación antes de la aprobación visual expresa.
+[Guion SRT](guion.srt), 13 escenas × 6 s (78 s nominales). Único episodio activo; revisión tipográfica posterior al PR #44, sin aprobación visual todavía. Se reserva el punto centrado para productos; etiquetas y valores independientes se separan con dos puntos o punto y coma. Dos ensayos didácticos independientes con plantas normalizadas distintas y datos simulados; no se presentan resultados físicos, datos privados ni código de terceros. Sin TTS/montaje/publicación antes de la aprobación visual expresa.
 
 ## Método 1 · Curva de reacción en lazo abierto
 
