@@ -189,8 +189,284 @@
     "limites": "Zero-shot audio-text similarity, scores relative to provided prompts; not probability of truth, human listening or proof of license."
   },
   "pendientes": [
-    "ASR sobre el AAC de esta mezcla",
-    "escucha perceptiva de voz, acento y mezcla final"
+    "escucha perceptiva de voz, acento y mezcla final",
+    "evaluación auditiva final pendiente de registro; el ASR no la sustituye"
   ],
-  "publicacion_autorizada_por_qa": false
+  "publicacion_autorizada_por_qa": false,
+  "asr_aac_final": {
+    "modelo": "Systran/faster-whisper-small",
+    "revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "entrada": "AAC final decodificado, escenas completas",
+    "normalizacion": "minúsculas, NFKD sin diacríticos, tokens [a-z0-9]+; segunda comparación tras concatenar tokens, no métrica fonética",
+    "total_palabras": 111,
+    "ediciones_por_palabra": 2,
+    "wer_normalizado": 0.018018018018018018,
+    "total_caracteres_normalizados_sin_espacios": 555,
+    "ediciones_caracteres_sin_espacios": 0,
+    "escenas_exactas_por_palabra": 11,
+    "escenas_identicas_sin_espacios": 12,
+    "escenas": [
+      {
+        "indice": 1,
+        "guion": "¿Cómo evitás que un péndulo invertido se caiga?",
+        "reconocido": "¿Cómo evitas que un péndulo invertido se caiga?",
+        "palabras": 8,
+        "ediciones": 0
+      },
+      {
+        "indice": 2,
+        "guion": "Sin control, una inclinación mínima crece por efecto de la gravedad.",
+        "reconocido": "Sin control, una inclinación mínima crece por efecto de la gravedad.",
+        "palabras": 11,
+        "ediciones": 0
+      },
+      {
+        "indice": 3,
+        "guion": "Medimos el ángulo y lo comparamos con la vertical.",
+        "reconocido": "Me dimos el ángulo y lo comparamos con la vertical.",
+        "palabras": 9,
+        "ediciones": 2
+      },
+      {
+        "indice": 4,
+        "guion": "Un PID combina tres acciones: proporcional, integral y derivativa.",
+        "reconocido": "Un PID combina tres acciones, Proporcional, Integral y Derivativa.",
+        "palabras": 9,
+        "ediciones": 0
+      },
+      {
+        "indice": 5,
+        "guion": "La proporcional aumenta la fuerza cuando aumenta el error.",
+        "reconocido": "La proporcional aumenta la fuerza cuando aumenta el error.",
+        "palabras": 9,
+        "ediciones": 0
+      },
+      {
+        "indice": 6,
+        "guion": "La integral acumula el error a lo largo del tiempo.",
+        "reconocido": "La integral acumula el error a lo largo del tiempo.",
+        "palabras": 10,
+        "ediciones": 0
+      },
+      {
+        "indice": 7,
+        "guion": "La derivativa responde a la velocidad de cambio del error.",
+        "reconocido": "La derivativa responde a la velocidad de cambio del error.",
+        "palabras": 10,
+        "ediciones": 0
+      },
+      {
+        "indice": 8,
+        "guion": "Sumamos las tres acciones y movemos el carro para corregir la inclinación.",
+        "reconocido": "Sumamos las tres acciones y movemos el carro para corregir la inclinación.",
+        "palabras": 12,
+        "ediciones": 0
+      },
+      {
+        "indice": 9,
+        "guion": "Mirá cómo el ángulo vuelve hacia cero en esta simulación.",
+        "reconocido": "Mirá cómo el ángulo vuelve hacia cero en esta simulación.",
+        "palabras": 10,
+        "ediciones": 0
+      },
+      {
+        "indice": 10,
+        "guion": "Cada parte aporta una fuerza.",
+        "reconocido": "Cada parte aporta una fuerza.",
+        "palabras": 5,
+        "ediciones": 0
+      },
+      {
+        "indice": 11,
+        "guion": "El controlador regula el ángulo, no la posición del carro.",
+        "reconocido": "El controlador regula el ángulo, no la posición del carro.",
+        "palabras": 10,
+        "ediciones": 0
+      },
+      {
+        "indice": 12,
+        "guion": "Medir, comparar y actuar: así funciona la realimentación.",
+        "reconocido": "Medir, comparar y actuar. Así funciona la realimentación.",
+        "palabras": 8,
+        "ediciones": 0
+      }
+    ],
+    "recorte_escena_3": {
+      "model": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "input": "AAC final decodificado, recorte de voz escena 3 con margen 0.1–0.15s",
+      "total_palabras": 9,
+      "ediciones": 2,
+      "escenas": [
+        {
+          "indice": 3,
+          "guion": "Medimos el ángulo y lo comparamos con la vertical.",
+          "reconocido": "Me dimos el ángulo y lo comparamos con la vertical.",
+          "palabras": 9,
+          "ediciones": 2
+        }
+      ]
+    },
+    "nota": "La única diferencia es la segmentación Medimos → Me dimos, también presente en el recorte de voz. No equivale a 0 WER, ni a evaluación perceptiva del sonido."
+  },
+  "control_negativo_asr": {
+    "tipo": "control_sintetico_no_publicable",
+    "voice_gain": 0.025,
+    "music_gain": 18,
+    "results": [
+      {
+        "indice": 1,
+        "guion": "¿Cómo evitás que un péndulo invertido se caiga?",
+        "reconocido_control": "¿Cómo evitás que un penguino..."
+      },
+      {
+        "indice": 5,
+        "guion": "La proporcional aumenta la fuerza cuando aumenta el error.",
+        "reconocido_control": "Subtítulos realizados por la comunidad de Amara.org"
+      },
+      {
+        "indice": 9,
+        "guion": "Mirá cómo el ángulo vuelve hacia cero en esta simulación.",
+        "reconocido_control": "Subtítulos por la comunidad de Amara.org"
+      }
+    ],
+    "metodo": "voz*0.025 + música*18, limitado a [-1,1] y remuestreado 24→16 kHz",
+    "escenas_con_reconocimiento_no_coincidente": 3,
+    "limitacion": "control sintético extremo; acredita sensibilidad en este ensayo, no una medición perceptiva ni umbral de mezcla"
+  },
+  "acento_controles_exploratorios": {
+    "source": "OpenSLR 61 weather (CC BY-SA 4.0), https://www.openslr.org/61/",
+    "results": [
+      {
+        "grupo": "es-ar/arf_02485",
+        "file": "es-ar/arf_02485_00047151674.wav",
+        "expected": "RIOPLATENSE",
+        "reconstrucciones": {
+          "gelu": {
+            "top": "CHILENO CHILE CUYO",
+            "score_top": 0.7600070238113403,
+            "rio_score": 0.09146471321582794
+          },
+          "relu": {
+            "top": "CHILENO CHILE CUYO",
+            "score_top": 0.6052583456039429,
+            "rio_score": 0.12362954765558243
+          }
+        }
+      },
+      {
+        "grupo": "es-ar/arf_03398",
+        "file": "es-ar/arf_03398_00075905242.wav",
+        "expected": "RIOPLATENSE",
+        "reconstrucciones": {
+          "gelu": {
+            "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+            "score_top": 0.9040141701698303,
+            "rio_score": 0.9040141701698303
+          },
+          "relu": {
+            "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+            "score_top": 0.8236737251281738,
+            "rio_score": 0.8236737251281738
+          }
+        }
+      },
+      {
+        "grupo": "es-ar/arf_04311",
+        "file": "es-ar/arf_04311_00175446489.wav",
+        "expected": "RIOPLATENSE",
+        "reconstrucciones": {
+          "gelu": {
+            "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+            "score_top": 0.9248823523521423,
+            "rio_score": 0.9248823523521423
+          },
+          "relu": {
+            "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+            "score_top": 0.8289399743080139,
+            "rio_score": 0.8289399743080139
+          }
+        }
+      },
+      {
+        "grupo": "es-es/esw_02484",
+        "file": "es-es/esw_02484_00122340186.wav",
+        "expected": "ESPANA",
+        "reconstrucciones": {
+          "gelu": {
+            "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+            "score_top": 0.3971286714076996,
+            "rio_score": 0.0368916355073452
+          },
+          "relu": {
+            "top": "CHILENO CHILE CUYO",
+            "score_top": 0.3824377954006195,
+            "rio_score": 0.0749649778008461
+          }
+        }
+      },
+      {
+        "grupo": "es-es/esw_03397",
+        "file": "es-es/esw_03397_00126028202.wav",
+        "expected": "ESPANA",
+        "reconstrucciones": {
+          "gelu": {
+            "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+            "score_top": 0.456999808549881,
+            "rio_score": 0.038394052535295486
+          },
+          "relu": {
+            "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+            "score_top": 0.26368188858032227,
+            "rio_score": 0.07861202210187912
+          }
+        }
+      },
+      {
+        "grupo": "es-es/esw_04310",
+        "file": "es-es/esw_04310_00028738084.wav",
+        "expected": "ESPANA",
+        "reconstrucciones": {
+          "gelu": {
+            "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+            "score_top": 0.8926778435707092,
+            "rio_score": 0.01984223537147045
+          },
+          "relu": {
+            "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+            "score_top": 0.7180559635162354,
+            "rio_score": 0.052084051072597504
+          }
+        }
+      }
+    ],
+    "limitaciones": "Una grabación por grupo, muestra pequeña/seleccionada y reconstrucción no oficial del cabezal CommonAccent. Corroboración débil, no aprobación ni prueba acústica suficiente.",
+    "aciertos_de_tres_por_region": {
+      "gelu": {
+        "ar": 2,
+        "es": 3
+      },
+      "relu": {
+        "ar": 2,
+        "es": 2
+      }
+    },
+    "grupos_ep001_etiqueta_rioplatense": {
+      "gelu": 4,
+      "relu": 4,
+      "total": 4
+    }
+  },
+  "continuidad_revisiones": {
+    "sha256_wav_narracion_en_ambas": "601d2dc571375576a3d3755161328772c9f9abde15601c42781907ca5f9abd78",
+    "frames_0_a_59_muestreados_iguales": 60,
+    "frames_0_a_59_muestreados_total": 60,
+    "frecuencia_muestreo_hz": 1,
+    "limitacion": "comparación de muestras, no de todos los fotogramas"
+  },
+  "suite_main_8d6cd8e": {
+    "ejecutadas": 91,
+    "aprobadas": 88,
+    "omitidas": 3
+  }
 }
