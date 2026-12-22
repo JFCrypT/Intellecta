@@ -330,7 +330,12 @@
         }
       }
     },
-    "limitacion": "Cabezal incompatible con configuración publicada. Activaciones hipotéticas no acreditan clasificación; no usar para aprobar."
+    "limitacion": "Cabezal incompatible con configuración publicada. Activaciones hipotéticas no acreditan clasificación; no usar para aprobar.",
+    "reconstruccion_alternativa_control": {
+      "metodo": "FFN temporal Linear–GELU–Linear antes del agrupamiento temporal, aproxima el orden de la figura 2",
+      "controles_mexico_y_espana_correctos": false,
+      "valor_para_aprobar": "ninguno"
+    }
   },
   "pendientes": [
     "escucha perceptiva real de acento, naturalidad, pronunciación y mezcla final",

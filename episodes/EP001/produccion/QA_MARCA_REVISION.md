@@ -26,6 +26,6 @@ Con ReLU y GELU, dos controles públicos etiquetados de México y España penins
 | 7–9 | 0,855 | 0,922 |
 | 10–12 | 0,792 | 0,922 |
 
-Con identidad y tanh los controles y los grupos cambiaron a otra clase; se conservan esos resultados en el JSON. Los puntajes son salidas de pruebas no calibradas; no equivalen a probabilidad de acierto. La clase rioplatense agrupa varios territorios y no demuestra un acento argentino específico. El resultado es corroborativo; no reemplaza una evaluación perceptiva.
+Con identidad y tanh los controles y los grupos cambiaron a otra clase; se conservan esos resultados en el JSON. Una segunda reconstrucción, más cercana al orden de la figura 2 (FFN temporal Lineal–GELU–Lineal antes del agrupamiento temporal), no reconoció correctamente los controles de México y España. Ninguna reconstrucción cuenta como validación oficial. Los puntajes son salidas de pruebas no calibradas; no equivalen a probabilidad de acierto. La clase rioplatense agrupa varios territorios y no demuestra un acento argentino específico. El resultado es corroborativo; no reemplaza una evaluación perceptiva.
 
 **Estado: cuarentena.** Mantener Orpheus Rioplatense 1795 `male`. Falta revisar mediante escucha perceptiva el acento, la pronunciación, la naturalidad y la mezcla final. No publicar ni retomar otro episodio mientras EP001 no apruebe sus controles.
