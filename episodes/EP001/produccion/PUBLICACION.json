@@ -37,27 +37,60 @@
   },
   "tiktok": {
     "estado": "publicado_verificado",
-    "id_publico": "7721999769891147028",
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7721999769891147028",
-    "envios": 1,
+    "id_publico": "7722004716858756370",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370",
+    "fecha_envio_local": "2026-12-22T03:02:00-03:00",
+    "precision_fecha": "minuto",
+    "envios": 2,
+    "publicaciones_vigentes_ep001": 1,
     "visibilidad": "Everyone",
+    "duracion_s": 66,
     "ai_generated_configurado": true,
-    "verificacion": "Buffer Sent y Go to Live Post; TikTok Studio confirmó 01:06, Everyone, cuenta, fecha y descripción.",
-    "metricas_inmediatas": {"vistas": 0, "likes": 0, "comentarios": 0},
-    "descripcion_vigente": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (recorte y mezcla). Narración sintética.\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
-    "edicion_descripcion": {
-      "estado": "pendiente_sin_editar",
-      "solicitud": "Aplicar el mismo cambio de una línea verificado en Instagram sin alterar el resto ni quitar el etiquetado de IA.",
-      "descripcion_objetivo": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com). Créditos: https://github.com/JFCrypT/Intellecta/blob/main/CREDITOS.md\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
-      "evidencia": "TikTok Studio web mostraba Pin, Download y Delete, sin acción de edición. El perfil pidió CAPTCHA, que se reinició dos veces sin dejar avanzar. Se pidió al titular realizar la sustitución en la app si aparece Editar publicación. No se eliminó ni duplicó el video."
-    },
+    "verificacion_etiqueta_ia": "Toggle IA activado y verificado en el compositor de Buffer antes del envío de reemplazo; no se comprobó de forma independiente la etiqueta visible después.",
+    "verificacion": "Buffer Sent registró 03:02 (Argentina). TikTok Studio mostró el reemplazo de 01:06 en Everyone, la descripción vigente y la URL nueva. En Studio solo estaban la bienvenida y el nuevo EP001; el anterior ya no aparecía tras su eliminación.",
+    "metricas_inmediatas": null,
+    "descripcion_vigente": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com).\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
     "solicitud_descripcion_0255": {
-      "estado": "pendiente_sin_editar",
+      "estado": "resuelta_por_reposicion_verificada",
       "fecha_local": "2026-12-22, 02:54–02:55 (Argentina)",
       "descripcion_objetivo": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
       "alcance": "Reemplazar solo la línea de música por título y autor. Sin texto ni URL de créditos, sin licencia ni mención de voz sintética en la descripción; mantener etiqueta de IA. Esta solicitud no sustituye la descripción vigente verificada hasta comprobar el cambio.",
-      "evidencia": "TikTok Studio web no ofreció editar y el CAPTCHA del perfil se reinició dos veces sin progreso. Buffer documenta que no edita publicaciones enviadas. Upload-Post no incluye TikTok en su plan gratuito y no se comprobó una función de edición del video existente; no se contrató. La edición queda a cargo de Intellecta si se habilita un acceso legítimo; no repetir el intento bloqueado, delegarlo al titular, borrar ni volver a publicar."
-    }
+      "evidencia": "No se editó el post anterior: fue retirado y sustituido. En TikTok Studio se verificó el nuevo ID, la descripción coincidente con Instagram y una sola publicación vigente de EP001.",
+      "descripcion_verificada": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com).\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido"
+    },
+    "historico": [
+      {
+        "estado": "eliminado_verificado",
+        "id_publico": "7721999769891147028",
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7721999769891147028",
+        "envios": 1,
+        "visibilidad": "Everyone",
+        "ai_generated_configurado": true,
+        "verificacion": "Buffer Sent y Go to Live Post; TikTok Studio confirmó 01:06, Everyone, cuenta, fecha y descripción.",
+        "metricas_inmediatas": {
+          "vistas": 0,
+          "likes": 0,
+          "comentarios": 0
+        },
+        "edicion_descripcion": {
+          "estado": "pendiente_sin_editar",
+          "solicitud": "Aplicar el mismo cambio de una línea verificado en Instagram sin alterar el resto ni quitar el etiquetado de IA.",
+          "descripcion_objetivo": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com). Créditos: https://github.com/JFCrypT/Intellecta/blob/main/CREDITOS.md\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
+          "evidencia": "TikTok Studio web mostraba Pin, Download y Delete, sin acción de edición. El perfil pidió CAPTCHA, que se reinició dos veces sin dejar avanzar. Se pidió al titular realizar la sustitución en la app si aparece Editar publicación. No se eliminó ni duplicó el video."
+        },
+        "solicitud_descripcion_0255": {
+          "estado": "pendiente_sin_editar",
+          "fecha_local": "2026-12-22, 02:54–02:55 (Argentina)",
+          "descripcion_objetivo": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
+          "alcance": "Reemplazar solo la línea de música por título y autor. Sin texto ni URL de créditos, sin licencia ni mención de voz sintética en la descripción; mantener etiqueta de IA. Esta solicitud no sustituye la descripción vigente verificada hasta comprobar el cambio.",
+          "evidencia": "TikTok Studio web no ofreció editar y el CAPTCHA del perfil se reinició dos veces sin progreso. Buffer documenta que no edita publicaciones enviadas. Upload-Post no incluye TikTok en su plan gratuito y no se comprobó una función de edición del video existente; no se contrató. La edición queda a cargo de Intellecta si se habilita un acceso legítimo; no repetir el intento bloqueado, delegarlo al titular, borrar ni volver a publicar."
+        },
+        "fecha_envio_local": "2026-12-22T02:43:00-03:00",
+        "publicacion_vigente": false,
+        "descripcion_publicada": "¿Cómo evitás que un péndulo invertido se caiga? 🤔\n\nUn PID combina las acciones proporcional, integral y derivativa para corregir el ángulo. Mirá la diferencia entre el lazo abierto y el lazo cerrado en esta simulación.\n\n¿Qué pasaría si cambiáramos las ganancias?\n\nMúsica: «Newer Wave», Kevin MacLeod (incompetech.com), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (recorte y mezcla). Narración sintética.\n\n#Intellecta #ControlPID #Ingeniería #Automatización #PénduloInvertido",
+        "verificacion_retiro": "ID ausente de TikTok Studio tras su eliminación; no contar como publicación vigente ni sumar sus métricas al reemplazo."
+      }
+    ]
   },
   "publicidad_paga": false,
   "medios_en_git": false

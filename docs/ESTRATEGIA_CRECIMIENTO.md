@@ -17,7 +17,7 @@ Ejemplo orientativo para un episodio futuro, no para la pieza inaugural: «¿Có
 
 ## Línea base comprobada: EP001
 
-El primer episodio final se publicó una sola vez por plataforma vía Buffer web Free y se verificó en [Instagram](https://www.instagram.com/reel/DhPVB3cAnew/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7721999769891147028) el 22/12/2026 a las 02:43 (Argentina). TikTok Studio mostraba 0 vistas en ese instante: es una observación inicial, no un resultado de alcance posterior. No hay una serie de episodios comparables ni conclusiones de rendimiento. No se usaron anuncios. Las lecturas de 24 h, 72 h y 7 días se documentan cuando están disponibles; no inventarlas ni presentarlas como automatizadas o ya recogidas.
+El primer episodio final se verificó en [Instagram](https://www.instagram.com/reel/DhPVB3cAnew/) tras el envío inicial del 22/12/2026 a las 02:43 (Argentina). El [TikTok vigente](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370) es el reemplazo de las 03:02 con la descripción corregida; el anterior se retiró y no se cuenta como publicación vigente. Sus 0 vistas iniciales correspondían al post retirado, no al nuevo. Para TikTok, medir a partir de las 03:02. No hay una serie de episodios comparables ni conclusiones de rendimiento y no se usaron anuncios. Documentar lecturas de 24 h, 72 h y 7 días cuando estén disponibles; no inventarlas ni presentarlas como automatizadas.
 
 ## Medición por plataforma
 

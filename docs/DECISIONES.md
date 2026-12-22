@@ -53,7 +53,7 @@ Conservar Orpheus Rioplatense 1795, GGUF Q4_K_M, `male`, en inferencia remota di
 
 ## 22/12/2026 — publicación comprobada y revisión de documentación
 
-EP001 aprobó por QA perceptivo automatizado real de audio (no escucha humana) triangulado con controles científicos, técnicos, ASR, visuales y derechos. Se corrigió música y mezcla: Newer Wave, Kevin MacLeod, CC BY 4.0; el recorte usado en EP001 está aprobado y no acredita automáticamente toda la pista para otros videos. El 22/12 a las 02:43 se publicó y verificó en Instagram y TikTok mediante Buffer Free. [Recibos](PUBLICACIONES.md). No duplicar.
+EP001 aprobó por QA perceptivo automatizado real de audio (no escucha humana) triangulado con controles científicos, técnicos, ASR, visuales y derechos. Se corrigió música y mezcla: Newer Wave, Kevin MacLeod, CC BY 4.0; el recorte usado en EP001 está aprobado y no acredita automáticamente toda la pista para otros videos. El 22/12 a las 02:43 se publicó inicialmente en Instagram y TikTok mediante Buffer Free. Instagram conserva su URL; el TikTok vigente es el reemplazo de las 03:02 con la descripción corregida y el post anterior retirado. [Recibos](PUBLICACIONES.md). No duplicar.
 
 El propietario ordenó revisar integralmente README y documentación luego de publicar, eliminar obsolescencias de la operación vigente y recién continuar EP002. Mantener documentos históricos claramente rotulados. Ziegler–Nichols para sintonización PID queda en pendientes como EP030 fuera de los 29 iniciales, sin alterar EP002. Dot Cloud y Buffer Free son herramientas realmente usadas; GitHub Actions solo valida, dashboard aún prototipo no hospedado. El código de simulación no publica.
 
