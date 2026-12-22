@@ -40,4 +40,4 @@ python -m scripts.verificar_asr_video \
 
 Para repetir el recorte de escena 3, agregar `--escena 3 --recorte-voz` y usar otro nombre de salida. El comando requiere Python, FFmpeg/ffprobe, dependencias de voz y un snapshot local. `--revision` etiqueta el resultado; no comprueba el origen del snapshot.
 
-**Estado: cuarentena.** No hay aprobación perceptiva de esta mezcla ni del acento, pronunciación o naturalidad. No publicar ni avanzar a otro episodio. El MP4, los stems y el MP3 no están en Git.
+**Estado de esta revisión inicial:** no seleccionada como final. La aprobación automatizada se documenta para la [variante atenuada](QA_FINAL_EP001.md). No publicar este corte. MP4, stems y MP3 permanecen fuera de Git.

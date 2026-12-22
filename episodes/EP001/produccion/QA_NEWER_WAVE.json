@@ -2,7 +2,7 @@
   "episodio": "EP001",
   "fecha": "2026-12-22",
   "version": "revision_privada_newer_wave",
-  "estado": "cuarentena",
+  "estado": "revision_inicial_no_seleccionada",
   "archivo": {
     "sha256": "acaadf4c9cd6cab656a29b223289cc0b991074c25442e8ce152829832cd2da98",
     "nombre": "Intellecta_EP001_PID_Newer_Wave_revision.mp4",
@@ -468,5 +468,6 @@
     "ejecutadas": 91,
     "aprobadas": 88,
     "omitidas": 3
-  }
+  },
+  "decision_vigente": "QA_FINAL_EP001.md"
 }

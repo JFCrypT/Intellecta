@@ -21,6 +21,8 @@
 
 **Créditos y divulgación:** identificar la narración como voz sintética de catálogo y aplicar el etiquetado de IA cuando corresponda. Conservar el crédito del ajuste rioplatense, del corpus SLR61 con enlace y CC BY-SA 4.0, y el crédito musical separado. El permiso documental no aprueba acento, naturalidad, semejanza acústica ni el montaje.
 
+La decisión final corresponde a la [variante Newer Wave atenuada](QA_FINAL_EP001.md). Las instrucciones siguientes reconstruyen el montaje previo que sirve de insumo para esa atenuación.
+
 ## Reproducción del montaje de revisión
 
 En un entorno remoto autorizado con Python, FFmpeg, Inter y las dependencias de `requirements*.txt`:

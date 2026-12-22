@@ -1,10 +1,10 @@
 # Catálogo editorial de Intellecta — v0.11 — preparación
 
-29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **0/29 aprobados para publicación**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
+29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **1/29 aprobados para publicación**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
-| EP001 | Control | Péndulo invertido y PID | Simulación, fuerzas y ganancias con unidades | Revisión con marca: inspección visual aprobada; QA auditivo pendiente, no publicable | Alta |
+| EP001 | Control | Péndulo invertido y PID | Simulación, fuerzas y ganancias con unidades | QA aprobado en variante Newer Wave atenuada; publicación pendiente de confirmar | Alta |
 | EP002 | Electrónica | Circuitos RC, RL y RLC | EDO, orden, estados, amortiguamiento | Guion vigente y renderer; voz y música pendientes | Alta |
 | EP003 | Matemáticas | Atractor de Lorenz | Trayectorias y sensibilidad a condiciones iniciales | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP004 | Control | Filtro de Kalman | Estimación con mediciones ruidosas | Guion editorial v0.11; render y narración pendientes | Normal |
@@ -33,6 +33,12 @@
 | EP027 | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP028 | Ciberseguridad industrial | Safety vs. Security | Riesgos accidentales y deliberados | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP029 | Automatización / control | PID en PLC | Horno, discretización, Ladder/ST y anti-windup | Guion editorial v0.11; render y narración pendientes | Alta |
+
+## Pendientes posteriores al catálogo inicial
+
+| ID reservado | Área | Tema | Alcance propuesto | Estado |
+|---|---|---|---|---|
+| EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de controladores PID | Comparar los métodos de respuesta al escalón y ganancia última en una simulación educativa; discutir límites prácticos, márgenes y precauciones. Validar fuentes originales y supuestos cuando se produzca. | Pendiente, sin guion ni render; fuera de los 29 iniciales. |
 
 ## Criterios de producción
 
