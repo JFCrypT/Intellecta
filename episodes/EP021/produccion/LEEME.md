@@ -47,3 +47,7 @@ Usar Orpheus Rioplatense 1795 y pista distinta a EP001 con licencia y crédito v
 ## Conformidad con el corte de revisión · 22/12/2026, 04:27 (Argentina)
 
 El propietario expresó conformidad con la dirección del corte privado de revisión de EP021 (73 s, SHA-256 `6e0a27e2b24088caa9b6d2f536dd111386f15245708faa0a0781f4b4de5dab48`). Autorizó corregir autónomamente lo necesario según sus criterios y publicar el corte definitivo en Instagram y TikTok una vez superados los controles vigentes, sin otra confirmación rutinaria. Esta conformidad no aprueba por sí sola el audio, el QA técnico, los derechos ni el corte definitivo; tampoco confirma publicación.
+
+## Corte final y verificación en redes · 22/12/2026, 04:58 (Argentina)
+
+Corte de **73,50 s** aprobado y confirmado en [Instagram](https://www.instagram.com/reel/DhPkRKoPxt7/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401). El [QA final](QA_FINAL_EP021.md) identifica el MP4 exacto y sus límites; los [recibos](PUBLICACION.json) no acreditan métricas aún. El MP4 se entregó en privado. Sus recursos se preservan para el lote (2/5 aprobados); no se envió un ZIP de lote ni se subieron medios a Git.

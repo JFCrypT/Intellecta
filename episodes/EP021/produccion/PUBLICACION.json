@@ -1,0 +1,46 @@
+{
+  "episodio": "EP021",
+  "version": "Tanque automático; corte definitivo aprobado",
+  "sha256_mp4_aprobado": "a6346a4f08960d4c479dd236e8d0b2a9593611be82b76ff4c676636667855b0f",
+  "bytes_mp4": 3333666,
+  "duracion_s": 73.5,
+  "cuadros": 2205,
+  "cuenta": "@intellecta.knowledge",
+  "fecha_envio_local": "2026-12-22T04:56:00-03:00",
+  "precision_fecha": "minuto",
+  "integracion": "Buffer Free web, compositor multicanal",
+  "descripcion": "¿Cómo hace un PLC para llenar un tanque sin que nadie toque un botón? 💧\n\nDos sensores detectan los niveles mínimo y máximo. El PLC abre la válvula cuando el agua baja del mínimo, mantiene el llenado y la cierra al alcanzar el máximo. Mirá la misma lógica en Ladder y Structured Text.\n\n¿En qué otro proceso aplicarías esta lógica?\n\nMúsica: «Twilight Echo (No Synth Lead)», Scott Buckley.\n\n#Intellecta #PLC #AutomatizaciónIndustrial #Ingeniería #Ladder",
+  "instagram": {
+    "estado": "publicado_verificado",
+    "id_publico": "DhPkRKoPxt7",
+    "url": "https://www.instagram.com/reel/DhPkRKoPxt7/",
+    "envios": 1,
+    "buffer_sent_local": "2026-12-22T04:57:00-03:00",
+    "tipo": "Reel",
+    "ai_generated_configurado": true,
+    "ai_content_visible": true,
+    "verificacion": "Buffer Sent y Reel nativo verificado con caption literal y etiqueta AI content.",
+    "metricas": null
+  },
+  "tiktok": {
+    "estado": "publicado_verificado",
+    "id_publico": "7722034055000198401",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401",
+    "envios": 1,
+    "verificacion_local": "2026-12-22T04:58:00-03:00",
+    "visibilidad": "Everyone",
+    "duracion_en_studio": "01:13",
+    "ai_generated_configurado": true,
+    "ai_content_visible": null,
+    "verificacion": "Buffer indicó Sending inicialmente. TikTok Studio confirmó publicación nativa, Everyone, 01:13, caption literal e ID 7722034055000198401. La opción AI-Generated se verificó activada antes del envío; no se comprobó aparte la etiqueta visible. No se reenvió.",
+    "metricas": null
+  },
+  "entregas": {
+    "mp4_individual_entregado_privadamente": true,
+    "sha256_zip_de_recursos_privado": "a942903f906114ae9a96b76b73dc90fd1fa7abf9904acf5fe019c348ac432d35",
+    "entradas_zip": 16,
+    "lote_entregado": false
+  },
+  "medios_en_git": false,
+  "publicidad_paga": false
+}

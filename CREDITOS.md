@@ -18,3 +18,8 @@ Cada episodio incluye aquí la información completa de atribución. Los título
 - Referencia pedagógica: [University of Michigan, Control Tutorials for MATLAB and Simulink: Inverted Pendulum – PID Controller Design](https://ctms.engin.umich.edu/CTMS/?example=InvertedPendulum&section=ControlPID). La simulación, el guion y la animación de este video son de Intellecta.
 - Narración: [Orpheus Rioplatense 1795](https://huggingface.co/marianbasti/Llama-3.2-3B-Orpheus-Rioplatense-1795), con [cuantización de mradermacher](https://huggingface.co/mradermacher/Llama-3.2-3B-Orpheus-Rioplatense-1795-GGUF). Corpus de entrenamiento publicado: [OpenSLR SLR61](https://www.openslr.org/61/), Google / Guevara-Rukoz et al., [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). El episodio no incorpora grabaciones del corpus.
 - [Fuentes y derechos del episodio](episodes/EP001/produccion/FUENTES_Y_DERECHOS.md) y [revisión del corte final](episodes/EP001/produccion/QA_FINAL_EP001.md).
+
+## EP021 · PLC y llenado automático de un tanque
+
+- **Música:** *Twilight Echo (No Synth Lead)*, Scott Buckley, [ficha oficial](https://www.scottbuckley.com.au/library/twilight-echo/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Recorte desde 34 s, nivel adaptado y mezcla con narración. Los créditos completos y los enlaces se muestran en el video.
+- **Fuentes y otros créditos:** [documentación técnica, voz y licencias](episodes/EP021/produccion/FUENTES_Y_DERECHOS.md) y [QA del corte final](episodes/EP021/produccion/QA_FINAL_EP021.md).

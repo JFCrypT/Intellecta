@@ -2,7 +2,7 @@
 
 ## Estado vigente · 22/12/2026
 
-Antes de cerrar los 29 episodios iniciales, aprobar **al menos diez pistas distintas** disponibles con evidencia de derechos, archivo y revisión perceptiva del fragmento/montaje. Un título encontrado, una licencia publicada o una descarga no equivalen a aprobación. El hito musical no detiene la publicación de un episodio que ya cumple sus propios controles. Al corte, **un recorte aprobado y usado: M14, Newer Wave en EP001**; no hay diez pistas aprobadas.
+Antes de cerrar los 29 episodios iniciales, aprobar **al menos diez pistas distintas** disponibles con evidencia de derechos, archivo y revisión perceptiva del fragmento/montaje. Un título encontrado, una licencia publicada o una descarga no equivalen a aprobación. El hito musical no detiene la publicación de un episodio que ya cumple sus propios controles. Al corte, **dos recortes aprobados y usados:** M14, Newer Wave en EP001, y M03, Twilight Echo (No Synth Lead) en EP021; el objetivo se mantiene en diez pistas.
 
 Priorizar synthwave instrumental enérgica y luminosa con groove, sin voz cantada ni leads que compitan con el narrador. Rotar títulos y autores; no repetir pista en episodios consecutivos. Las cortinas de v0.7–0.9 quedan como material histórico de regresión, no se usan en finales.
 
@@ -10,7 +10,7 @@ Priorizar synthwave instrumental enérgica y luminosa con groove, sin voz cantad
 |---|---|---|---|---|
 | M01 | Electric Dreams | Scott Buckley | https://www.scottbuckley.com.au/library/electric-dreams/ | Usada en revisión privada anterior; no aprobada para publicación |
 | M02 | Neon | Scott Buckley | https://www.scottbuckley.com.au/library/neon/ | Candidata |
-| M03 | Twilight Echo | Scott Buckley | https://www.scottbuckley.com.au/library/twilight-echo/ | Candidata |
+| M03 | Twilight Echo (No Synth Lead) | Scott Buckley | https://www.scottbuckley.com.au/library/twilight-echo/ | Recorte desde 34 s aprobado solo en la mezcla final de EP021 |
 | M04 | Initial Commit | Neon Husky | https://neonhusky.dev/tracks/initial-commit/ | Candidata |
 | M05 | First Push | Neon Husky | https://neonhusky.dev/tracks/first-push/ | Candidata |
 | M06 | Push to Origin | Neon Husky | https://neonhusky.dev/tracks/push-to-origin/ | Candidata |
@@ -34,3 +34,7 @@ Priorizar synthwave instrumental enérgica y luminosa con groove, sin voz cantad
 ## M14 · evidencia de EP001
 
 En el [QA final](../episodes/EP001/produccion/QA_FINAL_EP001.md) se aprobó el recorte [Newer Wave, Kevin MacLeod](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000024) de **0–66 s**, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), usando atenuación de fondo, ducking, fundidos y mezcla mono. CLAP favoreció synthwave enérgica e instrumental sin canto en 6/6 ventanas del recorte; el descriptor no fue concluyente como medidor de prominencia. Se seleccionó la mezcla atenuada tras contrastar voz/fondo y revisar la señal real. Resultado: −18,1 LUFS integrados, −1,8 dBTP, voz 23,8777 dB RMS por encima de música durante habla. Fue revisión perceptiva automatizada, no escucha humana. [Procedencia, hash y atribución](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md).
+
+## M03 · evidencia de EP021
+
+Recorte desde 34 s, con ajuste de nivel y mezcla con narración. En el AAC final: −18,7 LUFS, −3,2 dBTP y voz 23,56 dB por encima de música durante actividad vocal. CLAP favoreció synthwave instrumental enérgico en 6/6 ventanas de pista aislada, con controles imperfectos; el QA trianguló evidencia y no fue escucha humana. [Fuentes/derechos](../episodes/EP021/produccion/FUENTES_Y_DERECHOS.md) y [QA final](../episodes/EP021/produccion/QA_FINAL_EP021.md). No extrapolar el resultado a otra edición de la pista.
