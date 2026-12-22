@@ -1,5 +1,5 @@
 # Intellecta — Motor de voz rioplatense y montaje EP001 v0.2
-> Registro histórico. La selección femenina provisional queda reemplazada por la preferencia masculina rioplatense; ver docs/VOZ_MASCULINA.md.
+> Registro histórico. Sigue vigente el mismo Orpheus Rioplatense 1795 en voz de catálogo `male`, sin referencia ni clonación; ver [decisión vigente](VOZ_MASCULINA.md) y [revisión documental de derechos](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md). La muestra `female` y sus pendientes corresponden solo a este piloto.
 Fecha: 21/12/2026
 
 ## Estado

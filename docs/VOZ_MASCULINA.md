@@ -2,9 +2,9 @@
 
 La identidad sonora objetivo se fija por decisión expresa del propietario: **voz sintética masculina rioplatense, es-AR**, natural y profesional. No se clona ninguna voz ni se utilizan grabaciones personales. La narración femenina de v0.2 permanece como evidencia histórica, no como candidata a publicación.
 
-## Adaptador experimental
+## Motor seleccionado · 22/12/2026
 
-El modelo Orpheus Rioplatense 1795 (GGUF) usa ahora el identificador por defecto `male`; `female` solo conserva la capacidad de reproducir la prueba histórica. Esta etiqueta condiciona el modelo; no acredita por sí sola género percibido ni acento. Se requiere comprobar cada toma y la consistencia entre episodios. Las voces candidatas y políticas de licencia se documentan en VOZ_ORPHEUS.md y VOZ.md.
+El modelo Orpheus Rioplatense 1795 (GGUF) usa ahora el identificador por defecto `male`; `female` solo conserva la capacidad de reproducir la prueba histórica. Esta etiqueta condiciona el modelo; no acredita por sí sola género percibido ni acento. Se requiere comprobar cada toma y la consistencia entre episodios. Se mantiene este motor por decisión del propietario, en síntesis remota directa y sin cambiar de proveedor. Las pruebas de otras voces son históricas, no alternativas autorizadas. La [revisión de derechos de EP001](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md) separa las licencias públicas, los términos de acceso no verificados y el QA auditivo todavía pendiente. La narración nueva requiere créditos, divulgación de síntesis cuando aplique y ningún clip del corpus o peso redistribuido.
 
 Prueba de voz en cómputo remoto autorizado (no ejecutar en la notebook):
 
