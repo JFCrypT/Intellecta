@@ -15,7 +15,7 @@
 
 ## Próximos hitos
 
-1. Ambos destinos de EP032 verificados. Por decisión expresa del propietario, EP030 es el único activo: guion/renderer/modelos revisados por indicación de las 14:19–14:22 AR, con plantas independientes, tabla 8-1/8-2 de Ogata, búsqueda sólo P y período por cinco picos simulados. Fotogramas revisados sujetos a aprobación expresa antes de voz/montaje. EP029 queda diferido con PR #37 intacto hasta nueva indicación. Continúa 2/29 originales, lote 3/5.
+1. Ambos destinos de EP032 verificados. Por decisión expresa del propietario, EP030 es el único activo: guion/renderer/modelos revisados por indicación de las 14:19–14:22 AR, con plantas independientes, tabla 8-1/8-2 de Ogata, búsqueda sólo P y período por cinco picos simulados. Fotogramas de PR #45 aprobados a las 14:30 AR. Por indicación posterior, escena Arduino adicional pendiente de su aprobación antes de voz/montaje de la versión ampliada. EP029 queda diferido con PR #37 intacto hasta nueva indicación. Continúa 2/29 originales, lote 3/5.
 2. Mantener y ampliar catálogo musical aprobado hasta mínimo diez pistas distintas, mismo criterio de calidad y licencias.
 3. Entregar primer ZIP cuando haya cinco finales aprobados no entregados, con independencia de sus IDs; mantener recibos, métricas y la estrategia orgánica sin promociones pagas.
 4. Mejorar persistencia y recuperación de la producción vigente con los recursos autorizados, sin depender del equipo del propietario. El dashboard se mantiene reservado y no es un hito activo.

@@ -33,7 +33,7 @@ class TestZN(unittest.TestCase):
             self.assertAlmostEqual(r.kd/r.td,r.kp)
     def test_visual_y_cobertura(self):
         self.assertEqual(len(v.CUES),len(v.HEAD))
-        self.assertEqual(v.DURATION,78)
+        self.assertEqual(v.DURATION,84)
         for j,c in enumerate(v.CUES):
             self.assertEqual(v.frame(6*j+3).size,(1080,1920))
             self.assertLessEqual(len(wrap(c[2],780,42)),4)
@@ -50,3 +50,8 @@ class TestZN(unittest.TestCase):
         lineas=[line for line in source.splitlines() if "·" in line]
         self.assertTrue(lineas)
         self.assertTrue(all("Kd·s" in line or "Kp · Td" in line for line in lineas))
+
+    def test_fotograma_arduino(self):
+        self.assertIn("Arduino UNO",v.HEAD[11][0])
+        self.assertIn("Serial Plotter",v.CUES[11][2])
+        self.assertEqual(v.frame(71.8).size,(1080,1920))

@@ -44,8 +44,12 @@ Ya tenés los tres parámetros para programar el PID. Por ejemplo, en un microco
 
 12
 00:01:06,000 --> 00:01:12,000
-Son métodos diferentes: uno usa respuesta en lazo abierto; el otro busca una oscilación sostenida con control proporcional.
+En Arduino, leés cinco picos del Serial Plotter y calculás el período promedio. Con Ku y Tu, el código obtiene las ganancias.
 
 13
 00:01:12,000 --> 00:01:18,000
+Son métodos diferentes: uno usa respuesta en lazo abierto; el otro busca una oscilación sostenida con control proporcional.
+
+14
+00:01:18,000 --> 00:01:24,000
 Si no existe la oscilación sostenida, el segundo método no aplica. Ambos ajustes requieren validación posterior. Los ensayos son simulados.

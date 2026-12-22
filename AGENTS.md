@@ -23,3 +23,5 @@ Antes de trabajar, leer íntegramente `docs/Intellecta_Prompt_Maestro_v3.0.md`, 
 - EP030, precisión del propietario (22/12, 14:19–14:22 AR): seguir Ogata, 5.ª ed., tablas 8-1/8-2 y contrastar con tutoriales universitarios. Método 1: curva en S, tangente en inflexión, planta unitaria, Kp=1,2T/L. Método 2: Ki=Kd=0 desde el inicio; variar sólo Kp, identificar oscilación sostenida, Ku y Tu, luego Kp=0,6Ku, Ti=Tu/2, Td=Tu/8, Ki=Kp/Ti y Kd=Kp·Td. Usar ejemplos simulados independientes, no mezclar ensayos y no publicar datos/código del informe privado. Nueva aprobación visual requerida.
 
 - Notación gráfica de ecuaciones (22/12, 14:26 AR): reservar el punto centrado «·» para multiplicación matemática; separar títulos, etiquetas, parámetros independientes y ejemplos mediante dos puntos, punto y coma, comas inequívocas o saltos de línea. Aplicar en EP030 y los episodios siguientes, verificar en fotogramas y QA.
+
+- EP030, 22/12, 14:30 AR: el dueño aprobó PR #45 y pidió escena adicional Arduino UNO/Serial Plotter; mostrarla por separado antes de producir versión ampliada. Usar datos simulados y código didáctico propio, no firmware experimental privado.
