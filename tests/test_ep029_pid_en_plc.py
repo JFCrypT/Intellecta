@@ -66,3 +66,15 @@ class EP029PID(unittest.TestCase):
             u=ld.evaluar_ld(80,pv,pv,i)
             p=m.paso_pid(pv,pv,i,80)
             self.assertEqual(u,p)
+
+    def test_contactos_y_bobina_reproducen_rangos_y_signos(self):
+        for bruta,delta,esperado in (
+            (0,4,True),(100,4,True),(101,-2,True),(101,2,False),
+            (-1,2,True),(-1,-2,False),(101,0,False),(-1,0,False)):
+            reg={"Ts":.5,"Bruta":bruta,"DeltaI":delta,"0":0.,"100":100.}
+            self.assertEqual(ld.banderas_y_permiso(reg),esperado)
+            self.assertEqual(reg["PuedeIntegrar"],esperado)
+            self.assertTrue(reg["MuestraOK"])
+        reg={"Ts":0,"Bruta":70,"DeltaI":-2,"0":0.,"100":100.}
+        self.assertFalse(ld.banderas_y_permiso(reg))
+        self.assertFalse(reg["MuestraOK"])

@@ -16,8 +16,10 @@ END_VAR
 VAR
     E, P, I, D, DeltaI, ICandidato, Bruta, PVAnterior : REAL;
     Inicializado : BOOL := FALSE;
+    MuestraOK, LimAlta, LimBaja, DeltaNeg, DeltaPos, PuedeIntegrar : BOOL;
 END_VAR
-IF Ts > 0.0 THEN
+MuestraOK := Ts > 0.0;
+IF MuestraOK THEN
     IF NOT Inicializado THEN
         PVAnterior := PV;
         I := 0.0;
@@ -29,14 +31,20 @@ IF Ts > 0.0 THEN
     DeltaI := Ki * E * Ts;
     ICandidato := I + DeltaI;
     Bruta := P + ICandidato + D;
-    IF ((Bruta >= 0.0) AND (Bruta <= 100.0)) OR
-       ((Bruta > 100.0) AND (DeltaI < 0.0)) OR
-       ((Bruta < 0.0) AND (DeltaI > 0.0)) THEN
+    LimAlta := Bruta > 100.0;
+    LimBaja := Bruta < 0.0;
+    DeltaNeg := DeltaI < 0.0;
+    DeltaPos := DeltaI > 0.0;
+    PuedeIntegrar := (NOT LimAlta AND NOT LimBaja) OR
+                      (LimAlta AND DeltaNeg) OR
+                      (LimBaja AND DeltaPos);
+    IF PuedeIntegrar THEN
         I := ICandidato;
     END_IF;
     U := LIMIT(0.0, P + I + D, 100.0); // pedido limitado
     PVAnterior := PV;
 ELSE
+    PuedeIntegrar := FALSE;
     U := 0.0;
 END_IF;
 END_FUNCTION_BLOCK
