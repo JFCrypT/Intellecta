@@ -9,16 +9,16 @@ CUES=cues(GUION); DURATION=CUES[-1][1]; MINIMO_ESCENA=5.
 AZUL="#67B9FF"; ROJO="#FFA095"; PANEL="#0B202B"
 HEAD=(
  ("Ziegler–Nichols: dos métodos","Dos procedimientos de sintonización de PID"),
- ("Método 1 · curva de reacción","LAZO ABIERTO · escalón unitario"),
- ("Método 1 · tangente en la S","LAZO ABIERTO · punto de inflexión"),
- ("Método 1 · ajuste PID","CURVA DE REACCIÓN · Ogata, tabla 8-1"),
- ("Método 1 · ganancias PID","De la forma ideal a la forma paralela"),
- ("Método 2 · sólo proporcional","LAZO CERRADO · Ki = 0, Kd = 0"),
- ("Método 2 · buscar Kᵤ","Aumentar Kp hasta oscilación sostenida"),
- ("Método 2 · medir Tᵤ","Período de oscilación sostenida"),
- ("Método 2 · ajuste PID","GANANCIA ÚLTIMA · Ogata, tabla 8-2"),
- ("Método 2 · ganancias PID","Conversión a forma paralela"),
- ("Método 2 · implementación","Ganancias sintonizadas en el algoritmo PID"),
+ ("Método 1: curva de reacción","LAZO ABIERTO: escalón unitario"),
+ ("Método 1: tangente en la S","LAZO ABIERTO: punto de inflexión"),
+ ("Método 1: ajuste PID","CURVA DE REACCIÓN: Ogata, tabla 8-1"),
+ ("Método 1: ganancias PID","De la forma ideal a la forma paralela"),
+ ("Método 2: sólo proporcional","LAZO CERRADO: Ki = 0, Kd = 0"),
+ ("Método 2: buscar Kᵤ","Aumentar Kp hasta oscilación sostenida"),
+ ("Método 2: medir Tᵤ","Período de oscilación sostenida"),
+ ("Método 2: ajuste PID","GANANCIA ÚLTIMA: Ogata, tabla 8-2"),
+ ("Método 2: ganancias PID","Conversión a forma paralela"),
+ ("Método 2: implementación","Ganancias sintonizadas en el algoritmo PID"),
  ("Dos métodos independientes","Primero lazo abierto; segundo lazo cerrado"),
  ("Punto de partida, no receta","Validar desempeño, límites y seguridad"),
 )
@@ -32,7 +32,7 @@ def _conectar(d,a,b,color=TEAL):
 
 def _diagrama(d,cerrado):
     caja(d,(72,425,998,672),PANEL)
-    txt(d,(97,444),"LAZO CERRADO · SOLO P" if cerrado else "LAZO ABIERTO · ESCALÓN EN EL MANDO",28,TEAL,True)
+    txt(d,(97,444),"LAZO CERRADO: SOLO P" if cerrado else "LAZO ABIERTO: ESCALÓN EN EL MANDO",28,TEAL,True)
     if cerrado:
         txt(d,(96,523),"Consigna",25,WHITE,True)
         _conectar(d,(210,545),(276,545))
@@ -55,7 +55,7 @@ def _diagrama(d,cerrado):
         linea(d,[(288,577),(296,566),(304,577)],AZUL,4)
         txt(d,(253,517),"+",21,WHITE,True)
         txt(d,(312,572),"−",23,WHITE,True)
-        txt(d,(573,637),"medición · Ki = Kd = 0 en búsqueda",23,AZUL,True,anchor="mm")
+        txt(d,(573,637),"Medición (Ki = Kd = 0 durante la búsqueda)",23,AZUL,True,anchor="mm")
     else:
         txt(d,(113,617),"El controlador no corrige durante la medición.",28,MUTED)
 
@@ -101,7 +101,7 @@ def _abierto(d,p,tangente):
             txt(d,((x+xx)/2,y-42),s,26,col,True,anchor="mm")
         X,Y=xy(m.INFLEXION,m.escalon(m.INFLEXION));d.ellipse((X-8,Y-8,X+8,Y+8),fill=TEAL,outline=WHITE)
         txt(d,(X+12,Y+18),"Inflexión",21,TEAL,True)
-        _nota(d,f"L = {_f(m.L)} s · T = {_f(m.T)} s","Cortes de la tangente: y = 0 e y = 1.")
+        _nota(d,f"L = {_f(m.L)} s; T = {_f(m.T)} s","Cortes de la tangente: y = 0 e y = 1.")
     else:
         _nota(d,"G₁(s) = 1/(s + 1)³","Ganancia unitaria. Escalón en lazo abierto.")
 
@@ -110,10 +110,10 @@ P10=m.muestreo(10,12)
 
 def _critico(d,p,escena):
     if escena==5:
-        _plot(d,"Salida ante escalón · control P",0,1.8,12,
+        _plot(d,"Salida ante escalón: control P",0,1.8,12,
               [(0,"0"),(3,"3"),(6,"6"),(9,"9"),(12,"12")],[(0,"0"),(1,"1")],
               [([(float(x),float(y)) for x,y in zip(*P6) if x<=max(.1,12*p)],AZUL,5)])
-        _nota(d,"Ki = 0 · Kd = 0  (Ti = ∞ · Td = 0)","Ejemplo 2: G₂(s) = 6/[(s+1)(s+2)(s+3)].")
+        _nota(d,"Ki = 0; Kd = 0  (Ti = ∞; Td = 0)","Ejemplo 2: G₂(s) = 6/[(s+1)(s+2)(s+3)].")
         return
     if escena==6:
         end=max(.1,12*(p-.2)/.8)
@@ -124,12 +124,12 @@ def _critico(d,p,escena):
               [(0,"0"),(3,"3"),(6,"6"),(9,"9"),(12,"12")],[(0,"0"),(1,"1")],rows)
         txt(d,(100,765),"Kp = 6: amortiguada",25,AZUL,True)
         if p>=.2: txt(d,(518,765),"Kp = 10: sostenida",25,AMBER,True)
-        _nota(d,"Kᵤ = 10 · en la frontera" if p>=.8 else "Ensayos con Kp creciente","Sólo se aumenta Kp; Ki y Kd permanecen en cero.")
+        _nota(d,"Kᵤ = 10 (en la frontera)" if p>=.8 else "Ensayos con Kp creciente","Sólo se aumenta Kp; Ki y Kd permanecen en cero.")
         return
     xmax=12.
     seq=[(float(x),float(y)) for x,y in zip(m.TS,m.YS) if x<=xmax]
     # Cinco puntos detectados en muestras de la respuesta simulada.
-    xy=_plot(d,"Oscilación sostenida · 5 picos",0,2.05,xmax,
+    xy=_plot(d,"Oscilación sostenida: 5 picos",0,2.05,xmax,
          [(0,"0"),(3,"3"),(6,"6"),(9,"9"),(12,"12")],[(0,"0"),(1,"1"),(2,"2")],[(seq,AMBER,4)])
     for j,i in enumerate(m.PICOS):
         X,Y=xy(m.TS[i],m.YS[i]);d.ellipse((X-6,Y-6,X+6,Y+6),fill=TEAL,outline=WHITE)
@@ -159,7 +159,7 @@ def _receta(d,metodo):
         formulas=("Kp = 0,6 Kᵤ","Ti = Tᵤ/2","Td = Tᵤ/8")
         r=m.ULTIMA
     caja(d,(72,426,998,625),PANEL)
-    txt(d,(100,450),f"MÉTODO {metodo} · {nombre}",31,TEAL,True)
+    txt(d,(100,450),f"MÉTODO {metodo}: {nombre}",31,TEAL,True)
     txt(d,(100,515),"Parámetros obtenidos",29,MUTED)
     txt(d,(100,567),entrada,35,WHITE,True)
     for j,(formula,valor) in enumerate(zip(formulas,
@@ -183,7 +183,7 @@ def _conversion(d,metodo):
         caja(d,(72,y,998,y+205),PANEL)
         txt(d,(100,y+32),formula,48,WHITE,True)
         txt(d,(100,y+121),"= "+resultado,38,AZUL,True)
-    _nota(d,f"Kp = {_f(r.kp,3)} · ejemplo {metodo}","Variables normalizadas; Ti y Td se miden en segundos.")
+    _nota(d,f"Ejemplo {metodo}: Kp = {_f(r.kp,3)}","Variables normalizadas; Ti y Td se miden en segundos.")
 
 def _implementacion(d):
     r=m.ULTIMA
@@ -191,12 +191,12 @@ def _implementacion(d):
     txt(d,(100,478),"Pseudocódigo: sintonización y PID",30,TEAL,True)
     for j,line in enumerate(("Kp = 0.6 * Ku;","Ti = Tu / 2;","Td = Tu / 8;","Ki = Kp / Ti;","Kd = Kp * Td;","","u = Kp*e + Ki*I + Kd*D;")):
         txt(d,(100,555+74*j),line,39,WHITE if line else MUTED,True)
-    _nota(d,f"Kp = {_f(r.kp)}  Ki = {_f(r.ki,3)}  Kd = {_f(r.kd,3)}","I: integral del error · D: derivada del error.")
+    _nota(d,f"Kp = {_f(r.kp)}; Ki = {_f(r.ki,3)}; Kd = {_f(r.kd,3)}","I: integral del error; D: derivada del error.")
 
 def _introduccion(d):
     for j,(titulo,sub,detalle,color) in enumerate((
-        ("1 · CURVA DE REACCIÓN","Lazo abierto","Escalón → L, T → ajuste PID",AZUL),
-        ("2 · GANANCIA ÚLTIMA","Lazo cerrado, sólo P","Oscilación → Kᵤ, Tᵤ → ajuste PID",AMBER))):
+        ("1: CURVA DE REACCIÓN","Lazo abierto","Escalón → L, T → ajuste PID",AZUL),
+        ("2: GANANCIA ÚLTIMA","Lazo cerrado, sólo P","Oscilación → Kᵤ, Tᵤ → ajuste PID",AMBER))):
         y=462+j*365
         caja(d,(72,y,998,y+300),PANEL)
         txt(d,(100,y+43),titulo,41,color,True)
