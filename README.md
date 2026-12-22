@@ -14,7 +14,7 @@ Actualización: **22/12/2026**. Primer episodio **aprobado y publicado en ambas 
 |---|---|
 | EP001: Péndulo invertido y PID | 66 s, 1080 × 1920, 30 fps, H.264/AAC; QA científico, visual, técnico, documental de derechos y perceptivo automatizado aprobados. |
 | Instagram | [EP001 publicado](https://www.instagram.com/reel/DhPVB3cAnew/). |
-| TikTok | [EP001 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7721999769891147028), visibilidad Everyone. |
+| TikTok | [EP001 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370), reemplazo vigente de las 03:02 (Argentina), visibilidad Everyone. |
 | Voz | Orpheus Rioplatense 1795, GGUF Q4_K_M, voz de catálogo masculina `male`, inferencia remota. |
 | Música | *Newer Wave* de Kevin MacLeod, recorte de 66 s CC BY 4.0 aprobado; completar al menos diez pistas diferentes durante el catálogo. |
 | Identidad | Isotipo de doble L, avatares y bienvenida pública en ambas plataformas. |
