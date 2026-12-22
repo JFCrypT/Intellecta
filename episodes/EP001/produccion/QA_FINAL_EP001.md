@@ -1,6 +1,6 @@
 # EP001 · Decisión de QA y mezcla final · 22/12/2026
 
-**EP001 aprobado para publicación; publicar en Instagram y TikTok y registrar la confirmación por separado.** Primer episodio aprobado (1/29). La revisión perceptiva fue **automatizada sobre señal de audio real**, con modelos y controles; no hubo escucha humana ni se aprobó solo por mediciones. [Salidas literales, controles y evidencia estructurada](QA_FINAL_EP001.json).
+**Decisión de QA: EP001 aprobado para publicación.** Posteriormente se confirmaron ambas publicaciones; ver [recibos](PUBLICACION.json). Primer episodio aprobado (1/29). La revisión perceptiva fue **automatizada sobre señal de audio real**, con modelos y controles; no hubo escucha humana ni se aprobó solo por mediciones. [Salidas literales, controles y evidencia estructurada](QA_FINAL_EP001.json).
 
 ## Variante aprobada
 
@@ -10,7 +10,7 @@
 | Imagen | 66,000 s, 1.980 cuadros, 1080 × 1920, H.264 a 30 fps; decodificación completa. Conserva el stream de imagen de las 12 escenas revisadas (rigor, animación, legibilidad y marca): MD5 H.264 `5f8c2c6751bf97affc86266b87fdeac2`. |
 | Audio | AAC mono a 48 kHz, voz Orpheus Rioplatense 1795 masculina de catálogo; WAV vocal sin cambios (SHA-256 `601d2dc571375576a3d3755161328772c9f9abde15601c42781907ca5f9abd78`). *Newer Wave*, Kevin MacLeod, CC BY 4.0, primeros 66 s. Ganancia del fondo 0,87 (≈ −1,21 dB), con −18,1 LUFS integrados, −1,8 dBTP medido y voz 23,8777 dB RMS por encima de la música durante habla. |
 | ASR final | WER de palabras 1,80 % (2 ediciones/111; única separación «Medimos» → «Me dimos»); 11/12 escenas exactas por palabras y 12/12 (555/555 caracteres) después de normalizar sin espacios. Sin divergencia textual de contenido; no es WER cero. |
-| Atribuciones | [Fuentes y derechos](FUENTES_Y_DERECHOS.md); no se redistribuyen pesos, corpus o MP3 crudo. La compatibilidad documental no garantiza derechos de terceros. |
+| Atribuciones | [Fuentes y derechos](FUENTES_Y_DERECHOS.md); no se redistribuyen pesos ni corpus; el MP3 fuente no se publica en GitHub ni redes. La compatibilidad documental no garantiza derechos de terceros. |
 
 ## Revisión perceptiva automatizada: evidencia y límites
 
@@ -32,3 +32,5 @@ python -m scripts.ajustar_mezcla_ep001 \
 ```
 
 El hash verifica la edición aprobada. Volver a medir si cambia el codificador o los insumos. El MP4 y los stems se conservan fuera de GitHub. EP002 no se inicia hasta registrar la gestión de ambos destinos; aprobación no equivale a publicación confirmada.
+
+**Actualización posterior al QA:** publicado el 22/12/2026 a las 02:43 AR en los dos destinos. [Registro verificable de publicación](PUBLICACION.json); el estado anterior de pendiente correspondía al instante de aprobación.

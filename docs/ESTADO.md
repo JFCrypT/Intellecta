@@ -1,10 +1,22 @@
 # Estado actual de Intellecta · 22/12/2026
 
-- **Catálogo inicial: 1 de 29 piezas aprobadas.** EP001 (péndulo invertido y PID angular) aprobó QA técnico, visual y perceptivo automatizado sobre audio real, sin escucha humana. Se eligió la mezcla atenuada con *Newer Wave*, SHA-256 `7d570c661ce8f86f02ae3c3b21ade73c2232036dc66cadf04f18ef00738635a6`, 66 s, −18,1 LUFS y −1,8 dBTP. El AAC final dio WER 1,80 % por segmentación, con 12/12 escenas iguales al normalizar sin espacios. **La publicación en ambos destinos aún no está confirmada.** Ver [decisión y evidencia](../episodes/EP001/produccion/QA_FINAL_EP001.md). Sin medios en GitHub.
-- **Continuidad:** se verificó la configuración de ocho ciclos flexibles diarios, cerca de las 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00 y 21:00 de Argentina. Al verificar el cambio, el siguiente turno previsto era el 22/12 cerca de las 03:00. La configuración no acredita todavía una corrida de esta cadencia ni producción desatendida completa. Siguiente paso: registrar la gestión de ambas publicaciones de EP001 antes de iniciar EP002; se conserva el trabajo histórico sin integrarlo.
-- **Entregas y QA:** política vigente de ZIP privado por cada cinco nuevos finales aprobados y un remanente de cuatro al cerrar los primeros 29; el resumen semanal no duplicará los paquetes. El agente decide el QA rutinario con evidencia y reprocesa fallos, sin pedir una aprobación por video. Todavía no se ha entregado un lote definitivo.
-- **Repositorio y validación:** GitHub informó que el repositorio es público. En la copia cloud, 78 pruebas pasaron y 3 se omitieron por medios históricos no disponibles. La operación simulada se ejecutó dos veces y mantuvo dos recibos simulados sin habilitar publicación real.
-- **Despliegue:** el dashboard sigue siendo un prototipo sin hosting permanente. No se verificaron integraciones operativas para publicar episodios ni métricas reales. La regla vigente es publicar automáticamente cada final aprobado en los destinos oficiales verificados, sin esperar el catálogo ni el ZIP; la regla no demuestra que ya funcione.
+## Estado comprobado
+
+- **Catálogo inicial: 1/29 aprobados y publicados en las dos redes.** EP001 (péndulo invertido y PID angular) final 66 s, 1080×1920, 30 fps H.264/AAC, SHA-256 `7d570c661ce8f86f02ae3c3b21ade73c2232036dc66cadf04f18ef00738635a6`. Mezcla Newer Wave atenuada −18,1 LUFS, −1,8 dBTP, diferencia activa 23,88 dB. ASR: 555/555 caracteres tras normalizar sin espacios, 12/12 escenas; WER 1,80% por separación «Medimos» → «Me dimos». Revisión científica, visual, técnica, documental de derechos y perceptiva automatizada sobre audio real, con límites explícitos, sin escucha humana declarada. [Evidencia final](../episodes/EP001/produccion/QA_FINAL_EP001.md).
+- **Publicación:** el 22/12 a las 02:43 Argentina se envió EP001 una sola vez por Buffer a los dos destinos. Instagram [Reel DhPVB3cAnew](https://www.instagram.com/reel/DhPVB3cAnew/), comprobado directamente; TikTok [video 7721999769891147028](https://www.tiktok.com/@intellecta.knowledge/video/7721999769891147028), Everyone y 01:06 confirmados en Studio. Descripción, cinco hashtags pertinentes y atribución musical; disclosure IA configurado. [Recibos](PUBLICACIONES.md). No reenviar.
+- **Identidad y cuentas:** isotipo doble L, perfiles y bios verificados, inaugurales únicas publicadas antes de EP001. Correo exclusivo conectado, Instagram Creator Educación, TikTok, Buffer Free (2 canales). Cero servicios pagos adicionales contratados. No se afirma que el plan ChatGPT permita computación ilimitada.
+- **Continuidad:** ocho ciclos diarios flexibles configurados (00, 03, 06, 09, 12, 15, 18 y 21 h AR); el siguiente estaba previsto cerca de las 03:00 del 22/12. La programación no acredita aún una corrida de toda la cadencia ni producción desatendida continua. Un solo episodio activo, corregir hasta aprobar y registrar ambos destinos antes de pasar al siguiente.
+- **Entregas:** 1 de 5 aprobados para el primer ZIP de lote. Medios finales y evidencia privada preservados. Cada cinco nuevos aprobados entregar un único ZIP, cuatro al cerrar los 29; no duplicar con resumen semanal. GitHub no contiene medios de episodios.
+- **Repositorio:** público, escritura, PR y merges verificados en main; PR #7 integró EP001, #8 derechos/voz, #9 QA y #10 pista, #11 ASR final, #12 aprobación y remaster. La suite en revisión documental sobre base main 4bda446 ejecutó 103 pruebas: 100 pasaron, 3 omitidas por medios históricos ausentes; incluye remaster y verificación ASR. Ver commits y [CHANGELOG.md](CHANGELOG.md). Las pruebas de software no sustituyen el QA.
+- **Infraestructura:** producción real en Dot Cloud con Python, FFmpeg, Orpheus y modelos de análisis de audio; GitHub Actions para validación. Publicación real por Buffer Free. Dashboard FastAPI/SQLite, colas, idempotencia y adaptadores simulados son prototipos sin hosting permanente ni planificador para pedidos arbitrarios. No atribuir recibos simulados a la integración real. Métricas oficiales aún no maduras; no inventar datos.
+- **Catálogo pendiente:** revisión documental realizada antes de EP002 por indicación de José. EP002 RC/RL/RLC siguiente, con modelo/guion y renderer preliminares; falta final con voz y música. EP030 Ziegler–Nichols registrado como pendiente posterior al catálogo inicial.
+
+## Próximos hitos
+
+1. Terminar el control de consistencia de documentación y continuar EP002 de forma secuencial: recuperar material técnico privado, revalidar sobre HEAD, narrar, renderizar, aprobar y publicar.
+2. Mantener y ampliar catálogo musical aprobado hasta mínimo diez pistas distintas, mismo criterio de calidad y licencias.
+3. Entregar primer ZIP al completar EP005 aprobado; mantener recibos, métricas y la estrategia orgánica sin promociones pagas.
+4. Desarrollar infraestructura durable y dashboard privado en recursos disponibles, sin afirmar que ya está desplegado; no depender del equipo del propietario.
 
 ## Historial de validación
 
@@ -26,7 +38,7 @@ Fecha: 21/12/2026. Estado: prototipo, publicación real deshabilitada.
 
 El caso DEMO utiliza filtros ficticios y produce identificadores simulados. Los estados del episodio real no se modifican por la simulación. Los informes originales se conservan en episodes/. No habilitar publicación hasta aprobar todos los filtros.
 
-## Próximos hitos
+### Hitos previstos en v0.10 (históricos, reemplazados por el estado vigente)
 
 - Aprobar narrador masculino rioplatense y derechos de uso.
 - Probar el flujo de validación en GitHub, comprobar capacidad de cómputo y almacenamiento remoto para trabajo recurrente.

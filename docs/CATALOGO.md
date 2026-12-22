@@ -1,10 +1,10 @@
-# Catálogo editorial de Intellecta — v0.11 — preparación
+# Catálogo editorial de Intellecta — estado vigente 22/12/2026
 
-29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **1/29 aprobados para publicación**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
+29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **1/29 aprobados y publicados en ambos destinos**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
-| EP001 | Control | Péndulo invertido y PID | Simulación, fuerzas y ganancias con unidades | QA aprobado en variante Newer Wave atenuada; publicación pendiente de confirmar | Alta |
+| EP001 | Control | Péndulo invertido y PID | Simulación, fuerzas y ganancias con unidades | QA aprobado; [publicado en ambas redes](PUBLICACIONES.md) | Alta |
 | EP002 | Electrónica | Circuitos RC, RL y RLC | EDO, orden, estados, amortiguamiento | Guion vigente y renderer; voz y música pendientes | Alta |
 | EP003 | Matemáticas | Atractor de Lorenz | Trayectorias y sensibilidad a condiciones iniciales | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP004 | Control | Filtro de Kalman | Estimación con mediciones ruidosas | Guion editorial v0.11; render y narración pendientes | Normal |
@@ -42,7 +42,7 @@
 
 ## Criterios de producción
 
-- Resolver narración y música antes de completar los tres primeros casos implementados. Los tres anuncios matemáticos tienen máxima prioridad editorial; verificar fuentes y alcance antes de publicar, sin confundir anuncios con reconocimiento oficial. Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md).
+- EP001 final aprobado y publicado. EP002 sigue pendiente de producción final; verificar voz y música de cada episodio. Los tres anuncios matemáticos tienen máxima prioridad editorial; verificar fuentes y alcance antes de publicar, sin confundir anuncios con reconocimiento oficial. Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md).
 - Conservar IDs, aplicar los filtros científicos y audiovisuales a todos los episodios; trabajar de a un episodio hasta que apruebe y se gestione su publicación. Solo entonces seleccionar el siguiente, con prioridad FIFO para pedidos manuales.
 - El catálogo de software implementado no es todavía un motor capaz de producir cualquier tema. No sustituir pedidos por temas no solicitados.
 - Entrega privada al reunir cinco videos nuevos finales aprobados, y de cuatro para cerrar el catálogo inicial. Cada ZIP contiene solo los medios y recursos del lote bajo `episodes/EPxxx/final/`, sin código, borradores ni duplicados. El resumen semanal no vuelve a empaquetar lotes.

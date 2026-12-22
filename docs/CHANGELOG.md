@@ -86,3 +86,13 @@
 - Estructura única `episodes/EPxxx/`, sin carpeta paralela de audiovisuales. Medios ignorados por extensión; `final/` se reserva para entregas aprobadas.
 - Catálogo inicial obligatorio: 29 episodios completos. Música synthwave variada con mínimo diez pistas distintas aprobadas. Voz masculina rioplatense indispensable.
 - Los 29 guiones están presentes como material editorial; tres tienen renderer vigente. No se generó ninguna nueva narración ni MP4 final. Pesos inaccesibles en esta sesión; derechos de voz y pistas, escucha y QA pendientes. No desplegar ni publicar.
+
+## 22/12/2026 — primera operación editorial verificada
+
+- Secuencia estricta de episodios, ocho ciclos flexibles y entregas privadas por cinco aprobados.
+- Identidad oficial doble L, perfiles y publicaciones inaugurales comprobados. Buffer Free conectado a Instagram Creator y TikTok.
+- EP001 aprobado con controles científicos, visuales, técnicos, perceptivos automatizados y derechos documentados; Orpheus male fijo, Newer Wave CC BY 4.0, remaster y ASR del AAC final reproducibles. PR #7–12.
+- EP001 publicado en ambas redes y verificado por destino; ver `docs/PUBLICACIONES.md`. Catálogo 1/29.
+- EP030 Ziegler–Nichols incorporado a pendientes; revisión integral de documentación solicitada antes de EP002, referencias activas ajustadas a producción real. Los antecedentes permanecen rotulados.
+- El workflow audiovisual de validación conserva únicamente artefactos textuales (JSON/TXT); se excluyen videos, WAV y subtítulos generados, sin lanzar ejecución adicional.
+- Suite de software en revisión documental: 103 pruebas, 100 pasan y 3 omitidas por medios históricos ausentes.

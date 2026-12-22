@@ -52,12 +52,9 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
-          name: evidencia-audiovisual
+          name: evidencia-textual-validacion
+          # Nunca publicar medios generados en el repositorio público ni como artefactos de Actions.
           path: |
-            build/validacion-audiovisual/montaje/Intellecta_EP*_narrado.mp4
-            build/validacion-audiovisual/montaje/narracion.wav
-            build/validacion-audiovisual/montaje/mezcla.wav
-            build/validacion-audiovisual/montaje/subtitulos.srt
             build/validacion-audiovisual/montaje/sincronizacion.json
             build/validacion-audiovisual/seleccion/seleccion.json
             build/validacion-audiovisual/seleccion/narracion.json
