@@ -38,12 +38,12 @@ La vía certificada en este caso es **Buffer web, plan Free, con las dos cuentas
 2. Confirmar en el compositor que el destino admite envío directo, no solo una notificación. Enviar una vez por plataforma. Identificar el trabajo por `episodio + plataforma`, versión y SHA-256. No reenviar un resultado dudoso: primero conciliar con **Sent** y abrir la publicación nativa; un registro en **Sent** por sí solo no prueba que siga en línea. Solo reintentar el destino fallido, sin duplicar el confirmado. Ver [diagnóstico oficial de envíos](https://support.buffer.com/en-us/articles/troubleshooting-video-uploads-in-buffer-LK0CldlFNB).
 3. Guardar enlace, fecha local, recibo y verificación nativa por destino. No publicar credenciales, respuestas de autenticación, contenido privado del panel ni información personal. Tomar solo las métricas que efectivamente se ofrezcan.
 
-**EP001, 22/12/2026 a las 02:43 (Argentina):**
+**EP001, recibos vigentes (22/12/2026, Argentina):**
 
 | Plataforma | Recibo y verificación |
 | --- | --- |
 | Instagram | [Reel activo](https://www.instagram.com/reel/DhPVB3cAnew/); confirmado en la cuenta autorizada con atribución, cinco hashtags y aviso IA. **Sent** mostraba dos publicaciones contando la inaugural, no dos envíos de EP001. |
-| TikTok | [Video activo](https://www.tiktok.com/@intellecta.knowledge/video/7721999769891147028); **Sent** mostraba un envío y el enlace llevó al post. TikTok Studio mostró 01:06, público para todos, texto esperado y 0 vistas en el momento de comprobación, no como resultado posterior. |
+| TikTok | [Video activo](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370), reemplazo de las 03:02 verificado en Studio: público para todos, 01:06, misma descripción que Instagram. **Sent** confirmó el envío; la opción de contenido IA estaba activada en el compositor. El ID anterior `7721999769891147028` fue eliminado y queda solo como historial en [recibos](PUBLICACIONES.md). |
 
 No se usaron anuncios ni se activó un servicio pago. Una publicación real vía Buffer no equivale a despliegue del dashboard, integración directa de API ni telemetría recurrente.
 
@@ -63,9 +63,13 @@ Tras identificar un ID real: `gh run watch ID_EJECUCION --exit-status` y, para l
 
 Ver [condiciones de Actions](https://docs.github.com/es/site-policy/github-terms/github-terms-for-additional-products-and-features#actions), [uso incluido](https://docs.github.com/en/billing/reference/product-usage-included) y [facturación](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
 
-## Dashboard de supervisión (prototipo no hospedado)
+## Dashboard reservado (documentación y prototipo, sin despliegue)
 
-En un entorno remoto autorizado con instalación de dependencias permitida, no en el equipo del propietario:
+Dashboard reservado por decisión del propietario (22/12/2026, 03:15 Argentina): por ahora su estado y diseño viven únicamente en la documentación del repo. Conservar el prototipo FastAPI/SQLite y su evidencia sin desplegarlo, exponer una demo, reservar infraestructura ni contratar servicios. Solo reactivar el trabajo del dashboard cuando el propietario indique retomar el diseño con la futura evolución a modelos completamente locales. Esto no es una migración iniciada y no cambia la producción vigente en Dot Cloud ni la publicación vía Buffer Free.
+
+### Procedimiento histórico de validación del prototipo
+
+Se conserva para trazabilidad. No ejecutarlo como demostración ni operación recurrente. Históricamente se usaba un entorno remoto autorizado, nunca el equipo del propietario:
 
 ```bash
 python -m pip install -r requirements-operacion.txt
@@ -75,7 +79,7 @@ export INTELLECTA_DB=build/operacion/piloto.sqlite3
 python -m uvicorn src.operacion.dashboard:desde_entorno --factory --host 127.0.0.1 --port 8000
 ```
 
-Usar el acceso privado autorizado del entorno; usuario `intellecta`, contraseña por secreto, sin exponer HTTP a Internet. Prueba visual opcional con las dependencias disponibles: `python -m scripts.verificar_dashboard --chromium /ruta/remota/chromium`. Usa datos ficticios. El dashboard de SQLite/FastAPI muestra una cola de prototipo; los recibos internos son simulados y no se convierten en recibos sociales. El formulario encola, pero no hay worker temático general conectado. Ver [pedidos prioritarios](PEDIDOS_PRIORITARIOS.md). No hay panel hospedado permanente.
+La prueba histórica usó acceso de loopback o privado y datos ficticios; `scripts.verificar_dashboard` no habilita el panel ni reemplaza QA de un episodio. Los recibos de la cola SQLite son simulados. Se conserva el diseño del formulario sin worker temático general conectado; ver [pedidos prioritarios](PEDIDOS_PRIORITARIOS.md).
 
 ## Entregas de lotes y sincronización local
 

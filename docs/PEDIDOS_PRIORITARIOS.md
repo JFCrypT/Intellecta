@@ -1,10 +1,10 @@
 # Videos a pedido y prioridad de producción
 
-Decisión del propietario, 21/12/2026: el flujo editorial autónomo debe coexistir con videos solicitados por usuarios y cargados manualmente por el propietario desde el dashboard. Un pedido manual debe ser el siguiente video producido sin interrumpir el que esté activo. La regla vigente del 22/12 exige esperar hasta que el episodio actual apruebe el QA y quede registrada la gestión de ambas plataformas (recibo o impedimento por destino); recién entonces se reserva el pedido manual más antiguo. No se inicia ni se integra su producción por anticipado.
+El orden explícito del propietario en el [catálogo](CATALOGO.md) prevalece. Otros pedidos elegibles quedan documentados en el repo y se consideran por orden de llegada cuando se habilite el siguiente episodio. No interrumpen ni solapan el episodio activo. El formulario del dashboard fue parte del diseño original del 21/12, no de la recepción actual de pedidos.
 
-**Estado vigente:** el dashboard existe como prototipo remoto privado o loopback; no está hospedado ni tiene un worker temático activo. La publicación real de EP001 por Buffer web no proviene de la cola SQLite y no conecta por sí sola los pedidos con producción.
+**Estado vigente:** dashboard reservado y no hospedado (22/12/2026, 03:15 Argentina). Se conserva el diseño y el prototipo FastAPI/SQLite sin demo, despliegue, servicio contratado ni worker activo. Reactivar solo por indicación del propietario en la futura evolución hacia modelos completamente locales. La producción sigue en Dot Cloud y la publicación por Buffer web; ninguna usa esta cola.
 
-## Reglas de operación
+## Diseño preservado del formulario y la cola (no activo)
 
 - El dashboard autenticado dispone de un área **Generar video a pedido**, con un prompt libre de hasta 8000 caracteres, contador, confirmación de registro e identificador de solicitud.
 - Los pedidos manuales y los candidatos automáticos ingresan en una misma cola de **producción**, independiente de la cola de publicación.
@@ -16,7 +16,7 @@ Decisión del propietario, 21/12/2026: el flujo editorial autónomo debe coexist
 - Los pedidos pendientes se pueden cancelar; no se permite cancelar desde el panel un trabajo ya reservado. Pausar el sistema impide nuevas reservas, pero no interrumpe el trabajo activo.
 - Las solicitudes, su orden, intentos, eventos y resultados persisten en SQLite. No hay una conexión activa con un worker de producción temática general: los prompts pueden encolarse, supervisarse y cancelarse, pero ningún render se inicia automáticamente desde el panel todavía.
 
-## Implementación
+## Implementación del prototipo (referencia)
 
 `src/operacion/produccion.py` añade la tabla `solicitudes_produccion` a la base existente mediante migración aditiva e idempotente. El identificador autoincremental establece FIFO; la prioridad deriva únicamente de `origen` y no del texto del prompt. Se usa `BEGIN IMMEDIATE` y un índice único parcial para garantizar una sola reserva activa. El token de reserva impide que un worker vencido complete una solicitud nueva; se admiten renovaciones, recuperación y reintentos acotados.
 
