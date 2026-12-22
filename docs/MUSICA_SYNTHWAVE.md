@@ -2,14 +2,14 @@
 
 ## Estado vigente · 22/12/2026
 
-Antes de cerrar los 29 episodios iniciales, aprobar **al menos diez pistas distintas** disponibles con evidencia de derechos, archivo y revisión perceptiva del fragmento/montaje. Un título encontrado, una licencia publicada o una descarga no equivalen a aprobación. El hito musical no detiene la publicación de un episodio que ya cumple sus propios controles. Al corte, **dos recortes aprobados y usados:** M14, Newer Wave en EP001, y M03, Twilight Echo (No Synth Lead) en EP021; el objetivo se mantiene en diez pistas.
+Antes de cerrar los 29 episodios iniciales, aprobar **al menos diez pistas distintas** disponibles con evidencia de derechos, archivo y revisión perceptiva del fragmento/montaje. Un título encontrado, una licencia publicada o una descarga no equivalen a aprobación. El hito musical no detiene la publicación de un episodio que ya cumple sus propios controles. Al corte, **cuatro recortes aprobados y usados:** M14, Newer Wave en EP001; M03, Twilight Echo (No Synth Lead) en EP021; M02, Neon en EP032; M01, Electric Dreams en EP030; el objetivo se mantiene en diez pistas.
 
 Priorizar synthwave instrumental enérgica y luminosa con groove, sin voz cantada ni leads que compitan con el narrador. Rotar títulos y autores; no repetir pista en episodios consecutivos. Las cortinas de v0.7–0.9 quedan como material histórico de regresión, no se usan en finales.
 
 | ID | Pista | Autor | Fuente oficial | Estado |
 |---|---|---|---|---|
-| M01 | Electric Dreams | Scott Buckley | https://www.scottbuckley.com.au/library/electric-dreams/ | Usada en una revisión privada anterior, nunca publicada; seleccionada para EP030 (offset 35 s); [fuente y medición](../episodes/EP030/produccion/FUENTES_Y_DERECHOS.md); mezcla final y QA pendientes |
-| M02 | Neon | Scott Buckley | https://www.scottbuckley.com.au/library/neon/ | Candidata |
+| M01 | Electric Dreams | Scott Buckley | https://www.scottbuckley.com.au/library/electric-dreams/ | Aprobada solo en corte final EP030 desde 35 s; [fuente](../episodes/EP030/produccion/FUENTES_Y_DERECHOS.md), [QA](../episodes/EP030/produccion/QA_FINAL_EP030.md) |
+| M02 | Neon | Scott Buckley | https://www.scottbuckley.com.au/library/neon/ | Aprobada solo en mezcla EP032; [QA](../episodes/EP032/produccion/QA_FINAL_EP032.md) |
 | M03 | Twilight Echo (No Synth Lead) | Scott Buckley | https://www.scottbuckley.com.au/library/twilight-echo/ | Recorte desde 34 s aprobado solo en la mezcla final de EP021 |
 | M04 | Initial Commit | Neon Husky | https://neonhusky.dev/tracks/initial-commit/ | Candidata |
 | M05 | First Push | Neon Husky | https://neonhusky.dev/tracks/first-push/ | Candidata |
@@ -38,3 +38,7 @@ En el [QA final](../episodes/EP001/produccion/QA_FINAL_EP001.md) se aprobó el r
 ## M03 · evidencia de EP021
 
 Recorte desde 34 s, con ajuste de nivel y mezcla con narración. En el AAC final: −18,7 LUFS, −3,2 dBTP y voz 23,56 dB por encima de música durante actividad vocal. CLAP favoreció synthwave instrumental enérgico en 6/6 ventanas de pista aislada, con controles imperfectos; el QA trianguló evidencia y no fue escucha humana. [Fuentes/derechos](../episodes/EP021/produccion/FUENTES_Y_DERECHOS.md) y [QA final](../episodes/EP021/produccion/QA_FINAL_EP021.md). No extrapolar el resultado a otra edición de la pista.
+
+## M01 · evidencia de EP030
+
+Recorte desde 35 s, 109,97 s, del original Electric Dreams de Scott Buckley; −19,2 LUFS integrados, −3,2 dBTP, diferencia activa voz/música 22,63 dB. CLAP 6/6 música instrumental electrónica synthwave enérgico y 6/6 mezcla narrador masculino sobre fondo electrónico, con falsos positivos en control de voz. QA automatizado, no escucha humana; [corte final](../episodes/EP030/produccion/QA_FINAL_EP030.md).
