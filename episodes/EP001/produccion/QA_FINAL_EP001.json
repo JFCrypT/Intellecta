@@ -1,0 +1,487 @@
+{
+  "episodio": "EP001",
+  "fecha": "2026-12-22",
+  "estado": "aprobado",
+  "variante_seleccionada": "variante_atenuada",
+  "artefactos": {
+    "revision_newer_wave": {
+      "nombre": "Intellecta_EP001_PID_Newer_Wave_revision.mp4",
+      "sha256": "acaadf4c9cd6cab656a29b223289cc0b991074c25442e8ce152829832cd2da98",
+      "bytes": 3269754,
+      "sonoridad_lufs": -17.8,
+      "pico_dbtp": -1.3,
+      "voz_menos_musica_rms_db": 22.668
+    },
+    "variante_atenuada": {
+      "nombre": "Intellecta_EP001_PID_Newer_Wave_atenuada_revision.mp4",
+      "sha256": "7d570c661ce8f86f02ae3c3b21ade73c2232036dc66cadf04f18ef00738635a6",
+      "bytes": 3270781,
+      "sonoridad_lufs": -18.1,
+      "pico_dbtp": -1.8,
+      "voz_menos_musica_rms_db": 23.8777,
+      "musica_reduccion_db": 1.21,
+      "objetivo_loudnorm_pico_dbtp": -2,
+      "resolucion_px": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "audio": "AAC mono 48 kHz",
+      "voz_wav_sha256_sin_cambios": "601d2dc571375576a3d3755161328772c9f9abde15601c42781907ca5f9abd78"
+    },
+    "duracion_s_ambas": 66,
+    "cuadros_ambas": 1980,
+    "md5_stream_h264_igual": "5f8c2c6751bf97affc86266b87fdeac2",
+    "decodificacion_alternativa_integral_ok": true
+  },
+  "midasheng": {
+    "modelo": "mispeech/midashenglm-0.6b-fp32",
+    "revision": "3969e451d1c62618089c1135fe4c58ed33af2457",
+    "modelo_fuente": "https://huggingface.co/mispeech/midashenglm-0.6b-fp32/tree/3969e451d1c62618089c1135fe4c58ed33af2457",
+    "entrada": "audio real mono remuestreado a 16 kHz; ventanas de 10 segundos",
+    "limite": "descripción generada, no escucha humana ni una medida o aprobación de acento, dominancia o calidad",
+    "prompts": {
+      "neutral": "Write the detailed caption about this audio within 1-2 sentences.",
+      "dominancia": "What is the most prominent sound? Choose exactly one: speech, music, or other.",
+      "dirigido_caption": "Write a detailed caption describing the actual sounds in this audio, in two sentences. Describe the voice and music if present, with their relative prominence, pacing, acoustic quality and mood. Do not infer sounds that you cannot hear.",
+      "dirigido_calidad": "Describe any audible problems with intelligibility, background masking, harshness, clipping, or unnatural voice delivery. If no specific problem is audible, say so briefly. Do not invent details.",
+      "comparacion": "Describe the speech quality and any audible distortion, without treating intended music as a defect. Be concise."
+    },
+    "resultados_textuales_integros": {
+      "neutral": {
+        "model": "mispeech/midashenglm-0.6b-fp32",
+        "revision": "3969e451d1c62618089c1135fe4c58ed33af2457",
+        "samples": {
+          "control_voz": {
+            "caption": "A male voice explains a physics concept in Spanish, with occasional pauses and subtle background interference."
+          },
+          "control_musica": {
+            "caption": "A funky electronic music piece with a groovy bass line, synthesiser arrangements and a steady drumming rhythm. The music has a danceable feel to it."
+          },
+          "control_musica_excesiva": {
+            "caption": "A male voice speaks over a synthesizer melody, followed by a synth bassline and a steady drum beat. The music has a groovy rhythm and is suitable for dancing."
+          },
+          "mix_1": {
+            "caption": "A male voice speaks in Spanish about a topic, accompanied by electronic music featuring synthesizers and drums. The music has a steady beat and a dark, melodic quality, creating an atmosphere of contemplation and introspection."
+          },
+          "mix_12": {
+            "caption": "A male voice is speaking in a neutral tone, accompanied by electronic music featuring synthesizers and drums. The music has a steady beat and a groovy bassline, creating an upbeat and energetic atmosphere."
+          },
+          "mix_23": {
+            "caption": "A male voice speaks in Spanish about error accumulation, accompanied by electronic music featuring synthesizers and drums. The speech maintains a neutral tone throughout, while the music creates a contemplative atmosphere."
+          },
+          "mix_34": {
+            "caption": "A male voice speaks in Spanish about adjusting car speed and steering, accompanied by electronic music featuring synthesizers and drums."
+          },
+          "mix_45": {
+            "caption": "A male voice speaks in Spanish about a simulation, accompanied by electronic music featuring synthesizers and drums. The audio quality is poor with noticeable background noise and distortion."
+          },
+          "mix_54": {
+            "caption": "A male voice speaks in Spanish about controlling the angle of a car, accompanied by electronic music featuring synthesizers and drums. The audio quality is slightly noisy but remains intelligible."
+          }
+        },
+        "limitaciones": "Salida textual generada por modelo que recibe audio real. No escucha humana, errores posibles; controles independientes y QA cuantitativo requeridos."
+      },
+      "dominancia": {
+        "model": "mispeech/midashenglm-0.6b-fp32",
+        "revision": "3969e451d1c62618089c1135fe4c58ed33af2457",
+        "samples": {
+          "control_voz": {
+            "dominance": "A person speaking"
+          },
+          "control_musica": {
+            "dominance": "Music"
+          },
+          "control_musica_excesiva": {
+            "dominance": "A drum kit"
+          },
+          "mix_1": {
+            "dominance": "A drum kit"
+          },
+          "mix_23": {
+            "dominance": "A drum beat"
+          },
+          "mix_45": {
+            "dominance": "A male voice speaking"
+          }
+        },
+        "limitaciones": "Salida textual generada por modelo que recibe audio real. No escucha humana, errores posibles; controles independientes y QA cuantitativo requeridos."
+      },
+      "dirigido": {
+        "model": "mispeech/midashenglm-0.6b-fp32",
+        "revision": "3969e451d1c62618089c1135fe4c58ed33af2457",
+        "samples": {
+          "control_voz": {
+            "caption": "The audio features a male voice describing the actual sounds in Spanish, with a moderate pitch and slightly distant-sounding reverberation. The voice is accompanied by a slow and melancholic instrumental piece that includes piano notes and strings, creating a somber atmosphere. The overall mood of the audio is one of introspection and contemplation.",
+            "quality": "No, the audio is clear and intelligible with minimal distortion."
+          }
+        },
+        "limitaciones": "Salida textual generada por modelo que recibe audio real. No escucha humana, errores posibles; controles independientes y QA cuantitativo requeridos."
+      },
+      "comparacion": {
+        "model": "mispeech/midashenglm-0.6b-fp32",
+        "revision": "3969e451d1c62618089c1135fe4c58ed33af2457",
+        "samples": {
+          "voice_45": {
+            "quality": "A male voice speaks clearly in Spanish, with minimal distortion."
+          },
+          "alt_45": {
+            "quality": "A male voice speaks in Spanish, accompanied by electronic music featuring synthesizers and drums."
+          },
+          "original_45": {
+            "quality": "A male voice speaks in Spanish, accompanied by electronic music featuring synthesizers and drums."
+          },
+          "voice_54": {
+            "quality": "A male voice speaks clearly in Spanish, with minimal distortion."
+          },
+          "original_54": {
+            "quality": "A male voice speaks in French, accompanied by electronic music featuring synthesizers and drums."
+          },
+          "alt_54": {
+            "quality": "A male voice speaks in French, accompanied by electronic music featuring synthesizers and drums."
+          }
+        },
+        "limitaciones": "Salida textual generada por modelo que recibe audio real. No escucha humana, errores posibles; controles independientes y QA cuantitativo requeridos."
+      }
+    }
+  },
+  "comparacion_dnsmos": {
+    "modelo": "Microsoft DNSMOS P.835",
+    "revision": "785ab12275d5cf9341c5e946b0eee9f8825ece3b",
+    "fuente": "https://www.microsoft.com/en-us/research/academic-program/deep-noise-suppression-challenge-icassp-2023/",
+    "alcance": "voz sola vs mezcla Newer Wave inicial, no se evaluó la variante atenuada con estas cifras",
+    "resultados": {
+      "voz": [
+        {
+          "start": 1,
+          "SIG": 3.5289014635448397,
+          "BAK": 4.105466324106544,
+          "OVRL": 3.285787583151967
+        },
+        {
+          "start": 12,
+          "SIG": 3.6949963286126524,
+          "BAK": 4.1135818275355875,
+          "OVRL": 3.429912238753602
+        },
+        {
+          "start": 23,
+          "SIG": 3.6443782374136915,
+          "BAK": 4.074789955991098,
+          "OVRL": 3.3660552969328292
+        },
+        {
+          "start": 34,
+          "SIG": 3.537592230917071,
+          "BAK": 4.172437266726316,
+          "OVRL": 3.3261650415871045
+        },
+        {
+          "start": 45,
+          "SIG": 3.6171271616385896,
+          "BAK": 4.136287588931734,
+          "OVRL": 3.3975836878483876
+        },
+        {
+          "start": 54,
+          "SIG": 3.587729560054748,
+          "BAK": 4.1544573706136845,
+          "OVRL": 3.357497497952111
+        }
+      ],
+      "mix_final": [
+        {
+          "start": 1,
+          "SIG": 3.5132310015493466,
+          "BAK": 2.2172746148539426,
+          "OVRL": 2.36986946308676
+        },
+        {
+          "start": 12,
+          "SIG": 3.6559115329158924,
+          "BAK": 2.4520585201305023,
+          "OVRL": 2.5953323360967966
+        },
+        {
+          "start": 23,
+          "SIG": 3.7082730303252083,
+          "BAK": 2.234959725014128,
+          "OVRL": 2.4985950137970088
+        },
+        {
+          "start": 34,
+          "SIG": 3.6344665993934546,
+          "BAK": 2.278179143021692,
+          "OVRL": 2.442353113623361
+        },
+        {
+          "start": 45,
+          "SIG": 3.621094659482988,
+          "BAK": 2.104556729603785,
+          "OVRL": 2.350407877622539
+        },
+        {
+          "start": 54,
+          "SIG": 3.473751401177386,
+          "BAK": 1.9723543606606155,
+          "OVRL": 2.1980153637030324
+        }
+      ]
+    }
+  },
+  "decision": {
+    "tipo": "QA automatizado sobre audio real y verificación visual/técnica",
+    "escucha_humana": false,
+    "basada_solo_en_metricas": false,
+    "mayor_margen_de_pico_y_menor_fondo": true,
+    "reconoce_limites_de_modelos": true
+  },
+  "publicacion": {
+    "instagram": "pendiente_de_confirmar",
+    "tiktok": "pendiente_de_confirmar",
+    "ep002_iniciado": false,
+    "no_equivale_a_recibo": true
+  },
+  "asr_aac_atenuado": {
+    "model": "Systran/faster-whisper-small",
+    "revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "input": "AAC final de variante atenuada, decodificado, escenas completas",
+    "total_palabras": 111,
+    "ediciones": 2,
+    "escenas": [
+      {
+        "indice": 1,
+        "guion": "¿Cómo evitás que un péndulo invertido se caiga?",
+        "reconocido": "¿Cómo evitas que un péndulo invertido se caiga?",
+        "palabras": 8,
+        "ediciones": 0
+      },
+      {
+        "indice": 2,
+        "guion": "Sin control, una inclinación mínima crece por efecto de la gravedad.",
+        "reconocido": "Sin control, una inclinación mínima crece por efecto de la gravedad.",
+        "palabras": 11,
+        "ediciones": 0
+      },
+      {
+        "indice": 3,
+        "guion": "Medimos el ángulo y lo comparamos con la vertical.",
+        "reconocido": "Me dimos el ángulo y lo comparamos con la vertical.",
+        "palabras": 9,
+        "ediciones": 2
+      },
+      {
+        "indice": 4,
+        "guion": "Un PID combina tres acciones: proporcional, integral y derivativa.",
+        "reconocido": "Un PID combina tres acciones, Proporcional, Integral y Derivativa.",
+        "palabras": 9,
+        "ediciones": 0
+      },
+      {
+        "indice": 5,
+        "guion": "La proporcional aumenta la fuerza cuando aumenta el error.",
+        "reconocido": "La proporcional aumenta la fuerza cuando aumenta el error.",
+        "palabras": 9,
+        "ediciones": 0
+      },
+      {
+        "indice": 6,
+        "guion": "La integral acumula el error a lo largo del tiempo.",
+        "reconocido": "La integral acumula el error a lo largo del tiempo.",
+        "palabras": 10,
+        "ediciones": 0
+      },
+      {
+        "indice": 7,
+        "guion": "La derivativa responde a la velocidad de cambio del error.",
+        "reconocido": "La derivativa responde a la velocidad de cambio del error.",
+        "palabras": 10,
+        "ediciones": 0
+      },
+      {
+        "indice": 8,
+        "guion": "Sumamos las tres acciones y movemos el carro para corregir la inclinación.",
+        "reconocido": "Sumamos las tres acciones y movemos el carro para corregir la inclinación.",
+        "palabras": 12,
+        "ediciones": 0
+      },
+      {
+        "indice": 9,
+        "guion": "Mirá cómo el ángulo vuelve hacia cero en esta simulación.",
+        "reconocido": "Mirá cómo el ángulo vuelve hacia cero en esta simulación.",
+        "palabras": 10,
+        "ediciones": 0
+      },
+      {
+        "indice": 10,
+        "guion": "Cada parte aporta una fuerza.",
+        "reconocido": "Cada parte aporta una fuerza.",
+        "palabras": 5,
+        "ediciones": 0
+      },
+      {
+        "indice": 11,
+        "guion": "El controlador regula el ángulo, no la posición del carro.",
+        "reconocido": "El controlador regula el ángulo, no la posición del carro.",
+        "palabras": 10,
+        "ediciones": 0
+      },
+      {
+        "indice": 12,
+        "guion": "Medir, comparar y actuar: así funciona la realimentación.",
+        "reconocido": "Medir, comparar y actuar, así funciona la realimentación.",
+        "palabras": 8,
+        "ediciones": 0
+      }
+    ],
+    "normalizado_caracteres_sin_espacios": 555,
+    "escenas_coincidencia_caracteres_sin_espacios": 12,
+    "nota": "Escena 3 ASR separa Medimos en Me dimos. Misma secuencia de caracteres; 11 escenas restantes exactas por palabras. WER de palabras no nulo.",
+    "wer_normalizado": 0.018018018018018018
+  },
+  "identidad_sonora": {
+    "f0_rango_medianas_hz": [
+      106.2,
+      130.1
+    ],
+    "commonaccent_ep001": "4/4 grupos etiqueta rioplatense con GELU y ReLU",
+    "controles_gelu_aciertos": 5,
+    "controles_gelu_total": 6,
+    "controles_slr61": {
+      "source": "OpenSLR 61 weather (CC BY-SA 4.0), https://www.openslr.org/61/",
+      "results": [
+        {
+          "grupo": "es-ar/arf_02485",
+          "file": "es-ar/arf_02485_00047151674.wav",
+          "expected": "RIOPLATENSE",
+          "reconstrucciones": {
+            "gelu": {
+              "top": "CHILENO CHILE CUYO",
+              "score_top": 0.7600070238113403,
+              "rio_score": 0.09146471321582794
+            },
+            "relu": {
+              "top": "CHILENO CHILE CUYO",
+              "score_top": 0.6052583456039429,
+              "rio_score": 0.12362954765558243
+            }
+          }
+        },
+        {
+          "grupo": "es-ar/arf_03398",
+          "file": "es-ar/arf_03398_00075905242.wav",
+          "expected": "RIOPLATENSE",
+          "reconstrucciones": {
+            "gelu": {
+              "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+              "score_top": 0.9040141701698303,
+              "rio_score": 0.9040141701698303
+            },
+            "relu": {
+              "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+              "score_top": 0.8236737251281738,
+              "rio_score": 0.8236737251281738
+            }
+          }
+        },
+        {
+          "grupo": "es-ar/arf_04311",
+          "file": "es-ar/arf_04311_00175446489.wav",
+          "expected": "RIOPLATENSE",
+          "reconstrucciones": {
+            "gelu": {
+              "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+              "score_top": 0.9248823523521423,
+              "rio_score": 0.9248823523521423
+            },
+            "relu": {
+              "top": "RIOPLATENSE ARGENTINA URUGUAY ESTE DE BOLIVIA PARAGUAY",
+              "score_top": 0.8289399743080139,
+              "rio_score": 0.8289399743080139
+            }
+          }
+        },
+        {
+          "grupo": "es-es/esw_02484",
+          "file": "es-es/esw_02484_00122340186.wav",
+          "expected": "ESPANA",
+          "reconstrucciones": {
+            "gelu": {
+              "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+              "score_top": 0.3971286714076996,
+              "rio_score": 0.0368916355073452
+            },
+            "relu": {
+              "top": "CHILENO CHILE CUYO",
+              "score_top": 0.3824377954006195,
+              "rio_score": 0.0749649778008461
+            }
+          }
+        },
+        {
+          "grupo": "es-es/esw_03397",
+          "file": "es-es/esw_03397_00126028202.wav",
+          "expected": "ESPANA",
+          "reconstrucciones": {
+            "gelu": {
+              "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+              "score_top": 0.456999808549881,
+              "rio_score": 0.038394052535295486
+            },
+            "relu": {
+              "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+              "score_top": 0.26368188858032227,
+              "rio_score": 0.07861202210187912
+            }
+          }
+        },
+        {
+          "grupo": "es-es/esw_04310",
+          "file": "es-es/esw_04310_00028738084.wav",
+          "expected": "ESPANA",
+          "reconstrucciones": {
+            "gelu": {
+              "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+              "score_top": 0.8926778435707092,
+              "rio_score": 0.01984223537147045
+            },
+            "relu": {
+              "top": "ESPANA SUR PENINSULAR (ANDALUCIA EXTREMADURA MURCIA)",
+              "score_top": 0.7180559635162354,
+              "rio_score": 0.052084051072597504
+            }
+          }
+        }
+      ],
+      "limitaciones": "Muestra exploratoria seis grupos, un archivo por grupo elegido previa clasificación. No es inferencia oficial, ni benchmark independiente o prueba definitiva; solo corroboración."
+    },
+    "limite": "reconstrucción exploratoria, sin validez de origen o identidad personal"
+  },
+  "clap_musica": {
+    "modelo": "laion/clap-htsat-unfused",
+    "revision": "8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a",
+    "ventanas_66s_instrumental_energetica_y_synthwave": 6,
+    "ventanas_recorte": 6,
+    "limite": "similitud respecto de etiquetas propuestas"
+  },
+  "suite": {
+    "commit": "5caf41aa03e3d334b37b29195a9f6e7548edc7f0",
+    "ejecutadas": 99,
+    "pasan": 96,
+    "omitidas": 3
+  },
+  "visual": {
+    "escenas_inspeccionadas": 12,
+    "marca_y_legibilidad_correctas": true,
+    "rigor_y_animacion_revisados": true,
+    "flujo_final_identico_al_revisado": true
+  },
+  "reproduccion_pcm": {
+    "sha256_wav_mezcla": "e8b7f1c6c7e8163b9a88dcb418ade15cdf4223706e4c59d4ec6cc3281bfb7778",
+    "bytes": 3168044,
+    "escala_pcm_comun": 1,
+    "coincide_byte_a_byte_con_wav_de_variante": true,
+    "pruebas_dirigidas_remaster": 4,
+    "contenedor_mp4_recreado_en_sesion_de_validacion": false
+  }
+}

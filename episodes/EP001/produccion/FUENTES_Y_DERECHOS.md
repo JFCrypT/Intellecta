@@ -21,6 +21,8 @@
 
 **Créditos y divulgación:** identificar la narración como voz sintética de catálogo y aplicar el etiquetado de IA cuando corresponda. Conservar el crédito del ajuste rioplatense, del corpus SLR61 con enlace y CC BY-SA 4.0, y el crédito musical separado. El permiso documental no aprueba acento, naturalidad, semejanza acústica ni el montaje.
 
+La decisión final corresponde a la [variante Newer Wave atenuada](QA_FINAL_EP001.md). Las instrucciones siguientes reconstruyen el montaje previo que sirve de insumo para esa atenuación.
+
 ## Reproducción del montaje de revisión
 
 En un entorno remoto autorizado con Python, FFmpeg, Inter y las dependencias de `requirements*.txt`:
@@ -35,6 +37,6 @@ python -m scripts.montar_ep001 --raiz build/ep001 --musica /ruta/newer-wave.mp3 
 
 Usar una carpeta de salida nueva para cada intento. La música de regresión histórica del repositorio no sustituye a la pista con derechos documentados. Usar la fuente del autor o una copia con licencia y atribución verificadas. El script resuelve la atribución y el comienzo por SHA-256 de las pistas documentadas: Newer Wave a 0 s, Electric Dreams a 28 s para reproducir la revisión anterior. Si se omite `--musica`, lee `newer-wave.mp3` dentro de `--raiz` y exige el hash de Newer Wave. El crédito no se agrega a vistas sin pista. Para otra pista, documentar sus derechos e indicar `--credito-musica` y, si hace falta, `--inicio-musica`; el crédito y el offset usados quedan en `validacion.json`.
 
-### Pendientes antes de publicar
+### Controles de una futura regeneración
 
-La síntesis por lotes está en `scripts/sintetizar_ep001_lotes.py`: usa el mismo GGUF y SNAC que la versión serial y una implementación explícita del muestreo de tokens, no impone equivalencia de muestras. Evaluar cada frase con ASR y revisión auditiva, conservar semillas y hashes de los archivos efectivos. No interpretar el registro de `male` ni la coincidencia ASR como aprobación perceptiva del acento. Revisar escucha real, prosodia, pronunciación y calidad del audio montado; si algo falla, seleccionar o regenerar la toma con el mismo modelo. EP001 permanece en revisión privada hasta superar todos los controles.
+La síntesis por lotes está en `scripts/sintetizar_ep001_lotes.py`: usa el mismo GGUF y SNAC que la versión serial y una implementación explícita del muestreo de tokens, no impone equivalencia de muestras. Evaluar cada frase con ASR y revisión auditiva, conservar semillas y hashes de los archivos efectivos. No interpretar el registro de `male` ni la coincidencia ASR como aprobación perceptiva del acento. Revisar escucha real, prosodia, pronunciación y calidad del audio montado; si algo falla, seleccionar o regenerar la toma con el mismo modelo. La aprobación se refiere solo al corte documentado en [QA final](QA_FINAL_EP001.md). Cualquier regeneración requiere repetir QA.
