@@ -43,3 +43,7 @@ python -m scripts.verificar_asr_video --video "$SALIDA/montaje/Intellecta_EP021_
 ```
 
 Usar Orpheus Rioplatense 1795 y pista distinta a EP001 con licencia y crédito verificados. Validar legibilidad, sincronización, QA perceptiva sobre el audio real, ASR, decodificación, fuentes y derechos. Las vistas previas corresponden al renderer, no a un corte final aprobado. No subir medios a GitHub.
+
+## Conformidad con el corte de revisión · 22/12/2026, 04:27 (Argentina)
+
+El propietario expresó conformidad con la dirección del corte privado de revisión de EP021 (73 s, SHA-256 `6e0a27e2b24088caa9b6d2f536dd111386f15245708faa0a0781f4b4de5dab48`). Autorizó corregir autónomamente lo necesario según sus criterios y publicar el corte definitivo en Instagram y TikTok una vez superados los controles vigentes, sin otra confirmación rutinaria. Esta conformidad no aprueba por sí sola el audio, el QA técnico, los derechos ni el corte definitivo; tampoco confirma publicación.
