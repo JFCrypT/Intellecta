@@ -123,3 +123,7 @@ El propietario aprobó expresamente la escena adicional de Arduino a las 14:36:4
 ## 2026-12-22, 14:50 AR · Estrategia de retención tras el gancho
 
 El propietario compartió el Reel [Viewcci](https://www.instagram.com/reel/DeXnbhxurWk/). Se incorpora como hipótesis editorial a próximos episodios: curiosidad sostenida con aportes parciales reales; resolución central cerca del cierre, sin retrasos artificiales ni clickbait. Medir retención, fin de reproducción, guardados y compartidos con datos nativos a igual antigüedad y formato. No alterar EP030 base/escena ya aprobados. Ver ESTRATEGIA_CRECIMIENTO.md.
+
+## 2026-12-22, 14:57 AR · Validar hook y rehook en problemas abiertos
+
+El propietario aprobó aplicar la estrategia de retención desde el próximo episodio y señaló el anuncio de OpenAI sobre Navier–Stokes. Se elimina la premisa de que nadie presentó una solución. Consultadas fuentes originales y Clay el 22/12: OpenAI anunció una prueba de singularidad con fuerza externa suave (C/D) el 8/9; Clay la mantiene en evaluación y como problema activo. Usar una pregunta científicamente precisa, verificar estado reciente antes de guion y publicación, distinguir propuesta, validación y reconocimiento oficial. Ver ESTRATEGIA_CRECIMIENTO.md.
