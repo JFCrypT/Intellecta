@@ -16,7 +16,7 @@ Resultados calculados en este caso: pico **80,13 °C** a 47,5 s con integración
 
 ### Enfoque elegido: bloque PID integrado
 
-El propietario pidió volver a mostrar la implementación industrial mediante un bloque PID integrado, comparando la misma interfaz en LD y ST. `FB_PID` es un nombre genérico didáctico, no una biblioteca existente; `PID_Horno` es una instancia con memoria entre ejecuciones. En LD, la tarea periódica ejecuta la red sin un contacto artificial; EN/ENO representa ejecución y los pines dedicados transportan números. `U` es una salida REAL asociada a `Potencia`, no una bobina. En ST, `:=` pasa las entradas y `=>` asocia la salida. Se elige una de las dos llamadas: ejecutar ambas sobre la misma instancia duplicaría el cálculo.
+El propietario pidió volver a mostrar la implementación industrial mediante un bloque PID integrado, comparando la misma interfaz en LD y ST. `FB_PID` es un nombre genérico didáctico, no una biblioteca existente; `PID_Horno` es una instancia con memoria entre ejecuciones. En LD, la red 01 reúne el contacto NO `SensorValido` y el NC `Paro` para escribir la bobina normal `HabilitarPID`. La red 02 usa un contacto NO de ese permiso para EN de la instancia. Si no hay permiso, el contacto NC de la red 03 habilita MOVE y escribe cero en Potencia, sin arrastrar la orden anterior. Los pines dedicados transportan números. `U` es una salida REAL asociada a `Potencia`, no una bobina. En ST, `:=` pasa las entradas y `=>` asocia la salida. La rama IF de ST replica la condición y su ELSE ordena cero. Se modela operación normal del bloque habilitado, sin fallos internos; si se omite la llamada, su estado se conserva. El retorno a servicio, los modos, el reset, la transferencia sin salto y el manejo de diagnóstico dependen del PLC y no se validan aquí. Paro es un bit didáctico de mando, no un circuito ni una función de seguridad. Se elige una de las dos llamadas: ejecutar ambas sobre la misma instancia duplicaría el cálculo.
 
 Los pines, formato de ganancias, modo de operación y opciones de anti-windup reales dependen del fabricante. El pin ilustrativo `AntiWindup` activa integración condicional **en este modelo**, sin atribuir ese mecanismo a todos los equipos. Configurar `Ts` no programa la tarea: la tarea debe operar con el mismo período. No se afirma compilación, firmware ni conexión con un PLC real.
 
@@ -32,10 +32,10 @@ Se conserva la implementación manual como antecedente técnico: [ST didáctico]
 6. Tarea de 0,5 s y retención de la orden: gráfica escalonada de la potencia.
 7. Dos respuestas del mismo horno (único cambio: integración condicional).
 8. Configurar bloque, ganancias, límites y anti-windup; memoria de instancia.
-9. Ladder: tarea periódica, red y entradas SP/PV.
-10. Ladder: parámetros y salida REAL Potencia, sin bobina.
-11. ST: llamada a PID_Horno y los mismos pines por nombre.
-12. ST: asociación de la salida U a Potencia.
+9. Ladder: dos contactos y bobina de permiso (R1); MOVE a cero sin permiso (R3).
+10. Ladder: contacto NO de permiso habilita el bloque integrado (R2); potencia REAL por U.
+11. ST: mismo permiso y llamada con los mismos pines por nombre.
+12. ST: salida U a Potencia y alternativa ELSE para ordenar cero.
 13. Contrapunto LD/ST: una llamada por muestra, no ambas; mismo cálculo.
 14. Alcance de la simulación y protecciones independientes.
 

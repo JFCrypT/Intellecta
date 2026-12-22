@@ -32,11 +32,11 @@ Configurás una instancia del bloque PID con las tres ganancias, los límites y 
 
 9
 00:00:48,000 --> 00:00:54,000
-En Ladder, ponés el bloque en la red y conectás la consigna y la temperatura medida a sus entradas.
+En Ladder, un contacto lee sensor válido y el otro niega paro. Juntos activan la bobina de permiso.
 
 10
 00:00:54,000 --> 00:01:00,000
-Conectás la salida a la orden de potencia. Es un número, no una bobina. La tarea marca el período.
+El contacto de permiso habilita el bloque. Le conectás consigna y temperatura, y su salida numérica da la potencia.
 
 11
 00:01:00,000 --> 00:01:06,000
@@ -44,7 +44,7 @@ En texto estructurado, llamás al mismo bloque por el nombre de su instancia y l
 
 12
 00:01:06,000 --> 00:01:12,000
-La salida se asocia a Potencia. Cambia la forma de conectar, no lo que calcula el bloque.
+En los dos lenguajes, sin permiso no llamás al bloque y mandás potencia cero, en vez de repetir la anterior.
 
 13
 00:01:12,000 --> 00:01:18,000
