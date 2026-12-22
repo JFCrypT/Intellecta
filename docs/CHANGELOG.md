@@ -54,3 +54,10 @@
 ## v0.7
 - Revisiones científicas PID y RC/RL/RLC; música procedural, ducking, duración y nuevos casos de validación.
 - Vistas previas musicales verificadas; síntesis de nuevos guiones pendiente.
+
+## v0.8 — identidad sonora y expansión científica
+- Cortina original más luminosa, 116 BPM, ducking conservado.
+- Unidades explícitas en ganancias PID y guion revisado.
+- EP011: Laplace, renderer y flujo de validación.
+- Agenda de los siete problemas del milenio y nueva área OT.
+- Narración nueva pendiente de acceso remoto a pesos.

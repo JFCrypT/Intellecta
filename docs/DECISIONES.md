@@ -14,3 +14,6 @@ La creación del correo dedicado, Instagram y TikTok permanece reservada para la
 
 ## v0.7 — audio y duración
 Música de fondo original obligatoria salvo justificación editorial; ducking y voz masculina rioplatense. Objetivos de duración y referencias en IDENTIDAD_AUDIOVISUAL.md. EP001 se revisa hacia PID y EP002 integra RC, RL y RLC. Sin suscripciones nuevas.
+
+## v0.8 — sonido y agenda científica
+Voz masculina rioplatense obligatoria. Música más alegre, dinámica y equilibrada, sin tapar la explicación. Control dimensional obligatorio; separar ganancias PID de fuerzas. Priorizar los tres anuncios de 2026 (BSD, Riemann y Navier–Stokes) con estado verificado y cubrir los siete problemas. Ciberseguridad industrial como área permanente; Laplace como puente entre tiempo, plano s y frecuencia. Sin suscripciones nuevas.

@@ -4,7 +4,7 @@ Objetivo: diez piezas originales de diferentes áreas antes de la etapa final de
 
 | ID provisional | Área | Tema | Recurso científico visual | Estado |
 |---|---|---|---|---|
-| EP001 | Control | Péndulo invertido y PID | Simulación angular y acciones P, I, D | Vista previa v0.7; narración pendiente |
+| EP001 | Control | Péndulo invertido y PID | Simulación angular y acciones P, I, D | Vista previa v0.7; revisión v0.8 y narración pendiente |
 | EP002 | Electrónica | Circuitos RC, RL y RLC | Orden dinámico, EDO y amortiguamiento | Vista previa v0.7; narración pendiente |
 | EP003 | Matemáticas | Atractor de Lorenz | Trayectorias con condiciones iniciales cercanas | Candidato |
 | EP004 | Control | Filtro de Kalman | Estimación de posición con medición ruidosa | Candidato |
@@ -15,6 +15,12 @@ Objetivo: diez piezas originales de diferentes áreas antes de la etapa final de
 | EP009 | Sistemas embebidos | PWM | Variación de ciclo de trabajo | Candidato |
 | EP010 | Matemáticas | Método de Newton | Aproximación iterativa de una raíz | Candidato |
 
-Los candidatos aún no tienen guiones, fuentes revisadas ni producción aprobada. Los números no son compromisos de publicación. Cada tema requiere investigación específica, simulación original, storyboard, narración validada y control de calidad. Las fechas y costos de producción no se estiman como mediciones.
+## Ampliación v0.8
+
+Se conservan los diez IDs originales; no se renumeran. Se añaden EP011 (Laplace, guion y renderer), EP012–EP018 (los siete problemas del milenio), EP019–EP023 y EP025–EP028 (ciberseguridad industrial), EP024 (IA y verificación formal). Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md) para estados, fuentes y visualizaciones.
+
+Prioridad editorial automática inicial: EP012, EP013, EP014 (actualidad matemática), completar EP001 y EP002, EP011, EP019–EP023; los demás candidatos se conservan. Los pedidos manuales mantienen prioridad no expropiativa. Seleccionar diez piezas aprobadas para el lanzamiento, no limitar el catálogo a diez.
+
+Los candidatos salvo EP011 aún no tienen guiones completos ni producción aprobada. Los números no son compromisos de publicación. Cada tema requiere investigación específica, simulación original, storyboard, narración validada y control de calidad. Las fechas y costos de producción no se estiman como mediciones.
 
 Los pedidos ingresados en dashboard prevalecen sobre este orden para el siguiente trabajo; no se sustituirá un pedido desconocido por un tema del catálogo. El planificador temático general y el worker permanente aún no están activos.

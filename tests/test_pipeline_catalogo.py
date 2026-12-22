@@ -8,7 +8,7 @@ from src.voz.qa_transcripcion import normalizar, distancia
 
 class CatalogoTests(unittest.TestCase):
     def test_catalogo(self):
-        self.assertEqual(set(CATALOGO), {"pendulo_invertido", "rc_carga", "pendulo_pid", "circuitos_rc_rl_rlc"})
+        self.assertEqual(set(CATALOGO), {"pendulo_invertido", "rc_carga", "pendulo_pid", "circuitos_rc_rl_rlc", "transformada_laplace"})
         for clave, tema in CATALOGO.items():
             self.assertEqual(len(leer_srt(RAIZ / tema.guion)), len(tema.semillas.split(",")))
             self.assertEqual(tema_validado(clave), tema)

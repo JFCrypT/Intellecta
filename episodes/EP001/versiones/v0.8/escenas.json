@@ -1,0 +1,50 @@
+[
+  {
+    "titulo": "EL DESAFÍO",
+    "formula": "Un equilibrio inestable"
+  },
+  {
+    "titulo": "LAZO ABIERTO",
+    "formula": "La gravedad amplifica el error"
+  },
+  {
+    "titulo": "MEDIR EL ERROR",
+    "formula": "e = θ − 0"
+  },
+  {
+    "titulo": "CONTROL PID",
+    "formula": "F = Kp·e + Ki·∫e dt + Kd·de/dt"
+  },
+  {
+    "titulo": "P · PROPORCIONAL",
+    "formula": "F_P = Kp · e"
+  },
+  {
+    "titulo": "I · INTEGRAL",
+    "formula": "F_I = Ki · ∫e dt"
+  },
+  {
+    "titulo": "D · DERIVATIVA",
+    "formula": "F_D = Kd · de/dt"
+  },
+  {
+    "titulo": "SUMAR Y ACTUAR",
+    "formula": "F = F_P + F_I + F_D"
+  },
+  {
+    "titulo": "RECUPERAR EQUILIBRIO",
+    "formula": "Modelo no lineal · mismo ángulo inicial"
+  },
+  {
+    "titulo": "AJUSTAR GANANCIAS",
+    "formula": "Kp [N/rad] · Ki [N/(rad·s)] · Kd [N·s/rad]"
+  },
+  {
+    "titulo": "LÍMITE DEL MODELO",
+    "formula": "La posición requiere otro lazo de control"
+  },
+  {
+    "titulo": "REALIMENTACIÓN",
+    "formula": "Sensor → PID → actuador → sensor"
+  }
+]

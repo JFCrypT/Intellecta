@@ -23,6 +23,7 @@ La arquitectura está concebida para operar íntegramente en infraestructura onl
 | Sistemas de control | Modelado, estabilidad, realimentación, PID, LQR, observadores, filtros de Kalman y control avanzado. |
 | Electrónica | Circuitos, señales, sensores, actuadores, comunicaciones, instrumentación y automatización. |
 | Sistemas embebidos | Microcontroladores, firmware, IoT, adquisición de datos y control de sistemas físicos. |
+| Ciberseguridad industrial | IT/OT, ICS, PLC, SCADA, infraestructuras críticas, seguridad funcional, segmentación y protocolos. |
 | Informática | Programación, algoritmos, arquitectura, sistemas operativos, redes, criptografía y seguridad informática. |
 | Inteligencia artificial | Aprendizaje automático, redes neuronales, modelos de lenguaje, agentes y aplicaciones científicas. |
 
@@ -141,6 +142,7 @@ El último comando importa la evidencia real archivada y ejecuta un escenario fi
 - [Pedidos prioritarios](docs/PEDIDOS_PRIORITARIOS.md): prompts manuales, reglas de cola e integración del dashboard.
 - [Catálogo piloto](docs/CATALOGO.md): episodios y candidatos de producción.
 - [Identidad audiovisual y duración](docs/IDENTIDAD_AUDIOVISUAL.md).
+- [Agenda científica y editorial v0.8](docs/AGENDA_CIENTIFICA_v0.8.md).
 - [Revisión científica de episodios](docs/REVISION_EPISODIOS_v0.7.md).
 - [Identidad sonora](docs/VOZ_MASCULINA.md): selección masculina rioplatense y validación.
 - [Evidencia del piloto inicial](docs/EP001_v0.1.md) y [prueba narrada histórica](docs/VOZ_ORPHEUS.md).
@@ -148,6 +150,6 @@ El último comando importa la evidencia real archivada y ejecuta un escenario fi
 
 ## Estado de desarrollo
 
-Intellecta se encuentra en fase de prototipo funcional. Ya se han ejecutado remotamente pruebas de animación, síntesis vocal experimental, montaje y controles técnicos del primer video. El catálogo de software se amplía a dos temas científicos: péndulo invertido con PID y circuitos RC, RL y RLC; se conservan los casos históricos. Las revisiones v0.7 tienen guiones y vistas previas musicales, con narración nueva pendiente. La cola y la supervisión son prototipos de integración, sin publicación real. La aprobación audiovisual, los derechos de uso comercial y la infraestructura recurrente siguen siendo condiciones de lanzamiento.
+Intellecta se encuentra en fase de prototipo funcional. Ya se han ejecutado remotamente pruebas de animación, síntesis vocal experimental, montaje y controles técnicos del primer video. El catálogo de software incluye péndulo invertido con PID, circuitos RC/RL/RLC y transformada de Laplace; se conservan los casos históricos. La agenda prioriza los tres anuncios matemáticos de 2026 y amplía la cobertura de los siete problemas del milenio y de ciberseguridad industrial. Las revisiones audiovisuales tienen guiones y música original; las narraciones nuevas siguen pendientes. La cola y la supervisión son prototipos de integración, sin publicación real. La aprobación audiovisual, los derechos de uso comercial y la infraestructura recurrente siguen siendo condiciones de lanzamiento.
 
 No se han creado cuentas de publicación, contratado servicios pagos ni activado Modal. Las tareas acotadas soportadas por ChatGPT se evaluarán como mecanismo de apoyo editorial; no se supone que equivalgan a un servidor permanente o a una API ilimitada. El repositorio privado se utiliza para desarrollo; el funcionamiento autónomo de producción se habilitará únicamente tras validar todos los requisitos científicos, técnicos, legales y operativos.

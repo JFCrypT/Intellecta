@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:06,000
+¿Y si cambiamos el punto de vista para resolver un problema difícil?
+
+2
+00:00:06,000 --> 00:00:12,000
+Esta señal decae con el tiempo. La podemos representar de otra manera.
+
+3
+00:00:12,000 --> 00:00:18,000
+Laplace multiplica la señal por una exponencial compleja y luego integra.
+
+4
+00:00:18,000 --> 00:00:24,000
+La parte real pondera el decaimiento. La imaginaria permite explorar oscilaciones.
+
+5
+00:00:24,000 --> 00:00:30,000
+Para esta señal, la integral se convierte en una expresión algebraica muy simple.
+
+6
+00:00:30,000 --> 00:00:36,000
+Veamos un circuito con resistencia y capacitor. Su tensión obedece una ecuación diferencial.
+
+7
+00:00:36,000 --> 00:00:42,000
+Una derivada se transforma en una multiplicación, con un término por la condición inicial.
+
+8
+00:00:42,000 --> 00:00:48,000
+Si el capacitor empieza descargado, podemos despejar la tensión sin resolver la ecuación diferencial directamente.
+
+9
+00:00:48,000 --> 00:00:54,000
+Esta función relaciona entrada y salida con condiciones iniciales nulas.
+
+10
+00:00:54,000 --> 00:01:00,000
+Sobre el eje imaginario, podemos ver cómo el circuito atenúa distintas frecuencias.
+
+11
+00:01:00,000 --> 00:01:06,000
+Con un escalón de un volt y una constante de tiempo de un segundo, recuperamos la carga exponencial.
+
+12
+00:01:06,000 --> 00:01:12,000
+No cambiamos el circuito. Cambiamos su representación para entenderlo y calcular mejor.

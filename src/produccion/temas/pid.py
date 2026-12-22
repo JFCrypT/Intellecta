@@ -6,10 +6,11 @@ import numpy as np
 from scipy.integrate import solve_ivp
 from PIL import ImageDraw
 from .revision import *
-RAIZ=Path(__file__).resolve().parents[3]; CARPETA=RAIZ/'episodes/EP001/versiones/v0.7'
+RAIZ=Path(__file__).resolve().parents[3]; CARPETA=RAIZ/'episodes/EP001/versiones/v0.8'
 GUION=CARPETA/'subtitles/guion.srt'; CUES=cues(GUION); DURATION=CUES[-1][1]; HEAD=json.loads((CARPETA/'escenas.json').read_text())
 MINIMO_ESCENA=5.5
 M,m,l,g=1.,.2,.65,9.81; KP,KI,KD=40.,8.,10.
+GANANCIAS=('Kp = 40 N/rad', 'Ki = 8 N/(rad·s)', 'Kd = 10 N·s/rad')
 z0=[0,0,np.deg2rad(8),0,0]
 def acciones(z):return np.array([KP*z[2],KI*z[4],KD*z[3]])
 def dinamica(t,z,control):
@@ -39,7 +40,7 @@ def frame(t):
         if abs(end-cx)>8:d.polygon([(end,982),(end-np.sign(end-cx)*15,972),(end-np.sign(end-cx)*15,992)],fill=TEAL)
     if 3<=i<=7:
         for j,(lab,val) in enumerate(zip(('P','I','D'),u)):
-            xx=72+j*315; color=TEAL if i==j+4 or i in (3,7) else MUTED;caja(d,(xx,1050,xx+295,1338),'#102B38',color);txt(d,(xx+147,1090),lab,60,color,True,anchor='mm');txt(d,(xx+147,1195),f'{val:+.2f} N',38,WHITE,True,anchor='mm');txt(d,(xx+147,1280),f'K = {(KP,KI,KD)[j]:g}',30,MUTED,anchor='mm')
+            xx=72+j*315; color=TEAL if i==j+4 or i in (3,7) else MUTED;caja(d,(xx,1050,xx+295,1338),'#102B38',color);txt(d,(xx+147,1090),lab,60,color,True,anchor='mm');txt(d,(xx+147,1195),f'{val:+.2f} N',38,WHITE,True,anchor='mm');txt(d,(xx+147,1280),f'{GANANCIAS[j]}',26,MUTED,anchor='mm')
     else:
         ts=np.linspace(0,st,120); ys=np.rad2deg((O if abierto else C)(ts)[2]);grafico(d,.7 if abierto else 12,1050,ts,ys,(-10,80) if abierto else (-10,10),'ÁNGULO θ [°]',col)
     progreso(d,t,DURATION);return im

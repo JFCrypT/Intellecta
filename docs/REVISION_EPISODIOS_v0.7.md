@@ -11,3 +11,6 @@ Fuente ideal escalón 5 V, estados iniciales nulos. RC: RC·dvC/dt + vC = Vs, τ
 ## Estado
 
 Guiones y animaciones nuevas de 12 y 14 escenas, vistas previas 72 y 84 s, Full HD, 30 fps codificados (15 cuadros distintos/s para revisión). Ambas decodificadas. No hay narración nueva: el entorno no puede resolver huggingface.co y carece de llama.cpp/SNAC. Se probó la música con narración histórica, no se reutiliza esa voz para fingir el nuevo guion. El flujo de validación remoto admite los dos casos nuevos y deberá sintetizar, verificar ASR y montar a 30 cuadros distintos/s. No se declara calidad final, acento, licencia ni aprobación comercial. Publicación bloqueada.
+
+## Adenda v0.8
+El fotograma v0.7 muestra N en las fuerzas P, I, D y ganancias K sin unidad; no eran tres ganancias en N. La v0.8 explicita las tres unidades y revisa la narración. La cortina se reemplaza por la nueva versión de 116 BPM. EP002 conserva el guion v0.7.

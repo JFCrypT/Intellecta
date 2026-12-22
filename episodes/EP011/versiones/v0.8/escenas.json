@@ -1,0 +1,50 @@
+[
+  {
+    "titulo": "OTRO PUNTO DE VISTA",
+    "formula": "Una misma señal, dos representaciones"
+  },
+  {
+    "titulo": "DOMINIO TEMPORAL",
+    "formula": "f(t) = e⁻ᵗ · u(t)"
+  },
+  {
+    "titulo": "PONDERAR LA SEÑAL",
+    "formula": "f(t) · e⁻ˢᵗ"
+  },
+  {
+    "titulo": "PLANO COMPLEJO",
+    "formula": "s = σ + jω"
+  },
+  {
+    "titulo": "LA TRANSFORMADA",
+    "formula": "F(s) = 1/(s+1) · Re(s) > −1"
+  },
+  {
+    "titulo": "CIRCUITO RC",
+    "formula": "RC · dvC/dt + vC = vs"
+  },
+  {
+    "titulo": "DERIVAR EN LAPLACE",
+    "formula": "L{f′} = sF(s) − f(0⁺)"
+  },
+  {
+    "titulo": "RESOLVER CON ÁLGEBRA",
+    "formula": "(RCs+1)VC(s) = VS(s)"
+  },
+  {
+    "titulo": "FUNCIÓN DE TRANSFERENCIA",
+    "formula": "H(s) = 1/(RCs+1)"
+  },
+  {
+    "titulo": "RESPUESTA EN FRECUENCIA",
+    "formula": "H(jω) = 1/(1+jωRC)"
+  },
+  {
+    "titulo": "VOLVER AL TIEMPO",
+    "formula": "vC(t) = 1 − e⁻ᵗ  [V]"
+  },
+  {
+    "titulo": "MISMO SISTEMA",
+    "formula": "Tiempo ↔ plano s ↔ frecuencia"
+  }
+]

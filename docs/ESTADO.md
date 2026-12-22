@@ -62,3 +62,8 @@ El caso DEMO utiliza filtros ficticios y produce identificadores simulados. Los 
 
 ### v0.7
 67 pruebas de software superadas. Vistas previas EP001 PID (72 s) y EP002 RC/RL/RLC (84 s) renderizadas y decodificadas, sin narración nueva por falta de acceso a los pesos. Mezcla probada con voz histórica; no aprobación perceptiva. Validación GitHub de las revisiones pendiente. Ver docs/evidencias/v0.7 y REVISION_EPISODIOS_v0.7.md.
+
+### v0.8
+Cortina original a 116 BPM y mezcla con voz masculina histórica; no evaluación perceptiva. Se corrigieron etiquetas PID (N/rad, N/(rad·s), N·s/rad); las fuerzas siguen en N. Se implementó EP011 Laplace y se añadió agenda matemática y OT. El entorno remoto no resuelve huggingface.co (curl error 6) y no dispone de pesos; no se generó voz nueva. Validación GitHub de los guiones nuevos pendiente. No se afirma aprobación audiovisual ni publicación.
+
+Evidencia v0.8: 72 pruebas superadas con archivos históricos presentes. Tres vistas previas renderizadas y decodificadas (EP001 y EP011: 72 s, EP002: 84 s), sin nueva voz, 1080×1920, 30 fps codificados (15 cuadros distintos/s). El montaje narrado real usa 30 cuadros distintos/s. Ver docs/evidencias/v0.8. No se modificaron las evidencias v0.7.

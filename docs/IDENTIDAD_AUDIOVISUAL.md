@@ -1,6 +1,6 @@
 # Identidad audiovisual y duración
 
-Decisión v0.7 (21/12/2026): narrador masculino rioplatense sin clonación, cortina instrumental original y subtítulos. La música es un componente de producción, no un sustituto de la voz. El módulo `src/audio/musica.py` sintetiza acordes, arpegios y pulsos a 100 BPM sin muestras de terceros. La envolvente de actividad vocal atenúa el fondo, con anticipación y liberación suavizadas. Se conserva la voz como prioridad. Objetivo inicial de narración alrededor de −16 LUFS y música 18–24 dB por debajo durante el habla; medir y ajustar perceptivamente. El montaje aplica loudnorm con techo objetivo −1,5 dBTP, pero debe comprobarse el pico del AAC final. No se afirma una aprobación perceptiva ni garantía de ausencia de reclamos automatizados.
+Decisión v0.8 (21/12/2026): narrador masculino rioplatense sin clonación, cortina instrumental original y subtítulos. La música es un componente de producción, no un sustituto de la voz. El módulo `src/audio/musica.py` sintetiza una cortina luminosa a 116 BPM, centro tonal mayor, bajo sincopado, arpegios y percusión suave sin muestras de terceros. Reemplaza el carácter melancólico de la v0.7 a pedido del propietario. La envolvente de actividad vocal atenúa el fondo, con anticipación y liberación suavizadas. Se conserva la voz como prioridad. Objetivo inicial de narración alrededor de −16 LUFS y música 18–24 dB por debajo durante el habla; medir y ajustar perceptivamente. El montaje aplica loudnorm con techo objetivo −1,5 dBTP, pero debe comprobarse el pico del AAC final. No se afirma una aprobación perceptiva ni garantía de ausencia de reclamos automatizados.
 
 ## Duración
 
@@ -17,3 +17,5 @@ Objetivos editoriales, no límites de plataforma: curiosidades 20–40 s, concep
 - Epidemic Sound, catálogo Science Experiments: https://www.epidemicsound.com/music/themes/technology/science-experiments/ — referencia descriptiva de electrónica ambiental, pulsos y synthwave; no se descargaron ni reutilizaron pistas.
 
 Se consultaron descripciones y documentación, no se realizó análisis acústico directo de videos ajenos ni se midieron sus métricas. La cortina propia es experimental.
+
+Referencia complementaria: Epic Mountain, Electro Smog (banda sonora de Kurzgesagt), https://www.youtube.com/watch?v=rausYiL8qo4 — música creada para divulgación y protegida; no se reutiliza. Solo se analizaron descripciones y créditos, no el audio directo. La nueva mezcla se midió con voz histórica; ver evidencias/v0.8/mezcla.json.

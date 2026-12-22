@@ -114,3 +114,17 @@ El workflow sigue siendo manual y no publica nada. El caso anterior permanece di
 
 ## Revisiones v0.7
 Casos de validación de software `pendulo_pid` y `circuitos_rc_rl_rlc` disponibles en `validacion-audiovisual.yml`. Despachar uno por vez con `-f confirmar=true -f tema=...` solo tras comprobar cuota y límite de gasto. La generación real de voz y ASR aún no se han ejecutado para estos guiones. Los MP4 de vista previa no son publicables.
+
+## v0.8 — validación de revisiones y Laplace
+
+Tras actualizar el repositorio y verificar cuota y protección de gasto, ejecutar de a un caso (no producción recurrente):
+
+```bash
+gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=pendulo_pid
+# Esperar conclusión y revisar evidencia antes de ejecutar el siguiente.
+gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=circuitos_rc_rl_rlc
+# Esperar conclusión y revisar evidencia.
+gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=transformada_laplace
+```
+
+La síntesis usa Orpheus male; los resultados no se consideran aprobados por completar el workflow. Revisar ASR, audio final, acento, licencia y umbral visual. No ejecutar modelos en el equipo del propietario. Si falla la descarga de pesos, registrar error y mantener cuarentena.
