@@ -23,3 +23,8 @@ Cada episodio incluye aquí la información completa de atribución. Los título
 
 - **Música:** *Twilight Echo (No Synth Lead)*, Scott Buckley, [ficha oficial](https://www.scottbuckley.com.au/library/twilight-echo/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Recorte desde 34 s, nivel adaptado y mezcla con narración. Los créditos completos y los enlaces se muestran en el video.
 - **Fuentes y otros créditos:** [documentación técnica, voz y licencias](episodes/EP021/produccion/FUENTES_Y_DERECHOS.md) y [QA del corte final](episodes/EP021/produccion/QA_FINAL_EP021.md).
+
+## EP032 · El mismo tanque en Ladder y ST, sin PID
+
+- **Música:** «Neon» (mezcla original), Scott Buckley. [Fuente oficial](https://www.scottbuckley.com.au/library/neon/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Recorte 00:48–02:14,40, adaptación de nivel y mezcla con narración. Atribución completa en el cierre; en la descripción, solo título y autor.
+- [Fuentes y derechos](episodes/EP032/produccion/FUENTES_Y_DERECHOS.md) y [QA final](episodes/EP032/produccion/QA_FINAL_EP032.md).
