@@ -1,10 +1,14 @@
-# Catálogo musical synthwave — v0.11
+# Catálogo musical synthwave
 
-Mínimo de diez pistas diferentes efectivamente disponibles y aprobadas antes de cerrar el lote. Candidatos documentados, no descargados. Rotar autores y pistas sin repetición consecutiva. Evitar leads que tapen la voz y pasajes melancólicos.
+## Estado vigente · 22/12/2026
+
+Antes de cerrar los 29 episodios iniciales, aprobar **al menos diez pistas distintas** disponibles con evidencia de derechos, archivo y revisión perceptiva del fragmento/montaje. Un título encontrado, una licencia publicada o una descarga no equivalen a aprobación. El hito musical no detiene la publicación de un episodio que ya cumple sus propios controles. Al corte, **un recorte aprobado y usado: M14, Newer Wave en EP001**; no hay diez pistas aprobadas.
+
+Priorizar synthwave instrumental enérgica y luminosa con groove, sin voz cantada ni leads que compitan con el narrador. Rotar títulos y autores; no repetir pista en episodios consecutivos. Las cortinas de v0.7–0.9 quedan como material histórico de regresión, no se usan en finales.
 
 | ID | Pista | Autor | Fuente oficial | Estado |
 |---|---|---|---|---|
-| M01 | Electric Dreams | Scott Buckley | https://www.scottbuckley.com.au/library/electric-dreams/ | Candidata |
+| M01 | Electric Dreams | Scott Buckley | https://www.scottbuckley.com.au/library/electric-dreams/ | Usada en revisión privada anterior; no aprobada para publicación |
 | M02 | Neon | Scott Buckley | https://www.scottbuckley.com.au/library/neon/ | Candidata |
 | M03 | Twilight Echo | Scott Buckley | https://www.scottbuckley.com.au/library/twilight-echo/ | Candidata |
 | M04 | Initial Commit | Neon Husky | https://neonhusky.dev/tracks/initial-commit/ | Candidata |
@@ -17,7 +21,16 @@ Mínimo de diez pistas diferentes efectivamente disponibles y aprobadas antes de
 | M11 | Merging to Main Branch | Neon Husky | https://neonhusky.dev/tracks/merging-to-main-branch/ | Candidata |
 | M12 | Clean Commit Highway | Neon Husky | https://neonhusky.dev/tracks/clean-commit-highway/ | Candidata |
 | M13 | Staging Area Sunset | Neon Husky | https://neonhusky.dev/tracks/staging-area-sunset/ | Candidata |
-| M14 | Newer Wave | Kevin MacLeod | https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN2000024 | Recorte aprobado en la mezcla final de EP001; no evaluada para otros usos |
+| M14 | Newer Wave | Kevin MacLeod | https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN2000024 | Primeros 66 s aprobados solo en la mezcla final de EP001; otros recortes no evaluados |
 | M15 | Equatorial Complex | Kevin MacLeod | https://www.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN2300008 | Candidata |
 
-Licencia declarada CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Neon Husky declara generación mediante Mureka (https://neonhusky.dev/free/); verificar cadena de derechos antes de aprobar. Newer Wave es synthpop retro, candidato por afinidad. Las pistas de prueba v0.7–0.9 están rechazadas como música final. Conservar créditos, cambios de mezcla, archivo y hash; medir diferencia voz-música durante actividad vocal (objetivo inicial 18–24 dB), pico verdadero ≤ −1 dBTP, escucha y control de reclamos. La aprobación del recorte de M14 corresponde a la [mezcla final de EP001](../episodes/EP001/produccion/QA_FINAL_EP001.md), no a la pista completa como recurso general ni a diez pistas evaluadas. Se documentaron copia, licencia y atribución. No se subió el audio a Git.
+## Criterios de aprobación por pista y uso
+
+1. Verificar fuente oficial o copia con procedencia documentada, licencia aplicable a adaptación audiovisual y explotación comercial, y restricciones de Instagram/TikTok. CC BY 4.0 permite adaptación y comercio si se cumple la atribución y se indican cambios. No trasladar esa conclusión a pistas sin comprobar título y versión. Para la tanda de Neon Husky, el [autor declara generación mediante Mureka](https://neonhusky.dev/free/); no aprobar sin revisar la cadena de derechos y las condiciones efectivas.
+2. Guardar título, autor, fuente de origen y descarga, fecha, licencia, SHA-256, offset, duración, ajustes y crédito final. No incluir el archivo crudo en GitHub. La atribución debe acompañar al video, en créditos y/o descripción según aplique, con autor, título, enlace a fuente y licencia e indicación de cambios. La licencia no garantiza que no haya reclamos automáticos.
+3. Revisar pista sola, voz sola y montaje real. Registrar si el análisis perceptivo fue humano o automatizado, sus pruebas y límites. Comparar el fragmento con clases acústicas de referencia si se usa modelo, sin tomar esa clasificación como aprobación aislada. Buscar letra, picos, invasión de la voz, exceso de brillo o dinámica inadecuada. Verificar al decodificar el AAC final la separación voz/música durante el habla (objetivo inicial 18–24 dB), el pico verdadero (≤ −1 dBTP) y la inteligibilidad. Atenuar o cambiar fragmento y repetir controles si hay conflicto.
+4. Registrar la aprobación por corte y montaje comprobado. Volver a revisar si cambia la edición, el segmento, la mezcla o las condiciones de publicación.
+
+## M14 · evidencia de EP001
+
+En el [QA final](../episodes/EP001/produccion/QA_FINAL_EP001.md) se aprobó el recorte [Newer Wave, Kevin MacLeod](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000024) de **0–66 s**, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), usando atenuación de fondo, ducking, fundidos y mezcla mono. CLAP favoreció synthwave enérgica e instrumental sin canto en 6/6 ventanas del recorte; el descriptor no fue concluyente como medidor de prominencia. Se seleccionó la mezcla atenuada tras contrastar voz/fondo y revisar la señal real. Resultado: −18,1 LUFS integrados, −1,8 dBTP, voz 23,8777 dB RMS por encima de música durante habla. Fue revisión perceptiva automatizada, no escucha humana. [Procedencia, hash y atribución](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md).

@@ -1,66 +1,29 @@
-# Intellecta — Motor de voz rioplatense y montaje EP001 v0.2
-> Registro histórico. Sigue vigente el mismo Orpheus Rioplatense 1795 en voz de catálogo `male`, sin referencia ni clonación; ver [decisión vigente](VOZ_MASCULINA.md) y [revisión documental de derechos](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md). La muestra `female` y sus pendientes corresponden solo a este piloto.
-Fecha: 21/12/2026
+# Orpheus Rioplatense 1795: ejecución remota directa
 
-## Estado
-La API de SURUS quedó bloqueada por una configuración del dominio (Cloudflare 1014). Se conserva el adaptador anterior, pero esta prueba no depende de SURUS: la síntesis se ejecutó directamente en CPU del entorno remoto de ChatGPT con pesos públicos, sin una cuenta ni una API de pago. Este entorno es efímero; no es una infraestructura productiva permanente.
+## Ruta vigente · 22/12/2026
 
-Modelo GGUF Q4_K_M de Orpheus Rioplatense 1795, 2,09 GB. Se solicitó el identificador de voz de catálogo `female`; la respuesta de voz requiere revisión auditiva. No se usó grabación de referencia, clonación ni entrenamiento. Se verificaron los hashes de los pesos del modelo y el decodificador SNAC antes de la inferencia. La cuantización procede de mradermacher. La licencia declarada del modelo es Llama 3.2; el conjunto SLR61 publicado por OpenSLR tiene CC BY-SA 4.0. Las condiciones del modelo base, del fine-tuning, del conjunto de datos y de las salidas deben aclararse antes de uso comercial. El primer video permanece en cuarentena.
+Usar [Orpheus Rioplatense 1795 GGUF Q4_K_M](https://huggingface.co/mradermacher/Llama-3.2-3B-Orpheus-Rioplatense-1795-GGUF), preset de catálogo `male`, más el decodificador [SNAC 24 kHz](https://huggingface.co/hubertsiuzdak/snac_24khz) local al entorno cloud. No hay muestras de referencia, clonación, entrenamiento ni llamadas a una API de voz. No ejecutar en la notebook del propietario ni contratar servicios. La disponibilidad de la CPU remota se observa por ejecución; no presupone infraestructura permanente, garantía de cuota ni tiempos de producción.
 
-## Reproducción del piloto
-**Ejecutar los siguientes comandos solo en un entorno de cómputo remoto autorizado**, tras verificar su disponibilidad y que no pueda generar cargos adicionales. No instalar ni ejecutar en la notebook del propietario.
+- Archivo GGUF: 2.092.569.056 bytes. SHA-256: `21f2e560a03a4ced4465b35aeb17ce79213ed0877eaf7b9e3999e8293153a63e`.
+- La descarga del repo verifica el GGUF y SNAC; comprobar el snapshot de ASR usado y registrar versiones/hashes efectivos. No subir pesos, cachés ni archivos de audio a Git.
+- El original y la cuantización declaran Llama 3.2; el precursor Canopy declara Apache 2.0 y está sujeto a control de acceso. SNAC declara MIT. El corpus OpenSLR SLR61 es CC BY-SA 4.0 (permite uso comercial; no presume que toda salida sea una adaptación). La [evidencia de licencias](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md) registra también los límites: no se verificaron términos adicionales tras autenticación del precursor y no hay garantía de derechos de terceros.
 
-Python 3.12, FFmpeg con libx264/AAC, tipografías Inter Regular y Bold (archivos Inter-Regular.otf e Inter-Bold.otf en INTELLECTA_FONT_DIR), dependencias científicas originales y las nuevas dependencias de voz. Crear un entorno remoto y, en la raíz del repositorio:
+## Síntesis reproducible
+
+En una nube autorizada, desde la raíz, preparar un entorno aislado con Python 3.12, FFmpeg y las dependencias de `requirements*.txt`. Las versiones de CPU comprobadas en EP001 fueron `llama-cpp-python==0.3.38`, `torch==2.7.1`, `snac==1.2.1` y `faster-whisper==1.2.1`. Para dibujar y montar, preparar Inter con `scripts/preparar_fuentes.sh` donde corresponda. Ejemplo serial para reproducir el **guion de producción** de EP001 en una carpeta nueva, no para recrear byte a byte el MP4 aprobado:
 
 ```bash
-python -m pip install -r requirements.txt
-python -m pip install --only-binary=:all: llama-cpp-python==0.3.38 --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
-python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
-python -m pip install snac==1.2.1 faster-whisper==1.2.1
-
 bash scripts/descargar_modelos_voz.sh
-
 python -m src.voz.orpheus \
-    --pesos build/voz/modelos/model.gguf \
-    --snac build/voz/modelos/snac \
-    --salida build/EP001/voz \
-    --srt episodes/EP001/subtitles/subtitulos.srt \
-    --voz female \
-    --semillas 43,42,42,42,42,42,43,44
-
-python -m src.voz.montaje \
-    --voces build/EP001/voz \
-    --salida build/EP001/narrado
+  --pesos build/voz/modelos/model.gguf --snac build/voz/modelos/snac \
+  --voz male --srt episodes/EP001/produccion/guion.srt \
+  --salida build/ep001/reproduccion-voz
 ```
 
-Las semillas corresponden a las tomas seleccionadas en la prueba efectiva. No se promete identidad byte a byte al cambiar librerías, hardware o compilación. El motor sintetiza cada frase y verifica el token de fin y los siete slots SNAC. El montaje reevalúa cada fotograma según la duración de cada toma, normaliza el volumen y crea subtítulos por frase con tolerancia de silencio de entrada/salida. El video conserva las animaciones de la v0.1, no las reemplaza por fotografías. Los modelos y archivos de trabajo viven en build/, excluido de Git; no versionar pesos.
+Para selección/ASR y montaje, seguir los [pasos de producción](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md); la variante final tiene [su propia evidencia](../episodes/EP001/produccion/QA_FINAL_EP001.md). La síntesis serial verifica fin y los siete slots SNAC. El modo por lotes usa el mismo modelo y decodificador, con un muestreador explícito, sin prometer muestras idénticas. Registrar semillas, texto, tiempos y hashes de WAV elegidos. No sobrescribir tomas validadas; reprocesar solo las necesarias y redeterminar tiempos de subtítulo al cambiar audio.
 
-Para evaluación de la transcripción, disponer en el runtime de un snapshot local de Systran/faster-whisper-small (modelo de ASR, no TTS):
-```bash
-python -m src.voz.qa_transcripcion \
-    --modelo build/voz/modelos/whisper-small \
-    --voces build/EP001/voz \
-    --guion build/EP001/voz/narracion.json \
-    --salida build/EP001/qa_transcripcion.json
-```
+Si el entorno expira, retomar desde WAV/evidencias persistentes en almacenamiento privado y verificar hashes. Un error de DNS o ausencia de caché describe esa ejecución; intentar otra ruta remota autorizada sin bucles y sin otra voz. Consultar [controles de narración](VOZ_MASCULINA.md) antes de aprobar.
 
-El reconocedor small alcanzó coincidencia textual normalizada en las 53 palabras del guion después de seleccionar variantes con semillas 43 y 44. Es un control de inteligibilidad automático, no una prueba del acento, la calidad humana, prosodia o fidelidad absoluta; se normalizaron acentos, mayúsculas y puntuación. El resultado técnico no habilita publicación.
+## Piloto v0.2 · historial no operativo
 
-## Resultados
-Ver episodes/EP001/versiones/v0.2/. Conserva las evidencias de la versión narrada, separadas de los archivos de v0.1. Incluye WAV de ocho frases, sincronización, metadatos del modelo, comparación ASR, análisis FFprobe y MP4. El MP4 y WAV se excluyen de Git por .gitignore y se entregan en el ZIP. Sin servicios contratados ni cuentas de publicación creadas.
-
-## Validación pendiente
-- Evaluación auditiva humana de timbre, acento argentino, pronunciación y consistencia.
-- Derechos de explotación comercial de las salidas y obligaciones aplicables.
-- Aprobación comparativa visual y prueba móvil.
-- Runtime persistente autorizado con presupuesto cero o presupuesto expresamente aprobado.
-- No publicar mientras estos filtros críticos no estén aprobados.
-
-## Fuentes
-- https://huggingface.co/surus-ai/Llama-3.2-3B-Orpheus-Rioplatense-1795
-- https://huggingface.co/mradermacher/Llama-3.2-3B-Orpheus-Rioplatense-1795-GGUF
-- https://huggingface.co/hubertsiuzdak/snac_24khz
-- https://github.com/canopyai/Orpheus-TTS
-- https://github.com/abetlen/llama-cpp-python
-- https://www.openslr.org/61
-- https://huggingface.co/Systran/faster-whisper-small
+El piloto del 21/12 usó `female`, ocho tomas y análisis textual de 53 palabras; no aprobó aquella voz ni la publicación. Se conserva el [procedimiento original](https://github.com/JFCrypT/Intellecta/blob/4bda446e6d9752a6e313835dffec71f17cfbd535/docs/VOZ_ORPHEUS.md) para reproducirlo cuando corresponda, no como instrucción del flujo activo.
