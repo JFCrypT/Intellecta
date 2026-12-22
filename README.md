@@ -8,7 +8,7 @@ Intellecta investiga, diseña, produce y distribuye videos educativos originales
 
 ## Estado operativo
 
-Actualización: **22/12/2026**. Cuatro episodios **aprobados y publicados en ambas redes**: EP001, EP021, EP032 y EP030, de los cuales 2/29 pertenecen al catálogo inicial. Reserva gráfica CS001–CS014 completa (53 láminas), presentada para aprobación visual privada; próximo video EP014 tras la transición de CS001.
+Actualización: **22/12/2026**. Cuatro episodios **aprobados y publicados en ambas redes**: EP001, EP021, EP032 y EP030, de los cuales 2/29 pertenecen al catálogo inicial. Reserva gráfica v1 (14 piezas, 53 láminas) presentada sin aprobación; en revisión según material de cátedra, con dos nuevas piezas BJT/MOSFET (CS015–CS016). Próximo video EP014 después de la aprobación y publicación de CS001 corregida.
 
 | Hito | Estado comprobado |
 |---|---|
@@ -22,7 +22,7 @@ Actualización: **22/12/2026**. Cuatro episodios **aprobados y publicados en amb
 | Música | Recortes de *Newer Wave* (Kevin MacLeod, EP001) y *Twilight Echo (No Synth Lead)* (Scott Buckley, EP021), *Neon* (Scott Buckley, EP032) y *Electric Dreams* (Scott Buckley, EP030), CC BY 4.0; completar al menos diez pistas durante el catálogo. |
 | Identidad | Isotipo de doble L, avatares y bienvenida pública en ambas plataformas. |
 | Pruebas | Validación de EP030: 134 pruebas aprobadas, incluyendo modelo y ejemplo C++ con Serial simulado; no ensayo físico. |
-| Siguiente episodio | EP014 tras reserva gráfica CS001–CS014 (primera lámina CS001 filtros activos, luego tres videos por lámina). EP029 diferido. Enviar fotogramas y esperar aprobación visual. Ver [catálogo](docs/CATALOGO.md) y [catálogo gráfico](docs/CATALOGO_CHEATSHEETS.md). |
+| Siguiente episodio | EP014 tras revisión de reserva gráfica CS001–CS016 (primera lámina CS001 filtros activos, luego tres videos por lámina). EP029 diferido. Enviar fotogramas y esperar aprobación visual. Ver [catálogo](docs/CATALOGO.md) y [catálogo gráfico](docs/CATALOGO_CHEATSHEETS.md). |
 | Entrega | Un ZIP privado de recursos y videos nuevos por cada cinco finales aprobados. 4/5 acumulados; ningún lote definitivo entregado todavía. |
 
 La producción, la aprobación autónoma y la publicación real de EP001, EP021, EP032 y EP030 fueron verificadas. No se afirma todavía una operación desatendida continua, un servidor permanente o métricas de rendimiento maduras. El dashboard queda como documentación y prototipo reservado en el repositorio, no como servicio ni tarea de despliegue. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y controles de [EP001](episodes/EP001/produccion/QA_FINAL_EP001.md) y [EP021](episodes/EP021/produccion/QA_FINAL_EP021.md).
@@ -154,3 +154,5 @@ python -m src.operacion.piloto
 - [Pedidos prioritarios](docs/PEDIDOS_PRIORITARIOS.md) y [agenda científica](docs/AGENDA_CIENTIFICA_v0.8.md).
 - [Identidad audiovisual](docs/IDENTIDAD_AUDIOVISUAL.md), [voz](docs/VOZ_MASCULINA.md), [Orpheus](docs/VOZ_ORPHEUS.md) y [catálogo musical](docs/MUSICA_SYNTHWAVE.md).
 - [Archivo histórico del Prompt Maestro v2.1](docs/Prompt_Maestro_v2.1.md) y [revisión histórica v0.7](docs/REVISION_EPISODIOS_v0.7.md): no representan el estado operativo actual.
+
+**Criterio de fuentes:** 22/12/2026, 19:54–19:55 AR: el propietario indicó revisar todas las láminas y futuros contenidos contra el material de cátedra pertinente y sus ejercicios de examen/recuperatorio. Priorizar las topologías, nomenclatura y métodos efectivamente estudiados. En CS001 representar explícitamente la construcción pasa-banda mediante cascada pasa-altos + pasa-bajos Sallen–Key (por ejemplo cuarto + cuarto = octavo orden, con bandas solapadas); rehacer discrepancias. CS002 se rige por el material de amplificadores operacionales de Teoría de Circuitos. Contrastar con fuentes técnicas y pruebas independientes, explicar toda discrepancia y no afirmar cotejo si el material no está disponible. Emplear esquemas originales, no publicar material privado de cátedra ni informes personales. Agregar CS015 pequeña señal BJT y CS016 pequeña señal MOSFET con las configuraciones/modelos tratados en el examen y recuperatorio. La v1 de CS001–CS014 no está aprobada; suspender publicación e inicio de EP014 hasta correcciones, presentación y aprobación visual de CS001. La cadencia 3+1 no cambia.
