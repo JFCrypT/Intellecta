@@ -38,3 +38,9 @@ Fuentes: Clay, listado https://www.claymath.org/millennium-problems/ ; comunicad
 Guion de 12 escenas y renderer científico implementados. Señal causal f(t)=exp(−t) para t≥0 (tiempo expresado en segundos, tasa 1/s), transformada 1/(s+1) con Re(s)>−1. Mostrar ponderación exponencial, parte real del integrando, plano s y polo. Para funciones regulares en t≥0, L{f′}=sF−f(0+); para señales con impulsos en el origen se requiere explicitar otra convención. RC ideal con τ=1 s y estado inicial nulo: H(s)=1/(1+sτ), |H(jω)|=1/√(1+(ωτ)²), respuesta a escalón unitario 1−exp(−t/τ). No confundir transformada de Laplace con Fourier; evaluar sobre eje imaginario cuando la región de convergencia lo permite. No confundir F(s) de una señal con H(s) de un sistema.
 
 Los gráficos son cálculos originales, no resultados experimentales. La voz nueva, validación ASR, revisión de calidad visual y licencia comercial siguen pendientes. Los episodios de matemáticas de actualidad y OT están en investigación editorial, no renderizados.
+
+## Adenda v0.9
+
+EP021 ampliado y EP029 añadido; ver guiones en `episodes/EP021/versiones/v0.9/` y `episodes/EP029/versiones/v0.9/`. IEC 61131-3:2025 define ST, LD, FBD y elementos SFC. PID en tarea periódica, unidades, discretización y límites. Ejemplo ficticio sin conexión a maquinaria.
+
+EP011 sustituye el guion y renderer anteriores por 14 escenas, 84 s de vista previa. Incluye definición integral, propiedad de derivadas con condiciones iniciales, RC, despeje, fracciones parciales, inversa y polinomio RLC. Fuente: https://mathbooks.unl.edu/DifferentialEquations/laplace02.html . Para el ejemplo numérico se usa t en segundos, s en s⁻¹, RC=1 s y escalón de 1 V; la notación numérica omite unidades dentro de los exponentes y coeficientes.

@@ -26,8 +26,8 @@ class Tema:
 
 
 CATALOGO = {
-    "transformada_laplace": Tema("EP011", "episodes/EP011/versiones/v0.8/subtitles/guion.srt",
-                                "src.produccion.temas.laplace", ",".join(["42"]*12)),
+    "transformada_laplace": Tema("EP011", "episodes/EP011/versiones/v0.9/subtitles/guion.srt",
+                                "src.produccion.temas.laplace", ",".join(["42"]*14)),
     "pendulo_invertido": Tema("EP001", "episodes/EP001/subtitles/subtitulos.srt",
                              "src.render", "44,42,42,42,42,42,44,43"),
     "rc_carga": Tema("EP002", "episodes/EP002/subtitles/guion.srt",

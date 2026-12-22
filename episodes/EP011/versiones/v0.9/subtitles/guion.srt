@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:06,000
+¿Cómo resolvés una ecuación diferencial usando solamente álgebra? La clave es cambiar de dominio.
+
+2
+00:00:06,000 --> 00:00:12,000
+La transformada de Laplace integra la función multiplicada por una exponencial compleja, desde cero hasta infinito.
+
+3
+00:00:12,000 --> 00:00:18,000
+La parte real pondera la señal. La parte imaginaria permite explorar sus frecuencias.
+
+4
+00:00:18,000 --> 00:00:24,000
+Mirá esta exponencial. Al integrar, obtenemos una fracción en la variable compleja.
+
+5
+00:00:24,000 --> 00:00:30,000
+Cada derivada se convierte en una potencia de ese, con términos que dependen de las condiciones iniciales.
+
+6
+00:00:30,000 --> 00:00:36,000
+En un circuito resistivo capacitivo, la tensión del capacitor satisface esta ecuación diferencial.
+
+7
+00:00:36,000 --> 00:00:42,000
+Transformamos la derivada y la tensión. Como el capacitor empieza descargado, desaparece el término inicial.
+
+8
+00:00:42,000 --> 00:00:48,000
+Sacamos factor común y dividimos. Ya no hay derivadas: tenemos una ecuación algebraica.
+
+9
+00:00:48,000 --> 00:00:54,000
+Si aplicamos un escalón de un volt, su transformada es uno sobre ese.
+
+10
+00:00:54,000 --> 00:01:00,000
+Descomponemos la fracción en dos términos simples. Ahora podemos volver al tiempo usando una tabla.
+
+11
+00:01:00,000 --> 00:01:06,000
+La transformada inversa recupera la carga exponencial. Resolvimos el circuito sin integrar su ecuación diferencial directamente.
+
+12
+00:01:06,000 --> 00:01:12,000
+En un circuito de segundo orden, la segunda derivada se transforma en ese al cuadrado.
+
+13
+00:01:12,000 --> 00:01:18,000
+El denominador es un polinomio. Sus raíces, los polos, nos ayudan a estudiar la dinámica y estabilidad.
+
+14
+00:01:18,000 --> 00:01:24,000
+Evaluando sobre el eje imaginario vemos qué frecuencias atenúa el circuito. Es el mismo sistema, desde otro punto de vista.

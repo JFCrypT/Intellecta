@@ -61,3 +61,10 @@
 - EP011: Laplace, renderer y flujo de validación.
 - Agenda de los siete problemas del milenio y nueva área OT.
 - Narración nueva pendiente de acceso remoto a pesos.
+
+## v0.9
+- EP011: definición integral, derivadas, RC y RLC, fracciones parciales e inversa; ecuaciones renderizadas con Mathtext.
+- Cortina original electro-funk 128 BPM, ducking y mezcla medida con voz histórica.
+- EP021 y EP029: guiones PLC y PID en LD/ST, simulación y código didáctico.
+- Workflow audiovisual exporta narración y mezcla para escucha.
+- 76 pruebas superadas; voz nueva y aprobación perceptiva pendientes.

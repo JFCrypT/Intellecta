@@ -55,6 +55,8 @@ jobs:
           name: evidencia-audiovisual
           path: |
             build/validacion-audiovisual/montaje/Intellecta_EP*_narrado.mp4
+            build/validacion-audiovisual/montaje/narracion.wav
+            build/validacion-audiovisual/montaje/mezcla.wav
             build/validacion-audiovisual/montaje/subtitulos.srt
             build/validacion-audiovisual/montaje/sincronizacion.json
             build/validacion-audiovisual/seleccion/seleccion.json

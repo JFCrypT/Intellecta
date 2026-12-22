@@ -17,10 +17,14 @@ Objetivo: diez piezas originales de diferentes áreas antes de la etapa final de
 
 ## Ampliación v0.8
 
-Se conservan los diez IDs originales; no se renumeran. Se añaden EP011 (Laplace, guion y renderer), EP012–EP018 (los siete problemas del milenio), EP019–EP023 y EP025–EP028 (ciberseguridad industrial), EP024 (IA y verificación formal). Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md) para estados, fuentes y visualizaciones.
+Se conservan los diez IDs originales; no se renumeran. Se añaden EP011 (Laplace, guion y renderer con ecuaciones v0.9), EP012–EP018 (los siete problemas del milenio), EP019–EP023 y EP025–EP028 (ciberseguridad industrial), EP024 (IA y verificación formal). Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md) para estados, fuentes y visualizaciones.
 
 Prioridad editorial automática inicial: EP012, EP013, EP014 (actualidad matemática), completar EP001 y EP002, EP011, EP019–EP023; los demás candidatos se conservan. Los pedidos manuales mantienen prioridad no expropiativa. Seleccionar diez piezas aprobadas para el lanzamiento, no limitar el catálogo a diez.
 
 Los candidatos salvo EP011 aún no tienen guiones completos ni producción aprobada. Los números no son compromisos de publicación. Cada tema requiere investigación específica, simulación original, storyboard, narración validada y control de calidad. Las fechas y costos de producción no se estiman como mediciones.
 
 Los pedidos ingresados en dashboard prevalecen sobre este orden para el siguiente trabajo; no se sustituirá un pedido desconocido por un tema del catálogo. El planificador temático general y el worker permanente aún no están activos.
+
+## Ampliación v0.9
+
+EP021: PLC, hardware, ciclo típico, programación Ladder y ST; guion ampliado. EP029: PID en PLC, control de temperatura, discretización, bloque de función en Ladder y algoritmo ST, saturación y anti-windup. Guion, ejemplo ST y simulación Python implementados; sin compilación de PLC, narración ni render. No se altera la prioridad de los anuncios matemáticos ni se renumeran episodios.

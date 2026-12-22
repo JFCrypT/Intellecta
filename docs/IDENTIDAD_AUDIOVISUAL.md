@@ -1,6 +1,6 @@
 # Identidad audiovisual y duración
 
-Decisión v0.8 (21/12/2026): narrador masculino rioplatense sin clonación, cortina instrumental original y subtítulos. La música es un componente de producción, no un sustituto de la voz. El módulo `src/audio/musica.py` sintetiza una cortina luminosa a 116 BPM, centro tonal mayor, bajo sincopado, arpegios y percusión suave sin muestras de terceros. Reemplaza el carácter melancólico de la v0.7 a pedido del propietario. La envolvente de actividad vocal atenúa el fondo, con anticipación y liberación suavizadas. Se conserva la voz como prioridad. Objetivo inicial de narración alrededor de −16 LUFS y música 18–24 dB por debajo durante el habla; medir y ajustar perceptivamente. El montaje aplica loudnorm con techo objetivo −1,5 dBTP, pero debe comprobarse el pico del AAC final. No se afirma una aprobación perceptiva ni garantía de ausencia de reclamos automatizados.
+Decisión vigente v0.9 (21/12/2026): narrador masculino rioplatense sin clonación, cortina instrumental original y subtítulos. La música es un componente de producción, no un sustituto de la voz. El módulo `src/audio/musica.py` sintetiza una cortina electro-funk a 128 BPM, centro tonal mayor, bajo sincopado, bombo, caja, hi-hats y stabs de sintetizador sin muestras de terceros. Reemplaza las versiones v0.7 y v0.8 por falta de energía percibida por el propietario. La envolvente de actividad vocal atenúa el fondo, con anticipación y liberación suavizadas. Se conserva la voz como prioridad. Objetivo inicial de narración alrededor de −16 LUFS y música 18–24 dB por debajo durante el habla; medir y ajustar perceptivamente. El montaje aplica loudnorm con techo objetivo −1,5 dBTP, pero debe comprobarse el pico del AAC final. No se afirma una aprobación perceptiva ni garantía de ausencia de reclamos automatizados.
 
 ## Duración
 
@@ -19,3 +19,9 @@ Objetivos editoriales, no límites de plataforma: curiosidades 20–40 s, concep
 Se consultaron descripciones y documentación, no se realizó análisis acústico directo de videos ajenos ni se midieron sus métricas. La cortina propia es experimental.
 
 Referencia complementaria: Epic Mountain, Electro Smog (banda sonora de Kurzgesagt), https://www.youtube.com/watch?v=rausYiL8qo4 — música creada para divulgación y protegida; no se reutiliza. Solo se analizaron descripciones y créditos, no el audio directo. La nueva mezcla se midió con voz histórica; ver evidencias/v0.8/mezcla.json.
+
+## Revisión v0.9
+
+Referencias de groove y energía (descripciones y créditos, no escucha directa): Kevin MacLeod, Digital Lemonade, 120 BPM, https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700010 ; Cipher, 150 BPM, https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844 . Ambas CC BY 4.0 según ficha del autor; no se descargaron ni incorporaron. Ejemplo de divulgación con créditos de MacLeod: Concept of Sound Explained, https://www.youtube.com/watch?v=ElSfNvDkiwo . No se infiere eficacia ni retención de esas pistas. Se mantiene música propia como candidata y se exige evaluación perceptiva.
+
+El guion científico y la voz deben determinar el ritmo de la animación. Las ecuaciones centrales deben renderizarse como notación matemática real, en tamaño legible y con desarrollo paso a paso. La vista previa sin voz no es producto final.

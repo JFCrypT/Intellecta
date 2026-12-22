@@ -35,3 +35,7 @@ El primer audio de muestra contenía una toma que posteriormente se sustituyó a
 Se generó nuevo MP4 de 25,23 s y 757 cuadros, 1080 × 1920, 30 FPS, H.264/AAC. La decodificación completa se ejecutó sin errores. El storyboard se extrajo del nuevo render y se revisó por fotogramas. Se conserva la animación física original; no se declara superado el POC ni aprobada la evaluación móvil. La evidencia y los metadatos están en `episodes/EP001/versiones/v0.3/`.
 
 Costos adicionales comprometidos: USD 0. No demuestra un costo recurrente cero ni disponibilidad continua. La licencia comercial y la evaluación auditiva permanecen pendientes.
+
+## v0.9 — bloqueo y ruta de verificación
+
+Se confirmó nuevamente curl error 6 (no resuelve huggingface.co) en el entorno actual; no hay pesos en caché. Se mantiene Orpheus masculino con hashes verificados en la prueba histórica. GitHub Actions ya completó la prueba audiovisual histórica, pero debe comprobarse con EP011 v0.9. Se exportarán narración y mezcla para evaluación. Candidato alternativo Chatterbox es-AR (https://huggingface.co/franclarke/chatterbox-es-ar), declarado Apache-2.0, no probado; no se aprueba sin voz masculina de catálogo sin referencia/clonación, revisión de dataset y licencia, y prueba de acento. No se ha contratado ningún servicio.

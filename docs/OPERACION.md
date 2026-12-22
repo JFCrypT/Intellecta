@@ -128,3 +128,7 @@ gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=
 ```
 
 La síntesis usa Orpheus male; los resultados no se consideran aprobados por completar el workflow. Revisar ASR, audio final, acento, licencia y umbral visual. No ejecutar modelos en el equipo del propietario. Si falla la descarga de pesos, registrar error y mantener cuarentena.
+
+## v0.9 — prioridad voz
+
+Tras aplicar el ZIP sobre v0.8, verificar presupuesto efectivo y cuota disponible. Ejecutar una única validación de software end-to-end para EP011: `gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=transformada_laplace`. Consultar `gh run list --workflow validacion-audiovisual.yml --limit 3`, observar `gh run watch ID --exit-status` y descargar con `gh run download ID -n evidencia-audiovisual -D build/evidencia-v09`. Los artefactos se conservan un día; revisar narracion.wav, mezcla.wav, seleccion.json, validacion.json y MP4 si existen. Si falla, consultar `gh run view ID --log-failed`; no lanzar en bucle. El workflow valida software, no es servicio de producción. No requiere inferencia local ni nuevas suscripciones.

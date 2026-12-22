@@ -17,3 +17,5 @@ Música de fondo original obligatoria salvo justificación editorial; ducking y 
 
 ## v0.8 — sonido y agenda científica
 Voz masculina rioplatense obligatoria. Música más alegre, dinámica y equilibrada, sin tapar la explicación. Control dimensional obligatorio; separar ganancias PID de fuerzas. Priorizar los tres anuncios de 2026 (BSD, Riemann y Navier–Stokes) con estado verificado y cubrir los siete problemas. Ciberseguridad industrial como área permanente; Laplace como puente entre tiempo, plano s y frecuencia. Sin suscripciones nuevas.
+
+- v0.9: identidad sonora electro-funk original 128 BPM; no aprobar por medición sola. Guion y voz antes de montaje definitivo. Ecuaciones principales en tamaño destacado, no como encabezado secundario. EP021 y EP029 sobre PLC. Prioridad técnica: síntesis masculina rioplatense en runner remoto ya validado históricamente; no sustituir por otro acento ni activar nuevas suscripciones.

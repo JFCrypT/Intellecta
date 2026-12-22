@@ -15,9 +15,9 @@ class RevisionV08(unittest.TestCase):
     def test_laplace_rc(self):
         self.assertAlmostEqual(laplace.escalon(1),1-np.exp(-1))
         self.assertAlmostEqual(abs(laplace.transferencia(1j)),1/np.sqrt(2))
-        self.assertEqual(laplace.DURATION,72)
+        self.assertEqual(laplace.DURATION,84)
     def test_cortina_reproducible(self):
-        self.assertEqual(BPM,116)
+        self.assertEqual(BPM,128)
         self.assertTrue(np.array_equal(cortina(48000),cortina(48000)))
         self.assertTrue(np.isfinite(cortina(48000)).all())
     def test_fotogramas(self):

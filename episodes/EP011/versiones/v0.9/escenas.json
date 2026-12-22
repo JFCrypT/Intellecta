@@ -1,0 +1,58 @@
+[
+  {
+    "titulo": "¿Y SI CAMBIAMOS DE DOMINIO?",
+    "formula": "De una ecuación diferencial a una algebraica (estado inicial nulo)."
+  },
+  {
+    "titulo": "DEFINICIÓN DE LAPLACE",
+    "formula": "Transformada unilateral, cuando la integral converge."
+  },
+  {
+    "titulo": "¿QUÉ SIGNIFICA s?",
+    "formula": "Una variable compleja: decaimiento y oscilación."
+  },
+  {
+    "titulo": "UNA INTEGRAL, UNA FRACCIÓN",
+    "formula": "Ejemplo causal: tasa de decaimiento a = 1 por segundo."
+  },
+  {
+    "titulo": "LAS DERIVADAS CAMBIAN",
+    "formula": "Para funciones regulares; condiciones iniciales nulas en la última línea."
+  },
+  {
+    "titulo": "EJEMPLO: CIRCUITO RC",
+    "formula": "Capacitor inicialmente descargado."
+  },
+  {
+    "titulo": "APLICAMOS LAPLACE",
+    "formula": "Transformamos ambos miembros, término a término."
+  },
+  {
+    "titulo": "AHORA SOLO ÁLGEBRA",
+    "formula": "Factorizamos y despejamos la incógnita."
+  },
+  {
+    "titulo": "ENTRADA: ESCALÓN",
+    "formula": "Ejemplo numérico: un volt y constante de tiempo de un segundo."
+  },
+  {
+    "titulo": "FRACCIONES PARCIALES",
+    "formula": "Separamos términos que podemos invertir directamente."
+  },
+  {
+    "titulo": "VOLVEMOS AL TIEMPO",
+    "formula": "La solución original aparece al aplicar la inversa."
+  },
+  {
+    "titulo": "¿Y SI ES DE ORDEN DOS?",
+    "formula": "RLC serie, salida en el capacitor; estado inicial nulo."
+  },
+  {
+    "titulo": "POLINOMIOS Y POLOS",
+    "formula": "Condiciones iniciales nulas; denominador de segundo grado."
+  },
+  {
+    "titulo": "DEL PLANO s A FRECUENCIA",
+    "formula": "Para este RC estable, el eje imaginario está en la región de convergencia."
+  }
+]
