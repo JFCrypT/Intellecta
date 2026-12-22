@@ -19,12 +19,32 @@ CANDIDATA = (
     ("ADD", "P", "ICandidato", "SumaC"),
     ("ADD", "SumaC", "D", "Bruta"),
 )
-# Serie dentro de cada rama; paralelo (OR) entre las tres ramas.
-RAMAS = (
-    (("GE", "Bruta", "0"), ("LE", "Bruta", "100")),
-    (("GT", "Bruta", "100"), ("LT", "DeltaI", "0")),
-    (("LT", "Bruta", "0"), ("GT", "DeltaI", "0")),
+# Comparadores numéricos alimentan bobinas BOOL. La salida analógica es un REAL.
+BANDERAS = (
+    ("GT", "Ts", "0", "MuestraOK"),
+    ("GT", "Bruta", "100", "LimAlta"),
+    ("LT", "Bruta", "0", "LimBaja"),
+    ("LT", "DeltaI", "0", "DeltaNeg"),
+    ("GT", "DeltaI", "0", "DeltaPos"),
 )
+# True en la segunda columna significa contacto NC (niega el bit).
+CONTACTOS = (
+    (("LimAlta", True), ("LimBaja", True)),
+    (("LimAlta", False), ("DeltaNeg", False)),
+    (("LimBaja", False), ("DeltaPos", False)),
+)
+
+
+def banderas_y_permiso(v):
+    """Comparadores, contactos en serie/paralelo y bobina no retentiva."""
+    for op,a,b,flag in BANDERAS:
+        v[flag]=COMPARA[op](v[a],v[b])
+    v["PuedeIntegrar"]=v["MuestraOK"] and any(
+        all(bool(v[flag]) != nc for flag,nc in rama) for rama in CONTACTOS
+    )
+    return v["PuedeIntegrar"]
+
+
 SALIDA = (
     ("ADD", "P", "I", "Suma"),
     ("ADD", "Suma", "D", "SinLimite"),
@@ -49,7 +69,7 @@ def evaluar_ld(sp,pv,pv_anterior=None,integral=0.,ts=TS,*,traza=False):
         for op,*args,target in rows:
             v[target]=ARITMETICA[op](*(v[x] for x in args))
     operaciones(PD);operaciones(CANDIDATA)
-    activa=any(all(COMPARA[op](v[a],v[b]) for op,a,b in rama) for rama in RAMAS)
+    activa=banderas_y_permiso(v)
     if activa:
         v["I"]=v["ICandidato"]
     operaciones(SALIDA)

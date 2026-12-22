@@ -28,19 +28,19 @@ Mismas ganancias: con anti-windup, la temperatura se pasa menos de la consigna.
 
 8
 00:00:42,000 --> 00:00:48,000
-En Ladder, restás la medición a la consigna, multiplicás para P y calculás D con bloques.
+En Ladder, un contacto habilita los bloques. Los bloques hacen las restas, multiplicaciones y divisiones del PID.
 
 9
 00:00:48,000 --> 00:00:54,000
-Formás el incremento y la integral candidata con bloques. Todavía no actualizás la memoria.
+Calculás la integral candidata sin guardarla. Los comparadores ponen banderas si supera un límite o si el incremento es positivo o negativo.
 
 10
 00:00:54,000 --> 00:01:00,000
-Las ramas dejan guardar la integral si la salida cabe o si integrar ayuda a salir del límite.
+En Ladder, los contactos normalmente abiertos leen el bit; los cerrados lo niegan. Las tres ramas gobiernan la bobina de permiso.
 
 11
 00:01:00,000 --> 00:01:06,000
-Sumás P, I y D, limitás la potencia y guardás la medición para el próximo ciclo.
+Un contacto de permiso deja guardar la integral. La potencia es un número, no una bobina: se limita y se guarda la medición.
 
 12
 00:01:06,000 --> 00:01:12,000
@@ -48,7 +48,7 @@ En texto estructurado, los bloques se vuelven asignaciones. Error, P y D usan la
 
 13
 00:01:12,000 --> 00:01:18,000
-Un condicional reemplaza las tres ramas de Ladder. Si alguna se cumple, guardás la integral candidata.
+En texto estructurado, las banderas son booleanas. La misma condición combina NOT, AND y OR antes de guardar la integral.
 
 14
 00:01:18,000 --> 00:01:24,000

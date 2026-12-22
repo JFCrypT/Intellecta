@@ -25,12 +25,12 @@ Resultados calculados en este caso: pico **80,13 °C** a 47,5 s con integración
 5. D sobre la medición y signo de su contribución.
 6. Tarea de 0,5 s y retención de la orden: gráfica escalonada de la potencia.
 7. Dos respuestas del mismo horno (único cambio: integración condicional).
-8. Ladder: arranque e inicialización; redes para E, P y D.
-9. Ladder: DeltaI, ICandidato y salida bruta provisional.
-10. Ladder: condición real de integración mediante dos comparaciones en serie y tres ramas en paralelo; MOVE de ICandidato a I.
+8. Ladder: comparar Ts > 0, bobina de habilitación y contacto NO, arranque NC y redes aritméticas para E/P/D.
+9. Ladder: DeltaI, ICandidato y salida bruta provisional; comparadores con bobinas de límites y signos.
+10. Ladder: dos contactos por rama, tres ramas paralelas, bobina PuedeIntegrar y red NO que gobierna MOVE.
 11. Ladder: suma, LIMIT y MOVE de PV a memoria.
 12. ST: inicialización y asignaciones de E, P y D.
-13. ST: cálculo del candidato e IF con los tres casos explícitos.
+13. ST: comparación de límites y signos, expresión booleana e IF equivalente.
 14. ST: LIMIT y persistencia de PV para la próxima muestra.
 15. Alcance de la simulación y protecciones independientes.
 
