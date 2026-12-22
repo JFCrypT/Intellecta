@@ -5,9 +5,6 @@ El guion canónico es `guion.srt`. El renderizador vigente es
 
 Se integran las mejoras de la validación privada (guion corregido, escena 2.5D,
 realimentación, comparación con/sin PID y mezcla con pista externa).
-La versión de revisión de 66 s se entregó fuera de Git; no es un episodio final.
-Las pruebas técnicas de aquella pieza pasaron, pero no se autoriza publicación
-hasta cerrar la cadena comercial de voz y revisar perceptivamente el acento,
-la narración y la mezcla. Ver `FUENTES_Y_DERECHOS.md`.
+La revisión privada con marca dura 66 s y sus 12 escenas pasaron la inspección visual. Su audio AAC coincide con la revisión previa y las pruebas técnicas pasaron. Queda en cuarentena: falta la escucha perceptiva de acento, pronunciación, naturalidad y mezcla final. Ver [QA de la revisión con marca](QA_MARCA_REVISION.md) y [Fuentes y derechos](FUENTES_Y_DERECHOS.md).
 
 No avanzar a un episodio nuevo mientras este siga sin aprobar.

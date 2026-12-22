@@ -4,7 +4,7 @@
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
-| EP001 | Control | Péndulo invertido y PID | Simulación, fuerzas y ganancias con unidades | Guion vigente y renderer; voz y música pendientes | Alta |
+| EP001 | Control | Péndulo invertido y PID | Simulación, fuerzas y ganancias con unidades | Revisión con marca: inspección visual aprobada; QA auditivo pendiente, no publicable | Alta |
 | EP002 | Electrónica | Circuitos RC, RL y RLC | EDO, orden, estados, amortiguamiento | Guion vigente y renderer; voz y música pendientes | Alta |
 | EP003 | Matemáticas | Atractor de Lorenz | Trayectorias y sensibilidad a condiciones iniciales | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP004 | Control | Filtro de Kalman | Estimación con mediciones ruidosas | Guion editorial v0.11; render y narración pendientes | Normal |
