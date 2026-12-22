@@ -103,3 +103,7 @@ El propietario optó expresamente por EP030 después de la publicación de EP032
 ## 2026-12-22, 14:13 AR · EP030: dos métodos independientes
 
 El propietario indicó explicar ambos métodos de Ziegler–Nichols por separado, no unificarlos. Mantener una sola pieza EP030 con dos capítulos completos e independientes y una comparación únicamente posterior. Se sustituye el storyboard del PR #42 por la revisión de 13 escenas, con fórmula y resultado propios de cada método. No se aprobó visualmente la versión anterior; esperar la aprobación expresa de esta revisión antes de voz o montaje.
+
+## 2026-12-22, 14:19–14:22 AR · Ogata y procedimiento experimental de Ziegler–Nichols
+
+El propietario pidió contrastar el método clásico con Ogata y fuentes externas y revisar la secuencia de su ejemplo Arduino. Se conserva el orden de episodios. Sustituir PR #43 por dos ensayos independientes: curva de reacción en S de planta unitaria y búsqueda de ganancia última con Ki=Kd=0, aumentar sólo Kp hasta oscilación sostenida, medir Tu y registrar Ku; sólo después calcular Kp=0,6Ku, Ti=Tu/2, Td=Tu/8 y ganancias paralelas. Contrastado con Ogata, KU Leuven y University of Notre Dame. Usar ejemplos y datos propios simulados; no divulgar datos o código privado. La versión anterior no fue aprobada: solicitar aprobación visual de esta revisión.
