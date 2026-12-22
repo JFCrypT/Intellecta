@@ -1,5 +1,5 @@
 # Motor de voz — evaluación inicial
-> Registro histórico del adaptador SURUS: su API sigue bloqueada; el candidato actual usa síntesis remota directa.
+> Registro histórico del adaptador SURUS. No es un proveedor activo. La [decisión vigente](VOZ_MASCULINA.md) mantiene Orpheus Rioplatense 1795 (`male`) en síntesis remota directa, no esta API ni otras voces.
 Fecha: 21/12/2026
 
 ## Decisión provisional

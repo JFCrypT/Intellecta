@@ -41,6 +41,10 @@ Los ciclos se concentran en un solo episodio. Si no supera sus controles, correg
 
 Cada decisión nueva del propietario se incorpora al Prompt Maestro, `AGENTS.md` y los documentos pertinentes de GitHub. Identificar la regla sustituida y conservar el historial, en lugar de dejar la decisión únicamente en el chat.
 
+## 22/12/2026 — voz de catálogo vigente
+
+Conservar Orpheus Rioplatense 1795, GGUF Q4_K_M, `male`, en inferencia remota directa. No cambiar de modelo ni proveedor; si una toma falla, se corrige y reprocesa con el mismo motor. La [revisión de fuentes y derechos de EP001](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md) permite evaluar la compatibilidad comercial con los términos públicos, sin certificar condiciones de acceso no inspeccionadas, semejanza acústica ni QA perceptivo.
+
 ### v0.11 — preparación, no lanzamiento
 
 - Estructura única `episodes/EPxxx/`, sin carpeta paralela de audiovisuales. Medios ignorados por extensión; `final/` se reserva para entregas aprobadas.
