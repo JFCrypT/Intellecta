@@ -12,7 +12,7 @@ Decisión del propietario, 22/12/2026 16:02 AR: incorporar imágenes educativas 
 
 ## Orden vigente confirmado por el propietario, 22/12/2026 16:05–16:06 AR
 
-**Reserva candidata v1.0 completada el 22/12/2026, 17:27 AR: los 14 IDs, 53 PNG originales con QA técnico y visual, todos presentados al propietario para aprobación. Ninguna pieza publicada ni aprobada aún.** Los generadores y manifiestos están en [cheatsheets/](../cheatsheets/README.md); los medios permanecen en respaldo privado. CS001 tiene 10 páginas; no publicar hasta aprobación expresa de esa versión.
+**Reserva candidata v1.0 histórica:** 14 IDs, 53 PNG presentados a las 17:27 AR, sin aprobación. A las 19:54 AR el propietario pidió revisión integral; la versión está en corrección y no se publica. Se amplía la reserva a 16 IDs. Los generadores y manifiestos están en [cheatsheets/](../cheatsheets/README.md); los medios permanecen en respaldo privado. La v1 de CS001 tenía 10 páginas; no publicar hasta aprobación expresa de la nueva versión.
 
 | ID | Tema | Contenido de referencia |
 | --- | --- | --- |
@@ -30,6 +30,8 @@ Decisión del propietario, 22/12/2026 16:02 AR: incorporar imágenes educativas 
 | CS012 | Criptografía | Simétrica, asimétrica, intercambio de claves: objetivos, primitivas y usos; no equivalencias engañosas. |
 | CS013 | TCP/IP | Capas, protocolos, unidades de datos y recorrido de una comunicación. |
 | CS014 | Activaciones en redes neuronales | Sigmoide, tanh, ReLU y otras: expresión, gráfica, derivada y aplicaciones típicas. |
+| CS015 | Modelo de pequeña señal BJT | Configuraciones y variantes estudiadas en Electrónica I; fuentes del examen y recuperatorio. Pendiente de revisión y producción. |
+| CS016 | Modelo de pequeña señal MOSFET | Configuraciones y variantes estudiadas en Electrónica I; fuentes del examen y recuperatorio. Pendiente de revisión y producción. |
 
 ## CS001 · Filtros activos (primero)
 
@@ -56,3 +58,7 @@ Indicación expresa del propietario, 22/12, 16:07 AR. Modelo de primer orden G(s
 ## CS004 · Álgebra de bloques (cuarto)
 
 Por indicación del propietario 16:10 AR, insertar antes de sistemas de primer y segundo orden. Representar con diagramas reales y equivalencias calculadas: serie G1G2, paralelo G1±G2 según signos del sumador, realimentación negativa G/(1+GH) y positiva G/(1−GH) con convenciones explícitas; mover sumadores y puntos de toma a ambos lados de un bloque incluyendo los factores multiplicativos o inversos necesarios cuando G es invertible, con comprobación de entradas/salidas. Ejemplo paso a paso de reducción de diagrama y función de transferencia equivalente, aclarando hipótesis LTI SISO y evitar cancelar dinámicas sin analizar estabilidad interna. Producir dentro de la reserva gráfica después del cierre comprobado de EP030. También tema de video EP034 antes de EP033.
+
+## Criterio de fuentes vigente
+
+22/12/2026, 19:54–19:55 AR: el propietario indicó revisar todas las láminas y futuros contenidos contra el material de cátedra pertinente y sus ejercicios de examen/recuperatorio. Priorizar las topologías, nomenclatura y métodos efectivamente estudiados. En CS001 representar explícitamente la construcción pasa-banda mediante cascada pasa-altos + pasa-bajos Sallen–Key (por ejemplo cuarto + cuarto = octavo orden, con bandas solapadas); rehacer discrepancias. CS002 se rige por el material de amplificadores operacionales de Teoría de Circuitos. Contrastar con fuentes técnicas y pruebas independientes, explicar toda discrepancia y no afirmar cotejo si el material no está disponible. Emplear esquemas originales, no publicar material privado de cátedra ni informes personales. Agregar CS015 pequeña señal BJT y CS016 pequeña señal MOSFET con las configuraciones/modelos tratados en el examen y recuperatorio. La v1 de CS001–CS014 no está aprobada; suspender publicación e inicio de EP014 hasta correcciones, presentación y aprobación visual de CS001. La cadencia 3+1 no cambia.
