@@ -56,3 +56,9 @@ Conservar Orpheus Rioplatense 1795, GGUF Q4_K_M, `male`, en inferencia remota di
 EP001 aprobó por QA perceptivo automatizado real de audio (no escucha humana) triangulado con controles científicos, técnicos, ASR, visuales y derechos. Se corrigió música y mezcla: Newer Wave, Kevin MacLeod, CC BY 4.0; el recorte usado en EP001 está aprobado y no acredita automáticamente toda la pista para otros videos. El 22/12 a las 02:43 se publicó y verificó en Instagram y TikTok mediante Buffer Free. [Recibos](PUBLICACIONES.md). No duplicar.
 
 El propietario ordenó revisar integralmente README y documentación luego de publicar, eliminar obsolescencias de la operación vigente y recién continuar EP002. Mantener documentos históricos claramente rotulados. Ziegler–Nichols para sintonización PID queda en pendientes como EP030 fuera de los 29 iniciales, sin alterar EP002. Dot Cloud y Buffer Free son herramientas realmente usadas; GitHub Actions solo valida, dashboard aún prototipo no hospedado. El código de simulación no publica.
+
+## 22/12/2026 · 02:49–02:50 (Argentina) — descripciones y créditos públicos
+
+Por decisión del propietario (22/12/2026), las descripciones de Instagram y TikTok no mencionan voz sintética ni escriben «CC BY». Mantener gancho, explicación, pregunta y hashtags existentes; cuando haya música, incluir título, autor y el [enlace público de créditos](https://github.com/JFCrypT/Intellecta/blob/main/CREDITOS.md). La ficha pública de cada episodio debe estar disponible antes de publicar; conserva fuente, licencia, enlace y cambios. Usar los créditos en el video cuando la licencia o el destino lo exijan. No omitir las etiquetas de IA obligatorias ni cambiar otros elementos de una publicación ya autorizada.
+
+Para EP001 corresponde «Newer Wave», Kevin MacLeod (incompetech.com). La edición de una descripción se verifica en cada plataforma y se registra por separado del recibo original; esta decisión no confirma que la edición ya se haya aplicado.
