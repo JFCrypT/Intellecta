@@ -1,0 +1,42 @@
+{
+  "episodio": "EP030",
+  "sha256_mp4_aprobado": "6ed121189539900984ee12f67c2d0576eee56a7bea4340de534224c4dc5cffe0",
+  "bytes_mp4": 4801147,
+  "duracion_s": 109.966667,
+  "cuadros": 3299,
+  "cuenta": "@intellecta.knowledge",
+  "fecha_envio_local": "2026-12-22T17:15:00-03:00",
+  "precision_fecha": "minuto",
+  "integracion": "Buffer Free web, compositor multicanal",
+  "descripcion": "¿Cómo se calculan las ganancias de un PID? Dos caminos clásicos. 🎛️\n\nLos métodos de Ziegler–Nichols se basan en un ensayo en lazo abierto con una curva de reacción, y otro en lazo cerrado con oscilación sostenida. Mirá cómo se obtienen los parámetros y cómo se calculan las ganancias en Arduino, con ejemplos simulados.\n\n¿Cuál de los dos métodos conocías?\n\nMúsica: «Electric Dreams», Scott Buckley.\n\n#Intellecta #ControlPID #ZieglerNichols #Arduino #AutomatizaciónIndustrial",
+  "instagram": {
+    "estado": "publicado_verificado",
+    "id_publico": "DhQ44hxhlAI",
+    "url": "https://www.instagram.com/reel/DhQ44hxhlAI/",
+    "envios": 1,
+    "buffer_estado_inicial": "Sending",
+    "verificacion_local": "2026-12-22T17:17:00-03:00",
+    "ai_generated_configurado": true,
+    "ai_content_visible": true,
+    "descripcion_literal_verificada": true,
+    "tipo": "Reel",
+    "metricas": null
+  },
+  "tiktok": {
+    "estado": "publicado_verificado",
+    "id_publico": "7722224533574339860",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722224533574339860",
+    "envios": 1,
+    "buffer_estado_inicial": "Sending",
+    "buffer_sent_local": "2026-12-22T17:16:00-03:00",
+    "verificacion_local": "2026-12-22T17:16:00-03:00",
+    "ai_generated_configurado": true,
+    "ai_content_visible": null,
+    "descripcion_literal_verificada": true,
+    "visibilidad": "Everyone",
+    "duracion_en_studio": "01:49",
+    "metricas": null
+  },
+  "medios_en_git": false,
+  "publicidad_paga": false
+}
