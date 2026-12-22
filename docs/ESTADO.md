@@ -1,4 +1,13 @@
-# Estado de Intellecta · v0.10 consolidada
+# Estado actual de Intellecta · 22/12/2026
+
+- **Catálogo inicial:** 0 de 29 piezas aprobadas para publicar. EP001 (péndulo invertido con PID angular) se entregó como revisión privada: 66 s, 1080 × 1920 a 30 fps, decodificación íntegra y sincronía verificadas; las 111 palabras normalizadas del guion coincidieron con ASR. Faltan escucha perceptiva y confirmación de derechos comerciales de la voz. Los medios y sus recursos se conservan fuera de GitHub.
+- **Continuidad:** se verificó que hay una tarea diaria activa, con primera ejecución prevista para el 22/12 a las 09:00 de Argentina. La configuración no acredita todavía una primera corrida ni capacidad desatendida de producción completa. Siguiente ciclo: cierre de voz/derechos y preparación de EP002 (RC, RL y RLC).
+- **Repositorio y validación:** GitHub informó que el repositorio es público. En la copia cloud, 78 pruebas pasaron y 3 se omitieron por medios históricos no disponibles. La operación simulada se ejecutó dos veces y mantuvo dos recibos simulados sin habilitar publicación real.
+- **Despliegue:** el dashboard sigue siendo un prototipo sin hosting permanente. No hay cuentas oficiales configuradas, publicaciones ni métricas reales.
+
+## Historial de validación
+
+### Estado de Intellecta · v0.10 consolidada
 
 Fecha: 21/12/2026. Estado: prototipo, publicación real deshabilitada.
 
