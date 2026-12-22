@@ -27,6 +27,14 @@ Los tres niveles físicos válidos son bajo `(1,0)`, entre sensores `(0,0)` y al
 11. Alcance didáctico, no función de seguridad.
 12. Tres niveles físicos y dos estados previos posibles en el nivel intermedio; crédito musical.
 
+## Aprobación visual · 22/12/2026, 03:34 (Argentina)
+
+José respondió «de acuerdo» al conjunto de cuatro vistas del PLC y tanque automático **sin pulsador**. El visto bueno corresponde al diseño del commit `c8ae7103dc86d5e25fcc484b67338f3f8c4673c1`, no a la narración, MP4, derechos, QA final ni publicación. Se conservaron 12 escenas y sus códigos de tiempo; el texto se corrigió en las tomas 3, 6, 7, 8, 9 y 12. Las tomas 1, 2, 4, 5, 10 y 11 no cambiaron. Continuar la regeneración de las tomas correspondientes al guion vigente; no volver a producir variantes descartadas.
+
+- SHA-256 del SRT: `9b0c107e379117b093f0fb303de3ba1eba12f8172e696cf86f038c2181d28733`.
+- SHA-256 del renderer: `3fc3072572d95a04fa7bb9ded6fa9707499d10977df47cf82ed0209aed445a61`.
+- Evidencia privada compartida: PLC y sensores, Ladder y memoria, máximo y cierre, ST. Los fotogramas no se versionan en GitHub.
+
 Guion canónico: `guion.srt`, 12 escenas × 6 s (72 s nominales). La sincronización montada depende de la voz. Las tomas seleccionadas van en `$SALIDA/seleccion`.
 
 ```bash

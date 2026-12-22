@@ -19,7 +19,7 @@ Actualización: **22/12/2026**. Primer episodio **aprobado y publicado en ambas 
 | Música | *Newer Wave* de Kevin MacLeod, recorte de 66 s CC BY 4.0 aprobado; completar al menos diez pistas diferentes durante el catálogo. |
 | Identidad | Isotipo de doble L, avatares y bienvenida pública en ambas plataformas. |
 | Pruebas | 103 ejecutadas: 100 pasan y 3 se omiten por medios históricos ausentes. |
-| Próximo trabajo | EP021: qué es un PLC y cómo se programa, tras verificar el reemplazo de EP001 en TikTok. Luego EP029 PID en PLC y EP030 Ziegler–Nichols. EP002 queda postergado, con su avance preservado. Ver el [orden completo](docs/CATALOGO.md). |
+| Producción activa | EP021: PLC y tanque automático, con fotogramas aprobados y narración en regeneración; no final ni publicado. Luego EP029 PID en PLC y EP030 Ziegler–Nichols. EP002 queda postergado, con su avance preservado. Ver el [orden completo](docs/CATALOGO.md). |
 | Entrega | Un ZIP privado de recursos y videos nuevos por cada cinco finales aprobados. 1/5 acumulado; ningún lote definitivo entregado todavía. |
 
 La producción, la aprobación autónoma y la publicación real de EP001 fueron verificadas. No se afirma todavía una operación desatendida continua, un servidor permanente o métricas de rendimiento maduras. El dashboard queda como documentación y prototipo reservado en el repositorio, no como servicio ni tarea de despliegue. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y [control de calidad de EP001](episodes/EP001/produccion/QA_FINAL_EP001.md).
@@ -28,7 +28,7 @@ La producción, la aprobación autónoma y la publicación real de EP001 fueron 
 
 ## Objetivos
 
-- Automatizar la investigación, selección, guion, simulación, animación, voz, montaje, validación, publicación y evaluación de resultados.
+- Automatizar la investigación, selección, guion, simulación y vistas previas. Mostrar fotogramas representativos y esperar el visto bueno visual explícito del propietario antes de sintetizar voz y montar el final. Tras ese visto bueno, la validación final y la publicación no requieren otra ronda rutinaria.
 - Generar recursos originales a partir de modelos matemáticos y físicos; utilizar herramientas generativas solo cuando aporten valor.
 - Mantener una identidad visual coherente y narración sintética masculina rioplatense, sin clonación de voz.
 - Verificar rigor científico, sincronización, calidad audiovisual, licencias, atribución y originalidad antes de publicar.
