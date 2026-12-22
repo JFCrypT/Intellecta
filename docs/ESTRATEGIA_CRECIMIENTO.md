@@ -11,9 +11,13 @@
 
 Ejemplo orientativo para un episodio futuro, no para la pieza inaugural: «¿Cómo se estabiliza un péndulo invertido? Mirá cómo el PID corrige el ángulo moviendo la base». Etiquetas candidatas: `#PenduloInvertido`, `#ControlPID` y `#SistemasDeControl`. Verificar cuáles son realmente pertinentes en cada plataforma antes de incorporarlas.
 
+## Línea base comprobada: EP001
+
+El primer episodio final se publicó una sola vez por plataforma vía Buffer web Free y se verificó en [Instagram](https://www.instagram.com/reel/DhPVB3cAnew/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7721999769891147028) el 22/12/2026 a las 02:43 (Argentina). TikTok Studio mostraba 0 vistas en ese instante: es una observación inicial, no un resultado de alcance posterior. No hay una serie de episodios comparables ni conclusiones de rendimiento. No se usaron anuncios. Las lecturas de 24 h, 72 h y 7 días se documentan cuando están disponibles; no inventarlas ni presentarlas como automatizadas o ya recogidas.
+
 ## Medición por plataforma
 
-Tomar datos de Instagram Insights y TikTok Studio o de integraciones autorizadas. Registrar episodio, versión, plataforma, fecha/hora local, duración, tema, formato, tipo de gancho, texto, hashtags, CTA y antigüedad de la medición (24 h, 72 h y 7 días cuando haya datos). Registrar los nombres y denominadores que expone cada plataforma; no tratar impresiones, cuentas alcanzadas y vistas como equivalentes ni registrar cero cuando una métrica no esté disponible.
+Tomar datos disponibles de Instagram Insights, TikTok Studio o [Insights e indicadores disponibles en Buffer](https://support.buffer.com/articles/getting-started-with-buffers-analytics-features-UVAe3hwLD8). En **Sent**, confirmar el enlace en la red antes de registrar una publicación; la pestaña muestra envíos, no confirma por sí sola vigencia del post. No se verificó recolección automatizada y el plan Free no expone todas las métricas. No activar funciones pagas para completar campos. Registrar episodio, versión, plataforma, fecha/hora local, duración, tema, formato, tipo de gancho, texto, hashtags, CTA y antigüedad de la medición (24 h, 72 h y 7 días cuando haya datos). Registrar los nombres y denominadores que expone cada plataforma; no tratar impresiones, cuentas alcanzadas y vistas como equivalentes ni registrar cero cuando una métrica no esté disponible.
 
 | Señal | Qué comparar |
 | --- | --- |

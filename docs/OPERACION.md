@@ -1,15 +1,55 @@
 # Operación y validación remotas
 
-## Prueba automatizada en GitHub Actions
+## Operación vigente · 22/12/2026
 
-El workflow `validacion.yml` se dispara manualmente y no por cada push. El run usa un runner estándar Linux de GitHub, no el equipo del propietario. Antes de iniciarlo:
+- **Cómputo y presupuesto:** usar Dot Cloud en CPU, Python y FFmpeg; modelos y fuentes verificados en espacio remoto autorizado. No usar la computadora del propietario, contratar servicios ni activar pruebas pagas. GitHub es para código y evidencia textual, no medios de producción ni pesos.
+- **Cadencia y estado:** ocho ciclos flexibles al día, aproximadamente 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00 y 21:00 (Argentina). Son ventanas de trabajo, no una promesa de ocho videos ni un servicio permanente. Al comenzar, comprobar el estado persistido, el episodio activo y los recibos. Evitar ejecuciones superpuestas y conservar puntos de recuperación; no depender del disco efímero.
+- **Producción secuencial:** un episodio activo. Si un control falla o falta evidencia, corregir, reprocesar y volver a validar ese mismo episodio. No iniciar guion, render, voz ni integración de otro por anticipado. Se permiten tareas comunes de soporte para destrabar el activo.
+- **Salida del episodio:** aprobar solo tras QA documentado y gestionar de inmediato su publicación en ambas cuentas verificadas, sin esperar a completar un lote. Después de registrar confirmación o impedimento por plataforma se puede pasar al siguiente episodio elegible según las instrucciones vigentes. El pedido manual más antiguo tiene prioridad FIFO al habilitarse el siguiente; nunca interrumpe al activo.
+- Versionar las decisiones nuevas del propietario en `AGENTS.md`, el Prompt Maestro y documentos pertinentes, conservando el historial.
 
-1. Revisar la disponibilidad de uso incluido para Actions en la cuenta propietaria.
-2. Confirmar que no existe método de pago habilitado para excedentes, o configurar un límite efectivo de USD 0 de gasto adicional con detención del uso al agotarlo. Un timeout no sustituye el límite de gasto. No iniciar si no se puede acreditar esta protección.
-3. Confirmar que el repositorio continúa siendo privado, y que Actions está habilitado.
-4. Configurar una variable de repositorio `INTELLECTA_PRESUPUESTO_CERO` con valor `confirmado` únicamente después de los pasos anteriores.
+## Reproducir y verificar EP001 en Dot Cloud
 
-En la terminal del administrador, desde la raíz del repositorio:
+Usar la [ficha de fuentes y derechos](../episodes/EP001/produccion/FUENTES_Y_DERECHOS.md), los pesos locales fijados y los procedimientos en [voz](VOZ_MASCULINA.md) y [QA final de EP001](../episodes/EP001/produccion/QA_FINAL_EP001.md). No usar el corte de revisión anterior como corte final. Ejemplos desde raíz en el entorno remoto, con rutas reales privadas:
+
+```bash
+# Recomponer el AAC de la variante seleccionada; no vuelve a codificar el video.
+python -m scripts.ajustar_mezcla_ep001 \
+  --video /ruta/revision_newer_wave.mp4 \
+  --voz /ruta/narracion.wav --musica /ruta/musica.wav \
+  --ganancia-musica 0.87 --objetivo-pico-dbtp -2 \
+  --salida /ruta/EP001_final.mp4
+
+# Comprobar el AAC del corte resultante con el plan del mismo montaje.
+python -m scripts.verificar_asr_video \
+  --video /ruta/EP001_final.mp4 --plan /ruta/sincronizacion.json \
+  --modelo /ruta/snapshot-local-faster-whisper-small \
+  --revision 536b0662742c02347bc0e980a01041f333bce120 \
+  --salida /ruta/qa_asr_ep001.json
+```
+
+Usar destinos de salida nuevos. Confirmar hash, decodificación, sincronización y metadatos de la pieza que se va a publicar, no de una revisión anterior. Distinguir WER de coincidencia textual normalizada sin espacios. Para repetir la escena con discrepancia de segmentación, usar `--escena 3 --recorte-voz` y otro informe. ASR no acredita acento ni escucha. La aprobación de EP001 combinó evidencia científica, visual, técnica, legal y revisión perceptiva **automatizada sobre audio real**, sin escucha humana. No atribuir ese resultado a otro episodio.
+
+## Publicación por episodio: Buffer web
+
+La vía certificada en este caso es **Buffer web, plan Free, con las dos cuentas oficiales conectadas**. El agente opera el compositor de la red elegida desde el entorno autorizado. Buffer transmitió los videos a ambas redes; el repositorio no tiene una API de publicación real conectada al dashboard ni un worker de publicaciones desatendido verificado. La automatización de futuras publicaciones no se deduce de un único envío. No requiere el equipo del propietario.
+
+1. Verificar que el MP4 es el aprobado y que corresponde a la cuenta y canal exactos. Revisar formato, texto, atribuciones, hashtags, visibilidad y aviso de contenido sintético cuando corresponda. Conservar el texto inaugural ya autorizado. Ver [guía de crecimiento](ESTRATEGIA_CRECIMIENTO.md) y [divulgación IA en Buffer](https://support.buffer.com/en-us/articles/flagging-posts-as-ai-generated-in-buffer-V7jAnzYJ5n).
+2. Confirmar en el compositor que el destino admite envío directo, no solo una notificación. Enviar una vez por plataforma. Identificar el trabajo por `episodio + plataforma`, versión y SHA-256. No reenviar un resultado dudoso: primero conciliar con **Sent** y abrir la publicación nativa; un registro en **Sent** por sí solo no prueba que siga en línea. Solo reintentar el destino fallido, sin duplicar el confirmado. Ver [diagnóstico oficial de envíos](https://support.buffer.com/en-us/articles/troubleshooting-video-uploads-in-buffer-LK0CldlFNB).
+3. Guardar enlace, fecha local, recibo y verificación nativa por destino. No publicar credenciales, respuestas de autenticación, contenido privado del panel ni información personal. Tomar solo las métricas que efectivamente se ofrezcan.
+
+**EP001, 22/12/2026 a las 02:43 (Argentina):**
+
+| Plataforma | Recibo y verificación |
+| --- | --- |
+| Instagram | [Reel activo](https://www.instagram.com/reel/DhPVB3cAnew/); confirmado en la cuenta autorizada con atribución, cinco hashtags y aviso IA. **Sent** mostraba dos publicaciones contando la inaugural, no dos envíos de EP001. |
+| TikTok | [Video activo](https://www.tiktok.com/@intellecta.knowledge/video/7721999769891147028); **Sent** mostraba un envío y el enlace llevó al post. TikTok Studio mostró 01:06, público para todos, texto esperado y 0 vistas en el momento de comprobación, no como resultado posterior. |
+
+No se usaron anuncios ni se activó un servicio pago. Una publicación real vía Buffer no equivale a despliegue del dashboard, integración directa de API ni telemetría recurrente.
+
+## GitHub Actions: validación de software solamente
+
+El repositorio es público. El workflow manual `validacion.yml` ejecuta pruebas, simulación y genera evidencia de texto; no descarga pesos ni publica. Confirmar cuota y **bloqueo efectivo de gasto adicional cero** antes de despachar. Un timeout ni la variable `INTELLECTA_PRESUPUESTO_CERO` por sí solos limitan cargos. Solo si se comprobó este requisito:
 
 ```bash
 gh variable set INTELLECTA_PRESUPUESTO_CERO --body confirmado
@@ -17,27 +57,15 @@ gh workflow run validacion.yml --ref main
 gh run list --workflow validacion.yml --limit 5
 ```
 
-Usar el identificador de la ejecución que devuelve la lista:
+Tras identificar un ID real: `gh run watch ID_EJECUCION --exit-status` y, para la evidencia textual, `gh run download ID_EJECUCION -n evidencia-validacion -D evidencia-validacion`. Acciones y recibos de ese escenario son simulados. El fallo por ausencia de medios históricos se trata según las pruebas que se omiten, no bajando archivos privados al repositorio.
 
-```bash
-gh run watch ID_EJECUCION --exit-status
-gh run download ID_EJECUCION -n evidencia-validacion -D evidencia-validacion
-```
+**Validación audiovisual histórica v0.4–v0.10:** el workflow manual `validacion-audiovisual.yml` se usó para validar software (casos `pendulo_invertido`, `rc_carga`, `pendulo_pid`, `circuitos_rc_rl_rlc` y `transformada_laplace`). No usar ese workflow en su forma actual: su YAML conserva subida de artefactos MP4/WAV. La producción y la prueba con medios se hacen en Dot Cloud, no en un repositorio público. Para esa regresión aislada están `scripts/preparar_dependencias_remotas.sh`, `scripts/preparar_fuentes.sh`, `scripts/descargar_modelos_voz.sh` y `scripts/validar_audiovisual.sh`; no ejecutar el render de un episodio fuera de la secuencia vigente. Los resultados históricos siguen siendo pruebas, no piezas finales o publicaciones.
 
-La ejecución instala dependencias de validación, corre pruebas y genera el resumen de la simulación, limitado a un único trabajo concurrente. Se guardan evidencias durante un día. No se descargan pesos neurales ni se publica contenido en esa prueba. En Git los medios están excluidos, por lo que la prueba del MP4 archivado se omite cuando no está presente. Una ejecución exitosa solo valida ese flujo.
+Ver [condiciones de Actions](https://docs.github.com/es/site-policy/github-terms/github-terms-for-additional-products-and-features#actions), [uso incluido](https://docs.github.com/en/billing/reference/product-usage-included) y [facturación](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
 
-Fuentes oficiales sobre uso y condiciones:
-- https://docs.github.com/en/billing/reference/product-usage-included
-- https://docs.github.com/en/billing/concepts/product-billing/github-actions
-- https://docs.github.com/en/actions/reference/runners/github-hosted-runners
+## Dashboard de supervisión (prototipo no hospedado)
 
-## Prueba de producción y voz
-
-Ver VOZ_MASCULINA.md y VOZ_ORPHEUS.md (esta última archiva la toma femenina histórica). Ejecutar solamente en entornos remotos autorizados. No convertir aún GitHub Actions en el runtime recurrente. No introducir una dependencia del equipo del propietario.
-
-## Dashboard de supervisión (prototipo)
-
-En el entorno remoto:
+En un entorno remoto autorizado con instalación de dependencias permitida, no en el equipo del propietario:
 
 ```bash
 python -m pip install -r requirements-operacion.txt
@@ -47,110 +75,7 @@ export INTELLECTA_DB=build/operacion/piloto.sqlite3
 python -m uvicorn src.operacion.dashboard:desde_entorno --factory --host 127.0.0.1 --port 8000
 ```
 
-Acceso mediante túnel privado o mecanismo de previsualización autorizado del entorno remoto; usuario `intellecta`, contraseña definida como secreto. No mostrar ni copiar el secreto al repositorio. Para un despliegue persistente, configurar autenticación y TLS, almacenamiento durable, copias de seguridad y vigilancia.
-
-El tablero muestra casos reales en cuarentena, trabajos y recibos **simulados**, intentos, eventos y pausa global. Pausar bloquea nuevas reservas y la acción ficticia; permite completar la conciliación de recibos ya persistidos. La base no se guarda en Git. El proceso no contiene adaptadores que puedan publicar en redes sociales.
-
-## Validación audiovisual end-to-end en GitHub Actions (v0.4)
-
-El workflow `validacion-audiovisual.yml` es una **prueba de integración del software**, limitada al caso EP001. Solo ejecutarlo después de que la validación corta haya terminado correctamente, con presupuesto cero efectivo verificado. Se usa un runner estándar Linux, un trabajo a la vez y timeout de 30 minutos. No hay cron, publicación social, entrenamiento, almacenamiento de modelos en Git ni cache de pesos por defecto. GitHub Actions no sustituye un servidor de producción genérico; respetar sus condiciones de uso.
-
-Después de integrar v0.4 en la rama predeterminada, desde la terminal del administrador:
-
-```bash
-gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true
-gh run list --workflow validacion-audiovisual.yml --limit 5
-```
-
-Usar el ID real del run:
-
-```bash
-gh run watch ID_EJECUCION --exit-status
-gh run download ID_EJECUCION -n evidencia-audiovisual -D evidencia-audiovisual
-```
-
-El workflow instala Python 3.12, FFmpeg, Inter y dependencias CPU; descarga pesos públicos y confirma sus hashes SHA-256 (incluido ASR fijado por revisión), sintetiza voz masculina, selecciona frases mediante ASR con reintentos limitados, renderiza y valida formato, texto, sincronización, duración, decodificación y hash. Los modelos no se publican como artefactos. El MP4 de prueba y la evidencia se conservan por un día en el repositorio privado. Si el control ASR no coincide, el job falla y el resultado queda en cuarentena.
-
-No se acredita calidad perceptiva, licencia comercial ni umbral visual mediante esta prueba. La variable de GitHub es solo una confirmación operacional: no impone por sí misma un límite de facturación.
-
-### Ejecución equivalente en otro entorno remoto autorizado
-
-Con Python 3.12, FFmpeg, curl y fuentes Inter instalados:
-
-```bash
-bash scripts/preparar_dependencias_remotas.sh
-export INTELLECTA_FONT_DIR="$(bash scripts/preparar_fuentes.sh)"
-bash scripts/descargar_modelos_voz.sh
-bash scripts/validar_audiovisual.sh
-```
-
-Estos comandos no deben ejecutarse en la notebook del propietario. Usar un nuevo directorio de resultados para cada prueba; el script no sobrescribe evidencia existente.
-
-Condiciones de Actions:
-https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#actions
-
-### Videos a pedido
-
-El dashboard v0.5 registra prompts libres en una cola SQLite persistente. No requiere reiniciar ni borrar la base de versiones anteriores: las tablas nuevas se crean al iniciar el panel. Ver PEDIDOS_PRIORITARIOS.md para reglas de prioridad y límites. El botón guarda el pedido real, pero no hay un worker temático general conectado aún; no interpreta el prompt como una orden de publicar.
-
-Validación visual opcional en un entorno remoto de pruebas con Playwright y un Chromium compatible ya disponibles:
-
-```bash
-python -m scripts.verificar_dashboard --chromium /ruta/remota/chromium
-```
-
-Usa una base temporal y datos ficticios. No instala el navegador ni realiza ninguna publicación.
-
-## Segundo caso de prueba (v0.6)
-
-En GitHub Actions, con protección efectiva de gasto confirmada y únicamente para validar el software:
-
-```bash
-gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=rc_carga
-gh run list --workflow validacion-audiovisual.yml --limit 5
-```
-
-El workflow sigue siendo manual y no publica nada. El caso anterior permanece disponible con tema=pendulo_invertido. El caso RC utiliza el catálogo común. Si el ASR informa ediciones, falla la validación aun cuando exista un MP4 de cuarentena; no se reemplaza por otro contenido. El cómputo remoto se realiza en GitHub exclusivamente con fines de validación del software.
-
-## Revisiones v0.7
-Casos de validación de software `pendulo_pid` y `circuitos_rc_rl_rlc` disponibles en `validacion-audiovisual.yml`. Despachar uno por vez con `-f confirmar=true -f tema=...` solo tras comprobar cuota y límite de gasto. La generación real de voz y ASR aún no se han ejecutado para estos guiones. Los MP4 de vista previa no son publicables.
-
-## v0.8 — validación de revisiones y Laplace
-
-Tras actualizar el repositorio y verificar cuota y protección de gasto, ejecutar de a un caso (no producción recurrente):
-
-```bash
-gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=pendulo_pid
-# Esperar conclusión y revisar evidencia antes de ejecutar el siguiente.
-gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=circuitos_rc_rl_rlc
-# Esperar conclusión y revisar evidencia.
-gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=transformada_laplace
-```
-
-La síntesis usa Orpheus male; los resultados no se consideran aprobados por completar el workflow. Revisar ASR, audio final, acento, licencia y umbral visual. No ejecutar modelos en el equipo del propietario. Si falla la descarga de pesos, registrar error y mantener cuarentena.
-
-## v0.9 — prioridad voz
-
-Tras aplicar el ZIP sobre v0.8, verificar presupuesto efectivo y cuota disponible. Ejecutar una única validación de software end-to-end para EP011: `gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=transformada_laplace`. Consultar `gh run list --workflow validacion-audiovisual.yml --limit 3`, observar `gh run watch ID --exit-status` y descargar con `gh run download ID -n evidencia-audiovisual -D build/evidencia-v09`. Los artefactos se conservan un día; revisar narracion.wav, mezcla.wav, seleccion.json, validacion.json y MP4 si existen. Si falla, consultar `gh run view ID --log-failed`; no lanzar en bucle. El workflow valida software, no es servicio de producción. No requiere inferencia local ni nuevas suscripciones.
-
-## v0.10
-El caso transformada_laplace apunta al nuevo guion de ocho escenas. La validación audiovisual existente todavía utiliza el motor musical histórico, no una pista synthwave aprobada. No considerar su salida lista para publicación. No lanzar nuevas pruebas de render solo para evaluar música hasta incorporar y revisar una pista autorizada.
-
-
-## Un episodio activo por vez
-
-1. Retomar en cada ciclo el mismo episodio y versión activa. Verificar fuentes, modelo, visuales, narración, subtítulos, audio y derechos con evidencia.
-2. Si falla un control o falta evidencia, mantener el episodio en revisión o cuarentena, corregir, reprocesar y volver a validar. No abrir ni integrar trabajo de otro episodio. Las tareas comunes de voz, derechos, plataforma e infraestructura pueden continuar para destrabar el activo.
-3. Una vez aprobado, tramitar de inmediato su publicación en Instagram y TikTok con integraciones verificadas. Guardar por separado los recibos confirmados o el impedimento de cada destino. No declarar publicado lo pendiente; reintentar solo el destino fallido y no duplicar el que confirmó.
-4. Después de aprobar y dejar registrada la gestión de ambos destinos, pasar al siguiente episodio elegible. Un pedido manual conserva prioridad FIFO, pero no interrumpe al activo. El lote ZIP de cinco aprobados es independiente de este paso.
-
-Registrar las decisiones posteriores del propietario en `AGENTS.md`, el Prompt Maestro y los documentos pertinentes de GitHub, con fecha, instrucción que sustituyen e historial conservado.
-
-## Publicación por episodio
-
-Cuando el agente aprueba un final y acredita los derechos, publicarlo automáticamente en Instagram y TikTok en cuanto el acceso de cada destino esté autorizado y verificado. No usar el total de 29 o el armado de un ZIP como condición. Usar integraciones oficiales y respetar sus límites. Si una plataforma no está operativa, dejarla pendiente sin reenviar la otra. Registrar por `episodio + plataforma` la versión aprobada, el identificador remoto, el estado, la fecha y los reintentos. Ante una respuesta incierta, consultar la plataforma antes de reintentar. Solo reintentar un fallo confirmado; no repetir un destino exitoso. No solicitar aprobación individual para episodios que superaron todos los controles.
-
-Antes de publicar próximos episodios, verificar descripción, hashtags, legibilidad y atribuciones según la [estrategia de crecimiento orgánico](ESTRATEGIA_CRECIMIENTO.md). Conservar exacto el texto autorizado de la pieza inaugural. Revisar después la analítica disponible por plataforma a 24 h, 72 h y 7 días para comparar formatos, ganchos y horarios; mantener los experimentos fuera de la ruta crítica de publicación.
+Usar el acceso privado autorizado del entorno; usuario `intellecta`, contraseña por secreto, sin exponer HTTP a Internet. Prueba visual opcional con las dependencias disponibles: `python -m scripts.verificar_dashboard --chromium /ruta/remota/chromium`. Usa datos ficticios. El dashboard de SQLite/FastAPI muestra una cola de prototipo; los recibos internos son simulados y no se convierten en recibos sociales. El formulario encola, pero no hay worker temático general conectado. Ver [pedidos prioritarios](PEDIDOS_PRIORITARIOS.md). No hay panel hospedado permanente.
 
 ## Entregas de lotes y sincronización local
 
@@ -168,10 +93,3 @@ test -f "$ZIP_DESCARGADO" &&
 ```
 
 La descarga y descompresión son para revisión y resguardo; la producción sigue online.
-
-
-### v0.11 — preparación, no lanzamiento
-
-- Estructura única `episodes/EPxxx/`, sin carpeta paralela de audiovisuales. Medios ignorados por extensión; `final/` se reserva para entregas aprobadas.
-- Catálogo inicial obligatorio: 29 episodios completos. Música synthwave variada con mínimo diez pistas distintas aprobadas. Voz masculina rioplatense indispensable.
-- Los 29 guiones están presentes como material editorial; tres tienen renderer vigente. No se generó ninguna nueva narración ni MP4 final. Pesos inaccesibles en esta sesión; derechos de voz y pistas, escucha y QA pendientes. No desplegar ni publicar.
