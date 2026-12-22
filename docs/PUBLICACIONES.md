@@ -11,14 +11,19 @@
 
 [Registro técnico por destino de EP001](../episodes/EP001/produccion/PUBLICACION.json). Un único envío simultáneo en Buffer, dos recibos confirmados. Instagram: Sent 2 incluye la bienvenida y EP001; además se abrió directamente el Reel en el perfil, con identificación de IA, descripción y atribución. TikTok: Sent 1 en Buffer (la bienvenida se publicó directamente); TikTok Studio mostró el video de 01:06, visibilidad Everyone, descripción y enlace correspondientes. No duplicar estos envíos.
 
-### Cambio de descripción solicitado · 22/12/2026, 02:49–02:50 (Argentina)
+### Primera solicitud de cambio de descripción · 22/12/2026, 02:49–02:50 (Argentina)
 
 La descripción original del envío se conserva en el [registro JSON](../episodes/EP001/produccion/PUBLICACION.json), junto con los textos vigentes y el resultado por plataforma. Se solicitó retirar de la descripción solo la mención de narración sintética y el texto de la licencia, conservando todo lo demás y la etiqueta de IA que corresponda. La atribución completa está en los [créditos públicos](../CREDITOS.md).
 
 - **Instagram: editada y verificada a las 02:51–02:52.** Se recargó el mismo Reel y se observó `Edited` y la etiqueta `AI content`. Se conservó el texto original salvo la línea: «Música: «Newer Wave», Kevin MacLeod (incompetech.com). Créditos: https://github.com/JFCrypT/Intellecta/blob/main/CREDITOS.md». El recibo y la URL no cambiaron.
-- **TikTok: publicado, Everyone; la descripción sigue sin cambios.** TikTok Studio web ofreció `Pin`, `Download` y `Delete`, pero no edición. El perfil pidió un CAPTCHA que se reinició dos veces sin permitir avanzar. Se pidió al titular que, si la app ofrece «Editar publicación», cambie esa línea y conserve el resto y la etiqueta de IA. No se borró ni se duplicó el video.
+- **TikTok: publicado, Everyone; la descripción sigue sin cambios.** TikTok Studio web ofreció `Pin`, `Download` y `Delete`, pero no edición. El perfil pidió un CAPTCHA que se reinició dos veces sin permitir avanzar. No se borró ni se duplicó el video. El estado operativo vigente se indica en la segunda solicitud.
 
-**Segunda solicitud (02:54–02:55):** el texto objetivo de ambos destinos es `Música: «Newer Wave», Kevin MacLeod`, sin bloque o enlace de créditos en la descripción, sin texto de licencia ni mención de voz sintética y sin alterar el resto o el etiquetado de IA. [La ficha pública de derechos](../CREDITOS.md) se conserva. El apartado anterior documenta la primera solicitud y la primera edición comprobada; no acredita que la segunda edición se haya realizado.
+### Segunda solicitud de cambio de descripción · 22/12/2026, 02:54–02:55 (Argentina)
+
+Se solicitó quitar el bloque o enlace de créditos, el texto de licencia y la mención de voz sintética de las descripciones, sin cambiar el resto ni la etiqueta de IA. Se conserva [la ficha pública de derechos](../CREDITOS.md).
+
+- **Instagram: segunda edición comprobada a las 02:56–03:00.** Tras recargar el mismo Reel, se observaron `Edited` y `AI content`. Gancho, explicación, pregunta y cinco hashtags no cambiaron. Línea publicada: `Música: «Newer Wave», Kevin MacLeod (incompetech.com).` Sin enlace ni otros textos de crédito en la descripción.
+- **TikTok: sigue publicado, Everyone, con la descripción original.** No se encontró acción de edición en Studio; el CAPTCHA del perfil se reinició dos veces sin progreso. [Buffer no edita posts publicados](https://support.buffer.com/articles/understanding-sent-post-metrics-within-buffers-publish-dashboard-kppgBDLK6y). [Upload-Post no incluye TikTok en el plan Free](https://www.upload-post.com/pricing/) y no se verificó que permita editar este video existente; no se contrató. La edición queda a cargo de Intellecta si se habilita una vía legítima. No repetir el intento bloqueado, pedirle al titular una tarea rutinaria, borrar ni duplicar el video.
 
 **Revisión integral del proyecto completada:** [PR #13](https://github.com/JFCrypT/Intellecta/pull/13), [PR #14](https://github.com/JFCrypT/Intellecta/pull/14) y [PR #15](https://github.com/JFCrypT/Intellecta/pull/15); 100 pruebas aprobadas y 3 omitidas (103 en total). No se inició un nuevo episodio en esta actualización.
 
