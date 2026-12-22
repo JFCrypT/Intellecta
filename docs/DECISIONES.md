@@ -147,3 +147,8 @@ El propietario indicó terminar el video activo EP030, luego generar todos los c
 ## 2026-12-22, 16:10 AR · Insertar álgebra de bloques antes de modelos
 
 El propietario solicitó álgebra de bloques antes de modelos de sistemas. Orden de láminas: CS001 filtros activos, CS002 operacionales, CS003 Laplace, CS004 álgebra de bloques, CS005 modelos de primer/segundo orden. El resto de IDs gráficos propuestos sin producción se desplaza; reserva pasa a 14. Añadir EP034 (álgebra de bloques) inmediatamente antes del EP033 en la cola de videos pendiente. No iniciar nuevas piezas antes del cierre de EP030. Cadencia 3+1 y reserva gráfica completa se mantienen.
+
+
+## 2026-12-22, 17:17 AR · EP030 cerrado y transición a imágenes
+
+QA final ejecutado, entrega privada y publicación verificada en ambos destinos, un post vigente por plataforma. [Recibos](../episodes/EP030/produccion/PUBLICACION.json). Se habilita la reserva completa CS001–CS014, con aprobación visual por pieza y cadencia 3+1; no publicar todas juntas. Lote de videos 4/5, hito original 2/29. EP014 será el próximo video después de preparar la reserva y publicar CS001. No se contrató servicio pago.

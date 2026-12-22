@@ -12,6 +12,10 @@
 | EP021 | TikTok | 22/12/2026, 04:56 (envío) | Publicado, Everyone; Studio 04:58 | [Video 7722034055000198401](https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401) |
 | EP032 | Instagram | 22/12/2026, 13:34 (envío) | Publicado; Reel nativo a las 13:37 | [Reel DhQfnf7NpZH](https://www.instagram.com/reel/DhQfnf7NpZH/) |
 | EP032 | TikTok | 22/12/2026, 13:34 (envío) | Publicado, Everyone; Studio a las 13:36 | [Video 7722167689719893269](https://www.tiktok.com/@intellecta.knowledge/video/7722167689719893269) |
+| EP030 | Instagram | 22/12/2026, 17:15 (envío) | Publicado; Reel nativo 17:17, AI content visible | [Reel DhQ44hxhlAI](https://www.instagram.com/reel/DhQ44hxhlAI/) |
+| EP030 | TikTok | 22/12/2026, 17:15 (envío) | Publicado, Everyone; Studio 17:16 | [Video 7722224533574339860](https://www.tiktok.com/@intellecta.knowledge/video/7722224533574339860) |
+
+[Registro técnico por destino de EP030](../episodes/EP030/produccion/PUBLICACION.json): un único envío a cada red, descripción verificada y AI-Generated activado en ambas. No duplicar. [QA final](../episodes/EP030/produccion/QA_FINAL_EP030.md).
 
 [Registro técnico por destino de EP001](../episodes/EP001/produccion/PUBLICACION.json). El envío inicial llegó a ambos destinos a las 02:43. Instagram conserva su Reel original, con corrección de descripción. TikTok Studio verificó el reemplazo de 01:06 a las 03:02, visibilidad Everyone, descripción corregida e identificador nuevo; Buffer Sent registró el envío a esa hora. En esa verificación quedó un EP001 vigente en TikTok; la bienvenida es una pieza independiente. El ID anterior `7721999769891147028` fue eliminado y no debe contarse como publicación vigente ni duplicado. No volver a enviar.
 

@@ -28,3 +28,9 @@ Cada episodio incluye aquí la información completa de atribución. Los título
 
 - **Música:** «Neon» (mezcla original), Scott Buckley. [Fuente oficial](https://www.scottbuckley.com.au/library/neon/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Recorte 00:48–02:14,40, adaptación de nivel y mezcla con narración. Atribución completa en el cierre; en la descripción, solo título y autor.
 - [Fuentes y derechos](episodes/EP032/produccion/FUENTES_Y_DERECHOS.md) y [QA final](episodes/EP032/produccion/QA_FINAL_EP032.md).
+
+
+## EP030 · Dos métodos de Ziegler–Nichols
+
+- **Música:** «Electric Dreams» (mezcla original), Scott Buckley. [Fuente oficial](https://www.scottbuckley.com.au/library/electric-dreams/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Recorte desde 00:35 durante 109,97 s, nivel adaptado, mezcla mono y atenuación durante voz; atribución completa legible en el cierre. Descripción de redes: título y autor solamente.
+- [Fuentes técnicas y derechos](episodes/EP030/produccion/FUENTES_Y_DERECHOS.md) y [QA final](episodes/EP030/produccion/QA_FINAL_EP030.md).
