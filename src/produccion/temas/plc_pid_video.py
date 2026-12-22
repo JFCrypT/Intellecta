@@ -1,4 +1,4 @@
-"""Renderer EP029: planta térmica virtual y PID discreto en un PLC."""
+"""Renderer EP029: planta térmica simulada y PID discreto en un PLC."""
 from pathlib import Path
 
 from PIL import ImageDraw
@@ -14,7 +14,7 @@ MINIMO_ESCENA = 5.
 CON, SIN = simular(), simular(anti=False)
 RED, BLUE, PANEL = "#FF8583", "#6ED4FF", "#0B202B"
 HEAD = (
-    ("¿Cómo mantiene la temperatura?", "Horno virtual · control con realimentación"),
+    ("¿Cómo mantiene la temperatura?", "Horno industrial · control con realimentación"),
     ("De la consigna al horno", "Medir → comparar → actuar → volver a medir"),
     ("P · Responde al error actual", "e[k] = consigna − temperatura"),
     ("I · Acumula el error", "I cand. = I anterior + Ki · e[k] · Ts"),
@@ -74,7 +74,7 @@ def planta(d,row,p,stage=None):
     txt(d,(104,489),f"{CONSIGNA:.0f} °C",38,AMBER,True)
     _arrow(d,[(234,518),(304,518),(304,541),(358,541)],AMBER)
     _plc(d,360,510,row.salida,stage)
-    txt(d,(767,474),"HORNO VIRTUAL",28,WHITE,True,anchor="mm")
+    txt(d,(767,474),"HORNO INDUSTRIAL",28,WHITE,True,anchor="mm")
     txt(d,(695,510),f"u = {row.salida:.0f} %",25,TEAL,True,anchor="mm")
     _arrow(d,[(604,583),(650,583),(650,548),(741,548)],TEAL if row.salida else DIM)
     d.polygon([(742,546),(764,528),(929,528),(952,546)],fill="#91A4AD",outline="#D1DCE1")

@@ -1,4 +1,4 @@
-"""Lazo PID discreto sobre un horno virtual de primer orden, sin hardware."""
+"""Lazo PID discreto sobre un modelo de horno industrial de primer orden, sin hardware."""
 from dataclasses import dataclass
 from math import exp, isfinite
 

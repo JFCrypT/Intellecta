@@ -6,7 +6,7 @@
 
 ## Modelo y resultados reproducibles
 
-Horno ideal de primer orden con temperatura ambiente 20 °C, constante de tiempo de 18 s y ganancia de 1 °C por punto porcentual de potencia. Consigna 80 °C; actuador ideal entre 0 % y 100 %. Sin perturbaciones, ruido ni retardos de instrumentación; no se modela refrigeración activa. Estado inicial 20 °C, integral inicial nula, derivada inicial nula. No usar estos valores para ajustar un horno real.
+Modelo ideal de horno industrial de primer orden con temperatura ambiente 20 °C, constante de tiempo de 18 s y ganancia de 1 °C por punto porcentual de potencia. Consigna 80 °C; actuador ideal entre 0 % y 100 %. Sin perturbaciones, ruido ni retardos de instrumentación; no se modela refrigeración activa. Estado inicial 20 °C, integral inicial nula, derivada inicial nula. No usar estos valores para ajustar un horno real.
 
 Tasa del controlador: Ts = 0,5 s. Potencia mantenida entre muestras. Con la salida fija u[k], el modelo térmico exacto por intervalo es `T[k+1] = (20 + u[k]) + (T[k] − 20 − u[k]) exp(−Ts/18)`. En la fórmula se sobreentiende la ganancia de 1 °C por punto de potencia.
 
@@ -18,7 +18,7 @@ Resultados calculados en este caso: pico **80,13 °C** a 47,5 s con integración
 
 ## Storyboard
 
-1. Horno y lazo visual en funcionamiento.
+1. Horno industrial y lazo visual en funcionamiento.
 2. Consigna, sensor y pedido de potencia.
 3. P frente al error en la muestra actual.
 4. I como memoria; corrección de régimen.
