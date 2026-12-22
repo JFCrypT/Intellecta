@@ -19,7 +19,7 @@ Actualización: **22/12/2026**. Primer episodio **aprobado y publicado en ambas 
 | Música | *Newer Wave* de Kevin MacLeod, recorte de 66 s CC BY 4.0 aprobado; completar al menos diez pistas diferentes durante el catálogo. |
 | Identidad | Isotipo de doble L, avatares y bienvenida pública en ambas plataformas. |
 | Pruebas | 103 ejecutadas: 100 pasan y 3 se omiten por medios históricos ausentes. |
-| Próximo trabajo | EP002: circuitos RC, RL y RLC, tras cerrar la revisión documental. EP030 Ziegler–Nichols queda en el backlog posterior. |
+| Próximo trabajo | EP021: qué es un PLC y cómo se programa, tras verificar el reemplazo de EP001 en TikTok. Luego EP029 PID en PLC y EP030 Ziegler–Nichols. EP002 queda postergado, con su avance preservado. Ver el [orden completo](docs/CATALOGO.md). |
 | Entrega | Un ZIP privado de recursos y videos nuevos por cada cinco finales aprobados. 1/5 acumulado; ningún lote definitivo entregado todavía. |
 
 La producción, la aprobación autónoma y la publicación real de EP001 fueron verificadas. No se afirma todavía una operación desatendida continua, un servidor permanente, un dashboard alojado en internet o métricas de rendimiento maduras. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y [control de calidad de EP001](episodes/EP001/produccion/QA_FINAL_EP001.md).
@@ -91,8 +91,8 @@ El isotipo de doble L es la marca inicial oficial y puede evolucionar según dec
 - Un único episodio activo: si un filtro falla, corregirlo y reprocesarlo. Una vez aprobado, publicar en ambas plataformas y registrar recibo o impedimento por destino antes de pasar al siguiente.
 - El agente decide la aprobación autónomamente con evidencia; no requiere un visto bueno por episodio. La revisión de audio de EP001 fue perceptiva automatizada por modelos que recibieron las ondas reales, además de ASR y métricas; se registran también sus errores y límites.
 - Publicar inmediatamente cada final aprobado, con ganchos relevantes, descripciones buscables, hashtags temáticos (sin spam), atribución y disclosure IA cuando corresponda. No esperar el ZIP.
-- Catálogo inicial de 29 piezas; entrega acumulada por bloques de cinco finales aprobados, con un remanente de cuatro al cierre inicial. Después, lotes de cinco. Resumen semanal separado, sin duplicar ZIP.
-- Los pedidos manuales del dashboard serán FIFO cuando el planificador esté conectado; las indicaciones directas del propietario se documentan también en el catálogo. No iniciar episodios posteriores en paralelo.
+- Catálogo inicial de 29 IDs; entrega cada cinco nuevos finales aprobados. Al completar el hito de los 29 IDs originales, entregar en un ZIP únicamente el remanente real todavía no entregado, si lo hay; no forzar cuatro ni duplicar. Los adicionales aprobados cuentan para el lote, no para el hito 29/29. Resumen semanal separado, sin duplicar ZIP.
+- Prevalece el orden indicado por el propietario en el catálogo. Los otros pedidos manuales serán FIFO cuando el planificador esté conectado. No iniciar episodios posteriores en paralelo.
 
 Al recibir el ZIP, reemplazá `ZIP_DESCARGADO` por la ruta absoluta al archivo descargado. El pull actualiza el código y la documentación; el ZIP agrega medios sin sobrescribir los existentes.
 

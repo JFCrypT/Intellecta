@@ -2,10 +2,16 @@
 
 29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **1/29 aprobados y publicados en ambos destinos**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
 
+## Orden de producción vigente · 22/12/2026, 03:02 AR
+
+Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. El arranque de EP021 queda condicionado a verificar el reemplazo de EP001 en TikTok; hasta entonces no se inicia otro episodio. Una vez habilitado, EP021 será el único activo.
+
+EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031.
+
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
 | EP001 | Control | Péndulo invertido y PID | Simulación, fuerzas y ganancias con unidades | QA aprobado; [publicado en ambas redes](PUBLICACIONES.md) | Alta |
-| EP002 | Electrónica | Circuitos RC, RL y RLC | EDO, orden, estados, amortiguamiento |  Revisión técnica con guion y plan visual canónicos; pendiente voz, pista y QA final | Alta |
+| EP002 | Electrónica | Circuitos RC, RL y RLC | EDO, orden, estados, amortiguamiento |  Postergado por reordenamiento; conserva guion, plan visual y renderer integrados en PR #19; pendiente voz, pista y QA final | Alta |
 | EP003 | Matemáticas | Atractor de Lorenz | Trayectorias y sensibilidad a condiciones iniciales | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP004 | Control | Filtro de Kalman | Estimación con mediciones ruidosas | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP005 | Comunicaciones | Muestreo y aliasing | Señales y frecuencia de muestreo | Guion editorial v0.11; render y narración pendientes | Normal |
@@ -34,15 +40,16 @@
 | EP028 | Ciberseguridad industrial | Safety vs. Security | Riesgos accidentales y deliberados | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP029 | Automatización / control | PID en PLC | Horno, discretización, Ladder/ST y anti-windup | Guion editorial v0.11; render y narración pendientes | Alta |
 
-## Pendientes posteriores al catálogo inicial
+## Episodios adicionales (fuera del cómputo de los 29 iniciales)
 
 | ID reservado | Área | Tema | Alcance propuesto | Estado |
 |---|---|---|---|---|
-| EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de controladores PID | Comparar los métodos de respuesta al escalón y ganancia última en una simulación educativa; discutir límites prácticos, márgenes y precauciones. Validar fuentes originales y supuestos cuando se produzca. | Pendiente, sin guion ni render; fuera de los 29 iniciales. |
+| EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de controladores PID | Comparar los métodos de respuesta al escalón y ganancia última en una simulación educativa; discutir límites prácticos, márgenes y precauciones. Validar fuentes originales y supuestos cuando se produzca. | Pendiente, sin guion ni render; adelantado a continuación de EP029. |
+| EP031 | Electrónica | Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | Comparar bandas de paso y rechazo y respuestas en frecuencia; ejemplos por validar al producir. | Pendiente nuevo, sin guion ni render; al final del orden vigente. |
 
 ## Criterios de producción
 
-- EP001 final aprobado y publicado. EP002 sigue pendiente de producción final; verificar voz y música de cada episodio. Los tres anuncios matemáticos tienen máxima prioridad editorial; verificar fuentes y alcance antes de publicar, sin confundir anuncios con reconocimiento oficial. Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md).
-- Conservar IDs, aplicar los filtros científicos y audiovisuales a todos los episodios; trabajar de a un episodio hasta que apruebe y se gestione su publicación. Solo entonces seleccionar el siguiente, con prioridad FIFO para pedidos manuales.
+- EP001 final aprobado y publicado. EP002 está postergado, con su avance técnico conservado; verificar voz y música de cada episodio. Los tres anuncios matemáticos tienen máxima prioridad editorial; verificar fuentes y alcance antes de publicar, sin confundir anuncios con reconocimiento oficial. Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md).
+- Conservar IDs, aplicar los filtros científicos y audiovisuales a todos los episodios; trabajar de a un episodio hasta que apruebe y se gestione su publicación. Solo entonces seleccionar el siguiente, respetando el orden explícito del propietario; FIFO aplica a pedidos manuales elegibles no desplazados por esa decisión.
 - El catálogo de software implementado no es todavía un motor capaz de producir cualquier tema. No sustituir pedidos por temas no solicitados.
-- Entrega privada al reunir cinco videos nuevos finales aprobados, y de cuatro para cerrar el catálogo inicial. Cada ZIP contiene solo los medios y recursos del lote bajo `episodes/EPxxx/final/`, sin código, borradores ni duplicados. El resumen semanal no vuelve a empaquetar lotes.
+- Entrega privada al reunir cinco videos nuevos finales aprobados. Al completar el hito de los 29 IDs originales, entregar en un ZIP únicamente el remanente real todavía no entregado, si lo hay; no forzar cuatro ni duplicar. Los adicionales aprobados cuentan para el lote, no para el hito 29/29. Cada ZIP contiene solo los medios y recursos del lote bajo `episodes/EPxxx/final/`, sin código, borradores ni duplicados. El resumen semanal no vuelve a empaquetar lotes.
