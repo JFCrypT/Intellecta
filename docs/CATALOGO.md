@@ -4,9 +4,9 @@
 
 ## Orden de producción vigente · 22/12/2026, 03:02 AR
 
-Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. EP001 y EP021 están publicados en ambos destinos. EP029 es el único activo; su revisión del bloque integrado está pendiente de aprobación visual expresa. No iniciar otro episodio por anticipado.
+Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. EP001 y EP021 están publicados en ambos destinos. EP032 es el único activo y espera aprobación visual expresa. EP029 se posterga preservando el PR #37. No iniciar otro episodio por anticipado.
 
-EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031.
+EP021 → EP032 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031.
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → 
 | EP026 | Ciberseguridad industrial | Segmentación industrial | Zonas, conductos y DMZ | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP027 | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP028 | Ciberseguridad industrial | Safety vs. Security | Riesgos accidentales y deliberados | Guion editorial v0.11; render y narración pendientes | Normal |
-| EP029 | Automatización / control | PID en PLC | Horno industrial simulado: mismo bloque PID integrado, con permiso por contactos y bobina en LD y condición IF equivalente en ST | Nueva revisión comparativa; pendiente aprobación visual expresa, antes de retomar voz y montaje | Alta |
+| EP029 | Automatización / control | PID en PLC | Horno industrial simulado: mismo bloque PID integrado, con permiso por contactos y bobina en LD y condición IF equivalente en ST | Postergado por EP032; conservar PR #37 y requerir aprobación al retomar | Alta |
 
 ## Episodios adicionales (fuera del cómputo de los 29 iniciales)
 
@@ -46,6 +46,7 @@ EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → 
 |---|---|---|---|---|
 | EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de controladores PID | Comparar los métodos de respuesta al escalón y ganancia última en una simulación educativa; discutir límites prácticos, márgenes y precauciones. Validar fuentes originales y supuestos cuando se produzca. | Pendiente, sin guion ni render; adelantado a continuación de EP029. |
 | EP031 | Electrónica | Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | Comparar bandas de paso y rechazo y respuestas en frecuencia; ejemplos por validar al producir. | Pendiente nuevo, sin guion ni render; al final del orden vigente. |
+| EP032 | Automatización / control | El mismo tanque en Ladder y ST, sin PID | Programar contactos, ramas, memoria y salida; ST equivalente del tanque de EP021 | Activo, pendiente aprobación visual expresa; adicional fuera del hito 29 |
 
 ## Criterios de producción
 
