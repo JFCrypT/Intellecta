@@ -20,7 +20,7 @@ Al subir entre los sensores, nivel bajo se apaga. Pero la rama de memoria mantie
 
 6
 00:00:30,000 --> 00:00:36,000
-Al llegar al máximo, el PLC lee nivel alto. El contacto cerrado corta las dos ramas y se pierde la memoria.
+Al alcanzar el máximo, el contacto normalmente cerrado se abre, desactiva la memoria y cierra la válvula.
 
 7
 00:00:36,000 --> 00:00:42,000
