@@ -35,6 +35,12 @@ Entregar sin esperar al catálogo completo un ZIP privado por cada cinco videos 
 
 Publicar automáticamente en Instagram y TikTok cada episodio final apenas supere QA y derechos, una vez verificada y autorizada la integración de cada cuenta. No esperar al catálogo de 29, los ZIP de cinco ni una reserva. Mantener un estado independiente por episodio y plataforma, registrar recibos y no duplicar destinos ya confirmados. Si un destino falla, reintentar solo esa plataforma previa comprobación; si falta acceso, mantener pendiente el destino afectado. No pedir aprobación individual al propietario.
 
+## 22/12/2026 — secuencia de episodios y decisiones duraderas
+
+Los ciclos se concentran en un solo episodio. Si no supera sus controles, corregirlo y volver a verificarlo; no iniciar o retomar el siguiente hasta que el actual esté aprobado. Tras aprobar, gestionar la publicación en Instagram y TikTok y registrar recibo o impedimento de cada destino antes de iniciar otro episodio. Un bloqueo no equivale a publicación: reintentar solo el destino afectado, sin duplicar el confirmado. Las tareas comunes que destraban el episodio activo pueden continuar. Las entregas de cinco (y cuatro al cierre inicial) no cambian.
+
+Cada decisión nueva del propietario se incorpora al Prompt Maestro, `AGENTS.md` y los documentos pertinentes de GitHub. Identificar la regla sustituida y conservar el historial, en lugar de dejar la decisión únicamente en el chat.
+
 ### v0.11 — preparación, no lanzamiento
 
 - Estructura única `episodes/EPxxx/`, sin carpeta paralela de audiovisuales. Medios ignorados por extensión; `final/` se reserva para entregas aprobadas.

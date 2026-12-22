@@ -137,6 +137,15 @@ Tras aplicar el ZIP sobre v0.8, verificar presupuesto efectivo y cuota disponibl
 El caso transformada_laplace apunta al nuevo guion de ocho escenas. La validación audiovisual existente todavía utiliza el motor musical histórico, no una pista synthwave aprobada. No considerar su salida lista para publicación. No lanzar nuevas pruebas de render solo para evaluar música hasta incorporar y revisar una pista autorizada.
 
 
+## Un episodio activo por vez
+
+1. Retomar en cada ciclo el mismo episodio y versión activa. Verificar fuentes, modelo, visuales, narración, subtítulos, audio y derechos con evidencia.
+2. Si falla un control o falta evidencia, mantener el episodio en revisión o cuarentena, corregir, reprocesar y volver a validar. No abrir ni integrar trabajo de otro episodio. Las tareas comunes de voz, derechos, plataforma e infraestructura pueden continuar para destrabar el activo.
+3. Una vez aprobado, tramitar de inmediato su publicación en Instagram y TikTok con integraciones verificadas. Guardar por separado los recibos confirmados o el impedimento de cada destino. No declarar publicado lo pendiente; reintentar solo el destino fallido y no duplicar el que confirmó.
+4. Después de aprobar y dejar registrada la gestión de ambos destinos, pasar al siguiente episodio elegible. Un pedido manual conserva prioridad FIFO, pero no interrumpe al activo. El lote ZIP de cinco aprobados es independiente de este paso.
+
+Registrar las decisiones posteriores del propietario en `AGENTS.md`, el Prompt Maestro y los documentos pertinentes de GitHub, con fecha, instrucción que sustituyen e historial conservado.
+
 ## Publicación por episodio
 
 Cuando el agente aprueba un final y acredita los derechos, publicarlo automáticamente en Instagram y TikTok en cuanto el acceso de cada destino esté autorizado y verificado. No usar el total de 29 o el armado de un ZIP como condición. Usar integraciones oficiales y respetar sus límites. Si una plataforma no está operativa, dejarla pendiente sin reenviar la otra. Registrar por `episodio + plataforma` la versión aprobada, el identificador remoto, el estado, la fecha y los reintentos. Ante una respuesta incierta, consultar la plataforma antes de reintentar. Solo reintentar un fallo confirmado; no repetir un destino exitoso. No solicitar aprobación individual para episodios que superaron todos los controles.
