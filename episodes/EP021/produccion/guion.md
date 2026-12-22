@@ -1,15 +1,11 @@
-# Qué es un PLC
+# EP021 · Qué es un PLC
 
-**Gancho visual:** Sensor, controlador y actuador conectados.
+**Guion canónico:** [guion.srt](guion.srt), 12 escenas de seis segundos nominales. La narración montada define el tiempo final. No sustituir la voz ni usar este resumen como texto de síntesis.
 
-## Narración propuesta
+## Concepto
 
-¿Quién toma decisiones dentro de una máquina industrial? Un PLC, o controlador lógico programable, lee entradas de sensores, ejecuta su programa y actualiza las salidas. Por ejemplo, puede activar una bomba cuando baja el nivel de un tanque. Ladder representa la lógica con contactos y bobinas, parecido a diagramas de relés. Texto estructurado expresa instrucciones mediante código. El PLC repite sus tareas según su configuración y puede ejecutar también control PID. Es el cerebro programable de muchísimos procesos industriales.
+Un PLC genérico lee la solicitud de llenado (DI0) y el permiso del sensor (DI1 = 1 cuando el agua está por debajo del límite). Abre una electroválvula simulada normalmente cerrada (DO0) únicamente si ambas entradas están activas. Al alcanzar el nivel límite cae el permiso físico; la copia, el valor calculado y la salida se actualizan en los pasos del scan didáctico. Ladder y ST representan la misma lógica sin enclavamiento. No hay cableado real, control cuantitativo del caudal ni función de seguridad.
 
 ## Animación
 
-Tanque, entradas, scan simplificado, rung y ST equivalentes; aclarar que las tareas reales dependen del PLC.
-
-## Estado
-
-Borrador editorial; requiere revisión científica, storyboard, voz, mezcla, render y QA. No es un video final.
+Módulo DIN genérico con CPU, bornes y luces de diagnóstico; los LEDs DI/DO siguen las E/S **físicas**. Separar conexiones de señal y cañería de agua. Mostrar nivel y chorro, scan simplificado, rung, ST y tabla de verdad en momentos complementarios. Ver [procedimiento y fuentes](LEEME.md).
