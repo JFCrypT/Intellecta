@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:06,000
+¿Cómo hace una máquina para leer un sensor y decidir qué hacer, una y otra vez?
+
+2
+00:00:06,000 --> 00:00:12,000
+Un PLC es un controlador lógico programable: una computadora industrial que conecta sensores y actuadores.
+
+3
+00:00:12,000 --> 00:00:18,000
+En este ejemplo de banco, un pulsador pide encender una luz y un interruptor le da permiso.
+
+4
+00:00:18,000 --> 00:00:24,000
+El PLC repite un ciclo. Primero, en el modelo que mostramos, copia las entradas a una memoria.
+
+5
+00:00:24,000 --> 00:00:30,000
+Después ejecuta el programa usando esa copia. Al final, actualiza las salidas del banco.
+
+6
+00:00:30,000 --> 00:00:36,000
+En Ladder, dos contactos en serie representan una condición lógica: pulsador y permiso.
+
+7
+00:00:36,000 --> 00:00:42,000
+Si ambas entradas están activas, la bobina lógica escribe verdadero y la luz se enciende.
+
+8
+00:00:42,000 --> 00:00:48,000
+Si soltás el pulsador, en el próximo ciclo que lea ese cambio la luz se apaga.
+
+9
+00:00:48,000 --> 00:00:54,000
+En texto estructurado, la misma regla se escribe: luz recibe pulsador AND permiso.
+
+10
+00:00:54,000 --> 00:01:00,000
+Ladder y texto estructurado expresan acá la misma lógica. Podés elegir según lo que necesites leer o mantener.
+
+11
+00:01:00,000 --> 00:01:06,000
+El detalle del ciclo depende del equipo y de la configuración. Este ejemplo no es una función de seguridad.
+
+12
+00:01:06,000 --> 00:01:12,000
+En pantalla: probá las otras combinaciones. ¿Qué pasa si el pulsador está activo, pero falta el permiso?
