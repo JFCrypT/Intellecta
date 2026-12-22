@@ -52,9 +52,11 @@ def _diagrama(d,cerrado):
     _conectar(d,(821,545),(937,545))
     txt(d,(929,502),"ΔT",24,WHITE,True,anchor="ra")
     if cerrado:
-        linea(d,[(883,545),(883,627),(296,627),(296,568)],AZUL,4)
-        txt(d,(308,575),"−",23,WHITE,True)
-        txt(d,(573,630),"medición",22,AZUL,True,anchor="mm")
+        linea(d,[(883,545),(883,607),(296,607),(296,566)],AZUL,4)
+        linea(d,[(288,577),(296,566),(304,577)],AZUL,4)
+        txt(d,(253,517),"+",21,WHITE,True)
+        txt(d,(312,572),"−",23,WHITE,True)
+        txt(d,(573,637),"medición",23,AZUL,True,anchor="mm")
     else:
         txt(d,(113,617),"El controlador no corrige durante la medición.",28,MUTED)
 
