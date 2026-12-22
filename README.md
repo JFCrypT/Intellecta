@@ -22,7 +22,7 @@ Actualización: **22/12/2026**. Primer episodio **aprobado y publicado en ambas 
 | Próximo trabajo | EP021: qué es un PLC y cómo se programa, tras verificar el reemplazo de EP001 en TikTok. Luego EP029 PID en PLC y EP030 Ziegler–Nichols. EP002 queda postergado, con su avance preservado. Ver el [orden completo](docs/CATALOGO.md). |
 | Entrega | Un ZIP privado de recursos y videos nuevos por cada cinco finales aprobados. 1/5 acumulado; ningún lote definitivo entregado todavía. |
 
-La producción, la aprobación autónoma y la publicación real de EP001 fueron verificadas. No se afirma todavía una operación desatendida continua, un servidor permanente, un dashboard alojado en internet o métricas de rendimiento maduras. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y [control de calidad de EP001](episodes/EP001/produccion/QA_FINAL_EP001.md).
+La producción, la aprobación autónoma y la publicación real de EP001 fueron verificadas. No se afirma todavía una operación desatendida continua, un servidor permanente o métricas de rendimiento maduras. El dashboard queda como documentación y prototipo reservado en el repositorio, no como servicio ni tarea de despliegue. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y [control de calidad de EP001](episodes/EP001/produccion/QA_FINAL_EP001.md).
 
 [Créditos públicos por episodio](CREDITOS.md): fuentes, autores, licencias y cambios de música. Las descripciones de redes solo indican título y autor de la música; la atribución completa se verifica en el video o en otro mecanismo permitido por licencia y destino. Las etiquetas obligatorias de IA se conservan.
 
@@ -79,7 +79,7 @@ flowchart TD
 | Revisión | Pruebas automatizadas, evidencia científica, inspección visual, modelos acústicos y de descripción de audio sobre señales reales. No se afirma escucha humana cuando no ocurrió. |
 | Repositorio y CI | GitHub `JFCrypT/Intellecta`; GitHub Actions para validación con artefactos exclusivamente textuales, no para producción continua. |
 | Publicación | Buffer Free, navegador cloud autorizado, los dos canales conectados y EP001 verificado. El adaptador SQLite de pruebas sigue siendo simulado. |
-| Dashboard | Prototipo FastAPI/SQLite, autenticación, cola y supervisión probadas; hosting privado y conexión del planificador general pendientes. |
+| Dashboard | Reservado y documentado en [operación](docs/OPERACION.md). Conservar el prototipo FastAPI/SQLite y sus pruebas; no desplegar ni activar demo. Retomar solo cuando el propietario lo indique en la futura evolución hacia modelos completamente locales. |
 
 ## Identidad de marca
 
