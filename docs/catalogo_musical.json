@@ -151,7 +151,8 @@
     "archivo": null,
     "sha256": "ba5ae64c93e83b66c978db7f97952e996603175832c242d51ba8f5953e761e77",
     "aprobada": false,
-    "observacion": "Copia con CC BY 4.0 declarada, verificación por SHA-256 y prueba de mezcla de EP001. Audio no versionado. Escucha de la pista y mezcla pendiente."
+    "observacion": "Recorte inicial aprobado dentro del montaje final de EP001 mediante QA automatizado. La pista completa no se ha aprobado como recurso general; audio no versionado.",
+    "uso_ep001": "recorte aprobado en EP001; QA_FINAL_EP001.md"
   },
   {
     "id": "M15",
