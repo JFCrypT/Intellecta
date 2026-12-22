@@ -1,0 +1,34 @@
+# Crecimiento orgánico en Instagram y TikTok
+
+**Objetivo:** que personas interesadas en ciencia e ingeniería encuentren Intellecta y vuelvan por el valor de las explicaciones. Las etiquetas, el horario y el formato se prueban como hipótesis, no como promesas de alcance ni como reglas universales del algoritmo. No cambiar el texto ni los hashtags exactos ya autorizados para la pieza inaugural: estas pautas aplican a los próximos episodios.
+
+## Antes de publicar
+
+1. **Elegir una búsqueda natural.** Usar la pregunta que haría la audiencia en español y nombrar el concepto principal en la primera línea de la descripción. Añadir una frase que diga qué se verá o aprenderá, palabras técnicas pertinentes sin acumularlas y las atribuciones requeridas. Ajustar la redacción a cada plataforma, sin cambiar el resultado científico.
+2. **Mostrar el fenómeno enseguida.** Abrir en los primeros segundos con una pregunta concreta, un resultado visible o un contraste real. Evitar saludos e introducciones largas. Mantener ritmo comprensible, texto legible en móvil, subtítulos claros y animaciones que expliquen el cambio; evitar titulares engañosos.
+3. **Elegir etiquetas por pieza y por plataforma.** En Instagram, partir de la recomendación editorial de Meta de 3–5 hashtags pertinentes si los hay y si la cuenta y el método de publicación los admiten. Combinar tema amplio y términos específicos; `#Intellecta` es opcional como etiqueta de marca. En TikTok, priorizar las etiquetas específicas que coincidan con el episodio y su audiencia; consultar Creator Search Insights si está disponible y es pertinente. No copiar una lista fija entre plataformas, llenar una cuota ni usar etiquetas virales ajenas al tema. Confirmar los límites vigentes del campo en la cuenta y el método oficial antes de publicar; esta guía no fija máximos técnicos.
+4. **Usar una llamada a la acción solo si aporta.** Una pregunta técnica, una invitación a guardar un esquema útil o una referencia al próximo concepto es suficiente. Evitar llamados encadenados y señuelos de interacción.
+
+Ejemplo orientativo para un episodio futuro, no para la pieza inaugural: «¿Cómo se estabiliza un péndulo invertido? Mirá cómo el PID corrige el ángulo moviendo la base». Etiquetas candidatas: `#PenduloInvertido`, `#ControlPID` y `#SistemasDeControl`. Verificar cuáles son realmente pertinentes en cada plataforma antes de incorporarlas.
+
+## Medición por plataforma
+
+Tomar datos de Instagram Insights y TikTok Studio o de integraciones autorizadas. Registrar episodio, versión, plataforma, fecha/hora local, duración, tema, formato, tipo de gancho, texto, hashtags, CTA y antigüedad de la medición (24 h, 72 h y 7 días cuando haya datos). Registrar los nombres y denominadores que expone cada plataforma; no tratar impresiones, cuentas alcanzadas y vistas como equivalentes ni registrar cero cuando una métrica no esté disponible.
+
+| Señal | Qué comparar |
+| --- | --- |
+| Descubrimiento | Vistas, alcance e impresiones cuando estén disponibles; origen de tráfico o búsqueda cuando la plataforma lo muestre. |
+| Atención | Tiempo medio de reproducción, retención o porcentaje que llegó al final cuando haya un dato oficial. Medir repeticiones solo si se informan por separado: las vistas o el tiempo de reproducción pueden incluir repeticiones. |
+| Valor para la audiencia | Guardados y compartidos; la tasa puede normalizarse por alcance o por vistas, indicando el denominador y manteniéndolo constante dentro de la comparación. |
+| Conversión | Seguimientos atribuidos por 1.000 vistas, solo cuando se ofrezcan numerador y denominador para esa pieza y ventana. Si solo hay crecimiento neto de la cuenta, registrarlo por separado, sin atribuirlo a un video. |
+
+## Cómo probar y decidir
+
+Probar cambios de gancho, terminología, formatos y horarios entre episodios comparables de una misma plataforma. No retrasar un final aprobado para esperar una franja preferida. Definir antes de comparar una hipótesis, una variable principal, métrica primaria, referencia y ventana. Agrupar publicaciones de tema, duración y formato parecido, según qué factor se pruebe; comparar a igual antigüedad, con cifras absolutas y tasas. No duplicar publicaciones para probar variantes ni comparar directamente métricas de Instagram con las de TikTok. Informar tamaño de muestra y diferencias relevantes (tema, feriados, alcance inicial u otras variables) y repetir el resultado antes de generalizar. En el resumen semanal registrar qué se mantiene, se modifica o no puede concluirse.
+
+No usar spam, automatización abusiva de interacciones, seguidores o vistas comprados, reclamos engañosos, scraping ni campañas pagas. Usar herramientas nativas e integraciones oficiales autorizadas. El rigor científico, la claridad, los derechos y el QA no se negocian por alcance.
+
+## Fuentes oficiales consultadas el 22/12/2026
+
+- Meta: [etiquetas y relevancia en Instagram](https://en-gb.facebook.com/business/learn/lessons/get-more-instagram-followers-for-your-business?locale=en_GB) y [definiciones de Insights para Reels](https://srt.facebook.com/help/instagram/202865988324236/).
+- TikTok: [cómo recomienda contenido](https://support.tiktok.com/es/using-tiktok/exploring-videos/how-tiktok-recommends-content/), [Creator Search Insights](https://newsroom.tiktok.com/creator-search-insights?lang=en&trk=public_post_comment-text), [TikTok Studio y analítica](https://newsroom.tiktok.com/helping-creators-bring-creativity-to-life-with-tiktok-studio?lang=en), [interacciones falsas y spam](https://newsroom.tiktok.com/how-tiktok-counters-deceptive-behaviour?lang=en-150).
