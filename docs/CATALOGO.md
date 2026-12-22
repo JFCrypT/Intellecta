@@ -38,7 +38,7 @@ EP021 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → 
 | EP026 | Ciberseguridad industrial | Segmentación industrial | Zonas, conductos y DMZ | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP027 | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP028 | Ciberseguridad industrial | Safety vs. Security | Riesgos accidentales y deliberados | Guion editorial v0.11; render y narración pendientes | Normal |
-| EP029 | Automatización / control | PID en PLC | Horno industrial simulado: configurar y conectar la misma instancia de bloque PID integrado en LD y ST | Nueva revisión comparativa; pendiente aprobación visual expresa, antes de retomar voz y montaje | Alta |
+| EP029 | Automatización / control | PID en PLC | Horno industrial simulado: mismo bloque PID integrado, con permiso por contactos y bobina en LD y condición IF equivalente en ST | Nueva revisión comparativa; pendiente aprobación visual expresa, antes de retomar voz y montaje | Alta |
 
 ## Episodios adicionales (fuera del cómputo de los 29 iniciales)
 

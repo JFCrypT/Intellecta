@@ -5,7 +5,7 @@ from PIL import ImageDraw
 
 from .pid_horno import AMBIENTE, CONSIGNA, DURACION, TS, simular
 from .revision import (AMBER, DIM, FPS, H, MUTED, TEAL, W, WHITE,
-                       base, caja, cues, linea, progreso, txt)
+                       base, caja, cues, fuente, linea, progreso, txt)
 
 GUION = Path(__file__).resolve().parents[3] / "episodes/EP029/produccion/guion.srt"
 CUES = cues(GUION)
@@ -22,10 +22,10 @@ HEAD = (
     ("Un cálculo por muestra", "Ts = 0,5 s en este modelo didáctico"),
     ("Mismas ganancias, otra curva", "Único cambio: integración condicional"),
     ("Configurá la instancia", "PID_Horno · bloque PID integrado"),
-    ("Ladder · conectá el bloque", "Mismos parámetros, una llamada por muestra"),
-    ("Ladder · seguí las conexiones", "Las entradas y la salida llevan números"),
+    ("Ladder · armá el permiso", "Contactos NO y NC, bobina HabilitarPID"),
+    ("Ladder · ejecutá el bloque", "El contacto HabilitarPID gobierna EN"),
     ("ST · llamá al mismo bloque", "La misma instancia y los mismos parámetros"),
-    ("ST · leé la misma salida", "U del bloque se asigna a Potencia"),
+    ("ST · la condición y la salida", "Con permiso: U del PID. Sin permiso: 0 %."),
     ("Una instancia, dos lenguajes", "Elegí Ladder o ST para esta tarea, no ambos"),
     ("El modelo no es una protección", "Simulación; validar y proteger un equipo real"),
 )
@@ -139,11 +139,11 @@ def _grafico(d,t, *, contra=False, largo=False, sampling=False):
         txt(d,(950,y0+28),"Con anti-windup: azul",22,BLUE,True,anchor="ra")
 
 
-def _mini(d,row,lang):
+def _mini(d,row,lang,*,salida=None):
     caja(d,(72,420,1000,515),PANEL)
     txt(d,(99,443),f"SP  {CONSIGNA:.0f} °C",28,AMBER,True)
     txt(d,(341,443),f"PV  {row.temperatura:.1f} °C",28,BLUE,True)
-    txt(d,(597,443),f"U  {row.salida:.0f} %",28,TEAL,True)
+    txt(d,(597,443),f"Potencia  {row.salida if salida is None else salida:.0f} %",28,TEAL,True)
     txt(d,(969,471),lang,23,WHITE,True,anchor="ra")
 
 
@@ -154,9 +154,61 @@ PID_ENTRADAS = (
     ("UMin", "0.0"), ("UMax", "100.0"), ("AntiWindup", "TRUE"),
 )
 PID_INSTANCIA = "PID_Horno"
-PID_ST = (PID_INSTANCIA + "(",
-          *(f"  {pin} := {val}," for pin, val in PID_ENTRADAS),
-          "  U => Potencia", ");")
+PID_ST = ("HabilitarPID := SensorValido AND NOT Paro;",
+          "IF HabilitarPID THEN", f"  {PID_INSTANCIA}(",
+          *(f"    {pin} := {val}," for pin, val in PID_ENTRADAS),
+          "    U => Potencia", "  );", "ELSE", "  Potencia := 0.0;", "END_IF;")
+
+
+def permiso_pid(sensor_valido: bool, paro: bool) -> bool:
+    """R1: contacto NO SensorValido y NC Paro en serie."""
+    return sensor_valido and not paro
+
+
+def _contacto(d,x,y,etiqueta,*,nc=False,conduce=True):
+    color=TEAL if conduce else MUTED
+    for a in (-22,22):
+        linea(d,[(x+a,y-28),(x+a,y+28)],color,6)
+    if nc:
+        linea(d,[(x-28,y+30),(x+28,y-30)],color,5)
+    txt(d,(x,y-47),etiqueta,28,WHITE,True,anchor="mm")
+
+
+def _logica_ld(d,p,row):
+    caja(d,(72,540,1000,1372),PANEL)
+    sensor,paro=True,p>=.63
+    permiso=permiso_pid(sensor,paro)
+    paso=TEAL if permiso else MUTED
+    corte=MUTED if permiso else TEAL
+    txt(d,(104,565),"LD · REDES BOOLEANAS DEL PROGRAMA",30,TEAL,True)
+    txt(d,(104,619),f"SensorValido = 1   ·   Paro = {int(paro)}",29,WHITE,True)
+    # R1: red de permiso con una bobina normal no retenida.
+    for x in (108,969):
+        linea(d,[(x,700),(x,1196)],MUTED,6)
+    txt(d,(140,707),"01   PERMISO DEL PID",24,TEAL,True)
+    for a,b,c in ((108,231,TEAL),(275,442,TEAL),(486,772,paso),(849,969,paso)):
+        linea(d,[(a,836),(b,836)],c,6)
+    _contacto(d,253,836,"SensorValido")
+    _contacto(d,464,836,"Paro",nc=True,conduce=not paro)
+    d.arc((770,805,851,867),116,244,fill=paso,width=6)
+    d.arc((770,805,851,867),296,64,fill=paso,width=6)
+    txt(d,(810,787),"HabilitarPID",28,WHITE,True,anchor="mm")
+    txt(d,(253,890),"NO · lee el bit",22,MUTED,anchor="mm")
+    txt(d,(464,890),"NC · niega el bit",22,MUTED,anchor="mm")
+    txt(d,(810,890),"Bobina BOOL",22,MUTED,anchor="mm")
+    txt(d,(140,946),"02   LLAMADA AL BLOQUE · VER SIGUIENTE ESCENA",22,WHITE,True)
+    # R3: sólo cuando R2 no se ejecuta da una orden cero.
+    txt(d,(140,1003),"03   SIN PERMISO, ORDEN CERO",24,TEAL,True)
+    for a,b,c in ((108,303,TEAL),(347,571,corte),(880,969,corte)):
+        linea(d,[(a,1125),(b,1125)],c,6)
+    _contacto(d,325,1125,"HabilitarPID",nc=True,conduce=not permiso)
+    caja(d,(571,1062,880,1183),"#123242")
+    txt(d,(596,1079),"MOVE",29,WHITE,True)
+    txt(d,(596,1125),"0.0 → Potencia",26,TEAL if not permiso else WHITE,True)
+    txt(d,(104,1238),f"HabilitarPID = {int(permiso)}   ·   Potencia = {row.salida if permiso else 0:.0f} %",31,WHITE,True)
+    txt(d,(104,1303),"Paro lógico ilustrativo: no es una función de seguridad.",26,MUTED)
+
+
 
 
 def _config(d,p):
@@ -176,21 +228,23 @@ def _config(d,p):
     txt(d,(105,1304),"I y PV anterior quedan dentro de la misma instancia.",26,MUTED)
 
 
-def _rung(d,p,page):
+def _rung(d,p):
     caja(d,(72,540,1000,1372),PANEL)
-    txt(d,(104,565),"LD · LLAMADA EN TAREA PERIÓDICA 0,5 s",30,TEAL,True)
+    txt(d,(104,565),"LD · RED 02 · TAREA PERIÓDICA 0,5 s",30,TEAL,True)
     txt(d,(104,614),"PID_Horno : FB_PID (interfaz didáctica)",28,WHITE,True)
     caja(d,(404,675,733,1235),"#123242")
     # Rieles y ejecución separados de los cables de datos.
     linea(d,[(105,681),(105,1238)],MUTED,5)
     linea(d,[(969,681),(969,1238)],MUTED,5)
-    linea(d,[(105,713),(404,713)],TEAL,5)
+    linea(d,[(105,713),(207,713)],TEAL,5)
+    _contacto(d,229,713,"HabilitarPID")
+    linea(d,[(251,713),(404,713)],TEAL,5)
     linea(d,[(733,713),(969,713)],TEAL,5)
     txt(d,(419,699),"EN",22,TEAL,True)
     txt(d,(717,699),"ENO",22,TEAL,True,anchor="ra")
     for j,(pin,val) in enumerate(PID_ENTRADAS):
         y=771+48*j
-        c=AMBER if (j<2 if page==0 else j>=2) else BLUE
+        c=AMBER if (j<2 if p<.55 else j>=2) else BLUE
         txt(d,(348,y-13),val,23,c,True,anchor="ra")
         _arrow(d,[(356,y),(402,y)],c,3)
         txt(d,(416,y-13),pin,23,WHITE,True)
@@ -198,8 +252,21 @@ def _rung(d,p,page):
     _arrow(d,[(733,771),(775,771)],TEAL,3)
     txt(d,(788,758),"Potencia",23,TEAL,True)
     txt(d,(788,792),"REAL · %",20,WHITE)
-    txt(d,(104,1260),"Rung directo: la tarea ya marca el período.",26,MUTED)
-    txt(d,(104,1304),"Sin contacto artificial ni bobina para una señal REAL.",24,MUTED)
+    txt(d,(104,1260),"El contacto NO conduce cuando HabilitarPID = 1.",26,MUTED)
+    txt(d,(104,1304),"U es REAL. La red 03 escribe cero si no hay permiso.",24,MUTED)
+
+
+def _st_ascii(d, pos, cadena, tam, color, bold=False):
+    """Dibuja = y > por separado: evita la ligadura tipográfica de Inter."""
+    if "=>" not in cadena:
+        txt(d,pos,cadena,tam,color,bold)
+        return
+    x,y=pos
+    izq,der=cadena.split("=>",1)
+    f=fuente(tam,bold)
+    for tramo in (izq,"=",">",der):
+        txt(d,(x,y),tramo,tam,color,bold)
+        x+=f.getlength(tramo)
 
 
 def _st(d,p,page):
@@ -207,27 +274,27 @@ def _st(d,p,page):
     txt(d,(104,565),"ST · LLAMADA EN TAREA PERIÓDICA 0,5 s",30,TEAL,True)
     txt(d,(104,614),"PID_Horno : FB_PID (interfaz didáctica)",28,WHITE,True)
     for j,line in enumerate(PID_ST):
-        y=688+j*43
-        active=(1<=j<=9) if page==0 else j==10
+        y=675+j*33
+        active=(2<=j<=13) if page==0 else j in (0,1,12,14,15,16)
         if active:
-            d.rounded_rectangle((94,y-2,958,y+37),6,fill="#17445B")
-        txt(d,(115,y),line,27,WHITE,active)
-    txt(d,(104,1257),"  :=  asigna entradas   ·   =>  asocia la salida",26,MUTED)
+            d.rounded_rectangle((94,y-2,958,y+30),6,fill="#17445B")
+        _st_ascii(d,(115,y),line,27,WHITE,active)
+    _st_ascii(d,(104,1257),"  :=  asigna entradas   ·   =>  asocia la salida",26,MUTED)
     txt(d,(104,1302),"Elegí esta llamada o la red Ladder, no las dos.",24,MUTED)
 
 
 def _comparar(d):
     caja(d,(72,540,1000,1372),PANEL)
     for j,(a,b,c) in enumerate((
-        ("LD","Cables a los pines de PID_Horno","U conectado a Potencia"),
-        ("ST","Parámetros nombrados de PID_Horno","U => Potencia"),
+        ("LD","Contactos y bobina para el permiso","Contacto NO llama; NC pone Potencia a cero"),
+        ("ST","IF con el mismo permiso booleano","Llama PID_Horno o asigna Potencia := 0.0"),
         ("MISMA INSTANCIA","Integral y medición previa persistentes","Fórmulas ejecutadas dentro del bloque"),
     )):
         y=624+216*j
         caja(d,(105,y,969,y+167),"#123242")
         txt(d,(130,y+16),a,26,TEAL,True)
         txt(d,(130,y+59),b,30,WHITE,True)
-        txt(d,(130,y+112),c,26,MUTED)
+        _st_ascii(d,(130,y+112),c,26,MUTED)
 
 
 def _terminos(d,row):
@@ -247,11 +314,14 @@ def frame(t):
     d=ImageDraw.Draw(im)
     if 7<=i<=12:
         _mini(d,row,("CONFIGURACIÓN","LADDER (LD)","LADDER (LD)",
-                     "TEXTO ESTRUCTURADO (ST)","TEXTO ESTRUCTURADO (ST)","LD ↔ ST")[i-7])
+                     "TEXTO ESTRUCTURADO (ST)","TEXTO ESTRUCTURADO (ST)","LD ↔ ST")[i-7],
+              salida=0. if (i==8 and p>=.63) or i==11 else None)
         if i==7:
             _config(d,p)
-        elif i in (8,9):
-            _rung(d,p,i-8)
+        elif i==8:
+            _logica_ld(d,p,row)
+        elif i==9:
+            _rung(d,p)
         elif i in (10,11):
             _st(d,p,i-10)
         else:

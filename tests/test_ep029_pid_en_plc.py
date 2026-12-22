@@ -82,10 +82,19 @@ class EP029PID(unittest.TestCase):
 
     def test_el_bloque_integrado_comparte_la_interfaz_ld_st(self):
         self.assertEqual(v.PID_INSTANCIA, "PID_Horno")
-        self.assertEqual(v.PID_ST[0], "PID_Horno(")
+        self.assertEqual(v.PID_ST[2], "  PID_Horno(")
         for nombre, fuente in v.PID_ENTRADAS:
-            self.assertIn(f"  {nombre} := {fuente},", v.PID_ST)
+            self.assertIn(f"    {nombre} := {fuente},", v.PID_ST)
         self.assertEqual(dict(v.PID_ENTRADAS)["Ts"], str(m.TS))
-        self.assertEqual(v.PID_ST[-2], "  U => Potencia")
+        self.assertEqual(v.PID_ST[12], "    U => Potencia")
         for seconds in (43,49,55,61,67,73):
             self.assertEqual(v.frame(seconds).size, (1080,1920))
+
+
+    def test_permiso_ladder_no_nc_y_alternativa_st(self):
+        casos = {(False,False):False,(False,True):False,(True,False):True,(True,True):False}
+        for (sensor,paro),habilita in casos.items():
+            self.assertIs(v.permiso_pid(sensor,paro), habilita)
+        self.assertEqual(v.PID_ST[0], "HabilitarPID := SensorValido AND NOT Paro;")
+        self.assertEqual(v.PID_ST[1], "IF HabilitarPID THEN")
+        self.assertEqual(v.PID_ST[14:], ("ELSE", "  Potencia := 0.0;", "END_IF;"))
