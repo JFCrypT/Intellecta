@@ -131,3 +131,7 @@ El propietario aprobó aplicar la estrategia de retención desde el próximo epi
 ## 2026-12-22, 16:02 AR · Cheat sheets y frecuencia 3+1
 
 El propietario indicó publicar imágenes educativas estilo cheat sheet además de los videos, con una lámina cada tres videos. Referencia observada: Electrical with Upendra, guía de amplificadores operacionales (12 bloques de esquemas/fórmulas/formas de onda). Inspirarse en el formato, sin copiar diagramas ni arte, y verificar independientemente todo el contenido. Propuesta de 12 temas en [CATALOGO_CHEATSHEETS.md](CATALOGO_CHEATSHEETS.md). No interrumpir EP030; primera lámina sugerida tras su cierre, después tres nuevos videos por lámina. IDs CS separados, QA y aprobación visual antes de publicar, sin contar imágenes para el hito 29 ni ZIP de 5 videos. No hubo producción o publicación de imágenes aún.
+
+## 2026-12-22, 16:05–16:06 AR · Orden definitivo inicial de cheat sheets
+
+El propietario fijó primero filtros activos (CS001), después amplificadores operacionales (CS002) y tercero tabla clásica de transformadas de Laplace (CS003). CS001 cubre primer/segundo/cuarto/octavo orden, los cuatro tipos, interpretación física de C, esquemas correctos y cascadas, Butterworth y Chebyshev I. Se prioriza carrusel legible y paso a paso. Los IDs eran propuestas sin producción: se fijó numeración nueva antes de generar piezas. No alterar EP030. Ver alcance completo en CATALOGO_CHEATSHEETS.md.
