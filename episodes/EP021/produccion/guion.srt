@@ -8,7 +8,7 @@ Un PLC es un controlador lógico programable: una computadora industrial que con
 
 3
 00:00:12,000 --> 00:00:18,000
-En este ejemplo de banco, un pulsador pide encender una luz y un interruptor le da permiso.
+Un pulsador pide llenar el tanque. El sensor de nivel da permiso mientras haya espacio.
 
 4
 00:00:18,000 --> 00:00:24,000
@@ -20,19 +20,19 @@ Después ejecuta el programa usando esa copia. Al final, actualiza las salidas d
 
 6
 00:00:30,000 --> 00:00:36,000
-En Ladder, dos contactos en serie representan una condición lógica: pulsador y permiso.
+En Ladder, dos contactos en serie exigen solicitud de llenado y permiso de nivel.
 
 7
 00:00:36,000 --> 00:00:42,000
-Si ambas entradas están activas, la bobina lógica escribe verdadero y la luz se enciende.
+Si se cumplen las dos condiciones, el controlador abre la válvula y entra agua.
 
 8
 00:00:42,000 --> 00:00:48,000
-Si soltás el pulsador, en el próximo ciclo que lea ese cambio la luz se apaga.
+Cuando el nivel llega al límite, el próximo ciclo que lea ese cambio cierra la válvula.
 
 9
 00:00:48,000 --> 00:00:54,000
-En texto estructurado, la misma regla se escribe: luz recibe pulsador AND permiso.
+En texto estructurado: válvula recibe solicitud y permiso de nivel.
 
 10
 00:00:54,000 --> 00:01:00,000
@@ -44,4 +44,4 @@ El detalle del ciclo depende del equipo y de la configuración. Este ejemplo no 
 
 12
 00:01:06,000 --> 00:01:12,000
-En pantalla: probá las otras combinaciones. ¿Qué pasa si el pulsador está activo, pero falta el permiso?
+¿Se abre la válvula si pedís llenar pero el nivel ya llegó al límite?
