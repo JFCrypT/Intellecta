@@ -44,7 +44,7 @@ EP021 → EP032 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → 
 
 | ID reservado | Área | Tema | Alcance propuesto | Estado |
 |---|---|---|---|---|
-| EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de PID | Dos métodos según Ogata, con ejemplos independientes: curva en S y tangente; lazo P (Ki=Kd=0), oscilación sostenida, Ku y Tu, cálculo posterior de ganancias PID. | Activo: guion, simulación y fotogramas pendientes de aprobación visual |
+| EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de PID | Dos métodos según Ogata, con ejemplos independientes: curva en S y tangente; lazo P (Ki=Kd=0), oscilación sostenida, Ku y Tu, cálculo posterior de ganancias PID. | Activo: visual aprobado; narración, música, montaje y QA pendientes |
 | EP031 | Electrónica | Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | Comparar bandas de paso y rechazo y respuestas en frecuencia; ejemplos por validar al producir. | Pendiente nuevo, sin guion ni render; al final del orden vigente. |
 | EP032 | Automatización / control | El mismo tanque en Ladder y ST, sin PID | Programar contactos, ramas, memoria y salida; ST equivalente del tanque de EP021 | [QA final aprobado](../episodes/EP032/produccion/QA_FINAL_EP032.md), [publicado en ambas redes](../episodes/EP032/produccion/PUBLICACION.json); adicional fuera del hito 29 |
 

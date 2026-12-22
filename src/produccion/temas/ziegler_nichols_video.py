@@ -238,7 +238,7 @@ def _arduino(d,p):
             txt(d,(x,y-8),str(j+1),16,TEAL,True,anchor="ms")
     txt(d,(535,722),"Datos simulados; Ts = 5 ms",23,MUTED)
     # Fragmento real de C++ correspondiente al sketch del ejemplo.
-    caja(d,(72,786,998,1345),PANEL)
+    caja(d,(72,786,998,1180),PANEL)
     txt(d,(100,805),"C++ PARA ARDUINO (fragmento)",27,TEAL,True)
     code=(
         "const float Ts = 0.005;",
@@ -250,9 +250,19 @@ def _arduino(d,p):
         "float Ki = Kp/Ti;   float Kd = Kp*Td;",
     )
     for j,line in enumerate(code):
-        txt(d,(100,854+j*55),line,33,WHITE if j<3 else (TEAL if j==3 else AZUL),True)
-    txt(d,(100,1250),f"Tu = {_f(m.TU_MEDIDO,4)} s; Kp = {_f(m.ULTIMA.kp)}",32,WHITE,True)
-    txt(d,(100,1292),f"Ki = {_f(m.ULTIMA.ki,3)}; Kd = {_f(m.ULTIMA.kd,3)}",26,MUTED,True)
+        txt(d,(100,851+j*48),line,32,WHITE if j<3 else (TEAL if j==3 else AZUL),True)
+    # Resultados fuera del código, tarjetas individuales y unidades.
+    caja(d,(72,1196,998,1375),"#123A40")
+    txt(d,(100,1207),"RESULTADOS CALCULADOS",26,TEAL,True)
+    for j,(label,value) in enumerate((
+        ("Tu",f"{_f(m.TU_MEDIDO,4)} s"),
+        ("Kp",_f(m.ULTIMA.kp)),
+        ("Ki",f"{_f(m.ULTIMA.ki,3)} s⁻¹"),
+        ("Kd",f"{_f(m.ULTIMA.kd,3)} s"))):
+        x=92+225*j
+        caja(d,(x,1251,x+214,1358),"#071D27")
+        txt(d,(x+107,1270),label,31,TEAL,True,anchor="ma")
+        txt(d,(x+107,1311),value,31,WHITE,True,anchor="ma")
 
 
 def _introduccion(d):

@@ -115,3 +115,7 @@ El propietario observó que el punto centrado usado para separar etiquetas como 
 ## 2026-12-22, 14:30 AR · EP030: aplicación Arduino
 
 El propietario aprobó visualmente los fotogramas de PR #45 a las 14:30:16 AR y solicitó una escena adicional de aplicación en Arduino, inspirada en su proyecto de péndulo. Mantener aprobados los fotogramas anteriores y mostrar la escena nueva: UNO ilustrado, Serial Plotter recreado con datos simulados del método 2, cinco picos y fragmento C++ de sintonización. No divulgar datos/código privados ni representar una medición física. Aprobación de esta escena antes de narrar y montar la versión ampliada.
+
+## 2026-12-22, 14:36 AR · Aprobación de EP030 y separación código/resultados
+
+El propietario aprobó expresamente la escena adicional de Arduino a las 14:36:42 AR («Sí, apruebo») y solicitó separar los valores calculados de Tu, Kp, Ki y Kd respecto del bloque de código para evitar ambigüedad. Se corrige exclusivamente la presentación, preservando fórmulas, datos, guion y escena previamente aprobada. La base PR #45 y la escena adicional PR #46 quedan visualmente aprobadas. Continuar producción autónoma y publicación solo después del QA; no solicitar otra aprobación rutinaria. Mantener la separación de bloques de código y resultados en futuras piezas.
