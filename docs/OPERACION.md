@@ -137,6 +137,10 @@ Tras aplicar el ZIP sobre v0.8, verificar presupuesto efectivo y cuota disponibl
 El caso transformada_laplace apunta al nuevo guion de ocho escenas. La validación audiovisual existente todavía utiliza el motor musical histórico, no una pista synthwave aprobada. No considerar su salida lista para publicación. No lanzar nuevas pruebas de render solo para evaluar música hasta incorporar y revisar una pista autorizada.
 
 
+## Publicación por episodio
+
+Cuando el agente aprueba un final y acredita los derechos, publicarlo automáticamente en Instagram y TikTok en cuanto el acceso de cada destino esté autorizado y verificado. No usar el total de 29 o el armado de un ZIP como condición. Usar integraciones oficiales y respetar sus límites. Si una plataforma no está operativa, dejarla pendiente sin reenviar la otra. Registrar por `episodio + plataforma` la versión aprobada, el identificador remoto, el estado, la fecha y los reintentos. Ante una respuesta incierta, consultar la plataforma antes de reintentar. Solo reintentar un fallo confirmado; no repetir un destino exitoso. No solicitar aprobación individual para episodios que superaron todos los controles.
+
 ## Entregas de lotes y sincronización local
 
 - Entregar por vía privada un ZIP en cuanto se aprueben cinco nuevos episodios finales. Completar el catálogo inicial con un lote de cuatro. El resumen semanal de producción, publicaciones y métricas no adjunta otro ZIP con los mismos episodios.

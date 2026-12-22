@@ -1,6 +1,6 @@
 # Catálogo editorial de Intellecta — v0.11 — preparación
 
-29 episodios con IDs estables; catálogo inicial a completar antes de habilitar la publicación, según la última instrucción del propietario. El estado de cada pieza se refiere a su versión vigente. **0/29 aprobados para publicación**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
+29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **0/29 aprobados para publicación**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|

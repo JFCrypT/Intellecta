@@ -124,6 +124,16 @@ Intellecta/
 
 Cada episodio reúne su guion, recursos y versiones en `episodes/EPxxx/`. Los MP4 y audios generados permanecen en esa misma estructura local y están excluidos de Git por extensión. Los resultados finales futuros se guardarán en `episodes/EPxxx/final/`, también ignorada. Los pesos, credenciales y bases operativas se mantienen fuera de Git. El catálogo piloto exige los 29 videos completos, voz masculina rioplatense, música synthwave (mínimo diez pistas distintas aprobadas) y subtítulos sincronizados. Cada cinco videos nuevos aprobados se entrega un solo ZIP privado de medios y recursos, sin código; el catálogo inicial cierra con un último lote de cuatro. La sincronización y los formatos se describen en [Operación](docs/OPERACION.md#entregas-de-lotes-y-sincronización-local).
 
+Una vez descargado el ZIP real, cambiá `ZIP_DESCARGADO` por su ruta absoluta. Usá `Descargas`, `Downloads` u otra carpeta solo si el archivo está ahí. Git se actualiza antes de descomprimir; si el pull falla, el ZIP no se extrae.
+
+```bash
+ZIP_DESCARGADO="/ruta/real/al/archivo-que-descargaste.zip"
+test -f "$ZIP_DESCARGADO" &&
+  cd "$HOME/Documents/Proyectos/Intellecta" &&
+  git pull --ff-only origin main &&
+  unzip -n "$ZIP_DESCARGADO" -d .
+```
+
 ## Validación y ejecución
 
 El software está destinado a entornos de cómputo **remotos autorizados**. La computadora del administrador solo se utiliza para revisión y gestión del repositorio.
@@ -159,11 +169,11 @@ El último comando importa la evidencia real archivada y ejecuta un escenario fi
 
 Intellecta se encuentra en fase de prototipo funcional. Ya se han ejecutado remotamente pruebas de animación, síntesis vocal experimental, montaje y controles técnicos del primer video. El catálogo de software incluye péndulo invertido con PID, circuitos RC/RL/RLC y transformada de Laplace con ecuaciones animadas; se conservan los casos históricos. La agenda prioriza los tres anuncios matemáticos de 2026 y amplía la cobertura de los siete problemas del milenio y de ciberseguridad industrial. La identidad sonora vigente es synthwave instrumental variada, con pistas originales o de licencia comercial comprobada y voz masculina rioplatense en primer plano. Las cortinas anteriores quedan descartadas para publicación; la selección musical y las narraciones nuevas siguen pendientes. La divulgación prioriza una idea por video, ecuaciones esenciales legibles y demostraciones visuales; el desarrollo exhaustivo queda para materiales complementarios. Se incorporaron guiones de PLC y programación PID en Ladder/ST, con simulación didáctica y sin validación en hardware. La cola y la supervisión son prototipos de integración, sin publicación real. La aprobación audiovisual, los derechos de uso comercial y la infraestructura recurrente siguen siendo condiciones de lanzamiento.
 
-No se han creado cuentas de publicación, contratado servicios pagos ni activado Modal. Las tareas acotadas soportadas por ChatGPT se evaluarán como mecanismo de apoyo editorial; no se supone que equivalgan a un servidor permanente o a una API ilimitada. El repositorio privado se utiliza para desarrollo; el funcionamiento autónomo de producción se habilitará únicamente tras validar todos los requisitos científicos, técnicos, legales y operativos.
+No se ha activado la publicación automática de episodios, contratado servicios pagos ni activado Modal. Las tareas programadas de ChatGPT son un apoyo operativo, no un servidor permanente ni una API ilimitada. El repositorio se utiliza para desarrollo; la publicación real se habilita solo con los permisos e integraciones verificados por plataforma y los controles completos del episodio.
 
 ## Entregas y catálogo inicial
 
-Antes de lanzar la publicación deben completarse y aprobarse los 29 episodios iniciales. Está configurado un esquema de ocho ciclos flexibles por día en Argentina; no está demostrada todavía la producción desatendida de punta a punta. El agente decide la aprobación rutinaria de cada pieza con evidencia científica, visual, auditiva, técnica y legal; si falla un control, corrige y vuelve a evaluar. Las entregas no esperan al catálogo completo: salen por lotes de cinco videos aprobados (cuatro en el cierre inicial). Se mantiene el resumen semanal, sin duplicar archivos ZIP.
+El catálogo inicial mantiene los 29 episodios como hito de producción, no como condición de publicación. Una vez verificadas y autorizadas las integraciones oficiales, cada video final aprobado se publica automáticamente en Instagram y TikTok al quedar listo o en la primera oportunidad técnica. Los estados se registran por plataforma y solo se reintenta el destino que falló, después de verificar que no se haya publicado. No hay que esperar un ZIP ni dar otro visto bueno. Está configurado un esquema de ocho ciclos flexibles por día (Argentina, cerca de las 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00 y 21:00); no está demostrada todavía la producción desatendida de punta a punta. El agente decide la aprobación rutinaria de cada pieza con evidencia científica, visual, auditiva, técnica y legal; si falla un control, corrige y vuelve a evaluar. Las entregas no esperan al catálogo completo: salen por lotes de cinco videos aprobados (cuatro en el cierre inicial). Se mantiene el resumen semanal, sin duplicar archivos ZIP.
 
 ### Estado de la preparación v0.11
 

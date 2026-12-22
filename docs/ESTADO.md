@@ -4,7 +4,7 @@
 - **Continuidad:** se verificó la configuración de ocho ciclos flexibles diarios, cerca de las 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00 y 21:00 de Argentina. Al verificar el cambio, el siguiente turno previsto era el 22/12 cerca de las 03:00. La configuración no acredita todavía una corrida de esta cadencia ni producción desatendida completa. Siguiente ciclo: cierre de voz/derechos y preparación de EP002 (RC, RL y RLC).
 - **Entregas y QA:** política vigente de ZIP privado por cada cinco nuevos finales aprobados y un remanente de cuatro al cerrar los primeros 29; el resumen semanal no duplicará los paquetes. El agente decide el QA rutinario con evidencia y reprocesa fallos, sin pedir una aprobación por video. Todavía no se ha entregado un lote definitivo.
 - **Repositorio y validación:** GitHub informó que el repositorio es público. En la copia cloud, 78 pruebas pasaron y 3 se omitieron por medios históricos no disponibles. La operación simulada se ejecutó dos veces y mantuvo dos recibos simulados sin habilitar publicación real.
-- **Despliegue:** el dashboard sigue siendo un prototipo sin hosting permanente. No hay cuentas oficiales configuradas, publicaciones ni métricas reales.
+- **Despliegue:** el dashboard sigue siendo un prototipo sin hosting permanente. No se verificaron integraciones operativas para publicar episodios ni métricas reales. La regla vigente es publicar automáticamente cada final aprobado en los destinos oficiales verificados, sin esperar el catálogo ni el ZIP; la regla no demuestra que ya funcione.
 
 ## Historial de validación
 

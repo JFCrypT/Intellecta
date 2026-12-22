@@ -10,7 +10,7 @@ El propietario indica evitar nuevas suscripciones y continuar con los recursos e
 
 La voz objetivo es masculina rioplatense sin clonación. Los pedidos manuales ingresados en el dashboard tienen prioridad FIFO sobre los candidatos automáticos pendientes, sin interrumpir un trabajo activo. El prompt libre no autoriza publicación ni gastos, y no debe ejecutarse como código. Pendiente la conexión del planificador para temas arbitrarios.
 
-La creación del correo dedicado, Instagram y TikTok permanece reservada para la etapa final.
+Los cambios de cuentas, autenticación y permisos requieren autorización según corresponda; la publicación de episodios necesita integraciones oficiales verificadas.
 
 ## v0.7 — audio y duración
 Música de fondo original obligatoria salvo justificación editorial; ducking y voz masculina rioplatense. Objetivos de duración y referencias en IDENTIDAD_AUDIOVISUAL.md. EP001 se revisa hacia PID y EP002 integra RC, RL y RLC. Sin suscripciones nuevas.
@@ -30,6 +30,10 @@ Ocho ciclos diarios flexibles (Argentina: 00:00, 03:00, 06:00, 09:00, 12:00, 15:
 
 Entregar sin esperar al catálogo completo un ZIP privado por cada cinco videos nuevos finales aprobados, también después del catálogo inicial. El catálogo de 29 cierra con un lote de cuatro. Solo medios y recursos de esos episodios bajo `episodes/EPxxx/final/`, sin código. Registrar IDs y SHA-256; mantener el resumen semanal sin ZIP duplicado. Esta decisión sustituye el paquete inicial consolidado y el ZIP semanal de instrucciones anteriores.
 
+
+## 22/12/2026 — publicación por episodio
+
+Publicar automáticamente en Instagram y TikTok cada episodio final apenas supere QA y derechos, una vez verificada y autorizada la integración de cada cuenta. No esperar al catálogo de 29, los ZIP de cinco ni una reserva. Mantener un estado independiente por episodio y plataforma, registrar recibos y no duplicar destinos ya confirmados. Si un destino falla, reintentar solo esa plataforma previa comprobación; si falta acceso, mantener pendiente el destino afectado. No pedir aprobación individual al propietario.
 
 ### v0.11 — preparación, no lanzamiento
 
