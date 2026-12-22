@@ -37,6 +37,6 @@
 ## Criterios de producción
 
 - Resolver narración y música antes de completar los tres primeros casos implementados. Los tres anuncios matemáticos tienen máxima prioridad editorial; verificar fuentes y alcance antes de publicar, sin confundir anuncios con reconocimiento oficial. Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md).
-- Conservar IDs, aplicar los filtros científicos y audiovisuales a todos los episodios; priorizar pedidos manuales FIFO para el siguiente trabajo sin interrumpir uno activo.
+- Conservar IDs, aplicar los filtros científicos y audiovisuales a todos los episodios; trabajar de a un episodio hasta que apruebe y se gestione su publicación. Solo entonces seleccionar el siguiente, con prioridad FIFO para pedidos manuales.
 - El catálogo de software implementado no es todavía un motor capaz de producir cualquier tema. No sustituir pedidos por temas no solicitados.
 - Entrega privada al reunir cinco videos nuevos finales aprobados, y de cuatro para cerrar el catálogo inicial. Cada ZIP contiene solo los medios y recursos del lote bajo `episodes/EPxxx/final/`, sin código, borradores ni duplicados. El resumen semanal no vuelve a empaquetar lotes.

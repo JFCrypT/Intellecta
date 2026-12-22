@@ -1,6 +1,6 @@
 # Videos a pedido y prioridad de producción
 
-Decisión del propietario, 21/12/2026: el flujo editorial autónomo debe coexistir con videos solicitados por usuarios y cargados manualmente por el propietario desde el dashboard. Un pedido manual debe ser el siguiente video producido sin interrumpir el que esté activo.
+Decisión del propietario, 21/12/2026: el flujo editorial autónomo debe coexistir con videos solicitados por usuarios y cargados manualmente por el propietario desde el dashboard. Un pedido manual debe ser el siguiente video producido sin interrumpir el que esté activo. La regla vigente del 22/12 exige esperar hasta que el episodio actual apruebe el QA y quede registrada la gestión de ambas plataformas (recibo o impedimento por destino); recién entonces se reserva el pedido manual más antiguo. No se inicia ni se integra su producción por anticipado.
 
 ## Reglas de operación
 
