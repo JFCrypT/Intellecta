@@ -48,7 +48,7 @@ El orden es la cantidad de estados dinámicos independientes, no la cantidad de 
 
 13
 00:01:12,000 --> 00:01:18,000
-Contar capacitores e inductores sirve si sus estados son independientes.
+Dos capacitores ideales en paralelo comparten tensión: tienen un solo estado dinámico.
 
 14
 00:01:18,000 --> 00:01:24,000
