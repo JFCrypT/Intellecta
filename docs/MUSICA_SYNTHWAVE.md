@@ -8,7 +8,7 @@ Priorizar synthwave instrumental enérgica y luminosa con groove, sin voz cantad
 
 | ID | Pista | Autor | Fuente oficial | Estado |
 |---|---|---|---|---|
-| M01 | Electric Dreams | Scott Buckley | https://www.scottbuckley.com.au/library/electric-dreams/ | Seleccionada para EP030 (offset 35 s); [fuente y medición](../episodes/EP030/produccion/FUENTES_Y_DERECHOS.md); mezcla final y QA pendientes |
+| M01 | Electric Dreams | Scott Buckley | https://www.scottbuckley.com.au/library/electric-dreams/ | Usada en una revisión privada anterior, nunca publicada; seleccionada para EP030 (offset 35 s); [fuente y medición](../episodes/EP030/produccion/FUENTES_Y_DERECHOS.md); mezcla final y QA pendientes |
 | M02 | Neon | Scott Buckley | https://www.scottbuckley.com.au/library/neon/ | Candidata |
 | M03 | Twilight Echo (No Synth Lead) | Scott Buckley | https://www.scottbuckley.com.au/library/twilight-echo/ | Recorte desde 34 s aprobado solo en la mezcla final de EP021 |
 | M04 | Initial Commit | Neon Husky | https://neonhusky.dev/tracks/initial-commit/ | Candidata |
