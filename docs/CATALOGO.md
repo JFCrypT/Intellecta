@@ -54,3 +54,8 @@ EP021 → EP032 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → 
 - Conservar IDs, aplicar los filtros científicos y audiovisuales a todos los episodios; trabajar de a un episodio hasta que apruebe y se gestione su publicación. Solo entonces seleccionar el siguiente, respetando el orden explícito del propietario; FIFO aplica a pedidos manuales elegibles no desplazados por esa decisión.
 - El catálogo de software implementado no es todavía un motor capaz de producir cualquier tema. No sustituir pedidos por temas no solicitados.
 - Entrega privada al reunir cinco videos nuevos finales aprobados. Al completar el hito de los 29 IDs originales, entregar en un ZIP únicamente el remanente real todavía no entregado, si lo hay; no forzar cuatro ni duplicar. Los adicionales aprobados cuentan para el lote, no para el hito 29/29. Cada ZIP contiene solo los medios y recursos del lote bajo `episodes/EPxxx/final/`, sin código, borradores ni duplicados. El resumen semanal no vuelve a empaquetar lotes.
+
+
+## Piezas gráficas adicionales
+
+El propietario indicó una cadencia de tres videos y un cheat sheet; ver [CATALOGO_CHEATSHEETS.md](CATALOGO_CHEATSHEETS.md). No renumerar episodios ni contar imágenes en el hito de 29 o en ZIP de cinco videos. El episodio EP030 activo se termina antes de producir otra pieza.

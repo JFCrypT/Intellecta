@@ -55,3 +55,7 @@ No usar spam, automatización abusiva de interacciones, seguidores o vistas comp
 
 - Meta: [etiquetas y relevancia en Instagram](https://en-gb.facebook.com/business/learn/lessons/get-more-instagram-followers-for-your-business?locale=en_GB) y [definiciones de Insights para Reels](https://srt.facebook.com/help/instagram/202865988324236/).
 - TikTok: [cómo recomienda contenido](https://support.tiktok.com/es/using-tiktok/exploring-videos/how-tiktok-recommends-content/), [Creator Search Insights](https://newsroom.tiktok.com/creator-search-insights?lang=en&trk=public_post_comment-text), [TikTok Studio y analítica](https://newsroom.tiktok.com/helping-creators-bring-creativity-to-life-with-tiktok-studio?lang=en), [interacciones falsas y spam](https://newsroom.tiktok.com/how-tiktok-counters-deceptive-behaviour?lang=en-150).
+
+## Láminas de consulta (cheat sheets)
+
+Por decisión del propietario (22/12, 16:02 AR), incorporar una imagen original por tres videos. Priorizar esquemas/fórmulas verificables, legibilidad móvil y utilidad de guardado/reconsulta; evitar copiar arte o aparentar exactitud sin verificaciones. Evaluar guardados y compartidos por alcance o vistas (denominador documentado), y conversión, a la misma antigüedad de otras imágenes. No usar tasa de finalización de Reels como métrica de láminas. Ver [catálogo y transición](CATALOGO_CHEATSHEETS.md).

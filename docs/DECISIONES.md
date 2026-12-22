@@ -127,3 +127,7 @@ El propietario compartió el Reel [Viewcci](https://www.instagram.com/reel/DeXnb
 ## 2026-12-22, 14:57 AR · Validar hook y rehook en problemas abiertos
 
 El propietario aprobó aplicar la estrategia de retención desde el próximo episodio y señaló el anuncio de OpenAI sobre Navier–Stokes. Se elimina la premisa de que nadie presentó una solución. Consultadas fuentes originales y Clay el 22/12: OpenAI anunció una prueba de singularidad con fuerza externa suave (C/D) el 8/9; Clay la mantiene en evaluación y como problema activo. Usar una pregunta científicamente precisa, verificar estado reciente antes de guion y publicación, distinguir propuesta, validación y reconocimiento oficial. Ver ESTRATEGIA_CRECIMIENTO.md.
+
+## 2026-12-22, 16:02 AR · Cheat sheets y frecuencia 3+1
+
+El propietario indicó publicar imágenes educativas estilo cheat sheet además de los videos, con una lámina cada tres videos. Referencia observada: Electrical with Upendra, guía de amplificadores operacionales (12 bloques de esquemas/fórmulas/formas de onda). Inspirarse en el formato, sin copiar diagramas ni arte, y verificar independientemente todo el contenido. Propuesta de 12 temas en [CATALOGO_CHEATSHEETS.md](CATALOGO_CHEATSHEETS.md). No interrumpir EP030; primera lámina sugerida tras su cierre, después tres nuevos videos por lámina. IDs CS separados, QA y aprobación visual antes de publicar, sin contar imágenes para el hito 29 ni ZIP de 5 videos. No hubo producción o publicación de imágenes aún.

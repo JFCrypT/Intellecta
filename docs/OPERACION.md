@@ -123,3 +123,7 @@ test -f "$ZIP_DESCARGADO" &&
 ```
 
 La descarga y descompresión son para revisión y resguardo; la producción sigue online.
+
+## Operación de piezas gráficas: 3 videos + 1 cheat sheet
+
+Aplicar [catálogo gráfico, ciclo y control visual](CATALOGO_CHEATSHEETS.md). Comprobar foto/post nativo en ambos destinos, anotar IDs, URLs, visibilidad, hash de imagen, descripción, fecha y estado; no contar el envío de Buffer como confirmación por sí solo. Usar canal oficial gratuito que admita el formato. Mantener respaldo privado PNG, no versionar los productos, no duplicar ni contabilizar como video. Si una plataforma no admite imagen, investigar alternativa autorizada y documentar bloqueo, no inventar recibos. EP030 en producción no se interrumpe.
