@@ -1,0 +1,104 @@
+{
+  "test_num": 20,
+  "errores": [
+    {
+      "test": "u(t) / 1",
+      "error_abs": 5.551115123125783e-17
+    },
+    {
+      "test": "t^0",
+      "error_abs": 5.551115123125783e-17
+    },
+    {
+      "test": "t^1",
+      "error_abs": 6.938893903907228e-18
+    },
+    {
+      "test": "t^2",
+      "error_abs": 4.9065389333867974e-18
+    },
+    {
+      "test": "t^3",
+      "error_abs": 3.469446951953614e-18
+    },
+    {
+      "test": "t^4",
+      "error_abs": 6.992893892674703e-18
+    },
+    {
+      "test": "exp(at)",
+      "error_abs": 5.721958498152797e-17
+    },
+    {
+      "test": "t exp(at)",
+      "error_abs": 3.1031676915590914e-17
+    },
+    {
+      "test": "sin",
+      "error_abs": 1.5515838457795457e-17
+    },
+    {
+      "test": "cos",
+      "error_abs": 2.7755575615628914e-17
+    },
+    {
+      "test": "sinh",
+      "error_abs": 1.962615573354719e-17
+    },
+    {
+      "test": "cosh",
+      "error_abs": 2.7755575615628914e-17
+    },
+    {
+      "test": "exp*sin",
+      "error_abs": 3.1031676915590914e-17
+    },
+    {
+      "test": "exp*cos",
+      "error_abs": 1.1102230246251565e-16
+    },
+    {
+      "test": "linearidad",
+      "error_abs": 2.517441801362893e-16
+    },
+    {
+      "test": "derivada",
+      "error_abs": 5.594315114139762e-17
+    },
+    {
+      "test": "segunda_derivada",
+      "error_abs": 9.1761460956444e-16
+    },
+    {
+      "test": "integracion",
+      "error_abs": 6.938893903907228e-18
+    },
+    {
+      "test": "desplazamiento_s",
+      "error_abs": 8.326672684688674e-17
+    },
+    {
+      "test": "retardo",
+      "error_abs": 2.4532694666933986e-17
+    }
+  ],
+  "max_error": 9.1761460956444e-16,
+  "delta": "propiedad de muestreo: evalúa exp(-st) en t=0; la integral unilateral desde 0− incluye toda el área unitaria",
+  "artefactos": [
+    {
+      "path": "CS003_01.png",
+      "sha256": "686a7bb29ec996e74a91cb03a6c59c9d824b3f73e96286c9d55230f350e80a5d",
+      "bytes": 91465
+    },
+    {
+      "path": "CS003_02.png",
+      "sha256": "60fd1d7617b21f14c525753f7f4cf20a4b176f6814aca9b0c59c8437eadd65b3",
+      "bytes": 103969
+    },
+    {
+      "path": "CS003_03.png",
+      "sha256": "348e904ee69028505862844cdd83855b98ac4b38d68e31ba62071b3b15bea6e5",
+      "bytes": 98940
+    }
+  ]
+}

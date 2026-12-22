@@ -8,7 +8,7 @@ Intellecta investiga, diseña, produce y distribuye videos educativos originales
 
 ## Estado operativo
 
-Actualización: **22/12/2026**. Cuatro episodios **aprobados y publicados en ambas redes**: EP001, EP021, EP032 y EP030, de los cuales 2/29 pertenecen al catálogo inicial. Antes del próximo video EP014, preparar la reserva gráfica CS001–CS014.
+Actualización: **22/12/2026**. Cuatro episodios **aprobados y publicados en ambas redes**: EP001, EP021, EP032 y EP030, de los cuales 2/29 pertenecen al catálogo inicial. Reserva gráfica CS001–CS014 completa (53 láminas), presentada para aprobación visual privada; próximo video EP014 tras la transición de CS001.
 
 | Hito | Estado comprobado |
 |---|---|

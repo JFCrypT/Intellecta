@@ -1,0 +1,19 @@
+{
+  "id": "CS010",
+  "version": "v1.0",
+  "estado": "candidata para aprobación visual; no publicar",
+  "archivos": [
+    {
+      "nombre": "CS010_01.png",
+      "sha256": "23cfbeabc0c8097e9d0e679ba1fbeecb369b0db611e8d266e41c2486ec386ca7",
+      "bytes": 73999
+    },
+    {
+      "nombre": "CS010_02.png",
+      "sha256": "be51ade3fd8b6ab81c16948e3e49f361e4657c10489e285a67e263522b792565",
+      "bytes": 93707
+    }
+  ],
+  "formato": "1080x1350 RGB PNG",
+  "pruebas": "Ver QA técnico de cada carpeta. Control de formato, tamaño, integridad y orden completo."
+}

@@ -46,3 +46,11 @@ secrets/
 *.avi
 /references/respaldo_migracion/
 /references/musica/
+
+# Productos gráficos privados (fuentes y QA sí se versionan)
+/cheatsheets/**/*.png
+/cheatsheets/**/*.jpg
+/cheatsheets/**/*.jpeg
+/cheatsheets/**/*.webp
+/cheatsheets/**/*.pdf
+/cheatsheets/**/*.zip

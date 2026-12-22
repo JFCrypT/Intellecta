@@ -12,7 +12,7 @@ Decisión del propietario, 22/12/2026 16:02 AR: incorporar imágenes educativas 
 
 ## Orden vigente confirmado por el propietario, 22/12/2026 16:05–16:06 AR
 
-IDs fijados según orden explícito. EP030 cerrado; habilitada la producción privada de toda la reserva, no la publicación hasta aprobación visual individual.
+**Reserva candidata v1.0 completada el 22/12/2026, 17:27 AR: los 14 IDs, 53 PNG originales con QA técnico y visual, todos presentados al propietario para aprobación. Ninguna pieza publicada ni aprobada aún.** Los generadores y manifiestos están en [cheatsheets/](../cheatsheets/README.md); los medios permanecen en respaldo privado. CS001 tiene 10 páginas; no publicar hasta aprobación expresa de esa versión.
 
 | ID | Tema | Contenido de referencia |
 | --- | --- | --- |

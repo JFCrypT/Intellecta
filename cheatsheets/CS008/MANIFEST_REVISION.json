@@ -1,0 +1,19 @@
+{
+  "id": "CS008",
+  "version": "v1.0",
+  "estado": "candidata para aprobación visual; no publicar",
+  "archivos": [
+    {
+      "nombre": "CS008_01.png",
+      "sha256": "49a184601d5da733949483f766a292f5ab0959a62529eaf5ba0c99782a0f5181",
+      "bytes": 89077
+    },
+    {
+      "nombre": "CS008_02.png",
+      "sha256": "3469b24d8c0e953502fe1f4d718381509acc973fa12c34c9a0e254ca48cdb457",
+      "bytes": 86205
+    }
+  ],
+  "formato": "1080x1350 RGB PNG",
+  "pruebas": "Ver QA técnico de cada carpeta. Control de formato, tamaño, integridad y orden completo."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "CS002",
+  "version": "v1.0",
+  "estado": "candidata para aprobación visual; no publicar",
+  "archivos": [
+    {
+      "nombre": "CS002_01.png",
+      "sha256": "1ed7c622770ec9137cb634b5ba5a81f690fee93101c0e5a2e6050b6ea21ce618",
+      "bytes": 93609
+    },
+    {
+      "nombre": "CS002_02.png",
+      "sha256": "ee1d66d0306dacd31484bd76fb3471996a0115fd250e4899e1006b6772788d79",
+      "bytes": 93687
+    },
+    {
+      "nombre": "CS002_03.png",
+      "sha256": "e460da13aafcfa8507f36c3702f192be221d4346284d37a968138410f6ba502b",
+      "bytes": 101290
+    },
+    {
+      "nombre": "CS002_04.png",
+      "sha256": "4506bf85e55de42c7311fbccb3fff60e222883df094e753c9ecf3d8e49e423e1",
+      "bytes": 111908
+    }
+  ],
+  "formato": "1080x1350 RGB PNG",
+  "pruebas": "Ver QA técnico de cada carpeta. Control de formato, tamaño, integridad y orden completo."
+}
