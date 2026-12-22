@@ -2,14 +2,15 @@ from math import exp
 import unittest
 
 from src.produccion.temas import pid_horno as m
+from src.produccion.temas import pid_horno_ld as ld
 from src.produccion.temas import plc_pid_video as v
 
 
 class EP029PID(unittest.TestCase):
     def test_guion_temporizado(self):
         self.assertEqual(len(v.CUES), len(v.HEAD))
-        self.assertEqual(len(v.CUES), 12)
-        self.assertEqual(v.DURATION, 72)
+        self.assertEqual(len(v.CUES), 15)
+        self.assertEqual(v.DURATION, 90)
 
     def test_planta_con_retencion_exacta(self):
         rows = m.simular()
@@ -46,3 +47,22 @@ class EP029PID(unittest.TestCase):
         for ts in (0, -1, float("nan")):
             with self.assertRaises(ValueError):
                 m.simular(ts=ts)
+
+    def test_ladder_equivale_al_controlador_en_toda_la_trayectoria(self):
+        previous = None
+        for row in m.simular():
+            args = (m.CONSIGNA,row.temperatura,previous.temperatura if previous else None,
+                    previous.i if previous else 0.)
+            left, variables = ld.evaluar_ld(*args,traza=True)
+            for a,b in zip(left[:4],(row.salida,row.p,row.i,row.d)):
+                self.assertAlmostEqual(a,b,places=10)
+            self.assertEqual(left[4],row.i_pausada)
+            self.assertEqual(variables["PVAnterior"],row.temperatura)
+            previous=row
+
+    def test_ladder_ramas_extremas_y_arranque(self):
+        self.assertAlmostEqual(ld.evaluar_ld(80,20)[3],0.)
+        for pv,i in ((20,0),(100,0),(81,110),(79,-10),(80,60)):
+            u=ld.evaluar_ld(80,pv,pv,i)
+            p=m.paso_pid(pv,pv,i,80)
+            self.assertEqual(u,p)
