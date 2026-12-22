@@ -36,11 +36,11 @@ Mirá cómo el ángulo vuelve hacia cero en esta simulación.
 
 10
 00:00:54,000 --> 00:01:00,000
-Las ganancias tienen unidades distintas. Cada acción completa debe dar una fuerza en newtons.
+Cada parte aporta una fuerza.
 
 11
 00:01:00,000 --> 00:01:06,000
-Este PID regula el ángulo, no la posición del carro.
+El controlador regula el ángulo, no la posición del carro.
 
 12
 00:01:06,000 --> 00:01:12,000
