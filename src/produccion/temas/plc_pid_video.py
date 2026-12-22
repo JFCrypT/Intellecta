@@ -5,7 +5,7 @@ from PIL import ImageDraw
 
 from .pid_horno import AMBIENTE, CONSIGNA, DURACION, TS, simular
 from .revision import (AMBER, DIM, FPS, H, MUTED, TEAL, W, WHITE,
-                       base, caja, cues, linea, progreso, txt)
+                       base, caja, cues, fuente, linea, progreso, txt)
 
 GUION = Path(__file__).resolve().parents[3] / "episodes/EP029/produccion/guion.srt"
 CUES = cues(GUION)
@@ -256,6 +256,19 @@ def _rung(d,p):
     txt(d,(104,1304),"U es REAL. La red 03 escribe cero si no hay permiso.",24,MUTED)
 
 
+def _st_ascii(d, pos, cadena, tam, color, bold=False):
+    """Dibuja = y > por separado: evita la ligadura tipográfica de Inter."""
+    if "=>" not in cadena:
+        txt(d,pos,cadena,tam,color,bold)
+        return
+    x,y=pos
+    izq,der=cadena.split("=>",1)
+    f=fuente(tam,bold)
+    for tramo in (izq,"=",">",der):
+        txt(d,(x,y),tramo,tam,color,bold)
+        x+=f.getlength(tramo)
+
+
 def _st(d,p,page):
     caja(d,(72,540,1000,1372),PANEL)
     txt(d,(104,565),"ST · LLAMADA EN TAREA PERIÓDICA 0,5 s",30,TEAL,True)
@@ -265,8 +278,8 @@ def _st(d,p,page):
         active=(2<=j<=13) if page==0 else j in (0,1,12,14,15,16)
         if active:
             d.rounded_rectangle((94,y-2,958,y+30),6,fill="#17445B")
-        txt(d,(115,y),line,27,WHITE,active)
-    txt(d,(104,1257),"  :=  asigna entradas   ·   =>  asocia la salida",26,MUTED)
+        _st_ascii(d,(115,y),line,27,WHITE,active)
+    _st_ascii(d,(104,1257),"  :=  asigna entradas   ·   =>  asocia la salida",26,MUTED)
     txt(d,(104,1302),"Elegí esta llamada o la red Ladder, no las dos.",24,MUTED)
 
 
@@ -281,7 +294,7 @@ def _comparar(d):
         caja(d,(105,y,969,y+167),"#123242")
         txt(d,(130,y+16),a,26,TEAL,True)
         txt(d,(130,y+59),b,30,WHITE,True)
-        txt(d,(130,y+112),c,26,MUTED)
+        _st_ascii(d,(130,y+112),c,26,MUTED)
 
 
 def _terminos(d,row):
