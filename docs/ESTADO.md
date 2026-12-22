@@ -11,9 +11,11 @@
 - **Infraestructura:** producción real en Dot Cloud con Python, FFmpeg, Orpheus y modelos de análisis de audio; GitHub Actions para validación. Publicación real por Buffer Free. Dashboard FastAPI/SQLite reservado en el repo, con su prototipo de cola, idempotencia y adaptadores simulados intactos. No desplegar ni exponer; solo reactivar por indicación del propietario al evolucionar a modelos completamente locales. La operación actual sigue en Dot Cloud y Buffer Free; no hay una migración local en curso por esta decisión. No atribuir recibos simulados a la integración real. Métricas oficiales aún no maduras; no inventar datos.
 - **EP021 cerrado:** tanque automático con dos sensores y memoria, 73,50 s; aprobado mediante QA técnico y perceptivo automatizado, sin escucha humana. Corte definitivo entregado en privado; [Instagram](https://www.instagram.com/reel/DhPkRKoPxt7/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401) verificados. [QA](../episodes/EP021/produccion/QA_FINAL_EP021.md) y [recibos](../episodes/EP021/produccion/PUBLICACION.json). Próximo elegible: EP029. No inició otro episodio en esta actualización.
 
+- **EP029 activo:** fotogramas revisados aprobados por el propietario el 22/12 a las 11:05:49 AR, con Ladder y ST. [Versión y hashes](../episodes/EP029/produccion/APROBACION_VISUAL.md). Voz, mezcla, montaje y QA final por cerrar; no es un episodio publicado.
+
 ## Próximos hitos
 
-1. Preparar únicamente guion/storyboard y fotogramas de EP029 (PID en PLC); mostrar la revisión privada y esperar aprobación visual antes de narrar o montar. Mantener EP002 postergado.
+1. Continuar solo EP029 con el visto bueno visual registrado: narración, pista, montaje y QA final de la versión aprobada. EP030 aún no se inicia; mantener EP002 postergado.
 2. Mantener y ampliar catálogo musical aprobado hasta mínimo diez pistas distintas, mismo criterio de calidad y licencias.
 3. Entregar primer ZIP cuando haya cinco finales aprobados no entregados, con independencia de sus IDs; mantener recibos, métricas y la estrategia orgánica sin promociones pagas.
 4. Mejorar persistencia y recuperación de la producción vigente con los recursos autorizados, sin depender del equipo del propietario. El dashboard se mantiene reservado y no es un hito activo.
