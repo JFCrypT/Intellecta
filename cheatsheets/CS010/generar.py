@@ -20,7 +20,7 @@ def dim(d,x1,x2,y,label,color=FG):
     text(d,((x1+x2)/2,y+8),label,24,color,True,"ma")
 # 01
 im,d=page("CS010","PWM: ancho de pulso","Modulación por ancho de pulsos: conceptos básicos",1,2,"ELECTRÓNICA")
-box(d,(60,256,1020,637),"Una señal digital periódica")
+box(d,(60,256,1020,637),"Tren de pulsos: ejemplo digital")
 x=177;y=390;ww=750;hh=115;period=wave(d,x,y,ww,hh,.4)
 text(d,(151,y),"VH",23,MUTED,False,"rm");text(d,(151,y+hh),"VL",23,MUTED,False,"rm")
 dash(d,(x,y-9),(x,y+hh+100),MUTED);dash(d,(x+period,y-9),(x+period,y+hh+100),MUTED)
@@ -32,8 +32,8 @@ for k,(a,b) in enumerate([("T = Ton + Toff","Período [s]"),("f = 1/T","Frecuenc
     yy=725+90*k
     text(d,(90,yy),a,38,FG,True)
     text(d,(685,yy+8),b,27,MUTED)
-box(d,(60,1032,1020,1245),"Sin confundir")
-wrapped(d,(85,1092),"Con T fijo, aumentar D ensancha el pulso. La frecuencia no cambia. D × 100 es el porcentaje de tiempo activo.",900,31,FG,spacing=7)
+box(d,(60,1032,1020,1245),"Qué se modula")
+wrapped(d,(85,1092),"La información está en la duración del pulso, no en su amplitud. Con T fijo, al variar D no cambia la frecuencia. D × 100 es el porcentaje activo.",900,28,FG,spacing=7)
 export(im,"CS010",1)
 # 02
 im,d=page("CS010","PWM: valor medio","Ejemplo: señal ideal de 0 a 5 V, a 1 kHz",2,2,"ELECTRÓNICA")

@@ -1,7 +1,7 @@
 {
   "id": "CS001",
   "estado": "candidato privado para aprobaci\u00f3n",
-  "version": "v1",
+  "version": "v2-catedra",
   "archivos": {
     "CS001_01.png": {
       "bytes": 83899,
@@ -12,36 +12,36 @@
       "sha256": "001061b981ddb13983cdbb3cac95f274873c0be65e430c81be28f34448d1bcdc"
     },
     "CS001_03.png": {
-      "bytes": 89024,
-      "sha256": "aefc4582f2b59ee50db601634a41509a48ab4eead0904b65396bb7dadc121ec6"
+      "bytes": 97537,
+      "sha256": "74aec96158a729fedaabaee51bf24f92528686e1ffe1e374e9b29282835c45f5"
     },
     "CS001_04.png": {
-      "bytes": 90603,
-      "sha256": "8427e5a5ff6a66c7525e3d3904690011de37def75fa9539b33c7442bf015c402"
+      "bytes": 95295,
+      "sha256": "32808cdae7ca5b7bb41c20775353756b098b23228766693f02b59a469f9df827"
     },
     "CS001_05.png": {
-      "bytes": 77938,
-      "sha256": "f1178592c5fa94777d8c8646171f732a7d6b254b289d611ac46f720c0df5264a"
+      "bytes": 92044,
+      "sha256": "fbc361488a01a4549a3c9ab9561239b27fd82e869e7c1934b4b78682819d9a81"
     },
     "CS001_06.png": {
-      "bytes": 82923,
-      "sha256": "f1d93c2592b92106a583b86d1fdfbdc822b0e67fb22c9ec3797613bb070cdd8d"
+      "bytes": 85560,
+      "sha256": "0026f64e62d225bd52b22f1dd7a66b126651db65dfcadc05f53ae85eee09f4f1"
     },
     "CS001_07.png": {
-      "bytes": 123564,
-      "sha256": "789dd2f1b918959ea654ac13b5d55144786caabbde8e7e400541e9efa5709a29"
+      "bytes": 122410,
+      "sha256": "f24b48fac9247da42de1b649fef8fddd953dc547d72023264fc20b588893c001"
     },
     "CS001_08.png": {
-      "bytes": 135901,
-      "sha256": "80328c06a1fce8dae2bc6bd64d2f79ce68e26ab9df2a6f9384046eaffa66ee18"
+      "bytes": 97132,
+      "sha256": "940ef3a4270684f9b4055b06a0249032adfc420ae85e9b534d205cce6d609b48"
     },
     "CS001_09.png": {
-      "bytes": 98993,
-      "sha256": "7fd0cf83844a4747a3bc3e8b282764c7c99602927bba8eab5547f5bcc09cfe41"
+      "bytes": 88611,
+      "sha256": "5edf4bb24d57032fba02bd650228685c17407050c1ed4962a233dcdc6c06ba28"
     },
     "CS001_10.png": {
-      "bytes": 121195,
-      "sha256": "7a8990cbf0b7173a5c0701f61a8318e602b69567b9c74687b968821b556faf16"
+      "bytes": 121121,
+      "sha256": "ccd87fa8ce68d26d015769c7d0069f3197b7873b7dfd4eb345704f524f84e69f"
     }
   }
 }

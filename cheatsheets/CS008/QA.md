@@ -1,6 +1,6 @@
-# CS008 — Compuertas lógicas · revisión privada v1
+# CS008 — Compuertas lógicas · revisión privada v2
 
-**Estado:** candidato comprobado, pendiente aprobación visual; 2 PNG 1080 × 1350 RGB (4:5); sin publicación.
+**Estado:** candidato comprobado, pendiente aprobación visual; 3 PNG 1080 × 1350 RGB (4:5); sin publicación.
 
 ## Verificación
 - Lámina 1: AND, OR inclusiva, XOR exclusiva, NOT unaria. Símbolos ANSI dibujados mediante geometría y curvas Bézier, con entradas A/B azules y salida Y turquesa. Símbolo XOR con arco adicional; NOT triángulo e inversión en salida. Funciones Y=A·B, Y=A+B, Y=A⊕B, Y=¬A. Mini tablas enumeran 00,01,10,11 (NOT sólo 0,1).
@@ -16,3 +16,6 @@ Hojas de datos oficiales de Texas Instruments para contraste de funciones, símb
 
 ## Reproducibilidad
 `python CS008/generar.py` y `python CS008/test_cs008.py` desde la raíz del lote. Pillow, NumPy, style.py común. MANIFEST.json identifica productos y fuentes. 
+
+## Contraste con material de cátedra
+Se comprobó la tabla de funciones lógicas del material de Técnicas Digitales I, Unidad 2, p. 6 del PDF (Campus Virtual). Se añadieron los siete símbolos rectangulares de notación IEC junto a los símbolos de contorno: &, ≥1, =1, 1 y la marca de polaridad invertida. Se respetan las expresiones y tablas de verdad originales, utilizando la nomenclatura XOR/XNOR equivalente a EXOR/NOR exclusiva. Se redibujaron desde código propio; no se reproducen las diapositivas. Prueba de las 24 entradas/salidas y los predicados IEC, más 3 PNG válidos. Se revisaron las tres láminas a 1080×1350. Pendiente aprobación visual explícita.

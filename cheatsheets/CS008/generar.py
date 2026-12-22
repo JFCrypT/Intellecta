@@ -5,7 +5,7 @@ import math
 import numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from style import *
-CS="CS008"; TOTAL=2
+CS="CS008"; TOTAL=3
 def mkpage(title,sub,idx):return page(CS,title,sub,idx,TOTAL,"ELECTRÓNICA DIGITAL")
 def save(im,i):return export(im,CS,i)
 def c(d,xy,s,size=28,color=FG,bold=False):text(d,xy,s,size,color,bold,"mm")
@@ -114,6 +114,32 @@ def page2():
     y=wrapped(d,(85,y+10),"NAND y NOR son universales: cada una permite construir cualquier función booleana.",890,26,TEAL,True,6)
     label(d,63,1241,"Fuentes: hojas de datos TI de las familias 74HC.",22,MUTED)
     return save(im,2)
+def iec_gate(d,name,cx,cy):
+    invert=name in ("NAND","NOR","XNOR","NOT")
+    base={"NAND":"AND","NOR":"OR","XNOR":"XOR"}.get(name,name)
+    glyph={"AND":"&","OR":"≥1","XOR":"=1","NOT":"1"}[base]
+    d.rectangle((cx-80,cy-45,cx+80,cy+45),outline=FG,width=4)
+    c(d,(cx,cy),glyph,33)
+    for offset in ([0] if base=="NOT" else [-24,24]):
+        line(d,(cx-132,cy+offset),(cx-80,cy+offset),BLUE,4)
+    if invert:
+        d.line([(cx+80,cy-17),(cx+103,cy),(cx+80,cy)],fill=FG,width=4)
+        line(d,(cx+103,cy),(cx+132,cy),TEAL,4)
+    else:line(d,(cx+80,cy),(cx+132,cy),TEAL,4)
+def page3():
+    im,d=mkpage("Dos notaciones de compuertas","Símbolos de contorno ANSI y rectangulares IEC",3)
+    box(d,(60,260,1020,1090))
+    for x,t in [(155,"FUNCIÓN"),(445,"ANSI"),(790,"IEC")]:
+        c(d,(x,305),t,27,TEAL,True)
+    for i,n in enumerate(["AND","OR","NOT","NAND","NOR","XOR","XNOR"]):
+        y=380+i*106
+        c(d,(155,y),n,28,FG,True)
+        gate(d,n,445,y,.7)
+        iec_gate(d,n,790,y)
+        if i<6:line(d,(80,y+53),(1000,y+53),BORDER,2)
+    box(d,(60,1110,1020,1249))
+    wrapped(d,(85,1134),"IEC: & exige todas las entradas; ≥1, al menos una; =1, exactamente una (aquí dos entradas). La marca de negación invierte la salida.",900,30,FG,False,5)
+    return save(im,3)
 def main():
-    for p in (page1(),page2()):print(p)
+    for p in (page1(),page2(),page3()):print(p)
 if __name__=="__main__":main()

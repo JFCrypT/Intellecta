@@ -1,4 +1,4 @@
-# CS010 – PWM · guía técnica (versión candidata 1)
+# CS010 – PWM · guía técnica (versión candidata 1.1)
 
 **Estado:** original generada por código, QA técnico y visual de preentrega; pendiente de aprobación visual del propietario. No publicada. Dos PNG 1080 × 1350 (4:5), orden 01–02, paleta y logo oficiales mediante plantilla compartida.
 
@@ -16,3 +16,7 @@
 
 ## Reproducción
 Desde `cheat-sheets-reserva/`: `python CS010/generar.py`. Los gráficos son esquemáticos y matemáticos; no se hizo una prueba física. Ver `MANIFEST.json`.
+
+## Revisión pedagógica v1.1
+- Señal PWM como caso de modulación por duración del pulso; la información reside en la variación del ancho, no en la amplitud. Se diferencia explícitamente el ejemplo digital de la definición general de modulación por pulsos.
+- Reejecución de las pruebas matemáticas y visuales: 2/2 RGB 1080×1350. Lámina 02 idéntica por SHA a la candidata anterior. La 01 queda pendiente de nueva aprobación.

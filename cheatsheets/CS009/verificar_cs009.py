@@ -40,11 +40,20 @@ for z in (0,.25,1,2):
 assert max(e2)<1e-10
 L=.1;C=100e-6;wn=1/np.sqrt(L*C);rcrit=2*np.sqrt(L/C);R=[z*rcrit for z in (.25,1,2)]
 assert [round(v,2) for v in [wn,rcrit,*R]]==[316.23,63.25,15.81,63.25,126.49]
+# RLC paralelo natural: KCL e inductor dan matriz de estado [v, iL].
+parallel=[]
+for r in (5, .5*np.sqrt(L/C),100):
+    mat=np.array([[-1/(r*C),-1/C],[1/L,0]])
+    poles=np.linalg.eigvals(mat)
+    alpha=1/(2*r*C)
+    expect=np.roots([1,2*alpha,1/(L*C)])
+    assert np.allclose(np.sort_complex(poles),np.sort_complex(expect),atol=1e-4)
+    parallel.append(r)
 files=[]
 for f in sorted(P.glob("CS009_*.png")):
  im=Image.open(f);assert im.size==(1080,1350) and im.mode=="RGB";im.verify()
  files.append({"file":f.name,"sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"bytes":f.stat().st_size})
-assert len(files)==4
-r={"id":"CS009","status":"candidato técnico para aprobación visual; no publicar","qa":{"casos_edo_primer_orden":len(errors),"error_max_edo":max(errors),"casos_rlc":len(e2),"error_max_rlc":max(e2),"wn_rad_s":wn,"Rcrit_ohm":rcrit,"R_ohm":R,"hipotesis":"circuitos serie ideales; transferencia CI=0; sin validación física"},"files":files}
+assert len(files)==5
+r={"id":"CS009","status":"candidato técnico para aprobación visual; no publicar","qa":{"casos_edo_primer_orden":len(errors),"error_max_edo":max(errors),"casos_rlc":len(e2),"casos_polos_paralelo":len(parallel),"error_max_rlc":max(e2),"wn_rad_s":wn,"Rcrit_ohm":rcrit,"R_ohm":R,"hipotesis":"circuitos RLC ideales serie/paralelo; transferencia CI=0; sin validación física"},"files":files}
 (P/"MANIFEST.json").write_text(json.dumps(r,ensure_ascii=False,indent=2)+"\n")
 print(json.dumps(r,ensure_ascii=False,indent=2))

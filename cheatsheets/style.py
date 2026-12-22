@@ -7,10 +7,12 @@ import math, os
 ROOT=Path(__file__).resolve().parent; WS=ROOT.parent
 W,H=1080,1350
 BG="#0B202B"; PANEL="#102D3A"; BORDER="#28505B"; FG="#F6F2E8"; MUTED="#A8BDC6"; TEAL="#13D8C8"; BLUE="#6AC7F8"; GOLD="#F3B85A"; RED="#FF8993"
-FONT_DIR=Path(os.environ.get("INTELLECTA_FONT_DIR", WS/"assets/fonts"))
+FONT_DIR=Path(os.getenv("INTELLECTA_FONT_DIR", str(WS/"assets/fonts")))
 LOGO=WS/"assets/identidad/Intellecta_Imagen_Perfil.png"
 def font(size=31,bold=False):
-    return ImageFont.truetype(str(FONT_DIR/("Inter-Bold.otf" if bold else "Inter-Regular.otf")),size)
+    p=FONT_DIR/("Inter-Bold.otf" if bold else "Inter-Regular.otf")
+    if not p.exists(): p=FONT_DIR/("Inter_700Bold.ttf" if bold else "Inter_400Regular.ttf")
+    return ImageFont.truetype(str(p),size)
 def text(draw,xy,s,size=30,color=FG,bold=False,anchor=None):
     draw.text(xy,s,font=font(size,bold),fill=color,anchor=anchor)
 def wrapped(draw,xy,s,maxw,size=31,color=FG,bold=False,spacing=7):
