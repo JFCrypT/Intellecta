@@ -4,6 +4,7 @@ from pathlib import Path
 from PIL import ImageDraw
 
 from .pid_horno import AMBIENTE, CONSIGNA, DURACION, TS, simular
+from . import pid_horno_ld as ld
 from .revision import (AMBER, DIM, FPS, H, MUTED, TEAL, W, WHITE,
                        base, caja, cues, linea, progreso, txt)
 
@@ -20,15 +21,18 @@ HEAD = (
     ("I · Acumula el error", "I cand. = I anterior + Ki · e[k] · Ts"),
     ("D · Observa la pendiente", "D = −Kd · (T[k] − T[k−1]) / Ts"),
     ("Un cálculo por muestra", "Ts = 0,5 s en este modelo didáctico"),
-    ("La potencia tiene límites", "0 % ≤ pedido de potencia ≤ 100 %"),
-    ("Anti-windup", "Pausa I si empuja más hacia la saturación"),
     ("Mismas ganancias, otra curva", "Único cambio: integración condicional"),
-    ("Ladder: un bloque PID", "Bloque conceptual; la interfaz depende del equipo"),
-    ("Texto estructurado", "Las mismas operaciones de la simulación"),
+    ("Ladder · cálculo de P y D", "Redes ejecutadas de arriba hacia abajo"),
+    ("Ladder · integral candidata", "Cinco operaciones, todavía sin guardar I"),
+    ("Ladder · el anti-windup", "Dos comparaciones en serie; tres ramas en paralelo"),
+    ("Ladder · salida y memoria", "La potencia se limita después de sumar"),
+    ("ST · inicio, P y D", "Las mismas operaciones como asignaciones"),
+    ("ST · condición de integración", "AND es serie; OR es paralelo"),
+    ("ST · salida y memoria", "LIMIT y asignación para cerrar la muestra"),
     ("El modelo no es una protección", "Simulación; validar y proteger un equipo real"),
 )
-INTERVALOS = ((0, 110), (5, 75), (4, 23), (27, 75), (5, 30), (12, 18),
-              (0, 23), (0, 34), (0, 150), (27, 70), (8, 75), (70, 150))
+INTERVALOS = ((0,110),(5,75),(4,23),(27,75),(5,30),(12,18),(0,150),
+              (4,20),(4,19),(0,23),(8,55),(4,20),(0,23),(8,55),(70,150))
 
 
 def _arrow(d, pts, color, width=5):
@@ -137,39 +141,123 @@ def _grafico(d,t, *, contra=False, largo=False, sampling=False):
         txt(d,(950,y0+28),"Con anti-windup: azul",22,BLUE,True,anchor="ra")
 
 
-def _pid_bloque(d,p):
-    caja(d,(72,879,1000,1335),PANEL)
-    txt(d,(103,907),"LD · LLAMADA CONCEPTUAL",30,TEAL,True)
-    x1,x2,yy=344,710,1104
-    linea(d,[(123,1000),(123,1229)],MUTED,5)
-    linea(d,[(950,1000),(950,1229)],MUTED,5)
-    _arrow(d,[(123,yy),(x1,yy)],TEAL)
-    _arrow(d,[(x2,yy),(950,yy)],TEAL)
-    d.rounded_rectangle((x1,994,x2,1183),15,fill="#174153",outline=TEAL,width=3)
-    txt(d,(527,1035),"PID",56,WHITE,True,anchor="mm")
-    txt(d,(377,1106),"SP  ·  PV",29,WHITE,True)
-    txt(d,(675,1106),"U %",29,WHITE,True,anchor="ra")
-    txt(d,(527,1152),"Instancia con memoria",23,MUTED,anchor="mm")
-    txt(d,(103,1253),"La tarea periódica llama al bloque cada Ts.",32,WHITE)
-    txt(d,(103,1292),"Nombres y configuración: según fabricante.",24,MUTED)
+def _mini(d,row,lang):
+    caja(d,(72,420,1000,515),PANEL)
+    txt(d,(99,443),f"SP  {CONSIGNA:.0f} °C",28,AMBER,True)
+    txt(d,(341,443),f"PV  {row.temperatura:.1f} °C",28,BLUE,True)
+    txt(d,(597,443),f"U  {row.salida:.0f} %",28,TEAL,True)
+    txt(d,(969,471),lang,23,WHITE,True,anchor="ra")
 
 
-def _st(d,p):
-    caja(d,(72,875,1000,1350),PANEL)
-    txt(d,(101,898),"ST · EL MISMO PID, EN TEXTO",32,TEAL,True)
-    lines=("E := SP - PV;",
-           "D := -Kd * (PV - PVAnterior) / Ts;",
-           "ICandidato := I + Ki * E * Ts;",
-           "IF puede_integrar THEN I := ICandidato; END_IF;",
-           "U := LIMIT(0.0, Kp * E + I + D, 100.0);")
-    active=min(4,int(p*5))
+def _bloque_ld(d,x,y,w,title,sub,active=False):
+    border = TEAL if active else "#496778"
+    d.rounded_rectangle((x,y,x+w,y+76),10,fill="#123E4C" if active else "#19313E",
+                        outline=border,width=3 if active else 2)
+    txt(d,(x+15,y+9),title,27,TEAL if active else WHITE,True)
+    txt(d,(x+15,y+43),sub,21,WHITE)
+
+
+def _redes(d, rows, page, p, pre=None, note=None):
+    caja(d,(72,540,1000,1350),PANEL)
+    txt(d,(102,564),f"LD · REDES {page}",29,TEAL,True)
+    items=[*rows]
+    if pre is not None:items.insert(0,pre)
+    top=632; gap=108 if len(items)<=5 else 98
+    rail1,rail2=107,971
+    linea(d,[(rail1,top-12),(rail1,top+(len(items)-1)*gap+88)],MUTED,4)
+    linea(d,[(rail2,top-12),(rail2,top+(len(items)-1)*gap+88)],MUTED,4)
+    k=min(len(items)-1,int(p*len(items)))
+    for j,r in enumerate(items):
+        y=top+j*gap;on=j==k; color=TEAL if on else DIM
+        if r==pre:
+            x=384
+            linea(d,[(rail1,y+38),(161,y+38)],color,3)
+            linea(d,[(161,y+23),(161,y+55)],color,3)
+            linea(d,[(190,y+23),(190,y+55)],color,3)
+            linea(d,[(160,y+55),(190,y+23)],color,3)
+            txt(d,(209,y+7),"Inicializado",22,WHITE)
+            linea(d,[(190,y+38),(x,y+38)],color,3)
+            _bloque_ld(d,x,y,547,"MOVE · MOVE · SET","PV → PVAnterior · 0 → I · Inicializado",on)
+            linea(d,[(931,y+38),(rail2,y+38)],color,3)
+            continue
+        op,*args,dst=r
+        txt(d,(142,y+6),f"{j+1:02d}",20,MUTED)
+        linea(d,[(rail1,y+38),(218,y+38)],color,3)
+        _bloque_ld(d,218,y,540,op,"IN: "+"   ·   ".join(args),on)
+        _arrow(d,[(758,y+38),(797,y+38)],color,3)
+        txt(d,(807,y+24),dst,22,WHITE,True)
+        linea(d,[(933,y+38),(rail2,y+38)],color,3)
+    if note: txt(d,(103,1255),note,25,AMBER,True)
+
+
+def _ramas_integral(d,v,p):
+    caja(d,(72,540,1000,1350),PANEL)
+    txt(d,(101,566),"LD · RED: GUARDAR I SOLAMENTE SI…",27,TEAL,True)
+    names=("Dentro del rango","Salir del máximo","Salir del mínimo")
+    comparas={"GE":"≥","LE":"≤","GT":">","LT":"<"}
+    enabled=False
+    linea(d,[(109,612),(109,1140)],MUTED,4)
+    linea(d,[(975,612),(975,1140)],MUTED,4)
+    linea(d,[(109,820),(140,820)],MUTED,4)
+    linea(d,[(140,683),(140,957)],MUTED,4)
+    linea(d,[(749,683),(749,957)],MUTED,4)
+    for j,rama in enumerate(ld.RAMAS):
+        y=642+j*137
+        on=all(ld.COMPARA[op](v[a],v[b]) for op,a,b in rama)
+        enabled=enabled or on
+        color=TEAL if on else DIM
+        txt(d,(168,y-22),names[j],22,WHITE,True)
+        linea(d,[(140,y+41),(167,y+41)],color,4)
+        linea(d,[(405,y+41),(435,y+41)],color,4)
+        linea(d,[(675,y+41),(749,y+41)],color,4)
+        for c,(op,x,z) in enumerate(rama):
+            _bloque_ld(d,167+c*268,y,238,op,f"{x} {comparas[op]} {z}",on)
+    color=TEAL if enabled else DIM
+    linea(d,[(749,820),(773,820)],color,4)
+    _bloque_ld(d,773,779,177,"MOVE","ICandidato → I",enabled)
+    linea(d,[(950,820),(975,820)],color,4)
+    txt(d,(103,1110),f"Bruta = {v['Bruta']:.1f} %   ·   ΔI = {v['DeltaI']:+.1f} %",28,WHITE,True)
+    txt(d,(103,1170),"GUARDA I" if enabled else "PAUSA I: ninguna rama habilita MOVE",31,TEAL if enabled else AMBER,True)
+    txt(d,(103,1240),"Serie entre comparaciones; paralelo entre ramas.",25,MUTED)
+
+
+ST_PAGINAS = (
+    ("IF NOT Inicializado THEN",
+     "    PVAnterior := PV;", "    I := 0.0;",
+     "    Inicializado := TRUE;", "END_IF;",
+     "E := SP - PV;", "P := Kp * E;", "D := Kd * (PVAnterior - PV) / Ts;"),
+    ("DeltaI := Ki * E * Ts;",
+     "ICandidato := I + DeltaI;", "Bruta := P + ICandidato + D;",
+     "IF ((Bruta >= 0.0) AND (Bruta <= 100.0)) OR",
+     "   ((Bruta > 100.0) AND (DeltaI < 0.0)) OR",
+     "   ((Bruta < 0.0) AND (DeltaI > 0.0)) THEN",
+     "    I := ICandidato;", "END_IF;"),
+    ("U := LIMIT(0.0, P + I + D, 100.0);", "PVAnterior := PV;"),
+)
+
+
+def _st(d,p,page):
+    caja(d,(72,540,1000,1350),PANEL)
+    txt(d,(104,565),f"ST · BLOQUE PID · {page+1}/3",30,BLUE,True)
+    lines=ST_PAGINAS[page]
+    k=min(len(lines)-1,int(p*len(lines)))
     for j,l in enumerate(lines):
-        y=957+j*57
-        if j==active:
-            d.rounded_rectangle((91,y-5,974,y+38),7,fill="#1C4C4C")
-        txt(d,(104,y),l,29 if len(l)<41 else 25,WHITE,j==active)
-    txt(d,(102,1263),"puede_integrar: sin saturación o deshace el límite.",25,AMBER)
-    txt(d,(102,1305),"PVAnterior se actualiza al concluir la muestra.",23,MUTED)
+        y=633+j*66
+        if j==k:
+            d.rounded_rectangle((92,y-7,977,y+42),7,fill="#17445B")
+        txt(d,(106,y),l,29 if len(l)<41 else 25,WHITE,j==k)
+    if page==0:
+        txt(d,(104,1223),"Una vez al arrancar; P y D se calculan cada muestra.",25,MUTED)
+    elif page==1:
+        txt(d,(104,1223),"Las tres condiciones son las tres ramas de Ladder.",25,MUTED)
+    else:
+        for j,(label,explain) in enumerate((("LÍMITE","U queda entre 0 % y 100 %."),
+                                           ("MEMORIA","PVAnterior se guarda para calcular D."))):
+            y=835+j*133
+            caja(d,(102,y,975,y+108),"#123242")
+            txt(d,(127,y+16),label,24,BLUE,True)
+            txt(d,(127,y+53),explain,27,WHITE)
+        txt(d,(104,1234),"El programa completo conserva el mismo Ts positivo.",25,MUTED)
 
 
 def _terminos(d,row):
@@ -184,28 +272,37 @@ def _terminos(d,row):
 def frame(t):
     t=max(0.,float(t)); i=min(len(CUES)-1,int(t//6)); p=min(.99999,t/6-i)
     a,b=INTERVALOS[i]; clock=a+(b-a)*p
-    row=CON[min(len(CON)-1,round(clock/TS))]
+    k=min(len(CON)-1,round(clock/TS)); row=CON[k]
     im=base("EP. 029","29 / AUTOMATIZACIÓN",*HEAD[i],CUES[i][2])
     d=ImageDraw.Draw(im)
-    phase=("Lee", "Calcula", "Actualiza")[min(2,int(p*3))] if i==5 else None
-    planta(d,row,p,phase)
-    if i in (2,3,4):
-        _terminos(d,row)
-        txt(d,(86,1032),("Más diferencia → más acción P.",
-                         "La integral guarda la corrección.",
-                         "Si sube rápido, D reduce la salida.")[i-2],39,WHITE,True)
-        txt(d,(86,1107),("P, I y D aportan puntos de potencia.",
-                         "Solo acumula cuando ayuda.",
-                         "Se resta el cambio de la medición.")[i-2],33,MUTED)
-    elif i==9:
-        _pid_bloque(d,p)
-    elif i==10:
-        _st(d,p)
+    if 7<=i<=13:
+        _mini(d,row,"LADDER (LD)" if i<11 else "TEXTO ESTRUCTURADO (ST)")
+        if i==7:
+            _redes(d,ld.PD,"1–6",p,pre=("INIT",),
+                   note="Primera red: inicializa una sola vez.")
+        elif i==8:
+            _redes(d,ld.CANDIDATA,"7–11",p,note="I todavía no cambia: ICandidato es provisional.")
+        elif i==9:
+            prev=CON[k-1] if k else None
+            _,v=ld.evaluar_ld(CONSIGNA,row.temperatura,
+                               prev.temperatura if prev else None,prev.i if prev else 0.,traza=True)
+            _ramas_integral(d,v,p)
+        elif i==10:
+            _redes(d,ld.SALIDA,"13–16",p,note="MOVE guarda la medición recién usada.")
+        else:
+            _st(d,p,i-11)
     else:
-        _grafico(d,clock,contra=i==8,largo=True,sampling=i==5)
-        if i in (6,7):
-            txt(d,(109,1360),
-                "I pausada: la propuesta empuja el límite." if i==7 and row.i_pausada
-                else "La salida solo puede pedir 0–100 %.",24,AMBER,True)
+        phase=("Lee", "Calcula", "Actualiza")[min(2,int(p*3))] if i==5 else None
+        planta(d,row,p,phase)
+        if i in (2,3,4):
+            _terminos(d,row)
+            txt(d,(86,1032),("Más diferencia → más acción P.",
+                             "La integral guarda la corrección.",
+                             "Si sube rápido, D reduce la salida.")[i-2],39,WHITE,True)
+            txt(d,(86,1107),("P, I y D aportan puntos de potencia.",
+                             "Solo acumula cuando ayuda.",
+                             "Se resta el cambio de la medición.")[i-2],33,MUTED)
+        else:
+            _grafico(d,clock,contra=i==6,largo=True,sampling=i==5)
     progreso(d,t,DURATION)
     return im

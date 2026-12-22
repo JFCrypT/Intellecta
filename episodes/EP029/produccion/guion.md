@@ -2,7 +2,7 @@
 
 **Estado:** guion, simulación y fotogramas de revisión técnica. La aprobación visual expresa del propietario es condición previa a narrar y montar; esta revisión no implica aprobación de video ni publicación. Se conserva el [borrador histórico v0.9](../versiones/v0.9/guion.md).
 
-**Guion canónico:** [`guion.srt`](guion.srt), 12 escenas × 6 s = 72 s nominales. Período del controlador simulado, duración del ensayo y duración editorial son distintos. Los 150 s de la planta se muestran acelerados y se estudian tramos diferentes en distintas escenas.
+**Guion canónico:** [`guion.srt`](guion.srt), 15 escenas × 6 s = 90 s nominales. Período del controlador simulado, duración del ensayo y duración editorial son distintos. Los 150 s de la planta se muestran acelerados y se estudian tramos diferentes en distintas escenas.
 
 ## Modelo y resultados reproducibles
 
@@ -14,7 +14,7 @@ Tasa del controlador: Ts = 0,5 s. Potencia mantenida entre muestras. Con la sali
 
 Resultados calculados en este caso: pico **80,13 °C** a 47,5 s con integración condicional y **88,76 °C** a 25,5 s sin ella; ambos convergen hacia 80 °C y 60 % de potencia. No es garantía general de estabilidad, sobreimpulso ni seguridad. El ejemplo de control nunca sustituye protecciones térmicas independientes.
 
-[Bloque ST didáctico](PID_Didactico.st): mismas constantes y operaciones del controlador simulado; `puede_integrar` en el fotograma es abreviatura visual para su condición completa. No se compiló ni probó en hardware. Ladder ilustra una llamada simbólica; parámetros, mapeo y función cambian por fabricante. El PLC y el horno dibujados son genéricos, no son un plano de cableado.
+[Bloque ST didáctico](PID_Didactico.st) y [redes Ladder ejecutables en el simulador](../../../src/produccion/temas/pid_horno_ld.py): mismas variables, período y orden. En Ladder se muestran redes LD didácticas de inicialización, SUB/MUL/DIV, candidato integral, tres ramas de comparaciones en paralelo (dos comparaciones en serie por rama), MOVE condicional, ADD/LIMIT y MOVE de memoria. ST presenta los mismos pasos, con la condición completa: no hay una bandera sin definir. La tarea se ejecuta para Ts positivo; el proyecto no afirma compilación ni prueba en PLC real. Las etiquetas exactas, habilitaciones de bloques y asociación de E/S dependen del fabricante. La representación no es plano de cableado.
 
 ## Storyboard
 
@@ -24,12 +24,15 @@ Resultados calculados en este caso: pico **80,13 °C** a 47,5 s con integración
 4. I como memoria; corrección de régimen.
 5. D sobre la medición y signo de su contribución.
 6. Tarea de 0,5 s y retención de la orden: gráfica escalonada de la potencia.
-7. Saturación de la salida entre cero y cien.
-8. Cuándo se congela la integral y cuándo se permite liberarla.
-9. Dos respuestas simuladas del mismo caso, con y sin anti-windup.
-10. Bloque Ladder didáctico, entradas SP/PV y salida U.
-11. Resumen de ST y referencia al bloque de ejemplo reproducible.
-12. Alcance del modelo y requisito de protecciones independientes.
+7. Dos respuestas del mismo horno (único cambio: integración condicional).
+8. Ladder: arranque e inicialización; redes para E, P y D.
+9. Ladder: DeltaI, ICandidato y salida bruta provisional.
+10. Ladder: condición real de integración mediante dos comparaciones en serie y tres ramas en paralelo; MOVE de ICandidato a I.
+11. Ladder: suma, LIMIT y MOVE de PV a memoria.
+12. ST: inicialización y asignaciones de E, P y D.
+13. ST: cálculo del candidato e IF con los tres casos explícitos.
+14. ST: LIMIT y persistencia de PV para la próxima muestra.
+15. Alcance de la simulación y protecciones independientes.
 
 ## Fuentes primarias
 

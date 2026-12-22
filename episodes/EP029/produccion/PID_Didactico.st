@@ -8,6 +8,11 @@ END_VAR
 VAR_OUTPUT
     U : REAL;
 END_VAR
+VAR CONSTANT
+    Kp : REAL := 3.0;
+    Ki : REAL := 0.25;
+    Kd : REAL := 1.0;
+END_VAR
 VAR
     E, P, I, D, DeltaI, ICandidato, Bruta, PVAnterior : REAL;
     Inicializado : BOOL := FALSE;
@@ -19,9 +24,9 @@ IF Ts > 0.0 THEN
         Inicializado := TRUE;
     END_IF;
     E := SP - PV;
-    P := 3.0 * E;
-    D := -1.0 * (PV - PVAnterior) / Ts;
-    DeltaI := 0.25 * E * Ts;
+    P := Kp * E;
+    D := Kd * (PVAnterior - PV) / Ts;
+    DeltaI := Ki * E * Ts;
     ICandidato := I + DeltaI;
     Bruta := P + ICandidato + D;
     IF ((Bruta >= 0.0) AND (Bruta <= 100.0)) OR
@@ -29,7 +34,7 @@ IF Ts > 0.0 THEN
        ((Bruta < 0.0) AND (DeltaI > 0.0)) THEN
         I := ICandidato;
     END_IF;
-    U := LIMIT(0.0, P + I + D, 100.0);
+    U := LIMIT(0.0, P + I + D, 100.0); // pedido limitado
     PVAnterior := PV;
 ELSE
     U := 0.0;
