@@ -1,11 +1,11 @@
 # EP021 · Qué es un PLC
 
-**Guion canónico:** [guion.srt](guion.srt), 12 escenas de seis segundos nominales. La narración montada define el tiempo final. No sustituir la voz ni usar este resumen como texto de síntesis.
+**Guion canónico:** [guion.srt](guion.srt), 12 escenas de seis segundos nominales. La narración montada define el tiempo final. No utilizar este resumen como texto de síntesis.
 
 ## Concepto
 
-Un PLC genérico lee la solicitud de llenado (DI0) y el permiso del sensor (DI1 = 1 cuando el agua está por debajo del límite). Abre una electroválvula simulada normalmente cerrada (DO0) únicamente si ambas entradas están activas. Al alcanzar el nivel límite cae el permiso físico; la copia, el valor calculado y la salida se actualizan en los pasos del scan didáctico. Ladder y ST representan la misma lógica sin enclavamiento. No hay cableado real, control cuantitativo del caudal ni función de seguridad.
+Dos sensores informan al PLC si el agua está por debajo del mínimo (DI0, `NivelBajo`) o si está en el máximo o por encima (DI1, `NivelAlto`). La electroválvula normalmente cerrada se abre por DO0 al nivel bajo, se mantiene abierta entre niveles si estaba abierta y se cierra al leerse nivel alto y actualizar la salida. Si ya estaba cerrada, en la zona intermedia no arranca. El tanque se llena automáticamente, sin pulsador. No se modela vaciado, caudal real, ni seguridad.
 
 ## Animación
 
-Módulo DIN genérico con CPU, bornes y luces de diagnóstico; los LEDs DI/DO siguen las E/S **físicas**. Separar conexiones de señal y cañería de agua. Mostrar nivel y chorro, scan simplificado, rung, ST y tabla de verdad en momentos complementarios. Ver [procedimiento y fuentes](LEEME.md).
+PLC genérico con riel DIN, CPU, bornes DI/DO y LEDs. Vistas del nivel bajo, medio y alto, mostrando memoria por rama Ladder, el scan, ST equivalente y tabla de estados físicamente posibles. Separar señal eléctrica y agua. Ver [procedimiento y fuentes](LEEME.md).

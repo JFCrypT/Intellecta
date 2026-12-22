@@ -2,28 +2,30 @@
 
 Simulación de un banco didáctico de llenado de agua; no hay equipo físico, compilación ni certificación. El orden Leer → Ejecutar → Actualizar es un modelo convencional simplificado; no incluye comunicaciones, interrupciones, E/S inmediatas, filtrado ni peculiaridades de tareas o buses. El dibujo solo representa el flujo de señales, no un plano de conexiones para instalación real.
 
-- DI0: `Solicitud`, pulsador de llenado.
-- DI1: `NivelOK`, permiso lógico del sensor; verdadero por debajo del límite.
-- DO0: `Valvula`, orden de abrir la electroválvula normalmente cerrada, simulada.
+- DI0: `NivelBajo`, verdadero cuando el agua está por debajo del mínimo.
+- DI1: `NivelAlto`, verdadero cuando llega al máximo o lo supera.
+- DO0: `Valvula`, orden lógica de abrir la electroválvula normalmente cerrada del modelo.
 
-El ejemplo no enclava: `Valvula := Solicitud AND NivelOK;`, con tres variables BOOL. Los dos contactos Ladder son instrucciones de evaluación de bits, no contactos que se estén cableando; la bobina ordinaria escribe el resultado verdadero o falso. Al alcanzar el límite cae DI1 antes de que cambie la copia de entradas. La orden de cierre se calcula con esa copia y DO0 se actualiza al escribir las salidas; el nivel mostrado es ilustrativo, no un cálculo de caudal. No se presenta como un control de seguridad, protección de sobrellenado ni instalación industrial real.
+Llenado autónomo con histéresis, sin pulsador: `Valvula := NOT NivelAlto AND (NivelBajo OR Valvula);`. Las tres variables son BOOL; a la derecha, `Valvula` es el estado retenido antes de esta evaluación. En Ladder, el contacto lógico normalmente cerrado de `NivelAlto` corta antes de dos ramas en paralelo: `NivelBajo` y contacto de auto-mantenimiento `Valvula`. Es una bobina ordinaria que también escribe falso. La operación es equivalente en Ladder y ST. El contacto lógico NC no describe el cableado físico del sensor.
+
+Los tres niveles físicos válidos son bajo `(1,0)`, entre sensores `(0,0)` y alto `(0,1)`. Entre sensores, una válvula abierta permanece abierta y una cerrada permanece cerrada. El caso `(1,1)` no es una altura real y no aparece como fila; la ecuación da prioridad al alto aun ante esa discrepancia lógica. Se ilustra el retardo del scan al llegar al sensor alto: primero cae la orden calculada y después se actualiza la salida física. El movimiento del agua es ilustrativo y las escenas pueden mostrar condiciones distintas del banco. No se modela vaciado ni dinámica hidráulica real y el ejemplo no es un sistema de seguridad ni un diseño para instalación real.
 
 [IEC 61131-3:2025 (LD y ST)](https://webstore.iec.ch/en/publication/68533) · [AutomationDirect, PLC Scan Fundamentals](https://www.automationdirect.com/library/article/plc-scan-fundamentals?category=programmable-control) · [Ejemplo de programación Ladder del fabricante](https://www.automationdirect.com/clickplcs/clickplus/getting-started/programming) (referencia de lenguaje, no fuente del caso ni hardware de la animación).
 
 ## Plan visual
 
-1. Flujo de señal: entradas, PLC, válvula y tanque.
-2. PLC genérico en riel DIN: CPU, bornes DI/DO, LEDs PWR, RUN y ERR.
-3. Solicitud de llenado y permiso de nivel como señales distintas.
-4. Lectura y copia de entradas.
-5. Resaltado sucesivo de lectura, programa y salida.
-6. Dos contactos Ladder en serie.
-7. Bobina lógica, apertura de válvula y entrada de agua.
-8. El nivel llega al límite: DI1 cae antes que la copia y que DO0.
-9. La asignación booleana en ST.
+1. Entradas, PLC y válvula de un tanque.
+2. PLC genérico, CPU, riel DIN, DI/DO y PWR/RUN/ERR.
+3. Sensores de mínimo y máximo; sin mando humano.
+4. El agua está por debajo del mínimo antes de que se actualice la copia.
+5. Lectura, programa y salida física.
+6. Contacto de corte, arranque y rama en paralelo de auto-mantenimiento.
+7. Entre sensores, el chorro permanece activo si la válvula estaba abierta.
+8. Al llegar arriba, cambia DI1; el cierre llega al actualizar DO0.
+9. La misma regla en ST con estado anterior.
 10. Equivalencia Ladder/ST.
-11. Límites del modelo cíclico, no es una función de seguridad.
-12. Tabla de verdad y crédito musical.
+11. Alcance didáctico, no función de seguridad.
+12. Tres niveles físicos y dos estados previos posibles en el nivel intermedio; crédito musical.
 
 Guion canónico: `guion.srt`, 12 escenas × 6 s (72 s nominales). La sincronización montada depende de la voz. Las tomas seleccionadas van en `$SALIDA/seleccion`.
 
