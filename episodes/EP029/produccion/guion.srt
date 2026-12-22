@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:06,000
+¿Cómo mantiene un horno la temperatura que le pedís, sin dejar la calefacción al máximo?
+
+2
+00:00:06,000 --> 00:00:12,000
+El sensor mide la temperatura. El PLC la compara con la consigna y decide cuánta potencia pedir.
+
+3
+00:00:12,000 --> 00:00:18,000
+La acción proporcional responde al error de ahora: la diferencia entre lo que pedís y lo que mide el sensor.
+
+4
+00:00:18,000 --> 00:00:24,000
+La integral acumula el error en el tiempo. Así puede sostener potencia aunque la temperatura ya esté cerca.
+
+5
+00:00:24,000 --> 00:00:30,000
+La derivativa mira qué tan rápido cambia la medición. Si la temperatura sube rápido, tiende a moderar la salida.
+
+6
+00:00:30,000 --> 00:00:36,000
+En el PLC, los tres cálculos se repiten con un período fijo. Entre muestras, el modelo sostiene la última salida.
+
+7
+00:00:36,000 --> 00:00:42,000
+La potencia tiene un límite: entre cero y cien por ciento. ¿Qué pasa con la integral si ya tocamos el máximo?
+
+8
+00:00:42,000 --> 00:00:48,000
+El anti-windup frena la acumulación si empuja más hacia el límite. La deja actuar cuando ayuda a salir.
+
+9
+00:00:48,000 --> 00:00:54,000
+Mirá las dos curvas: con las mismas ganancias, el control de la integral cambia cuánto se pasa de la consigna.
+
+10
+00:00:54,000 --> 00:01:00,000
+En Ladder, un bloque PID puede recibir la consigna y la medición, y devolver el pedido de potencia.
+
+11
+00:01:00,000 --> 00:01:06,000
+En texto estructurado vemos el cálculo: error, derivada de la medición, integral condicional y límite de salida.
+
+12
+00:01:06,000 --> 00:01:12,000
+Acá todo es una simulación. Un horno real necesita ajuste, validación y protecciones térmicas independientes.
