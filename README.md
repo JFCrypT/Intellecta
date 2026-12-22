@@ -6,6 +6,10 @@ Intellecta es una plataforma de software para investigar, diseñar, producir y d
 
 La arquitectura está concebida para operar íntegramente en infraestructura online, sin depender de la disponibilidad de una computadora, servidor doméstico o dispositivo físico del propietario. En el piloto se trabaja con los recursos existentes de ChatGPT y el repositorio GitHub; se descartan nuevas suscripciones y no se ha elegido un runtime permanente. Los únicos destinos de publicación previstos son **Instagram Reels y TikTok**.
 
+## Identidad visual inicial
+
+La doble L es la primera marca oficial de Intellecta; podrá evolucionar con nuevas versiones. Los archivos originales de [perfil](assets/identidad/Intellecta_Imagen_Perfil.png) y [publicación inaugural](assets/identidad/Intellecta_Publicacion_Inaugural.png) se versionan como recursos de marca. No son videos ni evidencia de publicación. Los próximos renders de los temas actuales incorporan la imagen de perfil como marca del encabezado; los MP4 ya entregados no se modifican. Los renders y audios de episodios siguen excluidos de Git.
+
 ## Objetivos
 
 - Automatizar el proceso editorial y audiovisual, desde la detección de oportunidades hasta la producción, publicación y análisis de resultados.
