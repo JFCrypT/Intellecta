@@ -1,30 +1,42 @@
-# Catálogo piloto y hoja de ruta editorial
+# Catálogo editorial de Intellecta — v0.11 — preparación
 
-Objetivo: diez piezas originales de diferentes áreas antes de la etapa final de apertura de cuentas. El orden siguiente es una hipótesis de producción y puede modificarse por pedidos prioritarios, disponibilidad de fuentes, complejidad o resultados de calidad.
+29 episodios con IDs estables; catálogo inicial a completar antes de habilitar la operación autónoma, según la última instrucción del propietario. El estado de cada pieza se refiere a su versión vigente. **0/29 aprobados para publicación**. Hay material audiovisual histórico de 3 episodios; no equivale a versiones definitivas.
 
-| ID provisional | Área | Tema | Recurso científico visual | Estado |
-|---|---|---|---|---|
-| EP001 | Control | Péndulo invertido y PID | Simulación angular y acciones P, I, D | Vista previa v0.7; revisión v0.8 y narración pendiente |
-| EP002 | Electrónica | Circuitos RC, RL y RLC | Orden dinámico, EDO y amortiguamiento | Vista previa v0.7; narración pendiente |
-| EP003 | Matemáticas | Atractor de Lorenz | Trayectorias con condiciones iniciales cercanas | Candidato |
-| EP004 | Control | Filtro de Kalman | Estimación de posición con medición ruidosa | Candidato |
-| EP005 | Comunicaciones | Muestreo y aliasing | Señales vs. frecuencia de muestreo | Candidato |
-| EP006 | Informática | Búsqueda binaria | División de un intervalo ordenado | Candidato |
-| EP007 | IA | Descenso por gradiente | Optimización sobre superficie de pérdida | Candidato |
-| EP008 | Criptografía | Intercambio Diffie-Hellman | Exponenciación modular con ejemplo didáctico | Candidato |
-| EP009 | Sistemas embebidos | PWM | Variación de ciclo de trabajo | Candidato |
-| EP010 | Matemáticas | Método de Newton | Aproximación iterativa de una raíz | Candidato |
+| ID | Área | Tema | Recurso visual | Estado | Prioridad |
+|---|---|---|---|---|---|
+| EP001 | Control | Péndulo invertido y PID | Simulación, fuerzas y ganancias con unidades | Guion vigente y renderer; voz y música pendientes | Alta |
+| EP002 | Electrónica | Circuitos RC, RL y RLC | EDO, orden, estados, amortiguamiento | Guion vigente y renderer; voz y música pendientes | Alta |
+| EP003 | Matemáticas | Atractor de Lorenz | Trayectorias y sensibilidad a condiciones iniciales | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP004 | Control | Filtro de Kalman | Estimación con mediciones ruidosas | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP005 | Comunicaciones | Muestreo y aliasing | Señales y frecuencia de muestreo | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP006 | Informática | Búsqueda binaria | División de intervalo ordenado | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP007 | IA | Descenso por gradiente | Superficie de pérdida | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP008 | Criptografía | Intercambio Diffie-Hellman | Exponenciación modular didáctica | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP009 | Sistemas embebidos | PWM | Ciclo de trabajo | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP010 | Matemáticas | Método de Newton | Aproximación iterativa de raíz | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP011 | Matemáticas / control | Transformada de Laplace | Definición, EDO a álgebra, plano s y frecuencia | Guion vigente y renderer; voz y música pendientes | Alta |
+| EP012 | Matemáticas | Birch y Swinnerton-Dyer | Curvas elípticas y rangos | Guion editorial v0.11; render y narración pendientes | Máxima |
+| EP013 | Matemáticas | Hipótesis de Riemann | Primos, zeta y recta crítica | Guion editorial v0.11; render y narración pendientes | Máxima |
+| EP014 | Matemáticas | Navier–Stokes | Flujo y vorticidad | Guion editorial v0.11; render y narración pendientes | Máxima |
+| EP015 | Matemáticas | P vs. NP | Búsqueda frente a verificación | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP016 | Matemáticas | Conjetura de Hodge | Ciclos y clases de cohomología | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP017 | Matemáticas | Yang–Mills y salto de masa | Campos y espectro de energías | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP018 | Matemáticas | Conjetura de Poincaré | Lazos y geometría de variedades | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP019 | Ciberseguridad industrial | IT vs. OT | Oficina frente a planta industrial | Guion editorial v0.11; render y narración pendientes | Alta |
+| EP020 | Ciberseguridad industrial | Complejidad de OT | Disponibilidad, seguridad física y legado | Guion editorial v0.11; render y narración pendientes | Alta |
+| EP021 | Automatización / OT | PLC: qué es y cómo se programa | E/S, ciclo, Ladder y Structured Text | Guion editorial v0.11; render y narración pendientes | Alta |
+| EP022 | Ciberseguridad industrial | SCADA | Supervisión, alarmas, tendencias y consignas | Guion editorial v0.11; render y narración pendientes | Alta |
+| EP023 | Ciberseguridad industrial | Infraestructuras críticas | Servicios esenciales y dependencias | Guion editorial v0.11; render y narración pendientes | Alta |
+| EP024 | IA / matemáticas | IA y verificación formal | Enunciado, prueba, kernel y revisión | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP025 | Ciberseguridad industrial | ICS | PLC, RTU, DCS, HMI, SCADA y proceso | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP026 | Ciberseguridad industrial | Segmentación industrial | Zonas, conductos y DMZ | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP027 | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP028 | Ciberseguridad industrial | Safety vs. Security | Riesgos accidentales y deliberados | Guion editorial v0.11; render y narración pendientes | Normal |
+| EP029 | Automatización / control | PID en PLC | Horno, discretización, Ladder/ST y anti-windup | Guion editorial v0.11; render y narración pendientes | Alta |
 
-## Ampliación v0.8
+## Criterios de producción
 
-Se conservan los diez IDs originales; no se renumeran. Se añaden EP011 (Laplace, guion y renderer con ecuaciones v0.9), EP012–EP018 (los siete problemas del milenio), EP019–EP023 y EP025–EP028 (ciberseguridad industrial), EP024 (IA y verificación formal). Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md) para estados, fuentes y visualizaciones.
-
-Prioridad editorial automática inicial: EP012, EP013, EP014 (actualidad matemática), completar EP001 y EP002, EP011, EP019–EP023; los demás candidatos se conservan. Los pedidos manuales mantienen prioridad no expropiativa. Seleccionar diez piezas aprobadas para el lanzamiento, no limitar el catálogo a diez.
-
-Los candidatos salvo EP011 aún no tienen guiones completos ni producción aprobada. Los números no son compromisos de publicación. Cada tema requiere investigación específica, simulación original, storyboard, narración validada y control de calidad. Las fechas y costos de producción no se estiman como mediciones.
-
-Los pedidos ingresados en dashboard prevalecen sobre este orden para el siguiente trabajo; no se sustituirá un pedido desconocido por un tema del catálogo. El planificador temático general y el worker permanente aún no están activos.
-
-## Ampliación v0.9
-
-EP021: PLC, hardware, ciclo típico, programación Ladder y ST; guion ampliado. EP029: PID en PLC, control de temperatura, discretización, bloque de función en Ladder y algoritmo ST, saturación y anti-windup. Guion, ejemplo ST y simulación Python implementados; sin compilación de PLC, narración ni render. No se altera la prioridad de los anuncios matemáticos ni se renumeran episodios.
+- Resolver narración y música antes de completar los tres primeros casos implementados. Los tres anuncios matemáticos tienen máxima prioridad editorial; verificar fuentes y alcance antes de publicar, sin confundir anuncios con reconocimiento oficial. Ver [agenda científica](AGENDA_CIENTIFICA_v0.8.md).
+- Conservar IDs, aplicar los filtros científicos y audiovisuales a todos los episodios; priorizar pedidos manuales FIFO para el siguiente trabajo sin interrumpir uno activo.
+- El catálogo de software implementado no es todavía un motor capaz de producir cualquier tema. No sustituir pedidos por temas no solicitados.
+- Entrega única ZIP. Cada episodio contiene su guion, evidencias y medios locales en `episodes/EPxxx/`; nunca duplicar en una segunda carpeta.

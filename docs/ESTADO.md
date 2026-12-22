@@ -1,4 +1,4 @@
-# Estado de Intellecta · v0.7
+# Estado de Intellecta · v0.10 consolidada
 
 Fecha: 21/12/2026. Estado: prototipo, publicación real deshabilitada.
 
@@ -70,3 +70,17 @@ Evidencia v0.8: 72 pruebas superadas con archivos históricos presentes. Tres vi
 
 ### v0.9
 76 pruebas automatizadas superadas en el entorno remoto con árbol histórico reconstruido. EP011 revisado con 14 escenas y ecuaciones Mathtext; vista previa de 84 s decodificada. Música electro-funk a 128 BPM, muestra con voz histórica; diferencia RMS activa 21,74 dB. EP021 y EP029: guiones, ejemplo ST y simulación de horno, sin compilación de PLC ni video. El entorno no resuelve huggingface.co; no hay nueva voz. El workflow remoto existente incorpora pistas de voz y mezcla como artefactos de validación para revisión. Falta ejecutar en GitHub con los guiones nuevos, comprobar ASR, acento, licencia y calidad audiovisual. No hay despliegue productivo recurrente.
+
+### v0.10
+EP011: guion y renderer simplificados a ocho escenas; no se generó MP4 nuevo. Música synthwave: tres candidatos CC BY 4.0 documentados, no descargados ni escuchados. El motor musical anterior sigue siendo solo una herramienta de validación histórica, no una cortina aprobada. Voz nueva, mezcla definitiva, infraestructura recurrente y publicación siguen pendientes.
+
+
+### v0.10 consolidada
+Catálogo completo de 29 episodios, ninguno aprobado. Se archivan todos los videos recuperados y las muestras disponibles por episodio y versión. No se generaron nuevas voces ni nuevos renders. EP011 v0.10 solo dispone de guion y storyboard. El empaquetado no implica aprobación científica ni audiovisual.
+
+
+### v0.11 — preparación, no lanzamiento
+
+- Estructura única `episodes/EPxxx/`, sin carpeta paralela de audiovisuales. Medios ignorados por extensión; `final/` se reserva para entregas aprobadas.
+- Catálogo inicial obligatorio: 29 episodios completos. Música synthwave variada con mínimo diez pistas distintas aprobadas. Voz masculina rioplatense indispensable.
+- Los 29 guiones están presentes como material editorial; tres tienen renderer vigente. No se generó ninguna nueva narración ni MP4 final. Pesos inaccesibles en esta sesión; derechos de voz y pistas, escucha y QA pendientes. No desplegar ni publicar.

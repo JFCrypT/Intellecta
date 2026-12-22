@@ -1,0 +1,167 @@
+[
+  {
+    "id": "M01",
+    "titulo": "Electric Dreams",
+    "autor": "Scott Buckley",
+    "fuente": "https://www.scottbuckley.com.au/library/electric-dreams/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Verificar archivo, escucha, términos y atribución"
+  },
+  {
+    "id": "M02",
+    "titulo": "Neon",
+    "autor": "Scott Buckley",
+    "fuente": "https://www.scottbuckley.com.au/library/neon/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Verificar archivo, escucha, términos y atribución"
+  },
+  {
+    "id": "M03",
+    "titulo": "Twilight Echo",
+    "autor": "Scott Buckley",
+    "fuente": "https://www.scottbuckley.com.au/library/twilight-echo/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Verificar archivo, escucha, términos y atribución"
+  },
+  {
+    "id": "M04",
+    "titulo": "Initial Commit",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/initial-commit/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Generación IA declarada (Mureka); verificar cadena de derechos y escucha"
+  },
+  {
+    "id": "M05",
+    "titulo": "First Push",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/first-push/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Generación IA declarada (Mureka); verificar cadena de derechos y escucha"
+  },
+  {
+    "id": "M06",
+    "titulo": "Push to Origin",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/push-to-origin/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Generación IA declarada (Mureka); verificar cadena de derechos y escucha"
+  },
+  {
+    "id": "M07",
+    "titulo": "Smooth Rebase",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/smooth-rebase/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Generación IA declarada (Mureka); verificar cadena de derechos y escucha"
+  },
+  {
+    "id": "M08",
+    "titulo": "Detached Head Pursuit",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/detached-head-pursuit/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Generación IA declarada (Mureka); verificar cadena de derechos y escucha"
+  },
+  {
+    "id": "M09",
+    "titulo": "Upstream Drift",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/upstream-drift/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Generación IA declarada (Mureka); verificar cadena de derechos y escucha"
+  },
+  {
+    "id": "M10",
+    "titulo": "Nightly Build Sprint",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/nightly-build-sprint/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Generación IA declarada (Mureka); verificar cadena de derechos y escucha"
+  },
+  {
+    "id": "M11",
+    "titulo": "Merging to Main Branch",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/merging-to-main-branch/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Generación IA declarada (Mureka); verificar cadena de derechos y escucha"
+  },
+  {
+    "id": "M12",
+    "titulo": "Clean Commit Highway",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/clean-commit-highway/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Generación IA declarada (Mureka); verificar cadena de derechos y escucha"
+  },
+  {
+    "id": "M13",
+    "titulo": "Staging Area Sunset",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/staging-area-sunset/",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Generación IA declarada (Mureka); verificar cadena de derechos y escucha"
+  },
+  {
+    "id": "M14",
+    "titulo": "Newer Wave",
+    "autor": "Kevin MacLeod",
+    "fuente": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN2000024",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Verificar archivo, escucha, términos y atribución"
+  },
+  {
+    "id": "M15",
+    "titulo": "Equatorial Complex",
+    "autor": "Kevin MacLeod",
+    "fuente": "https://www.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN2300008",
+    "licencia": "CC BY 4.0 declarada",
+    "archivo": null,
+    "sha256": null,
+    "aprobada": false,
+    "observacion": "Verificar archivo, escucha, términos y atribución"
+  }
+]

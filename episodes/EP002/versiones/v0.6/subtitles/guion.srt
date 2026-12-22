@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:04,500
+¿Por qué la tensión no cambia de golpe?
+
+2
+00:00:04,500 --> 00:00:09,000
+Al cerrar el interruptor, circula corriente por la resistencia.
+
+3
+00:00:09,000 --> 00:00:13,500
+La tensión entre las placas sube de forma exponencial.
+
+4
+00:00:13,500 --> 00:00:18,000
+La resistencia y la capacidad fijan la constante de tiempo.
+
+5
+00:00:18,000 --> 00:00:22,500
+En una constante de tiempo, llega al sesenta y tres por ciento del valor final.
+
+6
+00:00:22,500 --> 00:00:27,000
+La corriente disminuye a medida que aumenta la tensión.
+
+7
+00:00:27,000 --> 00:00:31,500
+A cinco constantes de tiempo, supera el noventa y nueve por ciento.
+
+8
+00:00:31,500 --> 00:00:36,000
+Si aumentás la resistencia, la carga demora más.

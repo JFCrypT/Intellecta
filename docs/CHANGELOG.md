@@ -68,3 +68,21 @@
 - EP021 y EP029: guiones PLC y PID en LD/ST, simulación y código didáctico.
 - Workflow audiovisual exporta narración y mezcla para escucha.
 - 76 pruebas superadas; voz nueva y aprobación perceptiva pendientes.
+
+## v0.10
+- Identidad musical synthwave variada; retiro editorial de las cortinas previas.
+- EP011: ocho escenas con definición, ejemplo RC, álgebra, RLC y respuesta frecuencial; guion y renderer nuevos, preservando v0.9.
+- Catálogo musical candidato y reglas de atribución y rotación.
+
+
+## v0.10 consolidada
+- Entrega única acumulativa desde v0.1 hasta v0.10; inventario audiovisual con hashes y metadatos.
+- Tabla editorial unificada de 29 episodios; `audiovisuales/` excluida de Git.
+- Sin cambios al motor de producción ni nuevos renders.
+
+
+### v0.11 — preparación, no lanzamiento
+
+- Estructura única `episodes/EPxxx/`, sin carpeta paralela de audiovisuales. Medios ignorados por extensión; `final/` se reserva para entregas aprobadas.
+- Catálogo inicial obligatorio: 29 episodios completos. Música synthwave variada con mínimo diez pistas distintas aprobadas. Voz masculina rioplatense indispensable.
+- Los 29 guiones están presentes como material editorial; tres tienen renderer vigente. No se generó ninguna nueva narración ni MP4 final. Pesos inaccesibles en esta sesión; derechos de voz y pistas, escucha y QA pendientes. No desplegar ni publicar.

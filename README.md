@@ -98,15 +98,18 @@ La audiencia y las plataformas componen la planta de un sistema adaptativo: las 
 Intellecta/
 ├── .github/workflows/        # Validaciones remotas de software y audiovisual
 ├── docs/                     # Arquitectura, decisiones, operación y estado
-├── episodes/                 # Evidencias versionadas de producción
+├── episodes/                 # Guiones, versiones, evidencias y medios por episodio
 │   ├── EP001/                # Péndulo invertido y control PID
-│   └── EP002/                # Circuitos RC, RL y RLC
+│   ├── EP002/                # Circuitos RC, RL y RLC
+│   ├── EP011/                # Transformada de Laplace
+│   ├── EP021/                # PLC y programación
+│   └── EP029/                # PID en PLC
 ├── references/               # Referencia audiovisual (no incluida en Git)
 ├── scripts/                  # Preparación y automatización de entornos remotos
 ├── src/
 │   ├── operacion/            # Persistencia, cola y dashboard
 │   ├── produccion/           # Catálogo temático, montaje y validación audiovisual
-│   ├── audio/                # Cortina original y mezcla con ducking
+│   ├── audio/                # Mezcla con ducking y catálogo synthwave (pendiente de aprobación)
 │   ├── voz/                  # Síntesis, montaje y reconocimiento
 │   └── render.py             # Primer motor procedural
 ├── tests/                    # Pruebas automatizadas
@@ -115,7 +118,7 @@ Intellecta/
 └── requirements-operacion.txt # Supervisión y pruebas de operación
 ```
 
-Los videos, audios, pesos de modelos, bases operativas, credenciales y archivos temporales no se versionan en Git. Las versiones de guion, metadatos, comprobaciones de calidad, referencias, resultados y documentación sí se conservan. Los medios se entregan por separado hasta validar almacenamiento remoto durable.
+Cada episodio reúne su guion, recursos y versiones en `episodes/EPxxx/`. Los MP4 y audios generados permanecen en esa misma estructura local y están excluidos de Git por extensión. Los resultados finales futuros se guardarán en `episodes/EPxxx/final/`, también ignorada. Los pesos, credenciales y bases operativas se mantienen fuera de Git. El catálogo piloto exige los 29 videos completos, voz masculina rioplatense, música synthwave (mínimo diez pistas distintas aprobadas) y subtítulos sincronizados. Se entrega un único ZIP por versión; la generación recurrente y entrega automática no están implementadas.
 
 ## Validación y ejecución
 
@@ -140,7 +143,7 @@ El último comando importa la evidencia real archivada y ejecuta un escenario fi
 - [Operación remota](docs/OPERACION.md): instalación remota, validación y supervisión.
 - [Infraestructura online](docs/INFRAESTRUCTURA.md): distinción entre integración continua y producción, criterios de elección y costos.
 - [Pedidos prioritarios](docs/PEDIDOS_PRIORITARIOS.md): prompts manuales, reglas de cola e integración del dashboard.
-- [Catálogo piloto](docs/CATALOGO.md): episodios y candidatos de producción.
+- [Catálogo editorial](docs/CATALOGO.md): tabla completa de 29 episodios, estados y prioridades.
 - [Identidad audiovisual y duración](docs/IDENTIDAD_AUDIOVISUAL.md).
 - [Agenda científica y editorial v0.8](docs/AGENDA_CIENTIFICA_v0.8.md).
 - [Revisión científica de episodios](docs/REVISION_EPISODIOS_v0.7.md).
@@ -150,6 +153,14 @@ El último comando importa la evidencia real archivada y ejecuta un escenario fi
 
 ## Estado de desarrollo
 
-Intellecta se encuentra en fase de prototipo funcional. Ya se han ejecutado remotamente pruebas de animación, síntesis vocal experimental, montaje y controles técnicos del primer video. El catálogo de software incluye péndulo invertido con PID, circuitos RC/RL/RLC y transformada de Laplace con ecuaciones animadas; se conservan los casos históricos. La agenda prioriza los tres anuncios matemáticos de 2026 y amplía la cobertura de los siete problemas del milenio y de ciberseguridad industrial. Las revisiones audiovisuales tienen guiones y música original de estilo electro-funk instrumental; las narraciones nuevas siguen pendientes. Se incorporaron guiones de PLC y programación PID en Ladder/ST, con simulación didáctica y sin validación en hardware. La cola y la supervisión son prototipos de integración, sin publicación real. La aprobación audiovisual, los derechos de uso comercial y la infraestructura recurrente siguen siendo condiciones de lanzamiento.
+Intellecta se encuentra en fase de prototipo funcional. Ya se han ejecutado remotamente pruebas de animación, síntesis vocal experimental, montaje y controles técnicos del primer video. El catálogo de software incluye péndulo invertido con PID, circuitos RC/RL/RLC y transformada de Laplace con ecuaciones animadas; se conservan los casos históricos. La agenda prioriza los tres anuncios matemáticos de 2026 y amplía la cobertura de los siete problemas del milenio y de ciberseguridad industrial. La identidad sonora vigente es synthwave instrumental variada, con pistas originales o de licencia comercial comprobada y voz masculina rioplatense en primer plano. Las cortinas anteriores quedan descartadas para publicación; la selección musical y las narraciones nuevas siguen pendientes. La divulgación prioriza una idea por video, ecuaciones esenciales legibles y demostraciones visuales; el desarrollo exhaustivo queda para materiales complementarios. Se incorporaron guiones de PLC y programación PID en Ladder/ST, con simulación didáctica y sin validación en hardware. La cola y la supervisión son prototipos de integración, sin publicación real. La aprobación audiovisual, los derechos de uso comercial y la infraestructura recurrente siguen siendo condiciones de lanzamiento.
 
 No se han creado cuentas de publicación, contratado servicios pagos ni activado Modal. Las tareas acotadas soportadas por ChatGPT se evaluarán como mecanismo de apoyo editorial; no se supone que equivalgan a un servidor permanente o a una API ilimitada. El repositorio privado se utiliza para desarrollo; el funcionamiento autónomo de producción se habilitará únicamente tras validar todos los requisitos científicos, técnicos, legales y operativos.
+
+## Entregas y catálogo inicial
+
+Antes de iniciar la operación autónoma deben completarse y aprobarse los 29 episodios iniciales. Actualmente ninguno está aprobado; existen videos históricos de EP001, EP002 y EP011. Una vez validado el sistema, el objetivo es entregar semanalmente un ZIP único con videos nuevos, eventuales cambios del sistema y un informe de producción y métricas, sin solicitud manual. La periodicidad y notificación deberán verificarse antes de habilitarlas.
+
+### Estado de la preparación v0.11
+
+Entrega parcial: 29 guiones presentes, 3 renderers vigentes y 15 pistas musicales candidatas, ninguna aprobada. No se han producido narraciones nuevas ni videos finales. Ver `docs/evidencias/v0.11/bloqueos.md`. Para actualizar desde la v0.10 consolidada, ejecutar `python3 scripts/unificar_episodios.py` una sola vez tras descomprimir. El script solo mueve archivos existentes, comprueba SHA-256 y conserva conflictos; no ejecuta inferencia ni render en la computadora del propietario.

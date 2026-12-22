@@ -30,3 +30,19 @@ secrets/
 *.mp4
 *.wav
 *.mp3
+
+# Medios finales y respaldos de versiones anteriores
+/episodes/*/final/
+/references/muestras_historicas/
+/references/referencia/
+/audiovisuales/
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.webm
+*.mov
+*.mkv
+*.avi
+/references/respaldo_migracion/
+/references/musica/

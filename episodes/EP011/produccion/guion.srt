@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:06,000
+¿Sabías que podés resolver una ecuación diferencial usando álgebra? Mirá este circuito.
+
+2
+00:00:06,000 --> 00:00:12,000
+Laplace transforma una señal del tiempo a una variable compleja, llamada ese.
+
+3
+00:00:12,000 --> 00:00:18,000
+La primera derivada se convierte en una multiplicación por ese. La segunda, por ese al cuadrado.
+
+4
+00:00:18,000 --> 00:00:24,000
+Para calcular cómo se carga un capacitor, normalmente partimos de una ecuación diferencial.
+
+5
+00:00:24,000 --> 00:00:30,000
+Aplicamos Laplace. Fijate: desaparecen las derivadas. Solo tenemos que despejar la incógnita.
+
+6
+00:00:30,000 --> 00:00:36,000
+Con la transformada inversa recuperamos la curva de carga. No necesitamos resolver directamente la ecuación diferencial.
+
+7
+00:00:36,000 --> 00:00:42,000
+En un circuito con dos estados independientes, aparece un polinomio de segundo grado.
+
+8
+00:00:42,000 --> 00:00:48,000
+Evaluando sobre el eje imaginario, vemos qué frecuencias deja pasar. Cambiar de dominio cambia nuestra forma de entender el sistema.

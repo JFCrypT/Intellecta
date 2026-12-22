@@ -132,3 +132,17 @@ La síntesis usa Orpheus male; los resultados no se consideran aprobados por com
 ## v0.9 — prioridad voz
 
 Tras aplicar el ZIP sobre v0.8, verificar presupuesto efectivo y cuota disponible. Ejecutar una única validación de software end-to-end para EP011: `gh workflow run validacion-audiovisual.yml --ref main -f confirmar=true -f tema=transformada_laplace`. Consultar `gh run list --workflow validacion-audiovisual.yml --limit 3`, observar `gh run watch ID --exit-status` y descargar con `gh run download ID -n evidencia-audiovisual -D build/evidencia-v09`. Los artefactos se conservan un día; revisar narracion.wav, mezcla.wav, seleccion.json, validacion.json y MP4 si existen. Si falla, consultar `gh run view ID --log-failed`; no lanzar en bucle. El workflow valida software, no es servicio de producción. No requiere inferencia local ni nuevas suscripciones.
+
+## v0.10
+El caso transformada_laplace apunta al nuevo guion de ocho escenas. La validación audiovisual existente todavía utiliza el motor musical histórico, no una pista synthwave aprobada. No considerar su salida lista para publicación. No lanzar nuevas pruebas de render solo para evaluar música hasta incorporar y revisar una pista autorizada.
+
+
+## Entrega única
+Descomprimir el ZIP en la raíz del repositorio. `audiovisuales/` está ignorada; no usar `git add -f` para los medios. Las rutas históricas de los fixtures se conservan para pruebas de regresión. Comprobar que `git ls-files -- audiovisuales/` no devuelve rutas. Si existen medios ya indexados de versiones anteriores, `.gitignore` no los desindexa por sí solo. No hay entrega semanal automatizada todavía.
+
+
+### v0.11 — preparación, no lanzamiento
+
+- Estructura única `episodes/EPxxx/`, sin carpeta paralela de audiovisuales. Medios ignorados por extensión; `final/` se reserva para entregas aprobadas.
+- Catálogo inicial obligatorio: 29 episodios completos. Música synthwave variada con mínimo diez pistas distintas aprobadas. Voz masculina rioplatense indispensable.
+- Los 29 guiones están presentes como material editorial; tres tienen renderer vigente. No se generó ninguna nueva narración ni MP4 final. Pesos inaccesibles en esta sesión; derechos de voz y pistas, escucha y QA pendientes. No desplegar ni publicar.

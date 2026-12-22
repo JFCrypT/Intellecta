@@ -1,6 +1,18 @@
 # Identidad audiovisual y duración
 
-Decisión vigente v0.9 (21/12/2026): narrador masculino rioplatense sin clonación, cortina instrumental original y subtítulos. La música es un componente de producción, no un sustituto de la voz. El módulo `src/audio/musica.py` sintetiza una cortina electro-funk a 128 BPM, centro tonal mayor, bajo sincopado, bombo, caja, hi-hats y stabs de sintetizador sin muestras de terceros. Reemplaza las versiones v0.7 y v0.8 por falta de energía percibida por el propietario. La envolvente de actividad vocal atenúa el fondo, con anticipación y liberación suavizadas. Se conserva la voz como prioridad. Objetivo inicial de narración alrededor de −16 LUFS y música 18–24 dB por debajo durante el habla; medir y ajustar perceptivamente. El montaje aplica loudnorm con techo objetivo −1,5 dBTP, pero debe comprobarse el pico del AAC final. No se afirma una aprobación perceptiva ni garantía de ausencia de reclamos automatizados.
+## Política vigente v0.10
+
+Synthwave instrumental variada, retrofuturista, dinámica y luminosa. Se descartan las cortinas v0.7–v0.9 para publicación; permanecen como evidencia histórica y recurso de pruebas de software. Priorizar pistas profesionales con derechos comerciales verificados para Instagram y TikTok, sin nuevas suscripciones. Alternar pistas y evitar repeticiones consecutivas; registrar título, autor, licencia, URL de origen, versión, atribución, fragmento, ajustes y evaluación de mezcla. No usar música sin licencia comprobada ni asumir que una licencia evita reclamos automáticos. Mantener la voz masculina rioplatense por encima de la música; ducking, control de pico y escucha del montaje completo.
+
+Divulgación antes que clase: gancho visual inmediato, una idea central, ecuaciones indispensables y no más de dos expresiones principales por escena como pauta inicial. Mostrar la definición cuando es relevante y explicar el beneficio mediante un ejemplo visual. Evitar derivaciones exhaustivas, pantallas densas y duración artificial. Guion y narración antes del montaje definitivo.
+
+EP011 v0.10: ocho escenas, 48 s nominales antes de ajustar a voz; definición integral, regla de derivación con estado inicial nulo, RC, despeje algebraico, curva temporal, polinomio RLC y respuesta frecuencial. No se ha generado nueva voz ni montaje definitivo.
+
+Ver [catálogo musical candidato](MUSICA_SYNTHWAVE.md).
+
+## Historial de decisiones
+
+Antecedente v0.9 (21/12/2026): narrador masculino rioplatense sin clonación, cortina instrumental original y subtítulos. La música es un componente de producción, no un sustituto de la voz. El módulo `src/audio/musica.py` sintetiza una cortina electro-funk a 128 BPM, centro tonal mayor, bajo sincopado, bombo, caja, hi-hats y stabs de sintetizador sin muestras de terceros. Reemplaza las versiones v0.7 y v0.8 por falta de energía percibida por el propietario. La envolvente de actividad vocal atenúa el fondo, con anticipación y liberación suavizadas. Se conserva la voz como prioridad. Objetivo inicial de narración alrededor de −16 LUFS y música 18–24 dB por debajo durante el habla; medir y ajustar perceptivamente. El montaje aplica loudnorm con techo objetivo −1,5 dBTP, pero debe comprobarse el pico del AAC final. No se afirma una aprobación perceptiva ni garantía de ausencia de reclamos automatizados.
 
 ## Duración
 

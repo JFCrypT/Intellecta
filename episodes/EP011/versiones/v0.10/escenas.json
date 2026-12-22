@@ -1,0 +1,34 @@
+[
+  {
+    "titulo": "¿DERIVADAS O ÁLGEBRA?",
+    "formula": "Un mismo problema, dos formas de verlo."
+  },
+  {
+    "titulo": "CAMBIÁ DE PUNTO DE VISTA",
+    "formula": "Definición de la transformada unilateral, si converge."
+  },
+  {
+    "titulo": "EL TRUCO",
+    "formula": "Con condiciones iniciales nulas."
+  },
+  {
+    "titulo": "UN EJEMPLO FÍSICO",
+    "formula": "RC serie, capacitor inicialmente descargado."
+  },
+  {
+    "titulo": "AHORA ES ÁLGEBRA",
+    "formula": "Sin derivadas: basta factorizar y despejar."
+  },
+  {
+    "titulo": "VOLVEMOS AL TIEMPO",
+    "formula": "Ejemplo: escalón de 5 V, RC = 1 s."
+  },
+  {
+    "titulo": "TAMBIÉN FUNCIONA EN RLC",
+    "formula": "Segundo orden, condiciones iniciales nulas."
+  },
+  {
+    "titulo": "EL MISMO SISTEMA, OTRA MIRADA",
+    "formula": "Respuesta en frecuencia del RC estable."
+  }
+]

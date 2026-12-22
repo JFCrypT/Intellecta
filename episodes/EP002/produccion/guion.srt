@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:06,000
+¿Por qué algunos circuitos responden lentamente y otros pueden oscilar?
+
+2
+00:00:06,000 --> 00:00:12,000
+La clave está en los elementos que almacenan energía y en sus estados independientes.
+
+3
+00:00:12,000 --> 00:00:18,000
+En un circuito RC serie, el capacitor almacena energía en su campo eléctrico.
+
+4
+00:00:18,000 --> 00:00:24,000
+Su tensión evoluciona según una ecuación diferencial de primer orden.
+
+5
+00:00:24,000 --> 00:00:30,000
+La constante de tiempo es resistencia por capacitancia.
+
+6
+00:00:30,000 --> 00:00:36,000
+En un circuito RL serie, el inductor almacena energía en su campo magnético.
+
+7
+00:00:36,000 --> 00:00:42,000
+La corriente también satisface una ecuación diferencial de primer orden.
+
+8
+00:00:42,000 --> 00:00:48,000
+Ahora la constante de tiempo es inductancia dividida por resistencia.
+
+9
+00:00:48,000 --> 00:00:54,000
+Un circuito RLC serie combina dos estados: tensión del capacitor y corriente del inductor.
+
+10
+00:00:54,000 --> 00:01:00,000
+Al eliminar la corriente, aparece una derivada segunda de la tensión.
+
+11
+00:01:00,000 --> 00:01:06,000
+La resistencia modifica el amortiguamiento: puede haber oscilaciones o una respuesta sin ellas.
+
+12
+00:01:06,000 --> 00:01:12,000
+El orden es la cantidad de estados dinámicos independientes, no la cantidad de resistencias.
+
+13
+00:01:12,000 --> 00:01:18,000
+Contar capacitores e inductores sirve si sus estados son independientes.
+
+14
+00:01:18,000 --> 00:01:24,000
+En estos circuitos ideales, RC y RL son de primer orden; RLC, de segundo.
