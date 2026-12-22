@@ -4,7 +4,7 @@ Decisión del propietario, 22/12/2026 16:02 AR: incorporar imágenes educativas 
 
 ## Ritmo y flujo
 
-- Tres videos finales publicados en las redes autorizadas, una lámina; repetir. EP030 ya está aprobado y en producción, no interrumpirlo ni iniciar la lámina antes de su cierre. Transición: como ya se verificaron tres videos y EP030 está en marcha, publicar la primera lámina tras EP030; después reiniciar contador de tres videos. No alterar el orden de episodios ni la regla de trabajar de a una pieza.
+- Tres videos finales publicados en las redes autorizadas, una lámina; repetir. EP030 ya está aprobado y en producción, no interrumpirlo ni iniciar la lámina antes de su cierre. Transición: como ya se verificaron tres videos y EP030 está en marcha, publicar la primera lámina tras EP030; después reiniciar contador de tres videos. No alterar el orden de episodios. Excepción gráfica explícita del propietario 16:08 AR: después de terminar y publicar EP030, producir y respaldar todas las láminas candidatas CS001–CS013 del catálogo (con QA científico y visual independiente), mostrarlas para aprobación privada en tandas manejables o una presentación inequívoca por ID y versión, y mantener las aprobadas en reserva. No iniciar este lote antes de cerrar EP030. La reserva no es autorización para publicar todas juntas: publicar una sola lámina después de cada tres videos, empezando CS001 tras la transición de EP030. Las no aprobadas se corrigen y se muestran otra vez; no saltar el orden sin decisión del propietario. No pedir otra aprobación rutinaria de la pieza aprobada cuando llegue su turno, salvo cambios materiales. El lote gráfico no habilita producir varios videos simultáneamente.
 - El primer cheat sheet y cada versión visual nueva se presentan privadamente al propietario antes de publicación; luego QA técnico, diseño, legibilidad, originalidad, derechos, etiquetado cuando corresponda y publicación autónoma en Instagram y TikTok (imagen/foto, no simular un video ni dar por verificado un envío no confirmado). Verificar modalidad, relación de aspecto y límites reales de la integración gratuita; si una publicación o formato falla, registrar el impedimento e investigar alternativa oficial. No duplicar.
 - Conservar la paleta y marca de Intellecta, jerarquía, lectura móvil, poco texto y fórmulas nítidas. Una sola lámina legible o carrusel original de un tema cuando haga falta (cuenta como una pieza), con fuentes documentadas. Generar diagramas vectoriales/calculados; no confiar a generación de imágenes la exactitud de esquemas o fórmulas. Distinguir fórmulas de rótulos y resultados de código. QA de cada bloque antes de publicación.
 - IDs CS001, CS002... independientes de los EPxxx. No cuentan para los 29 videos ni para la entrega de ZIP de cada cinco videos. Versionar código, fuentes y metadatos; conservar PNG originales/finales en respaldo privado y entregar por separado cuando se aprueben, no subir productos gráficos de las piezas a GitHub. Medir guardados/alcance o vistas, compartidos y conversión según datos reales; no comparar directamente retención de video e imagen.
@@ -19,15 +19,16 @@ Los IDs iniciales fueron propuestas sin producción ni publicación; se fijan ah
 | CS001 | Filtros activos paso a paso | Primer, segundo, cuarto y octavo orden; pasa bajos, pasa altos, pasa banda, rechaza banda; intuición de capacitores, esquemáticos, cascadas, Butterworth vs. Chebyshev I. |
 | CS002 | Amplificadores operacionales | Configuraciones principales, esquema, ganancia/salida y aplicación; hipótesis ideal y alimentación/saturación. |
 | CS003 | Tabla de transformadas de Laplace | Tabla clásica de funciones elementales y pares; propiedades, condiciones y unidades donde correspondan. |
-| CS004 | PID y Ziegler–Nichols | Forma ideal/paralela; dos procedimientos, reglas separadas, unidades y límites. |
-| CS005 | PLC: Ladder y ST | Contactos NO/NC, bobina, memoria, lógica booleana y equivalencias de ejemplo. |
-| CS006 | Compuertas lógicas | Símbolo, expresión, tabla de verdad y operación: AND, OR, XOR, NOT y complementarias. |
-| CS007 | Circuitos RC, RL y RLC | Ecuaciones, constantes de tiempo, respuesta temporal y criterios de amortiguamiento. |
-| CS008 | PWM | Período, frecuencia, duty cycle, valor medio en señal ideal; limitaciones. |
-| CS009 | UART, SPI, I²C y CAN | Señales, topología, sincronismo, diferencias y ejemplos. |
-| CS010 | Criptografía | Simétrica, asimétrica, intercambio de claves: objetivos, primitivas y usos; no equivalencias engañosas. |
-| CS011 | TCP/IP | Capas, protocolos, unidades de datos y recorrido de una comunicación. |
-| CS012 | Activaciones en redes neuronales | Sigmoide, tanh, ReLU y otras: expresión, gráfica, derivada y aplicaciones típicas. |
+| CS004 | Sistemas de primer y segundo orden | Modelos canónicos, ecuación característica y polos, constante de tiempo, frecuencia natural, frecuencia amortiguada, coeficiente de amortiguamiento y respuestas al escalón. |
+| CS005 | PID y Ziegler–Nichols | Forma ideal/paralela; dos procedimientos, reglas separadas, unidades y límites. |
+| CS006 | PLC: Ladder y ST | Contactos NO/NC, bobina, memoria, lógica booleana y equivalencias de ejemplo. |
+| CS007 | Compuertas lógicas | Símbolo, expresión, tabla de verdad y operación: AND, OR, XOR, NOT y complementarias. |
+| CS008 | Circuitos RC, RL y RLC | Ecuaciones, constantes de tiempo, respuesta temporal y criterios de amortiguamiento. |
+| CS009 | PWM | Período, frecuencia, duty cycle, valor medio en señal ideal; limitaciones. |
+| CS010 | UART, SPI, I²C y CAN | Señales, topología, sincronismo, diferencias y ejemplos. |
+| CS011 | Criptografía | Simétrica, asimétrica, intercambio de claves: objetivos, primitivas y usos; no equivalencias engañosas. |
+| CS012 | TCP/IP | Capas, protocolos, unidades de datos y recorrido de una comunicación. |
+| CS013 | Activaciones en redes neuronales | Sigmoide, tanh, ReLU y otras: expresión, gráfica, derivada y aplicaciones típicas. |
 
 ## CS001 · Filtros activos (primero)
 
@@ -46,3 +47,7 @@ Conservar referencias y scripts calculados/simulaciones en Git, imágenes finale
 ## CS003 · Tabla de Laplace (tercero)
 
 Tabla clásica de transformadas elementales: impulso de Dirac, escalón unitario, constante, potencia entera, exponencial, seno, coseno, seno/coseno hiperbólico y combinaciones útiles con exponencial. Añadir propiedades básicas (linealidad, derivación, integración, desplazamiento temporal y en s) y condiciones de existencia/ROC para transformada unilateral donde sea relevante; distinguir u(t) y δ(t). Fórmulas legibles y verificadas, sin abarrotar la tabla. 
+
+## CS004 · Sistemas de primer y segundo orden (cuarto)
+
+Indicación expresa del propietario, 22/12, 16:07 AR. Modelo de primer orden G(s)=K/(τs+1): ganancia estática K, constante de tiempo τ, denominador y polo −1/τ; escalón y significado del 63,2 %. Modelo estándar de segundo orden sin ceros G(s)=Kωn²/(s²+2ζωn s+ωn²): identificar K, ωn [rad/s], ζ adimensional y términos de la ecuación característica. Mostrar polos en el plano s para ζ=0, 0<ζ<1, ζ=1 y ζ>1, y respuestas correspondientes; aclarar casos de estabilidad, ωd=ωn√(1−ζ²) solo para caso subamortiguado y relaciones de desempeño cuando aplican. Distinguir frecuencia natural de amortiguada y frecuencia en Hz, no sustituir parámetros con unidades incorrectas. Apoyar en Ogata y simulaciones propias comparadas, QA de fórmulas. También tema de video EP033 solicitado, no altera las prioridades anteriores.

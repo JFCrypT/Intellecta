@@ -135,3 +135,11 @@ El propietario indicó publicar imágenes educativas estilo cheat sheet además 
 ## 2026-12-22, 16:05–16:06 AR · Orden definitivo inicial de cheat sheets
 
 El propietario fijó primero filtros activos (CS001), después amplificadores operacionales (CS002) y tercero tabla clásica de transformadas de Laplace (CS003). CS001 cubre primer/segundo/cuarto/octavo orden, los cuatro tipos, interpretación física de C, esquemas correctos y cascadas, Butterworth y Chebyshev I. Se prioriza carrusel legible y paso a paso. Los IDs eran propuestas sin producción: se fijó numeración nueva antes de generar piezas. No alterar EP030. Ver alcance completo en CATALOGO_CHEATSHEETS.md.
+
+## 2026-12-22, 16:07 AR · Sistemas de primer y segundo orden
+
+El propietario pidió agregar el tema de modelos de primer y segundo orden como video y confirmó que sea el cuarto cheat sheet. CS004 queda reservado a modelos canónicos, función de transferencia, ecuación característica, frecuencia natural y amortiguada, amortiguamiento, constante de tiempo, polos y respuesta al escalón. EP033 adicional pendiente, al final de la cola de videos existente, sin iniciar; no altera el hito 29. Los CS anteriores eran propuestas que aún no tenían producción; se ajustan los IDs desde el quinto en adelante antes de publicar. Prioridad de láminas: filtros activos, operacionales, tabla de Laplace, modelos de primer y segundo orden.
+
+## 2026-12-22, 16:08 AR · Reserva completa de cheat sheets
+
+El propietario indicó terminar el video activo EP030, luego generar todos los cheat sheets de la lista y mostrárselos para aprobación, dejando los aprobados disponibles. Se autoriza preparar un lote de láminas (CS001–CS013) después de cerrar EP030; cada pieza tiene QA, hashes y aprobación visual propios, sin copiar diseños ni generar/publicar contenidos falsos. Una vez lista la reserva, conservar cadencia de tres videos y una lámina, sin publicar el lote todo junto. Esta excepción para preparación de imágenes no altera la producción secuencial de videos ni los conteos de entregas de cinco videos.
