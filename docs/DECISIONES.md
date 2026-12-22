@@ -143,3 +143,7 @@ El propietario pidió agregar el tema de modelos de primer y segundo orden como 
 ## 2026-12-22, 16:08 AR · Reserva completa de cheat sheets
 
 El propietario indicó terminar el video activo EP030, luego generar todos los cheat sheets de la lista y mostrárselos para aprobación, dejando los aprobados disponibles. Se autoriza preparar un lote de láminas (CS001–CS013) después de cerrar EP030; cada pieza tiene QA, hashes y aprobación visual propios, sin copiar diseños ni generar/publicar contenidos falsos. Una vez lista la reserva, conservar cadencia de tres videos y una lámina, sin publicar el lote todo junto. Esta excepción para preparación de imágenes no altera la producción secuencial de videos ni los conteos de entregas de cinco videos.
+
+## 2026-12-22, 16:10 AR · Insertar álgebra de bloques antes de modelos
+
+El propietario solicitó álgebra de bloques antes de modelos de sistemas. Orden de láminas: CS001 filtros activos, CS002 operacionales, CS003 Laplace, CS004 álgebra de bloques, CS005 modelos de primer/segundo orden. El resto de IDs gráficos propuestos sin producción se desplaza; reserva pasa a 14. Añadir EP034 (álgebra de bloques) inmediatamente antes del EP033 en la cola de videos pendiente. No iniciar nuevas piezas antes del cierre de EP030. Cadencia 3+1 y reserva gráfica completa se mantienen.

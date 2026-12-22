@@ -6,7 +6,7 @@
 
 Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021 y EP032 están publicados en ambos destinos. EP030 es el único activo; EP029 se difiere hasta nueva indicación, con el PR #37 preservado.
 
-EP021 → EP032 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP033. EP029 queda diferido fuera de la cola automática.
+EP021 → EP032 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP034 → EP033. EP029 queda diferido fuera de la cola automática.
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
@@ -46,7 +46,8 @@ EP021 → EP032 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → 
 |---|---|---|---|---|
 | EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de PID | Dos métodos según Ogata, con ejemplos independientes: curva en S y tangente; lazo P (Ki=Kd=0), oscilación sostenida, Ku y Tu, cálculo posterior de ganancias PID. | Activo: visual aprobado y [música seleccionada](../episodes/EP030/produccion/FUENTES_Y_DERECHOS.md); sin corte final ni QA aprobados |
 | EP031 | Electrónica | Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | Comparar bandas de paso y rechazo y respuestas en frecuencia; ejemplos por validar al producir. | Pendiente nuevo, sin guion ni render; al final del orden vigente. |
-| EP033 | Control | Modelos de sistemas de primer y segundo orden | Funciones de transferencia canónicas, términos de la ecuación característica, polos, K, τ, ωn, ζ, ωd y respuestas; vínculo con CS004 | Pendiente adicional fuera del hito 29, al final del orden vigente; no iniciado. |
+| EP034 | Control | Álgebra de bloques y reducción de diagramas | Serie, paralelo, lazos con signos, mover sumadores y puntos de toma, ejemplo de reducción paso a paso; vínculo CS004 | Pendiente adicional fuera del hito 29, antes de EP033; no iniciado. |
+| EP033 | Control | Modelos de sistemas de primer y segundo orden | Funciones de transferencia canónicas, términos de la ecuación característica, polos, K, τ, ωn, ζ, ωd y respuestas; vínculo con CS005 | Pendiente adicional fuera del hito 29, al final del orden vigente; no iniciado. |
 | EP032 | Automatización / control | El mismo tanque en Ladder y ST, sin PID | Programar contactos, ramas, memoria y salida; ST equivalente del tanque de EP021 | [QA final aprobado](../episodes/EP032/produccion/QA_FINAL_EP032.md), [publicado en ambas redes](../episodes/EP032/produccion/PUBLICACION.json); adicional fuera del hito 29 |
 
 ## Criterios de producción
