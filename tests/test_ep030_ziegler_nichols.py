@@ -35,7 +35,14 @@ class TestZN(unittest.TestCase):
 
     def test_visual_y_cobertura(self):
         self.assertEqual(len(v.CUES),len(v.HEAD))
-        self.assertEqual(v.DURATION,72)
+        self.assertEqual(v.DURATION,78)
         for j,c in enumerate(v.CUES):
             self.assertEqual(v.frame(6*j+3).size,(1080,1920))
             self.assertLessEqual(len(wrap(c[2],780,42)),4)
+
+    def test_metodos_separados(self):
+        self.assertTrue(all("Método 1" in v.HEAD[i][0] for i in range(1,5)))
+        self.assertTrue(all("Método 2" in v.HEAD[i][0] for i in range(5,9)))
+        self.assertIn("CURVA DE REACCIÓN",v.HEAD[4][1])
+        self.assertIn("GANANCIA ÚLTIMA",v.HEAD[8][1])
+        self.assertTrue(v.HEAD[10][0].startswith("Ahora: comparación"))
