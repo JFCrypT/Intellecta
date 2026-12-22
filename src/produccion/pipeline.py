@@ -34,7 +34,7 @@ CATALOGO = {
                      "src.produccion.temas.rc", "44,42,42,42,42,42,44,43"),
     "pendulo_pid": Tema("EP001", "episodes/EP001/produccion/guion.srt",
                          "src.produccion.temas.pid", ",".join(["42"]*12)),
-    "circuitos_rc_rl_rlc": Tema("EP002", "episodes/EP002/versiones/v0.7/subtitles/guion.srt",
+    "circuitos_rc_rl_rlc": Tema("EP002", "episodes/EP002/produccion/guion.srt",
                               "src.produccion.temas.rlc", ",".join(["42"]*14)),
 }
 
