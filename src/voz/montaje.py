@@ -66,7 +66,7 @@ def planificar(cues, voces, minimo_escena=0):
     return plan, np.concatenate(pistas)
 
 
-def ejecutar(voces_dir, salida, render=None, nombre_video="Intellecta_EP001_narrado.mp4"):
+def ejecutar(voces_dir, salida, render=None, nombre_video="Intellecta_EP001_narrado.mp4", pista_musical=None, inicio_musica_s=0.):
     if render is None:
         from src import render
     if Path(nombre_video).name != nombre_video or not nombre_video.endswith(".mp4"):
@@ -80,7 +80,18 @@ def ejecutar(voces_dir, salida, render=None, nombre_video="Intellecta_EP001_narr
     escribir_wav(salida / "narracion.wav", narracion)
     total = plan[-1]["fin_cuadro"] / FPS
     from src.audio.musica import mezclar
-    mezcla, fondo = mezclar(narracion, SR)
+    pista = None
+    if pista_musical is not None:
+        datos = subprocess.check_output(["ffmpeg", "-v", "error", "-ss", str(inicio_musica_s),
+            "-i", str(pista_musical), "-t", str(total), "-vn", "-ac", "1", "-ar", str(SR),
+            "-f", "f32le", "-"])
+        pista = np.frombuffer(datos, dtype="<f4")[:len(narracion)]
+        if len(pista) < len(narracion):
+            faltan = len(narracion)-len(pista)
+            if faltan > SR // 30:
+                raise ValueError("La pista musical termina antes que el video.")
+            pista = np.pad(pista, (0, faltan))
+    mezcla, fondo = mezclar(narracion, SR, pista)
     escribir_wav(salida / "musica.wav", fondo)
     escribir_wav(salida / "mezcla.wav", mezcla)
     if float(np.max(abs(mezcla))) >= 1:

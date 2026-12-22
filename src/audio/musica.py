@@ -51,7 +51,7 @@ def cortina(n, sr=24000, bpm=BPM):
     return (audio/max(np.sqrt(np.mean(audio**2)),1e-9)).astype(np.float32)
 
 
-def mezclar(voz,sr=24000):
+def mezclar(voz,sr=24000,fondo=None):
     voz=np.asarray(voz,dtype=np.float32)
     if voz.ndim!=1 or not len(voz) or not np.isfinite(voz).all(): raise ValueError('Voz inválida')
     k=sr//100; pad=(-len(voz))%k
@@ -59,6 +59,16 @@ def mezclar(voz,sr=24000):
     actividad=maximum_filter1d((rms>.012).astype(float),size=31)
     duck=uniform_filter1d(actividad,size=15)
     ganancia=np.interp(np.arange(len(voz))/k,np.arange(len(duck)),.036-.026*duck)
-    musica=cortina(len(voz),sr)*ganancia
+    if fondo is None:
+        musica=cortina(len(voz),sr)*ganancia
+    else:
+        fondo=np.asarray(fondo,dtype=np.float32)
+        if fondo.shape!=voz.shape or not np.isfinite(fondo).all():
+            raise ValueError('La pista musical debe cubrir el montaje completo')
+        nivel=float(np.sqrt(np.mean(fondo**2)))
+        if nivel<.0001: raise ValueError('Pista musical silenciosa')
+        t=np.arange(len(voz))/sr
+        envolvente=np.minimum(np.clip(t/.15,0,1),np.clip((len(voz)/sr-t)/1.1,0,1))
+        musica=(fondo/nivel)*np.interp(np.arange(len(voz))/k,np.arange(len(duck)),.026-.0172*duck)*envolvente
     mezcla=voz+musica; factor=min(1,.88/max(float(np.max(abs(mezcla))),1e-9))
     return (mezcla*factor).astype(np.float32),(musica*factor).astype(np.float32)
