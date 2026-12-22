@@ -15,6 +15,17 @@ Ejemplo para EP001: `Música: «Newer Wave», Kevin MacLeod`. El crédito comple
 
 Ejemplo orientativo para un episodio futuro, no para la pieza inaugural: «¿Cómo se estabiliza un péndulo invertido? Mirá cómo el PID corrige el ángulo moviendo la base». Etiquetas candidatas: `#PenduloInvertido`, `#ControlPID` y `#SistemasDeControl`. Verificar cuáles son realmente pertinentes en cada plataforma antes de incorporarlas.
 
+
+## Hipótesis de retención: progresar hacia la respuesta
+
+Referencia editorial aportada por el propietario el 22/12/2026: [Reel de Viewcci, 11 de octubre](https://www.instagram.com/reel/DeXnbhxurWk/). Se observó la explicación y una gráfica ilustrativa de caída de retención cuando se entrega la respuesta. No es una prueba de causalidad para Intellecta ni un resultado replicado en sus cuentas.
+
+- Abrir con una pregunta precisa o paradoja visual, no un saludo. A continuación ofrecer una pista demostrable, un contraste o una consecuencia que mantenga la pregunta central abierta.
+- Resolver subpreguntas sucesivas; cada escena debe aportar información real. No ocultar prerequisitos necesarios, repetir el gancho, prometer revelaciones falsas ni prolongar artificialmente una respuesta.
+- Reservar la síntesis o resolución de la pregunta central para el cierre y terminar sin recapitulación redundante. Las ecuaciones y conclusiones que hagan falta para comprender el fenómeno deben aparecer a tiempo, aunque eso implique resolver algo antes.
+- Probar desde el siguiente episodio elegible (el EP030 aprobado no se modifica). Ejemplo editorial para Navier–Stokes: plantear por qué el problema de regularidad sigue abierto, mostrar términos/flujo/vórtices y cerrar con qué se pide demostrar; no prometer una solución inexistente.
+- Registrar en el storyboard segundo previsto de gancho, pistas/payoffs intermedios, resolución y último fotograma. Comparar a las 24 h, 72 h y 7 días, si las métricas nativas existen, tiempo medio dividido por duración, porcentaje de finalización y caídas alrededor de la resolución, más guardados y compartidos por denominador comparable. No atribuir mejoras al mecanismo sin episodios comparables ni repetir publicaciones. Ajustar según datos propios y revisar en resumen semanal.
+
 ## Línea base comprobada: EP001
 
 El primer episodio final se verificó en [Instagram](https://www.instagram.com/reel/DhPVB3cAnew/) tras el envío inicial del 22/12/2026 a las 02:43 (Argentina). El [TikTok vigente](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370) es el reemplazo de las 03:02 con la descripción corregida; el anterior se retiró y no se cuenta como publicación vigente. Sus 0 vistas iniciales correspondían al post retirado, no al nuevo. Para TikTok, medir a partir de las 03:02. No hay una serie de episodios comparables ni conclusiones de rendimiento y no se usaron anuncios. Documentar lecturas de 24 h, 72 h y 7 días cuando estén disponibles; no inventarlas ni presentarlas como automatizadas.

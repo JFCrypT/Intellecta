@@ -119,3 +119,7 @@ El propietario aprobó visualmente los fotogramas de PR #45 a las 14:30:16 AR y 
 ## 2026-12-22, 14:36 AR · Aprobación de EP030 y separación código/resultados
 
 El propietario aprobó expresamente la escena adicional de Arduino a las 14:36:42 AR («Sí, apruebo») y solicitó separar los valores calculados de Tu, Kp, Ki y Kd respecto del bloque de código para evitar ambigüedad. Se corrige exclusivamente la presentación, preservando fórmulas, datos, guion y escena previamente aprobada. La base PR #45 y la escena adicional PR #46 quedan visualmente aprobadas. Continuar producción autónoma y publicación solo después del QA; no solicitar otra aprobación rutinaria. Mantener la separación de bloques de código y resultados en futuras piezas.
+
+## 2026-12-22, 14:50 AR · Estrategia de retención tras el gancho
+
+El propietario compartió el Reel [Viewcci](https://www.instagram.com/reel/DeXnbhxurWk/). Se incorpora como hipótesis editorial a próximos episodios: curiosidad sostenida con aportes parciales reales; resolución central cerca del cierre, sin retrasos artificiales ni clickbait. Medir retención, fin de reproducción, guardados y compartidos con datos nativos a igual antigüedad y formato. No alterar EP030 base/escena ya aprobados. Ver ESTRATEGIA_CRECIMIENTO.md.
