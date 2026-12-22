@@ -10,17 +10,18 @@ AZUL="#67B9FF"; ROJO="#FFA095"; PANEL="#0B202B"
 CUR=m.respuesta(m.CURVA); ULT=m.respuesta(m.ULTIMA)
 VC,TC=m.mediciones(CUR); VU,TU=m.mediciones(ULT)
 HEAD=(
- ("Ziegler–Nichols: dos caminos","Sintonizar PID · misma planta térmica simulada"),
- ("Método 1 · respuesta al escalón","Lazo abierto: realimentación desconectada"),
- ("Primero, la ganancia de planta","Δy final / Δu · unidades importan"),
- ("Medí el retardo y el tiempo","Tangente inicial derecha del modelo"),
- ("Primer ajuste: curva de reacción","Regla clásica en forma ideal no interactiva"),
- ("Método 2 · ganancia última","Lazo cerrado con P; integral y derivada apagadas"),
- ("La frontera de estabilidad","Modo sostenido: ni decrece ni crece"),
- ("Medí entre picos consecutivos","Período Pᵤ y ganancia proporcional Kᵤ"),
- ("Parámetros y ganancias","Ti y Td son tiempos; Ki y Kd son ganancias"),
- ("Compará los dos ajustes","Mismo paso de consigna: +1 °C"),
- ("Dos respuestas agresivas","Sobreimpulso y asentamiento no son la misma medida"),
+ ("Ziegler–Nichols: dos métodos","Dos procedimientos de sintonización de PID"),
+ ("Método 1 · curva de reacción","LAZO ABIERTO · aplicá un escalón"),
+ ("Método 1 · ganancia de planta","LAZO ABIERTO · Δy final / Δu"),
+ ("Método 1 · retardo y tiempo","LAZO ABIERTO · tangente inicial del modelo"),
+ ("Método 1 · ajuste PID","CURVA DE REACCIÓN · regla clásica"),
+ ("Método 2 · ganancia última","LAZO CERRADO · únicamente control P"),
+ ("Método 2 · oscilación sostenida","LAZO CERRADO · frontera de estabilidad"),
+ ("Método 2 · período último","LAZO CERRADO · medí entre picos"),
+ ("Método 2 · ajuste PID","GANANCIA ÚLTIMA · regla clásica"),
+ ("Forma ideal y forma paralela","Conversión de Ti y Td a Ki y Kd"),
+ ("Ahora: comparación de ajustes","Mismo paso de consigna: +1 °C"),
+ ("Dos respuestas agresivas","Sobreimpulso y asentamiento"),
  ("Punto de partida, no receta","La simulación no reemplaza protecciones"),
 )
 
@@ -119,7 +120,7 @@ def _critico(d,p,marca):
         a,y=xy(m.PU,1);b,_=xy(2*m.PU,1)
         linea(d,[(a,y),(a,y-22),(b,y-22),(b,y)],TEAL,4)
         txt(d,((a+b)/2,y-27),"Pᵤ · pico a pico",24,TEAL,True,anchor="mb")
-        _nota(d,f"Kᵤ = {m.KU:.2f} pto/°C   ·   Pᵤ = {m.PU:.2f} s","Ajuste 2: Kp = 0,6 Kᵤ · Ti = Pᵤ/2 · Td = Pᵤ/8")
+        _nota(d,f"Kᵤ = {m.KU:.2f} pto/°C   ·   Pᵤ = {m.PU:.2f} s","Ganancia última y período último del modelo.")
     else:
         _nota(d,"En la frontera: Kp = Kᵤ","Cálculo del modelo: fase −180°, sin recorte de salida.")
 
@@ -130,25 +131,42 @@ def _nota(d,a,b):
     txt(d,(100,1306),b,24,MUTED)
 
 
-def _recetas(d,completa):
-    rows=[("Curva de reacción", "Kp = 1,2 T/(K L)    Ti = 2 L    Td = L/2",m.CURVA)]
-    if completa: rows.append(("Ganancia última","Kp = 0,6 Kᵤ    Ti = Pᵤ/2    Td = Pᵤ/8",m.ULTIMA))
-    for n,(title,formula,r) in enumerate(rows):
-        y=446+n*258
-        caja(d,(72,y,998,y+227),PANEL)
-        txt(d,(100,y+28),title,34,TEAL,True)
-        txt(d,(100,y+91),formula,31,WHITE,True)
-        txt(d,(100,y+160),f"Kp = {r.kp:.2f} pto/°C    Ti = {r.ti:.2f} s    Td = {r.td:.2f} s",27,AZUL,True)
-    caja(d,(72,992,998,1375),PANEL)
-    if completa:
-        txt(d,(100,1024),"Forma paralela equivalente",34,WHITE,True)
-        txt(d,(100,1104),"Ki = Kp/Ti    Kd = Kp · Td",40,TEAL,True)
-        txt(d,(100,1182),"Ki: pto/(°C·s)   ·   Kd: pto·s/°C",31,WHITE)
-        txt(d,(100,1282),"No copiar a ciegas a una implementación serie.",25,MUTED)
+def _receta(d,metodo):
+    # Las reglas se presentan en fotogramas exclusivos, nunca en una tabla fusionada.
+    if metodo==1:
+        nombre="CURVA DE REACCIÓN"
+        entrada="K = 2 °C/pto    L = 1 s    T = 5 s"
+        formulas=("Kp = 1,2 T/(K L)","Ti = 2 L","Td = L/2")
+        r=m.CURVA
     else:
-        txt(d,(100,1027),"Planta del ejemplo",34,WHITE,True)
-        txt(d,(100,1110),"K = 2 °C/pto    L = 1 s    T = 5 s",39,TEAL,True)
-        txt(d,(100,1220),"Ajuste inicial, no prueba de robustez.",28,MUTED)
+        nombre="GANANCIA ÚLTIMA"
+        entrada=f"Kᵤ = {m.KU:.2f} pto/°C    Pᵤ = {m.PU:.2f} s"
+        formulas=("Kp = 0,6 Kᵤ","Ti = Pᵤ/2","Td = Pᵤ/8")
+        r=m.ULTIMA
+    caja(d,(72,426,998,625),PANEL)
+    txt(d,(100,450),f"MÉTODO {metodo} · {nombre}",31,TEAL,True)
+    txt(d,(100,515),"Parámetros obtenidos",29,MUTED)
+    txt(d,(100,567),entrada,35,WHITE,True)
+    for j,(formula,valor) in enumerate(zip(formulas,
+        (f"{r.kp:.2f} pto/°C",f"{r.ti:.2f} s",f"{r.td:.2f} s"))):
+        y=660+j*187
+        caja(d,(72,y,998,y+160),PANEL)
+        txt(d,(101,y+29),formula,46,WHITE,True)
+        txt(d,(101,y+100),"= "+valor,35,AZUL,True)
+    _nota(d,"Ajuste PID en forma ideal","Tres parámetros; no garantiza robustez.")
+
+
+def _conversion(d):
+    caja(d,(72,442,998,732),PANEL)
+    txt(d,(100,470),"Forma ideal (no interactiva)",34,TEAL,True)
+    txt(d,(100,572),"C(s) = Kp (1 + 1/(Ti s) + Td s)",39,WHITE,True)
+    txt(d,(100,656),"Ti y Td son tiempos en segundos.",30,MUTED)
+    caja(d,(72,772,998,1160),PANEL)
+    txt(d,(100,800),"Forma paralela equivalente",34,TEAL,True)
+    txt(d,(100,908),"Ki = Kp/Ti",46,WHITE,True)
+    txt(d,(100,1000),"Kd = Kp · Td",46,WHITE,True)
+    txt(d,(100,1093),"Ki: pto/(°C·s)   ·   Kd: pto·s/°C",31,MUTED)
+    _nota(d,"No confundir tiempos y ganancias","No copiar a ciegas a una implementación serie.")
 
 
 def _comparacion(d,p,mostrar_metricas):
@@ -170,6 +188,18 @@ def _comparacion(d,p,mostrar_metricas):
               "Derivada filtrada sobre medición · sin saturación.")
 
 
+def _introduccion(d):
+    for j,(titulo,sub,detalle,color) in enumerate((
+        ("1 · CURVA DE REACCIÓN","Lazo abierto","Escalón → K, L, T → ajuste PID",AZUL),
+        ("2 · GANANCIA ÚLTIMA","Lazo cerrado, sólo P","Oscilación → Kᵤ, Pᵤ → ajuste PID",AMBER))):
+        y=462+j*365
+        caja(d,(72,y,998,y+300),PANEL)
+        txt(d,(100,y+43),titulo,41,color,True)
+        txt(d,(100,y+133),sub,38,WHITE,True)
+        txt(d,(100,y+221),detalle,31,MUTED)
+    _nota(d,"Dos procedimientos independientes","Explicamos cada método antes de comparar resultados.")
+
+
 def _cierre(d):
     for j,(a,b) in enumerate((
         ("NO ES UNA OPTIMIZACIÓN","El ajuste puede dar mucho sobreimpulso."),
@@ -185,19 +215,23 @@ def _cierre(d):
 def frame(t):
     t=max(0.,float(t));i=min(len(CUES)-1,int(t//6));p=min(.9999,t/6-i)
     im=base("EP. 030","30 / CONTROL",*HEAD[i],CUES[i][2]);d=ImageDraw.Draw(im)
-    if i<=3:
+    if i==0:
+        _introduccion(d)
+    elif i<=3:
         _diagrama(d,False);_abierto(d,p,i)
     elif i in (4,8):
-        _recetas(d,i==8)
+        _receta(d,1 if i==4 else 2)
+    elif i==9:
+        _conversion(d)
     elif i in (5,6,7):
         _diagrama(d,True);_critico(d,p,i==7)
-    elif i in (9,10):
+    elif i in (10,11):
         _diagrama(d,True)
         d.rectangle((85,431,980,486),fill=PANEL)
         txt(d,(97,444),"LAZO CERRADO · PID CON DERIVADA FILTRADA",28,TEAL,True)
         caja(d,(365,508,514,583),"#144055")
         txt(d,(439,545),"PID",28,WHITE,True,anchor="mm")
-        _comparacion(d,p,i==10)
+        _comparacion(d,p,i==11)
     else:
         _cierre(d)
     progreso(d,t,DURATION);return im

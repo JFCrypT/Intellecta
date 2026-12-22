@@ -99,3 +99,7 @@ El propietario eligió comparar únicamente la programación Ladder/ST del mismo
 ## 2026-12-22, 13:38 AR · Pasar a Ziegler–Nichols
 
 El propietario optó expresamente por EP030 después de la publicación de EP032. EP030 es el único activo; comparar los dos métodos clásicos sobre una misma planta térmica simulada. EP029 queda diferido hasta nueva indicación con PR #37 y antecedentes preservados, sin renumerar. No cambian los 29 IDs del hito (2/29 aprobados), ni el lote 3/5. No iniciar voz ni montaje hasta aprobar expresamente los fotogramas de EP030.
+
+## 2026-12-22, 14:13 AR · EP030: dos métodos independientes
+
+El propietario indicó explicar ambos métodos de Ziegler–Nichols por separado, no unificarlos. Mantener una sola pieza EP030 con dos capítulos completos e independientes y una comparación únicamente posterior. Se sustituye el storyboard del PR #42 por la revisión de 13 escenas, con fórmula y resultado propios de cada método. No se aprobó visualmente la versión anterior; esperar la aprobación expresa de esta revisión antes de voz o montaje.

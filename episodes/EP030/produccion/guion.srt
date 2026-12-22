@@ -1,10 +1,10 @@
 1
 00:00:00,000 --> 00:00:06,000
-Dos ajustes clásicos de Ziegler Nichols, para la misma planta. ¿Qué mide cada uno y cómo responde el controlador?
+Ziegler y Nichols propusieron dos métodos distintos para sintonizar un PID. Veamos cómo funciona cada uno.
 
 2
 00:00:06,000 --> 00:00:12,000
-Primero, abrís el lazo. En la simulación, aumentás cinco puntos el mando y observás cuánto cambia la temperatura.
+Método uno: curva de reacción. Abrís el lazo, aplicás un escalón de cinco puntos al mando y observás la temperatura.
 
 3
 00:00:12,000 --> 00:00:18,000
@@ -12,36 +12,40 @@ La temperatura final sube diez grados. Dividís ese cambio por cinco y obtenés 
 
 4
 00:00:18,000 --> 00:00:24,000
-En este modelo, la tangente de arranque corta el nivel inicial en el retardo. Entre los dos cortes medís la constante de tiempo.
+En este modelo, la tangente de arranque corta el nivel inicial en el retardo. Entre los cortes obtenés la constante de tiempo.
 
 5
 00:00:24,000 --> 00:00:30,000
-Con la ganancia, el retardo y la constante de tiempo, la primera regla te da tres parámetros del PID.
+Con la ganancia, el retardo y la constante de tiempo, calculás los tres parámetros según la regla de la curva de reacción.
 
 6
 00:00:30,000 --> 00:00:36,000
-El segundo método hace lo contrario: cerrás el lazo y dejás solo la acción proporcional. Acá lo calculamos en el modelo.
+Método dos: ganancia última. Cerrás el lazo y desactivás las acciones integral y derivativa. Sólo queda la proporcional.
 
 7
 00:00:36,000 --> 00:00:42,000
-Buscamos la ganancia límite. En el modelo, ahí aparece una oscilación sostenida, que no se apaga ni crece.
+El método aumenta la ganancia proporcional hasta una oscilación sostenida. En la simulación calculamos ese límite sin realizar un ensayo físico.
 
 8
 00:00:42,000 --> 00:00:48,000
-Medís el período entre dos picos consecutivos. Con ese período y la ganancia límite sale el segundo ajuste.
+Medís el período entre dos picos consecutivos. La ganancia límite se llama ganancia última y el período se llama período último.
 
 9
 00:00:48,000 --> 00:00:54,000
-Usamos un PID ideal no interactivo. Si tu bloque pide ganancias paralelas, convertís la integral y la derivativa.
+Con esos dos valores aplicás las fórmulas del segundo método. Obtenés una sintonía distinta, sin usar la curva de reacción.
 
 10
 00:00:54,000 --> 00:01:00,000
-Simulamos los dos ajustes en la misma planta, con derivada filtrada y sin saturación. La consigna cambia un grado.
+En ambos casos usamos la forma ideal del PID. Si necesitás ganancias paralelas, convertís la integral y la derivativa.
 
 11
 00:01:00,000 --> 00:01:06,000
-Los picos superan la consigna un sesenta y cinco y un cincuenta y seis por ciento. Ambos se asientan cerca de diez segundos.
+Ahora sí, comparamos ambos ajustes en la misma planta, con derivada filtrada y sin saturación. La consigna cambia un grado.
 
 12
 00:01:06,000 --> 00:01:12,000
+Los picos superan la consigna un sesenta y cinco y un cincuenta y seis por ciento. Ambos se asientan cerca de diez segundos.
+
+13
+00:01:12,000 --> 00:01:18,000
 Son reglas de partida, no garantías. No provoques oscilaciones en un equipo real para repetir este ensayo.
