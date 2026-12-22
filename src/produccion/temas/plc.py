@@ -35,6 +35,10 @@ def estado(i, p):
 
     Los tiempos son una dramatización, no una medición de un dispositivo.
     """
+    if i == 3:
+        physical = (int(p >= .23), 1)
+        sampled = (int(p >= .54), 1)
+        return physical, sampled, 0, 0, 0
     if i == 7:
         physical = (int(p < .2), 1)
         stage = 0 if p < .55 else (1 if p < .84 else 2)
@@ -46,7 +50,7 @@ def estado(i, p):
         a, b, _ = TRUTH[(0, 1, 3, 2)[row]]
         return (a, b), (a, b), int(a and b), int(a and b), 2
     phase = min(2, int(p * 3))
-    physical = ((int(p > .23), 1) if i in (0, 2, 3) else ((int(p > .5), 1) if i == 5 else (1, 1)))
+    physical = ((int(p > .23), 1) if i in (0, 2) else ((int(p > .5), 1) if i == 5 else (1, 1)))
     sampled = physical
     calculated = int(all(sampled)) if i != 4 or phase >= 1 else 0
     lamp = calculated if i != 4 or phase == 2 else 0
@@ -170,8 +174,8 @@ def frame(t, *, credito_musica=None, fuente_musica=None, licencia_musica=None):
     if i == len(CUES)-1 and credito_musica:
         credit = [f"Música: {credito_musica}", "Fragmento adaptado a la mezcla"]
         credit.extend(url for url in (fuente_musica, licencia_musica) if url)
-        lines = [line for part in credit for line in wrap(part, 800, 24)]
+        lines = [line for part in credit for line in wrap(part, 880, 30)]
         for j, line in enumerate(lines):
-            txt(d, (72, 1250+j*28), line, 24, WHITE)
+            txt(d, (72, 1242+j*31), line, 30, WHITE)
     progreso(d, max(0., t), DURATION)
     return im

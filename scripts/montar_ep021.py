@@ -53,7 +53,7 @@ def main(argv=None):
     for url in (args.fuente_musica, args.licencia_musica):
         if not re.fullmatch(r"https://[!-~]{1,80}", url):
             p.error("Fuentes y licencias: URL https de hasta 88 caracteres sin espacios.")
-    if sum(len(plc.wrap(s, 800, 24)) for s in (f"Música: {pista['credito']}",
+    if sum(len(plc.wrap(s, 880, 30)) for s in (f"Música: {pista['credito']}",
            "Fragmento adaptado a la mezcla", args.fuente_musica, args.licencia_musica)) > 5:
         p.error("El crédito y sus enlaces desbordan la zona visual.")
     pista.update(fuente=args.fuente_musica, licencia=args.licencia_musica)

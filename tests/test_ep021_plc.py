@@ -20,5 +20,9 @@ class EP021PLC(unittest.TestCase):
     def test_salida_no_se_adelanta_al_scan(self):
         self.assertEqual([plc.estado(4, x)[3] for x in (.15, .45, .78)], [0, 0, 1])
 
+    def test_lectura_no_modifica_la_salida(self):
+        self.assertEqual(plc.estado(3, .3)[:4], ((1, 1), (0, 1), 0, 0))
+        self.assertEqual(plc.estado(3, .7)[:4], ((1, 1), (1, 1), 0, 0))
+
     def test_tabla_termina_en_pregunta(self):
         self.assertEqual(plc.estado(11, .9999)[:4], ((1, 0), (1, 0), 0, 0))
