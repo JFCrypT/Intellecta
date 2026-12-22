@@ -156,6 +156,7 @@ El último comando importa la evidencia real archivada y ejecuta un escenario fi
 - [Estado del proyecto](docs/ESTADO.md): avances verificados y bloqueos vigentes.
 - [Operación remota](docs/OPERACION.md): instalación remota, validación y supervisión.
 - [Infraestructura online](docs/INFRAESTRUCTURA.md): distinción entre integración continua y producción, criterios de elección y costos.
+- [Estrategia de crecimiento orgánico](docs/ESTRATEGIA_CRECIMIENTO.md): hashtags y texto por plataforma, ganchos claros, medición comparable y pruebas editoriales.
 - [Pedidos prioritarios](docs/PEDIDOS_PRIORITARIOS.md): prompts manuales, reglas de cola e integración del dashboard.
 - [Catálogo editorial](docs/CATALOGO.md): tabla completa de 29 episodios, estados y prioridades.
 - [Identidad audiovisual y duración](docs/IDENTIDAD_AUDIOVISUAL.md).
