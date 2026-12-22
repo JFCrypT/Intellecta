@@ -3,12 +3,13 @@ from functools import lru_cache
 from PIL import ImageDraw
 from .rc import W,H,FPS,fondo,txt,wrap,caja,linea,fuente,WHITE,TEAL,AMBER,MUTED,DIM
 from src.voz.montaje import marca
+from .marca_visual import aplicar_marca
 
 def cues(guion):
     return [(i*6,(i+1)*6,' '.join(b.splitlines()[2:])) for i,b in enumerate(guion.read_text(encoding='utf8').strip().split('\n\n'))]
 
 def base(episodio,area,head,sub,cap):
-    im=fondo(); d=ImageDraw.Draw(im)
+    im=fondo(); aplicar_marca(im); d=ImageDraw.Draw(im)
     d.rectangle((640,95,1010,160),fill='#0C1F2B');txt(d,(1007,119),area,25,MUTED,anchor='ra')
     d.rectangle((680,1640,1010,1700),fill='#0C1F2B');txt(d,(1008,1657),episodio,23,MUTED,anchor='ra')
     size=60
