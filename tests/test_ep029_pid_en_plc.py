@@ -9,8 +9,8 @@ from src.produccion.temas import plc_pid_video as v
 class EP029PID(unittest.TestCase):
     def test_guion_temporizado(self):
         self.assertEqual(len(v.CUES), len(v.HEAD))
-        self.assertEqual(len(v.CUES), 15)
-        self.assertEqual(v.DURATION, 90)
+        self.assertEqual(len(v.CUES), 14)
+        self.assertEqual(v.DURATION, 84)
 
     def test_planta_con_retencion_exacta(self):
         rows = m.simular()
@@ -78,3 +78,14 @@ class EP029PID(unittest.TestCase):
         reg={"Ts":0,"Bruta":70,"DeltaI":-2,"0":0.,"100":100.}
         self.assertFalse(ld.banderas_y_permiso(reg))
         self.assertFalse(reg["MuestraOK"])
+
+
+    def test_el_bloque_integrado_comparte_la_interfaz_ld_st(self):
+        self.assertEqual(v.PID_INSTANCIA, "PID_Horno")
+        self.assertEqual(v.PID_ST[0], "PID_Horno(")
+        for nombre, fuente in v.PID_ENTRADAS:
+            self.assertIn(f"  {nombre} := {fuente},", v.PID_ST)
+        self.assertEqual(dict(v.PID_ENTRADAS)["Ts"], str(m.TS))
+        self.assertEqual(v.PID_ST[-2], "  U => Potencia")
+        for seconds in (43,49,55,61,67,73):
+            self.assertEqual(v.frame(seconds).size, (1080,1920))

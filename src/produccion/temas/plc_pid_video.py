@@ -4,7 +4,6 @@ from pathlib import Path
 from PIL import ImageDraw
 
 from .pid_horno import AMBIENTE, CONSIGNA, DURACION, TS, simular
-from . import pid_horno_ld as ld
 from .revision import (AMBER, DIM, FPS, H, MUTED, TEAL, W, WHITE,
                        base, caja, cues, linea, progreso, txt)
 
@@ -22,17 +21,16 @@ HEAD = (
     ("D · Observa la pendiente", "D = −Kd · (T[k] − T[k−1]) / Ts"),
     ("Un cálculo por muestra", "Ts = 0,5 s en este modelo didáctico"),
     ("Mismas ganancias, otra curva", "Único cambio: integración condicional"),
-    ("Ladder · cálculo de P y D", "Redes ejecutadas de arriba hacia abajo"),
-    ("Ladder · integral candidata", "Cinco operaciones, todavía sin guardar I"),
-    ("Ladder · el anti-windup", "Contactos NO y NC; bobina PuedeIntegrar"),
-    ("Ladder · salida y memoria", "La potencia se limita después de sumar"),
-    ("ST · inicio, P y D", "Las mismas operaciones como asignaciones"),
-    ("ST · condición de integración", "NOT es NC; AND es serie; OR es paralelo"),
-    ("ST · salida y memoria", "LIMIT y asignación para cerrar la muestra"),
+    ("Configurá la instancia", "PID_Horno · bloque PID integrado"),
+    ("Ladder · conectá el bloque", "Mismos parámetros, una llamada por muestra"),
+    ("Ladder · seguí las conexiones", "Las entradas y la salida llevan números"),
+    ("ST · llamá al mismo bloque", "La misma instancia y los mismos parámetros"),
+    ("ST · leé la misma salida", "U del bloque se asigna a Potencia"),
+    ("Una instancia, dos lenguajes", "Elegí Ladder o ST para esta tarea, no ambos"),
     ("El modelo no es una protección", "Simulación; validar y proteger un equipo real"),
 )
 INTERVALOS = ((0,110),(5,75),(4,23),(27,75),(5,30),(12,18),(0,150),
-              (4,20),(4,19),(0,23),(8,55),(4,20),(0,23),(8,55),(70,150))
+              (4,20),(4,19),(8,55),(4,20),(8,55),(8,55),(70,150))
 
 
 def _arrow(d, pts, color, width=5):
@@ -149,169 +147,87 @@ def _mini(d,row,lang):
     txt(d,(969,471),lang,23,WHITE,True,anchor="ra")
 
 
-def _bloque_ld(d,x,y,w,title,sub,active=False):
-    border = TEAL if active else "#496778"
-    d.rounded_rectangle((x,y,x+w,y+76),10,fill="#123E4C" if active else "#19313E",
-                        outline=border,width=3 if active else 2)
-    txt(d,(x+15,y+9),title,27,TEAL if active else WHITE,True)
-    txt(d,(x+15,y+43),sub,21,WHITE)
-
-
-def _contacto(d,x,y,label,nc,on,width=105):
-    color=TEAL if on else MUTED
-    linea(d,[(x-width//2,y),(x-22,y)],color,4)
-    linea(d,[(x+22,y),(x+width//2,y)],color,4)
-    for dx in (-22,22):
-        linea(d,[(x+dx,y-20),(x+dx,y+20)],color,5)
-    if nc:
-        linea(d,[(x-27,y+26),(x+27,y-26)],color,4)
-    txt(d,(x,y-38),label,20,WHITE,True,anchor="mm")
-
-
-def _bobina(d,x,y,label,on):
-    color=TEAL if on else MUTED
-    d.arc((x-38,y-24,x+38,y+24),124,236,fill=color,width=5)
-    d.arc((x-38,y-24,x+38,y+24),304,56,fill=color,width=5)
-    txt(d,(x,y-42),label,22,WHITE,True,anchor="mm")
-
-
-def _redes(d, rows, page, p, pre=None, note=None):
-    caja(d,(72,540,1000,1350),PANEL)
-    txt(d,(102,564),f"LD · REDES {page}",29,TEAL,True)
-    items=[*rows]
-    if pre is not None:items.insert(0,pre)
-    top=700; gap=102 if len(items)<=5 else 87
-    rail1,rail2=107,971
-    linea(d,[(rail1,615),(rail1,top+(len(items)-1)*gap+88)],MUTED,4)
-    linea(d,[(rail2,615),(rail2,top+(len(items)-1)*gap+88)],MUTED,4)
-    if pre is not None:
-        linea(d,[(rail1,650),(169,650)],TEAL,4)
-        d.rounded_rectangle((169,620,405,680),8,fill="#123E4C",outline=TEAL,width=2)
-        txt(d,(187,633),"GT     Ts > 0",24,WHITE,True)
-        linea(d,[(405,650),(759,650)],TEAL,4)
-        _bobina(d,797,650,"MuestraOK",True)
-        linea(d,[(835,650),(rail2,650)],TEAL,4)
-    else:
-        txt(d,(142,630),"MuestraOK habilita las operaciones de la tarea.",26,MUTED)
-    k=min(len(items)-1,int(p*len(items)))
-    for j,r in enumerate(items):
-        y=top+j*gap;on=j==k; color=TEAL if on else DIM
-        if r==pre:
-            x=384
-            linea(d,[(rail1,y+38),(140,y+38)],color,3)
-            _contacto(d,185,y+38,"MuestraOK",False,True,90)
-            _contacto(d,305,y+38,"Inicializado",True,False,150)
-            linea(d,[(380,y+38),(x,y+38)],color,3)
-            _bloque_ld(d,x,y,547,"MOVE · MOVE · SET","PV → PVAnterior · 0 → I · Inicializado",on)
-            linea(d,[(931,y+38),(rail2,y+38)],color,3)
-            continue
-        op,*args,dst=r
-        linea(d,[(rail1,y+38),(130,y+38)],color,3)
-        _contacto(d,188,y+38,"MuestraOK",False,True,116)
-        linea(d,[(246,y+38),(259,y+38)],color,3)
-        _bloque_ld(d,259,y,499,op,"IN: "+"   ·   ".join(args),on)
-        linea(d,[(758,y+38),(rail2,y+38)],color,3)
-        _arrow(d,[(758,y+63),(797,y+63)],BLUE if on else DIM,3)
-        txt(d,(807,y+51),dst,22,WHITE,True)
-    if note:
-        for z,line in enumerate(note.split("\\n")):
-            txt(d,(103,1245+z*38),line,25,AMBER,True)
-
-
-def _banderas_ld(d,v):
-    caja(d,(72,540,1000,1350),PANEL)
-    txt(d,(102,566),"LD · COMPARADORES → BOBINAS BOOL",28,TEAL,True)
-    txt(d,(102,612),"El resultado de cada comparación escribe su bandera.",24,WHITE)
-    linea(d,[(109,665),(109,1187)],MUTED,4)
-    linea(d,[(969,665),(969,1187)],MUTED,4)
-    signos={"GT":">","LT":"<"}
-    for j,(op,a,b,flag) in enumerate(ld.BANDERAS[1:]):
-        y=688+j*121
-        color=TEAL if v[flag] else DIM
-        linea(d,[(109,y+38),(189,y+38)],color,4)
-        _bloque_ld(d,189,y,435,op,f"{a} {signos[op]} {b}",v[flag])
-        linea(d,[(624,y+38),(775,y+38)],color,4)
-        _bobina(d,813,y+38,flag,v[flag])
-        linea(d,[(851,y+38),(969,y+38)],color,4)
-    txt(d,(102,1247),"Las redes siguientes leen estos bits con contactos.",25,AMBER,True)
-
-
-def _ramas_integral(d,v,p):
-    caja(d,(72,540,1000,1350),PANEL)
-    txt(d,(101,565),"LD · RED DE PERMISO DE INTEGRACIÓN",28,TEAL,True)
-    txt(d,(101,611),"NO: lee el bit    ·    NC: niega el bit    ·    ( ): bobina BOOL",24,WHITE)
-    names=("Dentro del rango","Salir del límite alto","Salir del límite bajo")
-    enabled=v["PuedeIntegrar"]
-    rail1,rail2=108,970
-    linea(d,[(rail1,676),(rail1,1250)],MUTED,4)
-    linea(d,[(rail2,676),(rail2,1250)],MUTED,4)
-    linea(d,[(rail1,862),(127,862)],TEAL,4)
-    _contacto(d,179,862,"MuestraOK",False,v["MuestraOK"],104)
-    linea(d,[(231,862),(273,862)],TEAL,4)
-    linea(d,[(273,755),(273,969)],TEAL,4)
-    linea(d,[(714,755),(714,969)],TEAL if enabled else DIM,4)
-    for j,rama in enumerate(ld.CONTACTOS):
-        y=755+j*107
-        states=[bool(v[flag])!=nc for flag,nc in rama]
-        txt(d,(298,y-68),names[j],20,MUTED,True)
-        linea(d,[(273,y),(289,y)],TEAL if states[0] else DIM,4)
-        _contacto(d,365,y,rama[0][0],rama[0][1],states[0],152)
-        linea(d,[(441,y),(486,y)],TEAL if states[0] else DIM,4)
-        _contacto(d,562,y,rama[1][0],rama[1][1],states[1],152)
-        linea(d,[(638,y),(714,y)],TEAL if all(states) else DIM,4)
-    color=TEAL if enabled else DIM
-    linea(d,[(714,862),(803,862)],color,4)
-    _bobina(d,841,862,"PuedeIntegrar",enabled)
-    linea(d,[(879,862),(rail2,862)],color,4)
-    txt(d,(126,1028),f"Bruta = {v['Bruta']:.1f} %    ·    ΔI = {v['DeltaI']:+.1f} %",28,WHITE,True)
-    txt(d,(128,1073),"Bobina energizada: habilita MOVE." if enabled
-        else "Bobina desenergizada: I conserva su valor.",25,TEAL if enabled else AMBER,True)
-    linea(d,[(rail1,1194),(229,1194)],color,4)
-    _contacto(d,318,1194,"PuedeIntegrar",False,enabled,178)
-    linea(d,[(407,1194),(518,1194)],color,4)
-    _bloque_ld(d,518,1155,305,"MOVE","ICandidato → I",enabled)
-    linea(d,[(823,1194),(rail2,1194)],color,4)
-    txt(d,(101,1290),"La bobina indica permiso; U es el valor numérico.",24,MUTED)
-
-
-ST_PAGINAS = (
-    ("IF NOT Inicializado THEN",
-     "    PVAnterior := PV;", "    I := 0.0;",
-     "    Inicializado := TRUE;", "END_IF;",
-     "E := SP - PV;", "P := Kp * E;", "D := Kd * (PVAnterior - PV) / Ts;"),
-    ("LimAlta := Bruta > 100.0;",
-     "LimBaja := Bruta < 0.0;",
-     "DeltaNeg := DeltaI < 0.0;",
-     "DeltaPos := DeltaI > 0.0;",
-     "PuedeIntegrar := (NOT LimAlta AND NOT LimBaja) OR",
-     "   (LimAlta AND DeltaNeg) OR (LimBaja AND DeltaPos);",
-     "IF PuedeIntegrar THEN I := ICandidato; END_IF;"),
-    ("U := LIMIT(0.0, P + I + D, 100.0);", "PVAnterior := PV;"),
+# Contrato ilustrativo; no es el catálogo de un fabricante.
+PID_ENTRADAS = (
+    ("SP", "Consigna"), ("PV", "Temperatura"),
+    ("Kp", "3.0"), ("Ki", "0.25"), ("Kd", "1.0"), ("Ts", "0.5"),
+    ("UMin", "0.0"), ("UMax", "100.0"), ("AntiWindup", "TRUE"),
 )
+PID_INSTANCIA = "PID_Horno"
+PID_ST = (PID_INSTANCIA + "(",
+          *(f"  {pin} := {val}," for pin, val in PID_ENTRADAS),
+          "  U => Potencia", ");")
+
+
+def _config(d,p):
+    caja(d,(72,540,1000,1372),PANEL)
+    txt(d,(105,570),"PID_Horno  ·  INSTANCIA CON MEMORIA",30,TEAL,True)
+    rows=(("TAREA PERIÓDICA","0,5 s · una ejecución por muestra"),
+          ("GANANCIAS P / I / D","3,0 / 0,25 / 1,0 · solo para este modelo"),
+          ("SALIDA REAL","0–100 % · no es un bit ni una bobina"),
+          ("ANTI-WINDUP ACTIVO","Integración condicional en esta simulación"))
+    active=min(3,int(p*4))
+    for j,(a,b) in enumerate(rows):
+        y=680+134*j
+        caja(d,(99,y,973,y+112),"#17445B" if active==j else "#123242")
+        txt(d,(122,y+15),a,23,TEAL,True)
+        txt(d,(122,y+54),b,26,WHITE)
+    txt(d,(105,1260),"Interfaz genérica: cada fabricante define su bloque.",26,MUTED)
+    txt(d,(105,1304),"I y PV anterior quedan dentro de la misma instancia.",26,MUTED)
+
+
+def _rung(d,p,page):
+    caja(d,(72,540,1000,1372),PANEL)
+    txt(d,(104,565),"LD · LLAMADA EN TAREA PERIÓDICA 0,5 s",30,TEAL,True)
+    txt(d,(104,614),"PID_Horno : FB_PID (interfaz didáctica)",28,WHITE,True)
+    caja(d,(404,675,733,1235),"#123242")
+    # Rieles y ejecución separados de los cables de datos.
+    linea(d,[(105,681),(105,1238)],MUTED,5)
+    linea(d,[(969,681),(969,1238)],MUTED,5)
+    linea(d,[(105,713),(404,713)],TEAL,5)
+    linea(d,[(733,713),(969,713)],TEAL,5)
+    txt(d,(419,699),"EN",22,TEAL,True)
+    txt(d,(717,699),"ENO",22,TEAL,True,anchor="ra")
+    for j,(pin,val) in enumerate(PID_ENTRADAS):
+        y=771+48*j
+        c=AMBER if (j<2 if page==0 else j>=2) else BLUE
+        txt(d,(348,y-13),val,23,c,True,anchor="ra")
+        _arrow(d,[(356,y),(402,y)],c,3)
+        txt(d,(416,y-13),pin,23,WHITE,True)
+    txt(d,(713,757),"U",24,WHITE,True,anchor="ra")
+    _arrow(d,[(733,771),(775,771)],TEAL,3)
+    txt(d,(788,758),"Potencia",23,TEAL,True)
+    txt(d,(788,792),"REAL · %",20,WHITE)
+    txt(d,(104,1260),"Rung directo: la tarea ya marca el período.",26,MUTED)
+    txt(d,(104,1304),"Sin contacto artificial ni bobina para una señal REAL.",24,MUTED)
 
 
 def _st(d,p,page):
-    caja(d,(72,540,1000,1350),PANEL)
-    txt(d,(104,565),f"ST · BLOQUE PID · {page+1}/3",30,BLUE,True)
-    lines=ST_PAGINAS[page]
-    k=min(len(lines)-1,int(p*len(lines)))
-    for j,l in enumerate(lines):
-        y=633+j*66
-        if j==k:
-            d.rounded_rectangle((92,y-7,977,y+42),7,fill="#17445B")
-        txt(d,(106,y),l,29 if len(l)<41 else 25,WHITE,j==k)
-    if page==0:
-        txt(d,(104,1223),"Una vez al arrancar; P y D se calculan cada muestra.",25,MUTED)
-    elif page==1:
-        txt(d,(104,1223),"Las tres condiciones son las tres ramas de Ladder.",25,MUTED)
-    else:
-        for j,(label,explain) in enumerate((("LÍMITE","U queda entre 0 % y 100 %."),
-                                           ("MEMORIA","PVAnterior se guarda para calcular D."))):
-            y=835+j*133
-            caja(d,(102,y,975,y+108),"#123242")
-            txt(d,(127,y+16),label,24,BLUE,True)
-            txt(d,(127,y+53),explain,27,WHITE)
-        txt(d,(104,1234),"El programa completo conserva el mismo Ts positivo.",25,MUTED)
+    caja(d,(72,540,1000,1372),PANEL)
+    txt(d,(104,565),"ST · LLAMADA EN TAREA PERIÓDICA 0,5 s",30,TEAL,True)
+    txt(d,(104,614),"PID_Horno : FB_PID (interfaz didáctica)",28,WHITE,True)
+    for j,line in enumerate(PID_ST):
+        y=688+j*43
+        active=(1<=j<=9) if page==0 else j==10
+        if active:
+            d.rounded_rectangle((94,y-2,958,y+37),6,fill="#17445B")
+        txt(d,(115,y),line,27,WHITE,active)
+    txt(d,(104,1257),"  :=  asigna entradas   ·   =>  asocia la salida",26,MUTED)
+    txt(d,(104,1302),"Elegí esta llamada o la red Ladder, no las dos.",24,MUTED)
+
+
+def _comparar(d):
+    caja(d,(72,540,1000,1372),PANEL)
+    for j,(a,b,c) in enumerate((
+        ("LD","Cables a los pines de PID_Horno","U conectado a Potencia"),
+        ("ST","Parámetros nombrados de PID_Horno","U => Potencia"),
+        ("MISMA INSTANCIA","Integral y medición previa persistentes","Fórmulas ejecutadas dentro del bloque"),
+    )):
+        y=624+216*j
+        caja(d,(105,y,969,y+167),"#123242")
+        txt(d,(130,y+16),a,26,TEAL,True)
+        txt(d,(130,y+59),b,30,WHITE,True)
+        txt(d,(130,y+112),c,26,MUTED)
 
 
 def _terminos(d,row):
@@ -329,28 +245,17 @@ def frame(t):
     k=min(len(CON)-1,round(clock/TS)); row=CON[k]
     im=base("EP. 029","29 / AUTOMATIZACIÓN",*HEAD[i],CUES[i][2])
     d=ImageDraw.Draw(im)
-    if 7<=i<=13:
-        _mini(d,row,"LADDER (LD)" if i<11 else "TEXTO ESTRUCTURADO (ST)")
+    if 7<=i<=12:
+        _mini(d,row,("CONFIGURACIÓN","LADDER (LD)","LADDER (LD)",
+                     "TEXTO ESTRUCTURADO (ST)","TEXTO ESTRUCTURADO (ST)","LD ↔ ST")[i-7])
         if i==7:
-            _redes(d,ld.PD,"1–6",p,pre=("INIT",),
-                   note="MuestraOK comprueba Ts; la tarea ya es periódica.")
-        elif i==8:
-            if p<.48:
-                _redes(d,ld.CANDIDATA,"CANDIDATO",p/.48,note="ICandidato todavía no se guarda.")
-            else:
-                prev=CON[k-1] if k else None
-                _,v=ld.evaluar_ld(CONSIGNA,row.temperatura,
-                                   prev.temperatura if prev else None,prev.i if prev else 0.,traza=True)
-                _banderas_ld(d,v)
-        elif i==9:
-            prev=CON[k-1] if k else None
-            _,v=ld.evaluar_ld(CONSIGNA,row.temperatura,
-                               prev.temperatura if prev else None,prev.i if prev else 0.,traza=True)
-            _ramas_integral(d,v,p)
-        elif i==10:
-            _redes(d,ld.SALIDA,"13–16",p,note="MOVE guarda la medición recién usada.")
+            _config(d,p)
+        elif i in (8,9):
+            _rung(d,p,i-8)
+        elif i in (10,11):
+            _st(d,p,i-10)
         else:
-            _st(d,p,i-11)
+            _comparar(d)
     else:
         phase=("Lee", "Calcula", "Actualiza")[min(2,int(p*3))] if i==5 else None
         planta(d,row,p,phase)
