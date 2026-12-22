@@ -1,5 +1,4 @@
 """Demostración animada de una tarea cíclica de PLC, sin hardware."""
-from itertools import product
 from pathlib import Path
 
 from PIL import ImageDraw
@@ -11,64 +10,79 @@ GUION = Path(__file__).resolve().parents[3] / "episodes/EP021/produccion/guion.s
 CUES = cues(GUION)
 MINIMO_ESCENA = 4.8
 DURATION = CUES[-1][1]
-ST = "Valvula := Solicitud AND NivelOK;"
-NIVEL_LIMITE = .73
+ST = "Valvula := NOT NivelAlto AND (NivelBajo OR Valvula);"
+NIVEL_MIN, NIVEL_MAX = .27, .73
 LED_ON = '#9AF3AE'
 LED_OFF = '#3C4A51'
 HEAD = (
     ("¿Cómo decide una máquina?", "PLC → válvula → tanque"),
     ("Qué es un PLC", "Controlador lógico programable"),
-    ("Un tanque, tres señales", "Pulsador y sensor de nivel → válvula"),
+    ("Dos sensores, una válvula", "Llenado automático con nivel mínimo y máximo"),
     ("1 · Leer entradas", "Imagen de entradas: una copia lógica"),
     ("2 y 3 · Ejecutar y escribir", "La salida física se actualiza después"),
-    ("Ladder: dos contactos", "Serie = ambas condiciones verdaderas"),
-    ("El agua empieza a entrar", "La bobina escribe la variable Válvula"),
-    ("El nivel llega al límite", "La válvula cierra al actualizar la salida"),
+    ("Ladder: arranque y memoria", "Nivel bajo o memoria; nivel alto corta"),
+    ("El llenado se mantiene", "Entre sensores decide el estado anterior"),
+    ("El nivel llega al máximo", "La válvula cierra al actualizar la salida"),
     ("Texto estructurado", "Misma condición con variables BOOL"),
     ("Dos lenguajes, una lógica", "Ladder (LD) y texto estructurado (ST)"),
     ("Un modelo didáctico", "Temporización real: equipo y configuración"),
-    ("Probá las combinaciones", "¿Abre con solicitud 1 y nivel OK 0?"),
+    ("Tres niveles, una memoria", "Entre sensores: ¿qué pasa si estaba cerrada?"),
 )
-TRUTH = tuple((a, b, int(a and b)) for a, b in product((0, 1), repeat=2))
+# Zona física, nivel ilustrativo, salida retenida antes del scan.
+CASOS = (("Bajo", .18, 0), ("Entre", .49, 1), ("Alto", .81, 1), ("Entre", .49, 0))
 PHASES = ("1 · Entradas", "2 · Programa", "3 · Salidas")
 
 
-def estado(i, p):
-    """(entradas físicas, copia, salida calculada, salida física, fase).
+def sensores(level):
+    """(NivelBajo, NivelAlto); ambos verdaderos no son un nivel físico."""
+    return int(level < NIVEL_MIN), int(level >= NIVEL_MAX)
 
-    Los tiempos son una dramatización, no una medición de un dispositivo.
-    """
+
+def calcular(low, high, previous):
+    """Orden de llenar con corte prioritario al máximo y memoria entre sensores."""
+    return int(not high and (low or previous))
+
+
+def nivel_tanque(i, p):
+    """Trayectorias ilustrativas por escena, no un cálculo de caudal real."""
+    if i in (0, 2, 5):
+        return .17 + .27*p
     if i == 3:
-        physical = (int(p >= .23), 1)
-        sampled = (int(p >= .54), 1)
-        return physical, sampled, 0, 0, 0
+        return NIVEL_MIN + .12*(.23-p)
+    if i == 4:
+        return .17 + .18*max(0., p-2/3)
     if i == 7:
-        physical = (1, int(p < .2))
-        stage = 0 if p < .55 else (1 if p < .84 else 2)
-        sampled = (1, 1) if p < .5 else physical
-        calculated = 1 if p < .72 else int(all(sampled))
-        return physical, sampled, calculated, (1 if p < .84 else calculated), stage
+        return NIVEL_MAX + .065*(min(p, .84)-.2)
     if i == 11:
-        row = min(3, int(p * 4))
-        a, b, _ = TRUTH[(0, 1, 3, 2)[row]]
-        return (a, b), (a, b), int(a and b), int(a and b), 2
-    phase = min(2, int(p * 3))
-    physical = ((int(p > .23), 1) if i in (0, 2) else ((int(p > .5), 1) if i == 5 else (1, 1)))
-    sampled = physical
-    calculated = int(all(sampled)) if i != 4 or phase >= 1 else 0
-    valve = calculated if i != 4 or phase == 2 else 0
-    return physical, sampled, calculated, valve, phase
+        return CASOS[min(3, int(p*4))][1]
+    return .40 + .22*p if i in (1, 6, 8) else .50
 
 
-def nivel_tanque(i, p, physical, valve):
-    """Nivel normalizado ilustrativo; no modela caudal real ni seguridad."""
-    if i == 7:
-        # El sensor conmuta en p=.2; sigue entrando agua hasta escribir DO0.
-        return NIVEL_LIMITE + .05 * (min(p, .84) - .2)
-    if not physical[1]:
-        return .78
-    start = {0: .23, 2: .23, 4: 2/3, 5: .5, 11: .5}.get(i, 0)
-    return .34 + (.19 * max(0., p-start) if valve else 0.)
+def estado_previo(i, p):
+    if i == 11:
+        return CASOS[min(3, int(p*4))][2]
+    if i in (3, 4, 9, 10):
+        return 0
+    if i in (0, 2, 5):
+        return int(p >= .18)
+    return 1
+
+
+def estado(i, p):
+    """E/S físicas, copia de entradas, orden lógica, DO físico y fase mostrada."""
+    physical = sensores(nivel_tanque(i, p))
+    previous = estado_previo(i, p)
+    if i == 3:  # El descenso cruza el mínimo antes de la lectura.
+        sample = physical if p >= .54 else (0, 0)
+        return physical, sample, 0, 0, 0
+    if i == 7:  # Alcanzar el máximo no escribe la salida en el mismo instante.
+        stage = 0 if p < .55 else (1 if p < .84 else 2)
+        sample = physical if p >= .50 else (0, 0)
+        value = calcular(*sample, previous) if p >= .72 else previous
+        return physical, sample, value, value if p >= .84 else previous, stage
+    stage = 2 if i == 11 else min(2, int(p*3))
+    value = calcular(*physical, previous) if i != 4 or stage >= 1 else previous
+    return physical, physical, value, value if i != 4 or stage == 2 else previous, stage
 
 
 def _ojo(d, x, y, on, r=8):
@@ -149,11 +163,14 @@ def _tanque(d, valve, level, p):
     y = round(762-135*level)
     d.rounded_rectangle((795, y, 953, 768), 7, fill='#1C7799')
     linea(d, [(802, y+2), (946, y+2)], '#55CEF0', 4)
-    sy = round(762-135*NIVEL_LIMITE)
-    for x in range(794, 955, 14):
-        linea(d, [(x, sy), (x+7, sy)], '#FFD186', 2)
-    d.rounded_rectangle((950, sy-8, 968, sy+8), 3, fill='#DAAE64', outline='#FFE4A7', width=2)
-    txt(d, (800, sy-24), 'Límite', 17, '#FFE3A9', True)
+    for threshold, name, active in ((NIVEL_MAX, 'Máximo', level >= NIVEL_MAX),
+                                    (NIVEL_MIN, 'Mínimo', level < NIVEL_MIN)):
+        sy = round(762-135*threshold)
+        for x in range(794, 955, 14):
+            linea(d, [(x, sy), (x+7, sy)], '#FFD186', 2)
+        d.rounded_rectangle((950, sy-8, 968, sy+8), 3,
+                            fill=LED_ON if active else '#647780', outline='#DCF7F5', width=2)
+        txt(d, (800, sy-25), name, 17, '#FFE3A9', True)
     for dy in (34, 53, 72, 103, 123):
         linea(d, [(943, 621+dy), (953, 621+dy)], '#ACD0DB', 2)
     # El chorro desaparece al desactivar físicamente la salida, no al copiar DI1.
@@ -168,16 +185,16 @@ def _tanque(d, valve, level, p):
 
 def banco(d, physical, valve, level, p):
     caja(d, (72, 488, 1000, 852), '#0B202B')
-    for idx, (label, on) in enumerate(zip(('Solicitud', 'Nivel OK'), physical)):
+    for idx, (label, on) in enumerate(zip(('Nivel bajo', 'Nivel alto'), physical)):
         y = (631, 708)[idx]
         txt(d, (96, y-37), label, 28, WHITE, True)
-        state = (('1 · Llenar' if on else '0 · Reposo') if idx == 0
-                 else ('1 · Permite' if on else '0 · Sin permiso'))
+        state = '1 · Detectado' if on else '0 · No activo'
         txt(d, (96, y+3), state, 22, '#ADE2D5' if on else MUTED)
         _cable(d, [(286, y), (398, y)], on)
-        d.rounded_rectangle((240, y-25, 287, y+25), 7,
-                            fill='#364E58', outline='#93AAB3', width=2)
-        _ojo(d, 264, y, on, 13)
+        # Símbolo de sensor de nivel, no un mando manual.
+        d.polygon([(244, y-13), (271, y-13), (281, y), (271, y+13), (244, y+13)],
+                  fill='#365461', outline='#9CBBCA', width=2)
+        _ojo(d, 261, y, on, 6)
     _cable(d, [(661, 666), (751, 666), (751, 552), (819, 552)], valve)
     _equipo_plc(d, physical, valve)
     _tanque(d, valve, level, p)
@@ -186,7 +203,7 @@ def banco(d, physical, valve, level, p):
 
 def scan(d, stage, sample, value, valve, p, y=905):
     for j, (label, data) in enumerate(zip(PHASES,
-            (f"SOL={sample[0]} · Nivel OK={sample[1]}", f"Válvula lógica = {value}", f"Válvula física = {valve}"))):
+            (f"Bajo={sample[0]} · Alto={sample[1]}", f"Válvula lógica = {value}", f"Válvula física = {valve}"))):
         x = 72+j*315
         color = TEAL if j == stage else MUTED
         caja(d, (x, y, x+290, y+176), '#0B202B')
@@ -196,46 +213,64 @@ def scan(d, stage, sample, value, valve, p, y=905):
             linea(d, [(x+22, y+145), (x+22+246*(p*3%1), y+145)], TEAL, 6)
 
 
-def ladder(d, sample, y=911):
-    a, b = sample
+def ladder(d, sample, previous, y=911):
+    low, high = sample
+    gate = not high
+    result = calcular(low, high, previous)
+    color = lambda enabled: TEAL if enabled else MUTED
     caja(d, (72, y, 1000, y+294), '#0B202B')
-    txt(d, (102, y+22), "LADDER  /  Contactos normalmente abiertos", 29, TEAL, True)
-    cy = y+168
+    txt(d, (102, y+22), "LADDER  /  Arranque y auto-mantenimiento", 29, TEAL, True)
+    cy, by = y+125, y+224
     for x in (139, 928):
-        linea(d, [(x, cy-64), (x, cy+72)], MUTED, 6)
-    for x0, x1, on in ((139, 288, 1), (337, 510, a), (560, 741, a and b), (811, 928, a and b)):
-        linea(d, [(x0, cy), (x1, cy)], TEAL if on else DIM, 5)
-    for x, label, on in ((312, "Solicitud", a), (535, "Nivel OK", b)):
-        txt(d, (x, cy-78), label, 29, WHITE, True, anchor='mm')
-        for xx in (x-24, x+24):
-            linea(d, [(xx, cy-36), (xx, cy+36)], TEAL if on else MUTED, 6)
-        if on:
-            linea(d, [(x-24, cy), (x+24, cy)], TEAL, 5)
-        txt(d, (x, cy+65), str(on), 29, TEAL if on else MUTED, anchor='mm')
-    color = TEAL if a and b else MUTED
-    d.arc((741, cy-40, 811, cy+40), 118, 242, fill=color, width=5)
-    d.arc((741, cy-40, 811, cy+40), 298, 62, fill=color, width=5)
-    txt(d, (776, cy-78), "Válvula", 29, WHITE, True, anchor='mm')
-    txt(d, (776, cy+65), str(int(a and b)), 29, color, anchor='mm')
+        linea(d, [(x, cy-52), (x, by+22)], MUTED, 6)
+
+    def contacto(x, yy, label, signal, cutoff=False):
+        txt(d, (x, yy-50), label, 23, WHITE, True, anchor='mm')
+        for xx in (x-21, x+21):
+            linea(d, [(xx, yy-28), (xx, yy+28)], color(signal), 5)
+        if cutoff:
+            linea(d, [(x-30, yy+31), (x+30, yy-31)], color(signal), 4)
+        if signal:
+            linea(d, [(x-21, yy), (x+21, yy)], TEAL, 4)
+
+    linea(d, [(139, cy), (288, cy)], TEAL, 5)
+    contacto(309, cy, "Nivel alto", gate, True)
+    linea(d, [(330, cy), (434, cy), (434, by), (528, by)], color(gate), 5)
+    linea(d, [(434, cy), (528, cy)], color(gate), 5)
+    contacto(549, cy, "Nivel bajo", gate and low)
+    contacto(549, by, "Válvula previa", gate and previous)
+    linea(d, [(570, cy), (670, cy)], color(gate and low), 5)
+    linea(d, [(570, by), (670, by), (670, cy)], color(gate and previous), 5)
+    for pt in ((434, cy), (670, cy)):
+        xx, yy = pt
+        d.ellipse((xx-5, yy-5, xx+5, yy+5), fill=color(gate if xx==434 else result))
+    linea(d, [(670, cy), (740, cy)], color(result), 5)
+    linea(d, [(813, cy), (928, cy)], color(result), 5)
+    d.arc((740, cy-34, 813, cy+34), 118, 242, fill=color(result), width=5)
+    d.arc((740, cy-34, 813, cy+34), 298, 62, fill=color(result), width=5)
+    txt(d, (777, cy-50), "Válvula", 23, WHITE, True, anchor='mm')
+    txt(d, (777, cy+57), str(result), 26, color(result), True, anchor='mm')
 
 
 def code(d, t, y=915):
     caja(d, (72, y, 1000, y+280), '#0B202B')
-    txt(d, (106, y+31), "ST  /  Asignación booleana", 29, TEAL, True)
-    txt(d, (106, y+102), ST, 37, WHITE, True)
+    txt(d, (106, y+27), "ST  /  Orden memorizada entre niveles", 29, TEAL, True)
+    txt(d, (106, y+86), "Valvula := NOT NivelAlto AND", 36, WHITE, True)
+    txt(d, (106, y+138), "    (NivelBajo OR Valvula);", 36, WHITE, True)
     if t % 1 < .5:
-        linea(d, [(106, y+158), (790, y+158)], TEAL, 3)
-    txt(d, (106, y+207), "BOOL: Solicitud, NivelOK y Valvula", 30, MUTED)
+        linea(d, [(106, y+189), (790, y+189)], TEAL, 3)
+    txt(d, (106, y+222), "A la derecha, Válvula es el estado anterior.", 26, MUTED)
 
 
 def verdad(d, selected, y=913):
-    for j, label in enumerate(("Solicitud", "Nivel OK", "Válvula")):
-        txt(d, (225+j*290, y+10), label, 33, TEAL, True, anchor='mm')
-    for j, row in enumerate(TRUTH):
-        yy = y+49+j*71
-        caja(d, (91, yy, 977, yy+56), '#17413F' if row[:2] == selected else '#0B202B')
-        for k, v in enumerate(row):
-            txt(d, (225+k*290, yy+28), str(v), 31, WHITE, True, anchor='mm')
+    for x, label in ((230, "Nivel del agua"), (550, "Antes"), (830, "Después")):
+        txt(d, (x, y+10), label, 31, TEAL, True, anchor='mm')
+    for j, (zone, level, previous) in enumerate(CASOS):
+        yy = y+49+j*63
+        caja(d, (91, yy, 977, yy+52), '#17413F' if j == selected else '#0B202B')
+        value = calcular(*sensores(level), previous)
+        for x, v in ((230, zone), (550, str(previous)), (830, str(value))):
+            txt(d, (x, yy+26), v, 29, WHITE, j==selected, anchor='mm')
 
 
 def frame(t, *, credito_musica=None, fuente_musica=None, licencia_musica=None):
@@ -245,20 +280,21 @@ def frame(t, *, credito_musica=None, fuente_musica=None, licencia_musica=None):
     physical, sample, value, valve, stage = estado(i, p)
     im = base("EP. 021", "21 / AUTOMATIZACIÓN", *HEAD[i], CUES[i][2])
     d = ImageDraw.Draw(im)
-    banco(d, physical, valve, nivel_tanque(i, p, physical, valve), p)
+    banco(d, physical, valve, nivel_tanque(i, p), p)
     if i in (5, 6):
-        ladder(d, sample)
+        ladder(d, sample, estado_previo(i, p))
     elif i == 8:
         code(d, t)
     elif i == 9:
-        ladder(d, sample, y=869)
-        txt(d, (103, 1211), "ST: " + ST, 38, WHITE, True)
+        ladder(d, sample, estado_previo(i, p), y=869)
+        txt(d, (103, 1190), "ST: Valvula := NOT NivelAlto AND", 33, WHITE, True)
+        txt(d, (103, 1241), "     (NivelBajo OR Valvula);", 33, WHITE, True)
     elif i == 11:
-        verdad(d, sample)
+        verdad(d, min(3, int(p*4)))
     else:
         scan(d, 0 if i == 3 else stage, sample, value, valve, p)
         if i == 7:
-            txt(d, (103, 1160), "La válvula no cambia antes de actualizar la salida.", 31, AMBER, True)
+            txt(d, (103, 1160), "Nivel alto → nueva copia → cierre de la válvula.", 31, AMBER, True)
         if i == 10:
             txt(d, (103, 1160), "Modelo cíclico ≠ función de seguridad", 35, AMBER, True)
     if i == len(CUES)-1 and credito_musica:

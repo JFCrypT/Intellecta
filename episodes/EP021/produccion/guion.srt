@@ -8,7 +8,7 @@ Un PLC es un controlador lógico programable: una computadora industrial que con
 
 3
 00:00:12,000 --> 00:00:18,000
-Un pulsador pide llenar el tanque. El sensor de nivel da permiso mientras haya espacio.
+Dos sensores indican si el agua está bajo el mínimo o si alcanzó el máximo.
 
 4
 00:00:18,000 --> 00:00:24,000
@@ -20,19 +20,19 @@ Después ejecuta el programa usando esa copia. Al final, actualiza las salidas d
 
 6
 00:00:30,000 --> 00:00:36,000
-En Ladder, dos contactos en serie exigen solicitud de llenado y permiso de nivel.
+En Ladder, el nivel bajo arranca el llenado y el contacto de la válvula lo mantiene.
 
 7
 00:00:36,000 --> 00:00:42,000
-Si se cumplen las dos condiciones, el controlador abre la válvula y entra agua.
+Entre los dos niveles, la válvula conserva su estado: si estaba abierta, sigue llenando.
 
 8
 00:00:42,000 --> 00:00:48,000
-Cuando el nivel llega al límite, el próximo ciclo que lea ese cambio cierra la válvula.
+Al llegar al máximo, el próximo ciclo que lea el sensor cierra la válvula.
 
 9
 00:00:48,000 --> 00:00:54,000
-En texto estructurado: válvula recibe solicitud y permiso de nivel.
+En texto estructurado, la regla usa los dos sensores y el estado anterior de la válvula.
 
 10
 00:00:54,000 --> 00:01:00,000
@@ -44,4 +44,4 @@ El detalle del ciclo depende del equipo y de la configuración. Este ejemplo no 
 
 12
 00:01:06,000 --> 00:01:12,000
-¿Se abre la válvula si pedís llenar pero el nivel ya llegó al límite?
+Si el nivel está entre los sensores y la válvula estaba cerrada, ¿empieza a llenar?
