@@ -4,7 +4,7 @@
 
 ## Orden de producción vigente · 22/12/2026, 03:02 AR
 
-Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. EP001 y EP021 están publicados en ambos destinos. EP032 es el único activo y su corte final está aprobado, pendiente de publicación verificada. EP029 se posterga preservando el PR #37. No iniciar otro episodio por anticipado.
+Después de EP001, esta secuencia explícita del propietario prevalece sobre prioridades editoriales de la tabla y la cola automática. No renumera IDs. EP001, EP021 y EP032 están publicados en ambos destinos. EP029 permanece postergado, con el PR #37 preservado, y es el siguiente elegible si no hay nueva instrucción. No iniciar otro episodio por anticipado.
 
 EP021 → EP032 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031.
 
@@ -46,7 +46,7 @@ EP021 → EP032 → EP029 → EP030 → EP014 → EP013 → EP012 → EP008 → 
 |---|---|---|---|---|
 | EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de controladores PID | Comparar los métodos de respuesta al escalón y ganancia última en una simulación educativa; discutir límites prácticos, márgenes y precauciones. Validar fuentes originales y supuestos cuando se produzca. | Pendiente, sin guion ni render; adelantado a continuación de EP029. |
 | EP031 | Electrónica | Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | Comparar bandas de paso y rechazo y respuestas en frecuencia; ejemplos por validar al producir. | Pendiente nuevo, sin guion ni render; al final del orden vigente. |
-| EP032 | Automatización / control | El mismo tanque en Ladder y ST, sin PID | Programar contactos, ramas, memoria y salida; ST equivalente del tanque de EP021 | [QA final aprobado](../episodes/EP032/produccion/QA_FINAL_EP032.md), publicación pendiente; adicional fuera del hito 29 |
+| EP032 | Automatización / control | El mismo tanque en Ladder y ST, sin PID | Programar contactos, ramas, memoria y salida; ST equivalente del tanque de EP021 | [QA final aprobado](../episodes/EP032/produccion/QA_FINAL_EP032.md), [publicado en ambas redes](../episodes/EP032/produccion/PUBLICACION.json); adicional fuera del hito 29 |
 
 ## Criterios de producción
 

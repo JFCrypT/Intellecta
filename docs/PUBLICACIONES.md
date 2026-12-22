@@ -10,6 +10,8 @@
 | EP001 | TikTok | 22/12/2026, 03:02 | Publicado, Everyone; reemplazo vigente | [Video 7722004716858756370](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370) |
 | EP021 | Instagram | 22/12/2026, 04:56 (envío) | Publicado; Sent 04:57 | [Reel DhPkRKoPxt7](https://www.instagram.com/reel/DhPkRKoPxt7/) |
 | EP021 | TikTok | 22/12/2026, 04:56 (envío) | Publicado, Everyone; Studio 04:58 | [Video 7722034055000198401](https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401) |
+| EP032 | Instagram | 22/12/2026, 13:34 (envío) | Publicado; Reel nativo a las 13:37 | [Reel DhQfnf7NpZH](https://www.instagram.com/reel/DhQfnf7NpZH/) |
+| EP032 | TikTok | 22/12/2026, 13:34 (envío) | Publicado, Everyone; Studio a las 13:36 | [Video 7722167689719893269](https://www.tiktok.com/@intellecta.knowledge/video/7722167689719893269) |
 
 [Registro técnico por destino de EP001](../episodes/EP001/produccion/PUBLICACION.json). El envío inicial llegó a ambos destinos a las 02:43. Instagram conserva su Reel original, con corrección de descripción. TikTok Studio verificó el reemplazo de 01:06 a las 03:02, visibilidad Everyone, descripción corregida e identificador nuevo; Buffer Sent registró el envío a esa hora. En esa verificación quedó un EP001 vigente en TikTok; la bienvenida es una pieza independiente. El ID anterior `7721999769891147028` fue eliminado y no debe contarse como publicación vigente ni duplicado. No volver a enviar.
 
@@ -32,6 +34,10 @@ Se solicitó quitar el bloque o enlace de créditos, el texto de licencia y la m
 ## Publicación de EP021 · 22/12/2026, 04:56–04:58 (Argentina)
 
 [Recibos completos y descripción literal](../episodes/EP021/produccion/PUBLICACION.json). Se envió una sola vez por destino el mismo [MP4 aprobado](../episodes/EP021/produccion/QA_FINAL_EP021.md), de 73,50 s. Buffer marcó el de Instagram como **Sent** a las 04:57 y el Reel nativo mostró texto y etiqueta **AI content**. TikTok Studio confirmó a las 04:58 el video de 01:13, **Everyone**, texto exacto y URL, aunque Buffer indicaba **Sending** inicialmente. La opción AI-Generated se verificó activada antes de los dos envíos; no se afirma una etiqueta visible en TikTok. No reenviar. No hay métricas de EP021 verificadas todavía.
+
+## Publicación de EP032 · 22/12/2026, 13:34–13:37 (Argentina)
+
+[Recibos y descripción literal](../episodes/EP032/produccion/PUBLICACION.json). Un envío por destino mediante Buffer Free, inicialmente Sending en ambos. Instagram marcó Sent a las 13:35 y el Reel se verificó a las 13:37 con descripción exacta y etiqueta AI content visible. TikTok pasó de Content under review / Only me a Everyone en Studio a las 13:36, con duración 01:26 y descripción exacta; Buffer registró Sent a las 13:36. AI-Generated se activó antes de ambos envíos; no se verificó una etiqueta visible en TikTok. No reenviar. Tres episodios publicados en ambos destinos, 3/5 finales del lote y 2/29 del catálogo original.
 
 ## Bienvenida y perfiles
 
