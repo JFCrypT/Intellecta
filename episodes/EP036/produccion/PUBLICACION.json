@@ -1,0 +1,23 @@
+{
+  "episode": "EP036",
+  "video_sha256": "761ac01b3604dee2a5792115557076a9f161d582c1ee0cc0da769bec78c4d4cd",
+  "caption": "¿Cómo pueden dos pulsos rectangulares producir un triángulo? 📐\n\nLa convolución permite calcular la salida de un sistema lineal e invariante en el tiempo. Mirá el método gráfico paso a paso y su aplicación en un circuito RC, en Laplace y en tiempo discreto.\n\n¿Dónde aplicarías la convolución?\n\nMúsica: Nowhere Land, Kevin MacLeod.\n\n#Intellecta #Convolución #Matemáticas #SistemasDeControl #ProcesamientoDeSeñales",
+  "publisher": "Buffer Free",
+  "submitted_at_ar": "2026-12-23T11:00:00-03:00",
+  "ai_generated": {
+    "instagram": true,
+    "tiktok": true
+  },
+  "instagram": {
+    "status": "processing",
+    "verified": false
+  },
+  "tiktok": {
+    "status": "processing",
+    "verified": false
+  },
+  "batch02": {
+    "approved_count": 1,
+    "delivered": false
+  }
+}
