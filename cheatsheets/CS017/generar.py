@@ -15,7 +15,7 @@ assets=Path(os.getenv('INTELLECTA_ASSETS_DIR',str(HERE.parents[1]/'assets')))
 if (assets/'identidad'/'Intellecta_Imagen_Perfil.png').exists():
  style.LOGO=assets/'identidad'/'Intellecta_Imagen_Perfil.png'
  style.FONT_DIR=assets/'fonts'
-CS='CS017'; N=6
+CS='CS017'; N=8
 MONO='/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf'
 
 def page1(title,sub,i):
@@ -156,11 +156,91 @@ text(d,(85,1180),'figure; rlocus(G); grid on;',30,GOLD,True)
 text(d,(85,1220),'Visualiza cómo se desplazan los polos al variar K.',25,MUTED)
 save(im,6)
 
+# 7 — Lugar de raíces calculado con Octave (Control 4.1.1).
+im,d=page1('Lugar de las raíces','Misma planta G(s) = 1/[s(s + 2)] • K ≥ 0',7)
+box(d,(60,262,1020,427),'Ecuación característica')
+text(d,(540,337),'1 + KG(s) = 0  →  s² + 2s + K = 0',30,FG,True,'mm')
+text(d,(540,389),'p₁,₂ = −1 ± √(1 − K)',29,TEAL,True,'mm')
+box(d,(60,444,1020,1074),'Plano s • polos del lazo cerrado')
+# Native samples written by verificar_octave.m; compute markers independently.
+raw=np.loadtxt(HERE/'rlocus_octave.tsv',delimiter='\t')
+xs,ys=(-2.5,.6),(-3,3)
+x0,y0,x1,y1=143,545,947,981
+def loc(a,b):return x0+(a-xs[0])/(xs[1]-xs[0])*(x1-x0),y1-(b-ys[0])/(ys[1]-ys[0])*(y1-y0)
+for a in [-2,-1,0]:
+ x,y=loc(a,0);line(d,(x,y0),(x,y1),BORDER,1)
+ text(d,(x,y1+10),str(a).replace('-','−'),21,MUTED,False,'mt')
+for b in [-2,-1,0,1,2]:
+ x,y=loc(0,b);line(d,(x0,y),(x1,y),BORDER,1)
+ text(d,(x0-11,y),str(b).replace('-','−'),21,MUTED,False,'rm')
+# imaginary axis and real axis
+arrow(d,loc(0,-3),loc(0,3),MUTED,2,12)
+arrow(d,loc(-2.5,0),loc(.6,0),MUTED,2,12)
+text(d,(941,loc(0,0)[1]+12),'Re(s)',23,MUTED,False,'rt')
+text(d,(loc(0,0)[0]-12,y0-17),'Im(s)',23,MUTED,False,'rb')
+text(d,(161,y0-17),'σ, ω en s⁻¹',22,MUTED)
+for i in [1,3]:
+ curve(d,loc,raw[:,i],raw[:,i+1],TEAL)
+# extend last tiny gap to exact K=8 marker, verified by closed-loop poles.
+for z in np.roots([1,2,8]):
+ idx=np.argmin(abs((raw[-1,[1,3]]+1j*raw[-1,[2,4]])-z))
+ last=raw[-1,1+2*idx]+1j*raw[-1,2+2*idx]
+ line(d,loc(last.real,last.imag),loc(z.real,z.imag),TEAL,5)
+# Marks of the initial open-loop poles at K=0
+for a in [-2,0]:
+ x,y=loc(a,0)
+ line(d,(x-10,y-10),(x+10,y+10),FG,4)
+ line(d,(x-10,y+10),(x+10,y-10),FG,4)
+# Direction of movement with increasing K, towards the break and away vertically
+for v,w in [((-1.88,0),(-1.73,0)),((-.12,0),(-.27,0)),((-1,1.45),(-1,1.9)),((-1,-1.45),(-1,-1.9))]:
+ arrow(d,loc(*v),loc(*w),TEAL,4,12)
+# selected gains
+for k,c in [(.5,BLUE),(1,RED),(2,TEAL),(8,GOLD)]:
+ pp=np.roots([1,2,k])
+ for z in pp:
+  x,y=loc(z.real,z.imag)
+  d.ellipse((x-9,y-9,x+9,y+9),fill=c,outline=BG,width=2)
+# label without overlapping
+x,y=loc(-1,0);text(d,(x,y+31),'K = 1',24,RED,True,'mt')
+x,y=loc(-1,1);text(d,(x+20,y-2),'K = 2',24,TEAL,True,'lm')
+x,y=loc(-1,-1);text(d,(x+20,y-2),'K = 2',24,TEAL,True,'lm')
+for v in [-math.sqrt(7),math.sqrt(7)]:
+ x,y=loc(-1,v);text(d,(x+20,y),'K = 8',23,GOLD,True,'lm')
+for a in [-1-math.sqrt(.5),-1+math.sqrt(.5)]:
+ x,y=loc(a,0);text(d,(x,y-19),'K=0,5',21,BLUE,True,'mb')
+text(d,(177,1032),'×  polos abiertos (K = 0)',24,FG,True)
+text(d,(590,1032),'→  K creciente',24,TEAL,True)
+text(d,(85,1100),'De 0 a 1: polos reales que se acercan a −1.',26,FG,True)
+text(d,(85,1145),'K = 1: polo doble en −1 (ruptura).',26,RED,True)
+ptext(d,(85,1190),'K > 1: par conjugado que sube y baja por Re(s) = −1. No hay ceros finitos.',900,25,MUTED)
+save(im,7)
+
+# 8 — interpretar el lugar de raíces
+im,d=page1('Cómo leer rlocus','La posición de los polos anticipa la respuesta temporal',8)
+code(d,(60,262,1020,491),['figure; rlocus(G,0.025,0,8); grid on;', 'for k = [0.5 1 2 8]', '  pole(feedback(k*G,1))','end'],title='Graficar y consultar polos a valores de K',size=26)
+box(d,(60,507,1020,843),'Valores de K y polos calculados')
+headers=['K','Polos [s⁻¹]','ξ','Régimen']
+cols=[100,250,610,755]
+for x,h in zip(cols,headers):text(d,(x,575),h,25,TEAL,True)
+line(d,(85,613),(995,613),BORDER,2)
+rows=[('0,5','−1,707; −0,293','1,414','Sobreamort.'),('1','−1 (doble)','1','Crítico'),('2','−1 ± j','0,707','Subamort.'),('8','−1 ± j2,646','0,354','Subamort.')]
+for j,row in enumerate(rows):
+ y=628+j*49
+ if j%2:d.rounded_rectangle((81,y-4,998,y+39),radius=8,fill='#123542')
+ for x,val in zip(cols,row):
+  text(d,(x,y),val,25,FG,False)
+box(d,(60,859,1020,1122),'Lectura del plano s')
+text(d,(86,922),'p = σ ± jωd',32,FG,True)
+ptext(d,(86,970),'σ < 0: modo decreciente. Para polos complejos: ωd = |Im(p)|; ξ = −σ/|p|. En esta planta, ξ = 1/√K para K > 0.',899,26,FG)
+text(d,(86,1074),'K > 1: σ = −1, pero ξ desciende al subir K.',26,TEAL,True)
+ptext(d,(85,1148),'Con mayor K aumenta la frecuencia de oscilación y el sobreimpulso. El gráfico muestra estabilidad para K > 0, no garantiza por sí solo un buen diseño.',900,25,MUTED)
+save(im,8)
+
 items=[]
 for i in range(1,N+1):
  p=HERE/f'{CS}_{i:02}.png'
  with Image.open(p) as x: assert x.mode=='RGB' and x.size==(1080,1350)
  items.append({'nombre':p.name,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size})
-manifest={'id':CS,'version':'v1.0','archivos':items}
+manifest={'id':CS,'version':'v1.1','archivos':items}
 (HERE/'MANIFEST_REVISION.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 print('PASS',len(items),'valid PNGs')

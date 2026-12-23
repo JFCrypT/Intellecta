@@ -52,7 +52,27 @@ K = [0.5 2 8];
 for k = K
   [y,tt] = step(feedback(k*G,1),t);
 end
-[rlocus_poles,rlocus_gains] = rlocus(G);
-assert(isnumeric(rlocus_poles));
-assert(numel(rlocus_poles)>0);
+% Lugar de raices, sin ventana grafica.
+[rlocus_poles,k_break] = rlocus(G,0.025,0,8);
+assert(rows(rlocus_poles)==2);
+assert(columns(rlocus_poles)>100);
+assert(abs(k_break-1)<1e-12);
+% Ganancia recuperada desde la ecuacion caracteristica s^2+2s+K.
+q = -(rlocus_poles.^2 + 2*rlocus_poles);
+assert(max(abs(imag(q(:))))<1e-12);
+assert(max(abs(q(1,:)-q(2,:)))<1e-12);
+assert(min(real(q(:))) > -1e-12);
+assert(max(real(q(:))) <= 8+1e-12);
+for k = [0.5 1 2 8]
+  pp=pole(feedback(k*G,1));
+  assert(max(abs(pp.^2+2*pp+k))<1e-12);
+  xi=1/sqrt(k);
+  fprintf('K=%g, xi=%.6f\n',k,xi);
+  disp(pp);
+end
+D = [real(q(1,:)); real(rlocus_poles(1,:)); imag(rlocus_poles(1,:)); real(rlocus_poles(2,:)); imag(rlocus_poles(2,:))].';
+assert(max(abs(D(:,1) - sort(D(:,1))))<1e-12);
+fname = fullfile(fileparts(mfilename('fullpath')),'rlocus_octave.tsv');
+dlmwrite(fname,D,'delimiter',char(9),'precision','%.17g');
+fprintf('Pares de polos del lugar calculados: %d\n', rows(D));
 disp('NATIVE_NUMERIC_QA_PASS');
