@@ -1,0 +1,29 @@
+{
+  "triangle": {
+    "min_distance": 1.7320508073904073,
+    "energy_relative_error": 4.033606530958164e-12,
+    "momentum_max": 2.384396191036867e-15,
+    "com_max": 1.1129597436989202e-14,
+    "angular_momentum_error": 4.597211500367848e-12
+  },
+  "perturbation": {
+    "min_distance": 0.46646789067541705,
+    "energy_relative_error": 1.684953013521187e-11,
+    "momentum_max": 1.4432899320127035e-15,
+    "com_max": 4.263581261279838e-15,
+    "angular_momentum_error": 1.908029290120794e-11
+  },
+  "eight": {
+    "min_distance": 0.690526627456117,
+    "energy_relative_error": 1.248591415560122e-11,
+    "momentum_max": 1.1430445635548515e-15,
+    "com_max": 7.841734706181025e-16,
+    "angular_momentum_error": 2.533917520253226e-11
+  },
+  "triangle_analytic_error": 1.1581080539002642e-10,
+  "independent_rk45_max_error": 6.342237846013177e-11,
+  "initial_position_norm_difference": 0.00014142135623729392,
+  "final_position_norm_difference": 4.083372780950784,
+  "ratio": 28873.80583523188,
+  "eight_state_closure": 7.540064356282042e-08
+}

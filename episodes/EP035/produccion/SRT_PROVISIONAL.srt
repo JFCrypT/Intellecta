@@ -1,0 +1,96 @@
+1
+00:00:00,000 --> 00:00:04,724
+¿Por qué un tercer cuerpo puede alterar
+toda la predicción? Tres masas, una
+
+2
+00:00:04,724 --> 00:00:08,000
+misma ley gravitatoria y trayectorias
+sorprendentes.
+
+3
+00:00:08,000 --> 00:00:12,664
+Con dos cuerpos podemos resolver
+analíticamente su movimiento relativo.
+
+4
+00:00:12,664 --> 00:00:17,000
+En este caso circular, ambos giran
+alrededor de su centro de masa.
+
+5
+00:00:17,000 --> 00:00:22,692
+Con tres cuerpos, cada aceleración
+resulta de sumar las atracciones de los
+
+6
+00:00:22,692 --> 00:00:28,000
+otros dos. Las ecuaciones son
+diferenciales, no lineales y acopladas.
+
+7
+00:00:28,000 --> 00:00:32,750
+¿Y si cambiamos apenas el inicio? Dos
+triángulos casi idénticos, con iguales
+
+8
+00:00:32,750 --> 00:00:37,312
+masas y velocidades. Desplazamos dos
+cuerpos en sentidos opuestos, apenas
+
+9
+00:00:37,312 --> 00:00:39,000
+una diezmilésima del radio.
+
+10
+00:00:39,000 --> 00:00:43,235
+Las dos simulaciones siguen exactamente
+las mismas ecuaciones. Sin
+
+11
+00:00:43,235 --> 00:00:47,599
+perturbación, el triángulo rota
+rígidamente. Con la perturbación, la
+
+12
+00:00:47,599 --> 00:00:51,000
+configuración se deforma y las
+trayectorias divergen.
+
+13
+00:00:51,000 --> 00:00:56,643
+Medimos la norma de la diferencia entre
+posiciones. En veinticuatro unidades de
+
+14
+00:00:56,643 --> 00:01:01,429
+tiempo, crece unas veintinueve mil
+veces. No es azar ni un fallo de
+
+15
+00:01:01,429 --> 00:01:02,000
+cálculo.
+
+16
+00:01:02,000 --> 00:01:07,118
+Pero no todo es caos. Chenciner y
+Montgomery demostraron una órbita
+
+17
+00:01:07,118 --> 00:01:13,000
+periódica en forma de ocho, donde tres
+masas iguales recorren la misma curva.
+
+18
+00:01:13,000 --> 00:01:16,826
+No hay una fórmula general simple. Sí
+existen soluciones particulares y
+
+19
+00:01:16,826 --> 00:01:21,030
+podemos simular. La sensibilidad limita
+la predicción a largo plazo. ¿Conocías
+
+20
+00:01:21,030 --> 00:01:22,000
+la órbita en ocho?
