@@ -1,0 +1,30 @@
+{
+  "episode": "EP035",
+  "video_sha256": "7c73bdd85bfed87db0963496477576b089ac33ef3e8b37566088c26380e92b28",
+  "caption": "¿Por qué un tercer cuerpo puede alterar toda la predicción? 🌌\n\nLas ecuaciones de Newton describen el problema de los tres cuerpos. Una perturbación diminuta puede producir trayectorias muy diferentes, pero también existen órbitas periódicas, como la figura en ocho.\n\n¿Conocías esta solución?\n\nMúsica: Voltaic, Kevin MacLeod (incompetech.com).\n\n#Intellecta #TresCuerpos #Física #Matemáticas #MecánicaCeleste",
+  "publisher": "Buffer Free",
+  "submitted_at_ar": "2026-12-23T09:06:00-03:00",
+  "ai_generated": {
+    "instagram": true,
+    "tiktok": true
+  },
+  "instagram": {
+    "status": "processing",
+    "verified": false,
+    "notes": "Buffer Sending; perfil aún 10 publicaciones al chequeo 09:09 AR; no reenviar"
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "visibility": "Everyone",
+    "video_id": "7722469684548848916",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722469684548848916",
+    "duration_studio": "01:22"
+  },
+  "batch01": {
+    "delivered": true,
+    "count": 5,
+    "zip_sha256": "fed2516c37bc9698fad21d90e758de98bd728c6adf443a91d1f108494489d96c",
+    "size_bytes": 82759377
+  }
+}

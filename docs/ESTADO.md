@@ -2,7 +2,7 @@
 
 ## Estado comprobado
 
-**Vigente 23/12/2026, 09:00 AR:** EP035 QA final PASS, quinto video final, 4 videos publicados en ambas redes todavía; EP035 MP4 y lote 01 listos, publicación pendiente de verificar. EP036 sigue en orden, preproducción aprobada por contraste. CS automáticos sin música, 5 publicados y 13 en reserva. No duplicar.
+**Vigente 23/12/2026, 09:09 AR:** EP035 QA final PASS, quinto video, MP4 y lote 01 entregados, TikTok publicado, Instagram procesando; no duplicar. EP036 siguiente. CS automáticos sin música, 5 publicados y 13 en reserva.
 
 **Actualización 19:55 AR:** 22/12/2026, 19:54–19:55 AR: el propietario indicó revisar todas las láminas y futuros contenidos contra el material de cátedra pertinente y sus ejercicios de examen/recuperatorio. Priorizar las topologías, nomenclatura y métodos efectivamente estudiados. En CS001 representar explícitamente la construcción pasa-banda mediante cascada pasa-altos + pasa-bajos Sallen–Key (por ejemplo cuarto + cuarto = octavo orden, con bandas solapadas); rehacer discrepancias. CS002 se rige por el material de amplificadores operacionales de Teoría de Circuitos. Contrastar con fuentes técnicas y pruebas independientes, explicar toda discrepancia y no afirmar cotejo si el material no está disponible. Emplear esquemas originales, no publicar material privado de cátedra ni informes personales. Agregar CS015 pequeña señal BJT y CS016 pequeña señal MOSFET con las configuraciones/modelos tratados en el examen y recuperatorio. La v1 de CS001–CS014 no está aprobada; suspender publicación e inicio de EP014 hasta correcciones, presentación y aprobación visual de CS001. La cadencia 3+1 no cambia.
 
