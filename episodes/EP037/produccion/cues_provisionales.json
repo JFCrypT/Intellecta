@@ -1,0 +1,399 @@
+[
+  {
+    "scene": 1,
+    "start_ms": 0,
+    "end_ms": 4313,
+    "text": "Dos algoritmos ordenan exactamente la misma lista de mil veinticuatro",
+    "lines": [
+      "Dos algoritmos ordenan exactamente la",
+      "misma lista de mil veinticuatro"
+    ]
+  },
+  {
+    "scene": 1,
+    "start_ms": 4313,
+    "end_ms": 8626,
+    "text": "números. Uno hace más de quinientas mil comparaciones; el otro, cinco",
+    "lines": [
+      "números. Uno hace más de quinientas",
+      "mil comparaciones; el otro, cinco"
+    ]
+  },
+  {
+    "scene": 1,
+    "start_ms": 8626,
+    "end_ms": 12251,
+    "text": "mil ciento veinte. ¿Por qué? No medimos segundos: contamos",
+    "lines": [
+      "mil ciento veinte. ¿Por qué? No",
+      "medimos segundos: contamos"
+    ]
+  },
+  {
+    "scene": 1,
+    "start_ms": 12251,
+    "end_ms": 14876,
+    "text": "comparaciones reales con la misma entrada.",
+    "lines": [
+      "comparaciones reales con la misma",
+      "entrada."
+    ]
+  },
+  {
+    "scene": 2,
+    "start_ms": 14876,
+    "end_ms": 18751,
+    "text": "La complejidad computacional estudia cómo crece el costo de un",
+    "lines": [
+      "La complejidad computacional estudia",
+      "cómo crece el costo de un"
+    ]
+  },
+  {
+    "scene": 2,
+    "start_ms": 18751,
+    "end_ms": 23064,
+    "text": "algoritmo con el tamaño de la entrada, ene. Puede ser costo temporal,",
+    "lines": [
+      "algoritmo con el tamaño de la entrada,",
+      "ene. Puede ser costo temporal,"
+    ]
+  },
+  {
+    "scene": 2,
+    "start_ms": 23064,
+    "end_ms": 27189,
+    "text": "contando operaciones bajo un modelo, o espacial, contando memoria.",
+    "lines": [
+      "contando operaciones bajo un modelo, o",
+      "espacial, contando memoria."
+    ]
+  },
+  {
+    "scene": 2,
+    "start_ms": 27189,
+    "end_ms": 30064,
+    "text": "Interesa el comportamiento cuando ene aumenta.",
+    "lines": [
+      "Interesa el comportamiento cuando ene",
+      "aumenta."
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 30064,
+    "end_ms": 34314,
+    "text": "Big O, u O grande, establece una cota superior; omega, una inferior;",
+    "lines": [
+      "Big O, u O grande, establece una cota",
+      "superior; omega, una inferior;"
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 34314,
+    "end_ms": 38502,
+    "text": "theta, ambas. Por ejemplo, tres ene al cuadrado más dos ene más uno",
+    "lines": [
+      "theta, ambas. Por ejemplo, tres ene al",
+      "cuadrado más dos ene más uno"
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 38502,
+    "end_ms": 42752,
+    "text": "está entre tres y seis veces ene al cuadrado, para ene mayor o igual",
+    "lines": [
+      "está entre tres y seis veces ene al",
+      "cuadrado, para ene mayor o igual"
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 42752,
+    "end_ms": 45065,
+    "text": "que uno. Es theta de ene al cuadrado.",
+    "lines": [
+      "que uno. Es theta de ene al cuadrado."
+    ]
+  },
+  {
+    "scene": 4,
+    "start_ms": 45065,
+    "end_ms": 49003,
+    "text": "No confundas las cotas con los casos mejor, promedio y peor. En",
+    "lines": [
+      "No confundas las cotas con los casos",
+      "mejor, promedio y peor. En"
+    ]
+  },
+  {
+    "scene": 4,
+    "start_ms": 49003,
+    "end_ms": 53316,
+    "text": "búsqueda lineal, encontrar el primer elemento cuesta una comparación;",
+    "lines": [
+      "búsqueda lineal, encontrar el primer",
+      "elemento cuesta una comparación;"
+    ]
+  },
+  {
+    "scene": 4,
+    "start_ms": 53316,
+    "end_ms": 57754,
+    "text": "si el objetivo existe y su posición es uniforme, el promedio es ene más",
+    "lines": [
+      "si el objetivo existe y su posición es",
+      "uniforme, el promedio es ene más"
+    ]
+  },
+  {
+    "scene": 4,
+    "start_ms": 57754,
+    "end_ms": 60379,
+    "text": "uno, sobre dos; y el peor caso cuesta ene.",
+    "lines": [
+      "uno, sobre dos; y el peor caso cuesta",
+      "ene."
+    ]
+  },
+  {
+    "scene": 5,
+    "start_ms": 60379,
+    "end_ms": 64817,
+    "text": "Acceder a un índice válido de un arreglo cuesta orden constante. En una",
+    "lines": [
+      "Acceder a un índice válido de un",
+      "arreglo cuesta orden constante. En una"
+    ]
+  },
+  {
+    "scene": 5,
+    "start_ms": 64817,
+    "end_ms": 69192,
+    "text": "lista ordenada, búsqueda binaria reduce el intervalo aproximadamente a",
+    "lines": [
+      "lista ordenada, búsqueda binaria",
+      "reduce el intervalo aproximadamente a"
+    ]
+  },
+  {
+    "scene": 5,
+    "start_ms": 69192,
+    "end_ms": 73317,
+    "text": "la mitad en cada paso: orden logarítmico en el peor caso. Recorrer",
+    "lines": [
+      "la mitad en cada paso: orden",
+      "logarítmico en el peor caso. Recorrer"
+    ]
+  },
+  {
+    "scene": 5,
+    "start_ms": 73317,
+    "end_ms": 75755,
+    "text": "todos los elementos tiene orden lineal.",
+    "lines": [
+      "todos los elementos tiene orden",
+      "lineal."
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 75755,
+    "end_ms": 79818,
+    "text": "Merge sort divide la lista, ordena las mitades y las combina. Hay",
+    "lines": [
+      "Merge sort divide la lista, ordena las",
+      "mitades y las combina. Hay"
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 79818,
+    "end_ms": 83881,
+    "text": "trabajo lineal por nivel y logaritmo de ene niveles: theta de ene",
+    "lines": [
+      "trabajo lineal por nivel y logaritmo",
+      "de ene niveles: theta de ene"
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 83881,
+    "end_ms": 88319,
+    "text": "logaritmo de ene. Eso explica las cinco mil ciento veinte comparaciones",
+    "lines": [
+      "logaritmo de ene. Eso explica las",
+      "cinco mil ciento veinte comparaciones"
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 88319,
+    "end_ms": 91507,
+    "text": "del ejemplo inicial, que es una entrada particular.",
+    "lines": [
+      "del ejemplo inicial, que es una",
+      "entrada particular."
+    ]
+  },
+  {
+    "scene": 7,
+    "start_ms": 91507,
+    "end_ms": 95757,
+    "text": "Dos bucles independientes de ene iteraciones generan ene al cuadrado",
+    "lines": [
+      "Dos bucles independientes de ene",
+      "iteraciones generan ene al cuadrado"
+    ]
+  },
+  {
+    "scene": 7,
+    "start_ms": 95757,
+    "end_ms": 100007,
+    "text": "operaciones. Tres bucles, ene al cubo. Duplicar el tamaño multiplica",
+    "lines": [
+      "operaciones. Tres bucles, ene al cubo.",
+      "Duplicar el tamaño multiplica"
+    ]
+  },
+  {
+    "scene": 7,
+    "start_ms": 100007,
+    "end_ms": 103320,
+    "text": "estos conteos por cuatro y por ocho, respectivamente.",
+    "lines": [
+      "estos conteos por cuatro y por ocho,",
+      "respectivamente."
+    ]
+  },
+  {
+    "scene": 8,
+    "start_ms": 103320,
+    "end_ms": 107695,
+    "text": "Si enumeramos decisiones binarias de longitud ene, tenemos dos elevado",
+    "lines": [
+      "Si enumeramos decisiones binarias de",
+      "longitud ene, tenemos dos elevado"
+    ]
+  },
+  {
+    "scene": 8,
+    "start_ms": 107695,
+    "end_ms": 111883,
+    "text": "a ene alternativas. Si enumeramos todos los órdenes posibles de ene",
+    "lines": [
+      "a ene alternativas. Si enumeramos",
+      "todos los órdenes posibles de ene"
+    ]
+  },
+  {
+    "scene": 8,
+    "start_ms": 111883,
+    "end_ms": 116133,
+    "text": "elementos distintos, tenemos ene factorial. Son tamaños de búsqueda;",
+    "lines": [
+      "elementos distintos, tenemos ene",
+      "factorial. Son tamaños de búsqueda;"
+    ]
+  },
+  {
+    "scene": 8,
+    "start_ms": 116133,
+    "end_ms": 119196,
+    "text": "procesar cada alternativa puede añadir más costo.",
+    "lines": [
+      "procesar cada alternativa puede añadir",
+      "más costo."
+    ]
+  },
+  {
+    "scene": 9,
+    "start_ms": 119196,
+    "end_ms": 123196,
+    "text": "Mirá estas familias de crecimiento en escala logarítmica. No son",
+    "lines": [
+      "Mirá estas familias de crecimiento en",
+      "escala logarítmica. No son"
+    ]
+  },
+  {
+    "scene": 9,
+    "start_ms": 123196,
+    "end_ms": 127634,
+    "text": "tiempos de ejecución medidos: son funciones representativas. En grandes",
+    "lines": [
+      "tiempos de ejecución medidos: son",
+      "funciones representativas. En grandes"
+    ]
+  },
+  {
+    "scene": 9,
+    "start_ms": 127634,
+    "end_ms": 132072,
+    "text": "entradas, una complejidad menor puede ser decisiva, aunque constantes y",
+    "lines": [
+      "entradas, una complejidad menor puede",
+      "ser decisiva, aunque constantes y"
+    ]
+  },
+  {
+    "scene": 9,
+    "start_ms": 132072,
+    "end_ms": 133772,
+    "text": "recursos también importan.",
+    "lines": [
+      "recursos también importan."
+    ]
+  },
+  {
+    "scene": 10,
+    "start_ms": 133772,
+    "end_ms": 137835,
+    "text": "El espacio también importa. Sumar una lista con un acumulador usa",
+    "lines": [
+      "El espacio también importa. Sumar una",
+      "lista con un acumulador usa"
+    ]
+  },
+  {
+    "scene": 10,
+    "start_ms": 137835,
+    "end_ms": 142085,
+    "text": "memoria auxiliar constante. Copiar sus elementos necesita espacio de",
+    "lines": [
+      "memoria auxiliar constante. Copiar sus",
+      "elementos necesita espacio de"
+    ]
+  },
+  {
+    "scene": 10,
+    "start_ms": 142085,
+    "end_ms": 145960,
+    "text": "salida lineal; si excluimos esa salida, el espacio auxiliar es",
+    "lines": [
+      "salida lineal; si excluimos esa",
+      "salida, el espacio auxiliar es"
+    ]
+  },
+  {
+    "scene": 10,
+    "start_ms": 145960,
+    "end_ms": 150335,
+    "text": "constante. ¿Qué conviene optimizar? Depende del problema, tamaño de la",
+    "lines": [
+      "constante. ¿Qué conviene optimizar?",
+      "Depende del problema, tamaño de la"
+    ]
+  },
+  {
+    "scene": 10,
+    "start_ms": 150335,
+    "end_ms": 152035,
+    "text": "entrada y recursos.",
+    "lines": [
+      "entrada y recursos."
+    ]
+  }
+]
