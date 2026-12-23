@@ -1,0 +1,58 @@
+[
+  {
+    "cue": 12,
+    "old": "para evitar toda singularidad?",
+    "new": "para impedir toda singularidad?",
+    "retake": true,
+    "sha256": "079083ebead9a7d5702033bdb0e42d7b5b24aea4b64b66a7ad2e5b128f8d1193"
+  },
+  {
+    "cue": 18,
+    "old": "El ejemplo de escalas muestra esa posibilidad matemática,",
+    "new": "Este ejemplo de escalas ilustra una posibilidad matemática,",
+    "retake": true,
+    "sha256": "f51e272c0a200f9b2fbf2dbf26696ea75e1e153d789f6a13e5f54687baea915d"
+  },
+  {
+    "cue": 29,
+    "old": "En esta imagen de OpenAI, el fluido gira en espiral",
+    "new": "En esta imagen, el fluido gira en espiral.",
+    "retake": true,
+    "sha256": "ab9f61a4ecdb9cee76290b7e1760cbed80997d7d753b3e1d896dccb8a88de0b5"
+  },
+  {
+    "cue": 30,
+    "old": "hacia el eje y se estira axialmente;",
+    "new": "Se dirige hacia el eje y se estira axialmente.",
+    "retake": true,
+    "sha256": "b6beca5591bdf3c6ad8854712693da4a78b697a55c51326fe0be11dfac16b296"
+  },
+  {
+    "cue": 13,
+    "old": "En este ejemplo exacto de flujo de corte,",
+    "new": "En este ejemplo exacto del flujo de corte,",
+    "retake": false,
+    "sha256": "2d6547ab140c135a34dd8d826cdd7636985c9663f192351d291caa9ac3c70722"
+  },
+  {
+    "cue": 36,
+    "old": "su núcleo comprueba que la prueba corresponde al enunciado.",
+    "new": "su núcleo comprueba que la prueba corresponda al enunciado.",
+    "retake": false,
+    "sha256": "44af02981ee966e322ce63a5f08b3120fd337dd43d242030012672dc9cce463b"
+  },
+  {
+    "cue": 43,
+    "old": "y mantiene el problema activo mientras se estudia su alcance y aceptación.",
+    "new": "y mantiene el problema activo mientras estudia su alcance y aceptación.",
+    "retake": false,
+    "sha256": "7fe0e796d1cccbb5d8d51ad0b4b82d9a7d6456a9f53732d58894da5809777aef"
+  },
+  {
+    "cue": 45,
+    "old": "es fundamental. ¿Conocías la diferencia?",
+    "new": "es fundamental. ¿Conocían la diferencia?",
+    "retake": false,
+    "sha256": "1a34e77bc53afc024664bcec868c5c9e674481af0fc482cd0840e01755b5309a"
+  }
+]
