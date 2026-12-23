@@ -2,7 +2,7 @@
 
 29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **3/29 aprobados y publicados en ambos destinos (EP001, EP021 y EP014)**. Siete videos aprobados y publicados en ambas redes (EP001, EP021, EP032, EP030, EP035, EP036 y EP014); lote 01 entregado, lote 02 en 2/5. El material histórico no equivale a versiones definitivas.
 
-## Prioridad 23/12/2026: EP014 publicado en ambas redes; preparar CS019 sobre Lean (lenguaje, asistente, código ejecutable y verificación), someter a aprobación visual y publicar; reemplaza CS004 en este turno, que permanece en reserva. Retomar EP013 después.
+## Prioridad 23/12/2026: EP014 y CS019 Lean publicados en ambas redes. Retomar EP013 (hipótesis de Riemann), después EP012 y EP008; CS004 permanece en reserva para el siguiente turno de ficha.
 
 ## Orden de producción vigente · 23/12/2026, 06:21 AR
 
@@ -64,7 +64,7 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP012 → 
 
 ## Piezas gráficas adicionales
 
-El propietario indicó una cadencia de tres videos y un cheat sheet; ver [CATALOGO_CHEATSHEETS.md](CATALOGO_CHEATSHEETS.md). No renumerar episodios ni contar imágenes en el hito de 29 o en ZIP de cinco videos. EP014 cerrado; CS019 Lean es la siguiente ficha, pendiente de validación y aprobación visual.
+El propietario indicó una cadencia de tres videos y un cheat sheet; ver [CATALOGO_CHEATSHEETS.md](CATALOGO_CHEATSHEETS.md). No renumerar episodios ni contar imágenes en el hito de 29 o en ZIP de cinco videos. CS019 Lean cerrado y publicado; retomar tres nuevos videos antes de CS004.
 
 ## Segundo cotejo vigente · 22/12, 23:44 AR
 

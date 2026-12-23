@@ -1,0 +1,32 @@
+{
+  "id": "CS019",
+  "version": "v1.0",
+  "formato": "carrusel de fotos",
+  "cantidad": 7,
+  "aprobacion_visual_ar": "2026-12-23T14:46:04-03:00",
+  "autorizacion_condicionada_ar": "2026-12-23T14:46:32-03:00",
+  "qa_final": "PASS: cotejo oficial, reejecución Lean 4.37.1 en modo estricto, SHA de 7 PNG y controles negativos",
+  "publisher": "Buffer",
+  "submitted_at_ar": "2026-12-23T14:52:00-03:00",
+  "musica": false,
+  "ai_generated": {
+    "instagram": true,
+    "tiktok": true
+  },
+  "title_tiktok": "Lean 4: demostrar con código",
+  "caption": "¿Cómo comprueba una computadora que una demostración matemática es válida? 🧠\n\nLean 4 combina programación funcional y demostración formal. En estas siete láminas vas a encontrar ejemplos ejecutados de funciones, teoremas, inducción y tácticas, además de cómo comprobar los axiomas y detectar pruebas incompletas.\n\n¿Conocías Lean? Guardá esta guía para probar tus primeros teoremas.\n\n#Intellecta #Lean4 #Matemáticas #Programación #DemostraciónFormal",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "verification": "Buffer Sent; carrusel Instagram nativo, caption, etiqueta AI content y 7 índices comprobados",
+    "url": "https://www.instagram.com/p/DhTNZT6m5w3/",
+    "published_at_ar": "2026-12-23T14:53:00-03:00"
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "verification": "Buffer Sent con enlace público y 7 fotos",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722558892525325576",
+    "published_at_ar": "2026-12-23T14:54:00-03:00"
+  }
+}
