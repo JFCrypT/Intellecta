@@ -9,15 +9,20 @@
     "tiktok": true
   },
   "instagram": {
-    "status": "processing",
-    "verified": false
+    "status": "published",
+    "verified": true,
+    "verification": "Buffer Sent y Reel nativo",
+    "url": "https://www.instagram.com/reel/DhSy9BSg52h/"
   },
   "tiktok": {
-    "status": "processing",
-    "verified": false
+    "status": "published",
+    "verified": true,
+    "verification": "Buffer Sent con enlace público; comprobación nativa pendiente por restricción de navegador",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722499082182675733"
   },
   "batch02": {
     "approved_count": 1,
     "delivered": false
-  }
+  },
+  "checked_at_ar": "2026-12-23T12:00:00-03:00"
 }
