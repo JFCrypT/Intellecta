@@ -75,3 +75,8 @@ Ambas publicaciones nativamente verificadas en los dos destinos; TikTok Everyone
 ## EP035 — Tres cuerpos · 23/12/2026, 09:06 AR
 
 Envío una vez por destino en Buffer, etiquetas IA activadas ambas, [recibo por plataforma](../episodes/EP035/produccion/PUBLICACION.json). TikTok Studio verificó visibilidad Everyone, duración 01:22, [video publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722469684548848916). Instagram Buffer Sent 09:10 AR; [Reel publicado](https://www.instagram.com/reel/DhSl8ecvY5u/) confirmado nativamente a las 09:21 AR, con descripción completa y AI content visible. Ambos destinos confirmados; no reenviar. QA final aprobado PR #75, lote 01 de cinco entregado privadamente, SHA de ZIP `fed2516c37bc9698fad21d90e758de98bd728c6adf443a91d1f108494489d96c`.
+
+
+## EP013 — Hipótesis de Riemann · 23/12/2026, 20:20 AR
+
+Un solo envío por plataforma, Buffer Sent 30 (antes 28); ambas publicaciones Sent a las 20:21 AR. [Instagram](https://www.instagram.com/reel/DhTyz8hSuRK/) comprobado nativamente 20:22 AR con descripción, etiqueta AI content y video; [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722643183577926964) confirmado mediante Buffer Sent y enlace, sin comprobación nativa adicional. [Recibo técnico](../episodes/EP013/produccion/PUBLICACION.json) y [QA final](../episodes/EP013/produccion/pipeline/QA_FINAL_EP013.md). MP4 SHA-256 `d339ab67d0af0a7039453f02aad8d6c973290aac67e6d69dc27b9b001bf8210d`. No reenviar.

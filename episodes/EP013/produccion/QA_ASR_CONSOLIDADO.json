@@ -1,0 +1,282 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Qué tienen que ver los números primos con una recta en el plano",
+    "recognized": "¿Qué tienen que ver los números primos con una recta en el plano?",
+    "method": "small",
+    "words": 13,
+    "source_audio_sha256": "21bb3764bda8e674d9d172d20dccf06b5d5f4f2064bf69e16cb8d82b042a464f"
+  },
+  {
+    "cue": 2,
+    "expected": "complejo? Esta conexión está en el centro de un problema del milenio, y",
+    "recognized": "Complejo, esta conexión está en el centro de un problema del milenio y...",
+    "method": "small",
+    "words": 13,
+    "source_audio_sha256": "5fc82f4e74cecca5466a5673b1eee348e9f6d65c051b13c772c56b7e9f2d4a65"
+  },
+  {
+    "cue": 3,
+    "expected": "en 2026 hubo un avance histórico.",
+    "recognized": "En 2026 hubo un avance histórico.",
+    "method": "small",
+    "words": 6,
+    "source_audio_sha256": "7b392aa56bbf893eb2523e62e9c9eb1983306809ec39da56706b5adfbe1141ef"
+  },
+  {
+    "cue": 4,
+    "expected": "La función pi de equis cuenta los primos menores o iguales que equis.",
+    "recognized": "La función pi de x cuenta los primos menores o iguales que x.",
+    "method": "small",
+    "words": 13,
+    "source_audio_sha256": "ca64b07b252b082cc06ef6a8fae3a0940e1802d40af8029c8dcf6b471b320fd9"
+  },
+  {
+    "cue": 5,
+    "expected": "El teorema de los números primos dice que, para equis grande, su",
+    "recognized": "El teorema de los números primos dice que para X grande su",
+    "method": "small",
+    "words": 12,
+    "source_audio_sha256": "4086a3de71b2e8990b8b308249c37157658ecf9f25ba6a0923bbedf43e2d53e9"
+  },
+  {
+    "cue": 6,
+    "expected": "comportamiento es asintótico a equis dividido por su logaritmo natural.",
+    "recognized": "Comportamiento es asintótico a X, dividido por su logaritmo natural.",
+    "method": "medium",
+    "words": 10,
+    "source_audio_sha256": "1843cd9f0cebc7139b9e6857d8a4a496d58c186a63e6779f63af4df82aa82da6"
+  },
+  {
+    "cue": 7,
+    "expected": "No es una igualdad exacta.",
+    "recognized": "no es una igualdad exacta.",
+    "method": "small",
+    "words": 5,
+    "source_audio_sha256": "71caa84d8b8ddd4bdb79b9c782e67e447e4cf65117ca3b2b6c357ef18db1d1f1"
+  },
+  {
+    "cue": 8,
+    "expected": "Euler descubrió el vínculo: la función zeta, definida inicialmente por",
+    "recognized": "Euler descubrió el vínculo, la función z definida inicialmente por",
+    "method": "small",
+    "words": 10,
+    "source_audio_sha256": "433507c9d6d5eadbfab11c78dade55896998b9c23efaa69cbaf5b6cde049a055"
+  },
+  {
+    "cue": 9,
+    "expected": "una serie sobre los naturales, también se expresa como un producto",
+    "recognized": "Una serie sobre los naturales también se expresa como un producto.",
+    "method": "small",
+    "words": 11,
+    "source_audio_sha256": "8ebe0243d24976d36117cc7a0c18fe3b2e33b17ed461e8c5da32c9344fcd16e7"
+  },
+  {
+    "cue": 10,
+    "expected": "sobre todos los primos. Ambas expresiones convergen cuando la parte",
+    "recognized": "sobre todos los primos, ambas expresiones convergen, cuando la parte",
+    "method": "small",
+    "words": 10,
+    "source_audio_sha256": "ad0e5a212d1764d43c604c3bd18a5173b6d7c19fb7f2c1b88f4c3f8991c84eae"
+  },
+  {
+    "cue": 11,
+    "expected": "real de ese es mayor que uno.",
+    "recognized": "Real de ese es mayor que uno.",
+    "method": "small",
+    "words": 7,
+    "source_audio_sha256": "3a1a1bed3c88a1cb950cd790a43c6335d8ea153a33127e7e3cd6ed44198da4fe"
+  },
+  {
+    "cue": 12,
+    "expected": "La función se extiende al plano complejo, salvo un polo simple en uno.",
+    "recognized": "La función se extiende al plano complejo, salvo un polo simple en uno.",
+    "method": "medium",
+    "words": 13,
+    "source_audio_sha256": "0c12c0d563f0ab1044e8ab10637c90c537f4ddb5c6698b01a640c6ceab06891d"
+  },
+  {
+    "cue": 13,
+    "expected": "Sus ceros triviales son los enteros negativos pares. Pero hay otros",
+    "recognized": "Sus ceros triviales son los enteros negativos pares, pero hay otros.",
+    "method": "small",
+    "words": 11,
+    "source_audio_sha256": "759282bc9dee20f54d8a38525aec0dc8fe749bd5e4cc6cfdc6416cdd74ea590e"
+  },
+  {
+    "cue": 14,
+    "expected": "ceros, mucho más interesantes.",
+    "recognized": "ceros, mucho más interesantes.",
+    "method": "small",
+    "words": 4,
+    "source_audio_sha256": "9ec7fcf5b30f21be631d26c0f2fd78f209449c3d683bab42e529d92c7bcc9942"
+  },
+  {
+    "cue": 15,
+    "expected": "Los ceros no triviales están en la franja crítica. Riemann propuso en",
+    "recognized": "Los ceros no triviales están en la franja crítica. Riemann propuso en.",
+    "method": "small_context",
+    "words": 12,
+    "source_audio_sha256": "6498319c5cc817dfc7c353acf498d319ff4d51c67e2801c79ee0251204948469"
+  },
+  {
+    "cue": 16,
+    "expected": "1859 que todos tienen parte real exactamente igual a un medio. No",
+    "recognized": "1859 que todos tienen parte real exactamente igual a un medio, no.",
+    "method": "small",
+    "words": 12,
+    "source_audio_sha256": "443d8838ac4e14dd98532171ecba1f47239f960767a284c2eb886fc9cd84cc6c"
+  },
+  {
+    "cue": 17,
+    "expected": "importa cuál sea su parte imaginaria.",
+    "recognized": "importa cual sea su parte imaginaria.",
+    "method": "small",
+    "words": 6,
+    "source_audio_sha256": "520a29097196f05d2adc2d569e33e49dfed2c66b98e2c8ba714cffeacd457713"
+  },
+  {
+    "cue": 18,
+    "expected": "Fijate en estos primeros tres ejemplos. Evaluamos el módulo de zeta",
+    "recognized": "Fijate en estos primeros tres ejemplos. Evaluamos el módulo de z.",
+    "method": "small",
+    "words": 11,
+    "source_audio_sha256": "ce1120ce9c42d46ce05527244582ee2ec9ad75b77b2edd5d0759f42293fc90a6"
+  },
+  {
+    "cue": 19,
+    "expected": "sobre la recta crítica y calculamos sus ceros. La coincidencia numérica",
+    "recognized": "sobre la recta crítica y calculamos sus ceros. La coincidencia numérica",
+    "method": "small",
+    "words": 11,
+    "source_audio_sha256": "497d1b2000174217a91d38b51f212dcfeef028cf79e1cf0f9b3be16ca5a4a06d"
+  },
+  {
+    "cue": 20,
+    "expected": "es llamativa, pero comprobar una cantidad finita no demuestra una",
+    "recognized": "Es llamativa, pero comprobar una cantidad finita no demuestra una.",
+    "method": "medium",
+    "words": 10,
+    "source_audio_sha256": "2f235958257aa479dc8828f5955fb0af9b693b4158b34d3ff50f3e7049ae98d2"
+  },
+  {
+    "cue": 21,
+    "expected": "afirmación sobre todos.",
+    "recognized": "afirmación sobre todos.",
+    "method": "small",
+    "words": 3,
+    "source_audio_sha256": "51234280db38914a0b5a3d506a1d89d789f99440a881f9b64f13a5fd9ea8da7d"
+  },
+  {
+    "cue": 22,
+    "expected": "¿Por qué importa esta recta? La hipótesis equivale a una cota precisa",
+    "recognized": "¿Por qué importa esta recta? La hipótesis equivale a una cota precisa.",
+    "method": "small",
+    "words": 12,
+    "source_audio_sha256": "0c9c652ab96dc1a61b404e229a3dc4ccfde4c134bfafb69d2c935c057c1df4f4"
+  },
+  {
+    "cue": 23,
+    "expected": "del error al estimar cuántos primos existen hasta equis mediante la",
+    "recognized": "del error al estimar cuántos primos existen hasta x mediante la.",
+    "method": "small",
+    "words": 11,
+    "source_audio_sha256": "edb69e64fbfe83e01027ee662b9e6636aee749180f966bcadd064017d8e4fd54"
+  },
+  {
+    "cue": 24,
+    "expected": "integral logarítmica. Los ceros codifican información sobre esas",
+    "recognized": "integral logarítmica. Los ceros codifican información sobre esas.",
+    "method": "small",
+    "words": 8,
+    "source_audio_sha256": "03c6649af78e0c3b2520857fc92bb38d9e54bdad54eb4dd34fa3de831976f116"
+  },
+  {
+    "cue": 25,
+    "expected": "fluctuaciones.",
+    "recognized": "Fluctuaciones",
+    "method": "medium",
+    "words": 1,
+    "source_audio_sha256": "bd07e539afd1ef050ea9b6cc2fafe4ec3716a58d53ccf43a24b29862309ee9b4"
+  },
+  {
+    "cue": 26,
+    "expected": "El veinte de noviembre de 2026, Levent Alpöge anunció una demostración",
+    "recognized": "El 20 de noviembre de 2026, Levent Alpöge anunció una demostración.",
+    "method": "small_context",
+    "words": 11,
+    "source_audio_sha256": "0a3870297e298ece24165b1593df9968fa28679e25ec32f13a3fcb2aec0f398a"
+  },
+  {
+    "cue": 27,
+    "expected": "desarrollada con Claude. La biblioteca original tiene alrededor de",
+    "recognized": "Desarrollada con Claude, la biblioteca original tiene alrededor de...",
+    "method": "small_context",
+    "words": 9,
+    "source_audio_sha256": "883dd712bdceff1e7b16c0888b74197fc01a93f6cae5dd195e066d4eb5d1d766"
+  },
+  {
+    "cue": 28,
+    "expected": "diecisiete millones de líneas de Lean. Al día siguiente, Lean y Mathlib",
+    "recognized": "17 millones de líneas de Lean, al día siguiente Lean y Mathlib.",
+    "method": "small_context",
+    "words": 12,
+    "source_audio_sha256": "764dc606ab2c53c378e6aaaee765ef9e163d83106d47d83d43ee15890b3c2040"
+  },
+  {
+    "cue": 29,
+    "expected": "reportaron verificación del enunciado exacto y de la prueba mediante",
+    "recognized": "reportaron verificación del enunciado exacto y de la prueba mediante.",
+    "method": "small",
+    "words": 10,
+    "source_audio_sha256": "4b8fa1db440301087c20341aedc9a6c5a7e64eb5ec37b6ce2e94373ec64fe764"
+  },
+  {
+    "cue": 30,
+    "expected": "varios verificadores independientes.",
+    "recognized": "varios verificadores independientes.",
+    "method": "small",
+    "words": 3,
+    "source_audio_sha256": "afb8d3e855359bd0fcbaa3dc1b44611bfe493ebc588479312a0d497b29ed58e5"
+  },
+  {
+    "cue": 31,
+    "expected": "El veintitrés de diciembre, el Instituto Clay reconoció el anuncio y",
+    "recognized": "El 23 de diciembre, el Instituto Clay reconoció el anuncio y...",
+    "method": "small",
+    "words": 11,
+    "source_audio_sha256": "13970e459de6826668f7cc2b01242e0e8f23269f3f7f8966351329cf9f6e5ac7"
+  },
+  {
+    "cue": 32,
+    "expected": "la verificación formal, pero mantiene el problema activo mientras se",
+    "recognized": "La verificación formal, pero mantiene el problema activo mientras sé.",
+    "method": "medium",
+    "words": 10,
+    "source_audio_sha256": "1514f3d40b1618e4bd600ebd78c8ec6f41a8efbd66bec00fc133ed13d5de66b6"
+  },
+  {
+    "cue": 33,
+    "expected": "trabaja en comprender rigurosamente el argumento. Verificar una prueba",
+    "recognized": "trabaja en comprender rigurosamente el argumento, verificar una prueba.",
+    "method": "small",
+    "words": 9,
+    "source_audio_sha256": "4dc717f01c68ed7c464c492eaeec78568a5f84021c537a374e4122684a2af51d"
+  },
+  {
+    "cue": 34,
+    "expected": "y entenderla a fondo no son la misma tarea. ¿Qué te sorprende más: los",
+    "recognized": "y entenderla a fondo no son la misma tarea. ¿Qué te sorprende más? Los.",
+    "method": "small",
+    "words": 14,
+    "source_audio_sha256": "2badb4d1d501871acb39e4e591af4716eae027f024f0deb3546620af8ba05383"
+  },
+  {
+    "cue": 35,
+    "expected": "primos, la recta crítica o el papel de Lean?",
+    "recognized": "Primos, la recta crítica o el papel de Lean.",
+    "method": "small_context",
+    "words": 9,
+    "source_audio_sha256": "cd26ecb3b1e78cccce7d661d4e15fddb8eafce70ed680dbd2da56eb3108f90d6"
+  }
+]

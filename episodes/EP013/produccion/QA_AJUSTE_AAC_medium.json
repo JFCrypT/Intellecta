@@ -1,0 +1,72 @@
+[
+  {
+    "cue": 6,
+    "exp": "comportamiento es asintótico a equis dividido por su logaritmo natural.",
+    "obs": "Comportamiento es asintótico a X, dividido por su logaritmo natural.",
+    "exact": true,
+    "dur_s": 5.2
+  },
+  {
+    "cue": 12,
+    "exp": "La función se extiende al plano complejo, salvo un polo simple en uno.",
+    "obs": "La función se extiende al plano complejo, salvo un polo simple en uno.",
+    "exact": true,
+    "dur_s": 4.133375
+  },
+  {
+    "cue": 15,
+    "exp": "Los ceros no triviales están en la franja crítica. Riemann propuso en",
+    "obs": "Los eros no triviales están en la franja crítica, Riemann propuso en.",
+    "exact": false,
+    "dur_s": 4.7333125
+  },
+  {
+    "cue": 20,
+    "exp": "es llamativa, pero comprobar una cantidad finita no demuestra una",
+    "obs": "Es llamativa, pero comprobar una cantidad finita no demuestra una.",
+    "exact": true,
+    "dur_s": 3.966625
+  },
+  {
+    "cue": 25,
+    "exp": "fluctuaciones.",
+    "obs": "Fluctuaciones",
+    "exact": true,
+    "dur_s": 1.4
+  },
+  {
+    "cue": 26,
+    "exp": "El veinte de noviembre de 2026, Levent Alpöge anunció una demostración",
+    "obs": "El 20 de noviembre de 2026, Le Renta al Poje anunció una demostración.",
+    "exact": false,
+    "dur_s": 5.9666875
+  },
+  {
+    "cue": 27,
+    "exp": "desarrollada con Claude. La biblioteca original tiene alrededor de",
+    "obs": "Desarrollada con Cloud, la biblioteca original tiene alrededor de",
+    "exact": false,
+    "dur_s": 4.5
+  },
+  {
+    "cue": 28,
+    "exp": "diecisiete millones de líneas de Lean. Al día siguiente, Lean y Mathlib",
+    "obs": "17 millones de líneas de Lim, al día siguiente, Lim y Matlib.",
+    "exact": false,
+    "dur_s": 5.0666875
+  },
+  {
+    "cue": 32,
+    "exp": "la verificación formal, pero mantiene el problema activo mientras se",
+    "obs": "La verificación formal, pero mantiene el problema activo mientras sé.",
+    "exact": true,
+    "dur_s": 4.3666875
+  },
+  {
+    "cue": 35,
+    "exp": "primos, la recta crítica o el papel de Lean?",
+    "obs": "Primos, ¿La Recta Crítica o el Papel de Lino?",
+    "exact": false,
+    "dur_s": 3.3
+  }
+]
