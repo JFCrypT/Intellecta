@@ -22,7 +22,7 @@ def base(i,title,kicker,subtitle):
     logo=Image.open(ASSETS/'identidad'/'Intellecta_Imagen_Perfil.png').convert('RGB')
     im.paste(logo.resize((100,100)),(58,100))
     tx(d,(170,121),'INTELLECTA',31,WHITE,True);tx(d,(170,165),'MATEMÁTICA  /  FLUIDOS',23,MUTED)
-    tx(d,(956,147),f'{i:02}/08',28,CYAN,True,'rm')
+    tx(d,(956,147),f'{i:02}/09',28,CYAN,True,'rm')
     d.line((70,230,960,230),fill=GRID,width=3);tx(d,(72,270),kicker,30,CYAN,True)
     multiline(d,335,title,72,WHITE,True,2)
     d.rounded_rectangle((70,1508,950,1705),27,fill='#061623',outline=GRID,width=2)
@@ -77,7 +77,8 @@ SCENES=[
 (['Energía y','singularidad'],'05  /  REGULARIDAD',['Una energía total finita no','acota por sí sola la velocidad.']),
 (['¿Qué se pide','demostrar?'],'06  /  PROBLEMA DEL MILENIO',['¿Hay regularidad global o','un caso que la contradiga?']),
 (['Un avance','en 2026'],'07  /  RESULTADO ANUNCIADO',['Caso con fuerza externa suave.','No implica el caso sin fuerza.']),
-(['¿Está resuelto?'],'08  /  ESTADO ACTUAL',['Prueba anunciada y formalizada.','Evaluación y aceptación en curso.'])
+(['Lean: una prueba','verificable'],'08  /  FORMALIZACIÓN',['El núcleo comprueba la prueba.','Comprenderla es otra tarea.']),
+(['¿Está resuelto?'],'09  /  ESTADO ACTUAL',['Prueba anunciada y formalizada.','Evaluación y aceptación en curso.'])
 ]
 def write_t(d,y,lines,c=WHITE,n=38):
     multiline(d,y,lines,n,c,False,10)
@@ -178,6 +179,16 @@ def frame(i,u=.75):
       for j,(s,c) in enumerate([('OpenAI: prueba y formalización Lean',CYAN),('Parte de un fluido en reposo',WHITE),('Fuerza externa suave · energía finita',WHITE),('Ruptura en tiempo finito (C y D)',AMBER)]):
         center(d,1140+j*66,s,32,c,j==0)
     elif i==8:
+      panel(d,(85,545,935,825))
+      center(d,570,'429.279 líneas',78,AMBER,True)
+      center(d,675,'816 archivos .lean',41,CYAN,True)
+      center(d,754,'NavierStokes · incluye vacías y comentarios',28,MUTED)
+      for y,t,c in [(875,'Enunciado formal + prueba',WHITE),(1040,'Lean · núcleo verificador',CYAN),(1205,'Comprobación lógica',WHITE)]:
+        panel(d,(120,y,900,y+105));center(d,y+30,t,39,c,True)
+      for y in (985,1150): center(d,y,'↓',45,AMBER,True)
+      center(d,1360,'Verificar ≠ explicar la demostración',34,AMBER,True)
+      center(d,1410,'La comprensión exige revisión experta.',30,MUTED)
+    elif i==9:
       panel(d,(85,540,935,910))
       center(d,575,'CLAY MATHEMATICS INSTITUTE',32,CYAN,True)
       center(d,660,'23 DIC 2026',43,WHITE,True)
@@ -193,4 +204,4 @@ if __name__=='__main__':
     import sys
     target=Path(sys.argv[1]) if len(sys.argv)>1 else HERE/'frames'
     target.mkdir(exist_ok=True,parents=True)
-    for i in range(1,9): frame(i).save(target/f'EP014_{i:02}.png')
+    for i in range(1,10): frame(i).save(target/f'EP014_{i:02}.png')
