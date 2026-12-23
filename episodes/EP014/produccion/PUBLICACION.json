@@ -1,0 +1,23 @@
+{
+  "episode": "EP014",
+  "video_sha256": "cb195cec10083525577c24efa044386315c2da0084cefc9bdd8315b7e7f19ba5",
+  "caption": "¿Puede un fluido desarrollar una singularidad a pesar de la viscosidad? 🌪️\n\nLas ecuaciones de Navier–Stokes describen cómo se mueve un fluido. En septiembre de 2026, OpenAI anunció una demostración con fuerza externa suave, formalizada en Lean. Clay mantiene el problema activo mientras se evalúa el resultado.\n\n¿Qué te sorprende más: el vórtice o las 429.279 líneas de la formalización?\n\nImagen del vórtice: OpenAI, 8/9/2026 (openai.com/index/navier-stokes-solution/).\nMúsica: Exit the Premises, Kevin MacLeod.\n\n#Intellecta #NavierStokes #Matemáticas #MecánicaDeFluidos #Lean",
+  "submitted_at_ar": "2026-12-23T14:08:00-03:00",
+  "ai_generated": {
+    "instagram": true,
+    "tiktok": true
+  },
+  "publisher": "Buffer",
+  "instagram": {
+    "status": "processing",
+    "verified": false
+  },
+  "tiktok": {
+    "status": "processing",
+    "verified": false
+  },
+  "batch02": {
+    "approved_count": 2,
+    "delivered": false
+  }
+}
