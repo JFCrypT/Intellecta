@@ -71,3 +71,7 @@ Verificados los seis recibos de Buffer y las publicaciones nativas, TikTok Every
 | CS018 v1.1 | 10 | [01:07 AR](https://www.instagram.com/p/DhRu5HIjrph/) | [01:07 AR](https://www.tiktok.com/@intellecta.knowledge/video/7722346274338671893) |
 
 Ambas publicaciones nativamente verificadas en los dos destinos; TikTok Everyone, Instagram con AI content y carruseles completos. Buffer Sent para IG; a la hora de la verificación final aún en procesamiento para TikTok pese a la evidencia pública de Studio. No reenviar.
+
+## EP035 — Tres cuerpos · 23/12/2026, 09:06 AR
+
+Envío una vez por destino en Buffer, etiquetas IA activadas ambas, [recibo por plataforma](../episodes/EP035/produccion/PUBLICACION.json). TikTok Studio verificó visibilidad Everyone, duración 01:22, [video publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722469684548848916). Instagram aún procesando al cierre de este registro, sin URL verificada; no reenviar. QA final aprobado PR #75, lote 01 de cinco entregado privadamente, SHA de ZIP `fed2516c37bc9698fad21d90e758de98bd728c6adf443a91d1f108494489d96c`.
