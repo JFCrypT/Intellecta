@@ -18,3 +18,6 @@
 
 ## Reproducción
 Desde `cheat-sheets-reserva/`: `python CS011/generar.py`. Esquemas didácticos; sin prueba de hardware. Ver `MANIFEST.json`.
+
+## Cierre teórico v1.1
+Revisión independiente de las cuatro láminas: 0xA5 = 10100101, transmitido LSB primero en 8N1; 9600/(1+8+1) = 960 bytes/s máximo ideal; cruce TX/RX y masa común. En SPI modo 0, el reloj descansa bajo y se muestrea en flanco ascendente; MOSI cambia en flancos descendentes; se completó el último flanco descendente y el retorno a reposo antes de desactivar CS_n. Esta precisión modifica solamente la lámina 02. En I²C, pull-ups separados, líneas de drenador abierto, arbitraje y escritura S-dirección-W-ACK-datos-ACK-P; cruces sin unión. En CAN de alta velocidad, resistores terminales de 120 Ω entre CAN_H y CAN_L, arbitraje estándar por ID de 11 bits con 0 dominante: 0x120 vence a 0x128 en b3. Verificaciones matemáticas y regeneración correctas.

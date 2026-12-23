@@ -9,10 +9,10 @@ shared.ROOT=ROOT
 def fet():
     cs="CS016";N=10
     output(cs,1,N,"MOSFET: pequeña señal","Linealización en torno al punto Q",[
-      ("1. Determinar operación NMOS",["VOV = VGSQ − Vt; para amplificación VOV > 0 y VDSQ ≥ VOV.","Corte: VGS ≤ Vt. Tríodo: 0 ≤ VDS < VOV."]),
+      ("1. Determinar operación NMOS",["VOV = VGSQ − Vt; para amplificación VOV > 0 y VDSQ ≥ VOV.","Corte: VGS ≤ Vt. Tríodo: VOV > 0 y 0 ≤ VDS < VOV."]),
       ("2. Corriente de saturación",["Modelo cuadrático ideal: IDQ = (k'n/2)(W/L)VOV².","gm = ∂ID/∂VGS = k'n(W/L)VOV = 2 IDQ/VOV."]),
       ("3. Resistencia dinámica",["rd = (∂ID/∂VDS)⁻¹ ≈ 1/(λ IDQ); yos = 1/rd.","Si se desprecia modulación del canal (λ = 0), rd → ∞."]),
-      ("4. Preparar equivalente de CA",["Tensiones DC a tierra de CA; acoples y bypass en corto en banda media. Calcular Av, Zi y Zo."])])
+      ("4. Preparar equivalente de CA",["Cortocircuitar fuentes ideales de tensión DC (VDD a masa de CA); abrir fuentes ideales de corriente DC. Acople y bypass en corto si su reactancia es despreciable."])])
     output(cs,2,N,"MOSFET: modelo incremental","Puerta aislada: corriente de entrada ideal nula",[
       ("Fuente controlada y resistencia",["id = gm vgs + vds/rd. rd modela pendiente finita.","Válido en banda media, cuerpo unido a fuente; se omiten capacitancias internas."]),
       ("Ejemplo numérico",["IDQ = 1 mA; VOV = 0,5 V; λ = 0,02 V⁻¹.","gm = 4 mS; rd ≈ 50 kΩ; entrada ideal abierta."])],lambda d:pi(d,True))
@@ -26,14 +26,14 @@ def fet():
       ("Ganancia",["R'S = RS || RL || rd; Av = gm R'S/(1 + gm R'S). No invierte.","Zi ≈ RG. Zo ≈ RS || rd || (1/gm), sin RL."]),
       ("Ejemplo",["gm = 4 mS; R'S = 1 kΩ; Av = 0,8.","Alta impedancia de entrada y baja de salida."])],lambda d:top(d,True,("in","gnd","out")))
     output(cs,6,N,"JFET y MOSFET de deplexión","Mismo equivalente gm vgs y rd, distinta polarización",[
-      ("JFET de canal N: Shockley",["ID = IDSS(1 − VGS/VGS(off))².","gm0 = 2IDSS/|VGS(off)|; gm = gm0(1−VGS/VGS(off))."]),
+      ("JFET de canal N: Shockley",["En saturación, VGS(off) ≤ VGS ≤ 0: ID = IDSS(1 − VGS/VGS(off))².","gm0 = 2IDSS/|VGS(off)|; gm = gm0(1−VGS/VGS(off))."]),
       ("MOSFET de deplexión (D-MOS)",["Canal presente con VGS = 0; puede empobrecerse o enriquecerse. El punto Q fija gm y rd."]),
       ("MOSFET de enriquecimiento (E-MOS)",["Canal inducido cuando VGS supera Vt. No usar Shockley con IDSS si es E-MOS."]),
-      ("Conexión JFET–BJT del integrador",["Un seguidor de fuente puede excitar un seguidor de emisor: no inversores, adaptación de impedancias. Evaluar carga de la segunda etapa."])])
+      ("Conexión de etapas JFET–BJT",["Un seguidor de fuente puede excitar un seguidor de emisor: no inversores, adaptación de impedancias. Evaluar carga de la segunda etapa."])])
     output(cs,7,N,"Modelo equivalente de Thévenin","Seguidor FET con drenador a tierra de CA",[
       ("Transformar la salida",["μ = gm·rds; rds = rd. Con drenador a tierra: vTH = μ·vgd/(μ+1).","RTH = rds/(μ+1) = rds || (1/gm)."]),
       ("Con carga R'L",["vo = vTH R'L/(RTH + R'L); R'L = RS || RL.","Equivale a Av = gm(RS || RL || rd)/(1 + gm(RS || RL || rd))."]),
-      ("Si excita otro transistor",["La impedancia incremental de la etapa siguiente carga el seguidor FET.","Ejemplo: si μ = 200, rd = 50 kΩ y ZL = 10 kΩ, RTH ≈ 249 Ω y Av ≈ 0,971."]),
+      ("Si excita otro transistor",["La impedancia incremental de la etapa siguiente carga el seguidor FET.","Ejemplo: si μ = 200, rd = 50 kΩ y R'L = 10 kΩ, RTH ≈ 249 Ω y Av ≈ 0,971."]),
       ("Uso del modelo",["Representación alternativa del mismo circuito incremental. No reemplaza el análisis DC ni implica que la ganancia sea exactamente uno."])])
     output(cs,8,N,"Polarización y cálculo en CA","Procedimiento de resolución de ejercicios",[
       ("Divisor de puerta NMOS",["VG = VDD R2/(R1+R2) porque IG ≈ 0.","VGSQ = VG − IDQ RS; VDSQ = VDD − IDQ(RD+RS)."]),

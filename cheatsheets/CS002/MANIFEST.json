@@ -5,6 +5,7 @@
     "casos_nodales": 160,
     "max_error_relativo": 1.0000499986293967e-08,
     "comparador_pruebas_signo": 4,
+    "compensacion_Ib_CC": 6,
     "referencia": "fuente controlada con Aol=1e10, no circuito físico",
     "pines": "se omiten en configuraciones; hipótesis y limitaciones explícitas"
   },
@@ -16,8 +17,8 @@
     },
     {
       "file": "CS002_02.png",
-      "sha256": "c355d13ea2aa0d41c683b058c472419dc3dddf828fe7975ea5b15518da6acc9d",
-      "bytes": 97364
+      "sha256": "bd30d7523e4faced70f304e3e0979000599e53b05a9c2696d4dc3285f2a05da8",
+      "bytes": 98941
     },
     {
       "file": "CS002_03.png",
@@ -31,8 +32,8 @@
     },
     {
       "file": "CS002_05.png",
-      "sha256": "e81005f1e78847d025b90db32dae97e0710508709fadbee4235f273f216b4f87",
-      "bytes": 113589
+      "sha256": "f0ec1f749aca230173e4673653257dd576f853407b093fedf96bbd7a09132cd5",
+      "bytes": 115391
     },
     {
       "file": "CS002_06.png",
@@ -41,8 +42,8 @@
     },
     {
       "file": "CS002_07.png",
-      "sha256": "19b9a6a34b0e4bb2cb8e669dd1795e37e596fe8e1e953a69c1b3366d7c6e6ee7",
-      "bytes": 101009
+      "sha256": "18e39b83a870bfc1b38bb5e92614507101608d4ce3aba28caf862c663eb0075d",
+      "bytes": 105148
     }
   ]
 }

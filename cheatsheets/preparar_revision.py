@@ -16,7 +16,8 @@ from validar_reserva import ROOT, archivo, exigir, sha256, validar_reserva
 # no registrado se incorpora por coincidencia de un glob.
 SOPORTE_RAIZ = ("style.py", "control_style.py", "QA_control.py",
                 "validar_reserva.py", "preparar_revision.py",
-                "test_reserva.py", "AUDITORIA_CATEDRA.md")
+                "test_reserva.py", "AUDITORIA_CATEDRA.md", "AUDITORIA_FINAL.md",
+                "qa_transistores_independiente.py")
 SOPORTE_PIEZA = ("MANIFEST.json", "QA.json", "QA_NUMERICO.json", "SHA256SUMS.txt",
                  "generar.py", "generar_cs002.py", "generar_cs009.py",
                  "verificar.py", "verificar_cs002.py", "verificar_cs009.py",
@@ -125,3 +126,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

@@ -38,11 +38,25 @@ cases.append(("seguidor",A*.75/(1+A),.75))
 errors=[(name,rel(actual,expected)) for name,actual,expected in cases]
 assert max(e for _,e in errors)<1e-7, max(errors,key=lambda a:a[1])
 assert np.sign(1.2-.5)==1 and np.sign(.2-.5)==-1 and np.sign(.5-1.2)==-1 and np.sign(.5-.2)==1
+# Independent DC KCL: equal ideal input bias currents, grounded input signal.
+bias=[]
+for r1,r2 in ((1000,2000),(10000,22000),(3300,100000)):
+    ib=60e-9
+    # Vn = Vp = -Ib R3. Integrator C open; only R1 and R2 conduct.
+    r3=1/(1/r1+1/r2)
+    vn=-ib*r3
+    vo=vn+r2*(vn/r1+ib)
+    assert abs(vo)<1e-12
+    # Differentiator: input capacitor open at DC; R2 alone conducts.
+    vn=-ib*r2;vo=vn+ib*r2
+    assert abs(vo)<1e-12
+    bias.extend([vo,0.0])
+assert len(bias)==6
 files=[]
 for f in sorted(P.glob("CS002_*.png")):
  im=Image.open(f);assert im.size==(1080,1350) and im.mode=="RGB";im.verify()
  files.append({"file":f.name,"sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"bytes":f.stat().st_size})
 assert len(files)==7
-r={"id":"CS002","status":"candidato técnico para aprobación visual; no publicar","qa":{"casos_nodales":len(cases),"max_error_relativo":max(e for _,e in errors),"comparador_pruebas_signo":4,"referencia":"fuente controlada con Aol=1e10, no circuito físico","pines":"se omiten en configuraciones; hipótesis y limitaciones explícitas"},"files":files}
+r={"id":"CS002","status":"candidato técnico para aprobación visual; no publicar","qa":{"casos_nodales":len(cases),"max_error_relativo":max(e for _,e in errors),"comparador_pruebas_signo":4,"compensacion_Ib_CC":len(bias),"referencia":"fuente controlada con Aol=1e10, no circuito físico","pines":"se omiten en configuraciones; hipótesis y limitaciones explícitas"},"files":files}
 (P/"MANIFEST.json").write_text(json.dumps(r,ensure_ascii=False,indent=2)+"\n")
 print(json.dumps(r,ensure_ascii=False,indent=2))

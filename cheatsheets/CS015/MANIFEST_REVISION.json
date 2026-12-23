@@ -1,16 +1,16 @@
 {
   "id": "CS015",
-  "version": "v2.0",
+  "version": "v2.1",
   "archivos": [
     {
       "nombre": "CS015_01.png",
-      "sha256": "760f55f7ff99198fa7e8b900f5da85f24cf56dbe22b35cb2d139444f046f0f34",
-      "bytes": 106032
+      "sha256": "c3e670ccc70c2ab4d49096212f9dbec0d4840409d1f6559403d035cc1c9acd41",
+      "bytes": 113166
     },
     {
       "nombre": "CS015_02.png",
-      "sha256": "cb7d3cb3fc859b97c95d31060862ff231d1668fae839a15dc0079e1fe8bf575b",
-      "bytes": 72106
+      "sha256": "08f24fc2271d64c89e5eb50c55a7bf324292454f6b3b43f29bc6c3e33c013571",
+      "bytes": 73000
     },
     {
       "nombre": "CS015_03.png",
@@ -55,5 +55,5 @@
   ],
   "estado": "candidata para aprobación visual; no publicar",
   "formato": "1080x1350 RGB PNG",
-  "auditoria": "Ver QA.md y AUDITORIA_CATEDRA.md"
+  "auditoria": "Ver QA.md y AUDITORIA_FINAL.md"
 }

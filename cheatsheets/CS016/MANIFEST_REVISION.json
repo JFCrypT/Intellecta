@@ -1,11 +1,11 @@
 {
   "id": "CS016",
-  "version": "v2.0",
+  "version": "v2.1",
   "archivos": [
     {
       "nombre": "CS016_01.png",
-      "sha256": "e6e94d35913b5f9cad7d270dd42e8521187ac8d88b6e259086a81f2c1b28a74a",
-      "bytes": 111374
+      "sha256": "60d3feb85ce106519e191f72d74ff615452976c52f64a55408d49624b2b4c1a1",
+      "bytes": 118969
     },
     {
       "nombre": "CS016_02.png",
@@ -29,13 +29,13 @@
     },
     {
       "nombre": "CS016_06.png",
-      "sha256": "72dff6c83af3fa182103db6383a7fde6ea4253da568aef2db4fcef3609dd452d",
-      "bytes": 108304
+      "sha256": "c25f84f46d16389b420e17bd26ec56446ce41aeedd9e2d38ad2ae10420045d7f",
+      "bytes": 112073
     },
     {
       "nombre": "CS016_07.png",
-      "sha256": "56037ce076d254c0ee5c5ff79c6de8ff0c20cb86f0c5900585abb0fa7e9b418d",
-      "bytes": 100810
+      "sha256": "c5ef12137a5ec04d67ddb4813a2211af4c6a817f859798e9a3ca2e90f9304a15",
+      "bytes": 100729
     },
     {
       "nombre": "CS016_08.png",
@@ -55,5 +55,5 @@
   ],
   "estado": "candidata para aprobación visual; no publicar",
   "formato": "1080x1350 RGB PNG",
-  "auditoria": "Ver QA.md y AUDITORIA_CATEDRA.md"
+  "auditoria": "Ver QA.md y AUDITORIA_FINAL.md"
 }

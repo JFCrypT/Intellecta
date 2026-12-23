@@ -110,12 +110,12 @@ def bjt():
     cs="CS015";N=10
     output(cs,1,N,"BJT: pequeña señal","Linealización alrededor del punto Q",[
       ("1. Resolver continua",["NPN en región activa directa. Hallar IBQ, ICQ, IEQ y VCEQ antes de linealizar. Para PNP se invierten polaridades y flechas de corriente."]),
-      ("2. Calcular parámetros",["VT ≈ 26 mV a temperatura ambiente; gm = ICQ/VT; re = VT/IEQ.","rπ = βac/gm; ro ≈ VA/ICQ (efecto Early)."]),
-      ("3. Construir equivalente de CA",["Fuente ideal de tensión DC a tierra; capacitores de acople y bypass en corto si su reactancia es despreciable.","Conservar fuentes dependientes. Una fuente ideal de corriente DC se abre."]),
+      ("2. Calcular parámetros",["VT ≈ 26 mV a temperatura ambiente; gm = ICQ/VT; re = VT/IEQ.","rπ = βac/gm; ro ≈ VA/ICQ (efecto Early). Se usa βac ≈ βdc = β para las relaciones con re."]),
+      ("3. Construir equivalente de CA",["Cortocircuitar fuentes ideales de tensión DC (VCC a masa de CA); acople y bypass en corto si su reactancia es despreciable.","Conservar fuentes dependientes. Una fuente ideal de corriente DC se abre."]),
       ("4. Resolver",["Av = vo/vi; Zi = vi/ii; Zo = vp/ip con carga externa retirada y entrada anulada."])])
     output(cs,2,N,"BJT: híbrido π","Fuente de corriente controlada por vπ",[
       ("Parámetros",["rπ representa entrada base-emisor; ro modela pendiente de salida entre colector y emisor.","ic = gm vπ + vce/ro. Si ro → ∞, se desprecia el efecto Early."]),
-      ("Ejemplo",["ICQ = 1 mA; βac = 100; VT = 26 mV.","gm = 38,46 mS; rπ = 2,60 kΩ; re ≈ 25,74 Ω."])],lambda d:pi(d))
+      ("Ejemplo",["ICQ = 1 mA; βac ≈ βdc = 100; VT = 26 mV.","gm = 38,46 mS; rπ = 2,60 kΩ; re ≈ 25,74 Ω."])],lambda d:pi(d))
     output(cs,3,N,"BJT: modelo T","Corriente de emisor como variable de control",[
       ("Equivalencia en región activa",["vbe = re ie, con ie saliendo del emisor.","ic = α ie; ib = (1−α)ie. rπ = (β+1)re."]),
       ("Alcance",["Se puede incorporar ro entre C y E para representar Early. Aquí se omite."])],tdiagram)
