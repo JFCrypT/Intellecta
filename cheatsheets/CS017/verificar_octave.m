@@ -72,6 +72,21 @@ for k = [0.5 1 2 8]
 end
 D = [real(q(1,:)); real(rlocus_poles(1,:)); imag(rlocus_poles(1,:)); real(rlocus_poles(2,:)); imag(rlocus_poles(2,:))].';
 assert(max(abs(D(:,1) - sort(D(:,1))))<1e-12);
+% Condiciones de fase y de modulo (Guia 6, enfoque de ejercicio 3).
+for z = [-1+1i, -1, -1+sqrt(7)*1i]
+  GH = 1/(z*(z+2)); % H=1, ganancia K separada
+  k_mod = 1/abs(GH);
+  assert(abs(k_mod*GH + 1)<1e-12); % angulo impar de pi y modulo 1
+  fprintf('s=%.6f%+.6fi, fase=%.3f grados, K por modulo=%.6f\n',real(z),imag(z),angle(GH)*180/pi,k_mod);
+end
+z=-1+1i;
+assert(abs(angle(z)*180/pi-135)<1e-12);
+assert(abs(angle(z+2)*180/pi-45)<1e-12);
+assert(abs(abs(z)*abs(z+2)-2)<1e-12);
+idx=real(q)>1e-12;
+GH=1./(rlocus_poles(idx).*(rlocus_poles(idx)+2));
+assert(max(abs(1./abs(GH)-real(q(idx))))<1e-12);
+assert(max(abs(GH./abs(GH)+1))<1e-12);
 fname = fullfile(fileparts(mfilename('fullpath')),'rlocus_octave.tsv');
 dlmwrite(fname,D,'delimiter',char(9),'precision','%.17g');
 fprintf('Pares de polos del lugar calculados: %d\n', rows(D));

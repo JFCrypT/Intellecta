@@ -157,10 +157,10 @@ text(d,(85,1220),'Visualiza cómo se desplazan los polos al variar K.',25,MUTED)
 save(im,6)
 
 # 7 — Lugar de raíces calculado con Octave (Control 4.1.1).
-im,d=page1('Lugar de las raíces','Misma planta G(s) = 1/[s(s + 2)] • K ≥ 0',7)
-box(d,(60,262,1020,427),'Ecuación característica')
-text(d,(540,337),'1 + KG(s) = 0  →  s² + 2s + K = 0',30,FG,True,'mm')
-text(d,(540,389),'p₁,₂ = −1 ± √(1 − K)',29,TEAL,True,'mm')
+im,d=page1('Lugar de las raíces','Misma planta G(s) = 1/[s(s + 2)]; H(s) = 1',7)
+box(d,(60,262,1020,427),'Condiciones de fase y de módulo (K > 0)')
+text(d,(540,337),'arg[G(s)H(s)] = (2m + 1)·180°, m entero',28,FG,True,'mm')
+text(d,(540,389),'|KG(s)H(s)| = 1  →  K = 1/|G(s)H(s)|',29,TEAL,True,'mm')
 box(d,(60,444,1020,1074),'Plano s • polos del lazo cerrado')
 # Native samples written by verificar_octave.m; compute markers independently.
 raw=np.loadtxt(HERE/'rlocus_octave.tsv',delimiter='\t')
@@ -210,9 +210,9 @@ for a in [-1-math.sqrt(.5),-1+math.sqrt(.5)]:
  x,y=loc(a,0);text(d,(x,y-19),'K=0,5',21,BLUE,True,'mb')
 text(d,(177,1032),'×  polos abiertos (K = 0)',24,FG,True)
 text(d,(590,1032),'→  K creciente',24,TEAL,True)
-text(d,(85,1100),'De 0 a 1: polos reales que se acercan a −1.',26,FG,True)
-text(d,(85,1145),'K = 1: polo doble en −1 (ruptura).',26,RED,True)
-ptext(d,(85,1190),'K > 1: par conjugado que sube y baja por Re(s) = −1. No hay ceros finitos.',900,25,MUTED)
+text(d,(85,1101),'La fase determina si el punto está en el lugar.',26,FG,True)
+text(d,(85,1145),'El módulo determina K = |s(s + 2)|.',26,TEAL,True)
+ptext(d,(85,1189),'K = 1: polo doble en −1. Para K > 1, par conjugado sobre Re(s) = −1. No hay ceros finitos.',900,25,MUTED)
 save(im,7)
 
 # 8 — interpretar el lugar de raíces
@@ -229,11 +229,12 @@ for j,row in enumerate(rows):
  if j%2:d.rounded_rectangle((81,y-4,998,y+39),radius=8,fill='#123542')
  for x,val in zip(cols,row):
   text(d,(x,y),val,25,FG,False)
-box(d,(60,859,1020,1122),'Lectura del plano s')
-text(d,(86,922),'p = σ ± jωd',32,FG,True)
-ptext(d,(86,970),'σ < 0: modo decreciente. Para polos complejos: ωd = |Im(p)|; ξ = −σ/|p|. En esta planta, ξ = 1/√K para K > 0.',899,26,FG)
-text(d,(86,1074),'K > 1: σ = −1, pero ξ desciende al subir K.',26,TEAL,True)
-ptext(d,(85,1148),'Con mayor K aumenta la frecuencia de oscilación y el sobreimpulso. El gráfico muestra estabilidad para K > 0, no garantiza por sí solo un buen diseño.',900,25,MUTED)
+box(d,(60,859,1020,1129),'Ejemplo: ¿s = −1 + j pertenece al lugar?')
+text(d,(85,925),'Fase: arg(s) = 135°, arg(s + 2) = 45°',26,FG,False)
+text(d,(85,969),'arg G(s) = −(135° + 45°) = −180°: sí.',26,TEAL,True)
+text(d,(85,1013),'Módulo: K = |s(s + 2)| = √2 · √2 = 2.',26,GOLD,True)
+text(d,(85,1057),'En s = −1: K = |(−1)(1)| = 1 (polo doble).',24,MUTED)
+ptext(d,(85,1149),'En este ejemplo K > 0 da polos estables. Para K > 1, ξ = −Re(p)/|p| = 1/√K: al subir K disminuye ξ y aumenta el sobreimpulso.',900,25,MUTED)
 save(im,8)
 
 items=[]
@@ -241,6 +242,6 @@ for i in range(1,N+1):
  p=HERE/f'{CS}_{i:02}.png'
  with Image.open(p) as x: assert x.mode=='RGB' and x.size==(1080,1350)
  items.append({'nombre':p.name,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size})
-manifest={'id':CS,'version':'v1.1','archivos':items}
+manifest={'id':CS,'version':'v1.2','archivos':items}
 (HERE/'MANIFEST_REVISION.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 print('PASS',len(items),'valid PNGs')

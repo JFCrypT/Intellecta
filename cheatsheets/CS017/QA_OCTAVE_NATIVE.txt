@@ -30,6 +30,9 @@ K=2, xi=0.707107
 K=8, xi=0.353553
   -1.0000 + 2.6458i
   -1.0000 - 2.6458i
+s=-1.000000+1.000000i, fase=180.000 grados, K por modulo=2.000000
+s=-1.000000+0.000000i, fase=180.000 grados, K por modulo=1.000000
+s=-1.000000+2.645751i, fase=180.000 grados, K por modulo=8.000000
 Pares de polos del lugar calculados: 320
 NATIVE_NUMERIC_QA_PASS
 

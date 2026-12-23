@@ -1,6 +1,6 @@
 {
   "id": "CS017",
-  "version": "v1.1",
+  "version": "v1.2",
   "archivos": [
     {
       "nombre": "CS017_01.png",
@@ -34,13 +34,13 @@
     },
     {
       "nombre": "CS017_07.png",
-      "sha256": "49c2b360362995a7c62e2d3d0f1820f522799755038235557019895c03c24ed6",
-      "bytes": 83567
+      "sha256": "f2cd609fb59470eeb9b3325cdebeab0256538ab4ff10e0a678c5f31eec5b97d0",
+      "bytes": 91326
     },
     {
       "nombre": "CS017_08.png",
-      "sha256": "d2468d89ae0863e10aa2e0fd8cae8ceee01bf0d25b250c62dd4e7deb60a3483e",
-      "bytes": 118286
+      "sha256": "357afff9af738380e65f71671974afbaf6b2a9ecebb5dcdc492efa86d538f448",
+      "bytes": 116742
     }
   ]
 }
