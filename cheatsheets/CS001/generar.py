@@ -85,8 +85,8 @@ im,d=pg(1,"Filtros activos","Qué dejan pasar, cómo se construyen y por qué")
 for i,(title,color,fn,detail) in enumerate([
     ("Pasa bajos",TEAL,lambda s:1/(1+s),"Conserva bajas f."),
     ("Pasa altos",BLUE,lambda s:s/(1+s),"Conserva altas f."),
-    ("Pasa banda",GOLD,lambda s:s/(s*s+s+1),"Conserva una banda."),
-    ("Rechaza banda",RED,lambda s:(s*s+1)/(s*s+s+1),"Atenúa una banda."),
+    ("Pasa banda",GOLD,lambda s:(1/(1+s/2))*(s/(s+.5)),"PB + PA en cascada."),
+    ("Rechaza banda",RED,lambda s:1/(1+s/.1)+s/(s+10),"PB + PA en paralelo."),
 ]):
     X=60+(i%2)*490;Y=270+(i//2)*335
     box(d,(X,Y,X+470,Y+315),title,color)
@@ -150,44 +150,10 @@ for i,high,col,title in [(3,False,TEAL,"Pasa bajos de segundo orden"),(4,True,BL
     text(d,(85,1191),("Diseño: R1=2/(ωc·aᵢ·C); R2=aᵢ/(2ωc·bᵢ·C)" if high else "Diseño: C2 ≥ 4bᵢC1/aᵢ²; R1,R2 = (aᵢC2 ± √Δ)/(2ωcC1C2)"),24,MUTED)
     if not high:text(d,(85,1219),"Δ = (aᵢC2)² − 4bᵢC1C2",23,MUTED)
     save(im,i)
-# 5: course Sallen-Key bandpass, A=1
-im,d=pg(5,"Pasa banda: célula Sallen–Key","Una opción de segundo orden; la cascada PB + PA está en 08–09")
-box(d,(60,264,1020,720),"Esquema de ganancia unitaria",GOLD)
-yy=465;xA=335;xB=585
-rh(d,125,xA,yy,"R");ch(d,xA,xB,yy,"C")
-lab(d,103,yy-30,"Vᵢ",26,FG)
-p,o=follower(d,700,yy+28.5);wire(d,(xB,yy),p)
-wire(d,(xA,yy),(xA,365));rh(d,xA,885,365,"R");wire(d,(885,365),(885,o[1]),o);node(d,885,o[1]);wire(d,(885,o[1]),(965,o[1]));lab(d,970,o[1]-29,"Vₒ",27,FG)
-cv(d,xA,yy,yy+132,"C",side=-1);ground(d,xA,yy+132)
-rv(d,xB,yy,yy+132,"2R",side=-1);ground(d,xB,yy+132);node(d,xA,yy);node(d,xB,yy)
-text(d,(86,667),"A = 1: el A.O. es un seguidor.",26,MUTED)
-box(d,(60,747,1020,1028),"Transferencia y respuesta",TEAL)
-text(d,(85,810),"p = sRC;     H(p) = p / (p² + 2p + 1)",33,GOLD,True)
-text(d,(85,866),"ω₀ = 1/RC;  Q = 0,5;  |H(jω₀)| = 0,5",30,FG)
-wrapped(d,(85,924),"Con baja f el C serie abre; con alta f el C a tierra deriva. El máximo está en f₀.",910,27,FG)
-gbox(d,(60,1053,1020,1245),"Ejemplo ideal","R = 10 kΩ; C = 10 nF; f₀ ≈ 1,592 kHz. Pico ≈ −6,02 dB. Célula distinta de la cascada de filtros PB y PA.",GOLD)
-save(im,5)
-# 6: course Sallen-Key active twin-T notch
-im,d=pg(6,"Rechaza banda: doble T activa","Sallen–Key: suma eléctrica de dos ramas dentro de una célula")
-box(d,(60,264,1020,795),"Esquema doble T, A = 1",RED)
-x0=130;xA=355;xB=590;y=445;yb=605
-lab(d,105,y-29,"Vᵢ",26,FG);rh(d,x0,xA,y,"R");rh(d,xA,xB,y,"R")
-wire(d,(x0,y),(x0,yb));ch(d,x0,xA,yb,"C");ch(d,xA,xB,yb,"C");wire(d,(xB,yb),(xB,y))
-node(d,x0,y);node(d,xA,y);node(d,xB,y);node(d,xA,yb)
-p,o=follower(d,700,y+28.5);wire(d,(xB,y),p)
-wire(d,(xA,y),(xA,350));ch(d,xA,885,350,"2C");wire(d,(885,350),(885,o[1]),o);node(d,885,o[1]);wire(d,(885,o[1]),(960,o[1]));lab(d,970,o[1]-28,"Vₒ",27,FG)
-rv(d,xA,yb,yb+104,"R/2",side=-1);ground(d,xA,yb+104)
-text(d,(85,755),"La rama 2C conecta el punto medio de R a Vₒ.",26,MUTED)
-box(d,(60,820,1020,1040),"Transferencia",RED)
-text(d,(85,888),"p = sRC;   H(p) = (p² + 1) / (p² + 2p + 1)",32,FG,True)
-text(d,(85,938),"ω₀ = 1/RC;    Q = 0,5",31,GOLD)
-text(d,(85,986),"En f₀ = 1/(2πRC), las dos contribuciones se anulan.",27,FG)
-gbox(d,(60,1060,1020,1245),"Ejemplo ideal","R = 10 kΩ; C = 10 nF; f₀ ≈ 1,592 kHz. Una muesca real depende de tolerancias y ajuste.",RED)
-save(im,6)
 # 7 cascade LP HP unity gain Butterworth
 def qs_butter(n):return sorted(1/(2*np.sin((2*k+1)*np.pi/(2*n))) for k in range(n//2))
-im,d=pg(7,"Del orden 2 al 4 y al 8","Butterworth pasa bajos / pasa altos, f₀ = 1 kHz")
-box(d,(60,264,1020,520),"Cascada: salida de una etapa → entrada de otra",TEAL)
+im,d=pg(5,"Del orden 2 al 4 y al 8","Butterworth pasa bajos / pasa altos, f₀ = 1 kHz")
+box(d,(60,264,1020,520),"Cascada: 4° = 2° + 2°; 8° = 4 × 2°",TEAL)
 def chain(d,y,n,qs):
     x0=125; bw=153;gap=35
     lab(d,87,y,"Vᵢ",23,FG)
@@ -195,10 +161,11 @@ def chain(d,y,n,qs):
         x=x0+j*(bw+gap)
         arrow(d,(x-26,y),(x,y),TEAL,3,9)
         d.rounded_rectangle((x,y-36,x+bw,y+36),radius=10,outline=TEAL,width=3)
-        lab(d,x+bw/2,y-14,f"H{j+1}",23,FG)
+        lab(d,x+bw/2,y-14,f"H{j+1} (2°)",23,FG)
         lab(d,x+bw/2,y+16,f"Q={q:.3f}".replace(".",","),22,TEAL)
     arrow(d,(x+bw,y),(x+bw+42,y),TEAL,3,9);lab(d,x+bw+54,y,"Vₒ",22,FG,"lm")
 chain(d,365,4,qs_butter(4));chain(d,462,8,qs_butter(8))
+
 box(d,(60,545,1020,929),"Ejemplo de componentes: pasa bajos (lámina 03)",GOLD)
 text(d,(86,610),"R = 15,915 kΩ (ambos); C = 10 nF de referencia.",26,FG)
 text(d,(86,650),"C1 = C / (2Q)     C2 = 2QC",32,GOLD,True)
@@ -211,9 +178,9 @@ box(d,(60,952,1020,1244),"Para pasa altos (lámina 04)",BLUE)
 text(d,(85,1018),"C = 10 nF (ambos); R = 15,915 kΩ de referencia.",26,FG)
 text(d,(85,1062),"R1 = 2QR     R2 = R / (2Q)",32,BLUE,True)
 wrapped(d,(85,1110),"Usá los mismos Q de la tabla. Htotal = H₁·H₂·…; orden 4: 80 dB/década; orden 8: 160 dB/década en la zona de atenuación asintótica.",908,27,FG,spacing=6)
-save(im,7)
+save(im,5)
 # 8 bandpass via course cascade
-im,d=pg(8,"Pasa banda: PB y PA en cascada","Dos filtros de bandas superpuestas; su orden total se suma")
+im,d=pg(6,"Pasa banda: PB y PA en cascada","Dos filtros de bandas superpuestas; su orden total se suma")
 box(d,(60,264,1020,695),"Arquitectura paso a paso",TEAL)
 def bpchain(y,labels):
     n=len(labels);bw=155;gap=40;start=130
@@ -229,51 +196,106 @@ box(d,(60,720,1020,1015),"Función de transferencia total",GOLD)
 text(d,(85,789),"H(s) = H_PB(s) · H_PA(s)",36,GOLD,True)
 wrapped(d,(85,845),"PA atenúa frecuencias por debajo de fL. PB atenúa las de arriba de fH. Para una banda útil, fL < fH.",910,29,FG)
 text(d,(85,956),"4 + 4 = 8 polos en total (sin cancelaciones).",29,TEAL,True)
-gbox(d,(60,1040,1020,1245),"Importante","No es la misma síntesis que transformar un prototipo pasa bajos. Las frecuencias nominales de cada filtro no garantizan los bordes −3 dB del conjunto.",BLUE)
-save(im,8)
-# 9 actual cascades (normalized 0.5 and 2)
-def butter_tf(n,fc,bt):
+gbox(d,(60,1040,1020,1245),"Importante","PB y PA se diseñan por separado. Las frecuencias nominales de cada filtro no garantizan los bordes −3 dB del conjunto.",BLUE)
+save(im,6)
+# 7: two filters in parallel; sum their buffered outputs (never short outputs).
+im,d=pg(7,"Rechaza banda: PB y PA en paralelo","Dos ramas de filtrado y una etapa sumadora")
+box(d,(60,264,1020,733),"Esquema funcional",RED)
+lab(d,100,498,"Vᵢ",26,FG);wire(d,(125,498),(220,498));node(d,220,498)
+for y,col,txt,edge in [(387,TEAL,"PB","fL"),(609,BLUE,"PA","fH")]:
+    wire(d,(220,498),(220,y));arrow(d,(220,y),(330,y),col,4,11)
+    d.rounded_rectangle((330,y-62,565,y+62),radius=12,outline=col,width=4)
+    lab(d,447,y-16,txt,38,col);lab(d,447,y+25,edge,27,FG)
+    wire(d,(565,y),(670,y),(670,471 if y<498 else 525))
+    arrow(d,(670,471 if y<498 else 525),(746,471 if y<498 else 525),col,4,11)
+d.ellipse((746,448,846,548),outline=GOLD,width=4)
+lab(d,796,498,"+",49,GOLD);arrow(d,(846,498),(950,498),GOLD,4,11);lab(d,968,498,"Vₒ",25,FG,"lm")
+text(d,(85,686),"PB corta arriba de fL; PA corta debajo de fH. fL < fH.",26,MUTED)
+box(d,(60,760,1020,1020),"Función de transferencia total",GOLD)
+text(d,(85,835),"H(s) = H_PB(s) + H_PA(s)",36,GOLD,True)
+wrapped(d,(85,902),"Sumar las señales mediante un sumador activo de ganancia unitaria por rama; no unir directamente salidas de A.O.",910,29,FG)
+gbox(d,(60,1045,1020,1245),"Magnitud y fase","La suma es compleja: |H_PB + H_PA|. No se suman magnitudes ni dB. La profundidad del rechazo depende de ambas ramas.",BLUE)
+save(im,7)
+# Chebyshev unity asymptote, 3 dB ripple across each fourth-order branch.
+def corte_factor(n,r):
+    return np.cosh(np.arccosh(np.sqrt((2*10**(r/10)-1)/(10**(r/10)-1)))/n)
+def cheby_unity(n,fc,bt,r=3):
+    x=corte_factor(n,r)
+    z,p,k=signal.cheby1(n,r,fc*x if bt=="highpass" else fc/x,bt,analog=True,output="zpk")
+    k*=10**(r/20) if n%2==0 else 1
+    return lambda s:k*np.prod(s[:,None]-z,axis=1)/np.prod(s[:,None]-p,axis=1)
+def butter(n,fc,bt):
     z,p,k=signal.butter(n,fc,bt,analog=True,output="zpk")
     return lambda s:k*np.prod(s[:,None]-z,axis=1)/np.prod(s[:,None]-p,axis=1)
-im,d=pg(9,"Cascadas: banda y rechazo","Respuesta calculada y orden de cada etapa")
-box(d,(60,264,1020,718),"Pasa banda Butterworth: PA 500 Hz + PB 2 kHz",TEAL)
-curves=[]
-for n,col in [(1,GOLD),(2,TEAL),(4,BLUE)]:
-    l=butter_tf(n,2,"lowpass");h=butter_tf(n,.5,"highpass")
-    curves.append((lambda s,l=l,h=h:l(s)*h(s),col,f"Orden {2*n}"))
-plot(d,(145,389,980,602),curves,xlim=(-1,1),ylim=(-80,2),ticks=(-1,0,1),xlabel="f / 1 kHz")
-text(d,(85,686),"Cada extremo: pendiente asintótica 20·n dB/década; n por filtro.",25,MUTED)
-box(d,(60,744,1020,1245),"Rechazo: cascada de células doble T",RED)
-base=lambda p:(p*p+1)/(p*p+2*p+1)
-curves=[(lambda s,n=n:base(s)**n,c,f"Orden {2*n}") for n,c in [(1,GOLD),(2,TEAL),(4,BLUE)]]
-plot(d,(145,869,980,1080),curves,xlim=(-1,1),ylim=(-80,2),ticks=(-1,0,1),xlabel="f / 1 kHz")
-wrapped(d,(85,1183),"Misma f₀ = 1 kHz. 2, 4 u 8 polos; cada célula orden 2. Ejemplo de cascada, no síntesis Butterworth de rechazo.",910,25,FG,spacing=5)
+# 8 numerical course-style design, independent values
+im,d=pg(8,"Ejemplo: pasa banda Chebyshev","Octavo orden; cuatro células Sallen–Key unitarias")
+box(d,(60,264,1020,545),"1. Diseñar ambas ramas",TEAL)
+text(d,(85,333),"PB 4°: f_c = 4 kHz     PA 4°: f_c = 1 kHz",31,FG,True)
+text(d,(85,382),"Rizado de cada rama: 3 dB; f_c a −3,01 dB.",29,GOLD)
+wrapped(d,(85,430),"Con p = s/ωc en cada rama. El PB usa polinomios 1 + aᵢp + bᵢp²; el PA, p² + aᵢp + bᵢ.",910,29,FG)
+box(d,(60,565,1020,958),"2. Coeficientes y componentes",GOLD)
+z,poles,k=signal.cheby1(4,3,1,analog=True,output="zpk")
+sections=[]
+for q in sorted((p for p in poles if p.imag>0),key=abs):
+    a=-2*q.real/abs(q)**2;b=1/abs(q)**2
+    x=corte_factor(4,3)
+    sections.append((a*x,b*x*x))
+for x,t in zip([85,225,410,610,805],["Etapa","aᵢ","bᵢ","PB C2 (nF)","PA R1 (kΩ)"]):
+    text(d,(x,630),t,24,TEAL,True)
+# use PB C1=1nF and C2 twice threshold so both R roots real
+# HP C1=C2=10nF.
+for n,(a,b) in enumerate(sections,1):
+    C1=1e-9;C2=2*4*b*C1/a**2
+    delta=(a*C2)**2-4*b*C1*C2
+    rplus=(a*C2+np.sqrt(delta))/(2*(2*np.pi*4000)*C1*C2)
+    rminus=(a*C2-np.sqrt(delta))/(2*(2*np.pi*4000)*C1*C2)
+    r1=2/(2*np.pi*1000*a*10e-9)
+    r2=a/(2*(2*np.pi*1000)*b*10e-9)
+    yy=677+(n-1)*95
+    for x,t in zip([85,225,410,610,805],[str(n),f"{a:.4f}",f"{b:.4f}",f"{C2*1e9:.3f}",f"{r1/1000:.3f}"]):
+        text(d,(x,yy),t.replace(".",","),24,FG)
+    text(d,(85,yy+34),f"PB R1/R2: {rplus/1e3:.3f}/{rminus/1e3:.3f} kΩ; PA R2: {r2/1e3:.3f} kΩ".replace(".",","),24,MUTED)
+text(d,(85,894),"PB C1 = 1 nF; PA C1 = C2 = 10 nF.",25,FG)
+text(d,(85,925),"Fórmulas de diseño: láminas 03 y 04.",24,MUTED)
+gbox(d,(60,979,1020,1245),"3. Conectar las cuatro etapas","PB de cuarto orden: dos células de segundo. PA de cuarto orden: dos células de segundo. Resultado: 4 + 4 = 8. Los valores son teóricos e ilustrativos.",BLUE)
+save(im,8)
+# 9 actual response of requested architectures
+im,d=pg(9,"Respuesta de ambas arquitecturas","Ejemplos de cálculo, no mediciones")
+box(d,(60,264,1020,718),"Cascada Chebyshev: PA 1 kHz + PB 4 kHz",TEAL)
+l=cheby_unity(4,4,"lowpass");h=cheby_unity(4,1,"highpass")
+plot(d,(145,389,980,602),[(l,TEAL,"PB"),(h,BLUE,"PA"),(lambda s:l(s)*h(s),GOLD,"Cascada")],xlim=(-1,2),ylim=(-80,10),ticks=(-1,0,1,2),xlabel="f / 1 kHz")
+text(d,(85,686),"Ganancias unitarias asintóticas: pueden aparecer picos.",24,MUTED)
+box(d,(60,744,1020,1245),"Paralelo: PB 1 kHz + PA 4 kHz",RED)
+l=butter(4,1,"lowpass");h=butter(4,4,"highpass")
+plot(d,(145,869,980,1080),[(l,TEAL,"PB"),(h,BLUE,"PA"),(lambda s:l(s)+h(s),GOLD,"Suma")],xlim=(-1,2),ylim=(-80,5),ticks=(-1,0,1,2),xlabel="f / 1 kHz")
+wrapped(d,(85,1173),"Cada rama Butterworth es de cuarto orden. La suma tiene hasta ocho polos; la fase determina el rechazo.",910,25,FG,spacing=5)
 save(im,9)
 # 10 comparison Butterworth / Chebyshev normalized passband edge, same n4 and n8
-im,d=pg(10,"Butterworth vs. Chebyshev I","Pasa bajos: mismo orden y borde de banda pasante (1 kHz)")
+im,d=pg(10,"Butterworth vs. Chebyshev I","Pasa bajos: mismo orden y corte nominal (1 kHz)")
 box(d,(60,262,1020,725),"Comparación de magnitud: orden 4, rizado = 1 dB",TEAL)
 cur=[]
 for kind,col,label in [("but",BLUE,"Butterworth"),("ch",GOLD,"Chebyshev I")]:
-    z,p,k=(signal.butter(4,1,analog=True,output="zpk") if kind=="but" else signal.cheby1(4,1,1,analog=True,output="zpk"))
+    z,p,k=(signal.butter(4,1,analog=True,output="zpk") if kind=="but" else signal.cheby1(4,1,1/corte_factor(4,1),analog=True,output="zpk"))
+    if kind=="ch":k*=10**(1/20)
     def f(s,z=z,p=p,k=k):return k*np.prod(s[:,None]-z,axis=1)/np.prod(s[:,None]-p,axis=1)
     cur.append((f,col,label))
 plot(d,(140,388,615,625),cur,xlim=(-1,1),ylim=(-80,2),ticks=(-1,0,1))
-plot(d,(720,388,978,625),cur,xlim=(-1,0),ylim=(-4,0.3),ticks=(-1,0),leg=False)
+plot(d,(720,388,978,625),cur,xlim=(-1,0),ylim=(-4,1.3),ticks=(-1,0),leg=False)
 lab(d,850,358,"Zoom de banda",22,MUTED)
-text(d,(85,694),"En Butterworth el borde es −3,01 dB; en Chebyshev I, −1 dB.",23,MUTED)
+text(d,(85,694),"Ambos a −3,01 dB en f_c; Chebyshev: pico de +1 dB.",23,MUTED)
 box(d,(60,747,1020,1009),"Paso a paso: Chebyshev I (1 dB), LP",GOLD)
 for x,t in zip([90,245,470,705],["Orden","fᵢ/f₀ (arriba), Qᵢ (abajo)","",""]): 
     if t:text(d,(x,809),t,22,GOLD,True)
 # compact stages inline as paired columns
 for n,y in [(4,847),(8,912)]:
-    z,p,k=signal.cheby1(n,1,1,analog=True,output="zpk")
+    z,p,k=signal.cheby1(n,1,1/corte_factor(n,1),analog=True,output="zpk")
     poles=sorted([x for x in p if x.imag>0],key=abs)
     ratios=" / ".join(f"{abs(x):.3f}".replace(".",",") for x in poles)
     qtxt=" / ".join(f"{abs(x)/(-2*x.real):.3f}".replace(".",",") for x in poles)
     text(d,(90,y),str(n),25,FG,True)
     text(d,(245,y),ratios,25,FG)
     text(d,(245,y+29),"Q: "+qtxt,24,TEAL)
-text(d,(85,977),"Rᵢ = 1/(2πfᵢC), C1/C2 según pág. 03; ganancia 10^(−1/20).",23,MUTED)
+text(d,(85,977),"Rᵢ = 1/(2πfᵢC), C1/C2 según pág. 03; A(0) = 1.",23,MUTED)
 box(d,(60,1031,1020,1244),"Elegí según el requisito real",BLUE)
 wrapped(d,(85,1097),"Butterworth: banda plana. Chebyshev I: rizado y transición más rápida. Circuitos ideales: verificá ancho de banda del A.O., amplitud, estabilidad, alimentación y tolerancias.",910,28,FG,spacing=6)
 save(im,10)

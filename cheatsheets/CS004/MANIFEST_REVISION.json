@@ -1,29 +1,29 @@
 {
   "id": "CS004",
-  "version": "v1.0",
-  "estado": "candidata para aprobación visual; no publicar",
+  "version": "v2.0",
   "archivos": [
     {
       "nombre": "CS004_01.png",
-      "sha256": "4f6c96316d27976aff7310b8d50668b85e348669cea11aee1017a1e328bceee6",
-      "bytes": 60594
+      "sha256": "3fed9c16adb9d16e1ba634dc5f7920823dd8d5ad564d1ea4141f9f0bb05a4fe0",
+      "bytes": 62162
     },
     {
       "nombre": "CS004_02.png",
-      "sha256": "dd611e7800aab1ebcb7cd0508081849986114ce92aeb3f4baaf04ce9362ccdf8",
-      "bytes": 73788
+      "sha256": "e5bbb6651d151e7f5354eebed7ccd3e76880a9994360908ca0e1e108aae8657d",
+      "bytes": 74901
     },
     {
       "nombre": "CS004_03.png",
-      "sha256": "fa21ca19cd31a278db4d467432eb0c5e309c7215f7eedd0df1679d8adf31cff5",
-      "bytes": 68307
+      "sha256": "e86f6ef55dfacaf3a31277b333b069b04425747aab34809faa69c1f0e637a3ee",
+      "bytes": 69160
     },
     {
       "nombre": "CS004_04.png",
-      "sha256": "6b356cb5a79628bcb3a38ac15e4dd610d406ef46c846881b54ec1cf7d148f206",
-      "bytes": 79275
+      "sha256": "05e61e9d61623207b2bc106599afc084ca6b008db978cb29654f1f0104e513e5",
+      "bytes": 83022
     }
   ],
+  "estado": "candidata para aprobación visual; no publicar",
   "formato": "1080x1350 RGB PNG",
-  "pruebas": "Ver QA técnico de cada carpeta. Control de formato, tamaño, integridad y orden completo."
+  "auditoria": "Ver QA.md y AUDITORIA_CATEDRA.md"
 }

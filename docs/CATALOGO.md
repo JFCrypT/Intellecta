@@ -4,7 +4,7 @@
 
 ## Orden de producción vigente · 22/12/2026, 13:38 AR
 
-Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021, EP032 y EP030 están publicados en ambos destinos. La reserva revisada CS001–CS016 (74 láminas) precede a EP014, próximo video; EP029 se difiere hasta nueva indicación, con el PR #37 preservado.
+Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021, EP032 y EP030 están publicados en ambos destinos. La reserva revisada CS001–CS016 (83 láminas) precede a EP014, próximo video; EP029 se difiere hasta nueva indicación, con el PR #37 preservado.
 
 EP021 → EP032 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP034 → EP033. EP029 queda diferido fuera de la cola automática.
 
@@ -61,3 +61,9 @@ EP021 → EP032 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → 
 ## Piezas gráficas adicionales
 
 El propietario indicó una cadencia de tres videos y un cheat sheet; ver [CATALOGO_CHEATSHEETS.md](CATALOGO_CHEATSHEETS.md). No renumerar episodios ni contar imágenes en el hito de 29 o en ZIP de cinco videos. EP030 ya cerrado; comenzar reserva gráfica antes de EP014.
+
+## Segundo cotejo vigente · 22/12, 23:44 AR
+
+22/12/2026, 23:44 AR: usar estrictamente la topología, nomenclatura y secuencias de resolución del material de cátedra y ejercicios estudiados. CS001: pasa banda mediante pasa bajos y pasa altos en cascada (producto de transferencias); rechaza banda mediante ramas pasa bajos y pasa altos en paralelo con sumador activo (suma compleja, sin unir salidas); cuarto orden dos etapas de segundo en cascada, octavo cuatro. No sustituir por células alternativas. No identificar la institución, docentes ni compañeros en publicaciones, gráficos, captions o documentación pública; utilizar materiales privados solo como referencia interna. Si no se recupera material específico, declarar el límite y no inventar coincidencias. Toda discrepancia se corrige antes de la aprobación visual. El silencio no aprueba.
+
+Segundo cotejo completado: reserva CS001–CS016 de 83 láminas, revisadas contra materiales disponibles. Actualizadas CS001–005, CS009–010, CS012–013 y CS015–016; mantenidas CS006–008, CS011 y CS014 tras comprobación y con límites explícitos de fuente. Las 16 piezas esperan aprobación visual de su versión exacta. Ninguna publicada; EP014 sigue pendiente de CS001; primer ZIP de videos 4/5.

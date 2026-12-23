@@ -1,12 +1,11 @@
 {
   "id": "CS001",
-  "version": "v2.0",
-  "estado": "candidata para aprobación visual; no publicar",
+  "version": "v3.0",
   "archivos": [
     {
       "nombre": "CS001_01.png",
-      "sha256": "b824741499f832e52654af8d18722195bb61b876b77af805a3f2f0f0206d1d4e",
-      "bytes": 83899
+      "sha256": "cb0aaafdf5ffd1d4c5c817b2101b15466f36cc709f84e490812a8f6533dc880a",
+      "bytes": 84238
     },
     {
       "nombre": "CS001_02.png",
@@ -25,35 +24,36 @@
     },
     {
       "nombre": "CS001_05.png",
-      "sha256": "fbc361488a01a4549a3c9ab9561239b27fd82e869e7c1934b4b78682819d9a81",
-      "bytes": 92044
+      "sha256": "b964d1a11f34444e46d8445307f289d51a21e6f8d4933af6827f6ddfd08dfcbe",
+      "bytes": 124115
     },
     {
       "nombre": "CS001_06.png",
-      "sha256": "0026f64e62d225bd52b22f1dd7a66b126651db65dfcadc05f53ae85eee09f4f1",
-      "bytes": 85560
+      "sha256": "e382264696737976a5d582713c3135ebbba47f1ed9d6aaa99ee02b395e068db3",
+      "bytes": 95142
     },
     {
       "nombre": "CS001_07.png",
-      "sha256": "f24b48fac9247da42de1b649fef8fddd953dc547d72023264fc20b588893c001",
-      "bytes": 122410
+      "sha256": "3855a042c70e2813c16f57ae5effb4e23e0d7713287ee3d3d699eabd91898905",
+      "bytes": 85995
     },
     {
       "nombre": "CS001_08.png",
-      "sha256": "940ef3a4270684f9b4055b06a0249032adfc420ae85e9b534d205cce6d609b48",
-      "bytes": 97132
+      "sha256": "721835e512073cccf07cfdc19b87f605144c05b012bbf1d56a688bf17d3b23fb",
+      "bytes": 116959
     },
     {
       "nombre": "CS001_09.png",
-      "sha256": "5edf4bb24d57032fba02bd650228685c17407050c1ed4962a233dcdc6c06ba28",
-      "bytes": 88611
+      "sha256": "6eb831ec4eaaa12f134fd7f7b5feedb1a7181d11b72479b7e1077ef6c460274b",
+      "bytes": 81001
     },
     {
       "nombre": "CS001_10.png",
-      "sha256": "ccd87fa8ce68d26d015769c7d0069f3197b7873b7dfd4eb345704f524f84e69f",
-      "bytes": 121121
+      "sha256": "e9559c86f0babf3e1c8fd7213e5bba3ec7e54b4abe42406d1168af290da2efe2",
+      "bytes": 121220
     }
   ],
+  "estado": "candidata para aprobación visual; no publicar",
   "formato": "1080x1350 RGB PNG",
   "auditoria": "Ver QA.md y AUDITORIA_CATEDRA.md"
 }

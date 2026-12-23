@@ -20,7 +20,7 @@
 
 ## Próximos hitos
 
-1. EP030 cerrado. Reserva vigente CS001–CS016 revisada, respaldada y presentada a las 20:01 AR: 16 piezas y 74 láminas, cada una con QA y hash. La primera reserva de 14 piezas fue reemplazada. Pendiente visto bueno expreso por ID y versión. No iniciar video nuevo ni publicar una ficha sin su aprobación. [Fuentes y pruebas](../cheatsheets/README.md). Publicar solo CS001 tras aprobación de esa pieza; reiniciar luego contador de tres videos por cheat sheet. EP014 seguirá como próximo video cuando corresponda; EP029 sigue diferido, PR #37 intacto. Ver [catálogo gráfico](CATALOGO_CHEATSHEETS.md).
+1. EP030 cerrado. Reserva vigente CS001–CS016 con segundo cotejo: 16 piezas y 83 láminas, cada una con QA y hash. La primera reserva de 14 piezas fue reemplazada. Pendiente visto bueno expreso por ID y versión. No iniciar video nuevo ni publicar una ficha sin su aprobación. [Fuentes y pruebas](../cheatsheets/README.md). Publicar solo CS001 tras aprobación de esa pieza; reiniciar luego contador de tres videos por cheat sheet. EP014 seguirá como próximo video cuando corresponda; EP029 sigue diferido, PR #37 intacto. Ver [catálogo gráfico](CATALOGO_CHEATSHEETS.md).
 2. Mantener y ampliar catálogo musical aprobado hasta mínimo diez pistas distintas, mismo criterio de calidad y licencias.
 3. Entregar primer ZIP cuando haya cinco finales aprobados no entregados, con independencia de sus IDs; mantener recibos, métricas y la estrategia orgánica sin promociones pagas.
 4. Mejorar persistencia y recuperación de la producción vigente con los recursos autorizados, sin depender del equipo del propietario. El dashboard se mantiene reservado y no es un hito activo.
@@ -114,6 +114,12 @@ Catálogo completo de 29 episodios, ninguno aprobado. Se archivan todos los vide
 - Catálogo inicial obligatorio: 29 episodios completos. Música synthwave variada con mínimo diez pistas distintas aprobadas. Voz masculina rioplatense indispensable.
 - Los 29 guiones están presentes como material editorial; tres tienen renderer vigente. No se generó ninguna nueva narración ni MP4 final. Pesos inaccesibles en esta sesión; derechos de voz y pistas, escucha y QA pendientes. No desplegar ni publicar.
 
-## Estado de revisión gráfica (22/12/2026, 20:00 AR)
+## Antecedente: primera revisión gráfica (22/12/2026, 20:00 AR)
 
 Revisión de cátedra completada: reserva CS001–CS016 de 74 PNG, 16 piezas; corregidos CS001, CS002, CS008, CS009 y CS010; nuevas CS015–CS016. Las otras nueve piezas mantienen su versión. Cotejo de fuentes y límites explícitos en AUDITORIA_CATEDRA.md. 43 PNG de piezas modificadas/nuevas regenerados con SHA idéntico; 74 PNG decodificados y verificados. No se publicó ni se aprobó ninguna lámina; esperar revisión visual de la versión vigente.
+
+## Segundo cotejo vigente · 22/12, 23:44 AR
+
+22/12/2026, 23:44 AR: usar estrictamente la topología, nomenclatura y secuencias de resolución del material de cátedra y ejercicios estudiados. CS001: pasa banda mediante pasa bajos y pasa altos en cascada (producto de transferencias); rechaza banda mediante ramas pasa bajos y pasa altos en paralelo con sumador activo (suma compleja, sin unir salidas); cuarto orden dos etapas de segundo en cascada, octavo cuatro. No sustituir por células alternativas. No identificar la institución, docentes ni compañeros en publicaciones, gráficos, captions o documentación pública; utilizar materiales privados solo como referencia interna. Si no se recupera material específico, declarar el límite y no inventar coincidencias. Toda discrepancia se corrige antes de la aprobación visual. El silencio no aprueba.
+
+Segundo cotejo completado: reserva CS001–CS016 de 83 láminas, revisadas contra materiales disponibles. Actualizadas CS001–005, CS009–010, CS012–013 y CS015–016; mantenidas CS006–008, CS011 y CS014 tras comprobación y con límites explícitos de fuente. Las 16 piezas esperan aprobación visual de su versión exacta. Ninguna publicada; EP014 sigue pendiente de CS001; primer ZIP de videos 4/5.

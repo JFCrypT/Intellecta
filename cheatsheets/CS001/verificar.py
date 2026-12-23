@@ -42,34 +42,52 @@ for n in [2,4,8]:
         v=np.ones_like(s)
         for om,q in biquad_params(p):v*=sk(s,1/(om*C),C,q,hp)
         report[f"butter_n{n}_HP{hp}"]=check(v,zpk(s,z,p,k))
-# Course unity-gain band-pass nodal equations in normalized p=sRC.
-# a: input resistance, 1/R feedback resistor, shunt C, series C to b.
-p=s/(1/(10e3*10e-9))
-bp=[];bs=[]
-for x in p:
-    bp.append(np.linalg.solve([[2+2*x,-1-x],[-x,x+.5]],[1,0])[1])
-    # twin T: midpoint of R, midpoint of C, common output.
-    bs.append(np.linalg.solve([[2+2*x,0,-1-2*x],[0,2*x+2,-x],[-1,-x,1+x]],[1,x,0])[2])
-bp=np.array(bp);bs=np.array(bs)
-# Verify against closed form derived from independent nodal equations.
-report["BP_SK_2"]=check(bp,p/(p*p+2*p+1))
-report["BS_SK_2"]=check(bs,(p*p+1)/(p*p+2*p+1))
-# Course bandpass cascade with noncoincident cutoffs and additive order.
-for n in [1,2,4]:
-    lo=signal.butter(n,2*w0,"lowpass",analog=True,output="zpk")
-    hi=signal.butter(n,.5*w0,"highpass",analog=True,output="zpk")
-    combo=(*[np.concatenate([lo[i],hi[i]]) for i in (0,1)],lo[2]*hi[2])
-    actual=zpk(s,*lo)*zpk(s,*hi);expected=zpk(s,*combo)
-    assert len(combo[1])==2*n
-    report[f"LP_HP_orden{2*n}"]=check(actual,expected)
-    report[f"notch_cascada_orden{2*n}"]=check(bs**n,((p*p+1)/(p*p+2*p+1))**n)
-# Chebyshev I attenuation stage scaling, normalized to 0 dB max passband.
-for n in [4,8]:
-    z,p,k=signal.cheby1(n,1,w0,analog=True,output='zpk')
-    v=np.ones_like(s)
-    for om,q in biquad_params(p):v*=sk(s,1/(om*C),C,q)
-    v*=10**(-1/20)
-    report[f"cheby1_lp_{n}"]=check(v,zpk(s,z,p,k))
+# Complex sum vs rational parallel identity, and product vs concatenated poles.
+for n in (1,2,4,8):
+    lo=signal.butter(n,w0,"lowpass",analog=True,output="zpk")
+    hi=signal.butter(n,4*w0,"highpass",analog=True,output="zpk")
+    # Evaluate in normalized variable to avoid ill-conditioning in coefficients.
+    lz,lp,lk=signal.butter(n,1,"lowpass",analog=True,output="zpk")
+    hz,hp,hk=signal.butter(n,4,"highpass",analog=True,output="zpk")
+    ln,ld=signal.zpk2tf(lz,lp,lk);hn,hd=signal.zpk2tf(hz,hp,hk)
+    rational=np.polyval(np.polyadd(np.polymul(ln,hd),np.polymul(hn,ld)),s/w0)/np.polyval(np.polymul(ld,hd),s/w0)
+    summed=zpk(s,*lo)+zpk(s,*hi)
+    report[f"paralelo_{n}+{n}"]=check(summed,rational)
+    assert abs(zpk(np.array([1e-9j]),*lo)[0]+zpk(np.array([1e-9j]),*hi)[0]-1)<1e-8
+    assert abs(zpk(np.array([2j*w0]),*lo)[0]+zpk(np.array([2j*w0]),*hi)[0]) < (1 if n==1 else .6)
+    lp2=signal.butter(n,4*w0,"lowpass",analog=True,output="zpk")
+    hp1=signal.butter(n,w0,"highpass",analog=True,output="zpk")
+    combo=(np.concatenate([lp2[0],hp1[0]]),np.concatenate([lp2[1],hp1[1]]),lp2[2]*hp1[2])
+    report[f"cascada_{n}+{n}"]=check(zpk(s,*lp2)*zpk(s,*hp1),zpk(s,*combo))
+# Independent nodal KCL of each unity-gain Sallen-Key cell with arbitrary R/C.
+def nodal(s,R1,R2,C1,C2,high):
+    out=[]
+    for x in s:
+        a,b,g,k=(x*C1,x*C2,1/R1,1/R2) if high else (1/R1,1/R2,x*C1,x*C2)
+        out.append(np.linalg.solve([[a+b+k,-b-k],[-b,b+g]],[a,0])[1])
+    return np.array(out)
+_,poles,_=signal.cheby1(4,3,1,analog=True,output="zpk")
+sections=[(-2*p.real/abs(p)**2,1/abs(p)**2) for p in sorted([p for p in poles if p.imag>0],key=abs)]
+fac=np.cosh(np.arccosh(np.sqrt((2*10**(.3)-1)/(10**(.3)-1)))/4)
+sections=[(a*fac,b*fac**2) for a,b in sections]
+assert np.allclose(sections,[(2.1853,5.5339),(.1964,1.2009)],atol=5e-5)
+low=np.ones_like(s);high=np.ones_like(s)
+for i,(a,b) in enumerate(sections,1):
+    C1=1e-9;C2=8*b*C1/a**2;wl=4*w0
+    delta=(a*C2)**2-4*b*C1*C2
+    r1=(a*C2+np.sqrt(delta))/(2*wl*C1*C2)
+    r2=(a*C2-np.sqrt(delta))/(2*wl*C1*C2)
+    v=nodal(s,r1,r2,C1,C2,False)
+    p=s/wl;report[f"cheby_PB_celda_{i}"]=check(v,1/(1+a*p+b*p*p));low*=v
+    C=10e-9;r1=2/(w0*a*C);r2=a/(2*w0*b*C)
+    v=nodal(s,r1,r2,C,C,True)
+    p=s/w0;report[f"cheby_PA_celda_{i}"]=check(v,p*p/(p*p+a*p+b));high*=v
+for n,x,bt,w in [(4,low,"lowpass",4*w0),(4,high,"highpass",w0)]:
+    z,p,k=signal.cheby1(n,3,w*fac if bt=="highpass" else w/fac,bt,analog=True,output="zpk")
+    report["cheby_unity_"+bt]=check(x,zpk(s,z,p,k*10**(3/20)))
+z1,p1,k1=signal.cheby1(4,3,4*w0/fac,"lowpass",analog=True,output="zpk")
+z2,p2,k2=signal.cheby1(4,3,w0*fac,"highpass",analog=True,output="zpk")
+report["cheby_cascada_8"]=check(low*high,zpk(s,np.concatenate([z1,z2]),np.concatenate([p1,p2]),k1*k2*10**(6/20)))
 # format and max 8MB; headers from template.
 files=sorted(o.glob("CS001_[0-9][0-9].png"));assert len(files)==10
 manifest={}
@@ -77,5 +95,5 @@ for path in files:
     im=Image.open(path);im.verify();assert im.size==(1080,1350) and path.stat().st_size<8_000_000
     manifest[path.name]={"bytes":path.stat().st_size,"sha256":hashlib.sha256(path.read_bytes()).hexdigest()}
 (o/"QA_NUMERICO.json").write_text(json.dumps({"pruebas":len(report),"error_absoluto_max":max(report.values()),"diferencias":report},indent=2)+"\n")
-(o/"MANIFEST.json").write_text(json.dumps({"id":"CS001","estado":"candidato privado para aprobación","version":"v2-catedra","archivos":manifest},indent=2)+"\n")
+(o/"MANIFEST_REVISION.json").write_text(json.dumps({"id":"CS001","version":"v3.0","estado":"candidata para aprobación visual; no publicar","archivos":[{"nombre":k,**v} for k,v in manifest.items()],"formato":"1080x1350 RGB PNG","auditoria":"Ver QA.md y QA_NUMERICO.json"},ensure_ascii=False,indent=2)+"\n")
 print(len(report),"comparaciones numéricas correctas; error máximo",max(report.values()),"; 10 PNG verificados.")
