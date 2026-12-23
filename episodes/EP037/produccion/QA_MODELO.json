@@ -1,0 +1,41 @@
+{
+  "sort_n": 1024,
+  "insertion_comparisons": 523776,
+  "merge_comparisons": 5120,
+  "ratio_comparisons": 102.3,
+  "search_sizes": 32,
+  "loop_sizes": 12,
+  "enumerated_n_0_to_8": true,
+  "bound_points": 10000,
+  "growth_n10": [
+    1,
+    3.321928094887362,
+    10,
+    33.219280948873624,
+    100,
+    1000,
+    1024,
+    3628800
+  ],
+  "binary_example": [
+    13,
+    3,
+    [
+      [
+        0,
+        15,
+        7
+      ],
+      [
+        8,
+        15,
+        11
+      ],
+      [
+        12,
+        15,
+        13
+      ]
+    ]
+  ]
+}

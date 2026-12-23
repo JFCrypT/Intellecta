@@ -1,0 +1,196 @@
+1
+00:00:00,000 --> 00:00:04,313
+Dos algoritmos ordenan exactamente la
+misma lista de mil veinticuatro
+
+2
+00:00:04,313 --> 00:00:08,626
+números. Uno hace más de quinientas
+mil comparaciones; el otro, cinco
+
+3
+00:00:08,626 --> 00:00:12,251
+mil ciento veinte. ¿Por qué? No
+medimos segundos: contamos
+
+4
+00:00:12,251 --> 00:00:14,876
+comparaciones reales con la misma
+entrada.
+
+5
+00:00:14,876 --> 00:00:18,751
+La complejidad computacional estudia
+cómo crece el costo de un
+
+6
+00:00:18,751 --> 00:00:23,064
+algoritmo con el tamaño de la entrada,
+ene. Puede ser costo temporal,
+
+7
+00:00:23,064 --> 00:00:27,189
+contando operaciones bajo un modelo, o
+espacial, contando memoria.
+
+8
+00:00:27,189 --> 00:00:30,064
+Interesa el comportamiento cuando ene
+aumenta.
+
+9
+00:00:30,064 --> 00:00:34,314
+Big O, u O grande, establece una cota
+superior; omega, una inferior;
+
+10
+00:00:34,314 --> 00:00:38,502
+theta, ambas. Por ejemplo, tres ene al
+cuadrado más dos ene más uno
+
+11
+00:00:38,502 --> 00:00:42,752
+está entre tres y seis veces ene al
+cuadrado, para ene mayor o igual
+
+12
+00:00:42,752 --> 00:00:45,065
+que uno. Es theta de ene al cuadrado.
+
+13
+00:00:45,065 --> 00:00:49,003
+No confundas las cotas con los casos
+mejor, promedio y peor. En
+
+14
+00:00:49,003 --> 00:00:53,316
+búsqueda lineal, encontrar el primer
+elemento cuesta una comparación;
+
+15
+00:00:53,316 --> 00:00:57,754
+si el objetivo existe y su posición es
+uniforme, el promedio es ene más
+
+16
+00:00:57,754 --> 00:01:00,379
+uno, sobre dos; y el peor caso cuesta
+ene.
+
+17
+00:01:00,379 --> 00:01:04,817
+Acceder a un índice válido de un
+arreglo cuesta orden constante. En una
+
+18
+00:01:04,817 --> 00:01:09,192
+lista ordenada, búsqueda binaria
+reduce el intervalo aproximadamente a
+
+19
+00:01:09,192 --> 00:01:13,317
+la mitad en cada paso: orden
+logarítmico en el peor caso. Recorrer
+
+20
+00:01:13,317 --> 00:01:15,755
+todos los elementos tiene orden
+lineal.
+
+21
+00:01:15,755 --> 00:01:19,818
+Merge sort divide la lista, ordena las
+mitades y las combina. Hay
+
+22
+00:01:19,818 --> 00:01:23,881
+trabajo lineal por nivel y logaritmo
+de ene niveles: theta de ene
+
+23
+00:01:23,881 --> 00:01:28,319
+logaritmo de ene. Eso explica las
+cinco mil ciento veinte comparaciones
+
+24
+00:01:28,319 --> 00:01:31,507
+del ejemplo inicial, que es una
+entrada particular.
+
+25
+00:01:31,507 --> 00:01:35,757
+Dos bucles independientes de ene
+iteraciones generan ene al cuadrado
+
+26
+00:01:35,757 --> 00:01:40,007
+operaciones. Tres bucles, ene al cubo.
+Duplicar el tamaño multiplica
+
+27
+00:01:40,007 --> 00:01:43,320
+estos conteos por cuatro y por ocho,
+respectivamente.
+
+28
+00:01:43,320 --> 00:01:47,695
+Si enumeramos decisiones binarias de
+longitud ene, tenemos dos elevado
+
+29
+00:01:47,695 --> 00:01:51,883
+a ene alternativas. Si enumeramos
+todos los órdenes posibles de ene
+
+30
+00:01:51,883 --> 00:01:56,133
+elementos distintos, tenemos ene
+factorial. Son tamaños de búsqueda;
+
+31
+00:01:56,133 --> 00:01:59,196
+procesar cada alternativa puede añadir
+más costo.
+
+32
+00:01:59,196 --> 00:02:03,196
+Mirá estas familias de crecimiento en
+escala logarítmica. No son
+
+33
+00:02:03,196 --> 00:02:07,634
+tiempos de ejecución medidos: son
+funciones representativas. En grandes
+
+34
+00:02:07,634 --> 00:02:12,072
+entradas, una complejidad menor puede
+ser decisiva, aunque constantes y
+
+35
+00:02:12,072 --> 00:02:13,772
+recursos también importan.
+
+36
+00:02:13,772 --> 00:02:17,835
+El espacio también importa. Sumar una
+lista con un acumulador usa
+
+37
+00:02:17,835 --> 00:02:22,085
+memoria auxiliar constante. Copiar sus
+elementos necesita espacio de
+
+38
+00:02:22,085 --> 00:02:25,960
+salida lineal; si excluimos esa
+salida, el espacio auxiliar es
+
+39
+00:02:25,960 --> 00:02:30,335
+constante. ¿Qué conviene optimizar?
+Depende del problema, tamaño de la
+
+40
+00:02:30,335 --> 00:02:32,035
+entrada y recursos.
