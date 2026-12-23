@@ -20,7 +20,7 @@
 
 ## Próximos hitos
 
-1. EP030 cerrado. Reserva completa CS001–CS014 preparada, respaldada y presentada para aprobación visual privada a las 17:27 AR: 14 piezas y 53 láminas originales, cada una con QA y hash. Pendiente visto bueno expreso por ID. No iniciar video nuevo ni publicar una ficha sin su aprobación. [Fuentes y pruebas](../cheatsheets/README.md). Publicar solo CS001 tras aprobación de esa pieza; reiniciar luego contador de tres videos por cheat sheet. EP014 seguirá como próximo video cuando corresponda; EP029 sigue diferido, PR #37 intacto. Ver [catálogo gráfico](CATALOGO_CHEATSHEETS.md).
+1. EP030 cerrado. Reserva vigente CS001–CS016 revisada, respaldada y presentada a las 20:01 AR: 16 piezas y 74 láminas, cada una con QA y hash. La primera reserva de 14 piezas fue reemplazada. Pendiente visto bueno expreso por ID y versión. No iniciar video nuevo ni publicar una ficha sin su aprobación. [Fuentes y pruebas](../cheatsheets/README.md). Publicar solo CS001 tras aprobación de esa pieza; reiniciar luego contador de tres videos por cheat sheet. EP014 seguirá como próximo video cuando corresponda; EP029 sigue diferido, PR #37 intacto. Ver [catálogo gráfico](CATALOGO_CHEATSHEETS.md).
 2. Mantener y ampliar catálogo musical aprobado hasta mínimo diez pistas distintas, mismo criterio de calidad y licencias.
 3. Entregar primer ZIP cuando haya cinco finales aprobados no entregados, con independencia de sus IDs; mantener recibos, métricas y la estrategia orgánica sin promociones pagas.
 4. Mejorar persistencia y recuperación de la producción vigente con los recursos autorizados, sin depender del equipo del propietario. El dashboard se mantiene reservado y no es un hito activo.

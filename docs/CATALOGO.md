@@ -4,7 +4,7 @@
 
 ## Orden de producción vigente · 22/12/2026, 13:38 AR
 
-Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021, EP032 y EP030 están publicados en ambos destinos. La reserva CS001–CS014 precede a EP014, próximo video; EP029 se difiere hasta nueva indicación, con el PR #37 preservado.
+Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021, EP032 y EP030 están publicados en ambos destinos. La reserva revisada CS001–CS016 (74 láminas) precede a EP014, próximo video; EP029 se difiere hasta nueva indicación, con el PR #37 preservado.
 
 EP021 → EP032 → EP030 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP034 → EP033. EP029 queda diferido fuera de la cola automática.
 
