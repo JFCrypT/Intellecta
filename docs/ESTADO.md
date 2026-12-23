@@ -2,7 +2,7 @@
 
 ## Estado comprobado
 
-**Vigente 23/12/2026, 01:57 AR:** EP035 y EP036, preproducción visual prioritaria antes de EP014. 18 fichas aprobadas, cinco publicadas sin música; revisión y republicación móvil de los cinco CS a partir de las 10. Cuatro videos finales publicados; lote 4/5. El resto de los registros históricos se conserva. Ver actualización al cierre.
+**Vigente 23/12/2026, 06:21 AR:** EP035 y EP036 superaron validación teórica; producción y publicación de ambos primero, luego republicación de cinco CS con música. 18 fichas aprobadas, cinco publicadas sin música, 13 en reserva. Cuatro videos finales publicados, lote 4/5. Sin corte final todavía. El resto de los registros históricos se conserva.
 
 **Actualización 19:55 AR:** 22/12/2026, 19:54–19:55 AR: el propietario indicó revisar todas las láminas y futuros contenidos contra el material de cátedra pertinente y sus ejercicios de examen/recuperatorio. Priorizar las topologías, nomenclatura y métodos efectivamente estudiados. En CS001 representar explícitamente la construcción pasa-banda mediante cascada pasa-altos + pasa-bajos Sallen–Key (por ejemplo cuarto + cuarto = octavo orden, con bandas solapadas); rehacer discrepancias. CS002 se rige por el material de amplificadores operacionales de Teoría de Circuitos. Contrastar con fuentes técnicas y pruebas independientes, explicar toda discrepancia y no afirmar cotejo si el material no está disponible. Emplear esquemas originales, no publicar material privado de cátedra ni informes personales. Agregar CS015 pequeña señal BJT y CS016 pequeña señal MOSFET con las configuraciones/modelos tratados en el examen y recuperatorio. La v1 de CS001–CS014 no está aprobada; suspender publicación e inicio de EP014 hasta correcciones, presentación y aprobación visual de CS001. La cadencia 3+1 no cambia.
 
@@ -172,3 +172,8 @@ Preproducción v1.0 comprobada: ocho fotogramas 1080×1920 por episodio; EP035 i
 
 ## Validación editorial y teórica · 23/12/2026, 06:17 AR
 Ambos conjuntos v1.0 mostrados a las 04:02 AR; propietario indicó que los ve bien y pidió validación teórica antes de considerarlos OK a las 06:16–06:17. Comprobación bibliográfica final PASS en [EP035](../episodes/EP035/produccion/FUENTES_Y_QA.md) y [EP036](../episodes/EP036/produccion/FUENTES_Y_QA.md). Checks independientes por RK4, geometría de intervalos, Simpson y suma discreta confirman los resultados. Sin modificaciones visuales. Aprobación de preproducción, no de video final; conservar secuencia EP035→EP036 y corrección de los cinco CS a partir de las 10 AR antes de publicaciones de videos.
+
+
+## Cambio de prioridad · 23/12/2026, 06:21 AR
+
+**23/12/2026, 06:21 AR — prioridad vigente:** producir y publicar primero EP035 (Tres cuerpos) y EP036 (Convolución), secuencialmente y tras QA final individual. Ambos tienen conformidad visual condicionada y validación teórica final PASS (PR #72). No esperar las 10 ni la republicación de fichas. Después de ambos videos, retomar con el propietario los cinco carruseles con synthwave mediante Buffer Notify Me y apps móviles (CS001 → CS002 → CS003 → CS017 → CS018). Conservar originales hasta verificar reemplazos con audio. Esta decisión sustituye la prioridad de CS primero y el recordatorio de las 10; no cambia los filtros de QA, derechos, presupuesto ni la cadencia posterior.
