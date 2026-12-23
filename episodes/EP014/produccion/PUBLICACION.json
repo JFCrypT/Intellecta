@@ -9,8 +9,11 @@
   },
   "publisher": "Buffer",
   "instagram": {
-    "status": "processing",
-    "verified": false
+    "status": "published",
+    "verified": true,
+    "verification": "Buffer Sent y Reel nativo: descripción y etiqueta AI content comprobadas",
+    "url": "https://www.instagram.com/reel/DhTIrkrgZQJ/",
+    "published_at_ar": "2026-12-23T14:20:00-03:00"
   },
   "tiktok": {
     "status": "published",
