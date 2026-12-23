@@ -1,0 +1,11 @@
+# EP014 — Guion final de narración
+
+1. ¿Puede la velocidad de un fluido crecer sin límite en un tiempo finito? Esta pregunta es el corazón de uno de los problemas del milenio: Navier–Stokes.
+2. Las ecuaciones describen el movimiento de un fluido continuo. La aceleración local y el transporte convectivo se equilibran con la presión, la difusión viscosa y una fuerza externa. Acá la presión está dividida por la densidad.
+3. En un fluido incompresible la divergencia del campo de velocidades vale cero. Un elemento puede deformarse sin cambiar su volumen.
+4. Pero entonces, ¿por qué la viscosidad no alcanza para impedir toda singularidad? En este ejemplo exacto del flujo de corte, la velocidad se atenúa exponencialmente. Sin embargo, no todos los flujos tienen esa estructura simple.
+5. Incluso si la energía total es finita, una región cada vez más pequeña podría concentrar velocidades muy grandes. Este ejemplo de escalas ilustra una posibilidad matemática, no una solución de las ecuaciones.
+6. El enunciado oficial ofrece cuatro alternativas. Dos piden demostrar existencia y suavidad global sin fuerza externa; otras dos admiten una fuerza externa y buscan un contraejemplo. Difieren también en el dominio espacial.
+7. En septiembre de dos mil veintiséis, OpenAI anunció una prueba y una formalización en Lean. Según el resultado, un fluido inicialmente en reposo, sometido a una fuerza externa suave, desarrolla una singularidad con energía finita. En esta imagen, el fluido gira en espiral. Se dirige hacia el eje y se estira axialmente. el color naranja indica una mayor velocidad angular. El resultado se refiere a las alternativas C y D, no demuestra ruptura sin fuerza.
+8. Lean es un lenguaje de programación y asistente de demostración. Expresa teoremas y pruebas en un lenguaje formal; su núcleo comprueba que la prueba corresponda al enunciado. La carpeta de Navier–Stokes contiene más de cuatrocientas veintinueve mil líneas de texto fuente en ochocientos dieciséis archivos. Revisar y comprender esa construcción de forma humana es un desafío diferente de verificarla automáticamente.
+9. Al veintitrés de diciembre, Clay reconoce los anuncios y mantiene el problema activo mientras estudia su alcance y aceptación. La distinción entre el caso con fuerza y el caso sin fuerza es fundamental. ¿Conocían la diferencia?

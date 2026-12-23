@@ -134,7 +134,11 @@ def frame(i,u=.75):
       ('∂u/∂t','Aceleración local',CYAN),('(u · ∇)u','Transporte convectivo',AMBER),
       ('−∇p','Gradiente de presión',CYAN),('ν Δu','Difusión viscosa',AMBER),('f','Fuerza por unidad de masa',CYAN)]):
         y=875+j*94;d.rounded_rectangle((90,y,930,y+76),14,fill=PANEL)
-        tx(d,(115,y+17),a,35,c,True);tx(d,(365,y+18),b,32,WHITE)
+        # Inter does not provide U+2207 on the rendering font; use a math-capable font for symbols.
+        if '∇' in a:
+          d.text((115,y+17),a,font=ImageFont.truetype(str(ASSETS/'fonts'/'DejaVuSans-Bold.ttf' if (ASSETS/'fonts'/'DejaVuSans-Bold.ttf').is_file() else Path('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf')),35),fill=c)
+        else: tx(d,(115,y+17),a,35,c,True)
+        tx(d,(365,y+18),b,32,WHITE)
       center(d,1370,'p: presión dividida por densidad',33,MUTED)
       center(d,1420,'ν > 0: viscosidad cinemática',32,MUTED)
     elif i==3:

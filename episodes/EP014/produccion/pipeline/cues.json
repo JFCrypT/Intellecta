@@ -1,0 +1,272 @@
+[
+  {
+    "cue": 1,
+    "scene": 1,
+    "text": "¿Puede la velocidad de un fluido crecer sin límite",
+    "synth": "¿Puede la velocidad de un fluido crecer sin límite"
+  },
+  {
+    "cue": 2,
+    "scene": 1,
+    "text": "en un tiempo finito? Esta pregunta es el corazón",
+    "synth": "en un tiempo finito? Esta pregunta es el corazón"
+  },
+  {
+    "cue": 3,
+    "scene": 1,
+    "text": "de uno de los problemas del milenio: Navier–Stokes.",
+    "synth": "de uno de los problemas del milenio: Navié Estóuks."
+  },
+  {
+    "cue": 4,
+    "scene": 2,
+    "text": "Las ecuaciones describen el movimiento de un fluido continuo.",
+    "synth": "Las ecuaciones describen el movimiento de un fluido continuo."
+  },
+  {
+    "cue": 5,
+    "scene": 2,
+    "text": "La aceleración local y el transporte convectivo",
+    "synth": "La aceleración local y el transporte convectivo"
+  },
+  {
+    "cue": 6,
+    "scene": 2,
+    "text": "se equilibran con la presión, la difusión viscosa y una fuerza externa.",
+    "synth": "se equilibran con la presión, la difusión viscosa y una fuerza externa."
+  },
+  {
+    "cue": 7,
+    "scene": 2,
+    "text": "Acá la presión está dividida por la densidad.",
+    "synth": "Acá la presión está dividida por la densidad."
+  },
+  {
+    "cue": 8,
+    "scene": 3,
+    "text": "En un fluido incompresible la divergencia del campo",
+    "synth": "En un fluido incompresible la divergencia del campo"
+  },
+  {
+    "cue": 9,
+    "scene": 3,
+    "text": "de velocidades vale cero. Un elemento puede deformarse",
+    "synth": "de velocidades vale cero. Un elemento puede deformarse"
+  },
+  {
+    "cue": 10,
+    "scene": 3,
+    "text": "sin cambiar su volumen.",
+    "synth": "sin cambiar su volumen."
+  },
+  {
+    "cue": 11,
+    "scene": 4,
+    "text": "Pero entonces, ¿por qué la viscosidad no alcanza",
+    "synth": "Pero entonces, ¿por qué la viscosidad no alcanza"
+  },
+  {
+    "cue": 12,
+    "scene": 4,
+    "text": "para evitar toda singularidad?",
+    "synth": "para evitar toda singularidad?"
+  },
+  {
+    "cue": 13,
+    "scene": 4,
+    "text": "En este ejemplo exacto de flujo de corte,",
+    "synth": "En este ejemplo exacto de flujo de corte,"
+  },
+  {
+    "cue": 14,
+    "scene": 4,
+    "text": "la velocidad se atenúa exponencialmente.",
+    "synth": "la velocidad se atenúa exponencialmente."
+  },
+  {
+    "cue": 15,
+    "scene": 4,
+    "text": "Sin embargo, no todos los flujos tienen esa estructura simple.",
+    "synth": "Sin embargo, no todos los flujos tienen esa estructura simple."
+  },
+  {
+    "cue": 16,
+    "scene": 5,
+    "text": "Incluso si la energía total es finita, una región cada vez más pequeña",
+    "synth": "Incluso si la energía total es finita, una región cada vez más pequeña"
+  },
+  {
+    "cue": 17,
+    "scene": 5,
+    "text": "podría concentrar velocidades muy grandes.",
+    "synth": "podría concentrar velocidades muy grandes."
+  },
+  {
+    "cue": 18,
+    "scene": 5,
+    "text": "El ejemplo de escalas muestra esa posibilidad matemática,",
+    "synth": "El ejemplo de escalas muestra esa posibilidad matemática,"
+  },
+  {
+    "cue": 19,
+    "scene": 5,
+    "text": "no una solución de las ecuaciones.",
+    "synth": "no una solución de las ecuaciones."
+  },
+  {
+    "cue": 20,
+    "scene": 6,
+    "text": "El enunciado oficial ofrece cuatro alternativas.",
+    "synth": "El enunciado oficial ofrece cuatro alternativas."
+  },
+  {
+    "cue": 21,
+    "scene": 6,
+    "text": "Dos piden demostrar existencia y suavidad global sin fuerza externa;",
+    "synth": "Dos piden demostrar existencia y suavidad global sin fuerza externa;"
+  },
+  {
+    "cue": 22,
+    "scene": 6,
+    "text": "otras dos admiten una fuerza externa y buscan un contraejemplo.",
+    "synth": "otras dos admiten una fuerza externa y buscan un contraejemplo."
+  },
+  {
+    "cue": 23,
+    "scene": 6,
+    "text": "Difieren también en el dominio espacial.",
+    "synth": "Difieren también en el dominio espacial."
+  },
+  {
+    "cue": 24,
+    "scene": 7,
+    "text": "En septiembre de dos mil veintiséis, OpenAI anunció",
+    "synth": "En septiembre de dos mil veintiséis, Open AI anunció"
+  },
+  {
+    "cue": 25,
+    "scene": 7,
+    "text": "una prueba y una formalización en Lean.",
+    "synth": "una prueba y una formalización en Lin."
+  },
+  {
+    "cue": 26,
+    "scene": 7,
+    "text": "Según el resultado, un fluido inicialmente en reposo,",
+    "synth": "Según el resultado, un fluido inicialmente en reposo,"
+  },
+  {
+    "cue": 27,
+    "scene": 7,
+    "text": "sometido a una fuerza externa suave,",
+    "synth": "sometido a una fuerza externa suave,"
+  },
+  {
+    "cue": 28,
+    "scene": 7,
+    "text": "desarrolla una singularidad con energía finita.",
+    "synth": "desarrolla una singularidad con energía finita."
+  },
+  {
+    "cue": 29,
+    "scene": 7,
+    "text": "En esta imagen de OpenAI, el fluido gira en espiral",
+    "synth": "En esta imagen de Open AI, el fluido gira en espiral"
+  },
+  {
+    "cue": 30,
+    "scene": 7,
+    "text": "hacia el eje y se estira axialmente;",
+    "synth": "hacia el eje y se estira axialmente;"
+  },
+  {
+    "cue": 31,
+    "scene": 7,
+    "text": "el color naranja indica una mayor velocidad angular.",
+    "synth": "el color naranja indica una mayor velocidad angular."
+  },
+  {
+    "cue": 32,
+    "scene": 7,
+    "text": "El resultado se refiere a las alternativas C y D,",
+    "synth": "El resultado se refiere a las alternativas ce y de,"
+  },
+  {
+    "cue": 33,
+    "scene": 7,
+    "text": "no demuestra ruptura sin fuerza.",
+    "synth": "no demuestra ruptura sin fuerza."
+  },
+  {
+    "cue": 34,
+    "scene": 8,
+    "text": "Lean es un lenguaje de programación y asistente de demostración.",
+    "synth": "Lin es un lenguaje de programación y asistente de demostración."
+  },
+  {
+    "cue": 35,
+    "scene": 8,
+    "text": "Expresa teoremas y pruebas en un lenguaje formal;",
+    "synth": "Expresa teoremas y pruebas en un lenguaje formal;"
+  },
+  {
+    "cue": 36,
+    "scene": 8,
+    "text": "su núcleo comprueba que la prueba corresponde al enunciado.",
+    "synth": "su núcleo comprueba que la prueba corresponde al enunciado."
+  },
+  {
+    "cue": 37,
+    "scene": 8,
+    "text": "La carpeta de Navier–Stokes contiene más de",
+    "synth": "La carpeta de Navié Estóuks contiene más de"
+  },
+  {
+    "cue": 38,
+    "scene": 8,
+    "text": "cuatrocientas veintinueve mil líneas de texto fuente",
+    "synth": "cuatrocientas veintinueve mil líneas de texto fuente"
+  },
+  {
+    "cue": 39,
+    "scene": 8,
+    "text": "en ochocientos dieciséis archivos.",
+    "synth": "en ochocientos dieciséis archivos."
+  },
+  {
+    "cue": 40,
+    "scene": 8,
+    "text": "Revisar y comprender esa construcción de forma humana",
+    "synth": "Revisar y comprender esa construcción de forma humana"
+  },
+  {
+    "cue": 41,
+    "scene": 8,
+    "text": "es un desafío diferente de verificarla automáticamente.",
+    "synth": "es un desafío diferente de verificarla automáticamente."
+  },
+  {
+    "cue": 42,
+    "scene": 9,
+    "text": "Al veintitrés de diciembre, Clay reconoce los anuncios",
+    "synth": "Al veintitrés de diciembre, Clei reconoce los anuncios"
+  },
+  {
+    "cue": 43,
+    "scene": 9,
+    "text": "y mantiene el problema activo mientras se estudia su alcance y aceptación.",
+    "synth": "y mantiene el problema activo mientras se estudia su alcance y aceptación."
+  },
+  {
+    "cue": 44,
+    "scene": 9,
+    "text": "La distinción entre el caso con fuerza y el caso sin fuerza",
+    "synth": "La distinción entre el caso con fuerza y el caso sin fuerza"
+  },
+  {
+    "cue": 45,
+    "scene": 9,
+    "text": "es fundamental. ¿Conocías la diferencia?",
+    "synth": "es fundamental. ¿Conocías la diferencia?"
+  }
+]
