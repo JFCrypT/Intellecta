@@ -1,0 +1,11 @@
+# Fuentes y validación EP013 (23/12/2026)
+
+- Enrico Bombieri, *The Riemann Hypothesis*, enunciado oficial, pp. 2–4 (serie, producto, continuación, ceros, equivalencia con error de pi): https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf. En particular p. 4, pi(x)=Li(x)+O(sqrt(x) log x), x→∞. Li indica la integral logarítmica (valor principal desde 0); la convención con integral desde 2 solo difiere en constante.
+- NIST DLMF §25.2, 25.10, 25.18: https://dlmf.nist.gov/25.2, https://dlmf.nist.gov/25.10, https://dlmf.nist.gov/25.18. Dominio de convergencia, polo simple, ceros triviales, franja crítica, métodos numéricos. Ejemplos calculados localmente, no prueba universal.
+- Clay, manuscrito de 1859 y teorema de los números primos: https://www.claymath.org/collections/riemanns-1859-manuscript/.
+- Anuncio original de Levent Alpöge (20/11/2026), atribuye descubrimiento a trabajo con Claude y formalización: https://alpo.ge/remark.pdf. No usar cita textual ni datos personales no pertinentes.
+- Declaración de Lean FRO y Mathlib Initiative 21/11/2026: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/. Biblioteca de 17 millones de líneas (cifra informada, no conteo propio); enunciado idéntico a Mathlib comparado con comparator y con-leche; compilación correcta y comprobación por kernel y verificadores independientes sobre exportación inerte. No afirmar ejecución propia de ese corpus. Distinción entre verificación formal y comprensión humana.
+- Clay, actualización 23/12/2026: https://www.claymath.org/news/millennium-prize-problems-update-2/. Reconoce anuncio formal y necesidad de comprensión rigurosa, proceso no concluido. Estado oficial Active comprobado https://www.claymath.org/millennium/riemann-hypothesis/. Reconsultar al publicar.
+- No se recuperó un material de cátedra específico de RH; cotejo con las fuentes primarias arriba, sin atribuir el contenido a una institución formativa del propietario.
+
+QA: model.py coteja criba vs división de prueba para 10.001 valores, pi(10/100/1000/10000), tres ceros y sus conjugados a 45 cifras con residual y cambio de signo de Hardy Z, ceros triviales, ζ(2) y Li(1000). Gráficos didácticos a partir de esos datos, no certificación general.

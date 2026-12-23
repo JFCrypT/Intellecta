@@ -1,0 +1,166 @@
+1
+00:00:00,000 --> 00:00:04,000
+¿Qué tienen que ver los números primos
+con una recta en el plano
+
+2
+00:00:04,000 --> 00:00:08,438
+complejo? Esta conexión está en el
+centro de un problema del milenio, y
+
+3
+00:00:08,438 --> 00:00:10,501
+en 2026 hubo un avance histórico.
+
+4
+00:00:10,501 --> 00:00:14,814
+La función pi de equis cuenta los
+primos menores o iguales que equis.
+
+5
+00:00:14,814 --> 00:00:18,814
+El teorema de los números primos dice
+que, para equis grande, su
+
+6
+00:00:18,814 --> 00:00:23,252
+comportamiento es asintótico a equis
+dividido por su logaritmo natural.
+
+7
+00:00:23,252 --> 00:00:24,952
+No es una igualdad exacta.
+
+8
+00:00:24,952 --> 00:00:29,327
+Euler descubrió el vínculo: la función
+zeta, definida inicialmente por
+
+9
+00:00:29,327 --> 00:00:33,452
+una serie sobre los naturales, también
+se expresa como un producto
+
+10
+00:00:33,452 --> 00:00:37,640
+sobre todos los primos. Ambas
+expresiones convergen cuando la parte
+
+11
+00:00:37,640 --> 00:00:39,453
+real de ese es mayor que uno.
+
+12
+00:00:39,453 --> 00:00:43,828
+La función se extiende al plano
+complejo, salvo un polo simple en uno.
+
+13
+00:00:43,828 --> 00:00:48,016
+Sus ceros triviales son los enteros
+negativos pares. Pero hay otros
+
+14
+00:00:48,016 --> 00:00:49,891
+ceros, mucho más interesantes.
+
+15
+00:00:49,891 --> 00:00:54,204
+Los ceros no triviales están en la
+franja crítica. Riemann propuso en
+
+16
+00:00:54,204 --> 00:00:58,267
+1859 que todos tienen parte real
+exactamente igual a un medio. No
+
+17
+00:00:58,267 --> 00:01:00,580
+importa cuál sea su parte imaginaria.
+
+18
+00:01:00,580 --> 00:01:04,768
+Fijate en estos primeros tres
+ejemplos. Evaluamos el módulo de zeta
+
+19
+00:01:04,768 --> 00:01:09,206
+sobre la recta crítica y calculamos
+sus ceros. La coincidencia numérica
+
+20
+00:01:09,206 --> 00:01:13,269
+es llamativa, pero comprobar una
+cantidad finita no demuestra una
+
+21
+00:01:13,269 --> 00:01:14,969
+afirmación sobre todos.
+
+22
+00:01:14,969 --> 00:01:19,282
+¿Por qué importa esta recta? La
+hipótesis equivale a una cota precisa
+
+23
+00:01:19,282 --> 00:01:23,470
+del error al estimar cuántos primos
+existen hasta equis mediante la
+
+24
+00:01:23,470 --> 00:01:27,470
+integral logarítmica. Los ceros
+codifican información sobre esas
+
+25
+00:01:27,470 --> 00:01:29,170
+fluctuaciones.
+
+26
+00:01:29,170 --> 00:01:33,545
+El veinte de noviembre de 2026, Levent
+Alpöge anunció una demostración
+
+27
+00:01:33,545 --> 00:01:37,670
+desarrollada con Claude. La biblioteca
+original tiene alrededor de
+
+28
+00:01:37,670 --> 00:01:42,108
+diecisiete millones de líneas de Lean.
+Al día siguiente, Lean y Mathlib
+
+29
+00:01:42,108 --> 00:01:46,358
+reportaron verificación del enunciado
+exacto y de la prueba mediante
+
+30
+00:01:46,358 --> 00:01:48,608
+varios verificadores independientes.
+
+31
+00:01:48,608 --> 00:01:52,858
+El veintitrés de diciembre, el
+Instituto Clay reconoció el anuncio y
+
+32
+00:01:52,858 --> 00:01:57,108
+la verificación formal, pero mantiene
+el problema activo mientras se
+
+33
+00:01:57,108 --> 00:02:01,483
+trabaja en comprender rigurosamente el
+argumento. Verificar una prueba
+
+34
+00:02:01,483 --> 00:02:05,858
+y entenderla a fondo no son la misma
+tarea. ¿Qué te sorprende más: los
+
+35
+00:02:05,858 --> 00:02:08,608
+primos, la recta crítica o el papel de
+Lean?

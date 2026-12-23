@@ -1,0 +1,19 @@
+{
+  "primes_checked": 10001,
+  "pi_values": {
+    "10": 4,
+    "100": 25,
+    "1000": 168,
+    "10000": 1229
+  },
+  "zeros": [
+    "14.1347251417347",
+    "21.0220396387716",
+    "25.0108575801457"
+  ],
+  "max_abs_zeta_residual": 1.1649659219728198e-45,
+  "hardy_sign_brackets": 3,
+  "li_1000": 177.6096579901522,
+  "zeta_line_samples": 244,
+  "scope": "muestras numéricas ilustrativas; no demostración general ni certificación de todos los ceros"
+}

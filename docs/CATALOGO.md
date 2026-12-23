@@ -24,7 +24,7 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → 
 | EP010 | Matemáticas | Método de Newton | Aproximación iterativa de raíz | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP011 | Matemáticas / control | Transformada de Laplace | Definición, EDO a álgebra, plano s y frecuencia | Guion vigente y renderer; voz y música pendientes | Alta |
 | EP012 | Matemáticas | Birch y Swinnerton-Dyer | Curvas elípticas y rangos | Guion editorial v0.11; render y narración pendientes | Máxima |
-| EP013 | Matemáticas | Hipótesis de Riemann | Primos, zeta y recta crítica | Guion editorial v0.11; render y narración pendientes | Máxima |
+| EP013 | Matemáticas | Hipótesis de Riemann | Primos, ζ, recta crítica, estimación de primos y anuncio Alpöge/Claude | Preproducción v1.0: 9 fotogramas validados y enviados; [QA y fuentes](../episodes/EP013/produccion/QA_VISUAL.md); aprobación visual pendiente, sin voz ni MP4 final | Máxima |
 | EP014 | Matemáticas | Navier–Stokes | Ecuación, viscosidad, energía, alternativas C/D y avance de 2026 | QA final PASS, MP4 147,57 s; publicado el 23/12 en [Instagram](https://www.instagram.com/reel/DhTIrkrgZQJ/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722547467320839476); [constancia](../episodes/EP014/produccion/PUBLICACION.json) | Máxima |
 | EP015 | Matemáticas | P vs. NP | Búsqueda frente a verificación | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP016 | Matemáticas | Conjetura de Hodge | Ciclos y clases de cohomología | Guion editorial v0.11; render y narración pendientes | Normal |
