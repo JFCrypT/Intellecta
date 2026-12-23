@@ -13,8 +13,11 @@
     "verified": false
   },
   "tiktok": {
-    "status": "processing",
-    "verified": false
+    "status": "published",
+    "verified": true,
+    "verification": "Buffer Sent con enlace público",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722547467320839476",
+    "published_at_ar": "2026-12-23T14:10:00-03:00"
   },
   "batch02": {
     "approved_count": 2,
