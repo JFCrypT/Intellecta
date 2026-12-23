@@ -10,7 +10,7 @@ def fact(d,r,title,body,size=28):
     yy=wrapped(d,(r[0]+25,r[1]+65),body,r[2]-r[0]-50,size,FG,spacing=7)
     assert yy<r[3]+1,(title,yy,r)
 # 01 layers
-im,d=page("CS013","TCP/IP: las cuatro capas","Conjunto de protocolos para comunicar redes",1,3,"REDES")
+im,d=page("CS013","TCP/IP: las cuatro capas","Conjunto de protocolos para comunicar redes",1,4,"REDES")
 layers=[("4","Aplicación","Servicios para aplicaciones","HTTP, DNS, MQTT","Datos / mensajes",TEAL),
 ("3","Transporte","Comunicación entre extremos","TCP, UDP","Segmento TCP / datagrama UDP",BLUE),
 ("2","Internet","Direccionamiento y encaminamiento","IP, ICMP","Paquete IP",GOLD),
@@ -27,8 +27,27 @@ for i,(n,title,desc,examples,pdu,c) in enumerate(layers):
 text(d,(60,1180),"Modelo de 4 capas de la arquitectura Internet (RFC 1122).",25,MUTED)
 text(d,(60,1221),"El modelo OSI tiene 7 capas: no son equivalentes una a una.",24,MUTED)
 export(im,"CS013",1)
+# 02 comparación de arquitecturas
+im,d=page("CS013","OSI frente a TCP/IP","Comparación funcional aproximada, no igualdad exacta",2,4,"REDES")
+box(d,(60,255,1020,1082),"Siete capas frente a cuatro")
+text(d,(109,329),"Modelo OSI",30,TEAL,True)
+text(d,(758,329),"TCP/IP",30,BLUE,True)
+osi=[("7 Aplicación","Servicios al usuario"),("6 Presentación","Formato y representación"),("5 Sesión","Gestión del diálogo"),("4 Transporte","Extremo a extremo"),("3 Red","Encaminamiento lógico"),("2 Enlace","Tramas y acceso al medio"),("1 Física","Bits y señales")]
+for i,(nombre,desc) in enumerate(osi):
+    y=385+94*i
+    d.rounded_rectangle((89,y,640,y+83),radius=10,fill=BG,outline=TEAL,width=2)
+    text(d,(108,y+8),nombre,27,TEAL,True)
+    text(d,(108,y+43),desc,23,FG)
+for inicio,fin,nombre in [(0,2,"Aplicación"),(3,3,"Transporte"),(4,4,"Internet"),(5,6,"Acceso a red")]:
+    y0=385+94*inicio;y1=385+94*fin+83
+    d.rounded_rectangle((687,y0,990,y1),radius=10,fill=BG,outline=BLUE,width=2)
+    text(d,(838,(y0+y1)/2),nombre,28,BLUE,True,"mm")
+    for i in range(inicio,fin+1):
+        arrow(d,(641,426+94*i),(682,426+94*i),MUTED,2,8)
+fact(d,(60,1100,1020,1245),"¿Dónde se cifra?","Depende del protocolo: por ejemplo TLS sobre transporte, IPsec en red y MACsec en enlace.",24)
+export(im,"CS013",2)
 # 02 Encapsulation
-im,d=page("CS013","Encapsulación de datos","Cada capa agrega su información de control",2,3,"REDES")
+im,d=page("CS013","Encapsulación de datos","Cada capa agrega su información de control",3,4,"REDES")
 box(d,(60,255,1020,860),"Ejemplo: 100 B de datos en un segmento TCP")
 # symbolic bars, proportions for clarity, not scaled
 bars=[("Datos",[(100,"Datos",TEAL)],"100 B"),
@@ -53,9 +72,9 @@ for i,(label,fields,tot) in enumerate(bars):
 text(d,(86,823),"Cabeceras mínimas; sin VLAN, preámbulo ni intervalo entre tramas.",22,MUTED)
 fact(d,(60,880,1020,1067),"TCP y UDP no son lo mismo","TCP ofrece un flujo fiable en orden; UDP entrega datagramas sin garantía propia de llegada, orden o retransmisión. Cabecera UDP: 8 B.",27)
 fact(d,(60,1084,1020,1246),"En el receptor","Se verifica y desencapsula en orden inverso. TCP entrega un flujo de bytes, no conserva los límites de mensajes de la aplicación.",27)
-export(im,"CS013",2)
+export(im,"CS013",3)
 # 03 flow
-im,d=page("CS013","De un host a otro","Ejemplo IPv4: dos redes, un router y sin NAT",3,3,"REDES")
+im,d=page("CS013","De un host a otro","Ejemplo IPv4: dos redes, un router y sin NAT",4,4,"REDES")
 box(d,(60,255,1020,595),"Recorrido entre redes")
 # endpoints and router
 for rect,ttl,c in [((86,353,322,462),"Host A",TEAL),((404,353,676,462),"Router",GOLD),((758,353,994,462),"Host B",BLUE)]:
@@ -78,7 +97,7 @@ for i,(n,s) in enumerate(steps):
     y=wrapped(d,(158,yy),s,830,26,FG,spacing=6)
     assert y<=yy+104
 fact(d,(60,1067,1020,1246),"¿Qué cambia?","En este ejemplo: MAC de cada salto y TTL. Las IP de origen y destino permanecen. Los puertos TCP/UDP identifican extremos de transporte.",27)
-export(im,"CS013",3)
+export(im,"CS013",4)
 # Verificaciones de tamaños y redes didácticas
 assert 100+20==120 and 120+20==140 and 140+14+4==158
 A=ipaddress.ip_interface("192.0.2.10/24");B=ipaddress.ip_interface("198.51.100.20/24")

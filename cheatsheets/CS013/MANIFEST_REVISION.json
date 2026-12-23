@@ -1,24 +1,29 @@
 {
   "id": "CS013",
-  "version": "v1.0",
-  "estado": "candidata para aprobación visual; no publicar",
+  "version": "v2.0",
   "archivos": [
     {
       "nombre": "CS013_01.png",
-      "sha256": "cdefd2b120b8b44d8ee4dc5afcfe98aac8331669401e420a0c28a46de89fbfcc",
-      "bytes": 95230
+      "sha256": "8eabb8697d9e5cd9d8e03c210d5b45031a20a619138d8b105f9ecbd9a3c71674",
+      "bytes": 95013
     },
     {
       "nombre": "CS013_02.png",
-      "sha256": "e5c76a4b68b3f733e1e92e8713c8233055d8afd5b8f02a4da2f714c7db700677",
-      "bytes": 107314
+      "sha256": "1f4118d57b028493c339cf17d101f6642cdfcd58ca2306602638d9bee1783b12",
+      "bytes": 102209
     },
     {
       "nombre": "CS013_03.png",
-      "sha256": "8cc9f10fa23ef6c23fd9820ba477b4da9acab097f2cc44e875956981fe7be204",
-      "bytes": 111115
+      "sha256": "a9fcce8d2e146a8114e1fa14793dee26cb03b0335e1ec74eb8aa7303a32a78ab",
+      "bytes": 107205
+    },
+    {
+      "nombre": "CS013_04.png",
+      "sha256": "5851e9424ae45e81552b770462dc02fbad959588432e5e83fbb7a47a85921565",
+      "bytes": 110861
     }
   ],
+  "estado": "candidata para aprobación visual; no publicar",
   "formato": "1080x1350 RGB PNG",
-  "pruebas": "Ver QA técnico de cada carpeta. Control de formato, tamaño, integridad y orden completo."
+  "auditoria": "Ver QA.md y AUDITORIA_CATEDRA.md"
 }

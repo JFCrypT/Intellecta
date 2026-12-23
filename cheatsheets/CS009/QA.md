@@ -1,6 +1,6 @@
-# CS009 r2 — RC, RL y RLC
+# CS009 v3 — RC, RL y RLC
 
-Cinco láminas RGB de 1080 × 1350 para aprobación visual.
+Seis láminas RGB de 1080 × 1350 para aprobación visual. Las notas del primer cotejo se conservan como antecedente; el segundo cotejo prevalece.
 
 ## Cotejo de cátedra
 Material de estudio de Teoría de Circuitos 2026: clase de primer orden 31/03, segundo orden 07/04, funciones de transferencia 25/09; apuntes del curso (capítulos 01–02) y programa oficial de estudios. Los circuitos didácticos son propios. 
@@ -12,3 +12,6 @@ Material de estudio de Teoría de Circuitos 2026: clase de primer orden 31/03, s
 
 ## QA
 4 contrastes EDO de primer orden, max error absoluto 2,83e-12; 4 respuestas RLC comparadas con scipy.signal.step, max 1,23e-14; 3 contrastes de polos RLC paralelo mediante matriz de estado. 5/5 PNG decodificados, dimensiones y SHA256 en MANIFEST.json. Ejemplo L=100 mH, C=100 µF: ω0≈316,23 rad/s; Rcrit serie≈63,25Ω. No se afirma prueba en prototipo.
+
+## Segundo cotejo (v3)
+Material de transitorios, pp.1–4 y ejercicio con ξ=1/4, 1, 4: nomenclatura ξ=α/ω₀, nuevos valores de R con ξ=4, gráfica 0–40 en tiempo normalizado ω₀t; incluye 5τ≈99,3% y procedimiento de reducción Thévenin para RC y Norton para RL, evaluación de 0−, 0+, ∞ y CI. Seis PNG; se actualizó el test de funciones y polos para ξ=4. Modelo ideal, no medición experimental.

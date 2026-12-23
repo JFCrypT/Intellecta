@@ -1,29 +1,7 @@
-# CS001 v2 — filtros activos, candidato para aprobación visual
-
-Revisión integral de los diez originales, aún sin aprobar ni publicar. Diagramas originales de circuitos ideales, sin datos, fotografías o copias de informes privados. Los esquemas omiten alimentación por legibilidad. Verificar GBW, slew rate, amplitud, alimentación y tolerancias antes de implementación física.
-
-## Alcance
-- 01–02: tipos y primer orden RC con buffer; relación entre impedancia capacitiva y frecuencia.
-- 03–04: Sallen–Key unitario de segundo orden, nomenclatura R1/R2 y C1/C2, normalización con a_i,b_i, ejemplos Butterworth a 1 kHz. En PB C1 deriva a tierra y C2 realimenta desde la salida; en PA R1 deriva a tierra y R2 realimenta. Fórmulas de Q especiales indican R1=R2 o C1=C2 respectivamente.
-- 05: célula pasa banda Sallen–Key de ganancia unitaria, distinta de la asociación PB–PA. Con p=sRC, H=p/(1+2p+p²), Q=1/2 y pico de 0,5.
-- 06: célula notch Sallen–Key doble T activa, ganancia unitaria. H=(1+p²)/(1+2p+p²), Q=1/2. En la muesca ideal el numerador se anula.
-- 07: órdenes 4 y 8 mediante cascadas de 2 y 4 etapas de segundo orden, usando Q de los polos correspondientes. Ejemplos Butterworth LP/HP.
-- 08–09: pasa banda mediante cascada PB y PA con fL < fH. Orden total 2,4,8 a partir de 1+1,2+2,4+4 respectivamente. La función total es el producto, no la suma. Ejemplo original Butterworth con bordes nominales 500 Hz y 2 kHz; no asumir que bordes individuales −3 dB son los de la combinación. La segunda gráfica es cascada de células notch iguales, no síntesis Butterworth de rechazo.
-- 10: Butterworth vs Chebyshev I de mismo orden, rizado 1 dB, zoom y cálculo por polos. Ganancia normalizada de prototipo par.
-
-## QA
-Generación determinista, esquemas originales con etiquetas coherentes. `python verificar.py`: cálculo nodal del Sallen–Key PB/PA, BP y doble T, y contraste complejo de las cascadas contra funciones de transferencia; 30 comparaciones, 1601 frecuencias, máximo error absoluto 8,366e−14. Diez PNG 1080×1350 abiertos y verificados. No afirmamos simulación SPICE ni ensayo físico. Manifiesto de SHA en MANIFEST.json.
-
-## Referencias públicas de apoyo
-- Texas Instruments, Analysis of the Sallen-Key Architecture, SLOA024B: https://www.ti.com/lit/an/sloa024b/sloa024b.pdf
-- Texas Instruments, Active Low-Pass Filter Design, SLOA049D: https://www.ti.com/lit/an/sloa049d/sloa049d.pdf
-- SciPy, funciones butter y cheby1 (validación numérica): https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.butter.html ; https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.cheby1.html
-Se consultó además material didáctico de circuitos suministrado privadamente por el propietario; no se reproduce ni adjunta al proyecto público.
-
-## Borrador de caption
-¿Por qué se conectan un pasa bajos y un pasa altos para obtener un pasa banda?
-
-La posición del capacitor, la realimentación y el factor Q determinan qué frecuencias pasan. Deslizá para comparar RC, Sallen–Key, doble T, cascadas de segundo a octavo orden y Butterworth frente a Chebyshev I.
-
-Guardá esta guía para tu próximo diseño.
-#Intellecta #Electrónica #FiltrosActivos #IngenieríaElectrónica #ProcesamientoDeSeñales
+# CS001 v3.0 — Filtros activos
+Candidata para revisión visual, sin aprobación ni publicación. 10 PNG 1080×1350.
+- Topologías seleccionadas: pasa banda PB→PA en cascada (producto de transferencias); rechaza banda PB y PA en paralelo (sumador de igual polaridad, suma compleja). No se conectan directamente las salidas. En ambas se requieren cortes ordenados fL<fH; para pasa banda PA=fL y PB=fH, para rechazo PB=fL y PA=fH.
+- Construcción de orden superior: 4° = 2°+2°; 8° = 2°+2°+2°+2°. Secciones de ganancia unitaria, Butterworth por Q por etapa y expresiones nominales Sallen–Key PB/PA con aᵢ,bᵢ.
+- Ejemplo Chebyshev 3 dB: diseño nuevo con PA 1 kHz/PB 4 kHz, dos células por rama. Se aplicó normalización a corte nominal −3,0103 dB respecto de la ganancia unitaria asintótica; el factor de escala reproduce coeficientes 2,1853 / 5,5339 y 0,1964 / 1,2009 antes de fijar componentes. No confundir corte con borde de rizado del prototipo normalizado al pico. Ejemplo de rechazo con ramas Butterworth de orden 4, cálculo complejo. Las cifras no constituyen ensayo físico ni mediciones.
+- 35 comprobaciones independientes: KCL de las células Sallen–Key, equivalencia de Butterworth de distintos órdenes, cocientes polinómicos y sumas complejas, producto en cascada y cuatro componentes Chebyshev. Máximo absoluto de discrepancia en QA_NUMERICO.json. Se verifica la serie de coeficientes con redondeo del material de referencia. Imágenes decodificadas y hash registrado individualmente.
+- Fuentes: cotejo interno con material docente suministrado por el propietario (topologías, tablas y ejercicios), y cálculo analítico y numérico independiente. Nada de material gráfico privado reproducido.

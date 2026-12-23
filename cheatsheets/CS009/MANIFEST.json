@@ -6,41 +6,46 @@
     "error_max_edo": 2.8281821329301238e-12,
     "casos_rlc": 4,
     "casos_polos_paralelo": 3,
-    "error_max_rlc": 1.2212453270876722e-14,
+    "error_max_rlc": 1.5210055437364645e-14,
     "wn_rad_s": 316.2277660168379,
     "Rcrit_ohm": 63.245553203367585,
     "R_ohm": [
       15.811388300841896,
       63.245553203367585,
-      126.49110640673517
+      252.98221281347034
     ],
     "hipotesis": "circuitos RLC ideales serie/paralelo; transferencia CI=0; sin validación física"
   },
   "files": [
     {
       "file": "CS009_01.png",
-      "sha256": "1a9d3f4fc3e90a6d11373235cc0d72e8f8199f7b3c481a19e6e90c0048332b14",
-      "bytes": 98633
+      "sha256": "d38f3b330ac53e922cca42e42904e8f9edf9d5f2c61c5ba9c767d6555da8761d",
+      "bytes": 99296
     },
     {
       "file": "CS009_02.png",
-      "sha256": "4ac45dfdbe9c9a16fe40d982feec362d14ef8238209661ba110b7d82502e55fb",
-      "bytes": 91814
+      "sha256": "ee2a091e79e0a09399af8e60ab522596e1598e3466a0f795d26e4b41b08a27fc",
+      "bytes": 92480
     },
     {
       "file": "CS009_03.png",
-      "sha256": "7fdb79b8e5ed261968cf9f34d00128974870e06423bc45da214af5a3e339bfbf",
-      "bytes": 113164
+      "sha256": "5b4dd408348bbc4fb5952e135d03e42eb7b77eb62197e5da93392e2667495573",
+      "bytes": 112803
     },
     {
       "file": "CS009_04.png",
-      "sha256": "43fa84d1965d0f1816c1f6a02dc551ff2af7db7cbd565ff850e782b8e46bcdb7",
-      "bytes": 108712
+      "sha256": "dd32093b533e5a9fc6f583321adc4dcb4e5a8f95738c2bc87981f5c56a8794ae",
+      "bytes": 109716
     },
     {
       "file": "CS009_05.png",
-      "sha256": "82045778e3c5ce96539cd9c20de2f5d13bc5134767c7c0d8c32adf892ad069c4",
-      "bytes": 107859
+      "sha256": "efaedce02342ae17fff3a12ef67d0403ab4f1dc8c36a9d001cb3509a9666a16b",
+      "bytes": 108299
+    },
+    {
+      "file": "CS009_06.png",
+      "sha256": "3c33c830c28a57a46d538132c56ff6c1d12e2b45ddf47e0f1fc0d0a3ba81b885",
+      "bytes": 74774
     }
   ]
 }

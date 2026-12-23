@@ -19,7 +19,7 @@ class ReservaTest(unittest.TestCase):
         self.root = Path(self.tmp.name) / "reserva"
         self.root.mkdir()
         self.indice = []
-        for i, count in enumerate((10, 7, 3, 4, 4, 3, 3, 3, 5, 2, 4, 3, 3, 4, 8, 8), 1):
+        for i, count in enumerate((10, 7, 4, 4, 5, 3, 3, 3, 6, 2, 4, 4, 4, 4, 10, 10), 1):
             cs = f"CS{i:03}"
             folder = self.root / cs
             folder.mkdir()
@@ -45,22 +45,22 @@ class ReservaTest(unittest.TestCase):
     def foto(self):
         return self.root / "CS001" / "CS001_01.png"
 
-    def test_lote_16_74_sin_escritura_y_zip_exacto(self):
+    def test_lote_16_83_sin_escritura_y_zip_exacto(self):
         no_incluir = self.root / "CS001" / "material_no_registrado.txt"
         no_incluir.write_text("no empaquetar")
         # Una vista de contacto histórica no es una lámina candidata.
         (self.root / "CS001" / "CS001_contacto.png").write_bytes(self.foto().read_bytes())
         before = {p: sha256(p) for p in self.root.rglob("*") if p.is_file()}
         piezas = validar_reserva(self.root)
-        self.assertEqual((len(piezas), sum(len(p["archivos"]) for p in piezas)), (16, 74))
+        self.assertEqual((len(piezas), sum(len(p["archivos"]) for p in piezas)), (16, 83))
         self.assertEqual(piezas[0]["version"], "v2.0")
         salida = Path(self.tmp.name) / "salida"
         resultado = preparar(self.root, salida)
-        self.assertEqual([p["paginas"] for p in resultado["pdfs"]], [37, 37])
+        self.assertEqual([p["paginas"] for p in resultado["pdfs"]], [39, 44])
         for pdf in resultado["pdfs"]:
-            self.assertEqual(len(PdfReader(str(salida / pdf["archivo"])).pages), 37)
+            self.assertEqual(len(PdfReader(str(salida / pdf["archivo"])).pages), pdf["paginas"])
         with zipfile.ZipFile(salida / resultado["zip"]) as z:
-            self.assertEqual(len([n for n in z.namelist() if n.endswith(".png")]), 74)
+            self.assertEqual(len([n for n in z.namelist() if n.endswith(".png")]), 83)
             self.assertNotIn("CS001/material_no_registrado.txt", z.namelist())
             self.assertNotIn("CS001/CS001_contacto.png", z.namelist())
             self.assertEqual(json.loads(z.read("INDICE_REVISION.json")), self.indice)
@@ -97,3 +97,4 @@ class ReservaTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

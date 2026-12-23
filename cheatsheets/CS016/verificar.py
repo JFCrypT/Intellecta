@@ -22,5 +22,14 @@ def run():
     # CS source degeneration, rd neglected: solve two KCL equations
     vs,vc=np.linalg.solve([[1/R+gm,0],[-gm,1/R]],[gm,-gm])
     check(vc,-gm*R/(1+gm*R))
+    # JFET follower driving BJT h model. Without shunt networks.
+    hie=2600; hfe=100
+    vb,ve=np.linalg.solve([[1/rd+gm+1/hie,-1/hie],[-(hfe+1)/hie,1/R+(hfe+1)/hie]],[gm,0])
+    av=mu*(hfe+1)*R/(rd+(mu+1)*(hie+(hfe+1)*R))
+    check(ve,av)
+    # Output test: vi=0, RE removed, ve=1.
+    vb=np.linalg.solve([[1/rd+gm+1/hie]],[1/hie])[0]
+    io=(hfe+1)*(1-vb)/hie
+    check(1/io,(rd+(mu+1)*hie)/((mu+1)*(hfe+1)))
  print(f"{n} verificaciones numéricas FET correctas")
 if __name__=="__main__":run()

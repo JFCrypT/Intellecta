@@ -29,5 +29,19 @@ def run():
     vb=np.linalg.solve([[1/rp+1/rg]],[1/rp])[0]
     zo=1/(1/rs+(1-vb)*(1/rp+gm))
     check(zo,par(rs,re+rg/(beta+1)))
+    # Finite ro and RL: collector at AC ground, base driven by unit source.
+    ro=30000; R_E=par(rs,rl,ro)
+    ve=np.linalg.solve([[1/rs+1/rl+1/ro+1/rp+gm]],[1/rp+gm])[0]
+    check(ve,R_E/(R_E+re))
+    check(rp/(1-ve),(beta+1)*(R_E+re))
+    # Output with load removed and finite ro at test voltage 1.
+    io=1/rs+1/ro+(1-vb)*(1/rp+gm)
+    check(1/io,par(rs,ro,re+rg/(beta+1)))
+    # DC fixed base and divisor using independent KCL.
+    VCC=12;VBE=.7;RB=470000;R1=100000;R2=22000
+    ib=np.linalg.solve([[RB]],[VCC-VBE])[0]
+    check(ib,(VCC-VBE)/RB)
+    vbq,ibq=np.linalg.solve([[1/R1+1/R2,1],[1,-(beta+1)*rs]],[VCC/R1,VBE])
+    check(ibq,(VCC*R2/(R1+R2)-VBE)/(par(R1,R2)+(beta+1)*rs))
  print(f"{n} verificaciones numéricas BJT correctas")
 if __name__=="__main__":run()

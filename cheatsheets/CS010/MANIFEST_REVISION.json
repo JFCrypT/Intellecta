@@ -1,12 +1,11 @@
 {
   "id": "CS010",
-  "version": "v1.1",
-  "estado": "candidata para aprobación visual; no publicar",
+  "version": "v1.2",
   "archivos": [
     {
       "nombre": "CS010_01.png",
-      "sha256": "635bfd53fd703b7ce087b2377fcc1b59ddeb41c697dd4efc021a87049b4f961e",
-      "bytes": 76987
+      "sha256": "9a5f14fbea7461f45effb1848ec48a187de90236aa6848a51f21c8d2cdbf4d24",
+      "bytes": 81060
     },
     {
       "nombre": "CS010_02.png",
@@ -14,6 +13,7 @@
       "bytes": 93707
     }
   ],
+  "estado": "candidata para aprobación visual; no publicar",
   "formato": "1080x1350 RGB PNG",
   "auditoria": "Ver QA.md y AUDITORIA_CATEDRA.md"
 }

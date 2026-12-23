@@ -1,104 +1,33 @@
 {
-  "test_num": 20,
-  "errores": [
-    {
-      "test": "u(t) / 1",
-      "error_abs": 5.551115123125783e-17
-    },
-    {
-      "test": "t^0",
-      "error_abs": 5.551115123125783e-17
-    },
-    {
-      "test": "t^1",
-      "error_abs": 6.938893903907228e-18
-    },
-    {
-      "test": "t^2",
-      "error_abs": 4.9065389333867974e-18
-    },
-    {
-      "test": "t^3",
-      "error_abs": 3.469446951953614e-18
-    },
-    {
-      "test": "t^4",
-      "error_abs": 6.992893892674703e-18
-    },
-    {
-      "test": "exp(at)",
-      "error_abs": 5.721958498152797e-17
-    },
-    {
-      "test": "t exp(at)",
-      "error_abs": 3.1031676915590914e-17
-    },
-    {
-      "test": "sin",
-      "error_abs": 1.5515838457795457e-17
-    },
-    {
-      "test": "cos",
-      "error_abs": 2.7755575615628914e-17
-    },
-    {
-      "test": "sinh",
-      "error_abs": 1.962615573354719e-17
-    },
-    {
-      "test": "cosh",
-      "error_abs": 2.7755575615628914e-17
-    },
-    {
-      "test": "exp*sin",
-      "error_abs": 3.1031676915590914e-17
-    },
-    {
-      "test": "exp*cos",
-      "error_abs": 1.1102230246251565e-16
-    },
-    {
-      "test": "linearidad",
-      "error_abs": 2.517441801362893e-16
-    },
-    {
-      "test": "derivada",
-      "error_abs": 5.594315114139762e-17
-    },
-    {
-      "test": "segunda_derivada",
-      "error_abs": 9.1761460956444e-16
-    },
-    {
-      "test": "integracion",
-      "error_abs": 6.938893903907228e-18
-    },
-    {
-      "test": "desplazamiento_s",
-      "error_abs": 8.326672684688674e-17
-    },
-    {
-      "test": "retardo",
-      "error_abs": 2.4532694666933986e-17
-    }
+  "id": "CS003",
+  "version": "v2.0",
+  "estado": "PASS: comprobaciones adicionales ejecutadas",
+  "controles": [
+    "identidad fracciones simples",
+    "límite inicial",
+    "límite final",
+    "sustitución en la EDO"
   ],
-  "max_error": 9.1761460956444e-16,
-  "delta": "propiedad de muestreo: evalúa exp(-st) en t=0; la integral unilateral desde 0− incluye toda el área unitaria",
-  "artefactos": [
+  "archivos": [
     {
-      "path": "CS003_01.png",
-      "sha256": "686a7bb29ec996e74a91cb03a6c59c9d824b3f73e96286c9d55230f350e80a5d",
-      "bytes": 91465
+      "nombre": "CS003_01.png",
+      "sha256": "2c3ac889fbe22b89dd68077309558aab22677443be4ddfb2cf2960bbf6ed4c51",
+      "bytes": 91727
     },
     {
-      "path": "CS003_02.png",
-      "sha256": "60fd1d7617b21f14c525753f7f4cf20a4b176f6814aca9b0c59c8437eadd65b3",
-      "bytes": 103969
+      "nombre": "CS003_02.png",
+      "sha256": "f305ba31373c08b36b30d82a781b07c1391fddd56bb1e8cd879d090aa89c3dda",
+      "bytes": 103775
     },
     {
-      "path": "CS003_03.png",
-      "sha256": "348e904ee69028505862844cdd83855b98ac4b38d68e31ba62071b3b15bea6e5",
-      "bytes": 98940
+      "nombre": "CS003_03.png",
+      "sha256": "963d408198fb39a7a10fc15dc046abb3434d80933504da5d107f5ca9b933c34e",
+      "bytes": 99120
+    },
+    {
+      "nombre": "CS003_04.png",
+      "sha256": "a362f23d96af27919022028133576a4190b7d4d3bf5baee510d29ff070753f3c",
+      "bytes": 82623
     }
   ]
 }

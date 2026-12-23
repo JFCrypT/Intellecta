@@ -107,7 +107,7 @@ def tdiagram(d):
     text(d,(450,675),"E",30,GOLD,True,"ma")
     text(d,(95,710),"α = β/(β+1)     re = VT/IEQ",28,MUTED)
 def bjt():
-    cs="CS015";N=8
+    cs="CS015";N=10
     output(cs,1,N,"BJT: pequeña señal","Linealización alrededor del punto Q",[
       ("1. Resolver continua",["NPN en región activa directa. Hallar IBQ, ICQ, IEQ y VCEQ antes de linealizar. Para PNP se invierten polaridades y flechas de corriente."]),
       ("2. Calcular parámetros",["VT ≈ 26 mV a temperatura ambiente; gm = ICQ/VT; re = VT/IEQ.","rπ = βac/gm; ro ≈ VA/ICQ (efecto Early)."]),
@@ -123,17 +123,49 @@ def bjt():
       ("Dos ecuaciones",["vbe = hie ib + hre vce; ic = hfe ib + hoe vce.","hie [Ω], hfe y hre sin unidad, hoe [S]."]),
       ("Aproximación del examen",["Si hre y hoe son cero: hie ≈ rπ, hfe ≈ βac; salida ideal de corriente."])],hdiagram)
     output(cs,5,N,"Emisor común (CE)","Entrada B, salida C, emisor a tierra de CA",[
-      ("Ganancias e impedancias",["R'C = RC || RL || ro; Av = −gm R'C (inversor).","Zi = RB || rπ; Zo = RC || ro sin RL."]),
+      ("Ganancias e impedancias",["R'C = RC || RL || ro; Av = −gm R'C ≈ −R'C/re.","Zi = RB || rπ ≈ RB || βre; Zo = RC || ro sin RL."]),
       ("Emisor sin bypass, ro → ∞",["Av = −β(RC || RL)/(rπ + (β+1)RE).","Zi = RB || [rπ + (β+1)RE]."])],lambda d:top(d,False,("in","out","gnd")))
     output(cs,6,N,"Base común (CB)","Entrada E, salida C, base a tierra de CA",[
       ("CB: base común",["Entrada E, salida C, base en tierra de CA. ro → ∞.","Av = +gm(RC || RL); Zi ≈ re (si RE queda en CA: RE || re); Zo ≈ RC."]),
       ("Aplicación",["Entrada de baja impedancia y buena respuesta en alta frecuencia."])],lambda d:top(d,False,("gnd","out","in")))
     output(cs,7,N,"Colector común (CC)","Seguidor de emisor: entrada B, salida E",[
-      ("Ganancia no inversora",["R'E = RE || RL; ro → ∞.","Av = R'E/(R'E + re); Zi = RB || [(β+1)(R'E + re)]."]),
-      ("Salida",["Zo ≈ RE || [re + (RB || Rg)/(β+1)].","Con re = 26 Ω y R'E = 1 kΩ, Av ≈ 0,975."])],lambda d:top(d,False,("in","gnd","out")))
+      ("Ganancia no inversora",["R'E = RE || RL || ro; colector a tierra de CA.","Av = R'E/(R'E + re); Zi = RB || [(β+1)(R'E + re)]."]),
+      ("Salida",["Zo = RE || ro || [re + (RB || Rg)/(β+1)], sin RL.","Si ro → ∞, se elimina esa rama."])],lambda d:top(d,False,("in","gnd","out")))
     output(cs,8,N,"Del circuito al resultado","Procedimiento de resolución de ejercicios",[
       ("Polarización por divisor",["VTH = VCC R2/(R1+R2); RTH = R1 || R2.","IBQ = (VTH − VBE)/(RTH + (β+1)RE).","ICQ = β IBQ; VCEQ = VCC − ICQ RC − IEQ RE."]),
       ("Comprobar antes de linealizar",["Para NPN activa: juntura B–E directa, B–C inversa.","Sustituir VCC por tierra de CA; RB = R1 || R2; verificar si RE tiene bypass."]),
       ("Cuatro parámetros",["Av = vo/vi; Zi = vi/ii; Zo = vp/ip con RL retirada y entrada independiente anulada.","Ai = iL/ii = Av Zi/RL si iL entra en la carga resistiva conectada al puerto de salida."]),
       ("Atención",["R'E, R'C y equivalentes en paralelo dependen de las conexiones de CA. No aplicar expresiones sin identificar la configuración."])])
+    output(cs,9,N,"Dos polarizaciones de emisor común","Modelo rₑ: de continua a pequeña señal",[
+      ("1. Polarización fija: emisor a masa",["RB entre VCC y base; RC entre VCC y colector.", "IBQ = (VCC − VBE)/RB; IEQ = (β+1)IBQ.","ICQ = β IBQ; VCEQ = VCC − ICQ RC."]),
+      ("2. Polarización por divisor",["R1 arriba, R2 a tierra; RE en emisor con bypass en CA.", "R′ = R1 || R2; VTH = VCC R2/(R1+R2).","IBQ = (VTH − VBE)/(R′ + (β+1)RE)."]),
+      ("3. Equivalente de pequeña señal",["re = 26 mV/IEQ; a temperatura ambiente.","rπ = (β+1)re ≈ βre para β grande.","Polarización fija: Zi ≈ RB || βre; divisor: Zi ≈ R′ || βre.","Zo = RC || ro; Av ≈ −(RC || ro || RL)/re, con emisor a tierra en CA."])])
+
+    im,d=page(cs,"Polarización fija y por divisor","Circuitos de continua y bypass del emisor",10,N,"ELECTRÓNICA")
+    def npn(cx,cy):
+        line(d,(cx-25,cy-60),(cx-25,cy+60),FG,5)
+        wire(d,[(cx-90,cy),(cx-25,cy)])
+        wire(d,[(cx-25,cy-27),(cx+65,cy-90)])
+        arrow(d,(cx-25,cy+27),(cx+65,cy+90),FG,4,15)
+        return (cx-90,cy),(cx+65,cy-90),(cx+65,cy+90)
+    box(d,(60,260,1020,715),"1. Polarización fija")
+    B,C,E=npn(550,510)
+    text(d,(390,322),"VCC",27,TEAL,True)
+    wire(d,[(390,360),(615,360)]);node(d,410,360)
+    resistor(d,410,360,150,"RB",side=-1);wire(d,[(410,510),B])
+    resistor(d,615,360,60,"RC")
+    wire(d,[E,(E[0],620)]);ground(d,E[0],620)
+    text(d,(85,654),"Emisor a masa. RB fija IBQ.",28,FG)
+    box(d,(60,732,1020,1252),"2. Polarización por divisor")
+    B,C,E=npn(550,996)
+    text(d,(390,785),"VCC",27,TEAL,True);wire(d,[(390,825),(615,825)]);node(d,410,825)
+    resistor(d,410,825,171,"R1",side=-1);wire(d,[(410,996),B]);node(d,410,996)
+    resistor(d,410,996,135,"R2",side=-1);ground(d,410,1131)
+    resistor(d,615,825,81,"RC")
+    resistor(d,615,E[1],90,"RE");ground(d,615,E[1]+90)
+    # Bypass capacitor in parallel with RE
+    wire(d,[E,(790,E[1]),(790,1121)]);node(d,*E);line(d,(770,1121),(810,1121),FG,4);line(d,(770,1133),(810,1133),FG,4);wire(d,[(790,1133),(790,E[1]+90),(615,E[1]+90)]);node(d,615,E[1]+90)
+    text(d,(820,1125),"CE",24,GOLD)
+    text(d,(85,1220),"RE estabiliza Q; CE puentea RE en banda media.",24,FG)
+    export(im,cs,10,ROOT)
 if __name__=="__main__":bjt()

@@ -1,7 +1,6 @@
 {
   "id": "CS002",
-  "version": "v2.0",
-  "estado": "candidata para aprobación visual; no publicar",
+  "version": "v3.0",
   "archivos": [
     {
       "nombre": "CS002_01.png",
@@ -20,13 +19,13 @@
     },
     {
       "nombre": "CS002_04.png",
-      "sha256": "0a72b5df4fcaa20f54b0236e9ab25188eec86acdab8e389b047ce4b1a705c48f",
-      "bytes": 100786
+      "sha256": "215610f2ff514749a73acecff02f8ab399cfbbc48fb2179f8b8680485a726cf1",
+      "bytes": 96334
     },
     {
       "nombre": "CS002_05.png",
-      "sha256": "a5e3ac171e57fa21f1b7417bd0ea9c59c914b73021da789ae6716933c8286cca",
-      "bytes": 103333
+      "sha256": "e81005f1e78847d025b90db32dae97e0710508709fadbee4235f273f216b4f87",
+      "bytes": 113589
     },
     {
       "nombre": "CS002_06.png",
@@ -35,10 +34,11 @@
     },
     {
       "nombre": "CS002_07.png",
-      "sha256": "1159d36cdd2f65317c9d8f710b5a8bc15cae340e4547ae3abc1f084d89428a96",
-      "bytes": 100479
+      "sha256": "19b9a6a34b0e4bb2cb8e669dd1795e37e596fe8e1e953a69c1b3366d7c6e6ee7",
+      "bytes": 101009
     }
   ],
+  "estado": "candidata para aprobación visual; no publicar",
   "formato": "1080x1350 RGB PNG",
   "auditoria": "Ver QA.md y AUDITORIA_CATEDRA.md"
 }
