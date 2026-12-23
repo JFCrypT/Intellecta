@@ -8,7 +8,7 @@ Intellecta investiga, diseña, produce y distribuye videos educativos originales
 
 ## Estado operativo
 
-Actualización: **23/12/2026**. Cuatro episodios **aprobados y publicados en ambas redes**: EP001, EP021, EP032 y EP030, de los cuales 2/29 pertenecen al catálogo inicial. Reserva gráfica: 18 fichas aprobadas (5 publicadas en ambas redes todavía sin música, 13 en reserva). Próximos videos EP035 Tres cuerpos y EP036 Convolución, ambas preproducciones v1.0 verificadas y pendientes de aprobación visual del propietario; después EP014. Primero, republicar los cinco carruseles con synthwave por flujo móvil de Buffer.
+Actualización: **23/12/2026**. Cuatro episodios **aprobados y publicados en ambas redes**: EP001, EP021, EP032 y EP030, de los cuales 2/29 pertenecen al catálogo inicial. Reserva gráfica: 18 fichas aprobadas (5 publicadas en ambas redes todavía sin música, 13 en reserva). Próximos videos EP035 Tres cuerpos y EP036 Convolución, ambas preproducciones v1.0 con conformidad visual y validación teórica final PASS. Primero terminar y publicar estos dos videos por orden, después republicar los cinco carruseles con synthwave por flujo móvil de Buffer; luego EP014.
 
 | Hito | Estado comprobado |
 |---|---|
