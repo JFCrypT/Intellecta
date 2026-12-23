@@ -223,3 +223,8 @@ Fuentes verificadas: [Meta Content Publishing](https://developers.facebook.com/d
 ## Actualización editorial · 23/12/2026, 19:01 AR
 
 23/12/2026, 19:01 AR: el propietario añadió EP038 «Algoritmo AES» inmediatamente después de EP008 Diffie–Hellman, antes de EP009 PWM. Es adicional al hito original de 29, cuenta para lotes de cinco; conservar orden relativo restante, cadencia 3+1 y aprobación visual previa. EP013 Riemann recibió aprobación visual explícita de sus nueve fotogramas v1.0 a las 19:01 AR; iniciar producción autónoma de esa versión.
+
+
+## Actualización editorial · 23/12/2026, 19:17 AR
+
+23/12/2026 19:17 AR: tras el análisis de métricas, el propietario añadió dos videos, EP039 «Transformada de Fourier y FFT» y EP040 «Euler frente a Runge–Kutta de orden cuatro», en ese orden inmediatamente después de EP038 AES y antes de EP009 PWM. Mantener el resto del itinerario, cadencia 3+1 y aprobación previa de fotogramas. No iniciar antes de su turno. Las otras tres sugerencias (Bode/márgenes, transformada Z, ML-KEM) quedan sin aprobación editorial, fuera de cola.
