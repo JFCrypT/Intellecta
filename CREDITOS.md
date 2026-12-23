@@ -38,3 +38,8 @@ Cada episodio incluye aquí la información completa de atribución. Los título
 ## EP035 · El problema de los tres cuerpos
 
 Música: «Voltaic», Kevin MacLeod (incompetech.com), ISRC USUAN1600056. [Ficha del autor](https://aux.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600056), [archivo Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Voltaic_(ISRC_USUAN1600056).mp3). Licencia de copia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), ficha musical del compositor [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se realizó un recorte desde 16 segundos, atenuación y mezcla con narración. No se sugiere aval del autor al proyecto.
+
+
+## EP036 — Convolución
+
+Música: **Nowhere Land**, Kevin MacLeod (incompetech.com), ISRC USUAN1600051. [Fuente del compositor](https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600051), [copia original](https://commons.wikimedia.org/wiki/File:Nowhere_Land_(ISRC_USUAN1600051).mp3). CC BY [3.0](https://creativecommons.org/licenses/by/3.0/) (copia) y [4.0](https://creativecommons.org/licenses/by/4.0/) (compositor). Recorte desde 16 s, atenuación, fundidos y mezcla con voz. SHA del original b4439b5c329f23cd9a650e59c59b0023986e84eba812002dd4509e277e55d2c9. Narración original de catálogo Orpheus Rioplatense 1795 male; ver licencias del proyecto. Gráficos y animaciones originales, ver fuentes en episodes/EP036/produccion/FUENTES_Y_QA.md.
