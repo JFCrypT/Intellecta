@@ -1,12 +1,12 @@
 # Catálogo editorial de Intellecta — estado vigente 23/12/2026
 
-29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **2/29 aprobados y publicados en ambos destinos (EP001 y EP021)**. Seis videos aprobados; publicados en ambas redes según Buffer (EP001, EP021, EP032, EP030, EP035 y EP036); lote 01 entregado, lote 02 en 1/5. El material histórico no equivale a versiones definitivas.
+29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **3/29 aprobados y publicados en ambos destinos (EP001, EP021 y EP014)**. Siete videos aprobados y publicados en ambas redes (EP001, EP021, EP032, EP030, EP035, EP036 y EP014); lote 01 entregado, lote 02 en 2/5. El material histórico no equivale a versiones definitivas.
 
-## Prioridad 23/12/2026: tras publicar EP014, preparar CS019 sobre Lean (lenguaje, asistente, código ejecutable y verificación), someter a aprobación visual y publicar; reemplaza CS004 en este turno, que permanece en reserva. Retomar EP013 después.
+## Prioridad 23/12/2026: EP014 publicado en ambas redes; preparar CS019 sobre Lean (lenguaje, asistente, código ejecutable y verificación), someter a aprobación visual y publicar; reemplaza CS004 en este turno, que permanece en reserva. Retomar EP013 después.
 
 ## Orden de producción vigente · 23/12/2026, 06:21 AR
 
-Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021, EP032, EP030, EP035 y EP036 constan publicados en ambos destinos. **23/12/2026, 06:22 AR — automatización prioritaria de cheat sheets:** constatada la ausencia de una vía automática verificada, gratuita y compatible con carruseles de fotos con synthwave elegida sin repeticiones en ambas plataformas, el propietario decidió continuar sin música. Mantener el formato de fotos y publicación automática por Buffer Free, sin intervención móvil, sin conversión a videos y sin nuevas cuentas. Conservar los cinco CS existentes; no borrarlos, no republicarlos y no exigir música para próximos CS. Mantener música synthwave variada en videos, todos los demás controles y cadencia tres videos/una ficha. EP035 → EP036 → EP014 siguen en orden. Reevaluar solo si aparece capacidad oficial automática que cumpla requisitos; no usar vías privadas/no autorizadas.
+Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021, EP032, EP030, EP035, EP036 y EP014 constan publicados en ambos destinos. **23/12/2026, 06:22 AR — automatización prioritaria de cheat sheets:** constatada la ausencia de una vía automática verificada, gratuita y compatible con carruseles de fotos con synthwave elegida sin repeticiones en ambas plataformas, el propietario decidió continuar sin música. Mantener el formato de fotos y publicación automática por Buffer Free, sin intervención móvil, sin conversión a videos y sin nuevas cuentas. Conservar los cinco CS existentes; no borrarlos, no republicarlos y no exigir música para próximos CS. Mantener música synthwave variada en videos, todos los demás controles y cadencia tres videos/una ficha. EP035 → EP036 → EP014 siguen en orden. Reevaluar solo si aparece capacidad oficial automática que cumpla requisitos; no usar vías privadas/no autorizadas.
 
 EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP012 → EP008 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP034 → EP033. EP029 queda diferido fuera de la cola automática.
 
@@ -25,7 +25,7 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP012 → 
 | EP011 | Matemáticas / control | Transformada de Laplace | Definición, EDO a álgebra, plano s y frecuencia | Guion vigente y renderer; voz y música pendientes | Alta |
 | EP012 | Matemáticas | Birch y Swinnerton-Dyer | Curvas elípticas y rangos | Guion editorial v0.11; render y narración pendientes | Máxima |
 | EP013 | Matemáticas | Hipótesis de Riemann | Primos, zeta y recta crítica | Guion editorial v0.11; render y narración pendientes | Máxima |
-| EP014 | Matemáticas | Navier–Stokes | Ecuación, viscosidad, energía, alternativas C/D y avance de 2026 | Preproducción v2: 9 fotogramas con escena de Lean y guion revisado; pendiente render final y aprobación visual de la nueva escena | Máxima |
+| EP014 | Matemáticas | Navier–Stokes | Ecuación, viscosidad, energía, alternativas C/D y avance de 2026 | QA final PASS, MP4 147,57 s; publicado el 23/12 en [Instagram](https://www.instagram.com/reel/DhTIrkrgZQJ/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722547467320839476); [constancia](../episodes/EP014/produccion/PUBLICACION.json) | Máxima |
 | EP015 | Matemáticas | P vs. NP | Búsqueda frente a verificación | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP016 | Matemáticas | Conjetura de Hodge | Ciclos y clases de cohomología | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP017 | Matemáticas | Yang–Mills y salto de masa | Campos y espectro de energías | Guion editorial v0.11; render y narración pendientes | Normal |
@@ -64,7 +64,7 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP012 → 
 
 ## Piezas gráficas adicionales
 
-El propietario indicó una cadencia de tres videos y un cheat sheet; ver [CATALOGO_CHEATSHEETS.md](CATALOGO_CHEATSHEETS.md). No renumerar episodios ni contar imágenes en el hito de 29 o en ZIP de cinco videos. EP030 ya cerrado; comenzar reserva gráfica antes de EP014.
+El propietario indicó una cadencia de tres videos y un cheat sheet; ver [CATALOGO_CHEATSHEETS.md](CATALOGO_CHEATSHEETS.md). No renumerar episodios ni contar imágenes en el hito de 29 o en ZIP de cinco videos. EP014 cerrado; CS019 Lean es la siguiente ficha, pendiente de validación y aprobación visual.
 
 ## Segundo cotejo vigente · 22/12, 23:44 AR
 
