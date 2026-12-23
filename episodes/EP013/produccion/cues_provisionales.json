@@ -1,0 +1,344 @@
+[
+  {
+    "scene": 1,
+    "start_ms": 0,
+    "end_ms": 4000,
+    "text": "¿Qué tienen que ver los números primos con una recta en el plano",
+    "lines": [
+      "¿Qué tienen que ver los números primos",
+      "con una recta en el plano"
+    ]
+  },
+  {
+    "scene": 1,
+    "start_ms": 4000,
+    "end_ms": 8438,
+    "text": "complejo? Esta conexión está en el centro de un problema del milenio, y",
+    "lines": [
+      "complejo? Esta conexión está en el",
+      "centro de un problema del milenio, y"
+    ]
+  },
+  {
+    "scene": 1,
+    "start_ms": 8438,
+    "end_ms": 10501,
+    "text": "en 2026 hubo un avance histórico.",
+    "lines": [
+      "en 2026 hubo un avance histórico."
+    ]
+  },
+  {
+    "scene": 2,
+    "start_ms": 10501,
+    "end_ms": 14814,
+    "text": "La función pi de equis cuenta los primos menores o iguales que equis.",
+    "lines": [
+      "La función pi de equis cuenta los",
+      "primos menores o iguales que equis."
+    ]
+  },
+  {
+    "scene": 2,
+    "start_ms": 14814,
+    "end_ms": 18814,
+    "text": "El teorema de los números primos dice que, para equis grande, su",
+    "lines": [
+      "El teorema de los números primos dice",
+      "que, para equis grande, su"
+    ]
+  },
+  {
+    "scene": 2,
+    "start_ms": 18814,
+    "end_ms": 23252,
+    "text": "comportamiento es asintótico a equis dividido por su logaritmo natural.",
+    "lines": [
+      "comportamiento es asintótico a equis",
+      "dividido por su logaritmo natural."
+    ]
+  },
+  {
+    "scene": 2,
+    "start_ms": 23252,
+    "end_ms": 24952,
+    "text": "No es una igualdad exacta.",
+    "lines": [
+      "No es una igualdad exacta."
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 24952,
+    "end_ms": 29327,
+    "text": "Euler descubrió el vínculo: la función zeta, definida inicialmente por",
+    "lines": [
+      "Euler descubrió el vínculo: la función",
+      "zeta, definida inicialmente por"
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 29327,
+    "end_ms": 33452,
+    "text": "una serie sobre los naturales, también se expresa como un producto",
+    "lines": [
+      "una serie sobre los naturales, también",
+      "se expresa como un producto"
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 33452,
+    "end_ms": 37640,
+    "text": "sobre todos los primos. Ambas expresiones convergen cuando la parte",
+    "lines": [
+      "sobre todos los primos. Ambas",
+      "expresiones convergen cuando la parte"
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 37640,
+    "end_ms": 39453,
+    "text": "real de ese es mayor que uno.",
+    "lines": [
+      "real de ese es mayor que uno."
+    ]
+  },
+  {
+    "scene": 4,
+    "start_ms": 39453,
+    "end_ms": 43828,
+    "text": "La función se extiende al plano complejo, salvo un polo simple en uno.",
+    "lines": [
+      "La función se extiende al plano",
+      "complejo, salvo un polo simple en uno."
+    ]
+  },
+  {
+    "scene": 4,
+    "start_ms": 43828,
+    "end_ms": 48016,
+    "text": "Sus ceros triviales son los enteros negativos pares. Pero hay otros",
+    "lines": [
+      "Sus ceros triviales son los enteros",
+      "negativos pares. Pero hay otros"
+    ]
+  },
+  {
+    "scene": 4,
+    "start_ms": 48016,
+    "end_ms": 49891,
+    "text": "ceros, mucho más interesantes.",
+    "lines": [
+      "ceros, mucho más interesantes."
+    ]
+  },
+  {
+    "scene": 5,
+    "start_ms": 49891,
+    "end_ms": 54204,
+    "text": "Los ceros no triviales están en la franja crítica. Riemann propuso en",
+    "lines": [
+      "Los ceros no triviales están en la",
+      "franja crítica. Riemann propuso en"
+    ]
+  },
+  {
+    "scene": 5,
+    "start_ms": 54204,
+    "end_ms": 58267,
+    "text": "1859 que todos tienen parte real exactamente igual a un medio. No",
+    "lines": [
+      "1859 que todos tienen parte real",
+      "exactamente igual a un medio. No"
+    ]
+  },
+  {
+    "scene": 5,
+    "start_ms": 58267,
+    "end_ms": 60580,
+    "text": "importa cuál sea su parte imaginaria.",
+    "lines": [
+      "importa cuál sea su parte imaginaria."
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 60580,
+    "end_ms": 64768,
+    "text": "Fijate en estos primeros tres ejemplos. Evaluamos el módulo de zeta",
+    "lines": [
+      "Fijate en estos primeros tres",
+      "ejemplos. Evaluamos el módulo de zeta"
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 64768,
+    "end_ms": 69206,
+    "text": "sobre la recta crítica y calculamos sus ceros. La coincidencia numérica",
+    "lines": [
+      "sobre la recta crítica y calculamos",
+      "sus ceros. La coincidencia numérica"
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 69206,
+    "end_ms": 73269,
+    "text": "es llamativa, pero comprobar una cantidad finita no demuestra una",
+    "lines": [
+      "es llamativa, pero comprobar una",
+      "cantidad finita no demuestra una"
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 73269,
+    "end_ms": 74969,
+    "text": "afirmación sobre todos.",
+    "lines": [
+      "afirmación sobre todos."
+    ]
+  },
+  {
+    "scene": 7,
+    "start_ms": 74969,
+    "end_ms": 79282,
+    "text": "¿Por qué importa esta recta? La hipótesis equivale a una cota precisa",
+    "lines": [
+      "¿Por qué importa esta recta? La",
+      "hipótesis equivale a una cota precisa"
+    ]
+  },
+  {
+    "scene": 7,
+    "start_ms": 79282,
+    "end_ms": 83470,
+    "text": "del error al estimar cuántos primos existen hasta equis mediante la",
+    "lines": [
+      "del error al estimar cuántos primos",
+      "existen hasta equis mediante la"
+    ]
+  },
+  {
+    "scene": 7,
+    "start_ms": 83470,
+    "end_ms": 87470,
+    "text": "integral logarítmica. Los ceros codifican información sobre esas",
+    "lines": [
+      "integral logarítmica. Los ceros",
+      "codifican información sobre esas"
+    ]
+  },
+  {
+    "scene": 7,
+    "start_ms": 87470,
+    "end_ms": 89170,
+    "text": "fluctuaciones.",
+    "lines": [
+      "fluctuaciones."
+    ]
+  },
+  {
+    "scene": 8,
+    "start_ms": 89170,
+    "end_ms": 93545,
+    "text": "El veinte de noviembre de 2026, Levent Alpöge anunció una demostración",
+    "lines": [
+      "El veinte de noviembre de 2026, Levent",
+      "Alpöge anunció una demostración"
+    ]
+  },
+  {
+    "scene": 8,
+    "start_ms": 93545,
+    "end_ms": 97670,
+    "text": "desarrollada con Claude. La biblioteca original tiene alrededor de",
+    "lines": [
+      "desarrollada con Claude. La biblioteca",
+      "original tiene alrededor de"
+    ]
+  },
+  {
+    "scene": 8,
+    "start_ms": 97670,
+    "end_ms": 102108,
+    "text": "diecisiete millones de líneas de Lean. Al día siguiente, Lean y Mathlib",
+    "lines": [
+      "diecisiete millones de líneas de Lean.",
+      "Al día siguiente, Lean y Mathlib"
+    ]
+  },
+  {
+    "scene": 8,
+    "start_ms": 102108,
+    "end_ms": 106358,
+    "text": "reportaron verificación del enunciado exacto y de la prueba mediante",
+    "lines": [
+      "reportaron verificación del enunciado",
+      "exacto y de la prueba mediante"
+    ]
+  },
+  {
+    "scene": 8,
+    "start_ms": 106358,
+    "end_ms": 108608,
+    "text": "varios verificadores independientes.",
+    "lines": [
+      "varios verificadores independientes."
+    ]
+  },
+  {
+    "scene": 9,
+    "start_ms": 108608,
+    "end_ms": 112858,
+    "text": "El veintitrés de diciembre, el Instituto Clay reconoció el anuncio y",
+    "lines": [
+      "El veintitrés de diciembre, el",
+      "Instituto Clay reconoció el anuncio y"
+    ]
+  },
+  {
+    "scene": 9,
+    "start_ms": 112858,
+    "end_ms": 117108,
+    "text": "la verificación formal, pero mantiene el problema activo mientras se",
+    "lines": [
+      "la verificación formal, pero mantiene",
+      "el problema activo mientras se"
+    ]
+  },
+  {
+    "scene": 9,
+    "start_ms": 117108,
+    "end_ms": 121483,
+    "text": "trabaja en comprender rigurosamente el argumento. Verificar una prueba",
+    "lines": [
+      "trabaja en comprender rigurosamente el",
+      "argumento. Verificar una prueba"
+    ]
+  },
+  {
+    "scene": 9,
+    "start_ms": 121483,
+    "end_ms": 125858,
+    "text": "y entenderla a fondo no son la misma tarea. ¿Qué te sorprende más: los",
+    "lines": [
+      "y entenderla a fondo no son la misma",
+      "tarea. ¿Qué te sorprende más: los"
+    ]
+  },
+  {
+    "scene": 9,
+    "start_ms": 125858,
+    "end_ms": 128608,
+    "text": "primos, la recta crítica o el papel de Lean?",
+    "lines": [
+      "primos, la recta crítica o el papel de",
+      "Lean?"
+    ]
+  }
+]
