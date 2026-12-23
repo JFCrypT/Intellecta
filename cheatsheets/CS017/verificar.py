@@ -46,6 +46,18 @@ for k,a,b in zip(d[:,0],q1,q2):
 assert max(roots_errors)<1e-6
 assert np.max(abs(q1*q1+2*q1+d[:,0]))<1e-12
 assert np.max(abs(q2*q2+2*q2+d[:,0]))<1e-12
+# Comprobar las condiciones de fase y módulo para todos los puntos no iniciales.
+valid=d[:,0]>1e-12
+GH1=1/(q1[valid]*(q1[valid]+2))
+GH2=1/(q2[valid]*(q2[valid]+2))
+phase_error=max(np.max(abs(GH1/abs(GH1)+1)),np.max(abs(GH2/abs(GH2)+1)))
+mod_error=max(np.max(abs(1/abs(GH1)-d[valid,0])),np.max(abs(1/abs(GH2)-d[valid,0])))
+assert phase_error<1e-12 and mod_error<1e-12
+z=-1+1j
+assert abs(np.angle(z,deg=True)-135)<1e-12 and abs(np.angle(z+2,deg=True)-45)<1e-12
+assert abs(abs(z)*abs(z+2)-2)<1e-12
+assert np.isclose(abs((-1)*(-1+2)),1)
+assert np.isclose(abs((-1+1j*np.sqrt(7))*(1+1j*np.sqrt(7))),8)
 for k in [.5,1,2,8]:
  pol=np.roots([1,2,k])
  assert np.all(np.real(pol)<0)
@@ -59,6 +71,6 @@ for f in m['archivos']:
   im.verify()
  assert hashlib.sha256(p.read_bytes()).hexdigest()==f['sha256']
  assert p.stat().st_size==f['bytes']
-report={'status':'PASS','runtime_octave':'GNU Octave 9.4.0 + Control 4.1.1: script headless verificar_octave.m, todas las aserciones PASS; exit code 0; ejecución de ventanas gráficas no comprobada. Ver QA_OCTAVE_NATIVE.txt.','RC':{'tau_s':tau,'fc_Hz':fc,'max_error_escalon':float(np.max(abs(yr-ya)))},'RLC':{'wn_rad_s':wn,'xi':xi,'sobreimpulso_pct':float((y2.max()-1)*100)},'feedback':gaincheck,'rlocus':{'pares_nativos':len(d),'ganancia_min':float(d[0,0]),'ganancia_max_muestreada':float(d[-1,0]),'max_error_raices':float(max(roots_errors)),'ruptura_K':1.0},'pngs':len(m['archivos'])}
+report={'status':'PASS','runtime_octave':'GNU Octave 9.4.0 + Control 4.1.1: script headless verificar_octave.m, todas las aserciones PASS; exit code 0; ejecución de ventanas gráficas no comprobada. Ver QA_OCTAVE_NATIVE.txt.','RC':{'tau_s':tau,'fc_Hz':fc,'max_error_escalon':float(np.max(abs(yr-ya)))},'RLC':{'wn_rad_s':wn,'xi':xi,'sobreimpulso_pct':float((y2.max()-1)*100)},'feedback':gaincheck,'rlocus':{'pares_nativos':len(d),'ganancia_min':float(d[0,0]),'ganancia_max_muestreada':float(d[-1,0]),'max_error_raices':float(max(roots_errors)),'ruptura_K':1.0,'max_error_fase_unitaria':float(phase_error),'max_error_modulo':float(mod_error)},'pngs':len(m['archivos'])}
 (HERE/'QA.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n')
 print(json.dumps(report,indent=2,ensure_ascii=False))

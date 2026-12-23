@@ -57,7 +57,9 @@
     "ganancia_min": -0.0,
     "ganancia_max_muestreada": 7.974921630094045,
     "max_error_raices": 9.155133597044475e-16,
-    "ruptura_K": 1.0
+    "ruptura_K": 1.0,
+    "max_error_fase_unitaria": 3.7828357286313866e-16,
+    "max_error_modulo": 1.7763568394002505e-15
   },
   "pngs": 8
 }
