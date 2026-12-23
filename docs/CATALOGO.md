@@ -1,6 +1,6 @@
 # Catálogo editorial de Intellecta — estado vigente 23/12/2026
 
-29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **2/29 aprobados y publicados en ambos destinos (EP001 y EP021)**. Cinco videos aprobados y publicados entre IDs originales y adicionales (EP001, EP021, EP032, EP030 y EP035); lote 01 entregado, lote 02 en 0/5. El material histórico no equivale a versiones definitivas.
+29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **2/29 aprobados y publicados en ambos destinos (EP001 y EP021)**. Cinco videos aprobados y publicados entre IDs originales y adicionales (EP001, EP021, EP032, EP030 y EP035); lote 01 entregado, lote 02 en 1/5. El material histórico no equivale a versiones definitivas.
 
 ## Orden de producción vigente · 23/12/2026, 06:21 AR
 
@@ -45,7 +45,7 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP012 → 
 | ID reservado | Área | Tema | Alcance propuesto | Estado |
 |---|---|---|---|---|
 | EP035 | Matemáticas / física | El problema de los tres cuerpos | Integración Newton, sensibilidad a condiciones iniciales, órbita en ocho, hook/rehook | QA final PASS; MP4 definitivo 82,87 s; [publicado en ambas redes](PUBLICACIONES.md); lote 01 entregado |
-| EP036 | Matemáticas / control | Convolución | Integral, método gráfico, pulsos, RC y suma discreta | Preproducción v1.0; ocho fotogramas con conformidad visual y validación bibliográfica PASS (PR #72); siguiente episodio activo, pendiente voz, mezcla, render y QA final |
+| EP036 | Matemáticas / control | Convolución | Integral, método gráfico, pulsos, RC y suma discreta | QA final aprobado; MP4 74,80 s entregado; publicación enviada a ambas redes, procesando |
 | EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de PID | Dos métodos según Ogata, con ejemplos independientes: curva en S y tangente; lazo P (Ki=Kd=0), oscilación sostenida, Ku y Tu, cálculo posterior de ganancias PID. | [QA final aprobado](../episodes/EP030/produccion/QA_FINAL_EP030.md); [publicado en ambas redes](PUBLICACIONES.md) |
 | EP031 | Electrónica | Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | Comparar bandas de paso y rechazo y respuestas en frecuencia; ejemplos por validar al producir. | Pendiente nuevo, sin guion ni render; al final del orden vigente. |
 | EP034 | Control | Álgebra de bloques y reducción de diagramas | Serie, paralelo, lazos con signos, mover sumadores y puntos de toma, ejemplo de reducción paso a paso; vínculo CS004 | Pendiente adicional fuera del hito 29, antes de EP033; no iniciado. |
