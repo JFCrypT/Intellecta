@@ -59,7 +59,7 @@
         }
       ],
       "aprobacion_visual": "aprobada",
-      "publicacion": "pendiente"
+      "publicacion": "verificada_en_ambas"
     },
     {
       "id": "CS002",
@@ -102,7 +102,7 @@
         }
       ],
       "aprobacion_visual": "aprobada",
-      "publicacion": "pendiente"
+      "publicacion": "verificada_en_ambas"
     },
     {
       "id": "CS003",
@@ -130,7 +130,7 @@
         }
       ],
       "aprobacion_visual": "aprobada",
-      "publicacion": "pendiente"
+      "publicacion": "verificada_en_ambas"
     },
     {
       "id": "CS004",

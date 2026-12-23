@@ -52,3 +52,13 @@ Se solicitó quitar el bloque o enlace de créditos, el texto de licencia y la m
 ## Métricas
 
 No hay aún datos maduros comparables. El post inicial de TikTok, ya retirado, mostraba 0 vistas, 0 likes y 0 comentarios al verificarse; no trasladar esos ceros al reemplazo. Medir la publicación activa desde las 03:02; no se verificaron sus métricas iniciales. En Instagram se confirmó el Reel, no cifras de alcance. Consultar métricas oficiales por plataforma a edades comparables (24 h, 72 h y 7 días), sin publicar duplicados, comprar interacciones ni activar anuncios. El informe semanal distingue métricas no disponibles de ceros confirmados. Ver [crecimiento orgánico](ESTRATEGIA_CRECIMIENTO.md).
+
+## Cheat sheets publicados · 23/12/2026
+
+| ID | Láminas | Instagram | TikTok |
+|---|---:|---|---|
+| CS001 v3.0 | 10 | [00:48 AR](https://www.instagram.com/p/DhRsvGfFBzX/) | [00:48 AR](https://www.tiktok.com/@intellecta.knowledge/video/7722341746071358721) |
+| CS002 v3.1 | 7 | [00:49 AR](https://www.instagram.com/p/DhRs1cRjXjK/) | [00:49 AR](https://www.tiktok.com/@intellecta.knowledge/video/7722341747832982792) |
+| CS003 v2.0 | 4 | [00:49 AR](https://www.instagram.com/p/DhRs36wDYAy/) | [00:49 AR](https://www.tiktok.com/@intellecta.knowledge/video/7722341787234323713) |
+
+Verificados los seis recibos de Buffer y las publicaciones nativas, TikTok Everyone, descripción y contenido. AI-Generated activado en ambos; etiqueta AI content visible en Instagram. No duplicar ni promover con pagos.
