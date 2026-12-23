@@ -1,0 +1,1002 @@
+{
+  "QA_AJUSTE_AAC_small.json": [
+    {
+      "cue": 1,
+      "exp": "¿Cómo pueden dos pulsos rectangulares producir un triángulo?",
+      "obs": "¿Cómo pueden dos pulsos rectangulares producir un triángulo?",
+      "exact": true,
+      "dur_s": 3.5
+    },
+    {
+      "cue": 2,
+      "exp": "La respuesta es una operación matemática llamada convolución.",
+      "obs": "La respuesta es una operación matemática llamada convolución.",
+      "exact": true,
+      "dur_s": 4.1
+    },
+    {
+      "cue": 3,
+      "exp": "Para cada instante, invertimos una función, la desplazamos,",
+      "obs": "Para cada instante invertimos una función, la desplazamos.",
+      "exact": true,
+      "dur_s": 3.9333125
+    },
+    {
+      "cue": 4,
+      "exp": "multiplicamos ambas e integramos el producto.",
+      "obs": "multiplicamos ambas e integramos el producto.",
+      "exact": true,
+      "dur_s": 2.9666875
+    },
+    {
+      "cue": 5,
+      "exp": "Tau es la variable de integración.",
+      "obs": "Tau es la variable de integración.",
+      "exact": true,
+      "dur_s": 2.2666875
+    },
+    {
+      "cue": 6,
+      "exp": "Tomemos dos pulsos de amplitud unitaria que duran",
+      "obs": "Tomemos dos pulsos de amplitud unitaria que duran.",
+      "exact": true,
+      "dur_s": 3.0333125
+    },
+    {
+      "cue": 7,
+      "exp": "una unidad de tiempo, desde cero hasta uno.",
+      "obs": "una unidad de tiempo desde 0 hasta 1.",
+      "exact": false,
+      "dur_s": 2.7333125
+    },
+    {
+      "cue": 8,
+      "exp": "Mirá lo que sucede cuando deslizamos uno sobre el otro.",
+      "obs": "Mirá lo que sucede cuando ejercizamos uno sobre el otro.",
+      "exact": false,
+      "dur_s": 2.9666875
+    },
+    {
+      "cue": 9,
+      "exp": "Solo contribuye la zona donde los pulsos se superponen.",
+      "obs": "Solo contribuye la zona donde los pulsos se superponen.",
+      "exact": true,
+      "dur_s": 3.4
+    },
+    {
+      "cue": 10,
+      "exp": "El área aumenta linealmente hasta uno y luego disminuye hasta cero.",
+      "obs": "El área aumenta linealmente hasta 1 y luego diminuye hasta 0.",
+      "exact": false,
+      "dur_s": 4.3
+    },
+    {
+      "cue": 11,
+      "exp": "Así obtenemos una función triangular,",
+      "obs": "Así obtenemos una función triangular.",
+      "exact": true,
+      "dur_s": 2.2
+    },
+    {
+      "cue": 12,
+      "exp": "sin multiplicar directamente los pulsos originales.",
+      "obs": "sin multiplicar directamente los pulsos originales.",
+      "exact": true,
+      "dur_s": 3.2666875
+    },
+    {
+      "cue": 13,
+      "exp": "¿Y qué tiene que ver esto con un sistema de control?",
+      "obs": "¿Y qué tiene que ver esto con un sistema de control?",
+      "exact": true,
+      "dur_s": 3.1
+    },
+    {
+      "cue": 14,
+      "exp": "Si es lineal e invariante, con condiciones iniciales nulas,",
+      "obs": "si es lineal e invariante, con condiciones iniciales nulas.",
+      "exact": true,
+      "dur_s": 4.1
+    },
+    {
+      "cue": 15,
+      "exp": "convolucionamos la entrada con la respuesta al impulso.",
+      "obs": "Convolucionamos la entrada con la respuesta al impulso.",
+      "exact": true,
+      "dur_s": 3.0333125
+    },
+    {
+      "cue": 16,
+      "exp": "Con la transformada de Laplace, obtenemos un producto.",
+      "obs": "Con la transformada de la plaz obtenemos un producto.",
+      "exact": false,
+      "dur_s": 3.3666875
+    },
+    {
+      "cue": 17,
+      "exp": "Por ejemplo, en un circuito RC,",
+      "obs": "Por ejemplo, en un circuito RC",
+      "exact": true,
+      "dur_s": 2.566625
+    },
+    {
+      "cue": 18,
+      "exp": "la respuesta al impulso es una exponencial decreciente.",
+      "obs": "La respuesta al impulso es una exponencial decreciente.",
+      "exact": true,
+      "dur_s": 3.7
+    },
+    {
+      "cue": 19,
+      "exp": "Convolucionala con un escalón de un voltio",
+      "obs": "con volucionala con un escalón de 1 voltio.",
+      "exact": false,
+      "dur_s": 2.8666875
+    },
+    {
+      "cue": 20,
+      "exp": "y obtenés el voltaje en el capacitor.",
+      "obs": "y obtenes el voltaje en el capacidor.",
+      "exact": false,
+      "dur_s": 2.5333125
+    },
+    {
+      "cue": 21,
+      "exp": "En tiempo discreto, sumamos productos desplazados;",
+      "obs": "En tiempo discreto sumamos productos desplazados.",
+      "exact": true,
+      "dur_s": 2.9
+    },
+    {
+      "cue": 22,
+      "exp": "con la transformada Z, se convierten en un producto.",
+      "obs": "Con la transformada z se convierte en un producto.",
+      "exact": false,
+      "dur_s": 3.5
+    },
+    {
+      "cue": 23,
+      "exp": "La convolución conecta señales con sistemas. ¿Dónde la aplicarías?",
+      "obs": "La convolución conecta señales con sistemas. ¿Dónde le aplicarías?",
+      "exact": false,
+      "dur_s": 4.4666875
+    }
+  ],
+  "QA_AJUSTE_AAC_medium.json": [
+    {
+      "cue": 7,
+      "exp": "una unidad de tiempo, desde cero hasta uno.",
+      "obs": "una unidad de tiempo desde 0 hasta 1.",
+      "exact": false,
+      "dur_s": 2.7333125
+    },
+    {
+      "cue": 8,
+      "exp": "Mirá lo que sucede cuando deslizamos uno sobre el otro.",
+      "obs": "Mirá lo que sucede cuando deslizamos uno sobre el otro.",
+      "exact": true,
+      "dur_s": 2.9666875
+    },
+    {
+      "cue": 10,
+      "exp": "El área aumenta linealmente hasta uno y luego disminuye hasta cero.",
+      "obs": "El área aumenta linealmente hasta 1 y luego diminuye hasta 0.",
+      "exact": false,
+      "dur_s": 4.3
+    },
+    {
+      "cue": 16,
+      "exp": "Con la transformada de Laplace, obtenemos un producto.",
+      "obs": "Con la transformada de la PLAS, obtenemos un producto.",
+      "exact": false,
+      "dur_s": 3.3666875
+    },
+    {
+      "cue": 19,
+      "exp": "Convolucionala con un escalón de un voltio",
+      "obs": "Convolucionala con un escalón de un voltio.",
+      "exact": true,
+      "dur_s": 2.8666875
+    },
+    {
+      "cue": 20,
+      "exp": "y obtenés el voltaje en el capacitor.",
+      "obs": "y obtenes el voltaje en el capacitor.",
+      "exact": true,
+      "dur_s": 2.5333125
+    },
+    {
+      "cue": 22,
+      "exp": "con la transformada Z, se convierten en un producto.",
+      "obs": "Con la transformada Z, se convierten en un producto.",
+      "exact": true,
+      "dur_s": 3.5
+    },
+    {
+      "cue": 23,
+      "exp": "La convolución conecta señales con sistemas. ¿Dónde la aplicarías?",
+      "obs": "La convolución conecta señales con sistemas. ¿Dónde la aplicarías?",
+      "exact": true,
+      "dur_s": 4.4666875
+    }
+  ],
+  "QA_AJUSTE_AAC_TECHNICAL.json": [
+    {
+      "cue": 16,
+      "context": "Matemática, circuitos y teoría de control. Convolución, transformada de Laplace, transformada Z, circuito RC, respuesta al impulso, capacitor.",
+      "expected": "Con la transformada de Laplace, obtenemos un producto.",
+      "observed": "Con la transformada de Laplace, obtenemos un producto."
+    },
+    {
+      "cue": 16,
+      "context": "Matemática: derivadas, Laplace, Fourier, convolución, filtros, resistencias, capacitores.",
+      "expected": "Con la transformada de Laplace, obtenemos un producto.",
+      "observed": "Con la transformada de Laplace, obtenemos un producto."
+    }
+  ],
+  "QA_AJUSTE_DNSMOS_AAC.json": {
+    "voice": {
+      "windows": 22,
+      "mean_SIG_BAK_OVRL": [
+        3.589924857914549,
+        4.121329820134002,
+        3.349757092024969
+      ],
+      "p10_SIG_BAK_OVRL": [
+        3.513636868558832,
+        4.079978502809566,
+        3.2800110236805358
+      ]
+    },
+    "mix": {
+      "windows": 22,
+      "mean_SIG_BAK_OVRL": [
+        3.646534161053677,
+        3.1354608533538966,
+        2.8769741282431847
+      ],
+      "p10_SIG_BAK_OVRL": [
+        3.580079203645661,
+        2.9603280901765077,
+        2.729709087889565
+      ]
+    },
+    "mix_degraded": {
+      "windows": 22,
+      "mean_SIG_BAK_OVRL": [
+        3.181395953490968,
+        1.4258829451066786,
+        1.6611961411949885
+      ],
+      "p10_SIG_BAK_OVRL": [
+        3.047656517772269,
+        1.3467492462725474,
+        1.5585404239868055
+      ]
+    },
+    "limitations": "DNSMOS P.835 sobre audio real; no acredita por sí solo timbre masculino, acento ni género musical. Sin escucha humana."
+  },
+  "QA_AJUSTE_CLAP_AAC.json": {
+    "labels": [
+      "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+      "instrumental acoustic classical orchestral music",
+      "sad slow acoustic piano music",
+      "a man speaking alone without music",
+      "a woman speaking alone without music",
+      "a male narrator speaking over electronic instrumental background music",
+      "a female narrator speaking over electronic instrumental background music",
+      "no speech or music, environmental noise"
+    ],
+    "results": {
+      "mix": [
+        {
+          "window_start_s": 2,
+          "ranking": [
+            {
+              "label": "a male narrator speaking over electronic instrumental background music",
+              "score": 0.983116090297699
+            },
+            {
+              "label": "a female narrator speaking over electronic instrumental background music",
+              "score": 0.015586680732667446
+            },
+            {
+              "label": "a man speaking alone without music",
+              "score": 0.0006124420324340463
+            },
+            {
+              "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+              "score": 0.000392774905776605
+            },
+            {
+              "label": "instrumental acoustic classical orchestral music",
+              "score": 0.00020654282707255334
+            },
+            {
+              "label": "a woman speaking alone without music",
+              "score": 4.021538552478887e-05
+            },
+            {
+              "label": "sad slow acoustic piano music",
+              "score": 2.9792003260808997e-05
+            },
+            {
+              "label": "no speech or music, environmental noise",
+              "score": 1.5501116649829783e-05
+            }
+          ]
+        },
+        {
+          "window_start_s": 22,
+          "ranking": [
+            {
+              "label": "a male narrator speaking over electronic instrumental background music",
+              "score": 0.972575306892395
+            },
+            {
+              "label": "a female narrator speaking over electronic instrumental background music",
+              "score": 0.02593950740993023
+            },
+            {
+              "label": "a man speaking alone without music",
+              "score": 0.0009605383384041488
+            },
+            {
+              "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+              "score": 0.000171758234500885
+            },
+            {
+              "label": "instrumental acoustic classical orchestral music",
+              "score": 0.00017039624799508601
+            },
+            {
+              "label": "a woman speaking alone without music",
+              "score": 8.047736628213897e-05
+            },
+            {
+              "label": "sad slow acoustic piano music",
+              "score": 7.56072549847886e-05
+            },
+            {
+              "label": "no speech or music, environmental noise",
+              "score": 2.644536471052561e-05
+            }
+          ]
+        },
+        {
+          "window_start_s": 42,
+          "ranking": [
+            {
+              "label": "a male narrator speaking over electronic instrumental background music",
+              "score": 0.9712047576904297
+            },
+            {
+              "label": "a female narrator speaking over electronic instrumental background music",
+              "score": 0.02709527686238289
+            },
+            {
+              "label": "a man speaking alone without music",
+              "score": 0.0010306602343916893
+            },
+            {
+              "label": "instrumental acoustic classical orchestral music",
+              "score": 0.00032709582592360675
+            },
+            {
+              "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+              "score": 0.00014547146565746516
+            },
+            {
+              "label": "sad slow acoustic piano music",
+              "score": 8.988215995486826e-05
+            },
+            {
+              "label": "a woman speaking alone without music",
+              "score": 8.83295651874505e-05
+            },
+            {
+              "label": "no speech or music, environmental noise",
+              "score": 1.8478667698218487e-05
+            }
+          ]
+        },
+        {
+          "window_start_s": 62,
+          "ranking": [
+            {
+              "label": "a male narrator speaking over electronic instrumental background music",
+              "score": 0.9659557342529297
+            },
+            {
+              "label": "a female narrator speaking over electronic instrumental background music",
+              "score": 0.032798219472169876
+            },
+            {
+              "label": "a man speaking alone without music",
+              "score": 0.0006466156919486821
+            },
+            {
+              "label": "instrumental acoustic classical orchestral music",
+              "score": 0.0002506097953300923
+            },
+            {
+              "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+              "score": 0.00024066894548013806
+            },
+            {
+              "label": "a woman speaking alone without music",
+              "score": 6.307715375442058e-05
+            },
+            {
+              "label": "sad slow acoustic piano music",
+              "score": 2.8650536478380673e-05
+            },
+            {
+              "label": "no speech or music, environmental noise",
+              "score": 1.6414316633017734e-05
+            }
+          ]
+        }
+      ]
+    },
+    "limitations": "Clasificador de similitud texto-audio, resultados dependen de etiquetas. No certifica acento, voz natural ni licencia; sin escucha humana."
+  },
+  "QA_VISUAL.json": [
+    {
+      "scene": 1,
+      "frame": 114,
+      "mae": 1.1904489776234568,
+      "shape": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "scene": 2,
+      "frame": 365,
+      "mae": 1.1663827803497941,
+      "shape": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "scene": 3,
+      "frame": 589,
+      "mae": 1.1011066100823046,
+      "shape": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "scene": 4,
+      "frame": 771,
+      "mae": 0.9933857381687243,
+      "shape": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "scene": 5,
+      "frame": 1013,
+      "mae": 1.183102494855967,
+      "shape": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "scene": 6,
+      "frame": 1364,
+      "mae": 0.9762429269547325,
+      "shape": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "scene": 7,
+      "frame": 1743,
+      "mae": 1.1135209297839506,
+      "shape": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "scene": 8,
+      "frame": 2081,
+      "mae": 1.216553337191358,
+      "shape": [
+        1080,
+        1920
+      ]
+    }
+  ],
+  "plan.json": {
+    "frame_count": 2244,
+    "duration_s": 74.8,
+    "scene_groups": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7,
+      7,
+      8,
+      8,
+      8
+    ],
+    "music": "Nowhere Land - Kevin MacLeod",
+    "music_offset_s": 16,
+    "active_ratio_dB": 22.013320922851562,
+    "max_abs": 0.8413300514221191,
+    "segments": [
+      {
+        "cue": 1,
+        "scene": 1,
+        "first_frame": 0,
+        "last_frame_exclusive": 105,
+        "voice_start_s": 0.06,
+        "voice_end_s": 3.38,
+        "text": "¿Cómo pueden dos pulsos rectangulares producir un triángulo?",
+        "sha256": "45f2eb8791d68a9915260c43001ff62ea349da804207b14cb76671b0386121d4",
+        "lines": [
+          "¿Cómo pueden dos pulsos",
+          "rectangulares producir un triángulo?"
+        ]
+      },
+      {
+        "cue": 2,
+        "scene": 1,
+        "first_frame": 105,
+        "last_frame_exclusive": 228,
+        "voice_start_s": 3.56,
+        "voice_end_s": 7.38,
+        "text": "La respuesta es una operación matemática llamada convolución.",
+        "sha256": "603e312635f73a1238b1252929ecba8c785385c12ff648cc1691ff6c1ef47101",
+        "lines": [
+          "La respuesta es una operación",
+          "matemática llamada convolución."
+        ]
+      },
+      {
+        "cue": 3,
+        "scene": 2,
+        "first_frame": 228,
+        "last_frame_exclusive": 346,
+        "voice_start_s": 7.659999999999999,
+        "voice_end_s": 11.42,
+        "text": "Para cada instante, invertimos una función, la desplazamos,",
+        "sha256": "ee42b5cf1d0afe97cc81bcb05cd85600d63e884ea560d382d907cdaf9111591b",
+        "lines": [
+          "Para cada instante, invertimos",
+          "una función, la desplazamos,"
+        ]
+      },
+      {
+        "cue": 4,
+        "scene": 2,
+        "first_frame": 346,
+        "last_frame_exclusive": 435,
+        "voice_start_s": 11.593333333333334,
+        "voice_end_s": 14.393333333333333,
+        "text": "multiplicamos ambas e integramos el producto.",
+        "sha256": "debfb698f0a6acc09bb82cf1304b8750e091b549a52fd01534b66836bc85dfe4",
+        "lines": [
+          "multiplicamos ambas e",
+          "integramos el producto."
+        ]
+      },
+      {
+        "cue": 5,
+        "scene": 2,
+        "first_frame": 435,
+        "last_frame_exclusive": 503,
+        "voice_start_s": 14.56,
+        "voice_end_s": 16.54,
+        "text": "Tau es la variable de integración.",
+        "sha256": "df4113d5561ab255ae59f9f6ad83a883a0852ead0495921b9f8311e002a207e1",
+        "lines": [
+          "Tau es la variable de integración."
+        ]
+      },
+      {
+        "cue": 6,
+        "scene": 3,
+        "first_frame": 503,
+        "last_frame_exclusive": 594,
+        "voice_start_s": 16.826666666666664,
+        "voice_end_s": 19.686666666666667,
+        "text": "Tomemos dos pulsos de amplitud unitaria que duran",
+        "sha256": "ced12b044d00eedada2cd4a577ec7491b334e98e99675d97b61afd7a414487b8",
+        "lines": [
+          "Tomemos dos pulsos de",
+          "amplitud unitaria que duran"
+        ]
+      },
+      {
+        "cue": 7,
+        "scene": 3,
+        "first_frame": 594,
+        "last_frame_exclusive": 676,
+        "voice_start_s": 19.86,
+        "voice_end_s": 22.3,
+        "text": "una unidad de tiempo, desde cero hasta uno.",
+        "sha256": "eaa47da8c57d6718534f173eb6186f97235e75dc1dce85ff7195ba52920536aa",
+        "lines": [
+          "una unidad de tiempo,",
+          "desde cero hasta uno."
+        ]
+      },
+      {
+        "cue": 8,
+        "scene": 4,
+        "first_frame": 676,
+        "last_frame_exclusive": 765,
+        "voice_start_s": 22.593333333333334,
+        "voice_end_s": 25.373333333333335,
+        "text": "Mirá lo que sucede cuando deslizamos uno sobre el otro.",
+        "sha256": "0cedbef78cd342aab131d5f6b604c9cb297611dd5d339acad26bde6e58cd929a",
+        "lines": [
+          "Mirá lo que sucede cuando",
+          "deslizamos uno sobre el otro."
+        ]
+      },
+      {
+        "cue": 9,
+        "scene": 4,
+        "first_frame": 765,
+        "last_frame_exclusive": 867,
+        "voice_start_s": 25.56,
+        "voice_end_s": 28.66,
+        "text": "Solo contribuye la zona donde los pulsos se superponen.",
+        "sha256": "5a5fbb65f89e39b75a4b16a5a82b39f74cf2dd567789b9267f37cd5c0fb2d7ac",
+        "lines": [
+          "Solo contribuye la zona donde",
+          "los pulsos se superponen."
+        ]
+      },
+      {
+        "cue": 10,
+        "scene": 5,
+        "first_frame": 867,
+        "last_frame_exclusive": 996,
+        "voice_start_s": 28.959999999999997,
+        "voice_end_s": 33.1,
+        "text": "El área aumenta linealmente hasta uno y luego disminuye hasta cero.",
+        "sha256": "1084ed13b8c72195dfeabedd8e2cf18c0b559f00397563858cfd1859af54e1dc",
+        "lines": [
+          "El área aumenta linealmente hasta",
+          "uno y luego disminuye hasta cero."
+        ]
+      },
+      {
+        "cue": 11,
+        "scene": 5,
+        "first_frame": 996,
+        "last_frame_exclusive": 1062,
+        "voice_start_s": 33.260000000000005,
+        "voice_end_s": 35.28,
+        "text": "Así obtenemos una función triangular,",
+        "sha256": "8c6006d4213f904bd764d4b46f7e13adcedbb463bec203d3ca5e5608a30d1984",
+        "lines": [
+          "Así obtenemos una función triangular,"
+        ]
+      },
+      {
+        "cue": 12,
+        "scene": 5,
+        "first_frame": 1062,
+        "last_frame_exclusive": 1160,
+        "voice_start_s": 35.46,
+        "voice_end_s": 38.44,
+        "text": "sin multiplicar directamente los pulsos originales.",
+        "sha256": "b080da6bbf94f75b1270eb3bd552a384bad1d65ce4c3fbc651079f2a198828e0",
+        "lines": [
+          "sin multiplicar directamente",
+          "los pulsos originales."
+        ]
+      },
+      {
+        "cue": 13,
+        "scene": 6,
+        "first_frame": 1160,
+        "last_frame_exclusive": 1253,
+        "voice_start_s": 38.72666666666667,
+        "voice_end_s": 41.64666666666666,
+        "text": "¿Y qué tiene que ver esto con un sistema de control?",
+        "sha256": "b3405e343191b2ca2855811da4b42cae89205c2475776735590d6b81117309b1",
+        "lines": [
+          "¿Y qué tiene que ver esto",
+          "con un sistema de control?"
+        ]
+      },
+      {
+        "cue": 14,
+        "scene": 6,
+        "first_frame": 1253,
+        "last_frame_exclusive": 1376,
+        "voice_start_s": 41.82666666666667,
+        "voice_end_s": 45.74666666666666,
+        "text": "Si es lineal e invariante, con condiciones iniciales nulas,",
+        "sha256": "e8cb7f8e57b01a151093e05961bf0603f483cd2bb1d8a3b0d5687d2043f2d272",
+        "lines": [
+          "Si es lineal e invariante, con",
+          "condiciones iniciales nulas,"
+        ]
+      },
+      {
+        "cue": 15,
+        "scene": 6,
+        "first_frame": 1376,
+        "last_frame_exclusive": 1467,
+        "voice_start_s": 45.92666666666667,
+        "voice_end_s": 48.78666666666667,
+        "text": "convolucionamos la entrada con la respuesta al impulso.",
+        "sha256": "0b8d266a393a2abaef721605b080f8c57e4f218881997b016d864773ce84515c",
+        "lines": [
+          "convolucionamos la entrada",
+          "con la respuesta al impulso."
+        ]
+      },
+      {
+        "cue": 16,
+        "scene": 6,
+        "first_frame": 1467,
+        "last_frame_exclusive": 1568,
+        "voice_start_s": 48.96,
+        "voice_end_s": 52.04,
+        "text": "Con la transformada de Laplace, obtenemos un producto.",
+        "sha256": "ddfedf9965f8c468505c45252138b633120dc06efc694a667f542d1cfd897ff1",
+        "lines": [
+          "Con la transformada de Laplace,",
+          "obtenemos un producto."
+        ]
+      },
+      {
+        "cue": 17,
+        "scene": 7,
+        "first_frame": 1568,
+        "last_frame_exclusive": 1645,
+        "voice_start_s": 52.32666666666667,
+        "voice_end_s": 54.72666666666667,
+        "text": "Por ejemplo, en un circuito RC,",
+        "sha256": "1df73d03c21d1d76d3248db880522666c17cb62b3d7cec2436fd61837283e6eb",
+        "lines": [
+          "Por ejemplo, en un circuito RC,"
+        ]
+      },
+      {
+        "cue": 18,
+        "scene": 7,
+        "first_frame": 1645,
+        "last_frame_exclusive": 1756,
+        "voice_start_s": 54.89333333333334,
+        "voice_end_s": 58.413333333333334,
+        "text": "la respuesta al impulso es una exponencial decreciente.",
+        "sha256": "01f6fe6a32a54d98789714ebe2124ee5a309d126db1f12d5548cd63dbdf5431b",
+        "lines": [
+          "la respuesta al impulso es",
+          "una exponencial decreciente."
+        ]
+      },
+      {
+        "cue": 19,
+        "scene": 7,
+        "first_frame": 1756,
+        "last_frame_exclusive": 1842,
+        "voice_start_s": 58.593333333333334,
+        "voice_end_s": 61.29333333333333,
+        "text": "Convolucionala con un escalón de un voltio",
+        "sha256": "09a075fb87d282209613c0e0e687f2a67e9d1a52ad4d495209c384faaba25405",
+        "lines": [
+          "Convolucionala con un",
+          "escalón de un voltio"
+        ]
+      },
+      {
+        "cue": 20,
+        "scene": 7,
+        "first_frame": 1842,
+        "last_frame_exclusive": 1918,
+        "voice_start_s": 61.46,
+        "voice_end_s": 63.699999999999996,
+        "text": "y obtenés el voltaje en el capacitor.",
+        "sha256": "57a251b7ddc1653ad728bbd038a8312204ccebc31a1183cc996f2e92fab42d0d",
+        "lines": [
+          "y obtenés el voltaje en el capacitor."
+        ]
+      },
+      {
+        "cue": 21,
+        "scene": 8,
+        "first_frame": 1918,
+        "last_frame_exclusive": 2005,
+        "voice_start_s": 63.99333333333333,
+        "voice_end_s": 66.73333333333333,
+        "text": "En tiempo discreto, sumamos productos desplazados;",
+        "sha256": "3f5ae31ebf5397c4472d5f759c0c70b3079d7c64bf3e2b796acf59632ccccbd9",
+        "lines": [
+          "En tiempo discreto, sumamos",
+          "productos desplazados;"
+        ]
+      },
+      {
+        "cue": 22,
+        "scene": 8,
+        "first_frame": 2005,
+        "last_frame_exclusive": 2110,
+        "voice_start_s": 66.89333333333333,
+        "voice_end_s": 70.21333333333332,
+        "text": "con la transformada Z, se convierten en un producto.",
+        "sha256": "c5cc9c96cd8944681ed209c632b6829c9c397c6cb7f6a4a1a3f49cf6cce6f1d7",
+        "lines": [
+          "con la transformada Z, se",
+          "convierten en un producto."
+        ]
+      },
+      {
+        "cue": 23,
+        "scene": 8,
+        "first_frame": 2110,
+        "last_frame_exclusive": 2244,
+        "voice_start_s": 70.39333333333333,
+        "voice_end_s": 74.55333333333333,
+        "text": "La convolución conecta señales con sistemas. ¿Dónde la aplicarías?",
+        "sha256": "d4b888976231be2b0d805474aaa71c24678f6b273863d7d862e434edecafc378",
+        "lines": [
+          "La convolución conecta señales",
+          "con sistemas. ¿Dónde la aplicarías?"
+        ]
+      }
+    ]
+  },
+  "music": [
+    {
+      "window_start_s": 16,
+      "ranking": [
+        {
+          "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+          "score": 0.5191983580589294
+        },
+        {
+          "label": "upbeat rock guitar instrumental",
+          "score": 0.4718882143497467
+        },
+        {
+          "label": "ambient electronic drone music",
+          "score": 0.004737301729619503
+        },
+        {
+          "label": "a male narrator speaking over electronic instrumental background music",
+          "score": 0.002926406916230917
+        },
+        {
+          "label": "sad slow acoustic piano music",
+          "score": 0.0010391540126875043
+        },
+        {
+          "label": "instrumental acoustic classical orchestral music",
+          "score": 0.0002105427993228659
+        }
+      ]
+    },
+    {
+      "window_start_s": 36,
+      "ranking": [
+        {
+          "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+          "score": 0.49455684423446655
+        },
+        {
+          "label": "upbeat rock guitar instrumental",
+          "score": 0.4523582458496094
+        },
+        {
+          "label": "ambient electronic drone music",
+          "score": 0.03022552654147148
+        },
+        {
+          "label": "a male narrator speaking over electronic instrumental background music",
+          "score": 0.01813853345811367
+        },
+        {
+          "label": "sad slow acoustic piano music",
+          "score": 0.0028791145887225866
+        },
+        {
+          "label": "instrumental acoustic classical orchestral music",
+          "score": 0.0018417409155517817
+        }
+      ]
+    },
+    {
+      "window_start_s": 56,
+      "ranking": [
+        {
+          "label": "upbeat rock guitar instrumental",
+          "score": 0.5095958709716797
+        },
+        {
+          "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+          "score": 0.47695836424827576
+        },
+        {
+          "label": "ambient electronic drone music",
+          "score": 0.006316309329122305
+        },
+        {
+          "label": "a male narrator speaking over electronic instrumental background music",
+          "score": 0.005088348872959614
+        },
+        {
+          "label": "sad slow acoustic piano music",
+          "score": 0.0016214123461395502
+        },
+        {
+          "label": "instrumental acoustic classical orchestral music",
+          "score": 0.00041968951700255275
+        }
+      ]
+    },
+    {
+      "window_start_s": 76,
+      "ranking": [
+        {
+          "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+          "score": 0.49231821298599243
+        },
+        {
+          "label": "upbeat rock guitar instrumental",
+          "score": 0.486762136220932
+        },
+        {
+          "label": "ambient electronic drone music",
+          "score": 0.010368222370743752
+        },
+        {
+          "label": "a male narrator speaking over electronic instrumental background music",
+          "score": 0.0074527994729578495
+        },
+        {
+          "label": "sad slow acoustic piano music",
+          "score": 0.002434480469673872
+        },
+        {
+          "label": "instrumental acoustic classical orchestral music",
+          "score": 0.0006641134386882186
+        }
+      ]
+    }
+  ],
+  "mp4": {
+    "sha256": "761ac01b3604dee2a5792115557076a9f161d582c1ee0cc0da769bec78c4d4cd",
+    "bytes": 2776815,
+    "duration_s": 74.8,
+    "fps": 30,
+    "frames": 2244,
+    "video_stream_sha256": "bced0698e401230483d254c6733a6f00f91dec3389a1c93bb98b1f5bb21b4e06",
+    "input_i": -20.2,
+    "input_tp": -1.8,
+    "input_lra": 2.7,
+    "audio_peak_adjustment_dB": -0.3,
+    "decode_complete": true
+  }
+}
