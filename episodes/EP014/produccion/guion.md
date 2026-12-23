@@ -1,4 +1,4 @@
-# EP014 — Navier–Stokes: existencia y suavidad (propuesta para aprobación visual)
+# EP014 — Navier–Stokes: existencia y suavidad (versión 2, con escena Lean para aprobación visual)
 
 ## Narración por escena
 1. ¿Puede la velocidad de un fluido crecer sin límite en un tiempo finito? Esta pregunta es el corazón de uno de los problemas del milenio: Navier–Stokes.
@@ -8,7 +8,8 @@
 5. Incluso si la energía total es finita, una región cada vez más pequeña podría concentrar velocidades muy grandes. El ejemplo de escalas muestra esa posibilidad matemática, no una solución de las ecuaciones.
 6. El enunciado oficial ofrece cuatro alternativas. Dos piden demostrar existencia y suavidad global sin fuerza externa; otras dos admiten una fuerza externa y buscan un contraejemplo. Difieren también en el dominio espacial.
 7. En septiembre de dos mil veintiséis, OpenAI anunció una prueba y una formalización en Lean. Según el resultado, un fluido inicialmente en reposo, sometido a una fuerza externa suave, desarrolla una singularidad con energía finita. El resultado se refiere a las alternativas C y D, no demuestra ruptura sin fuerza.
-8. Al veintitrés de diciembre, Clay reconoce los anuncios y mantiene el problema activo mientras se estudia su alcance y aceptación. La distinción entre el caso con fuerza y el caso sin fuerza es fundamental. ¿Conocías la diferencia?
+8. Lean es un lenguaje de programación y asistente de demostración. Expresa teoremas y pruebas en un lenguaje formal; su núcleo comprueba que la prueba corresponde al enunciado. La carpeta de Navier–Stokes contiene más de cuatrocientas veintinueve mil líneas de texto fuente en ochocientos dieciséis archivos. Revisar y comprender esa construcción de forma humana es un desafío diferente de verificarla automáticamente.
+9. Al veintitrés de diciembre, Clay reconoce los anuncios y mantiene el problema activo mientras se estudia su alcance y aceptación. La distinción entre el caso con fuerza y el caso sin fuerza es fundamental. ¿Conocías la diferencia?
 
 ## Visual
-Ocho fotogramas, 1080 × 1920, identidad oficial. Las escenas 1 y 7 son esquemas conceptuales, no reconstrucción de la prueba. Escena 3 es un ejemplo seccional de conservación de área con tercera dimensión no deformada. Escena 4 es la solución de corte periódica exacta y no el caso de singularidad. Escena 5 ilustra escalas de energía, no una solución de Navier–Stokes.
+Nueve fotogramas, 1080 × 1920, identidad oficial. Las escenas 1 y 7 son esquemas conceptuales, no reconstrucción de la prueba. Escena 3 es un ejemplo seccional de conservación de área con tercera dimensión no deformada. Escena 4 es la solución de corte periódica exacta y no el caso de singularidad. Escena 5 ilustra escalas de energía, no una solución de Navier–Stokes.
