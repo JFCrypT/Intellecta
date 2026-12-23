@@ -1,0 +1,60 @@
+{
+  "id": "CS002",
+  "version": "v3.1",
+  "laminas": 7,
+  "fecha": "2026-12-23",
+  "hora_envio_AR": "00:49",
+  "caption": "¿Cómo se calcula la salida de un amplificador operacional?\n\nRepasá inversores, no inversores, sumadores, comparadores, integradores, derivadores y amplificadores de instrumentación con sus circuitos y ecuaciones.\n\nGuardá esta guía: ¿qué configuración usás más?\n\n#Intellecta #Electrónica #AmplificadoresOperacionales #Circuitos #IngenieríaElectrónica",
+  "instagram": {
+    "url": "https://www.instagram.com/p/DhRs1cRjXjK/",
+    "estado": "publicado_verificado",
+    "ai_content_visible": true,
+    "laminas_verificadas": 7
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722341747832982792",
+    "estado": "publicado_verificado",
+    "visibilidad": "Everyone",
+    "ai_generated_configurado": true,
+    "laminas_preenvio": 7
+  },
+  "medio": "Buffer Free",
+  "sin_duplicar": true,
+  "archivos": [
+    {
+      "nombre": "CS002_01.png",
+      "sha256": "005b76a11569134813a3eeea3140dab7712004cfb10f58177738988c8b239975",
+      "bytes": 95172
+    },
+    {
+      "nombre": "CS002_02.png",
+      "sha256": "bd30d7523e4faced70f304e3e0979000599e53b05a9c2696d4dc3285f2a05da8",
+      "bytes": 98941
+    },
+    {
+      "nombre": "CS002_03.png",
+      "sha256": "1197c0c371b40e3c388da841a7e4d1ea9c2714a9b81c068fade65ad8f37201d5",
+      "bytes": 81184
+    },
+    {
+      "nombre": "CS002_04.png",
+      "sha256": "215610f2ff514749a73acecff02f8ab399cfbbc48fb2179f8b8680485a726cf1",
+      "bytes": 96334
+    },
+    {
+      "nombre": "CS002_05.png",
+      "sha256": "f0ec1f749aca230173e4673653257dd576f853407b093fedf96bbd7a09132cd5",
+      "bytes": 115391
+    },
+    {
+      "nombre": "CS002_06.png",
+      "sha256": "6fbc973c97bc2fcbfe961ce7286ee0ff8de48fec2b583aeb55828fee6e48f960",
+      "bytes": 87374
+    },
+    {
+      "nombre": "CS002_07.png",
+      "sha256": "18e39b83a870bfc1b38bb5e92614507101608d4ce3aba28caf862c663eb0075d",
+      "bytes": 105148
+    }
+  ]
+}

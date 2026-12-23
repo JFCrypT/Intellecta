@@ -1,0 +1,36 @@
+{
+  "id": "CS018",
+  "version": "v1.0",
+  "archivos": [
+    {
+      "nombre": "CS018_01.png",
+      "sha256": "df08051509d5e8d8a75316b13c106dbb8c65e37ad71437082e783532a94b30b5",
+      "bytes": 86914
+    },
+    {
+      "nombre": "CS018_02.png",
+      "sha256": "ef510fb33d1cb0cd64346c0444cfc4260b9903887b763277efa1f3662e64f076",
+      "bytes": 85400
+    },
+    {
+      "nombre": "CS018_03.png",
+      "sha256": "8610ec682423324ed077260381800af1dce2b41779e4cb592e27851114a0acec",
+      "bytes": 77760
+    },
+    {
+      "nombre": "CS018_04.png",
+      "sha256": "0975b239f0be679795f78ecfad2a97bc8f52fe6381622a04e48dafc00e164e0f",
+      "bytes": 94723
+    },
+    {
+      "nombre": "CS018_05.png",
+      "sha256": "9d9d780457818a562c6c9ec9583dd91eb3a4725054c6e87514ae42c761f7fe9f",
+      "bytes": 93241
+    },
+    {
+      "nombre": "CS018_06.png",
+      "sha256": "68ddb503428aaca5104b949b4d7082245d9e8b688e70365f5bd7f6c04fa9c7e7",
+      "bytes": 90975
+    }
+  ]
+}

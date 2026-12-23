@@ -1,0 +1,23 @@
+9.4.0
+Package Name  | Version | Installation directory
+--------------+---------+-----------------------
+     control  |   4.1.1 | .../root/usr/share/octave/packages/control-4.1.1
+ans = -10
+ans = 1
+fc = 1.5915
+ans =
+
+  -100 + 300i
+  -100 - 300i
+
+wn = 316.23
+xi = 0.3162
+p =
+
+  -1 + 1i
+  -1 - 1i
+
+ans = 1
+NATIVE_NUMERIC_QA_PASS
+
+exit_code=0

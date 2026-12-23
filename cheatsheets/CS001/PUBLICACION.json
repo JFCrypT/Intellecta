@@ -1,0 +1,75 @@
+{
+  "id": "CS001",
+  "version": "v3.0",
+  "laminas": 10,
+  "fecha": "2026-12-23",
+  "hora_envio_AR": "00:48",
+  "caption": "¿Por qué un pasa banda se forma con dos filtros en cascada y un rechaza banda en paralelo?\n\nMirá cómo se construyen filtros activos con etapas Sallen–Key de segundo orden, cómo se obtienen los órdenes 4 y 8 y cómo cambia la respuesta con Butterworth y Chebyshev.\n\nGuardá esta guía para tu próximo diseño.\n\n#Intellecta #Electrónica #FiltrosActivos #IngenieríaElectrónica #ProcesamientoDeSeñales",
+  "instagram": {
+    "url": "https://www.instagram.com/p/DhRsvGfFBzX/",
+    "estado": "publicado_verificado",
+    "ai_content_visible": true,
+    "laminas_verificadas": 10
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722341746071358721",
+    "estado": "publicado_verificado",
+    "visibilidad": "Everyone",
+    "ai_generated_configurado": true,
+    "laminas_preenvio": 10
+  },
+  "medio": "Buffer Free",
+  "sin_duplicar": true,
+  "archivos": [
+    {
+      "nombre": "CS001_01.png",
+      "sha256": "cb0aaafdf5ffd1d4c5c817b2101b15466f36cc709f84e490812a8f6533dc880a",
+      "bytes": 84238
+    },
+    {
+      "nombre": "CS001_02.png",
+      "sha256": "001061b981ddb13983cdbb3cac95f274873c0be65e430c81be28f34448d1bcdc",
+      "bytes": 89555
+    },
+    {
+      "nombre": "CS001_03.png",
+      "sha256": "74aec96158a729fedaabaee51bf24f92528686e1ffe1e374e9b29282835c45f5",
+      "bytes": 97537
+    },
+    {
+      "nombre": "CS001_04.png",
+      "sha256": "32808cdae7ca5b7bb41c20775353756b098b23228766693f02b59a469f9df827",
+      "bytes": 95295
+    },
+    {
+      "nombre": "CS001_05.png",
+      "sha256": "b964d1a11f34444e46d8445307f289d51a21e6f8d4933af6827f6ddfd08dfcbe",
+      "bytes": 124115
+    },
+    {
+      "nombre": "CS001_06.png",
+      "sha256": "e382264696737976a5d582713c3135ebbba47f1ed9d6aaa99ee02b395e068db3",
+      "bytes": 95142
+    },
+    {
+      "nombre": "CS001_07.png",
+      "sha256": "3855a042c70e2813c16f57ae5effb4e23e0d7713287ee3d3d699eabd91898905",
+      "bytes": 85995
+    },
+    {
+      "nombre": "CS001_08.png",
+      "sha256": "721835e512073cccf07cfdc19b87f605144c05b012bbf1d56a688bf17d3b23fb",
+      "bytes": 116959
+    },
+    {
+      "nombre": "CS001_09.png",
+      "sha256": "6eb831ec4eaaa12f134fd7f7b5feedb1a7181d11b72479b7e1077ef6c460274b",
+      "bytes": 81001
+    },
+    {
+      "nombre": "CS001_10.png",
+      "sha256": "e9559c86f0babf3e1c8fd7213e5bba3ec7e54b4abe42406d1168af290da2efe2",
+      "bytes": 121220
+    }
+  ]
+}

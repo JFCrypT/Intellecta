@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "runtime_octave": "GNU Octave 9.4.0 + Control 4.1.1: script headless verificar_octave.m, todas las aserciones PASS; exit code 0; ejecución de ventanas gráficas no comprobada. Ver QA_OCTAVE_NATIVE.txt.",
+  "RC": {
+    "tau_s": 0.1,
+    "fc_Hz": 1.5915494309189535,
+    "max_error_escalon": 5.773159728050814e-15
+  },
+  "RLC": {
+    "wn_rad_s": 316.2277660168379,
+    "xi": 0.31622776601683794,
+    "sobreimpulso_pct": 35.09060528494614
+  },
+  "feedback": {
+    "0.5": {
+      "polos": [
+        [
+          -1.7071067811865475,
+          0.0
+        ],
+        [
+          -0.2928932188134525,
+          0.0
+        ]
+      ],
+      "sobreimpulso_muestreado_pct": 0.0
+    },
+    "2": {
+      "polos": [
+        [
+          -0.9999999999999998,
+          0.9999999999999998
+        ],
+        [
+          -0.9999999999999998,
+          -0.9999999999999998
+        ]
+      ],
+      "sobreimpulso_muestreado_pct": 4.32138085332725
+    },
+    "8": {
+      "polos": [
+        [
+          -1.0,
+          2.6457513110645903
+        ],
+        [
+          -1.0,
+          -2.6457513110645903
+        ]
+      ],
+      "sobreimpulso_muestreado_pct": 30.500192540733927
+    }
+  },
+  "pngs": 6
+}
