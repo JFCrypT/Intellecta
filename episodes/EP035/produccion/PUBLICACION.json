@@ -9,9 +9,12 @@
     "tiktok": true
   },
   "instagram": {
-    "status": "processing",
-    "verified": false,
-    "notes": "Buffer Sending; perfil aún 10 publicaciones al chequeo 09:09 AR; no reenviar"
+    "status": "published",
+    "verified": true,
+    "reel_id": "DhSl8ecvY5u",
+    "url": "https://www.instagram.com/reel/DhSl8ecvY5u/",
+    "buffer_sent_ar": "2026-12-23T09:10:00-03:00",
+    "notes": "Reel nativo verificado 09:21 AR, descripción íntegra y etiqueta AI content visibles; un único envío."
   },
   "tiktok": {
     "status": "published",
