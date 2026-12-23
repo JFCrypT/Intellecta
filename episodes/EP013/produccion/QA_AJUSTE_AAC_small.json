@@ -1,0 +1,247 @@
+[
+  {
+    "cue": 1,
+    "exp": "¿Qué tienen que ver los números primos con una recta en el plano",
+    "obs": "¿Qué tienen que ver los números primos con una recta en el plano?",
+    "exact": true,
+    "dur_s": 3.4333125
+  },
+  {
+    "cue": 2,
+    "exp": "complejo? Esta conexión está en el centro de un problema del milenio, y",
+    "obs": "Complejo, esta conexión está en el centro de un problema del milenio y...",
+    "exact": true,
+    "dur_s": 4.2
+  },
+  {
+    "cue": 3,
+    "exp": "en 2026 hubo un avance histórico.",
+    "obs": "En 2026 hubo un avance histórico.",
+    "exact": true,
+    "dur_s": 2.8
+  },
+  {
+    "cue": 4,
+    "exp": "La función pi de equis cuenta los primos menores o iguales que equis.",
+    "obs": "La función pi de x cuenta los primos menores o iguales que x.",
+    "exact": true,
+    "dur_s": 4.433375
+  },
+  {
+    "cue": 5,
+    "exp": "El teorema de los números primos dice que, para equis grande, su",
+    "obs": "El teorema de los números primos dice que para X grande su",
+    "exact": true,
+    "dur_s": 4.266625
+  },
+  {
+    "cue": 6,
+    "exp": "comportamiento es asintótico a equis dividido por su logaritmo natural.",
+    "obs": "Comportamiento es asintótico AX, vivido por su logaritmo natural.",
+    "exact": false,
+    "dur_s": 5.2
+  },
+  {
+    "cue": 7,
+    "exp": "No es una igualdad exacta.",
+    "obs": "no es una igualdad exacta.",
+    "exact": true,
+    "dur_s": 2.1666875
+  },
+  {
+    "cue": 8,
+    "exp": "Euler descubrió el vínculo: la función zeta, definida inicialmente por",
+    "obs": "Euler descubrió el vínculo, la función z definida inicialmente por",
+    "exact": true,
+    "dur_s": 5.6
+  },
+  {
+    "cue": 9,
+    "exp": "una serie sobre los naturales, también se expresa como un producto",
+    "obs": "Una serie sobre los naturales también se expresa como un producto.",
+    "exact": true,
+    "dur_s": 3.5666875
+  },
+  {
+    "cue": 10,
+    "exp": "sobre todos los primos. Ambas expresiones convergen cuando la parte",
+    "obs": "sobre todos los primos, ambas expresiones convergen, cuando la parte",
+    "exact": true,
+    "dur_s": 4.866625
+  },
+  {
+    "cue": 11,
+    "exp": "real de ese es mayor que uno.",
+    "obs": "Real de ese es mayor que uno.",
+    "exact": true,
+    "dur_s": 2.5
+  },
+  {
+    "cue": 12,
+    "exp": "La función se extiende al plano complejo, salvo un polo simple en uno.",
+    "obs": "La función se extiende al plano complejo, salvo un pueblo simple de uno.",
+    "exact": false,
+    "dur_s": 4.133375
+  },
+  {
+    "cue": 13,
+    "exp": "Sus ceros triviales son los enteros negativos pares. Pero hay otros",
+    "obs": "Sus ceros triviales son los enteros negativos pares, pero hay otros.",
+    "exact": true,
+    "dur_s": 4.4
+  },
+  {
+    "cue": 14,
+    "exp": "ceros, mucho más interesantes.",
+    "obs": "ceros, mucho más interesantes.",
+    "exact": true,
+    "dur_s": 2.9
+  },
+  {
+    "cue": 15,
+    "exp": "Los ceros no triviales están en la franja crítica. Riemann propuso en",
+    "obs": "Los ceros no triviales están en la franja crítica. Riemann propuso a él.",
+    "exact": false,
+    "dur_s": 4.7333125
+  },
+  {
+    "cue": 16,
+    "exp": "1859 que todos tienen parte real exactamente igual a un medio. No",
+    "obs": "1859 que todos tienen parte real exactamente igual a un medio, no.",
+    "exact": true,
+    "dur_s": 7.2666875
+  },
+  {
+    "cue": 17,
+    "exp": "importa cuál sea su parte imaginaria.",
+    "obs": "importa cual sea su parte imaginaria.",
+    "exact": true,
+    "dur_s": 2.466625
+  },
+  {
+    "cue": 18,
+    "exp": "Fijate en estos primeros tres ejemplos. Evaluamos el módulo de zeta",
+    "obs": "Fijate en estos primeros tres ejemplos. Evaluamos el módulo de z.",
+    "exact": true,
+    "dur_s": 4.5
+  },
+  {
+    "cue": 19,
+    "exp": "sobre la recta crítica y calculamos sus ceros. La coincidencia numérica",
+    "obs": "sobre la recta crítica y calculamos sus ceros. La coincidencia numérica",
+    "exact": true,
+    "dur_s": 5.033375
+  },
+  {
+    "cue": 20,
+    "exp": "es llamativa, pero comprobar una cantidad finita no demuestra una",
+    "obs": "Es llamativa, pero comprobar una cantidad finita no demuestre una.",
+    "exact": false,
+    "dur_s": 3.966625
+  },
+  {
+    "cue": 21,
+    "exp": "afirmación sobre todos.",
+    "obs": "afirmación sobre todos.",
+    "exact": true,
+    "dur_s": 1.933375
+  },
+  {
+    "cue": 22,
+    "exp": "¿Por qué importa esta recta? La hipótesis equivale a una cota precisa",
+    "obs": "¿Por qué importa esta recta? La hipótesis equivale a una cota precisa.",
+    "exact": true,
+    "dur_s": 4.1
+  },
+  {
+    "cue": 23,
+    "exp": "del error al estimar cuántos primos existen hasta equis mediante la",
+    "obs": "del error al estimar cuántos primos existen hasta x mediante la.",
+    "exact": true,
+    "dur_s": 4.3
+  },
+  {
+    "cue": 24,
+    "exp": "integral logarítmica. Los ceros codifican información sobre esas",
+    "obs": "integral logarítmica. Los ceros codifican información sobre esas.",
+    "exact": true,
+    "dur_s": 5.166625
+  },
+  {
+    "cue": 25,
+    "exp": "fluctuaciones.",
+    "obs": "Fluctaciones.",
+    "exact": false,
+    "dur_s": 1.4
+  },
+  {
+    "cue": 26,
+    "exp": "El veinte de noviembre de 2026, Levent Alpöge anunció una demostración",
+    "obs": "El 20 de noviembre de 2026, Leventa Alpoje anunció una demostración.",
+    "exact": false,
+    "dur_s": 5.9666875
+  },
+  {
+    "cue": 27,
+    "exp": "desarrollada con Claude. La biblioteca original tiene alrededor de",
+    "obs": "Desarrollada con Cloud, la biblioteca original tiene alrededor de...",
+    "exact": false,
+    "dur_s": 4.5
+  },
+  {
+    "cue": 28,
+    "exp": "diecisiete millones de líneas de Lean. Al día siguiente, Lean y Mathlib",
+    "obs": "17 millones de líneas de LIM, al día siguiente, LIM y Matlib.",
+    "exact": false,
+    "dur_s": 5.0666875
+  },
+  {
+    "cue": 29,
+    "exp": "reportaron verificación del enunciado exacto y de la prueba mediante",
+    "obs": "reportaron verificación del enunciado exacto y de la prueba mediante.",
+    "exact": true,
+    "dur_s": 4.3
+  },
+  {
+    "cue": 30,
+    "exp": "varios verificadores independientes.",
+    "obs": "varios verificadores independientes.",
+    "exact": true,
+    "dur_s": 2.266625
+  },
+  {
+    "cue": 31,
+    "exp": "El veintitrés de diciembre, el Instituto Clay reconoció el anuncio y",
+    "obs": "El 23 de diciembre, el Instituto Clay reconoció el anuncio y...",
+    "exact": true,
+    "dur_s": 4.4666875
+  },
+  {
+    "cue": 32,
+    "exp": "la verificación formal, pero mantiene el problema activo mientras se",
+    "obs": "la verificación formal pero mantiene el problema activo mientras sea.",
+    "exact": false,
+    "dur_s": 4.3666875
+  },
+  {
+    "cue": 33,
+    "exp": "trabaja en comprender rigurosamente el argumento. Verificar una prueba",
+    "obs": "trabaja en comprender rigurosamente el argumento, verificar una prueba.",
+    "exact": true,
+    "dur_s": 5.366625
+  },
+  {
+    "cue": 34,
+    "exp": "y entenderla a fondo no son la misma tarea. ¿Qué te sorprende más: los",
+    "obs": "y entenderla a fondo no son la misma tarea. ¿Qué te sorprende más? Los.",
+    "exact": true,
+    "dur_s": 4.833375
+  },
+  {
+    "cue": 35,
+    "exp": "primos, la recta crítica o el papel de Lean?",
+    "obs": "Primos, la recta crítica o el papel del inú.",
+    "exact": false,
+    "dur_s": 3.3
+  }
+]

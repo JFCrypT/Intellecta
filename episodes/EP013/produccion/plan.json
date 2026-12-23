@@ -1,0 +1,529 @@
+{
+  "frame_count": 4313,
+  "duration_s": 143.76666666666668,
+  "scene_groups": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9,
+    9
+  ],
+  "music": "Brain Dance - Kevin MacLeod",
+  "music_offset_s": 16,
+  "active_ratio_dB": 22.01168441772461,
+  "max_abs": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 103,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.32,
+      "text": "¿Qué tienen que ver los números primos con una recta en el plano",
+      "sha256": "21bb3764bda8e674d9d172d20dccf06b5d5f4f2064bf69e16cb8d82b042a464f",
+      "lines": [
+        "¿Qué tienen que ver los números",
+        "primos con una recta en el plano"
+      ]
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 103,
+      "last_frame_exclusive": 229,
+      "voice_start_s": 3.493333333333333,
+      "voice_end_s": 7.513333333333334,
+      "text": "complejo? Esta conexión está en el centro de un problema del milenio, y",
+      "sha256": "5fc82f4e74cecca5466a5673b1eee348e9f6d65c051b13c772c56b7e9f2d4a65",
+      "lines": [
+        "complejo? Esta conexión está en el",
+        "centro de un problema del milenio, y"
+      ]
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 229,
+      "last_frame_exclusive": 313,
+      "voice_start_s": 7.693333333333333,
+      "voice_end_s": 10.213333333333335,
+      "text": "en 2026 hubo un avance histórico.",
+      "sha256": "7b392aa56bbf893eb2523e62e9c9eb1983306809ec39da56706b5adfbe1141ef",
+      "lines": [
+        "en 2026 hubo un avance histórico."
+      ]
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 313,
+      "last_frame_exclusive": 446,
+      "voice_start_s": 10.493333333333334,
+      "voice_end_s": 14.753333333333334,
+      "text": "La función pi de equis cuenta los primos menores o iguales que equis.",
+      "sha256": "ca64b07b252b082cc06ef6a8fae3a0940e1802d40af8029c8dcf6b471b320fd9",
+      "lines": [
+        "La función pi de equis cuenta los",
+        "primos menores o iguales que equis."
+      ]
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 446,
+      "last_frame_exclusive": 574,
+      "voice_start_s": 14.926666666666668,
+      "voice_end_s": 19.006666666666668,
+      "text": "El teorema de los números primos dice que, para equis grande, su",
+      "sha256": "4086a3de71b2e8990b8b308249c37157658ecf9f25ba6a0923bbedf43e2d53e9",
+      "lines": [
+        "El teorema de los números primos",
+        "dice que, para equis grande, su"
+      ]
+    },
+    {
+      "cue": 6,
+      "scene": 2,
+      "first_frame": 574,
+      "last_frame_exclusive": 730,
+      "voice_start_s": 19.19333333333333,
+      "voice_end_s": 24.21333333333333,
+      "text": "comportamiento es asintótico a equis dividido por su logaritmo natural.",
+      "sha256": "1843cd9f0cebc7139b9e6857d8a4a496d58c186a63e6779f63af4df82aa82da6",
+      "lines": [
+        "comportamiento es asintótico a equis",
+        "dividido por su logaritmo natural."
+      ]
+    },
+    {
+      "cue": 7,
+      "scene": 2,
+      "first_frame": 730,
+      "last_frame_exclusive": 795,
+      "voice_start_s": 24.39333333333333,
+      "voice_end_s": 26.273333333333333,
+      "text": "No es una igualdad exacta.",
+      "sha256": "71caa84d8b8ddd4bdb79b9c782e67e447e4cf65117ca3b2b6c357ef18db1d1f1",
+      "lines": [
+        "No es una igualdad exacta."
+      ]
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 795,
+      "last_frame_exclusive": 963,
+      "voice_start_s": 26.56,
+      "voice_end_s": 31.98,
+      "text": "Euler descubrió el vínculo: la función zeta, definida inicialmente por",
+      "sha256": "433507c9d6d5eadbfab11c78dade55896998b9c23efaa69cbaf5b6cde049a055",
+      "lines": [
+        "Euler descubrió el vínculo: la función",
+        "zeta, definida inicialmente por"
+      ]
+    },
+    {
+      "cue": 9,
+      "scene": 3,
+      "first_frame": 963,
+      "last_frame_exclusive": 1070,
+      "voice_start_s": 32.160000000000004,
+      "voice_end_s": 35.54,
+      "text": "una serie sobre los naturales, también se expresa como un producto",
+      "sha256": "8ebe0243d24976d36117cc7a0c18fe3b2e33b17ed461e8c5da32c9344fcd16e7",
+      "lines": [
+        "una serie sobre los naturales, también",
+        "se expresa como un producto"
+      ]
+    },
+    {
+      "cue": 10,
+      "scene": 3,
+      "first_frame": 1070,
+      "last_frame_exclusive": 1216,
+      "voice_start_s": 35.72666666666667,
+      "voice_end_s": 40.422374999999995,
+      "text": "sobre todos los primos. Ambas expresiones convergen cuando la parte",
+      "sha256": "ad0e5a212d1764d43c604c3bd18a5173b6d7c19fb7f2c1b88f4c3f8991c84eae",
+      "lines": [
+        "sobre todos los primos. Ambas",
+        "expresiones convergen cuando la parte"
+      ]
+    },
+    {
+      "cue": 11,
+      "scene": 3,
+      "first_frame": 1216,
+      "last_frame_exclusive": 1291,
+      "voice_start_s": 40.593333333333334,
+      "voice_end_s": 42.79333333333333,
+      "text": "real de ese es mayor que uno.",
+      "sha256": "3a1a1bed3c88a1cb950cd790a43c6335d8ea153a33127e7e3cd6ed44198da4fe",
+      "lines": [
+        "real de ese es mayor que uno."
+      ]
+    },
+    {
+      "cue": 12,
+      "scene": 4,
+      "first_frame": 1291,
+      "last_frame_exclusive": 1415,
+      "voice_start_s": 43.093333333333334,
+      "voice_end_s": 47.05333333333333,
+      "text": "La función se extiende al plano complejo, salvo un polo simple en uno.",
+      "sha256": "0c12c0d563f0ab1044e8ab10637c90c537f4ddb5c6698b01a640c6ceab06891d",
+      "lines": [
+        "La función se extiende al plano",
+        "complejo, salvo un polo simple en uno."
+      ]
+    },
+    {
+      "cue": 13,
+      "scene": 4,
+      "first_frame": 1415,
+      "last_frame_exclusive": 1547,
+      "voice_start_s": 47.22666666666667,
+      "voice_end_s": 51.46666666666666,
+      "text": "Sus ceros triviales son los enteros negativos pares. Pero hay otros",
+      "sha256": "759282bc9dee20f54d8a38525aec0dc8fe749bd5e4cc6cfdc6416cdd74ea590e",
+      "lines": [
+        "Sus ceros triviales son los enteros",
+        "negativos pares. Pero hay otros"
+      ]
+    },
+    {
+      "cue": 14,
+      "scene": 4,
+      "first_frame": 1547,
+      "last_frame_exclusive": 1634,
+      "voice_start_s": 51.62666666666667,
+      "voice_end_s": 54.24666666666667,
+      "text": "ceros, mucho más interesantes.",
+      "sha256": "9ec7fcf5b30f21be631d26c0f2fd78f209449c3d683bab42e529d92c7bcc9942",
+      "lines": [
+        "ceros, mucho más interesantes."
+      ]
+    },
+    {
+      "cue": 15,
+      "scene": 5,
+      "first_frame": 1634,
+      "last_frame_exclusive": 1776,
+      "voice_start_s": 54.52666666666667,
+      "voice_end_s": 59.086666666666666,
+      "text": "Los ceros no triviales están en la franja crítica. Riemann propuso en",
+      "sha256": "6498319c5cc817dfc7c353acf498d319ff4d51c67e2801c79ee0251204948469",
+      "lines": [
+        "Los ceros no triviales están en la",
+        "franja crítica. Riemann propuso en"
+      ]
+    },
+    {
+      "cue": 16,
+      "scene": 5,
+      "first_frame": 1776,
+      "last_frame_exclusive": 1994,
+      "voice_start_s": 59.260000000000005,
+      "voice_end_s": 66.36,
+      "text": "1859 que todos tienen parte real exactamente igual a un medio. No",
+      "sha256": "443d8838ac4e14dd98532171ecba1f47239f960767a284c2eb886fc9cd84cc6c",
+      "lines": [
+        "1859 que todos tienen parte real",
+        "exactamente igual a un medio. No"
+      ]
+    },
+    {
+      "cue": 17,
+      "scene": 5,
+      "first_frame": 1994,
+      "last_frame_exclusive": 2068,
+      "voice_start_s": 66.52666666666667,
+      "voice_end_s": 68.70666666666666,
+      "text": "importa cuál sea su parte imaginaria.",
+      "sha256": "520a29097196f05d2adc2d569e33e49dfed2c66b98e2c8ba714cffeacd457713",
+      "lines": [
+        "importa cuál sea su parte imaginaria."
+      ]
+    },
+    {
+      "cue": 18,
+      "scene": 6,
+      "first_frame": 2068,
+      "last_frame_exclusive": 2203,
+      "voice_start_s": 68.99333333333334,
+      "voice_end_s": 73.31333333333333,
+      "text": "Fijate en estos primeros tres ejemplos. Evaluamos el módulo de zeta",
+      "sha256": "ce1120ce9c42d46ce05527244582ee2ec9ad75b77b2edd5d0759f42293fc90a6",
+      "lines": [
+        "Fijate en estos primeros tres ejemplos.",
+        "Evaluamos el módulo de zeta"
+      ]
+    },
+    {
+      "cue": 19,
+      "scene": 6,
+      "first_frame": 2203,
+      "last_frame_exclusive": 2354,
+      "voice_start_s": 73.49333333333334,
+      "voice_end_s": 78.35333333333334,
+      "text": "sobre la recta crítica y calculamos sus ceros. La coincidencia numérica",
+      "sha256": "497d1b2000174217a91d38b51f212dcfeef028cf79e1cf0f9b3be16ca5a4a06d",
+      "lines": [
+        "sobre la recta crítica y calculamos",
+        "sus ceros. La coincidencia numérica"
+      ]
+    },
+    {
+      "cue": 20,
+      "scene": 6,
+      "first_frame": 2354,
+      "last_frame_exclusive": 2473,
+      "voice_start_s": 78.52666666666667,
+      "voice_end_s": 82.30666666666667,
+      "text": "es llamativa, pero comprobar una cantidad finita no demuestra una",
+      "sha256": "2f235958257aa479dc8828f5955fb0af9b693b4158b34d3ff50f3e7049ae98d2",
+      "lines": [
+        "es llamativa, pero comprobar una",
+        "cantidad finita no demuestra una"
+      ]
+    },
+    {
+      "cue": 21,
+      "scene": 6,
+      "first_frame": 2473,
+      "last_frame_exclusive": 2531,
+      "voice_start_s": 82.49333333333334,
+      "voice_end_s": 84.13333333333334,
+      "text": "afirmación sobre todos.",
+      "sha256": "51234280db38914a0b5a3d506a1d89d789f99440a881f9b64f13a5fd9ea8da7d",
+      "lines": [
+        "afirmación sobre todos."
+      ]
+    },
+    {
+      "cue": 22,
+      "scene": 7,
+      "first_frame": 2531,
+      "last_frame_exclusive": 2654,
+      "voice_start_s": 84.42666666666666,
+      "voice_end_s": 88.34666666666666,
+      "text": "¿Por qué importa esta recta? La hipótesis equivale a una cota precisa",
+      "sha256": "0c9c652ab96dc1a61b404e229a3dc4ccfde4c134bfafb69d2c935c057c1df4f4",
+      "lines": [
+        "¿Por qué importa esta recta? La",
+        "hipótesis equivale a una cota precisa"
+      ]
+    },
+    {
+      "cue": 23,
+      "scene": 7,
+      "first_frame": 2654,
+      "last_frame_exclusive": 2783,
+      "voice_start_s": 88.52666666666667,
+      "voice_end_s": 92.66666666666667,
+      "text": "del error al estimar cuántos primos existen hasta equis mediante la",
+      "sha256": "edb69e64fbfe83e01027ee662b9e6636aee749180f966bcadd064017d8e4fd54",
+      "lines": [
+        "del error al estimar cuántos primos",
+        "existen hasta equis mediante la"
+      ]
+    },
+    {
+      "cue": 24,
+      "scene": 7,
+      "first_frame": 2783,
+      "last_frame_exclusive": 2938,
+      "voice_start_s": 92.82666666666667,
+      "voice_end_s": 97.82666666666667,
+      "text": "integral logarítmica. Los ceros codifican información sobre esas",
+      "sha256": "03c6649af78e0c3b2520857fc92bb38d9e54bdad54eb4dd34fa3de831976f116",
+      "lines": [
+        "integral logarítmica. Los ceros",
+        "codifican información sobre esas"
+      ]
+    },
+    {
+      "cue": 25,
+      "scene": 7,
+      "first_frame": 2938,
+      "last_frame_exclusive": 2980,
+      "voice_start_s": 97.99333333333334,
+      "voice_end_s": 99.09333333333333,
+      "text": "fluctuaciones.",
+      "sha256": "bd07e539afd1ef050ea9b6cc2fafe4ec3716a58d53ccf43a24b29862309ee9b4",
+      "lines": [
+        "fluctuaciones."
+      ]
+    },
+    {
+      "cue": 26,
+      "scene": 8,
+      "first_frame": 2980,
+      "last_frame_exclusive": 3159,
+      "voice_start_s": 99.39333333333333,
+      "voice_end_s": 105.17333333333333,
+      "text": "El veinte de noviembre de 2026, Levent Alpöge anunció una demostración",
+      "sha256": "0a3870297e298ece24165b1593df9968fa28679e25ec32f13a3fcb2aec0f398a",
+      "lines": [
+        "El veinte de noviembre de 2026, Levent",
+        "Alpöge anunció una demostración"
+      ]
+    },
+    {
+      "cue": 27,
+      "scene": 8,
+      "first_frame": 3159,
+      "last_frame_exclusive": 3294,
+      "voice_start_s": 105.36,
+      "voice_end_s": 109.67999999999999,
+      "text": "desarrollada con Claude. La biblioteca original tiene alrededor de",
+      "sha256": "883dd712bdceff1e7b16c0888b74197fc01a93f6cae5dd195e066d4eb5d1d766",
+      "lines": [
+        "desarrollada con Claude. La",
+        "biblioteca original tiene alrededor de"
+      ]
+    },
+    {
+      "cue": 28,
+      "scene": 8,
+      "first_frame": 3294,
+      "last_frame_exclusive": 3446,
+      "voice_start_s": 109.86,
+      "voice_end_s": 114.74,
+      "text": "diecisiete millones de líneas de Lean. Al día siguiente, Lean y Mathlib",
+      "sha256": "764dc606ab2c53c378e6aaaee765ef9e163d83106d47d83d43ee15890b3c2040",
+      "lines": [
+        "diecisiete millones de líneas de Lean.",
+        "Al día siguiente, Lean y Mathlib"
+      ]
+    },
+    {
+      "cue": 29,
+      "scene": 8,
+      "first_frame": 3446,
+      "last_frame_exclusive": 3575,
+      "voice_start_s": 114.92666666666666,
+      "voice_end_s": 119.04666666666665,
+      "text": "reportaron verificación del enunciado exacto y de la prueba mediante",
+      "sha256": "4b8fa1db440301087c20341aedc9a6c5a7e64eb5ec37b6ce2e94373ec64fe764",
+      "lines": [
+        "reportaron verificación del enunciado",
+        "exacto y de la prueba mediante"
+      ]
+    },
+    {
+      "cue": 30,
+      "scene": 8,
+      "first_frame": 3575,
+      "last_frame_exclusive": 3643,
+      "voice_start_s": 119.22666666666667,
+      "voice_end_s": 121.20666666666668,
+      "text": "varios verificadores independientes.",
+      "sha256": "afb8d3e855359bd0fcbaa3dc1b44611bfe493ebc588479312a0d497b29ed58e5",
+      "lines": [
+        "varios verificadores independientes."
+      ]
+    },
+    {
+      "cue": 31,
+      "scene": 9,
+      "first_frame": 3643,
+      "last_frame_exclusive": 3777,
+      "voice_start_s": 121.49333333333334,
+      "voice_end_s": 125.77333333333334,
+      "text": "El veintitrés de diciembre, el Instituto Clay reconoció el anuncio y",
+      "sha256": "13970e459de6826668f7cc2b01242e0e8f23269f3f7f8966351329cf9f6e5ac7",
+      "lines": [
+        "El veintitrés de diciembre, el",
+        "Instituto Clay reconoció el anuncio y"
+      ]
+    },
+    {
+      "cue": 32,
+      "scene": 9,
+      "first_frame": 3777,
+      "last_frame_exclusive": 3908,
+      "voice_start_s": 125.96000000000001,
+      "voice_end_s": 130.16,
+      "text": "la verificación formal, pero mantiene el problema activo mientras se",
+      "sha256": "1514f3d40b1618e4bd600ebd78c8ec6f41a8efbd66bec00fc133ed13d5de66b6",
+      "lines": [
+        "la verificación formal, pero mantiene",
+        "el problema activo mientras se"
+      ]
+    },
+    {
+      "cue": 33,
+      "scene": 9,
+      "first_frame": 3908,
+      "last_frame_exclusive": 4069,
+      "voice_start_s": 130.32666666666668,
+      "voice_end_s": 135.5066666666667,
+      "text": "trabaja en comprender rigurosamente el argumento. Verificar una prueba",
+      "sha256": "4dc717f01c68ed7c464c492eaeec78568a5f84021c537a374e4122684a2af51d",
+      "lines": [
+        "trabaja en comprender rigurosamente",
+        "el argumento. Verificar una prueba"
+      ]
+    },
+    {
+      "cue": 34,
+      "scene": 9,
+      "first_frame": 4069,
+      "last_frame_exclusive": 4214,
+      "voice_start_s": 135.69333333333333,
+      "voice_end_s": 140.35333333333332,
+      "text": "y entenderla a fondo no son la misma tarea. ¿Qué te sorprende más: los",
+      "sha256": "2badb4d1d501871acb39e4e591af4716eae027f024f0deb3546620af8ba05383",
+      "lines": [
+        "y entenderla a fondo no son la misma",
+        "tarea. ¿Qué te sorprende más: los"
+      ]
+    },
+    {
+      "cue": 35,
+      "scene": 9,
+      "first_frame": 4214,
+      "last_frame_exclusive": 4313,
+      "voice_start_s": 140.52666666666667,
+      "voice_end_s": 143.54666666666668,
+      "text": "primos, la recta crítica o el papel de Lean?",
+      "sha256": "cd26ecb3b1e78cccce7d661d4e15fddb8eafce70ed680dbd2da56eb3108f90d6",
+      "lines": [
+        "primos, la recta crítica",
+        "o el papel de Lean?"
+      ]
+    }
+  ]
+}

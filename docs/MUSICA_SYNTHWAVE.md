@@ -2,7 +2,7 @@
 
 ## Estado vigente · 22/12/2026
 
-Antes de cerrar los 29 episodios iniciales, aprobar **al menos diez pistas distintas** disponibles con evidencia de derechos, archivo y revisión perceptiva del fragmento/montaje. Un título encontrado, una licencia publicada o una descarga no equivalen a aprobación. El hito musical no detiene la publicación de un episodio que ya cumple sus propios controles. Al corte, **cuatro recortes aprobados y usados:** M14, Newer Wave en EP001; M03, Twilight Echo (No Synth Lead) en EP021; M02, Neon en EP032; M01, Electric Dreams en EP030; el objetivo se mantiene en diez pistas.
+Antes de cerrar los 29 episodios iniciales, aprobar **al menos diez pistas distintas** disponibles con evidencia de derechos, archivo y revisión perceptiva del fragmento/montaje. Un título encontrado, una licencia publicada o una descarga no equivalen a aprobación. El hito musical no detiene la publicación de un episodio que ya cumple sus propios controles. Al corte 23/12 20:22 AR, **ocho recortes publicados**: Newer Wave, Twilight Echo (No Synth Lead), Neon, Electric Dreams, Voltaic, Nowhere Land, Exit the Premises y Brain Dance; objetivo de diez pistas distintas.
 
 Priorizar synthwave instrumental enérgica y luminosa con groove, sin voz cantada ni leads que compitan con el narrador. Rotar títulos y autores; no repetir pista en episodios consecutivos. Las cortinas de v0.7–0.9 quedan como material histórico de regresión, no se usan en finales.
 
@@ -46,3 +46,8 @@ Recorte desde 35 s, 109,97 s, del original Electric Dreams de Scott Buckley; −
 ## EP035 · Voltaic
 
 Pista seleccionada y usada: Voltaic — Kevin MacLeod, ISRC USUAN1600056, 120 BPM, fuente/atribución [créditos](../CREDITOS.md); segmento desde 16 s, mezcla 22,02 dB voz/música. CLAP: 4/4 ventanas de música aislada synthwave enérgica. No repetir consecutivamente.
+
+
+## EP013 · Brain Dance
+
+Kevin MacLeod, ISRC USUAN2300006, 124 BPM. Recorte desde 16 s de MP3 oficial, CC BY 4.0. CLAP 8/8 ventanas de pista original y 6/6 fondo instrumental, AAC de mezcla -20,2 LUFS, -2,0 dBTP, separación 22,0715 dB. QA automatizado triangulado, no escucha humana; [QA](../episodes/EP013/produccion/pipeline/QA_FINAL_EP013.md).

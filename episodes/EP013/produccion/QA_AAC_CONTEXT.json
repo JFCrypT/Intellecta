@@ -1,0 +1,62 @@
+[
+  {
+    "cue": 15,
+    "model": "small",
+    "exp": "Los ceros no triviales están en la franja crítica. Riemann propuso en",
+    "obs": "Los ceros no triviales están en la franja crítica. Riemann propuso en."
+  },
+  {
+    "cue": 26,
+    "model": "small",
+    "exp": "El veinte de noviembre de 2026, Levent Alpöge anunció una demostración",
+    "obs": "El 20 de noviembre de 2026, Levent Alpöge anunció una demostración."
+  },
+  {
+    "cue": 27,
+    "model": "small",
+    "exp": "desarrollada con Claude. La biblioteca original tiene alrededor de",
+    "obs": "Desarrollada con Claude, la biblioteca original tiene alrededor de..."
+  },
+  {
+    "cue": 28,
+    "model": "small",
+    "exp": "diecisiete millones de líneas de Lean. Al día siguiente, Lean y Mathlib",
+    "obs": "17 millones de líneas de Lean, al día siguiente Lean y Mathlib."
+  },
+  {
+    "cue": 35,
+    "model": "small",
+    "exp": "primos, la recta crítica o el papel de Lean?",
+    "obs": "Primos, la recta crítica o el papel de Lean."
+  },
+  {
+    "cue": 15,
+    "model": "medium",
+    "exp": "Los ceros no triviales están en la franja crítica. Riemann propuso en",
+    "obs": "Los ceros no triviales están en la franja crítica. Riemann propuso N."
+  },
+  {
+    "cue": 26,
+    "model": "medium",
+    "exp": "El veinte de noviembre de 2026, Levent Alpöge anunció una demostración",
+    "obs": "El 20 de noviembre de 2026, Levent Alpöge anunció una demostración."
+  },
+  {
+    "cue": 27,
+    "model": "medium",
+    "exp": "desarrollada con Claude. La biblioteca original tiene alrededor de",
+    "obs": "Desarrollada con Claude, la biblioteca original tiene alrededor de"
+  },
+  {
+    "cue": 28,
+    "model": "medium",
+    "exp": "diecisiete millones de líneas de Lean. Al día siguiente, Lean y Mathlib",
+    "obs": "17 millones de líneas de Lean. Al día siguiente, Lean y Mathlib."
+  },
+  {
+    "cue": 35,
+    "model": "medium",
+    "exp": "primos, la recta crítica o el papel de Lean?",
+    "obs": "Primos, ¿la recta crítica o el papel de Lean?"
+  }
+]

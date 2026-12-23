@@ -1,0 +1,47 @@
+[
+  {
+    "scene": 1,
+    "changed_pixels_above_subtitle": 59024,
+    "end_matches_approved_above_subtitle": true
+  },
+  {
+    "scene": 2,
+    "changed_pixels_above_subtitle": 7284,
+    "end_matches_approved_above_subtitle": true
+  },
+  {
+    "scene": 3,
+    "changed_pixels_above_subtitle": 11132,
+    "end_matches_approved_above_subtitle": true
+  },
+  {
+    "scene": 4,
+    "changed_pixels_above_subtitle": 11182,
+    "end_matches_approved_above_subtitle": true
+  },
+  {
+    "scene": 5,
+    "changed_pixels_above_subtitle": 4158,
+    "end_matches_approved_above_subtitle": true
+  },
+  {
+    "scene": 6,
+    "changed_pixels_above_subtitle": 9183,
+    "end_matches_approved_above_subtitle": true
+  },
+  {
+    "scene": 7,
+    "changed_pixels_above_subtitle": 11138,
+    "end_matches_approved_above_subtitle": true
+  },
+  {
+    "scene": 8,
+    "changed_pixels_above_subtitle": 11282,
+    "end_matches_approved_above_subtitle": true
+  },
+  {
+    "scene": 9,
+    "changed_pixels_above_subtitle": 11432,
+    "end_matches_approved_above_subtitle": true
+  }
+]

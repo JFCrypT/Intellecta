@@ -1,0 +1,28 @@
+{
+  "episode": "EP013",
+  "version": "v1.0",
+  "mp4_sha256": "d339ab67d0af0a7039453f02aad8d6c973290aac67e6d69dc27b9b001bf8210d",
+  "qa": "PASS",
+  "sent_time_ar": "2026-12-23T20:20:00-03:00",
+  "caption": "¿Qué tienen que ver los números primos con una recta en el plano complejo? 📐\n\nLa hipótesis de Riemann conecta los ceros de la función zeta con la distribución de los primos. Mirá cómo aparecen los primeros ceros y qué significa el avance anunciado por Levent Alpöge con Claude en noviembre de 2026. Lean y Mathlib reportaron la verificación formal; al 23 de diciembre, el Instituto Clay mantiene el problema activo mientras se desarrolla su comprensión matemática.\n\n¿Qué te sorprende más: los primos, la recta crítica o el papel de Lean?\n\nMúsica: «Brain Dance», Kevin MacLeod.\n\n#Intellecta #HipótesisDeRiemann #Matemáticas #NúmerosPrimos #Lean4",
+  "platforms": {
+    "instagram": {
+      "account": "@intellecta.knowledge",
+      "status": "published_native_verified",
+      "url": "https://www.instagram.com/reel/DhTyz8hSuRK/",
+      "buffer_sent": "20:21 AR",
+      "native_verified": "20:22 AR",
+      "ai_content": true,
+      "share_to_feed": true
+    },
+    "tiktok": {
+      "account": "@intellecta.knowledge",
+      "status": "published_buffer_confirmed",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722643183577926964",
+      "buffer_sent": "20:21 AR",
+      "ai_generated_enabled_before_send": true,
+      "native_verified": false
+    }
+  },
+  "duplicate": false
+}

@@ -1,8 +1,8 @@
 # Catálogo editorial de Intellecta — estado vigente 23/12/2026
 
-29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **3/29 aprobados y publicados en ambos destinos (EP001, EP021 y EP014)**. Siete videos aprobados y publicados en ambas redes (EP001, EP021, EP032, EP030, EP035, EP036 y EP014); lote 01 entregado, lote 02 en 2/5. El material histórico no equivale a versiones definitivas.
+29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **4/29 aprobados y publicados en ambos destinos (EP001, EP021, EP014 y EP013)**. Ocho videos aprobados y publicados en ambas redes (EP001, EP021, EP032, EP030, EP035, EP036, EP014 y EP013); lote 01 entregado, lote 02 en 3/5. El material histórico no equivale a versiones definitivas.
 
-## Prioridad 23/12/2026: EP014 y CS019 Lean publicados en ambas redes. Retomar EP013 (hipótesis de Riemann), después EP037 (complejidad computacional) y EP012; CS004 tras esos tres videos y luego EP008 → EP038 (AES) → EP039 (Fourier/FFT) → EP040 (Euler/RK4).
+## Prioridad 23/12/2026: EP013 Riemann publicado en ambas redes. Siguiente EP037 (complejidad computacional), luego EP012; CS004 tras los tres videos desde CS019 y luego EP008 → EP038 (AES) → EP039 (Fourier/FFT) → EP040 (Euler/RK4).
 
 ## Orden de producción vigente · 23/12/2026, 06:21 AR
 
@@ -24,7 +24,7 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → 
 | EP010 | Matemáticas | Método de Newton | Aproximación iterativa de raíz | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP011 | Matemáticas / control | Transformada de Laplace | Definición, EDO a álgebra, plano s y frecuencia | Guion vigente y renderer; voz y música pendientes | Alta |
 | EP012 | Matemáticas | Birch y Swinnerton-Dyer | Curvas elípticas y rangos | Guion editorial v0.11; render y narración pendientes | Máxima |
-| EP013 | Matemáticas | Hipótesis de Riemann | Primos, ζ, recta crítica, estimación de primos y anuncio Alpöge/Claude | Preproducción v1.0: 9 fotogramas validados y enviados; [QA y fuentes](../episodes/EP013/produccion/QA_VISUAL.md); aprobación visual v1.0 confirmada 23/12 19:01 AR; voz en preparación, sin MP4 final | Máxima |
+| EP013 | Matemáticas | Hipótesis de Riemann | Primos, ζ, recta crítica, estimación de primos y anuncio Alpöge/Claude | QA final PASS, 143,77 s; publicado 23/12 en [Instagram](https://www.instagram.com/reel/DhTyz8hSuRK/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722643183577926964); [QA](../episodes/EP013/produccion/pipeline/QA_FINAL_EP013.md), [recibo](../episodes/EP013/produccion/PUBLICACION.json) | Máxima |
 | EP014 | Matemáticas | Navier–Stokes | Ecuación, viscosidad, energía, alternativas C/D y avance de 2026 | QA final PASS, MP4 147,57 s; publicado el 23/12 en [Instagram](https://www.instagram.com/reel/DhTIrkrgZQJ/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722547467320839476); [constancia](../episodes/EP014/produccion/PUBLICACION.json) | Máxima |
 | EP015 | Matemáticas | P vs. NP | Búsqueda frente a verificación | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP016 | Matemáticas | Conjetura de Hodge | Ciclos y clases de cohomología | Guion editorial v0.11; render y narración pendientes | Normal |

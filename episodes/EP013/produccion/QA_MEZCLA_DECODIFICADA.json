@@ -1,0 +1,11 @@
+{
+  "active_ratio_db_decoded_fit": 22.071545985490104,
+  "coefficients": [
+    0.9939118520800947,
+    0.9912281670720238
+  ],
+  "residual_snr_db": 30.70174677332471,
+  "max_abs_decoded": 0.7939240336418152,
+  "source_samples": 3450400,
+  "active_samples": 2606400
+}
