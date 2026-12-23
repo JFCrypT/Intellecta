@@ -56,4 +56,4 @@ Limitación comprobada: [Buffer documenta que música de Instagram Posts/Stories
 
 ## CS019 Lean · 23/12/2026
 
-EP014 publicado en ambas redes. Siete láminas originales de Lean v1.0, pruebas nativas en Lean 4.37.1 y controles negativos verificados. Ver [QA](CS019/QA.md), `CS019/Ejemplos.lean`, `CS019/verificar.sh` y `CS019/MANIFEST_REVISION.json`. Candidata presentada; falta aprobación visual explícita. No publicar todavía ni iniciar EP013. CS004 continúa en reserva. Los productos gráficos no se versionan.
+EP014 publicado en ambas redes. Siete láminas originales de Lean v1.0, pruebas nativas en Lean 4.37.1 y controles negativos verificados. Ver [QA](CS019/QA.md), `CS019/Ejemplos.lean`, `CS019/verificar.sh` y `CS019/MANIFEST_REVISION.json`. Aprobación visual expresa y QA final PASS; [publicada en ambas redes](CS019/PUBLICACION.json). Retomar EP013, CS004 continúa en reserva. Los productos gráficos no se versionan.
