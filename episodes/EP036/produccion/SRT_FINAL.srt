@@ -1,0 +1,110 @@
+1
+00:00:00,000 --> 00:00:03,500
+¿Cómo pueden dos pulsos
+rectangulares producir un triángulo?
+
+2
+00:00:03,500 --> 00:00:07,600
+La respuesta es una operación
+matemática llamada convolución.
+
+3
+00:00:07,600 --> 00:00:11,533
+Para cada instante, invertimos
+una función, la desplazamos,
+
+4
+00:00:11,533 --> 00:00:14,500
+multiplicamos ambas e
+integramos el producto.
+
+5
+00:00:14,500 --> 00:00:16,767
+Tau es la variable de integración.
+
+6
+00:00:16,767 --> 00:00:19,800
+Tomemos dos pulsos de
+amplitud unitaria que duran
+
+7
+00:00:19,800 --> 00:00:22,533
+una unidad de tiempo,
+desde cero hasta uno.
+
+8
+00:00:22,533 --> 00:00:25,500
+Mirá lo que sucede cuando
+deslizamos uno sobre el otro.
+
+9
+00:00:25,500 --> 00:00:28,900
+Solo contribuye la zona donde
+los pulsos se superponen.
+
+10
+00:00:28,900 --> 00:00:33,200
+El área aumenta linealmente hasta
+uno y luego disminuye hasta cero.
+
+11
+00:00:33,200 --> 00:00:35,400
+Así obtenemos una función triangular,
+
+12
+00:00:35,400 --> 00:00:38,667
+sin multiplicar directamente
+los pulsos originales.
+
+13
+00:00:38,667 --> 00:00:41,767
+¿Y qué tiene que ver esto
+con un sistema de control?
+
+14
+00:00:41,767 --> 00:00:45,867
+Si es lineal e invariante, con
+condiciones iniciales nulas,
+
+15
+00:00:45,867 --> 00:00:48,900
+convolucionamos la entrada
+con la respuesta al impulso.
+
+16
+00:00:48,900 --> 00:00:52,267
+Con la transformada de Laplace,
+obtenemos un producto.
+
+17
+00:00:52,267 --> 00:00:54,833
+Por ejemplo, en un circuito RC,
+
+18
+00:00:54,833 --> 00:00:58,533
+la respuesta al impulso es
+una exponencial decreciente.
+
+19
+00:00:58,533 --> 00:01:01,400
+Convolucionala con un
+escalón de un voltio
+
+20
+00:01:01,400 --> 00:01:03,933
+y obtenés el voltaje en el capacitor.
+
+21
+00:01:03,933 --> 00:01:06,833
+En tiempo discreto, sumamos
+productos desplazados;
+
+22
+00:01:06,833 --> 00:01:10,333
+con la transformada Z, se
+convierten en un producto.
+
+23
+00:01:10,333 --> 00:01:14,800
+La convolución conecta señales
+con sistemas. ¿Dónde la aplicarías?
