@@ -1,6 +1,6 @@
 {
   "id": "CS011",
-  "version": "candidata-1",
+  "version": "v1.1",
   "estado": "pendiente aprobación visual; sin publicación",
   "tamano_png": [
     1080,
@@ -9,13 +9,13 @@
   "archivos": [
     {
       "archivo": "generar.py",
-      "sha256": "4d788c8202930d401e9429b4a87ab810729794287f1121364c59ebc7653dd7b4",
-      "bytes": 8296
+      "sha256": "c0e4653cc1c25b5b844c24db13ca22f04ce6a8a7246b97b83bdf329410b40f93",
+      "bytes": 8642
     },
     {
       "archivo": "QA.md",
-      "sha256": "8c6e044627106e257dc67c0b7ec4444f90476968ee9028868b71c50079cf50d6",
-      "bytes": 4020
+      "sha256": "23b76690460c7795d3cf481cbf9138cbe225bbd805d1d2fc71dc768d6307091f",
+      "bytes": 4810
     },
     {
       "archivo": "CS011_01.png",
@@ -24,8 +24,8 @@
     },
     {
       "archivo": "CS011_02.png",
-      "sha256": "b187765889974803cb1e64455d3a526371ed2057f2bfe48c108e70d39c2196e4",
-      "bytes": 91660
+      "sha256": "0306d3075efbfac978c9e60aafd2be4b4ea1ab06458c03a3cf4ed7b48cfa1d4a",
+      "bytes": 91699
     },
     {
       "archivo": "CS011_03.png",

@@ -66,7 +66,17 @@ for k,(name,vals,c) in enumerate([("SCLK",[0,1]*4,GOLD),("MOSI",[1,1,0,0,1,1,1,1
     yy=top+k*72
     text(d,(90,yy+9),name,25,c,True)
     digit_wave(d,vals,x,yy,dx/2,h,c,idle=1 if k==2 else None)
-    if k==2:line(d,(x+4*dx,yy+h),(x+4*dx,yy),c,4)
+    end=x+4*dx
+    if k==0:
+        # Complete the last falling edge and return to CPOL=0 before deselection.
+        line(d,(end,yy),(end,yy+h),c,4)
+        line(d,(end,yy+h),(end+52,yy+h),c,4)
+    elif k==1:
+        line(d,(end,yy),(end+52,yy),c,4)
+    else:
+        line(d,(end,yy+h),(end+32,yy+h),c,4)
+        line(d,(end+32,yy+h),(end+32,yy),c,4)
+        line(d,(end+32,yy),(end+52,yy),c,4)
 for i in range(4):
     xx=x+(i+.5)*dx
     d.line((xx,698,xx,822),fill=BORDER,width=2)

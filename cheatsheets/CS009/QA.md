@@ -15,3 +15,6 @@ Material de estudio de Teoría de Circuitos 2026: clase de primer orden 31/03, s
 
 ## Segundo cotejo (v3)
 Material de transitorios, pp.1–4 y ejercicio con ξ=1/4, 1, 4: nomenclatura ξ=α/ω₀, nuevos valores de R con ξ=4, gráfica 0–40 en tiempo normalizado ω₀t; incluye 5τ≈99,3% y procedimiento de reducción Thévenin para RC y Norton para RL, evaluación de 0−, 0+, ∞ y CI. Seis PNG; se actualizó el test de funciones y polos para ξ=4. Modelo ideal, no medición experimental.
+
+## Auditoría teórica final v3.1
+p6: aclarar condiciones de régimen final y constancia de la excitación, R equivalente positiva finita, 0− antes de conmutar. Auditoría de KVL/KCL: matrices de estado de serie y paralelo, polos, energía, constantes de tiempo, gráficos, continuidad y reducciones Thévenin/Norton. 400 controles independientes de traza/determinante; 4+4+3 pruebas del verificador original. No se agregó alcance. Láminas revisadas visualmente, sin aprobación editorial ni medición física.

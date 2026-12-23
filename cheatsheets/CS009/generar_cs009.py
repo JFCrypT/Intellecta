@@ -207,5 +207,5 @@ d.ellipse((145,815,215,885),outline=FG,width=3);arrow(d,(180,867),(180,833),TEAL
 wire(d,(480,765),(480,790));d.rectangle((468,790,492,907),outline=FG,width=3);wire(d,(480,907),(480,932));text(d,(510,850),"RN",26,FG,True)
 coil_v(d,780,765,932);text(d,(85,965),"τ = L/RN;  iL(∞) = IN",31,TEAL,True)
 box(d,(60,1034,1020,1252),"Tres instantes clave")
-wrapped(d,(85,1108),"0−: régimen inicial. 0+: vC e iL conservan su valor si no hay impulsos. ∞: régimen final en continua. Aprox. permanente tras 5τ. Usar x(t) = x(∞) + [x(0+) − x(∞)]·e^(−t/τ).",905,28,FG,False,6)
+wrapped(d,(85,1108),"0−: antes de conmutar. 0+: vC e iL son continuos sin impulsos. Con R eq. positiva finita y excitación constante: x(∞) es el régimen final. A 5τ ≈ 99,3 % del cambio. x(t) = x(∞) + [x(0+) − x(∞)]·e^(−t/τ).",905,28,FG,False,6)
 export(im,CS,6,OUT)

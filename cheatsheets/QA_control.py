@@ -6,6 +6,7 @@ import scipy.signal as signal
 import scipy.integrate as si
 import sympy as sp
 from PIL import Image
+from validar_reserva import validar_reserva
 root=Path(__file__).resolve().parent
 # CS003: cuadratura compleja en la ROC. Todos los términos decaen con margen >=2.
 cols=[]
@@ -92,14 +93,24 @@ z=.25;wd=math.sqrt(1-z*z);tp=math.pi/wd;mp=100*math.exp(-z*math.pi/wd)
 _,ytp=signal.step(signal.TransferFunction([1],[1,2*z,1]),T=np.linspace(0,tp,1001))
 assert abs((ytp[-1]-1)*100-mp)<1e-8
 cs5={"primer_orden_error_max":float(np.max(np.abs(f1-f1sp))),"y_tau":1-math.exp(-1),"y_4tau":1-math.exp(-4),"segundo_orden":data,"zeta_0_25":{"omega_d":wd,"t_p":tp,"M_p_pct":mp}}
-for cs,record,count in [("CS003",cs3,3),("CS004",cs4,4),("CS005",cs5,4)]:
-   folder=root/cs
-   artifacts=[]
-   for p in sorted(folder.glob(cs+"_*.png")):
-       with Image.open(p) as im: assert im.size==(1080,1350) and im.mode=="RGB";im.verify()
-       artifacts.append({"path":p.name,"sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"bytes":p.stat().st_size})
-   assert len(artifacts)==count
-   record["artefactos"]=artifacts
-   (folder/"QA.json").write_text(json.dumps(record,ensure_ascii=False,indent=2)+"\n")
-   print(cs, "PASS", count,"PNGs")
-print("Todos los controles matemáticos y de integridad pasaron.")
+# Numerical and symbolic tests of revised examples.
+s,t_sym=sp.symbols("s t",positive=True)
+F=3/(s*(s+2))
+assert sp.simplify(F-(sp.Rational(3,2)/s-sp.Rational(3,2)/(s+2)))==0
+assert sp.limit(s*F,s,sp.oo)==0 and sp.limit(s*F,s,0)==sp.Rational(3,2)
+f=sp.Rational(3,2)*(1-sp.exp(-2*t_sym))
+assert sp.simplify(sp.diff(f,t_sym)+2*f-3)==0
+cs3["ejemplo_edo"]="4 controles simbólicos correctos"
+xi=.5; omega_n=4; wd=omega_n*np.sqrt(1-xi**2)
+tp=np.pi/wd; mo=np.exp(-np.pi*xi/np.sqrt(1-xi**2))
+assert abs(wd-3.464101615)<1e-9 and abs(tp-.906899682)<1e-9
+assert abs(mo-.163033535)<1e-9
+assert abs(-np.log(mo)/np.sqrt(np.pi**2+np.log(mo)**2)-xi)<1e-12
+assert abs(4/(xi*omega_n)-2)<1e-12 and abs(4.6/(xi*omega_n)-2.3)<1e-12
+cs5["ejemplo_revisado"]={"omega_d":wd,"t_p":tp,"MO":mo,"aproximaciones_ts":[2,2.3]}
+# Content verification is read-only and derives counts from current index.
+for item in validar_reserva(root,["CS003","CS004","CS005"]):
+   cs=item["id"]
+   record={"CS003":cs3,"CS004":cs4,"CS005":cs5}[cs]
+   print(cs,"PASS",len(item["archivos"]),"PNGs",json.dumps(record,ensure_ascii=False))
+print("Todos los controles matemáticos e integridad pasaron; no se reescribieron QA ni manifiestos.")

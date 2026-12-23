@@ -1,4 +1,4 @@
-# CS002 v3 — Amplificadores operacionales
+# CS002 v3.1 — Amplificadores operacionales
 
 Siete láminas RGB de 1080 × 1350, candidato para revisión visual; no aprobado ni publicado. El segundo cotejo prevalece.
 
@@ -8,7 +8,7 @@ Se cotejaron las diapositivas de amplificadores operacionales de Teoría de Circ
 - Inversor y no inversor: R1 y R2 según la cátedra; ganancias y Zin.
 - Sumadores: tres entradas, ponderación conductiva y ejemplos de suma y promedio.
 - Diferencial: parejas R1/R2 ajustadas; buffer derivado del no inversor.
-- Integrador y derivador: transferencia y condiciones iniciales. Prácticos con R2 paralelo al capacitor, R1 serie con el capacitor, respectivamente. Se indica frecuencia de transición y región de integración/derivación. Se omite la resistencia opcional de compensación de corriente de polarización en entrada no inversora, consistente con la hipótesis ideal.
+- Integrador y derivador: transferencia y condiciones iniciales. Prácticos con R2 paralelo al capacitor, R1 serie con el capacitor, respectivamente. Se indica frecuencia de transición y región de integración/derivación. En la hipótesis ideal no se necesita resistencia de compensación; las realizaciones prácticas la muestran.
 - Comparadores inversor/no inversor con referencia y saturaciones; igualdad indeterminada.
 - Amplificador de instrumentación de tres operacionales con resistencias diferenciales iguales; parámetros reales SR y tiempo de subida, relación BW aproximada para polo dominante. La proximidad a los rieles depende del dispositivo y su carga.
 - No se aplica cortocircuito virtual a comparadores abiertos. El límite de salida no se fija genéricamente a 90 %.
@@ -19,3 +19,6 @@ Se cotejaron las diapositivas de amplificadores operacionales de Teoría de Circ
 
 ## Segundo cotejo (v3)
 Las páginas 23 y 26 de las diapositivas de amplificadores operacionales indican los esquemas prácticos R1–C de entrada/R2 de realimentación y R1 de entrada/R2 en paralelo con C. Se dibujó también R3=R1||R2 como compensación, no garantía de anulación de offset. Se transcriben los criterios de diseño R1C<T/10 y R2C≥T/10 con T período; las condiciones asintóticas f≪fc y f≫fc son explícitas y no se confunden con una frontera exacta. Eliminada la topología extra de realimentación capacitiva del derivador práctico. Corrección de wording: impedancia de salida ideal nula. Reejecutados 160 contrastes nodales y 4 signos de comparador. Siete PNG verificados.
+
+## Auditoría teórica final v3.1
+Se precisó el promedio del sumador no inversor cuando Rf=0 y R1=R2=R3. En el derivador práctico se conserva R3=R1||R2 como criterio esquemático del material; para compensar corrientes de polarización iguales en continua, con C abierto, la resistencia vista desde la entrada inversora es R2 (R3≈R2). Para el integrador práctico es R1||R2. No se confunde compensación de polarización con tensión de offset intrínseca. SR≥2πfVp se aplica a una senoide. El control añade seis resultados de KCL en continua, además de los 160 contrastes nodales y las cuatro pruebas de signo. Siete láminas, sin aprobación ni publicación.
