@@ -1,0 +1,109 @@
+1
+00:00:00,000 --> 00:00:04,000
+¿Cómo pueden dos pulsos
+rectangulares producir un triángulo?
+
+2
+00:00:04,000 --> 00:00:08,000
+La respuesta es una operación
+matemática llamada convolución.
+
+3
+00:00:08,000 --> 00:00:13,143
+Para cada instante,
+invertimos una función, la desplazamos,
+
+4
+00:00:13,143 --> 00:00:17,086
+multiplicamos ambas e
+integramos el producto.
+
+5
+00:00:17,086 --> 00:00:20,000
+Tau es la variable de integración.
+
+6
+00:00:20,000 --> 00:00:24,301
+Consideremos dos pulsos
+de amplitud uno que duran
+
+7
+00:00:24,301 --> 00:00:28,000
+una unidad de tiempo,
+desde cero hasta uno.
+
+8
+00:00:28,000 --> 00:00:33,550
+Mirá lo que sucede cuando
+deslizamos uno sobre el otro.
+
+9
+00:00:33,550 --> 00:00:39,000
+Solo contribuye la zona donde
+los pulsos se superponen.
+
+10
+00:00:39,000 --> 00:00:43,921
+El área aumenta linealmente hasta
+uno y luego disminuye hasta cero.
+
+11
+00:00:43,921 --> 00:00:46,309
+Así aparece la forma triangular,
+
+12
+00:00:46,309 --> 00:00:50,000
+sin multiplicar directamente
+los pulsos originales.
+
+13
+00:00:50,000 --> 00:00:53,262
+¿Y qué tiene que ver esto
+con un sistema de control?
+
+14
+00:00:53,262 --> 00:00:56,954
+Si es lineal e invariante,
+con condiciones iniciales nulas,
+
+15
+00:00:56,954 --> 00:01:00,400
+convolucionamos la entrada
+con la respuesta al impulso.
+
+16
+00:01:00,400 --> 00:01:02,000
+En Laplace es un producto.
+
+17
+00:01:02,000 --> 00:01:04,506
+Por ejemplo, en un circuito RC,
+
+18
+00:01:04,506 --> 00:01:08,892
+la respuesta al impulso es
+una exponencial decreciente.
+
+19
+00:01:08,892 --> 00:01:12,259
+Convolucionala con un
+escalón de un voltio
+
+20
+00:01:12,259 --> 00:01:15,000
+y obtenés la tensión del capacitor.
+
+21
+00:01:15,000 --> 00:01:17,700
+En tiempo discreto,
+sumamos productos desplazados;
+
+22
+00:01:17,700 --> 00:01:20,506
+con la transformada Z,
+se convierten en un producto.
+
+23
+00:01:20,506 --> 00:01:24,000
+La convolución conecta señales con
+sistemas. ¿Dónde la aplicarías?

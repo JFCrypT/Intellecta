@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:03,750
+¿Por qué un tercer cuerpo puede
+alterar toda la predicción?
+
+2
+00:00:03,750 --> 00:00:08,000
+Tres masas, una misma ley gravitatoria
+y trayectorias sorprendentes.
+
+3
+00:00:08,000 --> 00:00:12,696
+Con dos cuerpos podemos resolver
+analíticamente su movimiento relativo.
+
+4
+00:00:12,696 --> 00:00:17,000
+En este caso circular, ambos giran
+alrededor de su centro de masa.
+
+5
+00:00:17,000 --> 00:00:20,285
+Con tres cuerpos,
+cada aceleración resulta
+
+6
+00:00:20,285 --> 00:00:23,569
+de sumar las atracciones
+de los otros dos.
+
+7
+00:00:23,569 --> 00:00:28,000
+Las ecuaciones son diferenciales,
+no lineales y acopladas.
+
+8
+00:00:28,000 --> 00:00:32,017
+¿Y si cambiamos apenas el inicio?
+Dos triángulos casi idénticos,
+
+9
+00:00:32,017 --> 00:00:35,539
+con iguales masas y velocidades.
+Desplazamos dos cuerpos
+
+10
+00:00:35,539 --> 00:00:39,000
+en sentidos opuestos,
+apenas una diezmilésima del radio.
+
+11
+00:00:39,000 --> 00:00:43,000
+Las dos simulaciones siguen
+exactamente las mismas ecuaciones.
+
+12
+00:00:43,000 --> 00:00:47,444
+Sin perturbación, el triángulo rota
+rígidamente. Con la perturbación,
+
+13
+00:00:47,444 --> 00:00:51,000
+la configuración se deforma
+y las trayectorias divergen.
+
+14
+00:00:51,000 --> 00:00:54,667
+Medimos la norma de la
+diferencia entre posiciones.
+
+15
+00:00:54,667 --> 00:00:57,205
+En veinticuatro unidades de tiempo,
+
+16
+00:00:57,205 --> 00:01:02,000
+crece unas veintinueve mil veces.
+No es azar ni un fallo de cálculo.
+
+17
+00:01:02,000 --> 00:01:05,414
+Pero no todo es caos.
+Chenciner y Montgomery
+
+18
+00:01:05,414 --> 00:01:09,283
+demostraron una órbita
+periódica en forma de ocho,
+
+19
+00:01:09,283 --> 00:01:13,000
+donde tres masas iguales
+recorren la misma curva.
+
+20
+00:01:13,000 --> 00:01:14,864
+No hay una fórmula general simple.
+
+21
+00:01:14,864 --> 00:01:18,592
+Sí existen soluciones particulares
+y podemos simular. La sensibilidad
+
+22
+00:01:18,592 --> 00:01:22,000
+limita la predicción a largo plazo.
+¿Conocías la órbita en ocho?
