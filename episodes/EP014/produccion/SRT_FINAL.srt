@@ -1,0 +1,212 @@
+1
+00:00:00,000 --> 00:00:03,167
+¿Puede la velocidad de
+un fluido crecer sin límite
+
+2
+00:00:03,167 --> 00:00:05,967
+en un tiempo finito? Esta
+pregunta es el corazón
+
+3
+00:00:05,967 --> 00:00:09,533
+de uno de los problemas
+del milenio: Navier–Stokes.
+
+4
+00:00:09,533 --> 00:00:13,233
+Las ecuaciones describen el
+movimiento de un fluido continuo.
+
+5
+00:00:13,233 --> 00:00:16,300
+La aceleración local y el
+transporte convectivo
+
+6
+00:00:16,300 --> 00:00:20,567
+se equilibran con la presión, la
+difusión viscosa y una fuerza externa.
+
+7
+00:00:20,567 --> 00:00:24,067
+Acá la presión está
+dividida por la densidad.
+
+8
+00:00:24,067 --> 00:00:27,267
+En un fluido incompresible
+la divergencia del campo
+
+9
+00:00:27,267 --> 00:00:30,867
+de velocidades vale cero. Un
+elemento puede deformarse
+
+10
+00:00:30,867 --> 00:00:32,867
+sin cambiar su volumen.
+
+11
+00:00:32,867 --> 00:00:36,167
+Pero entonces, ¿por qué
+la viscosidad no alcanza
+
+12
+00:00:36,167 --> 00:00:38,333
+para impedir toda singularidad?
+
+13
+00:00:38,333 --> 00:00:40,800
+En este ejemplo exacto del flujo de corte,
+
+14
+00:00:40,800 --> 00:00:44,033
+la velocidad se atenúa exponencialmente.
+
+15
+00:00:44,033 --> 00:00:47,733
+Sin embargo, no todos los flujos
+tienen esa estructura simple.
+
+16
+00:00:47,733 --> 00:00:52,700
+Incluso si la energía total es finita,
+una región cada vez más pequeña
+
+17
+00:00:52,700 --> 00:00:55,467
+podría concentrar
+velocidades muy grandes.
+
+18
+00:00:55,467 --> 00:00:59,400
+Este ejemplo de escalas ilustra
+una posibilidad matemática,
+
+19
+00:00:59,400 --> 00:01:01,967
+no una solución de las ecuaciones.
+
+20
+00:01:01,967 --> 00:01:05,267
+El enunciado oficial
+ofrece cuatro alternativas.
+
+21
+00:01:05,267 --> 00:01:09,267
+Dos piden demostrar existencia y
+suavidad global sin fuerza externa;
+
+22
+00:01:09,267 --> 00:01:13,267
+otras dos admiten una fuerza
+externa y buscan un contraejemplo.
+
+23
+00:01:13,267 --> 00:01:16,167
+Difieren también en el dominio espacial.
+
+24
+00:01:16,167 --> 00:01:20,367
+En septiembre de dos mil
+veintiséis, OpenAI anunció
+
+25
+00:01:20,367 --> 00:01:23,200
+una prueba y una formalización en Lean.
+
+26
+00:01:23,200 --> 00:01:26,600
+Según el resultado, un fluido
+inicialmente en reposo,
+
+27
+00:01:26,600 --> 00:01:28,967
+sometido a una fuerza externa suave,
+
+28
+00:01:28,967 --> 00:01:32,567
+desarrolla una singularidad
+con energía finita.
+
+29
+00:01:32,567 --> 00:01:35,267
+En esta imagen, el fluido gira en espiral.
+
+30
+00:01:35,267 --> 00:01:38,167
+Se dirige hacia el eje
+y se estira axialmente.
+
+31
+00:01:38,167 --> 00:01:41,533
+el color naranja indica una
+mayor velocidad angular.
+
+32
+00:01:41,533 --> 00:01:44,800
+El resultado se refiere
+a las alternativas C y D,
+
+33
+00:01:44,800 --> 00:01:47,267
+no demuestra ruptura sin fuerza.
+
+34
+00:01:47,267 --> 00:01:51,467
+Lean es un lenguaje de programación
+y asistente de demostración.
+
+35
+00:01:51,467 --> 00:01:54,700
+Expresa teoremas y pruebas
+en un lenguaje formal;
+
+36
+00:01:54,700 --> 00:01:57,833
+su núcleo comprueba que la
+prueba corresponda al enunciado.
+
+37
+00:01:57,833 --> 00:02:00,867
+La carpeta de Navier–Stokes
+contiene más de
+
+38
+00:02:00,867 --> 00:02:04,233
+cuatrocientas veintinueve
+mil líneas de texto fuente
+
+39
+00:02:04,233 --> 00:02:06,200
+en ochocientos dieciséis archivos.
+
+40
+00:02:06,200 --> 00:02:09,700
+Revisar y comprender esa
+construcción de forma humana
+
+41
+00:02:09,700 --> 00:02:13,200
+es un desafío diferente de
+verificarla automáticamente.
+
+42
+00:02:13,200 --> 00:02:16,467
+Al veintitrés de diciembre,
+Clay reconoce los anuncios
+
+43
+00:02:16,467 --> 00:02:20,867
+y mantiene el problema activo mientras
+estudia su alcance y aceptación.
+
+44
+00:02:20,867 --> 00:02:24,600
+La distinción entre el caso con
+fuerza y el caso sin fuerza
+
+45
+00:02:24,600 --> 00:02:27,567
+es fundamental. ¿Conocían la diferencia?
