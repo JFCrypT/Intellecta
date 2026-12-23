@@ -1,0 +1,90 @@
+1
+00:00:00,000 --> 00:00:05,025
+¿Cómo pueden dos pulsos rectangulares
+producir un triángulo? La respuesta es
+
+2
+00:00:05,025 --> 00:00:08,000
+una operación matemática llamada
+convolución.
+
+3
+00:00:08,000 --> 00:00:14,302
+Para cada instante, invertimos una
+función, la desplazamos, multiplicamos
+
+4
+00:00:14,302 --> 00:00:20,000
+ambas e integramos el producto. Tau es
+la variable de integración.
+
+5
+00:00:20,000 --> 00:00:26,696
+Consideremos dos pulsos de amplitud uno
+que duran una unidad de tiempo, desde
+
+6
+00:00:26,696 --> 00:00:28,000
+cero hasta uno.
+
+7
+00:00:28,000 --> 00:00:35,400
+Mirá lo que sucede cuando deslizamos
+uno sobre el otro. Solo contribuye la
+
+8
+00:00:35,400 --> 00:00:39,000
+zona donde los pulsos se superponen.
+
+9
+00:00:39,000 --> 00:00:44,755
+El área aumenta linealmente hasta uno y
+luego disminuye hasta cero. Así aparece
+
+10
+00:00:44,755 --> 00:00:50,000
+la forma triangular, sin multiplicar
+directamente los pulsos originales.
+
+11
+00:00:50,000 --> 00:00:54,166
+¿Y qué tiene que ver esto con un
+sistema de control? Si es lineal e
+
+12
+00:00:54,166 --> 00:00:58,829
+invariante, con condiciones iniciales
+nulas, convolucionamos la entrada con
+
+13
+00:00:58,829 --> 00:01:02,000
+la respuesta al impulso. En Laplace es
+un producto.
+
+14
+00:01:02,000 --> 00:01:07,866
+Por ejemplo, en un circuito RC, la
+respuesta al impulso es una exponencial
+
+15
+00:01:07,866 --> 00:01:13,256
+decreciente. Convolucionala con un
+escalón de un voltio y obtenés la
+
+16
+00:01:13,256 --> 00:01:15,000
+tensión del capacitor.
+
+17
+00:01:15,000 --> 00:01:19,071
+En tiempo discreto, sumamos productos
+desplazados; con la transformada Z, se
+
+18
+00:01:19,071 --> 00:01:22,339
+convierten en un producto. La
+convolución conecta señales con
+
+19
+00:01:22,339 --> 00:01:24,000
+sistemas. ¿Dónde la aplicarías?
