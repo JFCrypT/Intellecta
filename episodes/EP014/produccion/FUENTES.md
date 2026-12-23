@@ -1,0 +1,7 @@
+# Verificación bibliográfica (23 diciembre 2026)
+- Charles L. Fefferman, *Existence and smoothness of the Navier–Stokes equation* (enunciado oficial), ecuaciones (1)–(3), condiciones (4)–(11), alternativas (A)–(D), pp. 1–3: https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf
+- OpenAI, anuncio del 8 de septiembre de 2026: https://openai.com/index/navier-stokes-solution/ . Declara prueba analítica y formalización Lean de C y D, dato inicial en reposo y fuerza externa suave, energía acotada. No extrapolar a ruptura no forzada; no se verifica aquí la prueba completa.
+- CMI, estado oficial: https://www.claymath.org/millennium/navier-stokes-equation/ (Active). Comunicado publicado 23/12/2026 https://www.claymath.org/news/millennium-prize-problems-update-2/ (texto fechado 21/12): reconoce avances anunciados, enfatiza evaluación y aceptación amplia. Revalidar inmediatamente antes de publicación.
+- Ecuación usa presión cinemática p=P/ρ, viscosidad cinemática ν y fuerza por unidad de masa f. Las unidades son m/s², ∇·u=0. Ejemplo u=(exp(-νk²t)sin(ky),0,0), p constante, f=0; derivada temporal y difusión coinciden, convección/divergencia nulas. Campo periódico.
+- E=1/2∫|u|² dV (energía cinética dividida por densidad). En una familia esquemática de escala ℓ, |u|~ℓ⁻¹ y volumen~ℓ³ con E~ℓ. No afirma que tal familia resuelva NS ni demuestra ruptura.
+- La fase de vórtice es didáctica y no reproduce el perfil de la prueba. No atribuir a esta animación la verificación de un teorema.

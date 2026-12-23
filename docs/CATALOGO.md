@@ -23,7 +23,7 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP012 → 
 | EP011 | Matemáticas / control | Transformada de Laplace | Definición, EDO a álgebra, plano s y frecuencia | Guion vigente y renderer; voz y música pendientes | Alta |
 | EP012 | Matemáticas | Birch y Swinnerton-Dyer | Curvas elípticas y rangos | Guion editorial v0.11; render y narración pendientes | Máxima |
 | EP013 | Matemáticas | Hipótesis de Riemann | Primos, zeta y recta crítica | Guion editorial v0.11; render y narración pendientes | Máxima |
-| EP014 | Matemáticas | Navier–Stokes | Flujo y vorticidad | Guion editorial v0.11; render y narración pendientes | Máxima |
+| EP014 | Matemáticas | Navier–Stokes | Ecuación, viscosidad, energía, alternativas C/D y avance de 2026 | Preproducción v1: 8 fotogramas y guion revisados contra fuentes primarias; pendiente aprobación visual y render final | Máxima |
 | EP015 | Matemáticas | P vs. NP | Búsqueda frente a verificación | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP016 | Matemáticas | Conjetura de Hodge | Ciclos y clases de cohomología | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP017 | Matemáticas | Yang–Mills y salto de masa | Campos y espectro de energías | Guion editorial v0.11; render y narración pendientes | Normal |
