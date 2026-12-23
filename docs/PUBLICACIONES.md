@@ -62,3 +62,12 @@ No hay aún datos maduros comparables. El post inicial de TikTok, ya retirado, m
 | CS003 v2.0 | 4 | [00:49 AR](https://www.instagram.com/p/DhRs36wDYAy/) | [00:49 AR](https://www.tiktok.com/@intellecta.knowledge/video/7722341787234323713) |
 
 Verificados los seis recibos de Buffer y las publicaciones nativas, TikTok Everyone, descripción y contenido. AI-Generated activado en ambos; etiqueta AI content visible en Instagram. No duplicar ni promover con pagos.
+
+## Fichas adicionales verificadas · 23/12/2026
+
+| ID | Láminas | Instagram | TikTok |
+|---|---:|---|---|
+| CS017 v1.2 | 8 | [01:06 AR](https://www.instagram.com/p/DhRu0pJEcnV/) | [01:06 AR](https://www.tiktok.com/@intellecta.knowledge/video/7722346281561066773) |
+| CS018 v1.1 | 10 | [01:07 AR](https://www.instagram.com/p/DhRu5HIjrph/) | [01:07 AR](https://www.tiktok.com/@intellecta.knowledge/video/7722346274338671893) |
+
+Ambas publicaciones nativamente verificadas en los dos destinos; TikTok Everyone, Instagram con AI content y carruseles completos. Buffer Sent para IG; a la hora de la verificación final aún en procesamiento para TikTok pese a la evidencia pública de Studio. No reenviar.

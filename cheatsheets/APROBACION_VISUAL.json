@@ -545,6 +545,119 @@
       ],
       "aprobacion_visual": "aprobada",
       "publicacion": "pendiente"
+    },
+    {
+      "id": "CS017",
+      "version": "v1.2",
+      "archivos": [
+        {
+          "nombre": "CS017_01.png",
+          "sha256": "c057c208f5455808c410081df06b744723c306a1e5ea99889fe8b9b0416458c4",
+          "bytes": 90664
+        },
+        {
+          "nombre": "CS017_02.png",
+          "sha256": "e1366cbd2a1623dab89cb0743ded806941901eb034b464a665867386cc67a69b",
+          "bytes": 74662
+        },
+        {
+          "nombre": "CS017_03.png",
+          "sha256": "8dd556072f953d3b09e9f0600b71bfbccfde399b38617bf9059620bbf1526d29",
+          "bytes": 84947
+        },
+        {
+          "nombre": "CS017_04.png",
+          "sha256": "9b15d59d78cf9d12b95a21a06093130bc7fac401204c5b79c157eb85732c4eb4",
+          "bytes": 91174
+        },
+        {
+          "nombre": "CS017_05.png",
+          "sha256": "692e61c7fb73e2212bc7e15917b7129c91b8edb46d0ec778b0f58fa48ed5ef95",
+          "bytes": 98878
+        },
+        {
+          "nombre": "CS017_06.png",
+          "sha256": "84f8fe55e78a184a1af35f29f3c80737e5e3ba13261bacd34eb7628d2e5d10a8",
+          "bytes": 99324
+        },
+        {
+          "nombre": "CS017_07.png",
+          "sha256": "f2cd609fb59470eeb9b3325cdebeab0256538ab4ff10e0a678c5f31eec5b97d0",
+          "bytes": 91326
+        },
+        {
+          "nombre": "CS017_08.png",
+          "sha256": "357afff9af738380e65f71671974afbaf6b2a9ecebb5dcdc492efa86d538f448",
+          "bytes": 116742
+        }
+      ],
+      "aprobacion_visual": "aprobada",
+      "publicacion": "verificada_en_ambas",
+      "fecha_aprobacion": "2026-12-23T01:04:50-03:00"
+    },
+    {
+      "id": "CS018",
+      "version": "v1.1",
+      "archivos": [
+        {
+          "nombre": "CS018_01.png",
+          "sha256": "6a0d358636180624ae02a3b5aefd7e094839957f02991f9b30b9b6240fd5e02c",
+          "bytes": 111780
+        },
+        {
+          "nombre": "CS018_02.png",
+          "sha256": "1bf84bea1528717374f43bef18d0ccae70e938f4db07df9f54b7b2853cc85c60",
+          "bytes": 96064
+        },
+        {
+          "nombre": "CS018_03.png",
+          "sha256": "4526a3130f45009a1e528d5ca80e14b3cdac6722a8ce2d8033723a27ffdd9802",
+          "bytes": 112440
+        },
+        {
+          "nombre": "CS018_04.png",
+          "sha256": "0244711dad5e96ede7b9019f09a279fe9e03e8cd8a887a9c0bb9d0810b33f09f",
+          "bytes": 95163
+        },
+        {
+          "nombre": "CS018_05.png",
+          "sha256": "0fe16f8f9930a454359e2efbcb8b541678ac31dd2652c2368b16c0b8b51d0937",
+          "bytes": 86815
+        },
+        {
+          "nombre": "CS018_06.png",
+          "sha256": "d7d091d320235eb9193a958d343e68267a59df11827b40784cd9872d1461408d",
+          "bytes": 85483
+        },
+        {
+          "nombre": "CS018_07.png",
+          "sha256": "2a5ed0dd488cf60380a0a374d4cfe5a517ea9f70b696786f143bf28287de906f",
+          "bytes": 77175
+        },
+        {
+          "nombre": "CS018_08.png",
+          "sha256": "a0fb1eb310ec3ad23faebb04368ec09935938f8e207247b6bd6d8b9e7a277124",
+          "bytes": 94616
+        },
+        {
+          "nombre": "CS018_09.png",
+          "sha256": "b810f514563ea970c983f2c87db922a28d5df3964ae1b8cefd929081e28ecefe",
+          "bytes": 92973
+        },
+        {
+          "nombre": "CS018_10.png",
+          "sha256": "4b151cfb2b918f7e88579136f193b85aa90be302cd0e2b1cc89e0ea8594938e3",
+          "bytes": 90550
+        }
+      ],
+      "aprobacion_visual": "aprobada",
+      "publicacion": "verificada_en_ambas",
+      "fecha_aprobacion": "2026-12-23T01:04:50-03:00"
     }
-  ]
+  ],
+  "ampliacion": {
+    "fecha_aprobacion": "2026-12-23T01:04:50-03:00",
+    "reserva_sha256": "50d116379a71867156dc197ebdc995a0949232b76a8d7b9e49f9c01df43d3677",
+    "decision": "Aprobación expresa de las dos versiones corregidas y autorización de publicación inmediata."
+  }
 }
