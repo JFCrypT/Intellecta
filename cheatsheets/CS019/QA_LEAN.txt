@@ -1,0 +1,31 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+cuadrado (n : Nat) : Nat
+25
+144
+'dos_mas_tres' does not depend on any axioms
+'suma_cero' does not depend on any axioms
+'cero_suma' does not depend on any axioms
+'reescritura' does not depend on any axioms
+'conjuncion' does not depend on any axioms
+'simplificar' depends on axioms: [propext]
+cuadrado (n : Nat) : Nat
+25
+144
+'dos_mas_tres' does not depend on any axioms
+'suma_cero' does not depend on any axioms
+'cero_suma' does not depend on any axioms
+'reescritura' does not depend on any axioms
+'conjuncion' does not depend on any axioms
+'simplificar' depends on axioms: [propext]
+Error.lean:3:2: error: Tactic `rfl` failed: The left-hand side
+  2 + 3
+is not definitionally equal to the right-hand side
+  6
+
+⊢ 2 + 3 = 6
+Error.lean:3:2: error: Tactic `rfl` failed: The left-hand side
+Incompleta.lean:2:8: warning: declaration uses `sorry`
+'incompleta' depends on axioms: [sorryAx]
+'incompleta' depends on axioms: [sorryAx]
+Incompleta.lean:2:8: warning: declaration uses `sorry`
+PASS: controles positivos y negativos
