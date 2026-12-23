@@ -1,0 +1,1034 @@
+{
+  "math": {
+    "source": "Fefferman/Clay, OpenAI announcement, official repo, Lean docs",
+    "shear_residual": 5.944689185355401e-09,
+    "area_drift": 7.275957614183426e-12,
+    "source_vortex": "editorial visual quotation, credited; no open license asserted",
+    "lean_lines": 429279,
+    "lean_files": 816,
+    "source_commit": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd"
+  },
+  "video": {
+    "sha256": "cb195cec10083525577c24efa044386315c2da0084cefc9bdd8315b7e7f19ba5",
+    "bytes": 6595887,
+    "seconds": 147.56666666666666,
+    "frames": 4427,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "codec": "h264",
+    "fps": 30,
+    "aac_rate": 48000,
+    "aac_packet_hash": "b08a33d0c68cb117ad2ea8c8692ad595ba2eda4da45e7212847e0d350309f916",
+    "decoded_audio_sha256": "a30bacfbbafc0ccc945f4b6735fb86a26a7ceb625bd4410637820a648a8f29c5",
+    "nominal_audio_bitrate": 128000,
+    "actual_audio_bitrate": 136518,
+    "decoding_error_bytes": 0
+  },
+  "visual": {
+    "nine_scenes": [
+      {
+        "scene": 1,
+        "frame": 143,
+        "mae": 1.4302084940843622,
+        "shape": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "scene": 2,
+        "frame": 504,
+        "mae": 1.1675610853909466,
+        "shape": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "scene": 3,
+        "frame": 854,
+        "mae": 1.10734375,
+        "shape": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "scene": 4,
+        "frame": 1209,
+        "mae": 1.2155311213991769,
+        "shape": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "scene": 5,
+        "frame": 1645,
+        "mae": 1.0369675925925925,
+        "shape": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 2072,
+        "mae": 1.3188327867798353,
+        "shape": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "scene": 7,
+        "frame": 2751,
+        "mae": 1.521808609825103,
+        "shape": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "scene": 8,
+        "frame": 3607,
+        "mae": 1.2157608346193416,
+        "shape": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "scene": 9,
+        "frame": 4211,
+        "mae": 1.43841595936214,
+        "shape": [
+          1080,
+          1920
+        ]
+      }
+    ],
+    "nabla_patch": {
+      "changed_source_pixels": 3334,
+      "source_bounds": [
+        118,
+        988,
+        255,
+        1120
+      ],
+      "corrected_frame_sha256": "7d74c77bd6a047485740de6d6573ca01612f731d58a7d9d818055e33a693b78b",
+      "frame_first_last": [
+        286,
+        721
+      ]
+    }
+  },
+  "subtitles": {
+    "count": 45,
+    "max_cps": 18.829787234042552,
+    "max_line_chars": 42,
+    "min_duration_s": 1.9666666666666666
+  },
+  "audio": {
+    "lufs": -20.4,
+    "true_peak_dbtp": -1.8,
+    "lra": 2.8,
+    "active_voice_music_ratio_db": 22.008914947509766,
+    "selected_voice": [
+      {
+        "cue": 12,
+        "old": "para evitar toda singularidad?",
+        "new": "para impedir toda singularidad?",
+        "retake": true,
+        "sha256": "079083ebead9a7d5702033bdb0e42d7b5b24aea4b64b66a7ad2e5b128f8d1193"
+      },
+      {
+        "cue": 18,
+        "old": "El ejemplo de escalas muestra esa posibilidad matemática,",
+        "new": "Este ejemplo de escalas ilustra una posibilidad matemática,",
+        "retake": true,
+        "sha256": "f51e272c0a200f9b2fbf2dbf26696ea75e1e153d789f6a13e5f54687baea915d"
+      },
+      {
+        "cue": 29,
+        "old": "En esta imagen de OpenAI, el fluido gira en espiral",
+        "new": "En esta imagen, el fluido gira en espiral.",
+        "retake": true,
+        "sha256": "ab9f61a4ecdb9cee76290b7e1760cbed80997d7d753b3e1d896dccb8a88de0b5"
+      },
+      {
+        "cue": 30,
+        "old": "hacia el eje y se estira axialmente;",
+        "new": "Se dirige hacia el eje y se estira axialmente.",
+        "retake": true,
+        "sha256": "b6beca5591bdf3c6ad8854712693da4a78b697a55c51326fe0be11dfac16b296"
+      },
+      {
+        "cue": 13,
+        "old": "En este ejemplo exacto de flujo de corte,",
+        "new": "En este ejemplo exacto del flujo de corte,",
+        "retake": false,
+        "sha256": "2d6547ab140c135a34dd8d826cdd7636985c9663f192351d291caa9ac3c70722"
+      },
+      {
+        "cue": 36,
+        "old": "su núcleo comprueba que la prueba corresponde al enunciado.",
+        "new": "su núcleo comprueba que la prueba corresponda al enunciado.",
+        "retake": false,
+        "sha256": "44af02981ee966e322ce63a5f08b3120fd337dd43d242030012672dc9cce463b"
+      },
+      {
+        "cue": 43,
+        "old": "y mantiene el problema activo mientras se estudia su alcance y aceptación.",
+        "new": "y mantiene el problema activo mientras estudia su alcance y aceptación.",
+        "retake": false,
+        "sha256": "7fe0e796d1cccbb5d8d51ad0b4b82d9a7d6456a9f53732d58894da5809777aef"
+      },
+      {
+        "cue": 45,
+        "old": "es fundamental. ¿Conocías la diferencia?",
+        "new": "es fundamental. ¿Conocían la diferencia?",
+        "retake": false,
+        "sha256": "1a34e77bc53afc024664bcec868c5c9e674481af0fc482cd0840e01755b5309a"
+      }
+    ],
+    "asr_small": [
+      {
+        "cue": 1,
+        "exp": "¿Puede la velocidad de un fluido crecer sin límite",
+        "obs": "Puede la velocidad de un fluido crecer sin dímite.",
+        "exact": false,
+        "dur_s": 3.1666875
+      },
+      {
+        "cue": 2,
+        "exp": "en un tiempo finito? Esta pregunta es el corazón",
+        "obs": "En un tiempo finito, esta pregunta es el corazón.",
+        "exact": true,
+        "dur_s": 2.8
+      },
+      {
+        "cue": 3,
+        "exp": "de uno de los problemas del milenio: Navier–Stokes.",
+        "obs": "de uno de los problemas del milenio. ¡Navíes Tocs!",
+        "exact": false,
+        "dur_s": 3.566625
+      },
+      {
+        "cue": 4,
+        "exp": "Las ecuaciones describen el movimiento de un fluido continuo.",
+        "obs": "Las ecuaciones describen el movimiento de un fluido continuo.",
+        "exact": true,
+        "dur_s": 3.7
+      },
+      {
+        "cue": 5,
+        "exp": "La aceleración local y el transporte convectivo",
+        "obs": "la aceleración local y el transporte convectivo.",
+        "exact": true,
+        "dur_s": 3.0666875
+      },
+      {
+        "cue": 6,
+        "exp": "se equilibran con la presión, la difusión viscosa y una fuerza externa.",
+        "obs": "se equilibran con la presión, la difusión viscosa y una fuerza externa.",
+        "exact": true,
+        "dur_s": 4.2666875
+      },
+      {
+        "cue": 7,
+        "exp": "Acá la presión está dividida por la densidad.",
+        "obs": "Acá la presión está dividida por la densidad.",
+        "exact": true,
+        "dur_s": 3.5
+      },
+      {
+        "cue": 8,
+        "exp": "En un fluido incompresible la divergencia del campo",
+        "obs": "en un fluido incompresible la divergencia del campo.",
+        "exact": true,
+        "dur_s": 3.2
+      },
+      {
+        "cue": 9,
+        "exp": "de velocidades vale cero. Un elemento puede deformarse",
+        "obs": "De velocidad desvanecero, un elemento puede deformarse.",
+        "exact": false,
+        "dur_s": 3.6
+      },
+      {
+        "cue": 10,
+        "exp": "sin cambiar su volumen.",
+        "obs": "sin cambiar su volumen.",
+        "exact": true,
+        "dur_s": 2.0
+      },
+      {
+        "cue": 11,
+        "exp": "Pero entonces, ¿por qué la viscosidad no alcanza",
+        "obs": "Pero entonces, ¿por qué la riscosidad no alcanza?",
+        "exact": false,
+        "dur_s": 3.3
+      },
+      {
+        "cue": 12,
+        "exp": "para impedir toda singularidad?",
+        "obs": "para impedir toda singularidad.",
+        "exact": true,
+        "dur_s": 2.166625
+      },
+      {
+        "cue": 13,
+        "exp": "En este ejemplo exacto del flujo de corte,",
+        "obs": "en este ejemplo exacto del flujo del corte",
+        "exact": false,
+        "dur_s": 2.4666875
+      },
+      {
+        "cue": 14,
+        "exp": "la velocidad se atenúa exponencialmente.",
+        "obs": "la velocidad se atenúa exponencialmente.",
+        "exact": true,
+        "dur_s": 3.2333125
+      },
+      {
+        "cue": 15,
+        "exp": "Sin embargo, no todos los flujos tienen esa estructura simple.",
+        "obs": "Sin embargo, no todos los flujos tienen esa estructura simple.",
+        "exact": true,
+        "dur_s": 3.7
+      },
+      {
+        "cue": 16,
+        "exp": "Incluso si la energía total es finita, una región cada vez más pequeña",
+        "obs": "Incluso si la energía total es finita, una región cada vez más pequeño.",
+        "exact": false,
+        "dur_s": 4.9666875
+      },
+      {
+        "cue": 17,
+        "exp": "podría concentrar velocidades muy grandes.",
+        "obs": "podría concentrar velocidades muy grandes.",
+        "exact": true,
+        "dur_s": 2.7666875
+      },
+      {
+        "cue": 18,
+        "exp": "Este ejemplo de escalas ilustra una posibilidad matemática,",
+        "obs": "Este ejemplo de escalas ilustra una posibilidad matemática.",
+        "exact": true,
+        "dur_s": 3.9333125
+      },
+      {
+        "cue": 19,
+        "exp": "no una solución de las ecuaciones.",
+        "obs": "no una solución de las ecuaciones.",
+        "exact": true,
+        "dur_s": 2.5666875
+      },
+      {
+        "cue": 20,
+        "exp": "El enunciado oficial ofrece cuatro alternativas.",
+        "obs": "El enunciado oficial ofrece cuatro alternativas.",
+        "exact": true,
+        "dur_s": 3.3
+      },
+      {
+        "cue": 21,
+        "exp": "Dos piden demostrar existencia y suavidad global sin fuerza externa;",
+        "obs": "dos piden demostrar existencia y suavidad global sin fuerza externa.",
+        "exact": true,
+        "dur_s": 4.0
+      },
+      {
+        "cue": 22,
+        "exp": "otras dos admiten una fuerza externa y buscan un contraejemplo.",
+        "obs": "Otras dos admiten una fuerza externa y buscan un contra ejemplo.",
+        "exact": false,
+        "dur_s": 4.0
+      },
+      {
+        "cue": 23,
+        "exp": "Difieren también en el dominio espacial.",
+        "obs": "disieren también en el dominio espacial.",
+        "exact": false,
+        "dur_s": 2.9
+      },
+      {
+        "cue": 24,
+        "exp": "En septiembre de dos mil veintiséis, OpenAI anunció",
+        "obs": "en septiembre de 2026 OpenEye anunció.",
+        "exact": false,
+        "dur_s": 4.2
+      },
+      {
+        "cue": 25,
+        "exp": "una prueba y una formalización en Lean.",
+        "obs": "una prueba y una formalización en Ling.",
+        "exact": false,
+        "dur_s": 2.8333125
+      },
+      {
+        "cue": 26,
+        "exp": "Según el resultado, un fluido inicialmente en reposo,",
+        "obs": "Se vuelve el resultado un fluido inicialmente en reposo.",
+        "exact": false,
+        "dur_s": 3.4
+      },
+      {
+        "cue": 27,
+        "exp": "sometido a una fuerza externa suave,",
+        "obs": "sometido a una fuerza externa suave.",
+        "exact": true,
+        "dur_s": 2.3666875
+      },
+      {
+        "cue": 28,
+        "exp": "desarrolla una singularidad con energía finita.",
+        "obs": "desarrolla una singularidad con energía finita.",
+        "exact": true,
+        "dur_s": 3.6
+      },
+      {
+        "cue": 29,
+        "exp": "En esta imagen, el fluido gira en espiral.",
+        "obs": "en esta imagen el fluido gira en espiral.",
+        "exact": true,
+        "dur_s": 2.7
+      },
+      {
+        "cue": 30,
+        "exp": "Se dirige hacia el eje y se estira axialmente.",
+        "obs": "Se dirige hacia el eje y se estira axialmente.",
+        "exact": true,
+        "dur_s": 2.9
+      },
+      {
+        "cue": 31,
+        "exp": "el color naranja indica una mayor velocidad angular.",
+        "obs": "El color naranja indica una mayor velocidad angular.",
+        "exact": true,
+        "dur_s": 3.366625
+      },
+      {
+        "cue": 32,
+        "exp": "El resultado se refiere a las alternativas C y D,",
+        "obs": "El resultado se refiere a las alternatimas C y D.",
+        "exact": false,
+        "dur_s": 3.2666875
+      },
+      {
+        "cue": 33,
+        "exp": "no demuestra ruptura sin fuerza.",
+        "obs": "no demuestra rupturas sin fuerza.",
+        "exact": false,
+        "dur_s": 2.4666875
+      },
+      {
+        "cue": 34,
+        "exp": "Lean es un lenguaje de programación y asistente de demostración.",
+        "obs": "LIM es un lenguaje de programación y asistente de demostración.",
+        "exact": false,
+        "dur_s": 4.2
+      },
+      {
+        "cue": 35,
+        "exp": "Expresa teoremas y pruebas en un lenguaje formal;",
+        "obs": "expresa teoremas y pruebas en un lenguaje formal.",
+        "exact": true,
+        "dur_s": 3.2333125
+      },
+      {
+        "cue": 36,
+        "exp": "su núcleo comprueba que la prueba corresponda al enunciado.",
+        "obs": "Su núcleo comproba que la prueba corresponde al enunciado.",
+        "exact": false,
+        "dur_s": 3.1333125
+      },
+      {
+        "cue": 37,
+        "exp": "La carpeta de Navier–Stokes contiene más de",
+        "obs": "La carpeta de navíes TOX contiene más de...",
+        "exact": false,
+        "dur_s": 3.033375
+      },
+      {
+        "cue": 38,
+        "exp": "cuatrocientas veintinueve mil líneas de texto fuente",
+        "obs": "429.000 líneas de texto fuente.",
+        "exact": false,
+        "dur_s": 3.366625
+      },
+      {
+        "cue": 39,
+        "exp": "en ochocientos dieciséis archivos.",
+        "obs": "en 816 archivos.",
+        "exact": false,
+        "dur_s": 1.9666875
+      },
+      {
+        "cue": 40,
+        "exp": "Revisar y comprender esa construcción de forma humana",
+        "obs": "revisar y comprender esa construcción de forma humana.",
+        "exact": true,
+        "dur_s": 3.5
+      },
+      {
+        "cue": 41,
+        "exp": "es un desafío diferente de verificarla automáticamente.",
+        "obs": "es un desafío diferente de verificarla automáticamente.",
+        "exact": true,
+        "dur_s": 3.5
+      },
+      {
+        "cue": 42,
+        "exp": "Al veintitrés de diciembre, Clay reconoce los anuncios",
+        "obs": "Al 23 de diciembre, Clay reconoce los anuncios.",
+        "exact": false,
+        "dur_s": 3.2666875
+      },
+      {
+        "cue": 43,
+        "exp": "y mantiene el problema activo mientras estudia su alcance y aceptación.",
+        "obs": "y mantiene el problema activo mientras estudias o alcance y aceptación.",
+        "exact": false,
+        "dur_s": 4.4
+      },
+      {
+        "cue": 44,
+        "exp": "La distinción entre el caso con fuerza y el caso sin fuerza",
+        "obs": "la distinción entre el caso con fuerza y el caso sin fuerza.",
+        "exact": true,
+        "dur_s": 3.7333125
+      },
+      {
+        "cue": 45,
+        "exp": "es fundamental. ¿Conocían la diferencia?",
+        "obs": "es fundamental. ¿Conocían la diferencia?",
+        "exact": true,
+        "dur_s": 2.9666875
+      }
+    ],
+    "asr_medium": [
+      {
+        "cue": 1,
+        "exp": "¿Puede la velocidad de un fluido crecer sin límite",
+        "obs": "puede la velocidad de un fluido crecer sin límite.",
+        "exact": true,
+        "dur_s": 3.1666875
+      },
+      {
+        "cue": 3,
+        "exp": "de uno de los problemas del milenio: Navier–Stokes.",
+        "obs": "de uno de los problemas del milenio. Navié Stocks",
+        "exact": false,
+        "dur_s": 3.566625
+      },
+      {
+        "cue": 9,
+        "exp": "de velocidades vale cero. Un elemento puede deformarse",
+        "obs": "De velocidades vale cero. Un elemento puede deformarse.",
+        "exact": true,
+        "dur_s": 3.6
+      },
+      {
+        "cue": 11,
+        "exp": "Pero entonces, ¿por qué la viscosidad no alcanza",
+        "obs": "Pero entonces, ¿por qué la viscosidad no alcanza?",
+        "exact": true,
+        "dur_s": 3.3
+      },
+      {
+        "cue": 13,
+        "exp": "En este ejemplo exacto del flujo de corte,",
+        "obs": "En este ejemplo exacto del flujo de corte",
+        "exact": true,
+        "dur_s": 2.4666875
+      },
+      {
+        "cue": 16,
+        "exp": "Incluso si la energía total es finita, una región cada vez más pequeña",
+        "obs": "incluso si la energía total es finita, una región cada vez más pequeña.",
+        "exact": true,
+        "dur_s": 4.9666875
+      },
+      {
+        "cue": 22,
+        "exp": "otras dos admiten una fuerza externa y buscan un contraejemplo.",
+        "obs": "Otras dos admiten una fuerza externa y buscan un contra ejemplo.",
+        "exact": false,
+        "dur_s": 4.0
+      },
+      {
+        "cue": 23,
+        "exp": "Difieren también en el dominio espacial.",
+        "obs": "difieren también en el dominio espacial.",
+        "exact": true,
+        "dur_s": 2.9
+      },
+      {
+        "cue": 24,
+        "exp": "En septiembre de dos mil veintiséis, OpenAI anunció",
+        "obs": "En septiembre de 2026, OpenAI anunció.",
+        "exact": false,
+        "dur_s": 4.2
+      },
+      {
+        "cue": 25,
+        "exp": "una prueba y una formalización en Lean.",
+        "obs": "una prueba y una formalización en Ling.",
+        "exact": false,
+        "dur_s": 2.8333125
+      },
+      {
+        "cue": 26,
+        "exp": "Según el resultado, un fluido inicialmente en reposo,",
+        "obs": "Según el resultado, un fluido inicialmente en reposo.",
+        "exact": true,
+        "dur_s": 3.4
+      },
+      {
+        "cue": 32,
+        "exp": "El resultado se refiere a las alternativas C y D,",
+        "obs": "El resultado se refiere a las alternativas C y D.",
+        "exact": true,
+        "dur_s": 3.2666875
+      },
+      {
+        "cue": 33,
+        "exp": "no demuestra ruptura sin fuerza.",
+        "obs": "no demuestra ruptura sin fuerza.",
+        "exact": true,
+        "dur_s": 2.4666875
+      },
+      {
+        "cue": 34,
+        "exp": "Lean es un lenguaje de programación y asistente de demostración.",
+        "obs": "LIM es un lenguaje de programación y asistente de demostración.",
+        "exact": false,
+        "dur_s": 4.2
+      },
+      {
+        "cue": 36,
+        "exp": "su núcleo comprueba que la prueba corresponda al enunciado.",
+        "obs": "Su núcleo comprueba que la prueba corresponde al enunciado.",
+        "exact": false,
+        "dur_s": 3.1333125
+      },
+      {
+        "cue": 37,
+        "exp": "La carpeta de Navier–Stokes contiene más de",
+        "obs": "La carpeta de Navier Stocks contiene más de",
+        "exact": false,
+        "dur_s": 3.033375
+      },
+      {
+        "cue": 38,
+        "exp": "cuatrocientas veintinueve mil líneas de texto fuente",
+        "obs": "429.000 líneas de texto fuente.",
+        "exact": false,
+        "dur_s": 3.366625
+      },
+      {
+        "cue": 39,
+        "exp": "en ochocientos dieciséis archivos.",
+        "obs": "en 816 archivos.",
+        "exact": false,
+        "dur_s": 1.9666875
+      },
+      {
+        "cue": 42,
+        "exp": "Al veintitrés de diciembre, Clay reconoce los anuncios",
+        "obs": "Al 23 de diciembre, Clay reconoce los anuncios.",
+        "exact": false,
+        "dur_s": 3.2666875
+      },
+      {
+        "cue": 43,
+        "exp": "y mantiene el problema activo mientras estudia su alcance y aceptación.",
+        "obs": "y mantiene el problema activo mientras estudia su alcance y aceptación.",
+        "exact": true,
+        "dur_s": 4.4
+      }
+    ],
+    "dnsmos": {
+      "voice": {
+        "windows": 47,
+        "mean_SIG_BAK_OVRL": [
+          3.625028661403049,
+          4.145159897159692,
+          3.4063727205633656
+        ],
+        "p10_SIG_BAK_OVRL": [
+          3.5564630623407645,
+          4.087282577476932,
+          3.327589111805508
+        ]
+      },
+      "mix": {
+        "windows": 47,
+        "mean_SIG_BAK_OVRL": [
+          3.655674601691348,
+          3.3051089227275083,
+          2.9811207110498112
+        ],
+        "p10_SIG_BAK_OVRL": [
+          3.5920383373878404,
+          3.0788301167260235,
+          2.843269248439249
+        ]
+      },
+      "mix_degraded": {
+        "windows": 47,
+        "mean_SIG_BAK_OVRL": [
+          3.165563347342671,
+          1.4389091392897235,
+          1.6681739069534531
+        ],
+        "p10_SIG_BAK_OVRL": [
+          2.990022907234311,
+          1.3553095506999888,
+          1.5767321026165462
+        ]
+      },
+      "limitations": "DNSMOS P.835 sobre audio real; no acredita por sí solo timbre masculino, acento ni género musical. Sin escucha humana."
+    },
+    "clap": {
+      "labels": [
+        "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "instrumental acoustic classical orchestral music",
+        "sad slow acoustic piano music",
+        "a man speaking alone without music",
+        "a woman speaking alone without music",
+        "a male narrator speaking over electronic instrumental background music",
+        "a female narrator speaking over electronic instrumental background music",
+        "no speech or music, environmental noise"
+      ],
+      "results": {
+        "mix": [
+          {
+            "window_start_s": 2,
+            "ranking": [
+              {
+                "label": "a male narrator speaking over electronic instrumental background music",
+                "score": 0.9867246747016907
+              },
+              {
+                "label": "a female narrator speaking over electronic instrumental background music",
+                "score": 0.010921952314674854
+              },
+              {
+                "label": "a man speaking alone without music",
+                "score": 0.0011169814970344305
+              },
+              {
+                "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+                "score": 0.0010212259367108345
+              },
+              {
+                "label": "instrumental acoustic classical orchestral music",
+                "score": 0.00011875978816533461
+              },
+              {
+                "label": "a woman speaking alone without music",
+                "score": 5.9561978559941053e-05
+              },
+              {
+                "label": "no speech or music, environmental noise",
+                "score": 2.1569883756455965e-05
+              },
+              {
+                "label": "sad slow acoustic piano music",
+                "score": 1.533082286186982e-05
+              }
+            ]
+          },
+          {
+            "window_start_s": 22,
+            "ranking": [
+              {
+                "label": "a male narrator speaking over electronic instrumental background music",
+                "score": 0.9834073185920715
+              },
+              {
+                "label": "a female narrator speaking over electronic instrumental background music",
+                "score": 0.014359342865645885
+              },
+              {
+                "label": "a man speaking alone without music",
+                "score": 0.0017250957898795605
+              },
+              {
+                "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+                "score": 0.00024697851040400565
+              },
+              {
+                "label": "a woman speaking alone without music",
+                "score": 0.00010499149357201532
+              },
+              {
+                "label": "instrumental acoustic classical orchestral music",
+                "score": 9.24978667171672e-05
+              },
+              {
+                "label": "no speech or music, environmental noise",
+                "score": 4.79123555123806e-05
+              },
+              {
+                "label": "sad slow acoustic piano music",
+                "score": 1.5901265214779414e-05
+              }
+            ]
+          },
+          {
+            "window_start_s": 42,
+            "ranking": [
+              {
+                "label": "a male narrator speaking over electronic instrumental background music",
+                "score": 0.9894776940345764
+              },
+              {
+                "label": "a female narrator speaking over electronic instrumental background music",
+                "score": 0.007069077342748642
+              },
+              {
+                "label": "a man speaking alone without music",
+                "score": 0.002363363979384303
+              },
+              {
+                "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+                "score": 0.0008434210321865976
+              },
+              {
+                "label": "a woman speaking alone without music",
+                "score": 9.290930029237643e-05
+              },
+              {
+                "label": "instrumental acoustic classical orchestral music",
+                "score": 9.198157204082236e-05
+              },
+              {
+                "label": "no speech or music, environmental noise",
+                "score": 4.742867895402014e-05
+              },
+              {
+                "label": "sad slow acoustic piano music",
+                "score": 1.4174577700032387e-05
+              }
+            ]
+          },
+          {
+            "window_start_s": 62,
+            "ranking": [
+              {
+                "label": "a male narrator speaking over electronic instrumental background music",
+                "score": 0.9782177209854126
+              },
+              {
+                "label": "a female narrator speaking over electronic instrumental background music",
+                "score": 0.02024189569056034
+              },
+              {
+                "label": "a man speaking alone without music",
+                "score": 0.001082983915694058
+              },
+              {
+                "label": "instrumental acoustic classical orchestral music",
+                "score": 0.0001888036058517173
+              },
+              {
+                "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+                "score": 0.00015483770403079689
+              },
+              {
+                "label": "a woman speaking alone without music",
+                "score": 7.857463788241148e-05
+              },
+              {
+                "label": "no speech or music, environmental noise",
+                "score": 2.4022212528507225e-05
+              },
+              {
+                "label": "sad slow acoustic piano music",
+                "score": 1.1271940820734017e-05
+              }
+            ]
+          }
+        ]
+      },
+      "limitations": "Clasificador de similitud texto-audio, resultados dependen de etiquetas. No certifica acento, voz natural ni licencia; sin escucha humana."
+    },
+    "music": [
+      {
+        "window_start_s": 16,
+        "ranking": [
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.9724416136741638
+          },
+          {
+            "label": "upbeat rock guitar instrumental",
+            "score": 0.02618039958178997
+          },
+          {
+            "label": "ambient electronic drone music",
+            "score": 0.0006691139424219728
+          },
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.0005882205441594124
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 9.822327410802245e-05
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 2.2458145394921303e-05
+          }
+        ]
+      },
+      {
+        "window_start_s": 36,
+        "ranking": [
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.9602044224739075
+          },
+          {
+            "label": "upbeat rock guitar instrumental",
+            "score": 0.037420522421598434
+          },
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.001158806961029768
+          },
+          {
+            "label": "ambient electronic drone music",
+            "score": 0.0011528183240443468
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 4.1788625821936876e-05
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 2.1655723685398698e-05
+          }
+        ]
+      },
+      {
+        "window_start_s": 56,
+        "ranking": [
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.9622697830200195
+          },
+          {
+            "label": "upbeat rock guitar instrumental",
+            "score": 0.036443788558244705
+          },
+          {
+            "label": "ambient electronic drone music",
+            "score": 0.0006887066410854459
+          },
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.0005017584771849215
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 7.369756349362433e-05
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 2.225194839411415e-05
+          }
+        ]
+      },
+      {
+        "window_start_s": 76,
+        "ranking": [
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.9084148406982422
+          },
+          {
+            "label": "upbeat rock guitar instrumental",
+            "score": 0.08748670667409897
+          },
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.0020899877417832613
+          },
+          {
+            "label": "ambient electronic drone music",
+            "score": 0.0017982050776481628
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.00016794618568383157
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 4.21866679971572e-05
+          }
+        ]
+      }
+    ],
+    "context_final": [
+      {
+        "cue": 3,
+        "expected": "de uno de los problemas del milenio: Navier–Stokes.",
+        "context": "Matemática aplicada: Navier–Stokes, Lean, Euler, viscosidad, Clay Mathematics Institute, formalización.",
+        "observed": "De uno de los problemas del milenio. Navier–Stokes."
+      },
+      {
+        "cue": 3,
+        "expected": "de uno de los problemas del milenio: Navier–Stokes.",
+        "context": "Lenguaje Lean, OpenAI, ecuaciones de Navier-Stokes, problemas del milenio.",
+        "observed": "de uno de los problemas del milenio Navier-Stokes"
+      },
+      {
+        "cue": 25,
+        "expected": "una prueba y una formalización en Lean.",
+        "context": "Matemática aplicada: Navier–Stokes, Lean, Euler, viscosidad, Clay Mathematics Institute, formalización.",
+        "observed": "Una prueba y una formalización en Lean."
+      },
+      {
+        "cue": 25,
+        "expected": "una prueba y una formalización en Lean.",
+        "context": "Lenguaje Lean, OpenAI, ecuaciones de Navier-Stokes, problemas del milenio.",
+        "observed": "Una prueba y una formalización en Lean."
+      },
+      {
+        "cue": 34,
+        "expected": "Lean es un lenguaje de programación y asistente de demostración.",
+        "context": "Matemática aplicada: Navier–Stokes, Lean, Euler, viscosidad, Clay Mathematics Institute, formalización.",
+        "observed": "Lean es un lenguaje de programación y asistente de demostración."
+      },
+      {
+        "cue": 34,
+        "expected": "Lean es un lenguaje de programación y asistente de demostración.",
+        "context": "Lenguaje Lean, OpenAI, ecuaciones de Navier-Stokes, problemas del milenio.",
+        "observed": "Lean es un lenguaje de programación y asistente de demostración."
+      },
+      {
+        "cue": 37,
+        "expected": "La carpeta de Navier–Stokes contiene más de",
+        "context": "Matemática aplicada: Navier–Stokes, Lean, Euler, viscosidad, Clay Mathematics Institute, formalización.",
+        "observed": "La carpeta de Navier–Stokes contiene más de..."
+      },
+      {
+        "cue": 37,
+        "expected": "La carpeta de Navier–Stokes contiene más de",
+        "context": "Lenguaje Lean, OpenAI, ecuaciones de Navier-Stokes, problemas del milenio.",
+        "observed": "La carpeta de Navier-Stokes contiene más de..."
+      }
+    ],
+    "limitations": "ASR es evidencia complementaria: no escucha humana ni WER cero. Coincidencia de hash del AAC codificado y señal decodificada entre preqa, candidato y corrección."
+  },
+  "media_limits": "Buffer IG 3s–15 min, TikTok 3s–10 min, 9:16 1080×1920. Audio nominal AAC 128k; ffprobe observa 136518 b/s. Confirmar aceptación por integración y envío automático."
+}
