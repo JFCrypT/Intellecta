@@ -1,0 +1,68 @@
+{
+  "id": "CS017",
+  "version": "v1.2",
+  "laminas": 8,
+  "fecha": "2026-12-23",
+  "hora_envio_AR": "01:06",
+  "aprobacion": "2026-12-23T01:04:50-03:00",
+  "caption": "¿Cómo usar GNU Octave para analizar circuitos y diseñar sistemas de control?\n\nRepasá modelos RC y RLC, respuestas al escalón, diagramas de Bode y lugar de las raíces. Con rlocus y las condiciones de fase y módulo podés estudiar cómo cambia la estabilidad al variar la ganancia K.\n\nGuardá la guía para tu próximo ejercicio.\n\n#Intellecta #GNUOctave #Circuitos #TeoríaDeControl #IngenieríaElectrónica",
+  "instagram": {
+    "url": "https://www.instagram.com/p/DhRu0pJEcnV/",
+    "estado": "publicado_verificado",
+    "ai_content_visible": true,
+    "laminas_verificadas": 8,
+    "buffer": "Sent"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722346281561066773",
+    "estado": "publicado_verificado_nativamente",
+    "visibilidad": "Everyone",
+    "ai_generated_configurado": true,
+    "laminas_preenvio": 8,
+    "buffer_ultimo_estado": "Sending; publicación pública nativa comprobada"
+  },
+  "medio": "Buffer Free",
+  "sin_duplicar": true,
+  "archivos": [
+    {
+      "nombre": "CS017_01.png",
+      "sha256": "c057c208f5455808c410081df06b744723c306a1e5ea99889fe8b9b0416458c4",
+      "bytes": 90664
+    },
+    {
+      "nombre": "CS017_02.png",
+      "sha256": "e1366cbd2a1623dab89cb0743ded806941901eb034b464a665867386cc67a69b",
+      "bytes": 74662
+    },
+    {
+      "nombre": "CS017_03.png",
+      "sha256": "8dd556072f953d3b09e9f0600b71bfbccfde399b38617bf9059620bbf1526d29",
+      "bytes": 84947
+    },
+    {
+      "nombre": "CS017_04.png",
+      "sha256": "9b15d59d78cf9d12b95a21a06093130bc7fac401204c5b79c157eb85732c4eb4",
+      "bytes": 91174
+    },
+    {
+      "nombre": "CS017_05.png",
+      "sha256": "692e61c7fb73e2212bc7e15917b7129c91b8edb46d0ec778b0f58fa48ed5ef95",
+      "bytes": 98878
+    },
+    {
+      "nombre": "CS017_06.png",
+      "sha256": "84f8fe55e78a184a1af35f29f3c80737e5e3ba13261bacd34eb7628d2e5d10a8",
+      "bytes": 99324
+    },
+    {
+      "nombre": "CS017_07.png",
+      "sha256": "f2cd609fb59470eeb9b3325cdebeab0256538ab4ff10e0a678c5f31eec5b97d0",
+      "bytes": 91326
+    },
+    {
+      "nombre": "CS017_08.png",
+      "sha256": "357afff9af738380e65f71671974afbaf6b2a9ecebb5dcdc492efa86d538f448",
+      "bytes": 116742
+    }
+  ]
+}
