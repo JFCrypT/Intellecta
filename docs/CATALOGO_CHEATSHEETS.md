@@ -4,7 +4,7 @@ Decisión del propietario, 22/12/2026 16:02 AR: incorporar imágenes educativas 
 
 ## Prioridad vigente · 23/12/2026
 
-EP014 publicado en ambas redes. CS019 «Lean: programación matemática y demostración formal» v1.0: siete láminas 1080×1350, ejemplos propios ejecutados en Lean 4.37.1, controles correctos y negativos superados. [QA y manifiesto](../cheatsheets/CS019/QA.md). Aprobadas visualmente y tras cotejo final teórico/práctico PASS; [publicadas en ambas redes](../cheatsheets/CS019/PUBLICACION.json) el 23/12/2026. 19 fichas aprobadas, seis publicadas, 13 en reserva. CS019 cierra el ciclo anterior; retomar EP013 → EP012 → EP008 y luego CS004. Mantener el orden de videos y la política gráfica sin música.
+EP014 publicado en ambas redes. CS019 «Lean: programación matemática y demostración formal» v1.0: siete láminas 1080×1350, ejemplos propios ejecutados en Lean 4.37.1, controles correctos y negativos superados. [QA y manifiesto](../cheatsheets/CS019/QA.md). Aprobadas visualmente y tras cotejo final teórico/práctico PASS; [publicadas en ambas redes](../cheatsheets/CS019/PUBLICACION.json) el 23/12/2026. 19 fichas aprobadas, seis publicadas, 13 en reserva. CS019 cierra el ciclo anterior; retomar EP013 → EP037 → EP012 y luego CS004; continuar con EP008. Mantener el orden de videos y la política gráfica sin música.
 
 ## Ritmo y flujo
 
