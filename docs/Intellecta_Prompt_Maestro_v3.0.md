@@ -6,6 +6,8 @@
 
 Decisión del propietario posterior a la consolidación del 21/12; prevalece sobre instrucciones históricas en caso de conflicto.
 
+**Formatos complementarios:** 23/12/2026, 19:24 AR: diferenciar formatos cuando coincida el tema. El cheat sheet es consulta rápida (fórmulas, tablas, esquemas, procedimiento); el video explica el fenómeno, una simulación, mecanismo o aplicación dinámica. Evitar repetir la misma exposición en ambos medios. Ejemplo: CS PWM explica duty cycle y fórmulas; video PWM ilustra el efecto sobre una carga con modelo y límites explícitos. Conservar catálogo, cadencia y piezas publicadas; no modificar versiones aprobadas sin necesidad.
+
 **Actualización editorial:** 23/12/2026 19:17 AR: tras el análisis de métricas, el propietario añadió dos videos, EP039 «Transformada de Fourier y FFT» y EP040 «Euler frente a Runge–Kutta de orden cuatro», en ese orden inmediatamente después de EP038 AES y antes de EP009 PWM. Mantener el resto del itinerario, cadencia 3+1 y aprobación previa de fotogramas. No iniciar antes de su turno. Las otras tres sugerencias (Bode/márgenes, transformada Z, ML-KEM) quedan sin aprobación editorial, fuera de cola.
 
 **Actualización editorial:** 23/12/2026, 19:01 AR: el propietario añadió EP038 «Algoritmo AES» inmediatamente después de EP008 Diffie–Hellman, antes de EP009 PWM. Es adicional al hito original de 29, cuenta para lotes de cinco; conservar orden relativo restante, cadencia 3+1 y aprobación visual previa. EP013 Riemann recibió aprobación visual explícita de sus nueve fotogramas v1.0 a las 19:01 AR; iniciar producción autónoma de esa versión.
