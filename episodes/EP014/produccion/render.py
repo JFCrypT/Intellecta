@@ -173,11 +173,13 @@ def frame(i,u=.75):
         center(d,y+320,'Espacio 3D o dominio periódico',31,MUTED)
     elif i==7:
       center(d,545,'8 DE SEPTIEMBRE DE 2026',34,CYAN,True)
-      vortex(d,(85,630,935,1000),u)
-      center(d,1030,'Esquema conceptual de un vórtice',31,MUTED)
-      panel(d,(85,1110,935,1440))
-      for j,(s,c) in enumerate([('OpenAI: prueba y formalización Lean',CYAN),('Parte de un fluido en reposo',WHITE),('Fuerza externa suave · energía finita',WHITE),('Ruptura en tiempo finito (C y D)',AMBER)]):
-        center(d,1140+j*66,s,32,c,j==0)
+      # Cita visual de la visualización primaria: marco y escala sin editar la obra.
+      fig=Image.open(ASSETS/'vortice_openai.png').convert('RGB')
+      fig.thumbnail((710,710),Image.Resampling.LANCZOS)
+      im.paste(fig,(510-fig.width//2,610))
+      center(d,1332,'Visualización original: OpenAI (08/09/2026)',30,MUTED)
+      center(d,1380,'Espiral hacia el eje · estiramiento axial',35,CYAN,True)
+      center(d,1430,'Fuerza externa suave · energía finita',31,AMBER)
     elif i==8:
       panel(d,(85,545,935,825))
       center(d,570,'429.279 líneas',78,AMBER,True)
