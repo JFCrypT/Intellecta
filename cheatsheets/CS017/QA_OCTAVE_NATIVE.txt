@@ -18,6 +18,19 @@ p =
   -1 - 1i
 
 ans = 1
+K=0.5, xi=1.414214
+  -1.7071
+  -0.2929
+K=1, xi=1.000000
+  -1
+  -1
+K=2, xi=0.707107
+  -1 + 1i
+  -1 - 1i
+K=8, xi=0.353553
+  -1.0000 + 2.6458i
+  -1.0000 - 2.6458i
+Pares de polos del lugar calculados: 320
 NATIVE_NUMERIC_QA_PASS
 
 exit_code=0

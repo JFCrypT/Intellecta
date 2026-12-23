@@ -1,0 +1,4 @@
+Muestras: 1000
+Error maximo: 2.68043068e-07
+
+  "XCOS PASS"

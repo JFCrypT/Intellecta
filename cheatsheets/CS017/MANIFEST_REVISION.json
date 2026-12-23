@@ -1,36 +1,46 @@
 {
   "id": "CS017",
-  "version": "v1.0",
+  "version": "v1.1",
   "archivos": [
     {
       "nombre": "CS017_01.png",
-      "sha256": "479eaedfc31993ca39598640ef7ebe43a83e069efc62f2afa97c291757680133",
-      "bytes": 90670
+      "sha256": "c057c208f5455808c410081df06b744723c306a1e5ea99889fe8b9b0416458c4",
+      "bytes": 90664
     },
     {
       "nombre": "CS017_02.png",
-      "sha256": "860e44b305b334b68e7c593d386116a826f7e6f440ac8116d8c68cc7af4f73fc",
+      "sha256": "e1366cbd2a1623dab89cb0743ded806941901eb034b464a665867386cc67a69b",
       "bytes": 74662
     },
     {
       "nombre": "CS017_03.png",
-      "sha256": "341b8cd9dbbfef9f32ef4db101b02b5492d037f88f12a08e51fee511ea088752",
-      "bytes": 84941
+      "sha256": "8dd556072f953d3b09e9f0600b71bfbccfde399b38617bf9059620bbf1526d29",
+      "bytes": 84947
     },
     {
       "nombre": "CS017_04.png",
-      "sha256": "8066ed9c45729acab097c2c02196a55bc3d9b8d7ea82c58b6b508483949d45a4",
-      "bytes": 91183
+      "sha256": "9b15d59d78cf9d12b95a21a06093130bc7fac401204c5b79c157eb85732c4eb4",
+      "bytes": 91174
     },
     {
       "nombre": "CS017_05.png",
-      "sha256": "9385cdd3f49ba1c982905177adadafb479828665e7cb52733b396f50ab467a98",
-      "bytes": 98880
+      "sha256": "692e61c7fb73e2212bc7e15917b7129c91b8edb46d0ec778b0f58fa48ed5ef95",
+      "bytes": 98878
     },
     {
       "nombre": "CS017_06.png",
-      "sha256": "970651636813863ae09bf1c7f6ef868b2e944964be7ef6f141225d4f9131c5a6",
-      "bytes": 98926
+      "sha256": "84f8fe55e78a184a1af35f29f3c80737e5e3ba13261bacd34eb7628d2e5d10a8",
+      "bytes": 99324
+    },
+    {
+      "nombre": "CS017_07.png",
+      "sha256": "49c2b360362995a7c62e2d3d0f1820f522799755038235557019895c03c24ed6",
+      "bytes": 83567
+    },
+    {
+      "nombre": "CS017_08.png",
+      "sha256": "d2468d89ae0863e10aa2e0fd8cae8ceee01bf0d25b250c62dd4e7deb60a3483e",
+      "bytes": 118286
     }
   ]
 }

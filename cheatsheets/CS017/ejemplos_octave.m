@@ -66,4 +66,7 @@ end
 grid on; hold off;
 legend('K=0.5','K=2','K=8');
 figure;
-rlocus(G); grid on;
+rlocus(G,0.025,0,8); grid on;
+for k = [0.5 1 2 8]
+  pole(feedback(k*G,1))
+end

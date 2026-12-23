@@ -52,5 +52,12 @@
       "sobreimpulso_muestreado_pct": 30.500192540733927
     }
   },
-  "pngs": 6
+  "rlocus": {
+    "pares_nativos": 320,
+    "ganancia_min": -0.0,
+    "ganancia_max_muestreada": 7.974921630094045,
+    "max_error_raices": 9.155133597044475e-16,
+    "ruptura_K": 1.0
+  },
+  "pngs": 8
 }
