@@ -1,0 +1,72 @@
+[
+  {
+    "cue": 6,
+    "exp": "de sumar las atracciones de los otros dos.",
+    "obs": "de sumar las atracciones de los otros dos.",
+    "exact": true,
+    "dur_s": 2.8666875
+  },
+  {
+    "cue": 7,
+    "exp": "Las ecuaciones son diferenciales, no lineales y acopladas.",
+    "obs": "Las ecuaciones son diferenciales, no lineales y acopladas.",
+    "exact": true,
+    "dur_s": 4.4
+  },
+  {
+    "cue": 10,
+    "exp": "en sentidos opuestos, solo una diezmilésima del radio.",
+    "obs": "en sentidos opuestos, solo una diezmilésima del radio.",
+    "exact": true,
+    "dur_s": 4.5
+  },
+  {
+    "cue": 15,
+    "exp": "En veinticuatro unidades de tiempo,",
+    "obs": "en 24 unidades de tiempo.",
+    "exact": false,
+    "dur_s": 1.9
+  },
+  {
+    "cue": 16,
+    "exp": "crece unas veintinueve mil veces. No es azar ni un fallo de cálculo.",
+    "obs": "Crece unas 29.000 veces. No es azar ni un fallo de cálculo.",
+    "exact": false,
+    "dur_s": 5.033375
+  },
+  {
+    "cue": 17,
+    "exp": "Pero no todo es caos. Chenciner y Montgomery",
+    "obs": "Pero no todo es caos. Chenziner y Montgomery.",
+    "exact": false,
+    "dur_s": 3.566625
+  },
+  {
+    "cue": 18,
+    "exp": "demostraron una órbita periódica en forma de ocho,",
+    "obs": "demostraron una órbita periódica en forma de 8.",
+    "exact": false,
+    "dur_s": 2.8666875
+  },
+  {
+    "cue": 19,
+    "exp": "donde tres masas iguales recorren la misma curva.",
+    "obs": "donde tres masas iguales recorren la misma curva.",
+    "exact": true,
+    "dur_s": 3.0333125
+  },
+  {
+    "cue": 21,
+    "exp": "Sí existen soluciones particulares y podemos simular.",
+    "obs": "si existen soluciones particulares y podemos simular.",
+    "exact": true,
+    "dur_s": 3.6
+  },
+  {
+    "cue": 22,
+    "exp": "La sensibilidad limita la predicción a largo plazo. ¿Conocías la órbita en ocho?",
+    "obs": "La sensibilidad limita la previsión a largo plazo. ¿Conocías la órbita en 8?",
+    "exact": false,
+    "dur_s": 5.733375
+  }
+]

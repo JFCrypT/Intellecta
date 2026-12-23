@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:03,067
+¿Por qué un tercer cuerpo
+puede alterar toda la predicción?
+
+2
+00:00:03,067 --> 00:00:08,400
+Tres masas, una misma ley gravitatoria
+y trayectorias sorprendentes.
+
+3
+00:00:08,400 --> 00:00:12,133
+Con dos cuerpos podemos resolver
+analíticamente su movimiento relativo.
+
+4
+00:00:12,133 --> 00:00:16,333
+En este caso circular, ambos giran
+alrededor de su centro de masa.
+
+5
+00:00:16,333 --> 00:00:19,300
+Con tres cuerpos, cada
+aceleración resulta
+
+6
+00:00:19,300 --> 00:00:22,167
+de sumar las atracciones
+de los otros dos.
+
+7
+00:00:22,167 --> 00:00:26,567
+Las ecuaciones son diferenciales,
+no lineales y acopladas.
+
+8
+00:00:26,567 --> 00:00:30,767
+¿Y si cambiamos un poco el inicio?
+Dos triángulos casi idénticos,
+
+9
+00:00:30,767 --> 00:00:34,700
+con iguales masas y velocidades.
+Desplazamos dos cuerpos
+
+10
+00:00:34,700 --> 00:00:39,200
+en sentidos opuestos, solo
+una diezmilésima del radio.
+
+11
+00:00:39,200 --> 00:00:42,667
+Las dos simulaciones siguen
+exactamente las mismas ecuaciones.
+
+12
+00:00:42,667 --> 00:00:48,067
+Sin perturbación, el triángulo rota
+rígidamente. Con la perturbación,
+
+13
+00:00:48,067 --> 00:00:51,567
+la configuración se deforma
+y las trayectorias divergen.
+
+14
+00:00:51,567 --> 00:00:54,933
+Medimos la norma de la
+diferencia entre posiciones.
+
+15
+00:00:54,933 --> 00:00:56,833
+En veinticuatro unidades de tiempo,
+
+16
+00:00:56,833 --> 00:01:01,867
+crece unas veintinueve mil veces.
+No es azar ni un fallo de cálculo.
+
+17
+00:01:01,867 --> 00:01:05,433
+Pero no todo es caos.
+Chenciner y Montgomery
+
+18
+00:01:05,433 --> 00:01:08,300
+demostraron una órbita
+periódica en forma de ocho,
+
+19
+00:01:08,300 --> 00:01:11,333
+donde tres masas iguales
+recorren la misma curva.
+
+20
+00:01:11,333 --> 00:01:13,533
+No hay una fórmula general simple.
+
+21
+00:01:13,533 --> 00:01:17,133
+Sí existen soluciones
+particulares y podemos simular.
+
+22
+00:01:17,133 --> 00:01:22,867
+La sensibilidad limita la predicción a
+largo plazo. ¿Conocías la órbita en ocho?

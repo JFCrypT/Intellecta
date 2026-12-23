@@ -1,0 +1,254 @@
+{
+  "frame_count": 2486,
+  "duration_s": 82.86666666666666,
+  "scene_groups": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8
+  ],
+  "music": "Voltaic - Kevin MacLeod",
+  "music_offset_s": 16,
+  "active_ratio_dB": 22.020856857299805,
+  "max_abs": 0.8297785520553589,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 92,
+      "voice_start_s": 0.06,
+      "voice_end_s": 2.94,
+      "text": "¿Por qué un tercer cuerpo puede alterar toda la predicción?",
+      "sha256": "036c7d6a97f9576aecd741949c12c8a13a3776f0193b8188a37c5fdc9acc4d4c"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 92,
+      "last_frame_exclusive": 252,
+      "voice_start_s": 3.126666666666667,
+      "voice_end_s": 8.166666666666666,
+      "text": "Tres masas, una misma ley gravitatoria y trayectorias sorprendentes.",
+      "sha256": "f71dbd8da693391c7dd79700063b14442056a376f7e6c57462f9fc3df1c4035f"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 252,
+      "last_frame_exclusive": 364,
+      "voice_start_s": 8.46,
+      "voice_end_s": 12.02,
+      "text": "Con dos cuerpos podemos resolver analíticamente su movimiento relativo.",
+      "sha256": "61455a7cde6d3efe654e2a3bba46c0ba3a89b5c03464ac258ebb34ca2e6fd27b"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 364,
+      "last_frame_exclusive": 490,
+      "voice_start_s": 12.193333333333333,
+      "voice_end_s": 16.093333333333334,
+      "text": "En este caso circular, ambos giran alrededor de su centro de masa.",
+      "sha256": "f48231ef0d2b7bd4c49d04a7325ad7d2f8c4cffce0fd5e534d203cf73c7039eb"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 490,
+      "last_frame_exclusive": 579,
+      "voice_start_s": 16.39333333333333,
+      "voice_end_s": 19.173333333333332,
+      "text": "Con tres cuerpos, cada aceleración resulta",
+      "sha256": "87dfc5aab2a8b51fa4922731e4917bb9747e45e9fdabc6e81796019edde9bc48"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 579,
+      "last_frame_exclusive": 665,
+      "voice_start_s": 19.36,
+      "voice_end_s": 22.04,
+      "text": "de sumar las atracciones de los otros dos.",
+      "sha256": "7494cb20ba0feaf51b17a8bc5078a85a59e61261382efcda592fda1300e81cdb"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 665,
+      "last_frame_exclusive": 797,
+      "voice_start_s": 22.226666666666667,
+      "voice_end_s": 26.346666666666668,
+      "text": "Las ecuaciones son diferenciales, no lineales y acopladas.",
+      "sha256": "eb39e8d36526763732cac37001a68e0b9464c71ac17c1f0b4536b5f1fb70f19e"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 797,
+      "last_frame_exclusive": 923,
+      "voice_start_s": 26.626666666666665,
+      "voice_end_s": 30.666666666666664,
+      "text": "¿Y si cambiamos un poco el inicio? Dos triángulos casi idénticos,",
+      "sha256": "51cf98607f7812d5848980c863dc660a99b2426322bc1e155e03ccc5c10c3ce3"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 923,
+      "last_frame_exclusive": 1041,
+      "voice_start_s": 30.826666666666664,
+      "voice_end_s": 34.586666666666666,
+      "text": "con iguales masas y velocidades. Desplazamos dos cuerpos",
+      "sha256": "51a07b21c0f344df38b2c1e0883b12ca5e0ca318ac2e0a39b9a47ce51b5e8d96"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1041,
+      "last_frame_exclusive": 1176,
+      "voice_start_s": 34.760000000000005,
+      "voice_end_s": 38.980000000000004,
+      "text": "en sentidos opuestos, solo una diezmilésima del radio.",
+      "sha256": "68af20128404defae43c4f43d1b688be6a07b8e67c3b2c8781ee9c83f13e1ccd"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1176,
+      "last_frame_exclusive": 1280,
+      "voice_start_s": 39.260000000000005,
+      "voice_end_s": 42.56,
+      "text": "Las dos simulaciones siguen exactamente las mismas ecuaciones.",
+      "sha256": "e96bce34b36c42092173d302cabacd199fb986e981f4fe9913c40b8e8ff2eff7"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1280,
+      "last_frame_exclusive": 1442,
+      "voice_start_s": 42.72666666666667,
+      "voice_end_s": 47.96666666666666,
+      "text": "Sin perturbación, el triángulo rota rígidamente. Con la perturbación,",
+      "sha256": "a0bfc154295245957d93abdbb8372089be809947171c3e2167add34f560da280"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1442,
+      "last_frame_exclusive": 1547,
+      "voice_start_s": 48.12666666666667,
+      "voice_end_s": 51.34666666666667,
+      "text": "la configuración se deforma y las trayectorias divergen.",
+      "sha256": "c3b659e1d7a04bf2d37848a5b2235eefec48c9f5bfb0c9ca5e6cd11227d5210c"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1547,
+      "last_frame_exclusive": 1648,
+      "voice_start_s": 51.62666666666667,
+      "voice_end_s": 54.80666666666667,
+      "text": "Medimos la norma de la diferencia entre posiciones.",
+      "sha256": "f37d2e048a64ee2a91930b6344c1b42271fd5025661294222867ecd750cd9579"
+    },
+    {
+      "cue": 15,
+      "scene": 6,
+      "first_frame": 1648,
+      "last_frame_exclusive": 1705,
+      "voice_start_s": 54.99333333333333,
+      "voice_end_s": 56.71333333333333,
+      "text": "En veinticuatro unidades de tiempo,",
+      "sha256": "edcbbfee7216105916463bc6f12437cf53769ea3fcdd715ab1c22e623093a476"
+    },
+    {
+      "cue": 16,
+      "scene": 6,
+      "first_frame": 1705,
+      "last_frame_exclusive": 1856,
+      "voice_start_s": 56.89333333333334,
+      "voice_end_s": 61.63333333333333,
+      "text": "crece unas veintinueve mil veces. No es azar ni un fallo de cálculo.",
+      "sha256": "9b6073c05b49f727a247d6d260af9fefd9e973ec68846495f5f4ae2f7b4294a1"
+    },
+    {
+      "cue": 17,
+      "scene": 7,
+      "first_frame": 1856,
+      "last_frame_exclusive": 1963,
+      "voice_start_s": 61.92666666666667,
+      "voice_end_s": 65.30666666666667,
+      "text": "Pero no todo es caos. Chenciner y Montgomery",
+      "sha256": "86d53879e69ed2a536da87da1b88ac97d3e77a1b20ff12c28e10ae4da1adec50"
+    },
+    {
+      "cue": 18,
+      "scene": 7,
+      "first_frame": 1963,
+      "last_frame_exclusive": 2049,
+      "voice_start_s": 65.49333333333334,
+      "voice_end_s": 68.17333333333333,
+      "text": "demostraron una órbita periódica en forma de ocho,",
+      "sha256": "b6c6657d2a7fb6212c70f5eea9b41b940eaa710b9433af05ac6a9364c5ace752"
+    },
+    {
+      "cue": 19,
+      "scene": 7,
+      "first_frame": 2049,
+      "last_frame_exclusive": 2140,
+      "voice_start_s": 68.36,
+      "voice_end_s": 71.1,
+      "text": "donde tres masas iguales recorren la misma curva.",
+      "sha256": "855f7e74e26a6a98b642893dc3ccf239aa33e72e520d43c056ef11299cbfe387"
+    },
+    {
+      "cue": 20,
+      "scene": 8,
+      "first_frame": 2140,
+      "last_frame_exclusive": 2206,
+      "voice_start_s": 71.39333333333333,
+      "voice_end_s": 73.43333333333332,
+      "text": "No hay una fórmula general simple.",
+      "sha256": "3830720edd33e26d0c928dc4d39bc6c8973bce276290124342df991d4dd3b276"
+    },
+    {
+      "cue": 21,
+      "scene": 8,
+      "first_frame": 2206,
+      "last_frame_exclusive": 2314,
+      "voice_start_s": 73.59333333333333,
+      "voice_end_s": 77.01333333333334,
+      "text": "Sí existen soluciones particulares y podemos simular.",
+      "sha256": "173ff77cae87723fde07a8d51a247ae9f812ebe269dcb4538e40ad4c9191e316"
+    },
+    {
+      "cue": 22,
+      "scene": 8,
+      "first_frame": 2314,
+      "last_frame_exclusive": 2486,
+      "voice_start_s": 77.19333333333334,
+      "voice_end_s": 82.63333333333334,
+      "text": "La sensibilidad limita la predicción a largo plazo. ¿Conocías la órbita en ocho?",
+      "sha256": "0602908ea2b34c8194e0b2e771d6c48cd055cb19a7af5f5d2c25163394d65759"
+    }
+  ]
+}
