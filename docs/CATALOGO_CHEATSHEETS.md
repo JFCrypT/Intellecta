@@ -2,6 +2,10 @@
 
 Decisión del propietario, 22/12/2026 16:02 AR: incorporar imágenes educativas tipo cheat sheet, en ciclo de tres videos y una pieza gráfica, además del catálogo de episodios. Referencia de formato: [Electrical with Upendra, guía de amplificadores operacionales](https://www.instagram.com/p/Dg9dYP4hB12/) (publicación del 14/12/2026, vista el 22/12). Usar la idea de lámina de consulta por bloques (diagrama, fórmula, propiedad, uso), no copiar arte, circuitos ni diseño de terceros: comprobar cada conexión, hipótesis y ecuación de forma independiente.
 
+## Prioridad vigente · 23/12/2026
+
+Después de cerrar y publicar EP014, crear CS019 «Lean: programación matemática y demostración formal», con ejemplos de código ejecutados y explicación del núcleo, tácticas, objetivos y Mathlib. Mostrar al propietario antes de publicar; CS019 ocupa el próximo turno de una ficha tras tres videos, CS004 queda en reserva para el siguiente turno. Mantener el orden de videos y la política gráfica sin música.
+
 ## Ritmo y flujo
 
 **23/12/2026, 06:22 AR — automatización prioritaria de cheat sheets:** constatada la ausencia de una vía automática verificada, gratuita y compatible con carruseles de fotos con synthwave elegida sin repeticiones en ambas plataformas, el propietario decidió continuar sin música. Mantener el formato de fotos y publicación automática por Buffer Free, sin intervención móvil, sin conversión a videos y sin nuevas cuentas. Conservar los cinco CS existentes; no borrarlos, no republicarlos y no exigir música para próximos CS. Mantener música synthwave variada en videos, todos los demás controles y cadencia tres videos/una ficha. EP035 → EP036 → EP014 siguen en orden. Reevaluar solo si aparece capacidad oficial automática que cumpla requisitos; no usar vías privadas/no autorizadas.
