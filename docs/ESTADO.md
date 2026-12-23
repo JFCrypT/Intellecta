@@ -2,7 +2,7 @@
 
 ## Estado comprobado
 
-**Vigente 23/12/2026, 06:22 AR:** EP035 y EP036 superaron validación teórica; producción y publicación secuencial. 18 fichas aprobadas, cinco publicadas sin música y 13 en reserva. Publicación automática de CS sin música, no republicar. Cuatro videos finales publicados, lote 4/5.
+**Vigente 23/12/2026, 09:00 AR:** EP035 QA final PASS, quinto video final, 4 videos publicados en ambas redes todavía; EP035 MP4 y lote 01 listos, publicación pendiente de verificar. EP036 sigue en orden, preproducción aprobada por contraste. CS automáticos sin música, 5 publicados y 13 en reserva. No duplicar.
 
 **Actualización 19:55 AR:** 22/12/2026, 19:54–19:55 AR: el propietario indicó revisar todas las láminas y futuros contenidos contra el material de cátedra pertinente y sus ejercicios de examen/recuperatorio. Priorizar las topologías, nomenclatura y métodos efectivamente estudiados. En CS001 representar explícitamente la construcción pasa-banda mediante cascada pasa-altos + pasa-bajos Sallen–Key (por ejemplo cuarto + cuarto = octavo orden, con bandas solapadas); rehacer discrepancias. CS002 se rige por el material de amplificadores operacionales de Teoría de Circuitos. Contrastar con fuentes técnicas y pruebas independientes, explicar toda discrepancia y no afirmar cotejo si el material no está disponible. Emplear esquemas originales, no publicar material privado de cátedra ni informes personales. Agregar CS015 pequeña señal BJT y CS016 pequeña señal MOSFET con las configuraciones/modelos tratados en el examen y recuperatorio. La v1 de CS001–CS014 no está aprobada; suspender publicación e inicio de EP014 hasta correcciones, presentación y aprobación visual de CS001. La cadencia 3+1 no cambia.
 
@@ -182,3 +182,11 @@ Ambos conjuntos v1.0 mostrados a las 04:02 AR; propietario indicó que los ve bi
 ## Automatización de cheat sheets · 23/12/2026, 06:22 AR
 
 **23/12/2026, 06:22 AR — automatización prioritaria de cheat sheets:** constatada la ausencia de una vía automática verificada, gratuita y compatible con carruseles de fotos con synthwave elegida sin repeticiones en ambas plataformas, el propietario decidió continuar sin música. Mantener el formato de fotos y publicación automática por Buffer Free, sin intervención móvil, sin conversión a videos y sin nuevas cuentas. Conservar los cinco CS existentes; no borrarlos, no republicarlos y no exigir música para próximos CS. Mantener música synthwave variada en videos, todos los demás controles y cadencia tres videos/una ficha. EP035 → EP036 → EP014 siguen en orden. Reevaluar solo si aparece capacidad oficial automática que cumpla requisitos; no usar vías privadas/no autorizadas. Ver evidencia en [decisiones](DECISIONES.md).
+
+
+## EP035 aprobado · 23/12/2026
+
+# EP035 — Control final del corte Tres cuerpos
+
+**Aprobado para publicar**, 23/12/2026 09:00 AR. No confundir aprobación con publicación, que se registra por destino. Identidad del corte: 3.906.109 bytes, SHA-256 `7c73bdd85bfed87db0963496477576b089ac33ef3e8b37566088c26380e92b28`; 82,8667 s, 2486 frames 1080×1920 a 30 FPS, H.264/AAC mono 48 kHz. Decodificación íntegra. Preproducción v1.0 validada y conformidad visual del propietario condicionada al contraste bibliográfico superado (PR #72). No cambiar los fotogramas aprobados; las pruebas de tres frames reconstruidos dieron MAE 0, ocho escenas del MP4 decodificado comparadas con frames fuente MAE máximo 1,302/255. Contacto completo inspeccionado, sin solapamientos. 22 cues, texto audible sincronizado; máximo 19,24 caracteres/s. Hook y rehook no presentan el problema como sin soluciones ni confunden diferencia de trayectorias con error numérico.
+[QA final](../episodes/EP035/produccion/QA_FINAL_EP035.md).

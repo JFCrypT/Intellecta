@@ -44,7 +44,7 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP012 → 
 
 | ID reservado | Área | Tema | Alcance propuesto | Estado |
 |---|---|---|---|---|
-| EP035 | Matemáticas / física | El problema de los tres cuerpos | Integración Newton, sensibilidad a condiciones iniciales, órbita en ocho, hook/rehook | Preproducción v1.0; ocho fotogramas y guion listos, pendiente aprobación visual |
+| EP035 | Matemáticas / física | El problema de los tres cuerpos | Integración Newton, sensibilidad a condiciones iniciales, órbita en ocho, hook/rehook | QA final PASS; MP4 definitivo 82,87 s; publicación pendiente de verificación |
 | EP036 | Matemáticas / control | Convolución | Integral, método gráfico, pulsos, RC y suma discreta | Preproducción v1.0; ocho fotogramas y guion listos, pendiente aprobación visual |
 | EP030 | Control | Métodos de Ziegler–Nichols para la sintonización de PID | Dos métodos según Ogata, con ejemplos independientes: curva en S y tangente; lazo P (Ki=Kd=0), oscilación sostenida, Ku y Tu, cálculo posterior de ganancias PID. | [QA final aprobado](../episodes/EP030/produccion/QA_FINAL_EP030.md); [publicado en ambas redes](PUBLICACIONES.md) |
 | EP031 | Electrónica | Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | Comparar bandas de paso y rechazo y respuestas en frecuencia; ejemplos por validar al producir. | Pendiente nuevo, sin guion ni render; al final del orden vigente. |

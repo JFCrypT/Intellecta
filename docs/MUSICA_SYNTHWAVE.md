@@ -42,3 +42,7 @@ Recorte desde 34 s, con ajuste de nivel y mezcla con narración. En el AAC final
 ## M01 · evidencia de EP030
 
 Recorte desde 35 s, 109,97 s, del original Electric Dreams de Scott Buckley; −19,2 LUFS integrados, −3,2 dBTP, diferencia activa voz/música 22,63 dB. CLAP 6/6 música instrumental electrónica synthwave enérgico y 6/6 mezcla narrador masculino sobre fondo electrónico, con falsos positivos en control de voz. QA automatizado, no escucha humana; [corte final](../episodes/EP030/produccion/QA_FINAL_EP030.md).
+
+## EP035 · Voltaic
+
+Pista seleccionada y usada: Voltaic — Kevin MacLeod, ISRC USUAN1600056, 120 BPM, fuente/atribución [créditos](../CREDITOS.md); segmento desde 16 s, mezcla 22,02 dB voz/música. CLAP: 4/4 ventanas de música aislada synthwave enérgica. No repetir consecutivamente.

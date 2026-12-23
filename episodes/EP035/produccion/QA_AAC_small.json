@@ -1,0 +1,156 @@
+[
+  {
+    "cue": 1,
+    "exp": "¿Por qué un tercer cuerpo puede alterar toda la predicción?",
+    "obs": "¿Por qué un tercer cuerpo puede alterar toda la predicción?",
+    "exact": true,
+    "dur_s": 3.0666875
+  },
+  {
+    "cue": 2,
+    "exp": "Tres masas, una misma ley gravitatoria y trayectorias sorprendentes.",
+    "obs": "tres masas, una misma ley gravitatoria y trayectorias sorprendentes.",
+    "exact": true,
+    "dur_s": 5.3333125
+  },
+  {
+    "cue": 3,
+    "exp": "Con dos cuerpos podemos resolver analíticamente su movimiento relativo.",
+    "obs": "Con dos cuerpos podemos resolver analíticamente su movimiento relativo.",
+    "exact": true,
+    "dur_s": 3.7333125
+  },
+  {
+    "cue": 4,
+    "exp": "En este caso circular, ambos giran alrededor de su centro de masa.",
+    "obs": "En este caso circular ambos giran alrededor de su centro de masa.",
+    "exact": true,
+    "dur_s": 4.2
+  },
+  {
+    "cue": 5,
+    "exp": "Con tres cuerpos, cada aceleración resulta",
+    "obs": "con tres cuerpos, cada aceleración resulta.",
+    "exact": true,
+    "dur_s": 2.9666875
+  },
+  {
+    "cue": 6,
+    "exp": "de sumar las atracciones de los otros dos.",
+    "obs": "de sumar las atracciones de nosotros dos.",
+    "exact": false,
+    "dur_s": 2.8666875
+  },
+  {
+    "cue": 7,
+    "exp": "Las ecuaciones son diferenciales, no lineales y acopladas.",
+    "obs": "Las ecuaciones son diferenciales, non-iniales y acopladas.",
+    "exact": false,
+    "dur_s": 4.4
+  },
+  {
+    "cue": 8,
+    "exp": "¿Y si cambiamos un poco el inicio? Dos triángulos casi idénticos,",
+    "obs": "y si cambiamos un poco el inicio, 2 triángulos casi idénticos.",
+    "exact": false,
+    "dur_s": 4.2
+  },
+  {
+    "cue": 9,
+    "exp": "con iguales masas y velocidades. Desplazamos dos cuerpos",
+    "obs": "Con iguales masas y velocidades, desplazamos dos cuerpos.",
+    "exact": true,
+    "dur_s": 3.9333125
+  },
+  {
+    "cue": 10,
+    "exp": "en sentidos opuestos, solo una diezmilésima del radio.",
+    "obs": "en sentidos opuestos, solo una diez milésima del radio.",
+    "exact": false,
+    "dur_s": 4.5
+  },
+  {
+    "cue": 11,
+    "exp": "Las dos simulaciones siguen exactamente las mismas ecuaciones.",
+    "obs": "Las dos simulaciones siguen exactamente las mismas ecuaciones.",
+    "exact": true,
+    "dur_s": 3.4666875
+  },
+  {
+    "cue": 12,
+    "exp": "Sin perturbación, el triángulo rota rígidamente. Con la perturbación,",
+    "obs": "Sin perturbación, el triángulo rota rigidamente, con la perturbación.",
+    "exact": true,
+    "dur_s": 5.4
+  },
+  {
+    "cue": 13,
+    "exp": "la configuración se deforma y las trayectorias divergen.",
+    "obs": "la configuración se deforma y las trayectorias divergen.",
+    "exact": true,
+    "dur_s": 3.5
+  },
+  {
+    "cue": 14,
+    "exp": "Medimos la norma de la diferencia entre posiciones.",
+    "obs": "Medimos la norma de la diferencia entre posiciones.",
+    "exact": true,
+    "dur_s": 3.366625
+  },
+  {
+    "cue": 15,
+    "exp": "En veinticuatro unidades de tiempo,",
+    "obs": "en 24 unidades de tiempo.",
+    "exact": false,
+    "dur_s": 1.9
+  },
+  {
+    "cue": 16,
+    "exp": "crece unas veintinueve mil veces. No es azar ni un fallo de cálculo.",
+    "obs": "Crece unas 29 mil veces. No es azar ni un fallo de cálculo.",
+    "exact": false,
+    "dur_s": 5.033375
+  },
+  {
+    "cue": 17,
+    "exp": "Pero no todo es caos. Chenciner y Montgomery",
+    "obs": "Pero no todo es caos. Chen Xiner y Montgomery.",
+    "exact": false,
+    "dur_s": 3.566625
+  },
+  {
+    "cue": 18,
+    "exp": "demostraron una órbita periódica en forma de ocho,",
+    "obs": "demostraron una órbita periódica en forma de 8.",
+    "exact": false,
+    "dur_s": 2.8666875
+  },
+  {
+    "cue": 19,
+    "exp": "donde tres masas iguales recorren la misma curva.",
+    "obs": "donde tres más asiguales recorren la misma curva.",
+    "exact": false,
+    "dur_s": 3.0333125
+  },
+  {
+    "cue": 20,
+    "exp": "No hay una fórmula general simple.",
+    "obs": "no hay una fórmula general simple",
+    "exact": true,
+    "dur_s": 2.2
+  },
+  {
+    "cue": 21,
+    "exp": "Sí existen soluciones particulares y podemos simular.",
+    "obs": "si existen soluciones particulares y podemos simular.",
+    "exact": true,
+    "dur_s": 3.6
+  },
+  {
+    "cue": 22,
+    "exp": "La sensibilidad limita la predicción a largo plazo. ¿Conocías la órbita en ocho?",
+    "obs": "La sensibilidad limita la predicción a largo plazo. ¿Conocías la órbita en ocho?",
+    "exact": true,
+    "dur_s": 5.733375
+  }
+]

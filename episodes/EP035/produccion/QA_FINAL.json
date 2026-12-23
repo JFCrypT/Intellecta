@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "sha256": "7c73bdd85bfed87db0963496477576b089ac33ef3e8b37566088c26380e92b28",
+  "size_bytes": 3906109,
+  "duration_s": 82.86666666666666,
+  "frame_count": 2486,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "codec": "h264/aac",
+  "lufs": -19.73,
+  "true_peak_dBTP": -1.62,
+  "active_voice_music_dB": 22.020856857299805,
+  "max_visual_MAE": 1.301808449074074,
+  "small_exact_cues": 13,
+  "small_total": 22,
+  "medium_exact_cues": 5,
+  "medium_targeted_total": 10,
+  "asr_resolution": "6,7,10,19 medium exactos; 8,15,16,18 cifras y segmentación equivalentes; 17 apellido aproximado en ASR Chenziner / Chen Xiner con nombre Chenciner correcto en pantalla; 22 small exacto, medium previsión por predicción: equivalente semántico, retake final ambos modelos en WAV reconocieron predicción; 21 small y medium exactos. No se afirma WER cero. Datos técnicos, no linealidad, 24 unidades, 29 mil veces y ocho preservados.",
+  "perceptual": "DNSMOS P.835 25 ventanas mezcla SIG=3.618 OVRL=3.098 vs degradada 3.265/1.712. CLAP 4/4 música aislada synthwave y 4/4 AAC narrador masculino fondo electrónico; control voz aislada falso positivo para fondo. Sin escucha humana; no acredita origen del acento por sí solo.",
+  "license": "Voltaic Kevin MacLeod ISRC USUAN1600056, copia Wikimedia CC BY 3.0; compositor ficha CC BY 4.0. Recorte desde 16 s, mezcla y atenuación. Atribución visible, enlace fuente y licencia en CREDITOS.md."
+}
