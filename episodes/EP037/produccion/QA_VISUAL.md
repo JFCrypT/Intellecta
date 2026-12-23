@@ -5,4 +5,4 @@
 - Cotas asintóticas, casos y ocho familias verificados contra las referencias de FUENTES.md y los ejemplos reproducibles de model.py.
 - Memoria auxiliar distinguida de salida. Enumeración cuenta alternativas, no el costo de procesarlas.
 - 40 cues provisionales, máximo 16 caracteres por segundo; sincronización definitiva pendiente de narración.
-- Pendiente aprobación visual del director; sin narración, mezcla, MP4 ni publicación hasta aprobación.
+- Aprobación visual expresa del director: 23/12/2026, 20:34:59 AR. Gate superado; conservar fotogramas y guion, producir narración, mezcla y montaje; publicar solo con QA final conforme.
