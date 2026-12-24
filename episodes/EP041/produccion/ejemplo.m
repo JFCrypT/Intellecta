@@ -2,7 +2,7 @@ a = [1; 2];
 b = [3; 4];
 c = [1; 2];
 M = a*b.';
-T = cat(3, M, 2*M);
+T = cat(3, c(1)*M, c(2)*M);
 R = sum(T .* reshape(c,1,1,2),3);
 assert(isequal(M,[3,4;6,8]));
 assert(isequal(size(T),[2,2,2]));
