@@ -4,6 +4,18 @@ Registro cronológico de hitos, incidencias, correcciones, aprobaciones y verifi
 
 ## Entradas nuevas
 
+### 24/12/2026, 18:32 AR — Preproducción en tandas
+
+El propietario (18:30:16 AR) autorizó preparar en paralelo todos los fotogramas de episodios pendientes y la ficha nueva CS020 para aprobación en tandas. Esta excepción sustituye temporalmente la prohibición de preproducción paralela: se limita a investigación, guion, modelo, renderer, SRT provisional, fotogramas y QA previo. La aprobación es por ID, versión y manifiesto SHA; las piezas previamente aprobadas sin cambios no necesitan nueva aprobación. No producir voz, música ni montaje final de piezas sin aprobación explícita. Mantener producción final y publicación secuenciales en el orden del catálogo 3+1, QA de cada final, recibos verificados por destino, archivo privado Drive por pieza una vez publicada en ambas redes y no duplicar. Los cambios materiales exigen reaprobación. Después de las aprobaciones, trabajar autónomamente hasta completar todos los ciclos; estimación orientativa 3–5 días, condicionada a capacidad, calidad y publicación, no SLA. Se mantiene EP038 como único video en producción final hasta su cierre.
+
+El propietario solicitó seguir de vuelta automáticamente a nuevos seguidores de Instagram y TikTok (18:31 AR). Se revisaron las capacidades documentadas de Meta IGUser, TikTok Scopes y Buffer: permiten estadísticas, publicación y otras interacciones descritas, no se comprobó operación autorizada de seguimiento automático. No activar bots de follow/unfollow, APIs privadas ni prácticas inauténticas; continuar métricas de seguidores por canales oficiales. Reevaluar solo ante capacidad oficial y autorizada.
+
+### 24/12/2026, 18:30 AR — Itinerario completo
+
+37 videos y 13 cheat sheets pendientes (12 videos y 7 fichas publicados). Todos los ciclos 3+1 cerrados en el plan. EP038 AES v1.2 único activo con voz en producción. EP029 diferido.
+
+Por indicación de José (18:25–18:29 AR), cerrar los ciclos completos de tres videos y un cheat sheet incluyendo las fichas de reserva CS015/CS016. Se incorporan EP043 Bode y márgenes de estabilidad, EP044 BJT amplificador aplicado, EP045 transformada Z/control digital, EP046 ML-KEM, EP047 MOSFET como interruptor. Último ciclo aprobado a 18:29 AR: EP048 rectángulos vs. trapecios, EP049 Simpson 1/3, EP050 integración digital en microcontrolador (Arduino, término integral PID) y CS020 integración numérica. Priorizar material de cátedra y trabajos del propietario. Comparar misma señal y paso, error y costo; en flujo de muestras, trapecio reutiliza muestra anterior y no requiere evaluaciones intermedias, no prometer precisión universal; Simpson compuesto exige subintervalos pares y equiespaciados. Explicar implementación, unidades, condiciones y limitaciones. Mantener ilustraciones dinámicas, rigor, 60–90 s habitual, máximo 120 s justificado y aprobación visual previa. No alterar el episodio activo ni declarar piezas nuevas ya producidas.
+
 ### 24/12/2026, 18:23 AR — EP038 aprobado y EP042 añadido
 
 EP038 AES v1.1 aprobado expresamente a las 18:20 AR con condición de separar modos; v1.2 cambia solo cierre y narración final según decisión de 18:21. Primeros nueve SHA idénticos, último corregido. Habilitada producción de EP038, no publicado. 12 videos y 7 fichas publicados. Próximos: CS005 → EP042 Modos → EP039 → EP040 → CS006.

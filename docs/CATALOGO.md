@@ -1,5 +1,7 @@
 # Catálogo editorial de Intellecta — estado vigente 24/12/2026
 
+**Vigente 24/12/2026, 18:30 AR:** 37 videos y 13 cheat sheets pendientes (12 videos y 7 fichas publicados). Todos los ciclos 3+1 cerrados en el plan. EP038 AES v1.2 único activo con voz en producción. EP029 diferido.
+
 **Vigente 24/12/2026, 18:23 AR:** EP038 AES v1.1 aprobado expresamente a las 18:20 AR con condición de separar modos; v1.2 cambia solo cierre y narración final según decisión de 18:21. Primeros nueve SHA idénticos, último corregido. Habilitada producción de EP038, no publicado. 12 videos y 7 fichas publicados. Próximos: CS005 → EP042 Modos → EP039 → EP040 → CS006.
 
 **Vigente 24/12/2026, 18:16 AR:** EP038 AES v1.1 sustituye v1.0 por corrección editorial expresa: definición simétrica, esquema general con expansión de claves y rondas, estados intermedios encadenados y descifrado. 10 fotogramas, 257 palabras, 24 cues, 107,938 s estimados. 40 estados NIST, 120 bloques OpenSSL y descifrados verificados. Espera aprobación visual v1.1; no producir voz ni montaje. 12 videos y 7 fichas publicados. Después de EP038 cerrado, CS005.
@@ -34,14 +36,16 @@ El orden de videos conserva los IDs del propietario; desde la ficha CS004, EP041
 - EP007 → EP010 → EP011 → CS012
 - EP015 → EP016 → EP017 → CS013
 - EP018 → EP031 → EP034 → CS014
-- EP033 (primer video del siguiente ciclo)
-CS015 y CS016 quedan en reserva para ciclos posteriores. EP029 continúa diferido. No iniciar otro episodio antes de su turno y la publicación del anterior.
+- EP033 → EP043 → EP044 → CS015
+- EP045 → EP046 → EP047 → CS016
+- EP048 → EP049 → EP050 → CS020
+Quedan cerrados todos los ciclos previstos, sin fichas en reserva sin turno. EP029 continúa diferido. No iniciar producción final de otro episodio antes de su turno y cierre anterior; desde el 24/12 18:30 se autoriza preproducción visual paralela de todos los pendientes para aprobación en tandas.
 
 ## Orden de producción vigente · 23/12/2026, 06:21 AR
 
 Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021, EP032, EP030, EP035, EP036 y EP014 constan publicados en ambos destinos. **23/12/2026, 06:22 AR — automatización prioritaria de cheat sheets:** constatada la ausencia de una vía automática verificada, gratuita y compatible con carruseles de fotos con synthwave elegida sin repeticiones en ambas plataformas, el propietario decidió continuar sin música. Mantener el formato de fotos y publicación automática por Buffer Free, sin intervención móvil, sin conversión a videos y sin nuevas cuentas. Conservar los cinco CS existentes; no borrarlos, no republicarlos y no exigir música para próximos CS. Mantener música synthwave variada en videos, todos los demás controles y cadencia tres videos/una ficha. EP035 → EP036 → EP014 siguen en orden. Reevaluar solo si aparece capacidad oficial automática que cumpla requisitos; no usar vías privadas/no autorizadas.
 
-EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → EP012 → EP041 → EP008 → EP038 → EP042 → EP039 → EP040 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP034 → EP033. EP029 queda diferido fuera de la cola automática.
+EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → EP012 → EP041 → EP008 → EP038 → EP042 → EP039 → EP040 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP034 → EP033 → EP043 → EP044 → EP045 → EP046 → EP047 → EP048 → EP049 → EP050. EP029 queda diferido fuera de la cola automática.
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
@@ -88,6 +92,14 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → 
 | EP037 | Informática / matemáticas | Complejidad computacional | Tiempo y espacio, O/Ω/Θ, mejor/promedio/peor caso, crecimiento constante, logarítmico, lineal, n log n, cuadrático, cúbico, exponencial y factorial; código, conteos y curvas | QA final PASS, 172,37 s; publicado 23/12 [Instagram](https://www.instagram.com/reel/DhUF0svhkuv/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722686069069647124); [QA](../episodes/EP037/produccion/pipeline/QA_FINAL_EP037.md), [recibo](../episodes/EP037/produccion/PUBLICACION.json). |
 | EP038 | Criptografía | Algoritmo AES | Estructura de bloque, clave, rondas y transformaciones; vector oficial de prueba; distinguir AES de sus modos de operación | V1.2: v1.1 aprobada con corrección final acordada; en producción. Después CS005. |
 | EP042 | Criptografía | Modos de operación de cifrado por bloques | ECB, CBC, CFB, OFB, CTR, GCM; encadenamiento, XOR, IV/nonce, contador, patrones, autenticación, requisitos de uso | Adicional aprobado como tema, después de CS005 y antes de EP039; pendiente fotogramas |
+| EP043 | Control | Bode y márgenes de estabilidad | Frecuencia, ganancia y fase, cruce, márgenes, ejemplo con respuesta dinámica | Adicional, pendiente fotogramas |
+| EP044 | Electrónica | BJT como amplificador | Polarización, entrada/salida, ganancia, recorte; caso aplicado complementario a CS015 | Adicional, pendiente fotogramas |
+| EP045 | Control / matemática | Transformada Z y control digital | Señales discretas, dominio z, polos y ejemplo de sistema muestreado | Adicional, pendiente fotogramas |
+| EP046 | Criptografía | ML-KEM | Encapsulación, retículos, ruido y distinción de acuerdo de claves; cotejo con estándar oficial vigente | Adicional, pendiente fotogramas |
+| EP047 | Electrónica | MOSFET como interruptor | Conmutación, estados, pérdidas y ejemplo aplicado complementario a CS016 | Adicional, pendiente fotogramas |
+| EP048 | Cálculo numérico | Rectángulos vs trapecios | Misma función, paso y valor exacto; áreas, error simple/compuesto y costo | Adicional, pendiente fotogramas |
+| EP049 | Cálculo numérico | Regla de Simpson 1/3 | Interpolación cuadrática, pesos 1-4-1, n par/equidistante, comparación de precisión | Adicional, pendiente fotogramas |
+| EP050 | Control / embebidos | Integración digital en Arduino | Implementar rectángulo y trapecio sobre muestras del término integral PID; valor previo, paso, error, costo y unidades, material de cátedra | Adicional, pendiente fotogramas |
 | EP039 | Matemáticas / procesamiento de señales | Transformada de Fourier y FFT | Señal compuesta, espectro, DFT, algoritmo Cooley–Tukey y conteos | Pendiente; después de EP042, antes de EP040 |
 | EP041 | Matemáticas / física / informática | Tensores: vectores, matrices y aplicaciones | Escalares, orden, dimensiones, índices, transformación de base, producto exterior y contracción; ejemplos ejecutables NumPy y GNU Octave | QA final PASS, ambas redes y Drive verificados; terminado |
 | EP040 | Matemáticas / cálculo numérico | Euler vs. Runge–Kutta de cuarto orden | Misma EDO, solución exacta y aproximaciones, error frente al paso | Pendiente; después de EP039, antes de EP009 |

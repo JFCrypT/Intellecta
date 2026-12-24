@@ -77,3 +77,8 @@ Por indicación del propietario se establece revisión diaria de los videos y ch
 ## Complementariedad editorial · 23/12/2026, 19:24 AR
 
 23/12/2026, 19:24 AR: diferenciar formatos cuando coincida el tema. El cheat sheet es consulta rápida (fórmulas, tablas, esquemas, procedimiento); el video explica el fenómeno, una simulación, mecanismo o aplicación dinámica. Evitar repetir la misma exposición en ambos medios. Ejemplo: CS PWM explica duty cycle y fórmulas; video PWM ilustra el efecto sobre una carga con modelo y límites explícitos. Conservar catálogo, cadencia y piezas publicadas; no modificar versiones aprobadas sin necesidad.
+
+
+## 24/12/2026, 18:32 AR — Seguidores y automatización
+
+El propietario solicitó seguir de vuelta automáticamente a nuevos seguidores de Instagram y TikTok (18:31 AR). Se revisaron las capacidades documentadas de Meta IGUser, TikTok Scopes y Buffer: permiten estadísticas, publicación y otras interacciones descritas, no se comprobó operación autorizada de seguimiento automático. No activar bots de follow/unfollow, APIs privadas ni prácticas inauténticas; continuar métricas de seguidores por canales oficiales. Reevaluar solo ante capacidad oficial y autorizada. Fuentes: [Meta IGUser](https://developers.facebook.com/docs/graph-api/reference/shadow-ig-user/), [TikTok scopes](https://developers.tiktok.com/docs/en/tiktok-api-scopes), [Buffer Insights](https://support.buffer.com/en-us/articles/using-insights-in-buffer-x4gLauQU5a).
