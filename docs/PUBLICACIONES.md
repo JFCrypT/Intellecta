@@ -84,3 +84,13 @@ Un solo envío por plataforma, Buffer Sent 30 (antes 28); ambas publicaciones Se
 ## EP037 — Complejidad computacional · 23/12/2026, 23:06 AR
 
 Un único envío por plataforma, Buffer Sent 32 (antes 30). [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722686069069647124) Sent 23:08 AR, enlace confirmado mediante Buffer; [Instagram](https://www.instagram.com/reel/DhUF0svhkuv/) Sent 23:09 AR y Reel nativo comprobado a las 23:11 AR con autor, video, descripción completa y AI content. Etiqueta IA activada antes de ambos envíos. [Recibo técnico](../episodes/EP037/produccion/PUBLICACION.json) y [QA final](../episodes/EP037/produccion/pipeline/QA_FINAL_EP037.md). SHA256 del MP4 `2a07d6f11702be7eb02907729a8595e803830c09799fc5d9ae59e017c548c13c`. No reenviar.
+
+
+## EP012 · 24/12/2026
+
+| Destino | Envío AR | Confirmación AR | Enlace |
+|---|---|---|---|
+| Instagram | 09:21 | 09:24 Sent, Reel nativo 09:25 con etiqueta IA y descripción exacta | [Reel](https://www.instagram.com/reel/DhVMYX6ve9B/) |
+| TikTok | 09:21 | 09:23 Sent, enlace directo Buffer (sin afirmar verificación nativa adicional) | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7722844773882629396) |
+
+Un envío por destino; Buffer Free Sent34, Queue0, Drafts0. [Recibos](../episodes/EP012/produccion/PUBLICACION.json). No reenviar.
