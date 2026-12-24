@@ -1,0 +1,122 @@
+[
+  {
+    "cue": 1,
+    "scene": 1,
+    "text": "¿Cómo sabés si una ecuación tiene infinitas soluciones racionales, sin",
+    "synth": "¿Cómo sabés si una ecuación tiene infinitas soluciones racionales, sin"
+  },
+  {
+    "cue": 2,
+    "scene": 1,
+    "text": "encontrarlas una por una? Esa es la pregunta",
+    "synth": "encontrarlas una por una? Esa es la pregunta"
+  },
+  {
+    "cue": 3,
+    "scene": 1,
+    "text": "de esta famosa conjetura matemática.",
+    "synth": "de esta famosa conjetura matemática."
+  },
+  {
+    "cue": 4,
+    "scene": 2,
+    "text": "Mirá estas curvas elípticas. La primera tiene",
+    "synth": "Mirá estas curvas elípticas. La primera tiene"
+  },
+  {
+    "cue": 5,
+    "scene": 2,
+    "text": "cuatro puntos racionales, incluyendo el infinito. Su rango es cero.",
+    "synth": "cuatro puntos racionales, incluyendo el infinito. Su rango es cero."
+  },
+  {
+    "cue": 6,
+    "scene": 3,
+    "text": "En la segunda, sumar repetidamente un punto generador produce infinitos",
+    "synth": "En la segunda, sumar repetidamente un punto generador produce infinitos"
+  },
+  {
+    "cue": 7,
+    "scene": 3,
+    "text": "puntos. El rango cuenta a los generadores independientes de orden",
+    "synth": "puntos. El rango cuenta los generadores independientes de orden"
+  },
+  {
+    "cue": 8,
+    "scene": 3,
+    "text": "infinito. Acá vale uno.",
+    "synth": "infinito. Acá vale uno."
+  },
+  {
+    "cue": 9,
+    "scene": 4,
+    "text": "La sorpresa: al contar puntos módulo distintos primos de buena",
+    "synth": "La sorpresa: al contar puntos módulo distintos primos de buena"
+  },
+  {
+    "cue": 10,
+    "scene": 4,
+    "text": "reducción construimos los factores de la función L de la curva.",
+    "synth": "reducción construimos los factores de la función ele de la curva."
+  },
+  {
+    "cue": 11,
+    "scene": 5,
+    "text": "La conjetura afirma que el rango coincide con el orden de anulación de",
+    "synth": "La conjetura afirma que el rango coincide con el orden de anulación de"
+  },
+  {
+    "cue": 12,
+    "scene": 5,
+    "text": "esa función en s igual a uno. En la primera curva, L es distinta de cero.",
+    "synth": "esa función en ese igual a uno. En la primera curva, ele es distinta de cero."
+  },
+  {
+    "cue": 13,
+    "scene": 5,
+    "text": "En la segunda, la función tiene un cero simple.",
+    "synth": "En la segunda, la función tiene un cero simple."
+  },
+  {
+    "cue": 14,
+    "scene": 6,
+    "text": "El diecinueve de diciembre de dos mil veintiséis, OpenAI publicó una",
+    "synth": "El diecinueve de diciembre de dos mil veintiséis, Open Ei Ai publicó una"
+  },
+  {
+    "cue": 15,
+    "scene": 6,
+    "text": "propuesta de demostración de la igualdad de rangos. Andrew Sutherland",
+    "synth": "propuesta de demostración de la igualdad de rangos. Ándru Sáderland"
+  },
+  {
+    "cue": 16,
+    "scene": 6,
+    "text": "del MIT reportó ocho verificaciones exitosas",
+    "synth": "del em ai tí reportó ocho verificaciones exitosas"
+  },
+  {
+    "cue": 17,
+    "scene": 6,
+    "text": "del enunciado con Lean.",
+    "synth": "del enunciado con Lín."
+  },
+  {
+    "cue": 18,
+    "scene": 7,
+    "text": "La fórmula refinada completa no queda demostrada en general.",
+    "synth": "La fórmula refinada completa no queda demostrada en general."
+  },
+  {
+    "cue": 19,
+    "scene": 7,
+    "text": "El Instituto Clay mantiene el problema activo. ¿Te sorprende",
+    "synth": "El Instituto Clay mantiene el problema activo. ¿Te sorprende"
+  },
+  {
+    "cue": 20,
+    "scene": 7,
+    "text": "que los conteos módulo primos revelen la estructura racional?",
+    "synth": "que los conteos módulo primos revelen la estructura racional?"
+  }
+]
