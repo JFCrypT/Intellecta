@@ -1,0 +1,9 @@
+{
+  "id": "EP008",
+  "version": "v1.0",
+  "approved": true,
+  "fecha_ar": "2026-12-24T15:27:36-03:00",
+  "alcance": "Siete fotogramas v1.0; aprobación para producir, no aprobación del MP4 final",
+  "manifest": "FOTOGRAMAS_SHA256.txt",
+  "qa": "QA_PREPRODUCCION.md"
+}
