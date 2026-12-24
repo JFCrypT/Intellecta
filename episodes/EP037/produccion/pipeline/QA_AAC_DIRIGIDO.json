@@ -1,0 +1,114 @@
+[
+  {
+    "cue": 4,
+    "model": "small",
+    "mode": "direct_nonwordtime",
+    "expected": "¿Por qué? No medimos segundos:",
+    "observed": "¿Por qué? No me dimos segundos."
+  },
+  {
+    "cue": 4,
+    "model": "small",
+    "mode": "ctx",
+    "expected": "¿Por qué? No medimos segundos:",
+    "observed": "¿Por qué? No me dimos segundos."
+  },
+  {
+    "cue": 10,
+    "model": "small",
+    "mode": "direct_nonwordtime",
+    "expected": "Big O, u O grande, establece una cota superior;",
+    "observed": "Vigo u o grande. Establece una cota superior."
+  },
+  {
+    "cue": 10,
+    "model": "small",
+    "mode": "ctx",
+    "expected": "Big O, u O grande, establece una cota superior;",
+    "observed": "Big O O grande. Establece una cota superior."
+  },
+  {
+    "cue": 19,
+    "model": "small",
+    "mode": "direct_nonwordtime",
+    "expected": "el promedio es ene más uno, sobre dos;",
+    "observed": "El promedio es N plus 1 sobre 2."
+  },
+  {
+    "cue": 19,
+    "model": "small",
+    "mode": "ctx",
+    "expected": "el promedio es ene más uno, sobre dos;",
+    "observed": "El promedio es N plus 1 sobre 2."
+  },
+  {
+    "cue": 21,
+    "model": "small",
+    "mode": "direct_nonwordtime",
+    "expected": "Acceder a un índice válido de un arreglo cuesta orden constante.",
+    "observed": "acceder a un ínvice válvido de una regula cuesta orden constante."
+  },
+  {
+    "cue": 21,
+    "model": "small",
+    "mode": "ctx",
+    "expected": "Acceder a un índice válido de un arreglo cuesta orden constante.",
+    "observed": "Acceder a un ínbice válvido de un arregulo cuesta orden constante."
+  },
+  {
+    "cue": 4,
+    "model": "medium",
+    "mode": "direct_nonwordtime",
+    "expected": "¿Por qué? No medimos segundos:",
+    "observed": "¿Por qué no me dimos segundos?"
+  },
+  {
+    "cue": 4,
+    "model": "medium",
+    "mode": "ctx",
+    "expected": "¿Por qué? No medimos segundos:",
+    "observed": "¿Por qué no medimos segundos?"
+  },
+  {
+    "cue": 10,
+    "model": "medium",
+    "mode": "direct_nonwordtime",
+    "expected": "Big O, u O grande, establece una cota superior;",
+    "observed": "VIGO U O GRANDE Establece una cota superior"
+  },
+  {
+    "cue": 10,
+    "model": "medium",
+    "mode": "ctx",
+    "expected": "Big O, u O grande, establece una cota superior;",
+    "observed": "Big O, U, O grande, establece una cota superior."
+  },
+  {
+    "cue": 19,
+    "model": "medium",
+    "mode": "direct_nonwordtime",
+    "expected": "el promedio es ene más uno, sobre dos;",
+    "observed": "El promedio de cine más uno sobre dos."
+  },
+  {
+    "cue": 19,
+    "model": "medium",
+    "mode": "ctx",
+    "expected": "el promedio es ene más uno, sobre dos;",
+    "observed": "El promedio es n más 1 sobre 2."
+  },
+  {
+    "cue": 21,
+    "model": "medium",
+    "mode": "direct_nonwordtime",
+    "expected": "Acceder a un índice válido de un arreglo cuesta orden constante.",
+    "observed": "acceder a un índice válido de un arreglo o esta orden constante."
+  },
+  {
+    "cue": 21,
+    "model": "medium",
+    "mode": "ctx",
+    "expected": "Acceder a un índice válido de un arreglo cuesta orden constante.",
+    "observed": "Acceder a un índice válido de un arreglo cuesta orden constante."
+  }
+]

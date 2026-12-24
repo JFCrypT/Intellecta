@@ -1,0 +1,104 @@
+[
+  {
+    "cue": 3,
+    "issue": "small y medium oyen en otro en vez de el otro; cifra 5120 correcta",
+    "action": "retomar con semilla 123/917, capitalizar El otro como entrada de síntesis; conservar texto de subtítulos",
+    "status": "PASS voz retoma 123, ASR directo small/medium y ambos contextos exactos, 5.120 equivalente; pendiente AAC final"
+  },
+  {
+    "cue": 4,
+    "issue": "ASR medium reconoce palabras exactas pero une pregunta y negación",
+    "action": "PAUSA VERIFICADA 0,46 s entre bloques vocales (0,56–1,02 s, ventanas 20 ms); no retoma necesaria por puntuación ASR; comprobar otra vez en mezcla final",
+    "status": "pass pausas"
+  },
+  {
+    "cue": 9,
+    "issue": "ASR small enaumenta; medium en aumenta, ambos contextos probados",
+    "action": "retoma seed123 en curso; verificar ene/n aumenta sin omisión",
+    "status": "Retoma seleccionada: ASR directo/contextual exactos en small y medium; AAC final pendiente."
+  },
+  {
+    "cue": 12,
+    "issue": "ambos ASR directos confunden 3n²+2n+1 como 13 y 12",
+    "action": "retoma con multiplicación oral explícita tres por ene al cuadrado, más dos por ene, más uno; conservar original",
+    "status": "retoma 123 con variable ene seleccionada, ambos ASR directo y contextual exactos (3, 2, n, 1 equivalentes); validar AAC final"
+  },
+  {
+    "cue": 14,
+    "issue": "ASR small E, medium M, no N",
+    "action": "retoma seed123 con «variable ene» explícita",
+    "status": "retoma 123 seleccionada; medium directo/contextual exactos (n y 1 equivalentes), small confunde mayor con más oro; validar AAC final"
+  },
+  {
+    "cue": 26,
+    "issue": "ASR directo no confirma término o variable con precisión",
+    "action": "retoma semilla 123 con texto aclarado, sin cambios visuales",
+    "status": "retoma 123 small directo exacto, seleccionada provisionalmente, medium y AAC pendientes"
+  },
+  {
+    "cue": 27,
+    "issue": "ASR directo no confirma término o variable con precisión",
+    "action": "retoma semilla 123 con texto aclarado, sin cambios visuales",
+    "status": "Retoma 123 seleccionada: small directo/contextual y medium directo exactos; pendiente AAC final."
+  },
+  {
+    "cue": 28,
+    "issue": "ASR directo no confirma término o variable con precisión",
+    "action": "retoma semilla 123 con texto aclarado, sin cambios visuales",
+    "status": "Retoma 917 seleccionada: 4/4 ASR exactos (teta equiv. fonética de theta), pendiente AAC final."
+  },
+  {
+    "cue": 32,
+    "issue": "ASR confunde ene al con en el",
+    "action": "retoma semilla 123 con potencia explícita",
+    "status": "Retoma 917 seleccionada: 4/4 ASR exactos; AAC final pendiente."
+  },
+  {
+    "cue": 33,
+    "issue": "ASR confunde ene al con en el",
+    "action": "retoma semilla 123 con potencia explícita",
+    "status": "Retoma 917 seleccionada: 4/4 ASR exactos; AAC final pendiente."
+  },
+  {
+    "cue": 36,
+    "issue": "Ambos ASR directos no confirman n",
+    "action": "retoma 123 con locución sin nombre de letra",
+    "status": "Retoma 123 seleccionada: 4/4 ASR exactos; AAC final pendiente."
+  },
+  {
+    "cue": 39,
+    "issue": "Ambos ASR directos no confirman n",
+    "action": "retoma 123 con locución sin nombre de letra",
+    "status": "Retoma 123 seleccionada: 4/4 ASR exactos; AAC final pendiente."
+  },
+  {
+    "cue": 44,
+    "issue": "small recúrculos y medium recurcos en vez de recursos",
+    "action": "retoma seed123 misma locución",
+    "status": "Retoma 123 seleccionada: 4/4 ASR exactos, AAC final pendiente."
+  },
+  {
+    "cue": 9,
+    "issue": "Diferencias léxicas en ASR directo",
+    "action": "retoma 917 con locución inequívoca",
+    "status": "Retoma seleccionada: ASR directo/contextual exactos en small y medium; AAC final pendiente."
+  },
+  {
+    "cue": 48,
+    "issue": "Diferencias léxicas en ASR directo",
+    "action": "retoma 123 con locución inequívoca",
+    "status": "Retoma seleccionada: ASR directo/contextual exactos en small y medium; AAC final pendiente."
+  },
+  {
+    "cue": 50,
+    "issue": "Diferencias léxicas en ASR directo",
+    "action": "retoma 123 con locución inequívoca",
+    "status": "Retoma seleccionada: ASR directo/contextual exactos en small y medium; AAC final pendiente."
+  },
+  {
+    "cue": 24,
+    "issue": "AAC directo y contextual no confirman logarítmico; clean small exacto pero residual AAC también imperfecto",
+    "action": "retoma seed123, revalidar AAC y rerender",
+    "status": "Retoma 123 seleccionada: 4/4 ASR exactos en voz WAV; nuevo render y QA AAC pendientes."
+  }
+]

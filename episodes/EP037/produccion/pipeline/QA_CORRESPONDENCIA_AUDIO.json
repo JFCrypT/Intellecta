@@ -1,0 +1,302 @@
+[
+  {
+    "cue": 1,
+    "voice_mix_corr": 0.9960154271011231,
+    "aac_codec_snr_db": 31.504981994628906,
+    "voice_mix_snr_db": 20.990819931030273
+  },
+  {
+    "cue": 2,
+    "voice_mix_corr": 0.9957300185267776,
+    "aac_codec_snr_db": 30.727445602416992,
+    "voice_mix_snr_db": 20.690826416015625
+  },
+  {
+    "cue": 3,
+    "voice_mix_corr": 0.9967830353154451,
+    "aac_codec_snr_db": 31.84308624267578,
+    "voice_mix_snr_db": 21.921398162841797
+  },
+  {
+    "cue": 4,
+    "voice_mix_corr": 0.9962899050085181,
+    "aac_codec_snr_db": 30.858728408813477,
+    "voice_mix_snr_db": 21.297534942626953
+  },
+  {
+    "cue": 5,
+    "voice_mix_corr": 0.9962336266174036,
+    "aac_codec_snr_db": 31.489286422729492,
+    "voice_mix_snr_db": 21.23686981201172
+  },
+  {
+    "cue": 6,
+    "voice_mix_corr": 0.9952918398861605,
+    "aac_codec_snr_db": 30.112228393554688,
+    "voice_mix_snr_db": 20.262327194213867
+  },
+  {
+    "cue": 7,
+    "voice_mix_corr": 0.9960776865356488,
+    "aac_codec_snr_db": 27.468246459960938,
+    "voice_mix_snr_db": 21.062240600585938
+  },
+  {
+    "cue": 8,
+    "voice_mix_corr": 0.9966052668984893,
+    "aac_codec_snr_db": 30.256122589111328,
+    "voice_mix_snr_db": 21.688152313232422
+  },
+  {
+    "cue": 9,
+    "voice_mix_corr": 0.9961240736674977,
+    "aac_codec_snr_db": 30.91414451599121,
+    "voice_mix_snr_db": 21.11267852783203
+  },
+  {
+    "cue": 10,
+    "voice_mix_corr": 0.9952463773746192,
+    "aac_codec_snr_db": 31.013811111450195,
+    "voice_mix_snr_db": 20.218202590942383
+  },
+  {
+    "cue": 11,
+    "voice_mix_corr": 0.9942295712284488,
+    "aac_codec_snr_db": 27.7774600982666,
+    "voice_mix_snr_db": 19.38654899597168
+  },
+  {
+    "cue": 12,
+    "voice_mix_corr": 0.9963418514730252,
+    "aac_codec_snr_db": 30.93085289001465,
+    "voice_mix_snr_db": 21.364158630371094
+  },
+  {
+    "cue": 13,
+    "voice_mix_corr": 0.9953309076950196,
+    "aac_codec_snr_db": 30.511301040649414,
+    "voice_mix_snr_db": 20.30323028564453
+  },
+  {
+    "cue": 14,
+    "voice_mix_corr": 0.9959281863687951,
+    "aac_codec_snr_db": 30.239959716796875,
+    "voice_mix_snr_db": 20.896018981933594
+  },
+  {
+    "cue": 15,
+    "voice_mix_corr": 0.9952280411386959,
+    "aac_codec_snr_db": 27.776649475097656,
+    "voice_mix_snr_db": 20.212387084960938
+  },
+  {
+    "cue": 16,
+    "voice_mix_corr": 0.9952030716294684,
+    "aac_codec_snr_db": 30.16350746154785,
+    "voice_mix_snr_db": 20.18808364868164
+  },
+  {
+    "cue": 17,
+    "voice_mix_corr": 0.9944710291030923,
+    "aac_codec_snr_db": 30.434619903564453,
+    "voice_mix_snr_db": 19.56809425354004
+  },
+  {
+    "cue": 18,
+    "voice_mix_corr": 0.9949130024076759,
+    "aac_codec_snr_db": 31.104143142700195,
+    "voice_mix_snr_db": 19.927846908569336
+  },
+  {
+    "cue": 19,
+    "voice_mix_corr": 0.9960369041274132,
+    "aac_codec_snr_db": 30.557249069213867,
+    "voice_mix_snr_db": 21.01748275756836
+  },
+  {
+    "cue": 20,
+    "voice_mix_corr": 0.9952327616468775,
+    "aac_codec_snr_db": 28.818164825439453,
+    "voice_mix_snr_db": 20.216712951660156
+  },
+  {
+    "cue": 21,
+    "voice_mix_corr": 0.9958346112288113,
+    "aac_codec_snr_db": 31.36354637145996,
+    "voice_mix_snr_db": 20.799400329589844
+  },
+  {
+    "cue": 22,
+    "voice_mix_corr": 0.996160121550249,
+    "aac_codec_snr_db": 27.703216552734375,
+    "voice_mix_snr_db": 21.154794692993164
+  },
+  {
+    "cue": 23,
+    "voice_mix_corr": 0.9969699376509472,
+    "aac_codec_snr_db": 28.380916595458984,
+    "voice_mix_snr_db": 22.181556701660156
+  },
+  {
+    "cue": 24,
+    "voice_mix_corr": 0.9984462688558738,
+    "aac_codec_snr_db": 30.459156036376953,
+    "voice_mix_snr_db": 25.05854034423828
+  },
+  {
+    "cue": 25,
+    "voice_mix_corr": 0.996901206877489,
+    "aac_codec_snr_db": 31.940471649169922,
+    "voice_mix_snr_db": 22.083070755004883
+  },
+  {
+    "cue": 26,
+    "voice_mix_corr": 0.996388093419947,
+    "aac_codec_snr_db": 28.627403259277344,
+    "voice_mix_snr_db": 21.419567108154297
+  },
+  {
+    "cue": 27,
+    "voice_mix_corr": 0.994785353949303,
+    "aac_codec_snr_db": 30.54121971130371,
+    "voice_mix_snr_db": 19.816740036010742
+  },
+  {
+    "cue": 28,
+    "voice_mix_corr": 0.9968382139736648,
+    "aac_codec_snr_db": 30.22951889038086,
+    "voice_mix_snr_db": 21.99720573425293
+  },
+  {
+    "cue": 29,
+    "voice_mix_corr": 0.9985740638673448,
+    "aac_codec_snr_db": 30.1112060546875,
+    "voice_mix_snr_db": 25.423648834228516
+  },
+  {
+    "cue": 30,
+    "voice_mix_corr": 0.9963440410588906,
+    "aac_codec_snr_db": 29.031646728515625,
+    "voice_mix_snr_db": 21.367624282836914
+  },
+  {
+    "cue": 31,
+    "voice_mix_corr": 0.9965727072119628,
+    "aac_codec_snr_db": 33.01038360595703,
+    "voice_mix_snr_db": 21.639820098876953
+  },
+  {
+    "cue": 32,
+    "voice_mix_corr": 0.9963810083059279,
+    "aac_codec_snr_db": 30.40658187866211,
+    "voice_mix_snr_db": 21.41014862060547
+  },
+  {
+    "cue": 33,
+    "voice_mix_corr": 0.9936083430399502,
+    "aac_codec_snr_db": 33.68623352050781,
+    "voice_mix_snr_db": 18.914644241333008
+  },
+  {
+    "cue": 34,
+    "voice_mix_corr": 0.9936022551517761,
+    "aac_codec_snr_db": 31.020755767822266,
+    "voice_mix_snr_db": 18.926776885986328
+  },
+  {
+    "cue": 35,
+    "voice_mix_corr": 0.9938969831325444,
+    "aac_codec_snr_db": 31.930015563964844,
+    "voice_mix_snr_db": 19.13213539123535
+  },
+  {
+    "cue": 36,
+    "voice_mix_corr": 0.9961306936173543,
+    "aac_codec_snr_db": 30.435449600219727,
+    "voice_mix_snr_db": 21.120258331298828
+  },
+  {
+    "cue": 37,
+    "voice_mix_corr": 0.9952265217586842,
+    "aac_codec_snr_db": 31.884754180908203,
+    "voice_mix_snr_db": 20.203725814819336
+  },
+  {
+    "cue": 38,
+    "voice_mix_corr": 0.9968025189521122,
+    "aac_codec_snr_db": 28.572219848632812,
+    "voice_mix_snr_db": 21.945926666259766
+  },
+  {
+    "cue": 39,
+    "voice_mix_corr": 0.9955602872903714,
+    "aac_codec_snr_db": 28.534204483032227,
+    "voice_mix_snr_db": 20.525667190551758
+  },
+  {
+    "cue": 40,
+    "voice_mix_corr": 0.9960771265465114,
+    "aac_codec_snr_db": 29.91258430480957,
+    "voice_mix_snr_db": 21.06200408935547
+  },
+  {
+    "cue": 41,
+    "voice_mix_corr": 0.9949212124867503,
+    "aac_codec_snr_db": 30.453062057495117,
+    "voice_mix_snr_db": 19.928659439086914
+  },
+  {
+    "cue": 42,
+    "voice_mix_corr": 0.996026538048204,
+    "aac_codec_snr_db": 30.13251495361328,
+    "voice_mix_snr_db": 21.00653839111328
+  },
+  {
+    "cue": 43,
+    "voice_mix_corr": 0.9962285838162737,
+    "aac_codec_snr_db": 33.31984329223633,
+    "voice_mix_snr_db": 21.222837448120117
+  },
+  {
+    "cue": 44,
+    "voice_mix_corr": 0.9942081439117106,
+    "aac_codec_snr_db": 28.462812423706055,
+    "voice_mix_snr_db": 19.37284278869629
+  },
+  {
+    "cue": 45,
+    "voice_mix_corr": 0.9957960567533061,
+    "aac_codec_snr_db": 29.805683135986328,
+    "voice_mix_snr_db": 20.761587142944336
+  },
+  {
+    "cue": 46,
+    "voice_mix_corr": 0.9942824724852591,
+    "aac_codec_snr_db": 30.409828186035156,
+    "voice_mix_snr_db": 19.422807693481445
+  },
+  {
+    "cue": 47,
+    "voice_mix_corr": 0.9937033893389906,
+    "aac_codec_snr_db": 28.812183380126953,
+    "voice_mix_snr_db": 18.999998092651367
+  },
+  {
+    "cue": 48,
+    "voice_mix_corr": 0.9951597552951844,
+    "aac_codec_snr_db": 29.606529235839844,
+    "voice_mix_snr_db": 20.15003204345703
+  },
+  {
+    "cue": 49,
+    "voice_mix_corr": 0.9949791624810091,
+    "aac_codec_snr_db": 30.519168853759766,
+    "voice_mix_snr_db": 19.974050521850586
+  },
+  {
+    "cue": 50,
+    "voice_mix_corr": 0.9958019651740156,
+    "aac_codec_snr_db": 28.503032684326172,
+    "voice_mix_snr_db": 20.766735076904297
+  }
+]

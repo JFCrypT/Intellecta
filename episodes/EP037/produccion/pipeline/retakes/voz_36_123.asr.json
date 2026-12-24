@@ -1,0 +1,11 @@
+{
+  "sha256": "2c5a48855e72a2de1e37932686617dd6b0efdfd9957607cb076207f4619bf3d5",
+  "expected": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada,",
+  "synthesis": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada,",
+  "results": {
+    "small": "si enumeramos secuencias binarias de longitud igual al tamaño de entrada.",
+    "small_ctx": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada.",
+    "medium": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada.",
+    "medium_ctx": "Si enumeramos secuencias binarias de longitud, igual al tamaño de entrada."
+  }
+}

@@ -1,0 +1,352 @@
+[
+  {
+    "cue": 1,
+    "exp": "Dos algoritmos ordenan exactamente la misma lista de mil veinticuatro números.",
+    "obs": "Dos algoritmos ordenan exactamente la misma lista de 1.024 números.",
+    "exact": true,
+    "dur_s": 5.0
+  },
+  {
+    "cue": 2,
+    "exp": "Uno hace más de quinientas mil comparaciones;",
+    "obs": "Uno hace más de 500 mil comparaciones.",
+    "exact": false,
+    "dur_s": 2.6333125
+  },
+  {
+    "cue": 3,
+    "exp": "el otro, cinco mil ciento veinte.",
+    "obs": "el otro 5.120.",
+    "exact": true,
+    "dur_s": 2.1666875
+  },
+  {
+    "cue": 4,
+    "exp": "¿Por qué? No medimos segundos:",
+    "obs": "¿Por qué? No me dimos segundos.",
+    "exact": false,
+    "dur_s": 2.5
+  },
+  {
+    "cue": 5,
+    "exp": "contamos comparaciones reales con la misma entrada.",
+    "obs": "Contamos comparaciones reales con la misma entrada.",
+    "exact": true,
+    "dur_s": 2.8333125
+  },
+  {
+    "cue": 6,
+    "exp": "La complejidad computacional estudia cómo crece el costo de un algoritmo",
+    "obs": "La complejidad computacional estudia cómo crece el costo de un algoritmo.",
+    "exact": true,
+    "dur_s": 4.3
+  },
+  {
+    "cue": 7,
+    "exp": "con el tamaño de la entrada, ene.",
+    "obs": "con el tamaño de la entrada N.",
+    "exact": true,
+    "dur_s": 2.533375
+  },
+  {
+    "cue": 8,
+    "exp": "Puede ser costo temporal, contando operaciones bajo un modelo,",
+    "obs": "Puede ser costo temporal contando operaciones bajo un modelo.",
+    "exact": true,
+    "dur_s": 3.766625
+  },
+  {
+    "cue": 9,
+    "exp": "o espacial, contando memoria. Importa cómo crece con la entrada.",
+    "obs": "O espacial, contando memoria, importa cómo crece con la entrada.",
+    "exact": true,
+    "dur_s": 4.8
+  },
+  {
+    "cue": 10,
+    "exp": "Big O, u O grande, establece una cota superior;",
+    "obs": "Vigo u o grande. Establece una cota superior.",
+    "exact": false,
+    "dur_s": 3.833375
+  },
+  {
+    "cue": 11,
+    "exp": "omega, una inferior; theta, ambas.",
+    "obs": "Omega, una inferior, theta, ambas.",
+    "exact": true,
+    "dur_s": 3.9
+  },
+  {
+    "cue": 12,
+    "exp": "Por ejemplo, tres por la variable ene al cuadrado, más dos por ene, más uno.",
+    "obs": "Por ejemplo, 3 por la variable n al cuadrado más 2 por n más 1.",
+    "exact": true,
+    "dur_s": 5.3
+  },
+  {
+    "cue": 13,
+    "exp": "está entre tres y seis veces ene al cuadrado,",
+    "obs": "está entre 3 y 6 veces N al cuadrado.",
+    "exact": true,
+    "dur_s": 3.0
+  },
+  {
+    "cue": 14,
+    "exp": "para la variable ene mayor o igual que uno.",
+    "obs": "para la variable n más oro igual que 1.",
+    "exact": false,
+    "dur_s": 2.5
+  },
+  {
+    "cue": 15,
+    "exp": "Es theta de ene al cuadrado.",
+    "obs": "esteta de n al cuadrado.",
+    "exact": true,
+    "dur_s": 2.1
+  },
+  {
+    "cue": 16,
+    "exp": "No confundas las cotas con los casos mejor, promedio y peor.",
+    "obs": "No confundas las cotas con los casos mejor, promedio y peor.",
+    "exact": true,
+    "dur_s": 4.0
+  },
+  {
+    "cue": 17,
+    "exp": "En búsqueda lineal, encontrar el primer elemento cuesta una comparación;",
+    "obs": "En búsqueda lineal, encontrar el primer elemento cuesta una comparación.",
+    "exact": true,
+    "dur_s": 4.466625
+  },
+  {
+    "cue": 18,
+    "exp": "si el objetivo existe y su posición es uniforme,",
+    "obs": "Si el objetivo existe y su posición es uniforme...",
+    "exact": true,
+    "dur_s": 2.8666875
+  },
+  {
+    "cue": 19,
+    "exp": "el promedio es ene más uno, sobre dos;",
+    "obs": "El promedio es N plus 1 sobre 2.",
+    "exact": false,
+    "dur_s": 2.5333125
+  },
+  {
+    "cue": 20,
+    "exp": "y el peor caso cuesta ene.",
+    "obs": "y el peor caso cuesta n.",
+    "exact": true,
+    "dur_s": 1.9
+  },
+  {
+    "cue": 21,
+    "exp": "Acceder a un índice válido de un arreglo cuesta orden constante.",
+    "obs": "acceder a un ínvice válvido de una regula cuesta orden constante.",
+    "exact": false,
+    "dur_s": 4.1
+  },
+  {
+    "cue": 22,
+    "exp": "En una lista ordenada, búsqueda binaria",
+    "obs": "En una lista ordenada, búsqueda binaria.",
+    "exact": true,
+    "dur_s": 2.8
+  },
+  {
+    "cue": 23,
+    "exp": "reduce el intervalo aproximadamente a la mitad en cada paso:",
+    "obs": "Reduce el intervalo aproximadamente a la mitad en cada paso.",
+    "exact": true,
+    "dur_s": 4.2666875
+  },
+  {
+    "cue": 24,
+    "exp": "crecimiento logarítmico en el peor caso.",
+    "obs": "crecimiento logarítmico en el peor caso.",
+    "exact": true,
+    "dur_s": 2.6666875
+  },
+  {
+    "cue": 25,
+    "exp": "Recorrer todos los elementos tiene orden lineal.",
+    "obs": "Recorrer todos los elementos tiene orden lineal.",
+    "exact": true,
+    "dur_s": 3.3333125
+  },
+  {
+    "cue": 26,
+    "exp": "El ordenamiento por mezcla divide la lista, ordena y combina las mitades.",
+    "obs": "El ordenamiento por mezcla divide la lista, ordena y combina las mitades.",
+    "exact": true,
+    "dur_s": 5.0
+  },
+  {
+    "cue": 27,
+    "exp": "Hay trabajo lineal por nivel y un número logarítmico de niveles:",
+    "obs": "Hay trabajo lineal por nivel y un número logarítmico de niveles.",
+    "exact": true,
+    "dur_s": 4.3666875
+  },
+  {
+    "cue": 28,
+    "exp": "theta del tamaño de entrada por su logaritmo.",
+    "obs": "Teta del tamaño de entrada por su logaritmo.",
+    "exact": true,
+    "dur_s": 2.7
+  },
+  {
+    "cue": 29,
+    "exp": "Eso explica las cinco mil ciento veinte comparaciones",
+    "obs": "Eso explica las 5.120 comparaciones.",
+    "exact": true,
+    "dur_s": 3.2
+  },
+  {
+    "cue": 30,
+    "exp": "del ejemplo inicial, que es una entrada particular.",
+    "obs": "del ejempo inicial, que es una entrada particular.",
+    "exact": false,
+    "dur_s": 3.366625
+  },
+  {
+    "cue": 31,
+    "exp": "Dos bucles independientes de ene iteraciones",
+    "obs": "dos jugles independientes de en iteraciones.",
+    "exact": false,
+    "dur_s": 2.5
+  },
+  {
+    "cue": 32,
+    "exp": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+    "obs": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+    "exact": true,
+    "dur_s": 4.1
+  },
+  {
+    "cue": 33,
+    "exp": "Tres bucles: tantas operaciones como el cubo del tamaño de entrada.",
+    "obs": "Tres bucles, tantas operaciones como el cubo del tamaño de entrada.",
+    "exact": true,
+    "dur_s": 4.5
+  },
+  {
+    "cue": 34,
+    "exp": "Duplicar el tamaño multiplica estos conteos",
+    "obs": "duplicar el tamaño multiplica estos conteos.",
+    "exact": true,
+    "dur_s": 2.6
+  },
+  {
+    "cue": 35,
+    "exp": "por cuatro y por ocho, respectivamente.",
+    "obs": "por 4 y por 8, respectivamente.",
+    "exact": true,
+    "dur_s": 3.033375
+  },
+  {
+    "cue": 36,
+    "exp": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada,",
+    "obs": "si enumeramos secuencias binarias de longitud igual al tamaño de entrada.",
+    "exact": true,
+    "dur_s": 4.266625
+  },
+  {
+    "cue": 37,
+    "exp": "tenemos dos elevado a ene alternativas.",
+    "obs": "tenemos 2 elevado a n alternativas.",
+    "exact": true,
+    "dur_s": 2.833375
+  },
+  {
+    "cue": 38,
+    "exp": "Si enumeramos todos los órdenes posibles de ene elementos distintos,",
+    "obs": "si enumeramos todos los órdenes posibles DN elementos distintos.",
+    "exact": false,
+    "dur_s": 4.1
+  },
+  {
+    "cue": 39,
+    "exp": "tenemos el factorial del número de elementos.",
+    "obs": "Tenemos el factorial del número de elementos.",
+    "exact": true,
+    "dur_s": 2.866625
+  },
+  {
+    "cue": 40,
+    "exp": "Son tamaños de búsqueda; procesar cada alternativa puede añadir más costo.",
+    "obs": "Son tamaños de búsqueda, pero cesar cada alternativa puede añadir más costa.",
+    "exact": false,
+    "dur_s": 4.733375
+  },
+  {
+    "cue": 41,
+    "exp": "Mirá estas familias de crecimiento en escala logarítmica.",
+    "obs": "Mirá estas familias de crecimiento en escala logarítmica.",
+    "exact": true,
+    "dur_s": 3.766625
+  },
+  {
+    "cue": 42,
+    "exp": "No son tiempos de ejecución medidos: son funciones representativas.",
+    "obs": "No son tiempos de ejecución medidos, son funciones representativas.",
+    "exact": true,
+    "dur_s": 4.2
+  },
+  {
+    "cue": 43,
+    "exp": "En grandes entradas, una complejidad menor puede ser decisiva,",
+    "obs": "En grandes entradas, una complejidad menor puede ser decisiva.",
+    "exact": true,
+    "dur_s": 3.9666875
+  },
+  {
+    "cue": 44,
+    "exp": "aunque constantes y recursos también importan.",
+    "obs": "aunque constantes y recursos también importan.",
+    "exact": true,
+    "dur_s": 3.3
+  },
+  {
+    "cue": 45,
+    "exp": "El espacio también importa.",
+    "obs": "El espacio también importa.",
+    "exact": true,
+    "dur_s": 1.7666875
+  },
+  {
+    "cue": 46,
+    "exp": "Sumar una lista con un acumulador usa memoria auxiliar constante.",
+    "obs": "Sumar una lista con un acumulador usa memoria auxiliar constante.",
+    "exact": true,
+    "dur_s": 3.866625
+  },
+  {
+    "cue": 47,
+    "exp": "Copiar sus elementos necesita espacio de salida lineal;",
+    "obs": "Copiar sus elementos necesita espacio de salida lineal.",
+    "exact": true,
+    "dur_s": 3.7
+  },
+  {
+    "cue": 48,
+    "exp": "sin contar esa salida, el espacio auxiliar es constante.",
+    "obs": "Sin contar esa salida, el espacio auxiliar es constante.",
+    "exact": true,
+    "dur_s": 3.3666875
+  },
+  {
+    "cue": 49,
+    "exp": "¿Qué conviene optimizar?",
+    "obs": "¿Qué conviene optimizar?",
+    "exact": true,
+    "dur_s": 1.5
+  },
+  {
+    "cue": 50,
+    "exp": "Depende del problema, del tamaño de entrada y de los recursos disponibles.",
+    "obs": "Depende del problema, del tamaño de entrada y de los recursos disponibles.",
+    "exact": true,
+    "dur_s": 4.6666875
+  }
+]

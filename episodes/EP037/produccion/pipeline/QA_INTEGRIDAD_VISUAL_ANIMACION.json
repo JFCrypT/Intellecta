@@ -1,0 +1,52 @@
+[
+  {
+    "scene": 1,
+    "approved_renderer_exact_above_subtitles": true,
+    "motion_pixels": 71651
+  },
+  {
+    "scene": 2,
+    "approved_renderer_exact_above_subtitles": true,
+    "motion_pixels": 6396
+  },
+  {
+    "scene": 3,
+    "approved_renderer_exact_above_subtitles": true,
+    "motion_pixels": 6078
+  },
+  {
+    "scene": 4,
+    "approved_renderer_exact_above_subtitles": true,
+    "motion_pixels": 34811
+  },
+  {
+    "scene": 5,
+    "approved_renderer_exact_above_subtitles": true,
+    "motion_pixels": 24576
+  },
+  {
+    "scene": 6,
+    "approved_renderer_exact_above_subtitles": true,
+    "motion_pixels": 15470
+  },
+  {
+    "scene": 7,
+    "approved_renderer_exact_above_subtitles": true,
+    "motion_pixels": 20864
+  },
+  {
+    "scene": 8,
+    "approved_renderer_exact_above_subtitles": true,
+    "motion_pixels": 7966
+  },
+  {
+    "scene": 9,
+    "approved_renderer_exact_above_subtitles": true,
+    "motion_pixels": 22921
+  },
+  {
+    "scene": 10,
+    "approved_renderer_exact_above_subtitles": true,
+    "motion_pixels": 44757
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "sha256": "24788a91fe82b6f896c7e8a127d40301d9c51140d4a821f92e978e9350b8f6bb",
+  "expected": "o espacial, contando memoria. Importa cómo crece con la entrada.",
+  "synthesis": "o espacial, contando memoria. Importa cómo crece con la entrada.",
+  "results": {
+    "small": "o espacial, contando memoria, importa cómo crece con la entrada.",
+    "small_ctx": "O espacial, contando memoria, importa cómo crece con la entrada.",
+    "medium": "o espacial, contando memoria, importa como crece con la entrada.",
+    "medium_ctx": "O, espacial, contando memoria, importa como crece con la entrada."
+  }
+}

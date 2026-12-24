@@ -1,0 +1,11 @@
+{
+  "sha256": "16f8d67b0bbd1c8ca825478b351995c5e0323c4052e7e954c77dd0fa4171029e",
+  "expected": "Por ejemplo, tres por la variable ene al cuadrado, más dos por ene, más uno.",
+  "synthesis": "Por ejemplo, tres por la variable ene al cuadrado, más dos por ene, más uno.",
+  "results": {
+    "small": "Por ejemplo, 3 por la variable n al cuadrado más 2 por n más 1.",
+    "small_ctx": "Por ejemplo, 3 por la variable n al cuadrado más 2 por n más 1.",
+    "medium": "Por ejemplo, 3 por la variable n al cuadrado, más 2 por n, más 1.",
+    "medium_ctx": "Por ejemplo, 3 por la variable n al cuadrado, más 2 por n, más 1."
+  }
+}

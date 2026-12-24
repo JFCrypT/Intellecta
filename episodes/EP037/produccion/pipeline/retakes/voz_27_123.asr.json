@@ -1,0 +1,11 @@
+{
+  "sha256": "ee123612775553e80499ce427d6348d7a2d003f94df5934dc623c5ee2cfe82ad",
+  "expected": "Hay trabajo lineal por nivel y un número logarítmico de niveles:",
+  "synthesis": "Hay trabajo lineal por nivel y un número logarítmico de niveles:",
+  "results": {
+    "small": "Hay trabajo lineal por nivel y un número logarítmico de niveles.",
+    "small_ctx": "Hay trabajo lineal por nivel y un número logarítmico de niveles.",
+    "medium": "hay trabajo lineal por nivel y un número logarítmico de niveles.",
+    "medium_ctx": "Hay trabajo lineal por nivel y un número logarítmico de niveles."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "sha256": "1375868f0f0e9db99c146c3a55cd939d5c899d7381093d22dceb723f4483f187",
+  "expected": "crecimiento logarítmico en el peor caso.",
+  "synthesis": "crecimiento logarítmico en el peor caso.",
+  "results": {
+    "small": "crecimiento logarítmico en el peor caso.",
+    "small_ctx": "Crecimiento logarítmico en el peor caso.",
+    "medium": "crecimiento logarítmico en el peor caso.",
+    "medium_ctx": "Crecimiento logarítmico en el peor caso."
+  }
+}

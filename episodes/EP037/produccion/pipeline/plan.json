@@ -1,0 +1,749 @@
+{
+  "frame_count": 5171,
+  "duration_s": 172.36666666666667,
+  "scene_groups": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "music": "Cloud Dancer - Kevin MacLeod",
+  "music_offset_s": 8,
+  "active_ratio_dB": 22.007095336914062,
+  "max_abs": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 150,
+      "voice_start_s": 0.06,
+      "voice_end_s": 4.9,
+      "text": "Dos algoritmos ordenan exactamente la misma lista de mil veinticuatro números.",
+      "sha256": "8e07851b6fd2d1287fb4f99ca7778ac9260f50f41a8d43d5dfbb2c3a693c6658",
+      "lines": [
+        "Dos algoritmos ordenan exactamente la",
+        "misma lista de mil veinticuatro números."
+      ]
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 150,
+      "last_frame_exclusive": 229,
+      "voice_start_s": 5.06,
+      "voice_end_s": 7.52,
+      "text": "Uno hace más de quinientas mil comparaciones;",
+      "sha256": "1b324b2e4ddafac9bcac884adffe6d5e4dff26d3444d5a9f89688bf00505e342",
+      "lines": [
+        "Uno hace más de quinientas",
+        "mil comparaciones;"
+      ]
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 229,
+      "last_frame_exclusive": 294,
+      "voice_start_s": 7.693333333333333,
+      "voice_end_s": 9.673333333333334,
+      "text": "el otro, cinco mil ciento veinte.",
+      "sha256": "9d9c6045415cc8163ff58d46aea0f4d7863a44a64981200b29b6c290f583af9a",
+      "lines": [
+        "el otro, cinco mil ciento veinte."
+      ]
+    },
+    {
+      "cue": 4,
+      "scene": 1,
+      "first_frame": 294,
+      "last_frame_exclusive": 369,
+      "voice_start_s": 9.860000000000001,
+      "voice_end_s": 12.18,
+      "text": "¿Por qué? No medimos segundos:",
+      "sha256": "1d754b39d142a5e85661c3bc37e87e84a04820f6d3ad250692c505a0b4b8a02d",
+      "lines": [
+        "¿Por qué? No medimos segundos:"
+      ]
+    },
+    {
+      "cue": 5,
+      "scene": 1,
+      "first_frame": 369,
+      "last_frame_exclusive": 454,
+      "voice_start_s": 12.360000000000001,
+      "voice_end_s": 14.9,
+      "text": "contamos comparaciones reales con la misma entrada.",
+      "sha256": "86f8e9c94f92f0af2bec0471b789c5a07b1caf270a829135f8b461d9db10ca06",
+      "lines": [
+        "contamos comparaciones",
+        "reales con la misma entrada."
+      ]
+    },
+    {
+      "cue": 6,
+      "scene": 2,
+      "first_frame": 454,
+      "last_frame_exclusive": 583,
+      "voice_start_s": 15.193333333333333,
+      "voice_end_s": 19.333333333333332,
+      "text": "La complejidad computacional estudia cómo crece el costo de un algoritmo",
+      "sha256": "d399f87a84c38c6d866a0dc6c319d793b23304e0ef9084269bb33edf2902b5d9",
+      "lines": [
+        "La complejidad computacional estudia",
+        "cómo crece el costo de un algoritmo"
+      ]
+    },
+    {
+      "cue": 7,
+      "scene": 2,
+      "first_frame": 583,
+      "last_frame_exclusive": 659,
+      "voice_start_s": 19.493333333333332,
+      "voice_end_s": 21.85333333333333,
+      "text": "con el tamaño de la entrada, ene.",
+      "sha256": "04f31f97578ca3cb94f4ad602e6bc72ae3ffc38c32ee557589d380ab7d5ce625",
+      "lines": [
+        "con el tamaño de la entrada, ene."
+      ]
+    },
+    {
+      "cue": 8,
+      "scene": 2,
+      "first_frame": 659,
+      "last_frame_exclusive": 772,
+      "voice_start_s": 22.026666666666664,
+      "voice_end_s": 25.606666666666666,
+      "text": "Puede ser costo temporal, contando operaciones bajo un modelo,",
+      "sha256": "502c26336b125b9b23606296739e4e9f8787afcbdb05dc1b9a7a9e4a0e4724b7",
+      "lines": [
+        "Puede ser costo temporal, contando",
+        "operaciones bajo un modelo,"
+      ]
+    },
+    {
+      "cue": 9,
+      "scene": 2,
+      "first_frame": 772,
+      "last_frame_exclusive": 916,
+      "voice_start_s": 25.793333333333333,
+      "voice_end_s": 30.293333333333333,
+      "text": "o espacial, contando memoria. Importa cómo crece con la entrada.",
+      "sha256": "24788a91fe82b6f896c7e8a127d40301d9c51140d4a821f92e978e9350b8f6bb",
+      "lines": [
+        "o espacial, contando memoria.",
+        "Importa cómo crece con la entrada."
+      ]
+    },
+    {
+      "cue": 10,
+      "scene": 3,
+      "first_frame": 916,
+      "last_frame_exclusive": 1031,
+      "voice_start_s": 30.593333333333334,
+      "voice_end_s": 34.25333333333334,
+      "text": "Big O, u O grande, establece una cota superior;",
+      "sha256": "fb001c73c7f9bdd1178797b53feb3b3e4f1be5f7c55c71b34e5439ce385ebcbc",
+      "lines": [
+        "Big O, u O grande,",
+        "establece una cota superior;"
+      ]
+    },
+    {
+      "cue": 11,
+      "scene": 3,
+      "first_frame": 1031,
+      "last_frame_exclusive": 1148,
+      "voice_start_s": 34.42666666666667,
+      "voice_end_s": 38.166666666666664,
+      "text": "omega, una inferior; theta, ambas.",
+      "sha256": "08b6b839b9070ca3d9ad5f6e31c71560a51a6b6c23fdb88a91b48fb3be879039",
+      "lines": [
+        "omega, una inferior; theta, ambas."
+      ]
+    },
+    {
+      "cue": 12,
+      "scene": 3,
+      "first_frame": 1148,
+      "last_frame_exclusive": 1307,
+      "voice_start_s": 38.32666666666667,
+      "voice_end_s": 43.46666666666667,
+      "text": "Por ejemplo, tres por la variable ene al cuadrado, más dos por ene, más uno.",
+      "sha256": "16f8d67b0bbd1c8ca825478b351995c5e0323c4052e7e954c77dd0fa4171029e",
+      "lines": [
+        "Por ejemplo, tres por la variable ene al",
+        "cuadrado, más dos por ene, más uno."
+      ]
+    },
+    {
+      "cue": 13,
+      "scene": 3,
+      "first_frame": 1307,
+      "last_frame_exclusive": 1397,
+      "voice_start_s": 43.62666666666667,
+      "voice_end_s": 46.44666666666667,
+      "text": "está entre tres y seis veces ene al cuadrado,",
+      "sha256": "f30b59e2c5d30b28c87df69571107f7d17c0326d7f2f95a79879a16eff59a79f",
+      "lines": [
+        "está entre tres y seis",
+        "veces ene al cuadrado,"
+      ]
+    },
+    {
+      "cue": 14,
+      "scene": 3,
+      "first_frame": 1397,
+      "last_frame_exclusive": 1472,
+      "voice_start_s": 46.62666666666667,
+      "voice_end_s": 48.96666666666667,
+      "text": "para la variable ene mayor o igual que uno.",
+      "sha256": "08173f0680c04b1fa9fb7e295b42f3780070c7ecfc92628e282734f072272934",
+      "lines": [
+        "para la variable ene",
+        "mayor o igual que uno."
+      ]
+    },
+    {
+      "cue": 15,
+      "scene": 3,
+      "first_frame": 1472,
+      "last_frame_exclusive": 1535,
+      "voice_start_s": 49.12666666666667,
+      "voice_end_s": 50.94666666666667,
+      "text": "Es theta de ene al cuadrado.",
+      "sha256": "285c17a985ac4cdf5b654d44c073fcc910dd6c6c200ea5860045bef9881ce684",
+      "lines": [
+        "Es theta de ene al cuadrado."
+      ]
+    },
+    {
+      "cue": 16,
+      "scene": 4,
+      "first_frame": 1535,
+      "last_frame_exclusive": 1655,
+      "voice_start_s": 51.22666666666667,
+      "voice_end_s": 55.04666666666667,
+      "text": "No confundas las cotas con los casos mejor, promedio y peor.",
+      "sha256": "1a33dd01fab2028e935a280a2b7caf8c011126e4268985a5a313fe367576d09c",
+      "lines": [
+        "No confundas las cotas con los",
+        "casos mejor, promedio y peor."
+      ]
+    },
+    {
+      "cue": 17,
+      "scene": 4,
+      "first_frame": 1655,
+      "last_frame_exclusive": 1789,
+      "voice_start_s": 55.22666666666667,
+      "voice_end_s": 59.50666666666666,
+      "text": "En búsqueda lineal, encontrar el primer elemento cuesta una comparación;",
+      "sha256": "895c80af8ab1e688e42f3b5d7e38e8f9cee9aba924e3dd206979a0162c87d50b",
+      "lines": [
+        "En búsqueda lineal, encontrar el primer",
+        "elemento cuesta una comparación;"
+      ]
+    },
+    {
+      "cue": 18,
+      "scene": 4,
+      "first_frame": 1789,
+      "last_frame_exclusive": 1875,
+      "voice_start_s": 59.693333333333335,
+      "voice_end_s": 62.373333333333335,
+      "text": "si el objetivo existe y su posición es uniforme,",
+      "sha256": "af21c2cdade6c4714803133c8ab646345234710d61bbc6466cde6b00c9496a26",
+      "lines": [
+        "si el objetivo existe y su",
+        "posición es uniforme,"
+      ]
+    },
+    {
+      "cue": 19,
+      "scene": 4,
+      "first_frame": 1875,
+      "last_frame_exclusive": 1951,
+      "voice_start_s": 62.56,
+      "voice_end_s": 64.92,
+      "text": "el promedio es ene más uno, sobre dos;",
+      "sha256": "ae72089e59a10f379b4b64d53e0411080b892a148285d55911bb83cfe016efa9",
+      "lines": [
+        "el promedio es ene más uno, sobre dos;"
+      ]
+    },
+    {
+      "cue": 20,
+      "scene": 4,
+      "first_frame": 1951,
+      "last_frame_exclusive": 2008,
+      "voice_start_s": 65.09333333333333,
+      "voice_end_s": 66.71333333333334,
+      "text": "y el peor caso cuesta ene.",
+      "sha256": "b2956591eff3f3d8726cbdb538acc9b990af56ddcbb51610a7dcce03ec55e743",
+      "lines": [
+        "y el peor caso cuesta ene."
+      ]
+    },
+    {
+      "cue": 21,
+      "scene": 5,
+      "first_frame": 2008,
+      "last_frame_exclusive": 2131,
+      "voice_start_s": 66.99333333333334,
+      "voice_end_s": 70.91333333333334,
+      "text": "Acceder a un índice válido de un arreglo cuesta orden constante.",
+      "sha256": "2c2f6394dbf70e5c301c1f3294dad210602e35b824f02da4c19f3ea36442c9be",
+      "lines": [
+        "Acceder a un índice válido de un",
+        "arreglo cuesta orden constante."
+      ]
+    },
+    {
+      "cue": 22,
+      "scene": 5,
+      "first_frame": 2131,
+      "last_frame_exclusive": 2215,
+      "voice_start_s": 71.09333333333333,
+      "voice_end_s": 73.71333333333334,
+      "text": "En una lista ordenada, búsqueda binaria",
+      "sha256": "28732e6b0bee39ed129f4e13155941601db3f2cb9c1bd4b0335e115403859afd",
+      "lines": [
+        "En una lista ordenada, búsqueda binaria"
+      ]
+    },
+    {
+      "cue": 23,
+      "scene": 5,
+      "first_frame": 2215,
+      "last_frame_exclusive": 2343,
+      "voice_start_s": 73.89333333333333,
+      "voice_end_s": 77.99333333333333,
+      "text": "reduce el intervalo aproximadamente a la mitad en cada paso:",
+      "sha256": "9d97b892500552710673516cd6796367bcda3abfb5a8ad40eaf8e76acd2b73fc",
+      "lines": [
+        "reduce el intervalo aproximadamente",
+        "a la mitad en cada paso:"
+      ]
+    },
+    {
+      "cue": 24,
+      "scene": 5,
+      "first_frame": 2343,
+      "last_frame_exclusive": 2423,
+      "voice_start_s": 78.16,
+      "voice_end_s": 80.66,
+      "text": "crecimiento logarítmico en el peor caso.",
+      "sha256": "1375868f0f0e9db99c146c3a55cd939d5c899d7381093d22dceb723f4483f187",
+      "lines": [
+        "crecimiento logarítmico en el peor caso."
+      ]
+    },
+    {
+      "cue": 25,
+      "scene": 5,
+      "first_frame": 2423,
+      "last_frame_exclusive": 2523,
+      "voice_start_s": 80.82666666666667,
+      "voice_end_s": 83.86666666666666,
+      "text": "Recorrer todos los elementos tiene orden lineal.",
+      "sha256": "18bee57ccc75dde2064af87f303241d3a5e0b13e1a00ec3c93444db4b6fc5544",
+      "lines": [
+        "Recorrer todos los",
+        "elementos tiene orden lineal."
+      ]
+    },
+    {
+      "cue": 26,
+      "scene": 6,
+      "first_frame": 2523,
+      "last_frame_exclusive": 2673,
+      "voice_start_s": 84.16,
+      "voice_end_s": 88.97999999999999,
+      "text": "El ordenamiento por mezcla divide la lista, ordena y combina las mitades.",
+      "sha256": "63b76d8d306bc27150661cc6a3f4e8cb832cc53da6ea01ed90ec2dc2365ff26f",
+      "lines": [
+        "El ordenamiento por mezcla divide la",
+        "lista, ordena y combina las mitades."
+      ]
+    },
+    {
+      "cue": 27,
+      "scene": 6,
+      "first_frame": 2673,
+      "last_frame_exclusive": 2804,
+      "voice_start_s": 89.16,
+      "voice_end_s": 93.36,
+      "text": "Hay trabajo lineal por nivel y un número logarítmico de niveles:",
+      "sha256": "ee123612775553e80499ce427d6348d7a2d003f94df5934dc623c5ee2cfe82ad",
+      "lines": [
+        "Hay trabajo lineal por nivel y un",
+        "número logarítmico de niveles:"
+      ]
+    },
+    {
+      "cue": 28,
+      "scene": 6,
+      "first_frame": 2804,
+      "last_frame_exclusive": 2885,
+      "voice_start_s": 93.52666666666667,
+      "voice_end_s": 96.06666666666666,
+      "text": "theta del tamaño de entrada por su logaritmo.",
+      "sha256": "a57332a093c3f9ecade8b2a354ca8653e5eaa740855c1e929e29f2d85d552af0",
+      "lines": [
+        "theta del tamaño de",
+        "entrada por su logaritmo."
+      ]
+    },
+    {
+      "cue": 29,
+      "scene": 6,
+      "first_frame": 2885,
+      "last_frame_exclusive": 2981,
+      "voice_start_s": 96.22666666666667,
+      "voice_end_s": 99.26666666666667,
+      "text": "Eso explica las cinco mil ciento veinte comparaciones",
+      "sha256": "6e35963a7859f132498a013b56b8a94fc9b697e1ad0883c186c35c17920b9c50",
+      "lines": [
+        "Eso explica las cinco mil",
+        "ciento veinte comparaciones"
+      ]
+    },
+    {
+      "cue": 30,
+      "scene": 6,
+      "first_frame": 2981,
+      "last_frame_exclusive": 3082,
+      "voice_start_s": 99.42666666666666,
+      "voice_end_s": 102.48666666666666,
+      "text": "del ejemplo inicial, que es una entrada particular.",
+      "sha256": "387caf95d6bd18db6775f3fbdac3dca86d5d523fe630a5fd89858743c6c00d48",
+      "lines": [
+        "del ejemplo inicial, que",
+        "es una entrada particular."
+      ]
+    },
+    {
+      "cue": 31,
+      "scene": 7,
+      "first_frame": 3082,
+      "last_frame_exclusive": 3157,
+      "voice_start_s": 102.79333333333334,
+      "voice_end_s": 105.11333333333333,
+      "text": "Dos bucles independientes de ene iteraciones",
+      "sha256": "9dc58debd2e27f0539b623fbcd14dee5d538ce6cef85ce441acb62aa7ef0f9b8",
+      "lines": [
+        "Dos bucles independientes",
+        "de ene iteraciones"
+      ]
+    },
+    {
+      "cue": 32,
+      "scene": 7,
+      "first_frame": 3157,
+      "last_frame_exclusive": 3280,
+      "voice_start_s": 105.29333333333334,
+      "voice_end_s": 109.23333333333333,
+      "text": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+      "sha256": "4a1445938786df4be50dd80946be594a7a70e925b174b82acd64adbbc4dbae9c",
+      "lines": [
+        "generan tantas operaciones como",
+        "el cuadrado del tamaño de entrada."
+      ]
+    },
+    {
+      "cue": 33,
+      "scene": 7,
+      "first_frame": 3280,
+      "last_frame_exclusive": 3415,
+      "voice_start_s": 109.39333333333333,
+      "voice_end_s": 113.73333333333333,
+      "text": "Tres bucles: tantas operaciones como el cubo del tamaño de entrada.",
+      "sha256": "6e310a57021cf1a35ce772605586177526b5fe2794ed87fd41e9ac1b72a94043",
+      "lines": [
+        "Tres bucles: tantas operaciones",
+        "como el cubo del tamaño de entrada."
+      ]
+    },
+    {
+      "cue": 34,
+      "scene": 7,
+      "first_frame": 3415,
+      "last_frame_exclusive": 3493,
+      "voice_start_s": 113.89333333333333,
+      "voice_end_s": 116.31333333333333,
+      "text": "Duplicar el tamaño multiplica estos conteos",
+      "sha256": "b3231eb3d25bc58d53395c0951d062420c40281fb8e176b6ef30c15263eb5fc1",
+      "lines": [
+        "Duplicar el tamaño",
+        "multiplica estos conteos"
+      ]
+    },
+    {
+      "cue": 35,
+      "scene": 7,
+      "first_frame": 3493,
+      "last_frame_exclusive": 3584,
+      "voice_start_s": 116.49333333333334,
+      "voice_end_s": 119.23333333333333,
+      "text": "por cuatro y por ocho, respectivamente.",
+      "sha256": "aa38688594c553e1abe49dfdb17be2db38018d569cafdbe064f2a3c37c0760ca",
+      "lines": [
+        "por cuatro y por ocho, respectivamente."
+      ]
+    },
+    {
+      "cue": 36,
+      "scene": 8,
+      "first_frame": 3584,
+      "last_frame_exclusive": 3712,
+      "voice_start_s": 119.52666666666667,
+      "voice_end_s": 123.62666666666667,
+      "text": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada,",
+      "sha256": "2c5a48855e72a2de1e37932686617dd6b0efdfd9957607cb076207f4619bf3d5",
+      "lines": [
+        "Si enumeramos secuencias binarias",
+        "de longitud igual al tamaño de entrada,"
+      ]
+    },
+    {
+      "cue": 37,
+      "scene": 8,
+      "first_frame": 3712,
+      "last_frame_exclusive": 3797,
+      "voice_start_s": 123.79333333333334,
+      "voice_end_s": 126.45333333333333,
+      "text": "tenemos dos elevado a ene alternativas.",
+      "sha256": "72df7aed723a45d5aae10ed65d01bd715bec12b74f43c871f8551d39c6377569",
+      "lines": [
+        "tenemos dos elevado a ene alternativas."
+      ]
+    },
+    {
+      "cue": 38,
+      "scene": 8,
+      "first_frame": 3797,
+      "last_frame_exclusive": 3920,
+      "voice_start_s": 126.62666666666667,
+      "voice_end_s": 130.54666666666665,
+      "text": "Si enumeramos todos los órdenes posibles de ene elementos distintos,",
+      "sha256": "bc4368d70065308c8d68fe9ebdd95d390b67d4f69bee6f3d7451b36809754ce0",
+      "lines": [
+        "Si enumeramos todos los órdenes",
+        "posibles de ene elementos distintos,"
+      ]
+    },
+    {
+      "cue": 39,
+      "scene": 8,
+      "first_frame": 3920,
+      "last_frame_exclusive": 4006,
+      "voice_start_s": 130.72666666666666,
+      "voice_end_s": 133.42666666666665,
+      "text": "tenemos el factorial del número de elementos.",
+      "sha256": "167492c0d4a355f6e77082aaf0d51d2385871824c00fca926775b0036b0ef172",
+      "lines": [
+        "tenemos el factorial del",
+        "número de elementos."
+      ]
+    },
+    {
+      "cue": 40,
+      "scene": 8,
+      "first_frame": 4006,
+      "last_frame_exclusive": 4148,
+      "voice_start_s": 133.59333333333333,
+      "voice_end_s": 138.03333333333333,
+      "text": "Son tamaños de búsqueda; procesar cada alternativa puede añadir más costo.",
+      "sha256": "453a9d884ea43c105f7852b78a66ad550c95d26b66b2f1d186974399d6c3d8c8",
+      "lines": [
+        "Son tamaños de búsqueda; procesar",
+        "cada alternativa puede añadir más costo."
+      ]
+    },
+    {
+      "cue": 41,
+      "scene": 9,
+      "first_frame": 4148,
+      "last_frame_exclusive": 4261,
+      "voice_start_s": 138.32666666666668,
+      "voice_end_s": 141.92666666666668,
+      "text": "Mirá estas familias de crecimiento en escala logarítmica.",
+      "sha256": "b3da0fce85df87e83834755c15ba6359fbb739f67eb54a5b29881f8626976059",
+      "lines": [
+        "Mirá estas familias de crecimiento",
+        "en escala logarítmica."
+      ]
+    },
+    {
+      "cue": 42,
+      "scene": 9,
+      "first_frame": 4261,
+      "last_frame_exclusive": 4387,
+      "voice_start_s": 142.09333333333333,
+      "voice_end_s": 146.11333333333334,
+      "text": "No son tiempos de ejecución medidos: son funciones representativas.",
+      "sha256": "d49ce9f84bd3719cd3afddece2194b24cc414efbf634cb371bba92f40ecfd247",
+      "lines": [
+        "No son tiempos de ejecución medidos:",
+        "son funciones representativas."
+      ]
+    },
+    {
+      "cue": 43,
+      "scene": 9,
+      "first_frame": 4387,
+      "last_frame_exclusive": 4506,
+      "voice_start_s": 146.29333333333332,
+      "voice_end_s": 150.07333333333332,
+      "text": "En grandes entradas, una complejidad menor puede ser decisiva,",
+      "sha256": "5300ecaec3429d4d72a981d62ad9984f9b460af9939a070b6ae65f7711770e4c",
+      "lines": [
+        "En grandes entradas, una complejidad",
+        "menor puede ser decisiva,"
+      ]
+    },
+    {
+      "cue": 44,
+      "scene": 9,
+      "first_frame": 4506,
+      "last_frame_exclusive": 4605,
+      "voice_start_s": 150.26,
+      "voice_end_s": 153.28,
+      "text": "aunque constantes y recursos también importan.",
+      "sha256": "bad7711755e48b6e8fd927a02db334f9da6aa6cea0ab193906e6e6bc446f77c9",
+      "lines": [
+        "aunque constantes y",
+        "recursos también importan."
+      ]
+    },
+    {
+      "cue": 45,
+      "scene": 10,
+      "first_frame": 4605,
+      "last_frame_exclusive": 4658,
+      "voice_start_s": 153.56,
+      "voice_end_s": 155.14,
+      "text": "El espacio también importa.",
+      "sha256": "659e4527ff60e42753796edd457901efa88ac236d0dac68b4ef58eff1000d883",
+      "lines": [
+        "El espacio también importa."
+      ]
+    },
+    {
+      "cue": 46,
+      "scene": 10,
+      "first_frame": 4658,
+      "last_frame_exclusive": 4774,
+      "voice_start_s": 155.32666666666668,
+      "voice_end_s": 159.02666666666667,
+      "text": "Sumar una lista con un acumulador usa memoria auxiliar constante.",
+      "sha256": "df99cf500e7b1506fec803cde62e341eb77f9906181527f3f65dbd8c364b51a0",
+      "lines": [
+        "Sumar una lista con un acumulador",
+        "usa memoria auxiliar constante."
+      ]
+    },
+    {
+      "cue": 47,
+      "scene": 10,
+      "first_frame": 4774,
+      "last_frame_exclusive": 4885,
+      "voice_start_s": 159.19333333333333,
+      "voice_end_s": 162.71333333333334,
+      "text": "Copiar sus elementos necesita espacio de salida lineal;",
+      "sha256": "116741debe53615cbfe617830d8490fc68c4ccab127eba630ca991439e48d1b3",
+      "lines": [
+        "Copiar sus elementos necesita",
+        "espacio de salida lineal;"
+      ]
+    },
+    {
+      "cue": 48,
+      "scene": 10,
+      "first_frame": 4885,
+      "last_frame_exclusive": 4986,
+      "voice_start_s": 162.89333333333335,
+      "voice_end_s": 166.07333333333335,
+      "text": "sin contar esa salida, el espacio auxiliar es constante.",
+      "sha256": "0a4a3a1bd41bc06b0f9fa25765f8570b27f8562e5dfa690bc8c7d636ffb2d6f9",
+      "lines": [
+        "sin contar esa salida, el",
+        "espacio auxiliar es constante."
+      ]
+    },
+    {
+      "cue": 49,
+      "scene": 10,
+      "first_frame": 4986,
+      "last_frame_exclusive": 5031,
+      "voice_start_s": 166.26,
+      "voice_end_s": 167.57999999999998,
+      "text": "¿Qué conviene optimizar?",
+      "sha256": "1476d787c893c015cc93e73675cd573e002b10397b3b16ca19e69eef10c0b9ff",
+      "lines": [
+        "¿Qué conviene optimizar?"
+      ]
+    },
+    {
+      "cue": 50,
+      "scene": 10,
+      "first_frame": 5031,
+      "last_frame_exclusive": 5171,
+      "voice_start_s": 167.76,
+      "voice_end_s": 172.11999999999998,
+      "text": "Depende del problema, del tamaño de entrada y de los recursos disponibles.",
+      "sha256": "7a42f51c8935301e4528834de473e1aed0a377146b289f050037eab2834ba130",
+      "lines": [
+        "Depende del problema, del tamaño de",
+        "entrada y de los recursos disponibles."
+      ]
+    }
+  ]
+}

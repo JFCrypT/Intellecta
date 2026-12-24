@@ -1,0 +1,11 @@
+{
+  "sha256": "08173f0680c04b1fa9fb7e295b42f3780070c7ecfc92628e282734f072272934",
+  "expected": "para la variable ene mayor o igual que uno.",
+  "synthesis": "para la variable ene mayor o igual que uno.",
+  "results": {
+    "small": "para la variable n más oro igual que 1.",
+    "small_ctx": "Para la variable n más oro igual que 1.",
+    "medium": "para la variable n mayor o igual que 1.",
+    "medium_ctx": "Para la variable n mayor o igual que 1."
+  }
+}

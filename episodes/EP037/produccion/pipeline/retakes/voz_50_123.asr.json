@@ -1,0 +1,11 @@
+{
+  "sha256": "7a42f51c8935301e4528834de473e1aed0a377146b289f050037eab2834ba130",
+  "expected": "Depende del problema, del tamaño de entrada y de los recursos disponibles.",
+  "synthesis": "Depende del problema, del tamaño de entrada y de los recursos disponibles.",
+  "results": {
+    "small": "Depende del problema, del tamaño de entrada y de los recursos disponibles.",
+    "small_ctx": "Depende del problema, del tamaño de entrada y de los recursos disponibles.",
+    "medium": "Depende del problema, del tamaño de entrada y de los recursos disponibles.",
+    "medium_ctx": "Depende del problema, del tamaño de entrada y de los recursos disponibles."
+  }
+}

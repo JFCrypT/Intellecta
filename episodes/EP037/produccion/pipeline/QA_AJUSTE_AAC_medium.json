@@ -1,0 +1,72 @@
+[
+  {
+    "cue": 2,
+    "exp": "Uno hace más de quinientas mil comparaciones;",
+    "obs": "Uno hace más de 500.000 comparaciones.",
+    "exact": true,
+    "dur_s": 2.6333125
+  },
+  {
+    "cue": 4,
+    "exp": "¿Por qué? No medimos segundos:",
+    "obs": "¿Por qué no me dimos segundos?",
+    "exact": false,
+    "dur_s": 2.5
+  },
+  {
+    "cue": 10,
+    "exp": "Big O, u O grande, establece una cota superior;",
+    "obs": "VIGO U O GRANDE Establece una cota superior",
+    "exact": false,
+    "dur_s": 3.833375
+  },
+  {
+    "cue": 14,
+    "exp": "para la variable ene mayor o igual que uno.",
+    "obs": "para la variable n mayor o igual que 1.",
+    "exact": true,
+    "dur_s": 2.5
+  },
+  {
+    "cue": 19,
+    "exp": "el promedio es ene más uno, sobre dos;",
+    "obs": "El promedio de cine más uno sobre dos.",
+    "exact": false,
+    "dur_s": 2.5333125
+  },
+  {
+    "cue": 21,
+    "exp": "Acceder a un índice válido de un arreglo cuesta orden constante.",
+    "obs": "acceder a un índice válido de un arreglo o esta orden constante.",
+    "exact": false,
+    "dur_s": 4.1
+  },
+  {
+    "cue": 30,
+    "exp": "del ejemplo inicial, que es una entrada particular.",
+    "obs": "del ejemplo inicial, que es una entrada particular.",
+    "exact": true,
+    "dur_s": 3.366625
+  },
+  {
+    "cue": 31,
+    "exp": "Dos bucles independientes de ene iteraciones",
+    "obs": "Dos bucles independientes de n iteraciones.",
+    "exact": true,
+    "dur_s": 2.5
+  },
+  {
+    "cue": 38,
+    "exp": "Si enumeramos todos los órdenes posibles de ene elementos distintos,",
+    "obs": "si enumeramos todos los órdenes posibles de N elementos distintos.",
+    "exact": true,
+    "dur_s": 4.1
+  },
+  {
+    "cue": 40,
+    "exp": "Son tamaños de búsqueda; procesar cada alternativa puede añadir más costo.",
+    "obs": "Son tamaños de búsqueda. Procesar cada alternativa puede añadir más costo.",
+    "exact": true,
+    "dur_s": 4.733375
+  }
+]
