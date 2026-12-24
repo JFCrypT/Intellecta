@@ -1,0 +1,102 @@
+[
+  {
+    "cue": 1,
+    "mode": "directo small",
+    "sha256": "7194cb5b6cdf992af381ec43d7802cce1a61741ad290ba1f82a893712726355b"
+  },
+  {
+    "cue": 2,
+    "mode": "directo small",
+    "sha256": "f609ed98a3bc6fd21abbeb1447c5aef424d8349cddb4e9752134ee0b661ed2cb"
+  },
+  {
+    "cue": 3,
+    "mode": "directo small",
+    "sha256": "1f25d744e85637a527684710957a51749ba204918c243f478d9211a92a1ced68"
+  },
+  {
+    "cue": 4,
+    "mode": "directo small",
+    "sha256": "ed8fe040178a13f78780ec7b5421f666c29d6ee711ee32fece58b5ae6a8ea189"
+  },
+  {
+    "cue": 5,
+    "mode": "directo small",
+    "sha256": "461774b3f334bb00c892595b14d02ebb49aa1a8c39acee6aa16857d211d3df53"
+  },
+  {
+    "cue": 6,
+    "mode": "directo small",
+    "sha256": "acab385c962c80a8e137616a99d05c9730713c1fff8651b7e8c5569a31f96d39"
+  },
+  {
+    "cue": 7,
+    "mode": "directo small",
+    "sha256": "7a40bfd54c6c5399129f68aedad1fe473883009c435e108d5e8293e8ab4147ab"
+  },
+  {
+    "cue": 8,
+    "mode": "directo small,medium",
+    "sha256": "4c4dc4b04a4d4aeded105bdfde72e3ad6d907f0c669e72b71ae64486cd4ae370"
+  },
+  {
+    "cue": 9,
+    "mode": "directo medium",
+    "sha256": "7de93e3a48fe0022a7a4cd539be7be20aa810ccbdd93605d912a4c847554d121"
+  },
+  {
+    "cue": 10,
+    "mode": "directo small,medium",
+    "sha256": "ae0f28346befea6f125a47f5fa0e09ba81512556fe8a353f4f248e2ae2047ebf"
+  },
+  {
+    "cue": 11,
+    "mode": "directo small",
+    "sha256": "7be27e3fc5b088b7a60a77d798d7977b6c654ca0b1a3837ef616a6e04540709d"
+  },
+  {
+    "cue": 12,
+    "mode": "directo small, retoma clarificada",
+    "sha256": "34ee9880b5275687bc91eeb3a532c7b614c1b01ff9d240fe5879ccbb983c60d8"
+  },
+  {
+    "cue": 13,
+    "mode": "directo small, retoma clarificada",
+    "sha256": "db127a0911023aab7e48e1c60e43840c51f26d70022adc42e47439b573fc35b4"
+  },
+  {
+    "cue": 14,
+    "mode": "directo small,medium",
+    "sha256": "ccae6c78a3561c2a462e89e4d228c59747f0206bdf83789674523ec97c6a8033"
+  },
+  {
+    "cue": 15,
+    "mode": "directo medium",
+    "sha256": "3f9f309e6c23b5d73508394a6f94a41c11eb843300e0d61124730054c63310c1"
+  },
+  {
+    "cue": 16,
+    "mode": "directo small",
+    "sha256": "5a9bb931b40008e7598b91a5c37074782ea855d8eb683f313fc867f384349631"
+  },
+  {
+    "cue": 17,
+    "mode": "fonética explícita Lean /lin, small y medium",
+    "sha256": "1d1c8749efbdee9b3cda99c21beb5b0dec292dbf270be38f1af13a01463583a6"
+  },
+  {
+    "cue": 18,
+    "mode": "directo medium",
+    "sha256": "751560bd566de6bcf138490d5ceb10f1b4072ddffadef2c1ec960c382a167028"
+  },
+  {
+    "cue": 19,
+    "mode": "directo medium",
+    "sha256": "44051e5a6bcc2dffd2fecfa7dbd9f172944a3bd52f5b9f69ee9739d11859eba0"
+  },
+  {
+    "cue": 20,
+    "mode": "directo medium",
+    "sha256": "fd03e80ba17478a1a2575f81f232d96226d8b3a6b5b3ecab810c1aa3398675ca"
+  }
+]
