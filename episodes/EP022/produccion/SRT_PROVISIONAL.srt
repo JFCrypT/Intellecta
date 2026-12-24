@@ -1,84 +1,85 @@
 1
-00:00:00,000 --> 00:00:05,018
+00:00:00,000 --> 00:00:04,765
 ¿Cómo supervisar dos instalaciones desde
 un mismo lugar? Un sistema SCADA permite
 
 2
-00:00:05,018 --> 00:00:09,220
+00:00:04,765 --> 00:00:09,177
 adquirir datos, visualizar estados y
 realizar acciones de supervisión sobre
 
 3
-00:00:09,220 --> 00:00:10,820
+00:00:09,177 --> 00:00:10,977
 procesos distribuidos.
 
 4
-00:00:10,820 --> 00:00:16,247
+00:00:10,977 --> 00:00:15,154
 El sensor mide una magnitud física. Un
 PLC o una unidad terminal remota
 
 5
-00:00:16,247 --> 00:00:21,265
+00:00:15,154 --> 00:00:19,684
 adquiere esa información y la comunica
 al sistema supervisor, que la presenta
 
 6
-00:00:21,265 --> 00:00:22,865
+00:00:19,684 --> 00:00:21,484
 al operador.
 
 7
-00:00:22,865 --> 00:00:28,292
+00:00:21,484 --> 00:00:25,837
 En este ejemplo, el PLC mantiene el
-nivel del tanque mediante control local.
+nivel del tanque. El error del lazo es
 
 8
-00:00:28,292 --> 00:00:32,494
-SCADA puede recibir mediciones y enviar
-consignas autorizadas, sin ejecutar
+00:00:25,837 --> 00:00:29,896
+referencia menos nivel medido. SCADA
+recibe mediciones y puede enviar
 
 9
-00:00:32,494 --> 00:00:34,655
-necesariamente cada cálculo del lazo.
+00:00:29,896 --> 00:00:33,132
+consignas autorizadas sin reemplazar ese
+cálculo local.
 
 10
-00:00:34,655 --> 00:00:39,265
-La interfaz humana muestra valores
-actuales y tendencias. Una alarma indica
+00:00:33,132 --> 00:00:37,721
+La HMI muestra valores y tendencias. Si
+la consigna es sesenta por ciento y el
 
 11
-00:00:39,265 --> 00:00:43,875
-una condición que requiere atención
-conforme a sus reglas; no es
+00:00:37,721 --> 00:00:41,957
+nivel sesenta y cuatro, el error es
+menos cuatro puntos porcentuales. La
 
 12
-00:00:43,875 --> 00:00:45,475
-automáticamente una avería.
+00:00:41,957 --> 00:00:44,134
+alarma depende de sus propias reglas.
 
 13
-00:00:45,475 --> 00:00:50,902
+00:00:44,134 --> 00:00:48,605
 ¿Puede el operador cambiar la consigna?
 Sí, dentro de permisos y límites del
 
 14
-00:00:50,902 --> 00:00:55,920
+00:00:48,605 --> 00:00:53,194
 sistema. El controlador local aplica la
 lógica prevista y el operador verifica
 
 15
-00:00:55,920 --> 00:00:58,489
+00:00:53,194 --> 00:00:55,547
 el nuevo estado mediante las mediciones.
 
 16
-00:00:58,489 --> 00:01:03,099
+00:00:55,547 --> 00:00:59,900
 SCADA es una arquitectura de supervisión
 y adquisición, no simplemente una
 
 17
-00:01:03,099 --> 00:01:07,301
+00:00:59,900 --> 00:01:03,665
 pantalla. Su diseño depende de la
 instalación, los requisitos de
 
 18
-00:01:07,301 --> 00:01:10,279
+00:01:03,665 --> 00:01:06,665
 comunicación y las funciones de control
 necesarias.

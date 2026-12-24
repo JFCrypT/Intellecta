@@ -1,0 +1,441 @@
+{
+  "episode": "EP010",
+  "version": "v2.0",
+  "status": "candidato_no_aprobado",
+  "frames": [
+    {
+      "file": "EP010_v2.0_01.png",
+      "sha256": "28f212c1c211d1d620844eb4afe2a4a2e3ecd77e5b32e9de38beedf13efdcb90",
+      "bytes": 126347,
+      "scene": 1,
+      "title": "Definición: hallar raíces",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            224,
+            59
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    },
+    {
+      "file": "EP010_v2.0_02.png",
+      "sha256": "a04a23e154b07a246f2d623b85a103d10a19edda24e85459b2702a9432fc15d5",
+      "bytes": 132604,
+      "scene": 2,
+      "title": "Recta tangente y actualización",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            500,
+            106
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    },
+    {
+      "file": "EP010_v2.0_03.png",
+      "sha256": "cb3601698b4f9dd2d3ab0010bd5b225d2ed7b73fdd4b53aa7b621ddb4ded86a5",
+      "bytes": 130923,
+      "scene": 3,
+      "title": "Primera iteración de Newton",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            487,
+            89
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    },
+    {
+      "file": "EP010_v2.0_04.png",
+      "sha256": "9fc0a4f3c0459eb7c9322dfe393a6953fb2aacf0cbfd2eafeecb5df995d884f3",
+      "bytes": 128202,
+      "scene": 4,
+      "title": "Segunda iteración y siguientes",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            630,
+            101
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP010_v2.0_05.png",
+      "sha256": "fcc370fff994617c982906ef2e71024279ff6f23eb9ccfc486d90e5644d8bb0e",
+      "bytes": 120896,
+      "scene": 5,
+      "title": "Convergencia cuadrática local",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            513,
+            75
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    },
+    {
+      "file": "EP010_v2.0_06.png",
+      "sha256": "ce34d9de0f5e4d5234ef6acf7f259fd05dc3566eb949b0a256ac7c45102067fb",
+      "bytes": 134597,
+      "scene": 6,
+      "title": "Criterio de parada y fallos",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            668,
+            67
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    }
+  ],
+  "no_audio": true,
+  "no_publicacion": true
+}

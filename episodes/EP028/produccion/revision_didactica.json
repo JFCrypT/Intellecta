@@ -1,0 +1,41 @@
+{
+  "episode_title": "Safety y Security en automatización",
+  "scenes": [
+    {
+      "title": "Safety frente a Security",
+      "formula": "",
+      "definition": "Safety: evitar riesgos intolerables de daño físico.",
+      "application": "Security: proteger sistemas frente a amenazas."
+    },
+    {
+      "title": "Safety: seguridad funcional",
+      "formula": "",
+      "definition": "Depende de que las funciones de protección operen correctamente.",
+      "application": "Ejemplo: una protección ante nivel alto busca evitar el desborde."
+    },
+    {
+      "title": "Security: ciberseguridad en OT",
+      "formula": "",
+      "definition": "Confidencialidad, integridad y disponibilidad de información y sistemas.",
+      "application": "Acceso autorizado, dato correcto y servicio disponible."
+    },
+    {
+      "title": "Interacción entre dato y proceso",
+      "formula": "",
+      "definition": "La integridad del dato puede afectar la decisión de control.",
+      "application": "Una medición errónea puede producir una acción física inadecuada."
+    },
+    {
+      "title": "Protecciones complementarias",
+      "formula": "",
+      "definition": "Safety analiza peligros; security evalúa amenazas y vulnerabilidades.",
+      "application": "Una protección digital no sustituye una función de seguridad."
+    },
+    {
+      "title": "Gestión conjunta del riesgo",
+      "formula": "",
+      "definition": "Identificar peligros y amenazas, reducir riesgos y validar protecciones.",
+      "application": "En el tanque, verificar la protección de nivel y la integridad del dato."
+    }
+  ]
+}

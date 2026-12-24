@@ -1,0 +1,53 @@
+{
+  "episode_title": "ML-KEM: encapsulación poscuántica",
+  "scenes": [
+    {
+      "title": "Qué es ML-KEM y qué problema resuelve",
+      "formula": "",
+      "definition": "KEM: mecanismo para establecer un secreto compartido por un canal público.",
+      "application": "FIPS 203 se apoya en Module-LWE; no garantiza seguridad absoluta."
+    },
+    {
+      "title": "Generación de claves e intercambio",
+      "formula": "K'=\\mathrm{Decaps}(dk,c)=K",
+      "definition": "KeyGen produce ek pública y dk privada; Encaps obtiene secreto y criptograma.",
+      "application": "El emisor envía c al receptor; ambos obtienen K si c es válido."
+    },
+    {
+      "title": "LWE: ecuaciones modulares con error",
+      "formula": "b\\equiv As+e\\ (\\mathrm{mod}\\ q)",
+      "definition": "Recuperar s con A,b conocidos y error e pequeño sustenta la idea de LWE.",
+      "application": "As=(18,22), e=(1,−1); b=(19,21) mod 17=(2,4)."
+    },
+    {
+      "title": "Álgebra de polinomios de ML-KEM",
+      "formula": "R_q=\\mathbb{Z}_q[x]/(x^{256}+1)",
+      "definition": "Module-LWE trabaja con vectores y matrices cuyos elementos son polinomios.",
+      "application": "q=3329; cada elemento tiene 256 coeficientes; x²⁵⁶=−1."
+    },
+    {
+      "title": "Encapsulación con clave pública",
+      "formula": "(K,c)=\\mathrm{Encaps}(ek)",
+      "definition": "Encaps usa ek y aleatoriedad para producir K y el criptograma c.",
+      "application": "El emisor conserva K y transmite solo c; K tiene 32 bytes."
+    },
+    {
+      "title": "Decapsulación y rechazo implícito",
+      "formula": "K'=\\mathrm{Decaps}(dk,c)",
+      "definition": "Decaps recifra internamente; si no coincide, devuelve un secreto sustituto.",
+      "application": "Si es válido, K'=K; si se altera c, obtener K* en lugar de un error explícito."
+    },
+    {
+      "title": "Niveles de seguridad y tamaños",
+      "formula": "|K|=32\\ \\mathrm{bytes}",
+      "definition": "ML-KEM-512, -768 y -1024 usan dimensión de módulo 2, 3 y 4.",
+      "application": "Longitud de c: 768, 1088 o 1568 bytes, respectivamente."
+    },
+    {
+      "title": "Uso en comunicaciones autenticadas",
+      "formula": "K_{\\mathrm{sesion}}=\\mathrm{KDF}(K,\\ldots)",
+      "definition": "ML-KEM por sí solo no autentica identidades ni cifra mensajes extensos.",
+      "application": "Integrar en protocolo autenticado; derivar una clave para cifrado simétrico."
+    }
+  ]
+}

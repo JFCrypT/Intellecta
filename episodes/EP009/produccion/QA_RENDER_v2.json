@@ -1,0 +1,434 @@
+{
+  "episode": "EP009",
+  "version": "v2.0",
+  "status": "candidato_no_aprobado",
+  "frames": [
+    {
+      "file": "EP009_v2.0_01.png",
+      "sha256": "a943c65d22210addd800c97757a1cd85a947bfafbb1afa0d63af97e0158a4f78",
+      "bytes": 117039,
+      "scene": 1,
+      "title": "PWM · Principio de modulación",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            588,
+            94
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP009_v2.0_02.png",
+      "sha256": "4b9e481089d5682bd80ea7b0368c12bb08451e66e310d7c6bdb2d80d526e8f30",
+      "bytes": 120725,
+      "scene": 2,
+      "title": "PWM · Frecuencia y ciclo de trabajo",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            677,
+            94
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP009_v2.0_03.png",
+      "sha256": "f1addb307320eab192a91065eaa8ccb708d30aedfee91a8ae0b62af94de31736",
+      "bytes": 172674,
+      "scene": 3,
+      "title": "PWM · Valor medio de los pulsos",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 55,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.92,
+          "size": [
+            592,
+            115
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP009_v2.0_04.png",
+      "sha256": "7fb9ab4bd3bee4690f7d86eadc17115e435f8be48ff7f53461f64f64c60759e1",
+      "bytes": 178090,
+      "scene": 4,
+      "title": "PWM · Implementación digital",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 3,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP009_v2.0_05.png",
+      "sha256": "fde47fc6b4823ec8365f0895b0233990e30dc4cdaa849eb7297d236567e0e9f0",
+      "bytes": 167553,
+      "scene": 5,
+      "title": "Filtro RC · Valor medio y rizado",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.982,
+          "size": [
+            853,
+            97
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP009_v2.0_06.png",
+      "sha256": "5a34c0fdad29965d52d135708ca23c50371b17bf0827cdcbd0922fb60a942633",
+      "bytes": 158333,
+      "scene": 6,
+      "title": "PWM · Valor eficaz y potencia",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            715,
+            107
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    }
+  ],
+  "no_audio": true,
+  "no_publicacion": true
+}

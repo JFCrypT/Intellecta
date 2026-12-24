@@ -1,0 +1,441 @@
+{
+  "episode": "EP049",
+  "version": "v2.0",
+  "status": "candidato_no_aprobado",
+  "frames": [
+    {
+      "file": "EP049_v2.0_01.png",
+      "sha256": "0f945d35d0e2a23e97020c218fd58f5884b9664194524f4a8815e721585cb5a8",
+      "bytes": 158639,
+      "scene": 1,
+      "title": "Definición de la regla de Simpson 1/3",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.92,
+          "size": [
+            446,
+            115
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP049_v2.0_02.png",
+      "sha256": "8efa003b07a3dc7f864c776eedeb062d03e5d8de7cc941f4e971ad365cab0bfa",
+      "bytes": 161835,
+      "scene": 2,
+      "title": "Interpolación cuadrática por tres puntos",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            672,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP049_v2.0_03.png",
+      "sha256": "5975386c389bc63d1d230afc5f8aeb70e24504beacabb5c43400680dc439fe71",
+      "bytes": 141305,
+      "scene": 3,
+      "title": "Fórmula de Simpson 1/3 simple",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            565,
+            90
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    },
+    {
+      "file": "EP049_v2.0_04.png",
+      "sha256": "0afad7aca5be9b8214f2ecce0999cfc84136e9656e68271ebe252e96bd0a37b0",
+      "bytes": 179145,
+      "scene": 4,
+      "title": "Fórmula de Simpson 1/3 compuesta",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.933,
+          "size": [
+            853,
+            84
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    },
+    {
+      "file": "EP049_v2.0_05.png",
+      "sha256": "b9302d3db707ba53540ac13a1b9a99f53a02d1d71212c2272c0d220552fc3d38",
+      "bytes": 168887,
+      "scene": 5,
+      "title": "Exactitud y comparación de errores",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            468,
+            91
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    },
+    {
+      "file": "EP049_v2.0_06.png",
+      "sha256": "e1468c23168b66f292ea9a3695a09c99eba5600d26f93d6b08df797fa956f95f",
+      "bytes": 177764,
+      "scene": 6,
+      "title": "Convergencia y costo por intervalo",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            749,
+            71
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    }
+  ],
+  "no_audio": true,
+  "no_publicacion": true
+}

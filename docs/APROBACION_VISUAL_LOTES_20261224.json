@@ -1,7 +1,7 @@
 {
   "fecha": "24/12/2026, 18:42 AR",
-  "status": "pendiente_aprobacion_explicita",
-  "notas": "EP038 v1.2 ya aprobado por separado. 12 cheat sheets en reserva previas aprobadas; CS020 pendiente. Los 36 videos son solo preproducción. Aprobación no sustituye QA final.",
+  "status": "rechazada_como_tanda_por_propietario",
+  "notas": "EP038 v1.2 ya aprobado por separado. 12 cheat sheets en reserva previas aprobadas; CS020 pendiente. Los 36 videos son solo preproducción. Aprobación no sustituye QA final. El propietario rechazó el lote presentado por falta de títulos explícitos, definiciones, expresiones matemáticas y utilidad académica; ninguno de los videos pendientes fue autorizado.",
   "cycles": {
     "1": {
       "episodes": [
@@ -11,7 +11,7 @@
       ],
       "pdf_sha256": "16e3edbe3925c71bb84fa604002d8a5d7bb9f505ea9633017ce72f9fa7ff72a6",
       "pages": 22,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP042",
@@ -133,7 +133,7 @@
       ],
       "pdf_sha256": "ac5422ac7656d7fb2e64290902799306f1723ef648ad708d57e6e694a3504c2c",
       "pages": 18,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP009",
@@ -235,7 +235,7 @@
       ],
       "pdf_sha256": "931560458705edd1b72f14aa5f5a9e1e3df237ab1faca068734652a932e68bc4",
       "pages": 18,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP022",
@@ -337,7 +337,7 @@
       ],
       "pdf_sha256": "51217cbedd0ce98360bacd8c463cd7c304cd916a193396647b7ba040d468e1c5",
       "pages": 18,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP025",
@@ -439,7 +439,7 @@
       ],
       "pdf_sha256": "f035fa22cc55f8c72a487ae584abdf3aa02bcc1934cca905583f22eaa97da6ea",
       "pages": 18,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP028",
@@ -541,7 +541,7 @@
       ],
       "pdf_sha256": "c8e5ab76047bf40499606dd360578d6d4651ff324f4022827db99cfcc4df2d89",
       "pages": 18,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP004",
@@ -643,7 +643,7 @@
       ],
       "pdf_sha256": "ee574e45bee55ca2509ce17e8c0687abad6da4e8f865e06ace17da2413f7e535",
       "pages": 18,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP007",
@@ -745,7 +745,7 @@
       ],
       "pdf_sha256": "2dce3225afdddd233482b86de3d62667fe06496a23fd919145197c561d81facb",
       "pages": 18,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP015",
@@ -847,7 +847,7 @@
       ],
       "pdf_sha256": "ad949a5f04e15ccd03445da5a7fc96a1de20fb5c7a0d87cd73bcab97db6a5373",
       "pages": 19,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP018",
@@ -954,7 +954,7 @@
       ],
       "pdf_sha256": "df213e5a3c03101fce5709dc01ffc5fc0fb3456724dd6fdb15b10563e64fdf62",
       "pages": 18,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP033",
@@ -1056,7 +1056,7 @@
       ],
       "pdf_sha256": "ff33950bcedaa353ec88109948a26035fd42ce859d6f30ea6c94d3285eb5e984",
       "pages": 20,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP045",
@@ -1169,7 +1169,7 @@
       ],
       "pdf_sha256": "7dc7b307fbe5b8c2c0eb36fd1eeb839f03c0d4e431f6b8248e7a2e3ac3c80dea",
       "pages": 23,
-      "status": "presentado_para_aprobacion",
+      "status": "sustituido_no_aprobado",
       "frames": [
         {
           "episode": "EP048",
@@ -1288,5 +1288,7 @@
         }
       ]
     }
-  }
+  },
+  "rejection_ar": "2026-12-24T19:42:13-03:00",
+  "superseded_by": "docs/APROBACION_VISUAL_LOTES_20261224_v2.json"
 }

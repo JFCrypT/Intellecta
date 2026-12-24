@@ -4,125 +4,125 @@
     "text": "¿Cómo supervisar dos instalaciones desde un mismo lugar? Un sistema SCADA permite",
     "subtitle": "¿Cómo supervisar dos instalaciones desde\nun mismo lugar? Un sistema SCADA permite",
     "start_ms": 0,
-    "end_ms": 5018
+    "end_ms": 4765
   },
   {
     "scene": 1,
     "text": "adquirir datos, visualizar estados y realizar acciones de supervisión sobre",
     "subtitle": "adquirir datos, visualizar estados y\nrealizar acciones de supervisión sobre",
-    "start_ms": 5018,
-    "end_ms": 9220
+    "start_ms": 4765,
+    "end_ms": 9177
   },
   {
     "scene": 1,
     "text": "procesos distribuidos.",
     "subtitle": "procesos distribuidos.",
-    "start_ms": 9220,
-    "end_ms": 10820
+    "start_ms": 9177,
+    "end_ms": 10977
   },
   {
     "scene": 2,
     "text": "El sensor mide una magnitud física. Un PLC o una unidad terminal remota",
     "subtitle": "El sensor mide una magnitud física. Un\nPLC o una unidad terminal remota",
-    "start_ms": 10820,
-    "end_ms": 16247
+    "start_ms": 10977,
+    "end_ms": 15154
   },
   {
     "scene": 2,
     "text": "adquiere esa información y la comunica al sistema supervisor, que la presenta",
     "subtitle": "adquiere esa información y la comunica\nal sistema supervisor, que la presenta",
-    "start_ms": 16247,
-    "end_ms": 21265
+    "start_ms": 15154,
+    "end_ms": 19684
   },
   {
     "scene": 2,
     "text": "al operador.",
     "subtitle": "al operador.",
-    "start_ms": 21265,
-    "end_ms": 22865
+    "start_ms": 19684,
+    "end_ms": 21484
   },
   {
     "scene": 3,
-    "text": "En este ejemplo, el PLC mantiene el nivel del tanque mediante control local.",
-    "subtitle": "En este ejemplo, el PLC mantiene el\nnivel del tanque mediante control local.",
-    "start_ms": 22865,
-    "end_ms": 28292
+    "text": "En este ejemplo, el PLC mantiene el nivel del tanque. El error del lazo es",
+    "subtitle": "En este ejemplo, el PLC mantiene el\nnivel del tanque. El error del lazo es",
+    "start_ms": 21484,
+    "end_ms": 25837
   },
   {
     "scene": 3,
-    "text": "SCADA puede recibir mediciones y enviar consignas autorizadas, sin ejecutar",
-    "subtitle": "SCADA puede recibir mediciones y enviar\nconsignas autorizadas, sin ejecutar",
-    "start_ms": 28292,
-    "end_ms": 32494
+    "text": "referencia menos nivel medido. SCADA recibe mediciones y puede enviar",
+    "subtitle": "referencia menos nivel medido. SCADA\nrecibe mediciones y puede enviar",
+    "start_ms": 25837,
+    "end_ms": 29896
   },
   {
     "scene": 3,
-    "text": "necesariamente cada cálculo del lazo.",
-    "subtitle": "necesariamente cada cálculo del lazo.",
-    "start_ms": 32494,
-    "end_ms": 34655
+    "text": "consignas autorizadas sin reemplazar ese cálculo local.",
+    "subtitle": "consignas autorizadas sin reemplazar ese\ncálculo local.",
+    "start_ms": 29896,
+    "end_ms": 33132
   },
   {
     "scene": 4,
-    "text": "La interfaz humana muestra valores actuales y tendencias. Una alarma indica",
-    "subtitle": "La interfaz humana muestra valores\nactuales y tendencias. Una alarma indica",
-    "start_ms": 34655,
-    "end_ms": 39265
+    "text": "La HMI muestra valores y tendencias. Si la consigna es sesenta por ciento y el",
+    "subtitle": "La HMI muestra valores y tendencias. Si\nla consigna es sesenta por ciento y el",
+    "start_ms": 33132,
+    "end_ms": 37721
   },
   {
     "scene": 4,
-    "text": "una condición que requiere atención conforme a sus reglas; no es",
-    "subtitle": "una condición que requiere atención\nconforme a sus reglas; no es",
-    "start_ms": 39265,
-    "end_ms": 43875
+    "text": "nivel sesenta y cuatro, el error es menos cuatro puntos porcentuales. La",
+    "subtitle": "nivel sesenta y cuatro, el error es\nmenos cuatro puntos porcentuales. La",
+    "start_ms": 37721,
+    "end_ms": 41957
   },
   {
     "scene": 4,
-    "text": "automáticamente una avería.",
-    "subtitle": "automáticamente una avería.",
-    "start_ms": 43875,
-    "end_ms": 45475
+    "text": "alarma depende de sus propias reglas.",
+    "subtitle": "alarma depende de sus propias reglas.",
+    "start_ms": 41957,
+    "end_ms": 44134
   },
   {
     "scene": 5,
     "text": "¿Puede el operador cambiar la consigna? Sí, dentro de permisos y límites del",
     "subtitle": "¿Puede el operador cambiar la consigna?\nSí, dentro de permisos y límites del",
-    "start_ms": 45475,
-    "end_ms": 50902
+    "start_ms": 44134,
+    "end_ms": 48605
   },
   {
     "scene": 5,
     "text": "sistema. El controlador local aplica la lógica prevista y el operador verifica",
     "subtitle": "sistema. El controlador local aplica la\nlógica prevista y el operador verifica",
-    "start_ms": 50902,
-    "end_ms": 55920
+    "start_ms": 48605,
+    "end_ms": 53194
   },
   {
     "scene": 5,
     "text": "el nuevo estado mediante las mediciones.",
     "subtitle": "el nuevo estado mediante las mediciones.",
-    "start_ms": 55920,
-    "end_ms": 58489
+    "start_ms": 53194,
+    "end_ms": 55547
   },
   {
     "scene": 6,
     "text": "SCADA es una arquitectura de supervisión y adquisición, no simplemente una",
     "subtitle": "SCADA es una arquitectura de supervisión\ny adquisición, no simplemente una",
-    "start_ms": 58489,
-    "end_ms": 63099
+    "start_ms": 55547,
+    "end_ms": 59900
   },
   {
     "scene": 6,
     "text": "pantalla. Su diseño depende de la instalación, los requisitos de",
     "subtitle": "pantalla. Su diseño depende de la\ninstalación, los requisitos de",
-    "start_ms": 63099,
-    "end_ms": 67301
+    "start_ms": 59900,
+    "end_ms": 63665
   },
   {
     "scene": 6,
     "text": "comunicación y las funciones de control necesarias.",
     "subtitle": "comunicación y las funciones de control\nnecesarias.",
-    "start_ms": 67301,
-    "end_ms": 70279
+    "start_ms": 63665,
+    "end_ms": 66665
   }
 ]

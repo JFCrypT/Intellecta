@@ -1,0 +1,41 @@
+{
+  "episode_title": "IT frente a OT · Información y procesos",
+  "scenes": [
+    {
+      "title": "IT y OT · Diferencias fundamentales",
+      "formula": "",
+      "definition": "IT procesa información; OT detecta o modifica procesos físicos mediante control.",
+      "application": "Ejemplo: un sistema de compras es IT; el PLC de un tanque es OT."
+    },
+    {
+      "title": "IT · Tecnologías de la información",
+      "formula": "",
+      "definition": "Hardware y software para adquirir, procesar, almacenar o transmitir datos.",
+      "application": "Una orden de compra pasa de la aplicación a la base de datos."
+    },
+    {
+      "title": "OT · Tecnologías de operación",
+      "formula": "e(t)=r(t)-y(t)",
+      "definition": "OT monitoriza y controla variables físicas; el ejemplo es un lazo realimentado.",
+      "application": "Con r=70 % de nivel, y=55 % medido: e=15 puntos porcentuales."
+    },
+    {
+      "title": "Tríada CID · Seguridad de información",
+      "formula": "",
+      "definition": "C: evitar acceso no autorizado; I: evitar alteraciones; D: acceso oportuno.",
+      "application": "IT: proteger una orden. OT: una lectura alterada puede generar una acción errónea."
+    },
+    {
+      "title": "IT y OT · Mantenimiento según riesgo",
+      "formula": "",
+      "definition": "Una parada o cambio de software en OT puede afectar el proceso físico.",
+      "application": "Antes de actualizar un PLC: evaluar impacto, probar y acordar una ventana."
+    },
+    {
+      "title": "IT/OT · Integración de procesos y datos",
+      "formula": "",
+      "definition": "La integración intercambia información entre producción y gestión.",
+      "application": "Ejemplo: publicar el nivel hacia un registro de producción con acceso controlado."
+    }
+  ]
+}

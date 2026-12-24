@@ -1,0 +1,41 @@
+{
+  "episode_title": "MOSFET como interruptor electrónico",
+  "scenes": [
+    {
+      "title": "MOSFET de canal N: estados ON y OFF",
+      "formula": "V_{GS}=V_G-V_S",
+      "definition": "El campo eléctrico de la puerta controla el canal drenador-fuente.",
+      "application": "OFF: corriente casi nula; ON: canal con resistencia pequeña."
+    },
+    {
+      "title": "Circuito NMOS de lado bajo",
+      "formula": "I_D=\\frac{V_{DD}}{R_L+R_{DS(on)}}",
+      "definition": "El NMOS está entre carga resistiva y masa; el driver fija VGS.",
+      "application": "VDD=12 V; RL=6 Ω. En ON, la corriente circula por carga y MOSFET."
+    },
+    {
+      "title": "Pérdidas por conducción del MOSFET",
+      "formula": "P_{\\mathrm{cond}}=D I_D^2R_{DS(on)}",
+      "definition": "D es ciclo de trabajo; se supone corriente constante durante ON.",
+      "application": "RDS(on)=0,05 Ω; ID≈1,98 A; D=0,5 → Pcond≈0,098 W."
+    },
+    {
+      "title": "Transición de encendido y carga de puerta",
+      "formula": "t_{\\mathrm{carga}}\\approx\\frac{Q_G}{I_G}",
+      "definition": "El driver aporta carga QG; la estimación supone corriente IG casi constante.",
+      "application": "VGS(th) no garantiza baja RDS(on); consultar la curva de la hoja de datos."
+    },
+    {
+      "title": "Energía perdida durante una transición",
+      "formula": "E_{\\mathrm{tr}}=\\int_{t_0}^{t_1}v_{DS}(t)i_D(t)\\,dt",
+      "definition": "La potencia instantánea es p=vDS·iD; integrarla produce energía en joules.",
+      "application": "Si la rampa ilustrativa dura 1 µs: E de encendido≈4,03 µJ."
+    },
+    {
+      "title": "Potencia media y límites de diseño",
+      "formula": "P_{\\mathrm{sw}}=f_s(E_{\\mathrm{on}}+E_{\\mathrm{off}})",
+      "definition": "Se suma la pérdida de conmutación a la de conducción; fs es la frecuencia.",
+      "application": "Comprobar temperatura, VGS, VDS, ID y área segura de operación (SOA)."
+    }
+  ]
+}

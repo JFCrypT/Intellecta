@@ -1,0 +1,41 @@
+{
+  "episode_title": "Segmentación industrial: zonas y conductos",
+  "scenes": [
+    {
+      "title": "Segmentación: definición",
+      "formula": "",
+      "definition": "Separación lógica o física de activos según funciones y riesgo.",
+      "application": "Distinguir grupos de gestión, operación y adquisición de datos."
+    },
+    {
+      "title": "Zona de seguridad",
+      "formula": "",
+      "definition": "Zona: activos agrupados por requisitos comunes de seguridad.",
+      "application": "Clasificar grupos por función y requisitos comunes."
+    },
+    {
+      "title": "Conducto de comunicación",
+      "formula": "",
+      "definition": "Conducto: canales entre zonas con requisitos comunes de seguridad.",
+      "application": "Identificar qué intercambio es necesario entre grupos."
+    },
+    {
+      "title": "Intercambio entre zonas",
+      "formula": "",
+      "definition": "Una zona intermedia puede mediar intercambios autorizados.",
+      "application": "Separar la consulta de información de la función de control."
+    },
+    {
+      "title": "Segmentación y defensa en profundidad",
+      "formula": "",
+      "definition": "Defensa en profundidad: medidas complementarias de protección.",
+      "application": "Validar por separado permisos, supervisión y mantenimiento."
+    },
+    {
+      "title": "Diseño basado en riesgo",
+      "formula": "",
+      "definition": "ISA/IEC 62443-3-2: evaluar riesgo de zonas y conductos.",
+      "application": "Documentar requisitos y verificar que se cumplan."
+    }
+  ]
+}

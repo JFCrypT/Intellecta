@@ -1,0 +1,47 @@
+{
+  "episode_title": "Euler y Runge–Kutta de cuarto orden (RK4)",
+  "scenes": [
+    {
+      "title": "Resolver una EDO numéricamente",
+      "formula": "\\frac{dy}{dt}=f(t,y),\\quad y(t_0)=y_0",
+      "definition": "Problema de valor inicial: aproximar y en instantes tₙ=t₀+nh.",
+      "application": "Partimos de y₀=1; comparamos Euler y RK4 con paso h=0,5 s."
+    },
+    {
+      "title": "EDO de prueba y solución exacta",
+      "formula": "\\dot y=-ay,\\quad y(0)=1,\\quad a=1\\,\\mathrm{s}^{-1}",
+      "definition": "La solución analítica y(t)=e⁻ᵃᵗ sirve como referencia del error.",
+      "application": "En t=2 s: y=e⁻²≈0,135335. No es un dato ajustado por simulación."
+    },
+    {
+      "title": "Euler explícito · Fórmula de avance",
+      "formula": "y_{n+1}=y_n+h f(t_n,y_n)",
+      "definition": "Una evaluación de la derivada: se avanza por la tangente de inicio.",
+      "application": "h=0,5; t₀=0; f(0,1)=−1; entonces y₁=1−0,5=0,5."
+    },
+    {
+      "title": "RK4 clásico · Cuatro pendientes",
+      "formula": "y_{n+1}=y_n+\\frac{h}{6}(k_1+2k_2+2k_3+k_4)",
+      "definition": "Cada kⱼ evalúa la pendiente y′=f(t,y) en un tiempo y estado estimados.",
+      "application": "k₁=−1; k₂=−0,75; k₃=−0,8125; k₄=−0,59375 → y₁=0,60677."
+    },
+    {
+      "title": "Euler frente a RK4 · Error absoluto",
+      "formula": "e_n=|y(t_n)-y_n|",
+      "definition": "Comparar métodos con mismo problema, tiempo final y paso.",
+      "application": "En t=2 s: error Euler=0,0728353; error RK4=0,00021449."
+    },
+    {
+      "title": "Orden global de convergencia",
+      "formula": "e_{\\mathrm{Euler}}=\\mathcal{O}(h),\\quad e_{\\mathrm{RK4}}=\\mathcal{O}(h^4)",
+      "definition": "Para solución suficientemente suave y paso pequeño; error global.",
+      "application": "Al dividir h por 2, error ≈ 1/2 en Euler y ≈ 1/16 en RK4."
+    },
+    {
+      "title": "Euler o RK4 · Costo y estabilidad",
+      "formula": "N=\\frac{t_f-t_0}{h}\\quad\\mathrm{evaluaciones}:\\ N,\\ 4N",
+      "definition": "Euler usa una evaluación de f por paso; RK4 usa cuatro.",
+      "application": "De 0 a 2 s con h=0,5 s: 4 pasos, 4 evaluaciones vs. 16."
+    }
+  ]
+}

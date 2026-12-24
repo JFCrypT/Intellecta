@@ -1,0 +1,41 @@
+{
+  "episode_title": "Integración digital del PID en Arduino",
+  "scenes": [
+    {
+      "title": "Qué integra un controlador PID",
+      "formula": "e[k]=r[k]-y[k]",
+      "definition": "El error es referencia menos salida. El MCU recibe muestras, no una función.",
+      "application": "Ejemplo ideal e(t)=1+t rad, Ts=0,25 s; cuatro intervalos hasta 1 s."
+    },
+    {
+      "title": "Término integral del controlador PID",
+      "formula": "I(t)=\\int_0^te(\\tau)\\,d\\tau,\\quad u_I=K_iI",
+      "definition": "La integral acumula área con signo; Ki convierte el área en acción.",
+      "application": "Si e está en rad y u en V: I en rad·s, Ki en V/(rad·s)."
+    },
+    {
+      "title": "Integración por rectángulo izquierdo",
+      "formula": "I[k]=I[k-1]+T_s e[k-1]",
+      "definition": "La muestra del inicio determina la altura del rectángulo del intervalo.",
+      "application": "I[1]=0,25×1=0,25; I[4]=1,375 rad·s."
+    },
+    {
+      "title": "Integración por trapecio discreto",
+      "formula": "I[k]=I[k-1]+\\frac{T_s}{2}(e[k-1]+e[k])",
+      "definition": "Promedia los valores medidos en extremos del intervalo. No mide el centro.",
+      "application": "I[1]=0,125×(1+1,25)=0,28125; I[4]=1,5 rad·s."
+    },
+    {
+      "title": "Algoritmo de integración para Arduino",
+      "formula": "\\Delta I=\\frac{T_s}{2}(e[k]+e[k-1])",
+      "definition": "Inicializar el error previo; con Ts fijo, precalcular Ts/2.",
+      "application": "Código: integral += h2*(e+ePrev); ePrev=e; uI=Ki*integral."
+    },
+    {
+      "title": "Comparación y antiwindup del PID",
+      "formula": "I_{\\mathrm{exacto}}=\\int_0^1(1+t)\\,dt=1{,}5",
+      "definition": "Trapecio es exacto aquí por tratarse de error lineal. No es universal.",
+      "application": "Rectángulo=1,375; trapecio=1,5 rad·s. Considerar saturación y antiwindup."
+    }
+  ]
+}

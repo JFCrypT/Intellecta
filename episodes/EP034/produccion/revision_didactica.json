@@ -1,0 +1,41 @@
+{
+  "episode_title": "Álgebra de bloques y realimentación",
+  "scenes": [
+    {
+      "title": "Transferencia equivalente",
+      "formula": "M(s)=\\frac{C(s)}{R(s)}",
+      "definition": "C es salida y R referencia; el cociente es válido con condición inicial nula.",
+      "application": "En paralelo, Gₑ=G₁±G₂ según los signos; las ramas comparten entrada."
+    },
+    {
+      "title": "Bloques conectados en serie",
+      "formula": "G=G_1G_2=\\frac{2}{s+1}\\cdot3=\\frac{6}{s+1}",
+      "definition": "La salida de G₁ alimenta la entrada de G₂; las transferencias se multiplican.",
+      "application": "Para un par en cascada, sustituirlo por G, conservando C/R."
+    },
+    {
+      "title": "Cerrar una realimentación negativa",
+      "formula": "E=R-HC,\\qquad C=GE",
+      "definition": "H es la transferencia de retorno; E es el error del sumador.",
+      "application": "Para H=1, C=G(R−C); agrupar los términos que contienen C."
+    },
+    {
+      "title": "Regla de reducción: NG, DG, NH, DH",
+      "formula": "M=\\frac{N_GD_H}{D_GD_H+N_GN_H}=\\frac{6}{s+7}",
+      "definition": "G=NG/DG y H=NH/DH; el signo positivo corresponde al lazo negativo.",
+      "application": "Con NG=6, DG=s+1 y NH=DH=1, resulta M(s)=6/(s+7)."
+    },
+    {
+      "title": "Comprobar respuesta del lazo reducido",
+      "formula": "c(t)=\\frac{6}{7}(1-e^{-7t})",
+      "definition": "Para R(s)=1/s, C(s)=M(s)/s; su inversa de Laplace da c(t).",
+      "application": "La ecuación diferencial original es ċ+7c=6; ambas soluciones coinciden."
+    },
+    {
+      "title": "Signo del sumador y estabilidad",
+      "formula": "M=\\frac{N_GD_H}{D_GD_H\\pm N_GN_H}",
+      "definition": "Usar suma para retorno negativo y resta para retorno positivo.",
+      "application": "Aquí, M=6/(s+7) estable; 6/(s−5) inestable, por sus polos."
+    }
+  ]
+}

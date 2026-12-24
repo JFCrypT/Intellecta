@@ -1,90 +1,87 @@
 1
-00:00:00,000 --> 00:00:04,202
-Una señal puede parecer complicada, pero
-¿qué frecuencias contiene? Fourier
+00:00:00,000 --> 00:00:05,424
+¿Qué frecuencias contiene una señal? La
+transformada de Fourier continua integra
 
 2
-00:00:04,202 --> 00:00:07,770
-permite representarla mediante
-componentes sinusoidales. Veamos un
+00:00:05,424 --> 00:00:11,052
+la señal multiplicada por una exponencial
+compleja. Con datos muestreados aplicamos
 
 3
-00:00:07,770 --> 00:00:09,370
-ejemplo.
+00:00:11,052 --> 00:00:12,747
+la transformada discreta.
 
 4
-00:00:09,370 --> 00:00:15,613
+00:00:12,747 --> 00:00:18,036
 Sumamos dos ondas: una de ocho hercios y
 otra de veinticuatro, con la mitad de
 
 5
-00:00:15,613 --> 00:00:18,182
+00:00:18,036 --> 00:00:20,884
 amplitud. En el tiempo aparecen
 mezcladas.
 
 6
-00:00:18,182 --> 00:00:22,792
+00:00:20,884 --> 00:00:25,834
 Tomamos doscientas cincuenta y seis
 muestras en un segundo. La separación
 
 7
-00:00:22,792 --> 00:00:27,402
-entre frecuencias discretas es un
-hercio, y Nyquist está en ciento
+00:00:25,834 --> 00:00:31,123
+entre frecuencias discretas es un hercio,
+y Nyquist está en ciento veintiocho.
 
 8
-00:00:27,402 --> 00:00:29,002
-veintiocho.
+00:00:31,123 --> 00:00:36,140
+La transformada discreta suma las
+muestras multiplicadas por exponenciales
 
 9
-00:00:29,002 --> 00:00:33,002
-La transformada discreta compara las
-muestras con exponenciales complejas.
+00:00:36,140 --> 00:00:41,632
+complejas. Hasta Nyquist, la frecuencia
+es ka por frecuencia de muestreo dividida
 
 10
-00:00:33,002 --> 00:00:37,204
-Cada índice corresponde a una
-frecuencia: ka por frecuencia de
+00:00:41,632 --> 00:00:44,751
+por ene. El coeficiente tiene magnitud y
+fase.
 
 11
-00:00:37,204 --> 00:00:41,406
-muestreo, dividida por ene. La suma da
-magnitud y fase.
-
-12
-00:00:41,406 --> 00:00:46,833
+00:00:44,751 --> 00:00:49,768
 Pero calcular cada suma directamente es
 costoso. La FFT de base dos separa
 
-13
-00:00:46,833 --> 00:00:51,443
+12
+00:00:49,768 --> 00:00:54,514
 índices pares e impares y combina
 resultados parciales con factores de
 
-14
-00:00:51,443 --> 00:00:53,043
+13
+00:00:54,514 --> 00:00:56,114
 fase.
 
-15
-00:00:53,043 --> 00:00:58,878
+14
+00:00:56,114 --> 00:01:01,606
 La DFT directa crece cuadráticamente. La
 FFT crece como ene por logaritmo de ene:
 
-16
-00:00:58,878 --> 00:01:01,856
+15
+00:01:01,606 --> 00:01:04,861
 para grandes conjuntos, la diferencia es
 enorme.
 
+16
+00:01:04,861 --> 00:01:09,946
+Para obtener amplitudes unilaterales
+duplicamos el módulo dividido por ene,
+
 17
-00:01:01,856 --> 00:01:06,127
-Encontramos dos picos, exactamente ocho
-y veinticuatro hercios. La transformada
+00:01:09,946 --> 00:01:15,302
+excepto en continua y Nyquist. Hallamos
+dos picos: ocho y veinticuatro hercios.
 
 18
-00:01:06,127 --> 00:01:10,329
-inversa recupera la señal. Así podemos
-analizar vibraciones, comunicaciones y
-
-19
-00:01:10,329 --> 00:01:11,929
-mediciones.
+00:01:15,302 --> 00:01:19,099
+La inversa recupera las muestras usando
+magnitud y fase.

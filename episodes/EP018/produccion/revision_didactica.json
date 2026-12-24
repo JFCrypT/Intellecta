@@ -1,0 +1,41 @@
+{
+  "episode_title": "Teorema de Poincaré",
+  "scenes": [
+    {
+      "title": "¿Qué es una esfera tridimensional?",
+      "formula": "S^3=\\{x\\in\\mathbb{R}^4:\\|x\\|=1\\}",
+      "definition": "Esfera de dimensión 3: puntos de norma 1 en el espacio de cuatro dimensiones.",
+      "application": "La esfera ordinaria S² es una analogía; el teorema habla de S³."
+    },
+    {
+      "title": "Esfera S²: lazos contraíbles",
+      "formula": "\\pi_1(S^2)=\\{e\\}",
+      "definition": "Un espacio simplemente conexo es conexo por caminos y sus lazos se contraen.",
+      "application": "El grupo fundamental π₁ de la esfera S² es trivial."
+    },
+    {
+      "title": "Toro T²: lazos no contraíbles",
+      "formula": "\\pi_1(T^2)\\cong\\mathbb{Z}\\times\\mathbb{Z}",
+      "definition": "El grupo fundamental registra clases de lazos bajo deformación continua.",
+      "application": "Un lazo que da una vuelta al agujero no se contrae dentro del toro."
+    },
+    {
+      "title": "Enunciado del teorema de Poincaré",
+      "formula": "\\pi_1(M)=\\{e\\}\\;\\Rightarrow\\;M\\cong S^3",
+      "definition": "M: 3-variedad cerrada (compacta, sin borde), conexa por caminos.",
+      "application": "El símbolo ≅ en la conclusión significa homeomorfismo."
+    },
+    {
+      "title": "Flujo de Ricci y geometrización",
+      "formula": "\\frac{\\partial g}{\\partial t}=-2\\,\\mathrm{Ric}(g)",
+      "definition": "El tensor de Ricci gobierna la evolución de la métrica g.",
+      "application": "Perelman controló singularidades mediante herramientas geométricas."
+    },
+    {
+      "title": "Poincaré: un problema resuelto",
+      "formula": "",
+      "definition": "Perelman resolvió la conjetura mediante el programa de geometrización.",
+      "application": "1904: conjetura; 2002–2003: preprints; 2010: reconocimiento de Clay."
+    }
+  ]
+}

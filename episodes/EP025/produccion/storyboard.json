@@ -23,7 +23,7 @@
         "Válvula|actúa",
         "Tanque|proceso"
       ],
-      "Un sensor mide el nivel de un tanque. El PLC calcula una acción de control y la aplica a una válvula. El cambio físico vuelve al sensor y retroalimenta el lazo.",
+      "Un sensor mide el nivel. El PLC puede evaluar la diferencia entre referencia y nivel medido para calcular una acción. La válvula cambia el nivel, que vuelve al sensor y cierra el lazo.",
       "loop"
     ],
     [

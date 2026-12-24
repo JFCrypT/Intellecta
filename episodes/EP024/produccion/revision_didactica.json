@@ -1,0 +1,41 @@
+{
+  "episode_title": "IA y verificación formal con Lean",
+  "scenes": [
+    {
+      "title": "Verificación formal: definición",
+      "formula": "",
+      "definition": "Comprobar una prueba respecto de reglas lógicas explícitas.",
+      "application": "Un texto convincente generado por IA no demuestra validez."
+    },
+    {
+      "title": "IA propone; Lean comprueba",
+      "formula": "",
+      "definition": "Lean formaliza proposiciones y verifica términos de prueba.",
+      "application": "Convertir un argumento informal en un enunciado tipado."
+    },
+    {
+      "title": "Lean: formalizar un teorema",
+      "formula": "\\forall n\\in\\mathbb{N},\\;n+0=n",
+      "definition": "Nat es el tipo de los naturales; n es una variable.",
+      "application": "Ejemplo Lean: n + 0 = n; la táctica simp simplifica."
+    },
+    {
+      "title": "Kernel y término de prueba",
+      "formula": "p:P",
+      "definition": "Un término p de tipo proposicional P representa una prueba.",
+      "application": "El kernel comprueba el tipo del término construido."
+    },
+    {
+      "title": "Lean: prueba negativa y sorry",
+      "formula": "2+2\\ne5",
+      "definition": "La proposición 2 + 2 = 5 es falsa en Nat (números naturales).",
+      "application": "decide rechaza ese ejemplo; sorry deja una prueba sin justificar."
+    },
+    {
+      "title": "Límites de la verificación",
+      "formula": "",
+      "definition": "Validez formal no garantiza que se formalizó la pregunta correcta.",
+      "application": "Revisar hipótesis y dependencias con #print axioms."
+    }
+  ]
+}

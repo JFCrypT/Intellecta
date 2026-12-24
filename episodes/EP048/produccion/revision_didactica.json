@@ -1,0 +1,41 @@
+{
+  "episode_title": "Integración numérica: rectángulos y trapecios",
+  "scenes": [
+    {
+      "title": "Qué es la integración numérica",
+      "formula": "I=\\int_0^2 x^2\\,dx=\\frac{8}{3}",
+      "definition": "Aproxima el área con signo bajo f(x) a partir de muestras discretas.",
+      "application": "Dividir [0,2] en n=4 intervalos iguales: h=0,5."
+    },
+    {
+      "title": "Método de rectángulos izquierdos",
+      "formula": "R=h\\sum_{i=0}^{n-1}f(x_i)",
+      "definition": "Cada intervalo usa su muestra inicial; el derecho usa la final.",
+      "application": "h=0,5; R=0,5(0+0,25+1+2,25)=1,75."
+    },
+    {
+      "title": "Método de trapecios compuesto",
+      "formula": "T=\\frac{h}{2}\\left[f_0+2\\sum_{i=1}^{n-1}f_i+f_n\\right]",
+      "definition": "Une extremos con una recta; promedia las dos alturas de cada intervalo.",
+      "application": "Con h=0,5: T=0,25(0+2×3,5+4)=2,75."
+    },
+    {
+      "title": "Error absoluto en la misma malla",
+      "formula": "E=|I_{\\mathrm{exacto}}-I_{\\mathrm{aprox}}|",
+      "definition": "Comparamos los tres métodos con idéntico conjunto de muestras.",
+      "application": "Exacto=2,667; errores izq. 0,917, der. 1,083 y trap. 0,0833."
+    },
+    {
+      "title": "Orden del error y tamaño de paso",
+      "formula": "|E_T|\\leq\\frac{b-a}{12}h^2M_2",
+      "definition": "M₂=max|f″|, si f tiene segunda derivada continua. Error O(h²).",
+      "application": "Para f=x², h de 0,5 a 0,25: error 0,0833 a 0,0208."
+    },
+    {
+      "title": "Implementar con muestras del sensor",
+      "formula": "I[k]=I[k-1]+\\frac{h}{2}(e[k]+e[k-1])",
+      "definition": "Trapecio usa las dos muestras consecutivas ya disponibles, una suma más.",
+      "application": "Precalcular h/2; acumular y guardar e[k], sin otra evaluación."
+    }
+  ]
+}

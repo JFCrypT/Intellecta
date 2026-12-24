@@ -1,0 +1,41 @@
+{
+  "episode_title": "Sistemas dinámicos de primer y segundo orden",
+  "scenes": [
+    {
+      "title": "Comparar dos modelos con el escalón",
+      "formula": "M(s)=\\frac{C(s)}{R(s)},\\qquad R(s)=\\frac{1}{s}",
+      "definition": "La transferencia relaciona la salida y referencia con condición inicial nula.",
+      "application": "Ambos modelos tienen ganancia estática unitaria; cambia el transitorio."
+    },
+    {
+      "title": "Primer orden: constante de tiempo",
+      "formula": "M(s)=\\frac{K}{Ts+1},\\quad c(t)=K(1-e^{-t/T})",
+      "definition": "T es la constante de tiempo en segundos; el polo real es −1/T.",
+      "application": "T=0,5 s y K=1: c(0,5)=0,632; polo en −2 s⁻¹."
+    },
+    {
+      "title": "Segundo orden: frecuencia y amortiguación",
+      "formula": "M(s)=\\frac{K\\omega_n^2}{s^2+2\\xi\\omega_ns+\\omega_n^2}",
+      "definition": "ωn: frecuencia natural (rad/s); ξ: coeficiente de amortiguamiento sin unidad.",
+      "application": "ωn=4, ξ=0,5, K=1: polos −2±j3,464; modelo sin ceros."
+    },
+    {
+      "title": "Polos y regímenes de amortiguamiento",
+      "formula": "p_{1,2}=-\\xi\\omega_n\\pm\\omega_n\\sqrt{\\xi^2-1}",
+      "definition": "0<ξ<1 subamortiguado; ξ=1 crítico; ξ>1 sobreamortiguado.",
+      "application": "Con ωn=4, cambiar ξ a 0,25; 1; 2 transforma la respuesta."
+    },
+    {
+      "title": "Calcular sobreimpulso y primer pico",
+      "formula": "t_p=\\frac{\\pi}{\\omega_d},\\quad MO\\%=100e^{-\\pi\\xi/\\sqrt{1-\\xi^2}}",
+      "definition": "ωd=ωn√(1−ξ²), frecuencia amortiguada; fórmulas para 0<ξ<1.",
+      "application": "Con ξ=0,5 y ωn=4: tp=0,907 s; MO=16,3 %."
+    },
+    {
+      "title": "Tiempo de establecimiento y diseño",
+      "formula": "|c(t)-c(\\infty)|\\leq0.02|c(\\infty)|",
+      "definition": "ts es el primer tiempo a partir del cual se mantiene la banda ±2 %.",
+      "application": "Aquí ts≈2,02 s; 4/(ξωn)=2 s es solo una aproximación."
+    }
+  ]
+}

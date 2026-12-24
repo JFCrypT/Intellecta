@@ -4,132 +4,139 @@
     "text": "¿Qué hace crítica a una infraestructura? No es solo su tamaño, sino el impacto",
     "subtitle": "¿Qué hace crítica a una infraestructura?\nNo es solo su tamaño, sino el impacto",
     "start_ms": 0,
-    "end_ms": 5835
+    "end_ms": 4589
   },
   {
     "scene": 1,
     "text": "que tendría perder el servicio para las personas, la economía, la seguridad o la",
     "subtitle": "que tendría perder el servicio para las\npersonas, la economía, la seguridad o la",
-    "start_ms": 5835,
-    "end_ms": 11670
+    "start_ms": 4589,
+    "end_ms": 9295
   },
   {
     "scene": 1,
     "text": "función esencial correspondiente.",
     "subtitle": "función esencial correspondiente.",
-    "start_ms": 11670,
-    "end_ms": 13454
+    "start_ms": 9295,
+    "end_ms": 11237
   },
   {
     "scene": 2,
     "text": "Una planta dispone de maquinaria, personal y sistemas informáticos. A la",
     "subtitle": "Una planta dispone de maquinaria,\npersonal y sistemas informáticos. A la",
-    "start_ms": 13454,
-    "end_ms": 18064
+    "start_ms": 11237,
+    "end_ms": 15473
   },
   {
     "scene": 2,
     "text": "vez necesita suministros, mantenimiento y comunicaciones. Proteger solamente las",
     "subtitle": "vez necesita suministros, mantenimiento\ny comunicaciones. Proteger solamente las",
-    "start_ms": 18064,
-    "end_ms": 22389
+    "start_ms": 15473,
+    "end_ms": 20179
   },
   {
     "scene": 2,
     "text": "computadoras no protege todo el servicio.",
     "subtitle": "computadoras no protege todo el\nservicio.",
-    "start_ms": 22389,
-    "end_ms": 24958
+    "start_ms": 20179,
+    "end_ms": 22591
   },
   {
     "scene": 3,
     "text": "Los servicios pueden depender entre sí. La energía facilita el tratamiento de",
     "subtitle": "Los servicios pueden depender entre sí.\nLa energía facilita el tratamiento de",
-    "start_ms": 24958,
-    "end_ms": 29976
+    "start_ms": 22591,
+    "end_ms": 27121
   },
   {
     "scene": 3,
     "text": "agua, mientras que los centros sanitarios necesitan agua y",
     "subtitle": "agua, mientras que los centros\nsanitarios necesitan agua y",
-    "start_ms": 29976,
-    "end_ms": 33770
+    "start_ms": 27121,
+    "end_ms": 30533
   },
   {
     "scene": 3,
     "text": "electricidad. Una perturbación puede tener consecuencias más allá de su",
     "subtitle": "electricidad. Una perturbación puede\ntener consecuencias más allá de su",
-    "start_ms": 33770,
-    "end_ms": 37972
+    "start_ms": 30533,
+    "end_ms": 34710
   },
   {
     "scene": 3,
     "text": "origen.",
     "subtitle": "origen.",
-    "start_ms": 37972,
-    "end_ms": 39572
+    "start_ms": 34710,
+    "end_ms": 36510
   },
   {
     "scene": 4,
     "text": "¿Todos los equipos de una instalación tienen igual importancia? No. Primero se",
     "subtitle": "¿Todos los equipos de una instalación\ntienen igual importancia? No. Primero se",
-    "start_ms": 39572,
-    "end_ms": 44590
+    "start_ms": 36510,
+    "end_ms": 41099
   },
   {
     "scene": 4,
     "text": "identifica la función esencial, se analiza el impacto de una interrupción y",
     "subtitle": "identifica la función esencial, se\nanaliza el impacto de una interrupción y",
-    "start_ms": 44590,
-    "end_ms": 49608
+    "start_ms": 41099,
+    "end_ms": 45511
   },
   {
     "scene": 4,
     "text": "se priorizan los recursos según el riesgo.",
     "subtitle": "se priorizan los recursos según el\nriesgo.",
-    "start_ms": 49608,
-    "end_ms": 52586
+    "start_ms": 45511,
+    "end_ms": 47982
   },
   {
     "scene": 5,
-    "text": "La resiliencia implica prepararse para dificultades, coordinar la respuesta y",
-    "subtitle": "La resiliencia implica prepararse para\ndificultades, coordinar la respuesta y",
-    "start_ms": 52586,
-    "end_ms": 56788
+    "text": "La resiliencia implica preparar, responder y recuperar funciones. La",
+    "subtitle": "La resiliencia implica preparar,\nresponder y recuperar funciones. La",
+    "start_ms": 47982,
+    "end_ms": 51982
   },
   {
     "scene": 5,
-    "text": "recuperar funciones. Algunas medidas incluyen mantenimiento, formación,",
-    "subtitle": "recuperar funciones. Algunas medidas\nincluyen mantenimiento, formación,",
-    "start_ms": 56788,
-    "end_ms": 60626
+    "text": "disponibilidad mide la fracción del tiempo con servicio: veintitrés horas de",
+    "subtitle": "disponibilidad mide la fracción del\ntiempo con servicio: veintitrés horas de",
+    "start_ms": 51982,
+    "end_ms": 56453
   },
   {
     "scene": 5,
-    "text": "planes de continuidad y recursos alternativos cuando son adecuados.",
-    "subtitle": "planes de continuidad y recursos\nalternativos cuando son adecuados.",
-    "start_ms": 60626,
-    "end_ms": 64420
+    "text": "veinticuatro equivalen a noventa y cinco coma ochenta y tres por ciento. No mide",
+    "subtitle": "veinticuatro equivalen a noventa y cinco\ncoma ochenta y tres por ciento. No mide",
+    "start_ms": 56453,
+    "end_ms": 61159
+  },
+  {
+    "scene": 5,
+    "text": "por sí sola la resiliencia.",
+    "subtitle": "por sí sola la resiliencia.",
+    "start_ms": 61159,
+    "end_ms": 62959
   },
   {
     "scene": 6,
     "text": "La clasificación legal varía entre países. Lo que comparten estos enfoques",
     "subtitle": "La clasificación legal varía entre\npaíses. Lo que comparten estos enfoques",
-    "start_ms": 64420,
-    "end_ms": 69030
+    "start_ms": 62959,
+    "end_ms": 67312
   },
   {
     "scene": 6,
     "text": "es la atención al impacto y la continuidad de los servicios,",
     "subtitle": "es la atención al impacto y la\ncontinuidad de los servicios,",
-    "start_ms": 69030,
-    "end_ms": 73640
+    "start_ms": 67312,
+    "end_ms": 70842
   },
   {
     "scene": 6,
     "text": "considerando tanto riesgos físicos como digitales.",
     "subtitle": "considerando tanto riesgos físicos como\ndigitales.",
-    "start_ms": 73640,
-    "end_ms": 76343
+    "start_ms": 70842,
+    "end_ms": 73784
   }
 ]

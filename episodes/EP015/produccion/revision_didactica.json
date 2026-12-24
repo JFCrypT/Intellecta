@@ -1,0 +1,41 @@
+{
+  "episode_title": "Problema P versus NP",
+  "scenes": [
+    {
+      "title": "Definición: decisión y verificación",
+      "formula": "\\mathrm{P}\\overset{?}{=}\\mathrm{NP}",
+      "definition": "Problema del milenio: ¿verificar un sí rápidamente implica poder decidirlo así?",
+      "application": "Ejemplo: decidir si un grafo admite un camino hamiltoniano."
+    },
+    {
+      "title": "Camino hamiltoniano en un grafo",
+      "formula": "G=(V,E),\\quad |V|=6",
+      "definition": "Debe visitar cada vértice exactamente una vez usando aristas existentes.",
+      "application": "Aquí V={A,B,C,D,E,F}; preguntamos si existe tal camino."
+    },
+    {
+      "title": "Verificación de un certificado",
+      "formula": "(v_i,v_{i+1})\\in E,\\quad i=1,\\ldots,5",
+      "definition": "Un certificado de respuesta sí es una lista de los seis vértices sin repetir.",
+      "application": "A→B→C→D→E→F: comprobar las cinco aristas y todos los vértices."
+    },
+    {
+      "title": "Búsqueda por enumeración",
+      "formula": "6!=720,\\quad 10!=3628800",
+      "definition": "Enumerar órdenes de los vértices es una estrategia, no una cota inferior.",
+      "application": "Pasar de 6 a 10 ciudades multiplica los órdenes posibles por 5.040."
+    },
+    {
+      "title": "Definición de las clases P y NP",
+      "formula": "\\mathrm{P}\\subseteq\\mathrm{NP}",
+      "definition": "P: decisión polinómica. NP: testigos de sí de tamaño y verificación polinómicos.",
+      "application": "Problemas P también pertenecen a NP; no se sabe si P=NP."
+    },
+    {
+      "title": "NP-completitud y cuestión abierta",
+      "formula": "\\mathrm{HamPath}\\in\\mathrm{P}\\Rightarrow\\mathrm{P}=\\mathrm{NP}",
+      "definition": "NP-completo: todo problema de NP se reduce a él en tiempo polinómico.",
+      "application": "No confundir NP con «no polinómico». Clay mantiene el problema abierto."
+    }
+  ]
+}

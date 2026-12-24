@@ -1,0 +1,41 @@
+{
+  "episode_title": "Infraestructuras críticas y resiliencia",
+  "scenes": [
+    {
+      "title": "Infraestructura crítica: definición",
+      "formula": "",
+      "definition": "Su pérdida puede perjudicar funciones esenciales de la sociedad.",
+      "application": "Evaluar el servicio afectado, no solo el tamaño del activo."
+    },
+    {
+      "title": "Activos y recursos esenciales",
+      "formula": "",
+      "definition": "Una función depende de equipos, personas, datos y suministros.",
+      "application": "Inventariar recursos necesarios para sostener un servicio."
+    },
+    {
+      "title": "Dependencias entre servicios",
+      "formula": "",
+      "definition": "Un servicio puede requerir recursos suministrados por otro.",
+      "application": "Ejemplo general: salud requiere servicios de agua y energía."
+    },
+    {
+      "title": "Criticidad y evaluación del riesgo",
+      "formula": "",
+      "definition": "Criticidad: gravedad de perder una función; riesgo: impacto y probabilidad.",
+      "application": "Priorizar continuidad según consecuencias y riesgo, no costo del activo."
+    },
+    {
+      "title": "Resiliencia y disponibilidad",
+      "formula": "A=\\frac{T_{\\mathrm{servicio}}}{T_{\\mathrm{total}}}\\,100\\%",
+      "definition": "A: disponibilidad; resiliencia incluye preparar, responder y recuperar.",
+      "application": "Disponibilidad ilustrativa: 23 h / 24 h = 95,83 %."
+    },
+    {
+      "title": "Continuidad de funciones esenciales",
+      "formula": "",
+      "definition": "La clasificación legal de sectores depende de cada jurisdicción.",
+      "application": "Medir continuidad y recuperación; verificar los planes."
+    }
+  ]
+}

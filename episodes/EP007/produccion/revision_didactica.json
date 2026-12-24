@@ -1,0 +1,41 @@
+{
+  "episode_title": "Descenso por gradiente",
+  "scenes": [
+    {
+      "title": "Definición: descenso por gradiente",
+      "formula": "\\min_w J(w)",
+      "definition": "Método iterativo de optimización: busca reducir la función de pérdida J.",
+      "application": "Ejemplo: ajustar un parámetro w. Su valor óptimo minimiza la pérdida."
+    },
+    {
+      "title": "Función de pérdida y mínimo",
+      "formula": "J(w)=(w-2)^2,\\quad w^*=2",
+      "definition": "J mide el error; el mínimo global de esta parábola es J(2)=0.",
+      "application": "Si w=−1, J=9; si w=2, J=0."
+    },
+    {
+      "title": "Regla de actualización",
+      "formula": "w_{k+1}=w_k-\\eta J'(w_k)",
+      "definition": "η es la tasa de aprendizaje; J′(w)=2(w−2) señala la pendiente.",
+      "application": "w₀=−1, η=0,2; J′(−1)=−6 ⇒ w₁=0,2."
+    },
+    {
+      "title": "Iteraciones de descenso",
+      "formula": "w_k-2=-3(1-2\\eta)^k",
+      "definition": "Al repetir el paso se reduce el error absoluto si |1−2η|<1.",
+      "application": "η=0,2: w₀=−1 → w₁=0,2 → w₂=0,92."
+    },
+    {
+      "title": "Tasa de aprendizaje: sobrepaso",
+      "formula": "e_{k+1}=(1-2\\eta)e_k",
+      "definition": "eₖ=wₖ−2; el factor del error determina si la trayectoria oscila o diverge.",
+      "application": "η=0,9: factor −0,8; η=1,1: −1,2. Solo el primero converge."
+    },
+    {
+      "title": "Convergencia y límites",
+      "formula": "0<\\eta<1",
+      "definition": "Condición para esta pérdida, no una regla universal de entrenamiento.",
+      "application": "En varias variables se usa ∇J; controlar magnitud del gradiente y error."
+    }
+  ]
+}

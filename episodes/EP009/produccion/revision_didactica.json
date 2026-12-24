@@ -1,0 +1,41 @@
+{
+  "episode_title": "PWM · Modulación por ancho de pulso",
+  "scenes": [
+    {
+      "title": "PWM · Principio de modulación",
+      "formula": "D=\\frac{t_{ON}}{T},\\quad 0\\leq D\\leq1",
+      "definition": "Varía la duración del pulso manteniendo su amplitud y período.",
+      "application": "Señal 0–5 V, D=0,5: alterna dos niveles y su media es 2,5 V."
+    },
+    {
+      "title": "PWM · Frecuencia y ciclo de trabajo",
+      "formula": "f=\\frac{1}{T},\\quad D_{\\%}=100\\frac{t_{ON}}{T}\\,\\%",
+      "definition": "T y tON se miden en s; D es fracción y D% su expresión porcentual.",
+      "application": "T=1 ms; tON=0,5 ms; f=1 kHz y duty=50 %."
+    },
+    {
+      "title": "PWM · Valor medio de los pulsos",
+      "formula": "\\overline{V}=\\frac{1}{T}\\int_0^Tv(t)\\,dt=V_HD",
+      "definition": "Para bajo ideal 0 V, la media es proporcional a D como fracción.",
+      "application": "V_H=5 V: D=0,25 → 1,25 V; 0,5 → 2,5 V; 0,75 → 3,75 V."
+    },
+    {
+      "title": "PWM · Implementación digital",
+      "formula": "",
+      "definition": "Un temporizador compara su cuenta con un umbral para fijar el ancho.",
+      "application": "Arduino con PWM de 8 bits: analogWrite(pin,128) ≈ 50 %; usar pin válido."
+    },
+    {
+      "title": "Filtro RC · Valor medio y rizado",
+      "formula": "RC\\,\\frac{dv_o}{dt}+v_o=v_{PWM},\\quad \\tau=RC",
+      "definition": "Filtro pasa bajos: si τ≫T, suaviza los pulsos y conserva su media.",
+      "application": "τ=10 ms, T=1 ms, D=50 %: salida ≈2,5 V con rizado ≈0,125 Vpp."
+    },
+    {
+      "title": "PWM · Valor eficaz y potencia",
+      "formula": "V_{RMS}=V_H\\sqrt{D},\\quad P=\\frac{V_H^2D}{R}",
+      "definition": "Para resistencia ideal: la potencia depende del valor eficaz, no de la media.",
+      "application": "A 5 V y D=0,5 sobre 100 Ω: V_RMS≈3,54 V y P=0,125 W."
+    }
+  ]
+}
