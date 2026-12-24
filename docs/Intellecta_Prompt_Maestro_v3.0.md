@@ -1,5 +1,9 @@
 # Intellecta — Prompt maestro consolidado v3.0
 
+**24/12/2026, 11:29 AR — prioridad editorial EP041 «Tensores».** Próximo video, antes de EP008 Diffie–Hellman (después de CS004 según cadencia 3+1). Retomar inmediatamente el orden restante sin renumerar IDs ni alterar el hito de 29 originales. Comparar escalar, vector, matriz y tensor: índices, orden, dimensiones, ley de transformación bajo cambio de base y diferencia entre tensor geométrico y arreglo multidimensional. Mostrar producto exterior, contracción, usos en física/ingeniería (tensiones o inercia) y computación/IA; implementar el mismo ejemplo mínimo en Python/NumPy y GNU Octave, cotejando documentación oficial y ejecutando ambos ejemplos antes de aprobar. Mantener hook/rehook, 60–90 s (máximo 120 justificado), aprobación previa de fotogramas y QA bibliográfico y audiovisual.
+
+**Archivo audiovisual (solicitud 24/12/2026, 10:13 AR, pendiente de validación):** organizar videos y cheat sheets en carpetas por ID/tema en el Google Drive privado de Intellecta. Solo luego de verificar acceso, subida y lectura de los recursos, reemplazar la entrega periódica ZIP por subida individual al publicar cada recurso. Conservar entregas previas; no afirmar acceso o carga todavía. Los lotes 01 y 02 ya fueron entregados al propietario.
+
 **Consolidación:** 21 de diciembre de 2026. **Mandato operativo actualizado:** 22 de diciembre de 2026. **Base técnica:** producción EP001 aprobada y publicada el 22/12/2026. **Repositorio:** `JFCrypT/Intellecta`, rama `main`. Idioma de trabajo, documentación, comentarios y entregas: español (Argentina).
 
 ## 0. Mandato operativo vigente · 22 de diciembre de 2026
