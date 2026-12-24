@@ -1,5 +1,7 @@
 # Catálogo editorial de Intellecta — estado vigente 24/12/2026
 
+**Vigente 24/12/2026, 18:23 AR:** EP038 AES v1.1 aprobado expresamente a las 18:20 AR con condición de separar modos; v1.2 cambia solo cierre y narración final según decisión de 18:21. Primeros nueve SHA idénticos, último corregido. Habilitada producción de EP038, no publicado. 12 videos y 7 fichas publicados. Próximos: CS005 → EP042 Modos → EP039 → EP040 → CS006.
+
 **Vigente 24/12/2026, 18:16 AR:** EP038 AES v1.1 sustituye v1.0 por corrección editorial expresa: definición simétrica, esquema general con expansión de claves y rondas, estados intermedios encadenados y descifrado. 10 fotogramas, 257 palabras, 24 cues, 107,938 s estimados. 40 estados NIST, 120 bloques OpenSSL y descifrados verificados. Espera aprobación visual v1.1; no producir voz ni montaje. 12 videos y 7 fichas publicados. Después de EP038 cerrado, CS005.
 
 **Vigente 24/12/2026, 18:07 AR:** EP038 AES v1.0 en preproducción, 9 fotogramas representativos, guion de 192 palabras y 20 cues, 40 estados NIST y 120 bloques OpenSSL verificados. Espera aprobación visual expresa; no producir voz ni montar video hasta obtenerla. EP008 cerrado. 12 videos y 7 fichas publicados; siguiente CS005 solo tras cerrar EP038.
@@ -23,22 +25,23 @@
 ## Cadencia vigente desde CS004 · 24/12/2026
 El orden de videos conserva los IDs del propietario; desde la ficha CS004, EP041 cuenta como primer video del próximo ciclo. Secuencia exacta de tres videos + ficha:
 - EP041 → EP008 → EP038 → CS005
-- EP039 → EP040 → EP009 → CS006
-- EP019 → EP020 → EP022 → CS007
-- EP023 → EP024 → EP025 → CS008
-- EP026 → EP027 → EP028 → CS009
-- EP002 → EP003 → EP004 → CS010
-- EP005 → EP006 → EP007 → CS011
-- EP010 → EP011 → EP015 → CS012
-- EP016 → EP017 → EP018 → CS013
-- EP031 → EP034 → EP033 → CS014
+- EP042 → EP039 → EP040 → CS006
+- EP009 → EP019 → EP020 → CS007
+- EP022 → EP023 → EP024 → CS008
+- EP025 → EP026 → EP027 → CS009
+- EP028 → EP002 → EP003 → CS010
+- EP004 → EP005 → EP006 → CS011
+- EP007 → EP010 → EP011 → CS012
+- EP015 → EP016 → EP017 → CS013
+- EP018 → EP031 → EP034 → CS014
+- EP033 (primer video del siguiente ciclo)
 CS015 y CS016 quedan en reserva para ciclos posteriores. EP029 continúa diferido. No iniciar otro episodio antes de su turno y la publicación del anterior.
 
 ## Orden de producción vigente · 23/12/2026, 06:21 AR
 
 Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021, EP032, EP030, EP035, EP036 y EP014 constan publicados en ambos destinos. **23/12/2026, 06:22 AR — automatización prioritaria de cheat sheets:** constatada la ausencia de una vía automática verificada, gratuita y compatible con carruseles de fotos con synthwave elegida sin repeticiones en ambas plataformas, el propietario decidió continuar sin música. Mantener el formato de fotos y publicación automática por Buffer Free, sin intervención móvil, sin conversión a videos y sin nuevas cuentas. Conservar los cinco CS existentes; no borrarlos, no republicarlos y no exigir música para próximos CS. Mantener música synthwave variada en videos, todos los demás controles y cadencia tres videos/una ficha. EP035 → EP036 → EP014 siguen en orden. Reevaluar solo si aparece capacidad oficial automática que cumpla requisitos; no usar vías privadas/no autorizadas.
 
-EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → EP012 → EP041 → EP008 → EP038 → EP039 → EP040 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP034 → EP033. EP029 queda diferido fuera de la cola automática.
+EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → EP012 → EP041 → EP008 → EP038 → EP042 → EP039 → EP040 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP034 → EP033. EP029 queda diferido fuera de la cola automática.
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
@@ -83,8 +86,9 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → 
 | EP034 | Control | Álgebra de bloques y reducción de diagramas | Serie, paralelo, lazos con signos, mover sumadores y puntos de toma, ejemplo de reducción paso a paso; vínculo CS004 | Pendiente adicional fuera del hito 29, antes de EP033; no iniciado. |
 | EP033 | Control | Modelos de sistemas de primer y segundo orden | Funciones de transferencia canónicas, términos de la ecuación característica, polos, K, τ, ωn, ζ, ωd y respuestas; vínculo con CS005 | Pendiente adicional fuera del hito 29, al final del orden vigente; no iniciado. |
 | EP037 | Informática / matemáticas | Complejidad computacional | Tiempo y espacio, O/Ω/Θ, mejor/promedio/peor caso, crecimiento constante, logarítmico, lineal, n log n, cuadrático, cúbico, exponencial y factorial; código, conteos y curvas | QA final PASS, 172,37 s; publicado 23/12 [Instagram](https://www.instagram.com/reel/DhUF0svhkuv/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722686069069647124); [QA](../episodes/EP037/produccion/pipeline/QA_FINAL_EP037.md), [recibo](../episodes/EP037/produccion/PUBLICACION.json). |
-| EP038 | Criptografía | Algoritmo AES | Estructura de bloque, clave, rondas y transformaciones; vector oficial de prueba; distinguir AES de sus modos de operación | Preproducción v1.1; 10 fotogramas pendientes de aprobación explícita. Después CS005. |
-| EP039 | Matemáticas / procesamiento de señales | Transformada de Fourier y FFT | Señal compuesta, espectro, DFT, algoritmo Cooley–Tukey y conteos | Pendiente; después de EP038, antes de EP040 |
+| EP038 | Criptografía | Algoritmo AES | Estructura de bloque, clave, rondas y transformaciones; vector oficial de prueba; distinguir AES de sus modos de operación | V1.2: v1.1 aprobada con corrección final acordada; en producción. Después CS005. |
+| EP042 | Criptografía | Modos de operación de cifrado por bloques | ECB, CBC, CFB, OFB, CTR, GCM; encadenamiento, XOR, IV/nonce, contador, patrones, autenticación, requisitos de uso | Adicional aprobado como tema, después de CS005 y antes de EP039; pendiente fotogramas |
+| EP039 | Matemáticas / procesamiento de señales | Transformada de Fourier y FFT | Señal compuesta, espectro, DFT, algoritmo Cooley–Tukey y conteos | Pendiente; después de EP042, antes de EP040 |
 | EP041 | Matemáticas / física / informática | Tensores: vectores, matrices y aplicaciones | Escalares, orden, dimensiones, índices, transformación de base, producto exterior y contracción; ejemplos ejecutables NumPy y GNU Octave | QA final PASS, ambas redes y Drive verificados; terminado |
 | EP040 | Matemáticas / cálculo numérico | Euler vs. Runge–Kutta de cuarto orden | Misma EDO, solución exacta y aproximaciones, error frente al paso | Pendiente; después de EP039, antes de EP009 |
 | EP032 | Automatización / control | El mismo tanque en Ladder y ST, sin PID | Programar contactos, ramas, memoria y salida; ST equivalente del tanque de EP021 | [QA final aprobado](../episodes/EP032/produccion/QA_FINAL_EP032.md), [publicado en ambas redes](../episodes/EP032/produccion/PUBLICACION.json); adicional fuera del hito 29 |

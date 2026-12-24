@@ -155,16 +155,16 @@
   },
   {
     "scene": 10,
-    "text": "transformaciones inversas en orden inverso. En aplicaciones reales se usa",
-    "subtitle": "transformaciones inversas en orden\ninverso. En aplicaciones reales se usa",
+    "text": "transformaciones inversas en orden inverso. Para cifrar mensajes completos",
+    "subtitle": "transformaciones inversas en orden\ninverso. Para cifrar mensajes completos",
     "start_ms": 101575,
-    "end_ms": 105777
+    "end_ms": 105575
   },
   {
     "scene": 10,
-    "text": "un modo autenticado como GCM.",
-    "subtitle": "un modo autenticado como GCM.",
-    "start_ms": 105777,
-    "end_ms": 107938
+    "text": "se utiliza un modo de operación. Eso lo veremos en otro video.",
+    "subtitle": "se utiliza un modo de operación. Eso lo\nveremos en otro video.",
+    "start_ms": 105575,
+    "end_ms": 110593
   }
 ]

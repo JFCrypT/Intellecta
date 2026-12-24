@@ -5,3 +5,7 @@
 - Para MixColumns primera fila 02·09 ⊕ 03·28 ⊕ 7F ⊕ 47 = 12 ⊕ 78 ⊕ 7F ⊕ 47 = 52; 02·BF = 65 (GF), 17E ⊕ 11B = 65. K1 primer término A0FAFE17, 52⊕A0=F2. GCM modo autenticado con nonce único por clave, no confundir con AES desnudo.
 - 257 palabras, 24 cues provisionales, 107,938 s estimados. Excepción justificada por profundidad solicitada; máximo final 120 s. SHA-256 y fotogramas comprobados; la voz y la duración final quedan pendientes de aprobación visual v1.1.
 - 10/10 PNG 1080×1920, reproducción exacta de píxeles y movimiento entre dos muestras por escena PASS. Inspección del esquema inicial, matrices encadenadas y salida.
+
+## Aprobación y corrección mínima v1.2 · 24/12/2026, 18:23 AR
+
+José aprobó v1.1 a 18:20:42 AR y solicitó separar modos de cifrado. A 18:21:47 AR confirmó ambos videos. Se conserva SHA de los primeros nueve fotogramas. Solo fotograma 10 y su narración se modifican para no nombrar GCM; se menciona modo de operación genérico. 263 palabras, 24 cues, 110,593 s provisionales; controlar máximo final 120 s. La validación matemática anterior se conserva. Habilitada producción de la revisión acordada, sin aprobación automática de MP4.

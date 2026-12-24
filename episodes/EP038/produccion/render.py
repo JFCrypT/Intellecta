@@ -51,7 +51,7 @@ SCENES=[
 ('07 / EXPANSIÓN DE CLAVE','Derivar once subclaves',['AES-128 deriva K₀…K₁₀ de la clave.','No son once claves independientes.']),
 ('08 / RONDA 1 · ADDROUNDKEY','Incorporar la subclave K₁',['XOR entre bytes correspondientes.','El resultado alimenta la ronda 2.']),
 ('09 / REPETICIÓN DE RONDAS','Volver a transformar el estado',['Clave de 128 / 192 / 256 bits.','10 / 12 / 14 rondas, respectivamente.']),
-('10 / CIFRADO Y DESCIFRADO','Recuperar el bloque original',['AES no autentica por sí solo.','GCM requiere un nonce único por clave.'])
+('10 / CIFRADO Y DESCIFRADO','Recuperar el bloque original',['AES cifra bloques de 128 bits.','Los mensajes requieren un modo de operación.'])
 ]
 def grid(d,x,y,s,cell=85,col=CYAN,active=None,axis='cell'):
     for r in range(4):
@@ -171,8 +171,8 @@ def frame(i,u=1):
         line(d,1130,Z.hex().upper()[16:],43)
         center(d,1200,'Descifrado: operaciones inversas, misma K',29,MUTED)
         panel(d,(85,1270,935,1450),AMBER)
-        line(d,1300,'AES-GCM',43,AMBER)
-        line(d,1375,'Confidencialidad + autenticación',33)
+        line(d,1300,'MENSAJES COMPLETOS',39,AMBER)
+        line(d,1375,'Modo de operación',36)
     if i in (3,4,5,6,7,8):
         labels=['XOR K₀','SubBytes','ShiftRows','MixCols','XOR K₁']
         current={3:0,4:1,5:2,6:3,7:4,8:4}[i]
@@ -184,4 +184,4 @@ def frame(i,u=1):
 if __name__=='__main__':
     import sys
     out=Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=True)
-    for i in range(1,11):frame(i,1).save(out/f'EP038_v1.1_{i:02}.png')
+    for i in range(1,11):frame(i,1).save(out/f'EP038_v{"1.2" if i==10 else "1.1"}_{i:02}.png')
