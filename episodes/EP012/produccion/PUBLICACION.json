@@ -1,0 +1,34 @@
+{
+  "episode": "EP012",
+  "version": "1.0",
+  "mp4_sha256": "70e62186d863ccca9b8b6f5fd881bc17d3b45560c7e8a9a7e03c50bd9d6e5712",
+  "duration_s": 77.766667,
+  "submit_at_ar": "2026-12-24 09:21",
+  "submitted_once_each": true,
+  "caption": "¿Cómo saber si una curva elíptica tiene infinitas soluciones racionales? 📐\n\nLa conjetura de Birch–Swinnerton-Dyer conecta el rango de una curva con el orden de anulación de su función L. El 19 de diciembre de 2026, OpenAI presentó una propuesta de demostración de la igualdad de rangos, verificada en Lean. Clay todavía mantiene activo el problema y la fórmula refinada completa no está demostrada en general.\n\n¿Te sorprende que contar puntos módulo primos revele esa estructura?\n\nMúsica: «Eighties Action», Kevin MacLeod.\n\n#Intellecta #Matemáticas #CurvasElípticas #TeoríaDeNúmeros #BirchSwinnertonDyer",
+  "ai_disclosure": true,
+  "destinations": {
+    "instagram": {
+      "account": "intellecta.knowledge",
+      "status": "sent",
+      "sent_at_ar": "2026-12-24 09:24",
+      "native_verified_at_ar": "2026-12-24 09:25",
+      "url": "https://www.instagram.com/reel/DhVMYX6ve9B/",
+      "mode": "Reel; Share to Feed"
+    },
+    "tiktok": {
+      "account": "intellecta.knowledge",
+      "status": "sent",
+      "sent_at_ar": "2026-12-24 09:23",
+      "verification": "Buffer Sent con enlace directo; no verificación nativa adicional",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722844773882629396",
+      "mode": "Automatic"
+    }
+  },
+  "buffer": {
+    "plan": "Free",
+    "sent_count_after": 34,
+    "queue": 0,
+    "drafts": 0
+  }
+}
