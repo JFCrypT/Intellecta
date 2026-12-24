@@ -1,0 +1,11 @@
+{
+  "sha256": "167492c0d4a355f6e77082aaf0d51d2385871824c00fca926775b0036b0ef172",
+  "expected": "tenemos el factorial del número de elementos.",
+  "synthesis": "tenemos el factorial del número de elementos.",
+  "results": {
+    "small": "Tenemos el factorial del número de elementos.",
+    "small_ctx": "Tenemos el factorial del número de elementos.",
+    "medium": "Tenemos el factorial del número de elementos.",
+    "medium_ctx": "Tenemos el factorial del número de elementos."
+  }
+}

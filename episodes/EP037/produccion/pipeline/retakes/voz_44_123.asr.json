@@ -1,0 +1,11 @@
+{
+  "sha256": "bad7711755e48b6e8fd927a02db334f9da6aa6cea0ab193906e6e6bc446f77c9",
+  "expected": "aunque constantes y recursos también importan.",
+  "synthesis": "aunque constantes y recursos también importan.",
+  "results": {
+    "small": "aunque constantes y recursos también importan.",
+    "small_ctx": "Aunque constantes y recursos también importan.",
+    "medium": "aunque constantes y recursos también importan.",
+    "medium_ctx": "Aunque constantes y recursos también importan."
+  }
+}

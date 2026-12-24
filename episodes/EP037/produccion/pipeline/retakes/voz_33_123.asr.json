@@ -1,0 +1,11 @@
+{
+  "sha256": "9849f0f1b2c33f0b2afad4a0236aaf7e8be602082b78f720c4fcf464ec7d6863",
+  "expected": "Tres bucles: tantas operaciones como el cubo de ene.",
+  "synthesis": "Tres bucles: tantas operaciones como el cubo de ene.",
+  "results": {
+    "small": "Tres bucles, tantas operaciones con el cubo DN.",
+    "small_ctx": "Tres bucles, tantas operaciones con el cubo DN.",
+    "medium": "Tres bucles, tantas operaciones como el cubo DN.",
+    "medium_ctx": "Tres bucles, tantas operaciones como el cubo DN."
+  }
+}

@@ -1,0 +1,236 @@
+1
+00:00:00,000 --> 00:00:05,000
+Dos algoritmos ordenan exactamente la
+misma lista de mil veinticuatro números.
+
+2
+00:00:05,000 --> 00:00:07,633
+Uno hace más de quinientas
+mil comparaciones;
+
+3
+00:00:07,633 --> 00:00:09,800
+el otro, cinco mil ciento veinte.
+
+4
+00:00:09,800 --> 00:00:12,300
+¿Por qué? No medimos segundos:
+
+5
+00:00:12,300 --> 00:00:15,133
+contamos comparaciones
+reales con la misma entrada.
+
+6
+00:00:15,133 --> 00:00:19,433
+La complejidad computacional estudia
+cómo crece el costo de un algoritmo
+
+7
+00:00:19,433 --> 00:00:21,967
+con el tamaño de la entrada, ene.
+
+8
+00:00:21,967 --> 00:00:25,733
+Puede ser costo temporal, contando
+operaciones bajo un modelo,
+
+9
+00:00:25,733 --> 00:00:30,533
+o espacial, contando memoria.
+Importa cómo crece con la entrada.
+
+10
+00:00:30,533 --> 00:00:34,367
+Big O, u O grande,
+establece una cota superior;
+
+11
+00:00:34,367 --> 00:00:38,267
+omega, una inferior; theta, ambas.
+
+12
+00:00:38,267 --> 00:00:43,567
+Por ejemplo, tres por la variable ene al
+cuadrado, más dos por ene, más uno.
+
+13
+00:00:43,567 --> 00:00:46,567
+está entre tres y seis
+veces ene al cuadrado,
+
+14
+00:00:46,567 --> 00:00:49,067
+para la variable ene
+mayor o igual que uno.
+
+15
+00:00:49,067 --> 00:00:51,167
+Es theta de ene al cuadrado.
+
+16
+00:00:51,167 --> 00:00:55,167
+No confundas las cotas con los
+casos mejor, promedio y peor.
+
+17
+00:00:55,167 --> 00:00:59,633
+En búsqueda lineal, encontrar el primer
+elemento cuesta una comparación;
+
+18
+00:00:59,633 --> 00:01:02,500
+si el objetivo existe y su
+posición es uniforme,
+
+19
+00:01:02,500 --> 00:01:05,033
+el promedio es ene más uno, sobre dos;
+
+20
+00:01:05,033 --> 00:01:06,933
+y el peor caso cuesta ene.
+
+21
+00:01:06,933 --> 00:01:11,033
+Acceder a un índice válido de un
+arreglo cuesta orden constante.
+
+22
+00:01:11,033 --> 00:01:13,833
+En una lista ordenada, búsqueda binaria
+
+23
+00:01:13,833 --> 00:01:18,100
+reduce el intervalo aproximadamente
+a la mitad en cada paso:
+
+24
+00:01:18,100 --> 00:01:20,767
+crecimiento logarítmico en el peor caso.
+
+25
+00:01:20,767 --> 00:01:24,100
+Recorrer todos los
+elementos tiene orden lineal.
+
+26
+00:01:24,100 --> 00:01:29,100
+El ordenamiento por mezcla divide la
+lista, ordena y combina las mitades.
+
+27
+00:01:29,100 --> 00:01:33,467
+Hay trabajo lineal por nivel y un
+número logarítmico de niveles:
+
+28
+00:01:33,467 --> 00:01:36,167
+theta del tamaño de
+entrada por su logaritmo.
+
+29
+00:01:36,167 --> 00:01:39,367
+Eso explica las cinco mil
+ciento veinte comparaciones
+
+30
+00:01:39,367 --> 00:01:42,733
+del ejemplo inicial, que
+es una entrada particular.
+
+31
+00:01:42,733 --> 00:01:45,233
+Dos bucles independientes
+de ene iteraciones
+
+32
+00:01:45,233 --> 00:01:49,333
+generan tantas operaciones como
+el cuadrado del tamaño de entrada.
+
+33
+00:01:49,333 --> 00:01:53,833
+Tres bucles: tantas operaciones
+como el cubo del tamaño de entrada.
+
+34
+00:01:53,833 --> 00:01:56,433
+Duplicar el tamaño
+multiplica estos conteos
+
+35
+00:01:56,433 --> 00:01:59,467
+por cuatro y por ocho, respectivamente.
+
+36
+00:01:59,467 --> 00:02:03,733
+Si enumeramos secuencias binarias
+de longitud igual al tamaño de entrada,
+
+37
+00:02:03,733 --> 00:02:06,567
+tenemos dos elevado a ene alternativas.
+
+38
+00:02:06,567 --> 00:02:10,667
+Si enumeramos todos los órdenes
+posibles de ene elementos distintos,
+
+39
+00:02:10,667 --> 00:02:13,533
+tenemos el factorial del
+número de elementos.
+
+40
+00:02:13,533 --> 00:02:18,267
+Son tamaños de búsqueda; procesar
+cada alternativa puede añadir más costo.
+
+41
+00:02:18,267 --> 00:02:22,033
+Mirá estas familias de crecimiento
+en escala logarítmica.
+
+42
+00:02:22,033 --> 00:02:26,233
+No son tiempos de ejecución medidos:
+son funciones representativas.
+
+43
+00:02:26,233 --> 00:02:30,200
+En grandes entradas, una complejidad
+menor puede ser decisiva,
+
+44
+00:02:30,200 --> 00:02:33,500
+aunque constantes y
+recursos también importan.
+
+45
+00:02:33,500 --> 00:02:35,267
+El espacio también importa.
+
+46
+00:02:35,267 --> 00:02:39,133
+Sumar una lista con un acumulador
+usa memoria auxiliar constante.
+
+47
+00:02:39,133 --> 00:02:42,833
+Copiar sus elementos necesita
+espacio de salida lineal;
+
+48
+00:02:42,833 --> 00:02:46,200
+sin contar esa salida, el
+espacio auxiliar es constante.
+
+49
+00:02:46,200 --> 00:02:47,700
+¿Qué conviene optimizar?
+
+50
+00:02:47,700 --> 00:02:52,367
+Depende del problema, del tamaño de
+entrada y de los recursos disponibles.

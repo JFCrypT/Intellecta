@@ -1,0 +1,30 @@
+[
+  {
+    "cue": 24,
+    "model": "small",
+    "mode": "direct_nonwordtime",
+    "expected": "crecimiento logarítmico en el peor caso.",
+    "observed": "crecimiento logarítmico en el peor caso."
+  },
+  {
+    "cue": 24,
+    "model": "small",
+    "mode": "ctx",
+    "expected": "crecimiento logarítmico en el peor caso.",
+    "observed": "Crecimiento logarítmico en el peor caso."
+  },
+  {
+    "cue": 24,
+    "model": "medium",
+    "mode": "direct_nonwordtime",
+    "expected": "crecimiento logarítmico en el peor caso.",
+    "observed": "crecimiento logarítmico en el peor caso."
+  },
+  {
+    "cue": 24,
+    "model": "medium",
+    "mode": "ctx",
+    "expected": "crecimiento logarítmico en el peor caso.",
+    "observed": "Crecimiento logarítmico en el peor caso."
+  }
+]

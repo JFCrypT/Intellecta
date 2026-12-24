@@ -1,0 +1,302 @@
+[
+  {
+    "cue": 1,
+    "scene": 1,
+    "text": "Dos algoritmos ordenan exactamente la misma lista de mil veinticuatro números.",
+    "synth": "Dos algoritmos ordenan exactamente la misma lista de mil veinticuatro números."
+  },
+  {
+    "cue": 2,
+    "scene": 1,
+    "text": "Uno hace más de quinientas mil comparaciones;",
+    "synth": "Uno hace más de quinientas mil comparaciones;"
+  },
+  {
+    "cue": 3,
+    "scene": 1,
+    "text": "el otro, cinco mil ciento veinte.",
+    "synth": "el otro, cinco mil ciento veinte."
+  },
+  {
+    "cue": 4,
+    "scene": 1,
+    "text": "¿Por qué? No medimos segundos:",
+    "synth": "¿Por qué? No medimos segundos:"
+  },
+  {
+    "cue": 5,
+    "scene": 1,
+    "text": "contamos comparaciones reales con la misma entrada.",
+    "synth": "contamos comparaciones reales con la misma entrada."
+  },
+  {
+    "cue": 6,
+    "scene": 2,
+    "text": "La complejidad computacional estudia cómo crece el costo de un algoritmo",
+    "synth": "La complejidad computacional estudia cómo crece el costo de un algoritmo"
+  },
+  {
+    "cue": 7,
+    "scene": 2,
+    "text": "con el tamaño de la entrada, ene.",
+    "synth": "con el tamaño de la entrada, ene."
+  },
+  {
+    "cue": 8,
+    "scene": 2,
+    "text": "Puede ser costo temporal, contando operaciones bajo un modelo,",
+    "synth": "Puede ser costo temporal, contando operaciones bajo un modelo,"
+  },
+  {
+    "cue": 9,
+    "scene": 2,
+    "text": "o espacial, contando memoria. Importa cómo crece con la entrada.",
+    "synth": "o espacial, contando memoria. Importa cómo crece con la entrada."
+  },
+  {
+    "cue": 10,
+    "scene": 3,
+    "text": "Big O, u O grande, establece una cota superior;",
+    "synth": "Big o, u O grande, establece una cota superior;"
+  },
+  {
+    "cue": 11,
+    "scene": 3,
+    "text": "omega, una inferior; theta, ambas.",
+    "synth": "omega, una inferior; teta, ambas."
+  },
+  {
+    "cue": 12,
+    "scene": 3,
+    "text": "Por ejemplo, tres por la variable ene al cuadrado, más dos por ene, más uno.",
+    "synth": "Por ejemplo, tres por la variable ene al cuadrado, más dos por ene, más uno."
+  },
+  {
+    "cue": 13,
+    "scene": 3,
+    "text": "está entre tres y seis veces ene al cuadrado,",
+    "synth": "está entre tres y seis veces ene al cuadrado,"
+  },
+  {
+    "cue": 14,
+    "scene": 3,
+    "text": "para la variable ene mayor o igual que uno.",
+    "synth": "para la variable ene mayor o igual que uno."
+  },
+  {
+    "cue": 15,
+    "scene": 3,
+    "text": "Es theta de ene al cuadrado.",
+    "synth": "Es teta de ene al cuadrado."
+  },
+  {
+    "cue": 16,
+    "scene": 4,
+    "text": "No confundas las cotas con los casos mejor, promedio y peor.",
+    "synth": "No confundas las cotas con los casos mejor, promedio y peor."
+  },
+  {
+    "cue": 17,
+    "scene": 4,
+    "text": "En búsqueda lineal, encontrar el primer elemento cuesta una comparación;",
+    "synth": "En búsqueda lineal, encontrar el primer elemento cuesta una comparación;"
+  },
+  {
+    "cue": 18,
+    "scene": 4,
+    "text": "si el objetivo existe y su posición es uniforme,",
+    "synth": "si el objetivo existe y su posición es uniforme,"
+  },
+  {
+    "cue": 19,
+    "scene": 4,
+    "text": "el promedio es ene más uno, sobre dos;",
+    "synth": "el promedio es ene más uno, sobre dos;"
+  },
+  {
+    "cue": 20,
+    "scene": 4,
+    "text": "y el peor caso cuesta ene.",
+    "synth": "y el peor caso cuesta ene."
+  },
+  {
+    "cue": 21,
+    "scene": 5,
+    "text": "Acceder a un índice válido de un arreglo cuesta orden constante.",
+    "synth": "Acceder a un índice válido de un arreglo cuesta orden constante."
+  },
+  {
+    "cue": 22,
+    "scene": 5,
+    "text": "En una lista ordenada, búsqueda binaria",
+    "synth": "En una lista ordenada, búsqueda binaria"
+  },
+  {
+    "cue": 23,
+    "scene": 5,
+    "text": "reduce el intervalo aproximadamente a la mitad en cada paso:",
+    "synth": "reduce el intervalo aproximadamente a la mitad en cada paso:"
+  },
+  {
+    "cue": 24,
+    "scene": 5,
+    "text": "crecimiento logarítmico en el peor caso.",
+    "synth": "crecimiento logarítmico en el peor caso."
+  },
+  {
+    "cue": 25,
+    "scene": 5,
+    "text": "Recorrer todos los elementos tiene orden lineal.",
+    "synth": "Recorrer todos los elementos tiene orden lineal."
+  },
+  {
+    "cue": 26,
+    "scene": 6,
+    "text": "El ordenamiento por mezcla divide la lista, ordena y combina las mitades.",
+    "synth": "El ordenamiento por mezcla divide la lista, ordena y combina las mitades."
+  },
+  {
+    "cue": 27,
+    "scene": 6,
+    "text": "Hay trabajo lineal por nivel y un número logarítmico de niveles:",
+    "synth": "Hay trabajo lineal por nivel y un número logarítmico de niveles:"
+  },
+  {
+    "cue": 28,
+    "scene": 6,
+    "text": "theta del tamaño de entrada por su logaritmo.",
+    "synth": "teta del tamaño de entrada por su logaritmo."
+  },
+  {
+    "cue": 29,
+    "scene": 6,
+    "text": "Eso explica las cinco mil ciento veinte comparaciones",
+    "synth": "Eso explica las cinco mil ciento veinte comparaciones"
+  },
+  {
+    "cue": 30,
+    "scene": 6,
+    "text": "del ejemplo inicial, que es una entrada particular.",
+    "synth": "del ejemplo inicial, que es una entrada particular."
+  },
+  {
+    "cue": 31,
+    "scene": 7,
+    "text": "Dos bucles independientes de ene iteraciones",
+    "synth": "Dos bucles independientes de ene iteraciones"
+  },
+  {
+    "cue": 32,
+    "scene": 7,
+    "text": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+    "synth": "generan tantas operaciones como el cuadrado del tamaño de entrada."
+  },
+  {
+    "cue": 33,
+    "scene": 7,
+    "text": "Tres bucles: tantas operaciones como el cubo del tamaño de entrada.",
+    "synth": "Tres bucles: tantas operaciones como el cubo del tamaño de entrada."
+  },
+  {
+    "cue": 34,
+    "scene": 7,
+    "text": "Duplicar el tamaño multiplica estos conteos",
+    "synth": "Duplicar el tamaño multiplica estos conteos"
+  },
+  {
+    "cue": 35,
+    "scene": 7,
+    "text": "por cuatro y por ocho, respectivamente.",
+    "synth": "por cuatro y por ocho, respectivamente."
+  },
+  {
+    "cue": 36,
+    "scene": 8,
+    "text": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada,",
+    "synth": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada,"
+  },
+  {
+    "cue": 37,
+    "scene": 8,
+    "text": "tenemos dos elevado a ene alternativas.",
+    "synth": "tenemos dos elevado a ene alternativas."
+  },
+  {
+    "cue": 38,
+    "scene": 8,
+    "text": "Si enumeramos todos los órdenes posibles de ene elementos distintos,",
+    "synth": "Si enumeramos todos los órdenes posibles de ene elementos distintos,"
+  },
+  {
+    "cue": 39,
+    "scene": 8,
+    "text": "tenemos el factorial del número de elementos.",
+    "synth": "tenemos el factorial del número de elementos."
+  },
+  {
+    "cue": 40,
+    "scene": 8,
+    "text": "Son tamaños de búsqueda; procesar cada alternativa puede añadir más costo.",
+    "synth": "Son tamaños de búsqueda; procesar cada alternativa puede añadir más costo."
+  },
+  {
+    "cue": 41,
+    "scene": 9,
+    "text": "Mirá estas familias de crecimiento en escala logarítmica.",
+    "synth": "Mirá estas familias de crecimiento en escala logarítmica."
+  },
+  {
+    "cue": 42,
+    "scene": 9,
+    "text": "No son tiempos de ejecución medidos: son funciones representativas.",
+    "synth": "No son tiempos de ejecución medidos: son funciones representativas."
+  },
+  {
+    "cue": 43,
+    "scene": 9,
+    "text": "En grandes entradas, una complejidad menor puede ser decisiva,",
+    "synth": "En grandes entradas, una complejidad menor puede ser decisiva,"
+  },
+  {
+    "cue": 44,
+    "scene": 9,
+    "text": "aunque constantes y recursos también importan.",
+    "synth": "aunque constantes y recursos también importan."
+  },
+  {
+    "cue": 45,
+    "scene": 10,
+    "text": "El espacio también importa.",
+    "synth": "El espacio también importa."
+  },
+  {
+    "cue": 46,
+    "scene": 10,
+    "text": "Sumar una lista con un acumulador usa memoria auxiliar constante.",
+    "synth": "Sumar una lista con un acumulador usa memoria auxiliar constante."
+  },
+  {
+    "cue": 47,
+    "scene": 10,
+    "text": "Copiar sus elementos necesita espacio de salida lineal;",
+    "synth": "Copiar sus elementos necesita espacio de salida lineal;"
+  },
+  {
+    "cue": 48,
+    "scene": 10,
+    "text": "sin contar esa salida, el espacio auxiliar es constante.",
+    "synth": "sin contar esa salida, el espacio auxiliar es constante."
+  },
+  {
+    "cue": 49,
+    "scene": 10,
+    "text": "¿Qué conviene optimizar?",
+    "synth": "¿Qué conviene optimizar?"
+  },
+  {
+    "cue": 50,
+    "scene": 10,
+    "text": "Depende del problema, del tamaño de entrada y de los recursos disponibles.",
+    "synth": "Depende del problema, del tamaño de entrada y de los recursos disponibles."
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "cue": 12,
+    "old": "Por ejemplo, tres ene al cuadrado más dos ene más uno",
+    "new": "Por ejemplo, tres por ene al cuadrado, más dos por ene, más uno.",
+    "justificacion": "explicitación oral de multiplicaciones implícitas para evitar interpretación trece/doce; fórmula, fotogramas y sentido intactos; subtítulos siguen narración real"
+  },
+  {
+    "cue": 12,
+    "old": "Por ejemplo, tres por ene al cuadrado, más dos por ene, más uno.",
+    "new": "Por ejemplo, tres por la variable ene al cuadrado, más dos por ene, más uno.",
+    "justificacion": "aclaración de que ene es una variable, ante confusión de ASR con uno, E o M; fórmula y fotogramas intactos"
+  },
+  {
+    "cue": 14,
+    "old": "para ene mayor o igual que uno.",
+    "new": "para la variable ene mayor o igual que uno.",
+    "justificacion": "aclaración de que ene es una variable, ante confusión de ASR con uno, E o M; fórmula y fotogramas intactos"
+  },
+  {
+    "cue": 26,
+    "old": "Merge sort divide la lista, ordena las mitades y las combina.",
+    "new": "El ordenamiento por mezcla divide la lista, ordena y combina las mitades.",
+    "justificacion": "aclaración oral sin cambiar algoritmo, fórmula ni fotogramas; corregir reconocimiento de términos técnicos y variable n"
+  },
+  {
+    "cue": 27,
+    "old": "Hay trabajo lineal por nivel y logaritmo de ene niveles:",
+    "new": "Hay trabajo lineal por nivel y un número logarítmico de niveles:",
+    "justificacion": "aclaración oral sin cambiar algoritmo, fórmula ni fotogramas; corregir reconocimiento de términos técnicos y variable n"
+  },
+  {
+    "cue": 28,
+    "old": "theta de ene logaritmo de ene.",
+    "new": "theta de la variable ene por su logaritmo.",
+    "justificacion": "aclaración oral sin cambiar algoritmo, fórmula ni fotogramas; corregir reconocimiento de términos técnicos y variable n"
+  },
+  {
+    "cue": 32,
+    "old": "generan ene al cuadrado operaciones.",
+    "new": "generan tantas operaciones como el cuadrado de ene.",
+    "justificacion": "aclaración oral de la potencia de ene, sin alterar algoritmo, fórmula ni fotogramas"
+  },
+  {
+    "cue": 33,
+    "old": "Tres bucles, ene al cubo.",
+    "new": "Tres bucles: tantas operaciones como el cubo de ene.",
+    "justificacion": "aclaración oral de la potencia de ene, sin alterar algoritmo, fórmula ni fotogramas"
+  },
+  {
+    "cue": 28,
+    "old": "theta de la variable ene por su logaritmo.",
+    "new": "theta del tamaño de entrada por su logaritmo.",
+    "justificacion": "Expresar n por su significado; los ASR directo confunden ene con eme. Misma fórmula y fotograma."
+  },
+  {
+    "cue": 32,
+    "old": "generan tantas operaciones como el cuadrado de ene.",
+    "new": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+    "justificacion": "Expresar n por el tamaño de entrada; todos los ASR oyen eme. Misma fórmula y fotograma."
+  },
+  {
+    "cue": 33,
+    "old": "Tres bucles: tantas operaciones como el cubo de ene.",
+    "new": "Tres bucles: tantas operaciones como el cubo del tamaño de entrada.",
+    "justificacion": "Expresar n por el tamaño de entrada; ASR no confirma la letra. Misma fórmula y fotograma."
+  },
+  {
+    "cue": 36,
+    "old": "Si enumeramos decisiones binarias de longitud ene,",
+    "new": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada,",
+    "justificacion": "Expresar n por su significado, para evitar errores de ASR. Misma fórmula y fotograma."
+  },
+  {
+    "cue": 39,
+    "old": "tenemos ene factorial.",
+    "new": "tenemos el factorial del número de elementos.",
+    "justificacion": "Expresar n por su significado, para evitar errores de ASR. Misma fórmula y fotograma."
+  },
+  {
+    "cue": 9,
+    "old": "o espacial, contando memoria. Interesa el comportamiento cuando ene aumenta.",
+    "new": "o espacial, contando memoria. Interesa el comportamiento cuando crece la entrada.",
+    "justificacion": "Claridad oral: ASR directo no confirma locución original; mismo concepto, fórmula y fotograma."
+  },
+  {
+    "cue": 48,
+    "old": "si excluimos esa salida, el espacio auxiliar es constante.",
+    "new": "sin contar esa salida, el espacio auxiliar es constante.",
+    "justificacion": "Claridad oral: ASR directo no confirma locución original; mismo concepto, fórmula y fotograma."
+  },
+  {
+    "cue": 50,
+    "old": "Depende del problema, tamaño de la entrada y recursos.",
+    "new": "Depende del problema, del tamaño de entrada y de los recursos disponibles.",
+    "justificacion": "Claridad oral: ASR directo no confirma locución original; mismo concepto, fórmula y fotograma."
+  },
+  {
+    "cue": 9,
+    "old": "o espacial, contando memoria. Interesa el comportamiento cuando crece la entrada.",
+    "new": "o espacial, contando memoria. Importa cómo crece con la entrada.",
+    "justificacion": "Locución breve y legible en dos líneas; mismo significado."
+  },
+  {
+    "cue": 24,
+    "old": "orden logarítmico en el peor caso.",
+    "new": "crecimiento logarítmico en el peor caso.",
+    "justificacion": "QA AAC: ambos ASR confunden logarítmico; alternativa equivalente, sin cambios a fotogramas."
+  }
+]

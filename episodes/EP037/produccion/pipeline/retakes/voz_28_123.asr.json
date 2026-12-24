@@ -1,0 +1,11 @@
+{
+  "sha256": "479c37eeab90a1a0f39e335596cab98b77b800e05c9676b2048e0b6ee4997d8b",
+  "expected": "theta de la variable ene por su logaritmo.",
+  "synthesis": "teta de la variable ene por su logaritmo.",
+  "results": {
+    "small": "que está de la variable m por su logaritmo.",
+    "small_ctx": "Theta de la variable n por su logaritmo.",
+    "medium": "Teta de la variable m por su logaritmo.",
+    "medium_ctx": "Theta de la variable m por su logaritmo."
+  }
+}

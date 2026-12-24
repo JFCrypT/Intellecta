@@ -1,0 +1,11 @@
+{
+  "sha256": "0a4a3a1bd41bc06b0f9fa25765f8570b27f8562e5dfa690bc8c7d636ffb2d6f9",
+  "expected": "sin contar esa salida, el espacio auxiliar es constante.",
+  "synthesis": "sin contar esa salida, el espacio auxiliar es constante.",
+  "results": {
+    "small": "Sin contar esa salida, el espacio auxiliar es constante.",
+    "small_ctx": "Sin contar esa salida, el espacio auxiliar es constante.",
+    "medium": "Sin contar esa salida, el espacio auxiliar es constante.",
+    "medium_ctx": "Sin contar esa salida, el espacio auxiliar es constante."
+  }
+}

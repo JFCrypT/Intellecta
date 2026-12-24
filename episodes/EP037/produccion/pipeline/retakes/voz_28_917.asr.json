@@ -1,0 +1,11 @@
+{
+  "sha256": "a57332a093c3f9ecade8b2a354ca8653e5eaa740855c1e929e29f2d85d552af0",
+  "expected": "theta del tamaño de entrada por su logaritmo.",
+  "synthesis": "teta del tamaño de entrada por su logaritmo.",
+  "results": {
+    "small": "Teta del tamaño de entrada por su logaritmo.",
+    "small_ctx": "Teta del tamaño de entrada por su logaritmo.",
+    "medium": "Teta del tamaño de entrada por su logaritmo.",
+    "medium_ctx": "Theta del tamaño de entrada por su logaritmo."
+  }
+}

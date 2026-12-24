@@ -47,3 +47,10 @@ Música: **Nowhere Land**, Kevin MacLeod (incompetech.com), ISRC USUAN1600051. [
 ## EP013 — Hipótesis de Riemann
 
 Música: *Brain Dance*, Kevin MacLeod (incompetech.com), ISRC USUAN2300006, [fuente oficial](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300006), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Recorte desde 16 s, atenuación, fundidos y mezcla con narración, atribución al cierre. SHA-256 de la descarga oficial: `59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e`. Visuales propios, [fuentes](episodes/EP013/produccion/FUENTES.md).
+
+## EP037 · Complejidad computacional
+
+- **Obra:** *Cloud Dancer* (ISRC USUAN2300007), Kevin MacLeod (incompetech.com).
+- **Fuente:** [ficha oficial](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300007); [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Cambios:** fragmento desde 8 s, recorte, atenuación, fundidos y mezcla con voz. Atribución en escena 10 y título/autor en descripción. SHA-256 de fuente: d329666f15f516b8742532d9dc45309e2019cc1505d4636fdadb7bf6000a8d5c.
+- Fuentes científicas: [NIST DADS y MIT OCW](episodes/EP037/produccion/FUENTES.md). Guion, modelo y visuales originales.

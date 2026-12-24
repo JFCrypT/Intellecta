@@ -1,0 +1,11 @@
+{
+  "sha256": "9d9c6045415cc8163ff58d46aea0f4d7863a44a64981200b29b6c290f583af9a",
+  "expected": "el otro, cinco mil ciento veinte.",
+  "synthesis": "El otro, cinco mil ciento veinte.",
+  "results": {
+    "small": "el otro 5.120",
+    "small_ctx": "El otro 5.120.",
+    "medium": "El otro 5.120.",
+    "medium_ctx": "El otro 5.120."
+  }
+}

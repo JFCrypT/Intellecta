@@ -1,0 +1,11 @@
+{
+  "sha256": "6e310a57021cf1a35ce772605586177526b5fe2794ed87fd41e9ac1b72a94043",
+  "expected": "Tres bucles: tantas operaciones como el cubo del tamaño de entrada.",
+  "synthesis": "Tres bucles: tantas operaciones como el cubo del tamaño de entrada.",
+  "results": {
+    "small": "Tres bucles, tantas operaciones como el cubo del tamaño de entrada.",
+    "small_ctx": "Tres bucles, tantas operaciones como el cubo del tamaño de entrada.",
+    "medium": "Tres bucles, tantas operaciones como el cubo del tamaño de entrada.",
+    "medium_ctx": "Tres bucles, tantas operaciones como el cubo del tamaño de entrada."
+  }
+}

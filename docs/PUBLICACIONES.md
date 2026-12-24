@@ -80,3 +80,7 @@ Envío una vez por destino en Buffer, etiquetas IA activadas ambas, [recibo por 
 ## EP013 — Hipótesis de Riemann · 23/12/2026, 20:20 AR
 
 Un solo envío por plataforma, Buffer Sent 30 (antes 28); ambas publicaciones Sent a las 20:21 AR. [Instagram](https://www.instagram.com/reel/DhTyz8hSuRK/) comprobado nativamente 20:22 AR con descripción, etiqueta AI content y video; [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722643183577926964) confirmado mediante Buffer Sent y enlace, sin comprobación nativa adicional. [Recibo técnico](../episodes/EP013/produccion/PUBLICACION.json) y [QA final](../episodes/EP013/produccion/pipeline/QA_FINAL_EP013.md). MP4 SHA-256 `d339ab67d0af0a7039453f02aad8d6c973290aac67e6d69dc27b9b001bf8210d`. No reenviar.
+
+## EP037 — Complejidad computacional · 23/12/2026, 23:06 AR
+
+Un único envío por plataforma, Buffer Sent 32 (antes 30). [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722686069069647124) Sent 23:08 AR, enlace confirmado mediante Buffer; [Instagram](https://www.instagram.com/reel/DhUF0svhkuv/) Sent 23:09 AR y Reel nativo comprobado a las 23:11 AR con autor, video, descripción completa y AI content. Etiqueta IA activada antes de ambos envíos. [Recibo técnico](../episodes/EP037/produccion/PUBLICACION.json) y [QA final](../episodes/EP037/produccion/pipeline/QA_FINAL_EP037.md). SHA256 del MP4 `2a07d6f11702be7eb02907729a8595e803830c09799fc5d9ae59e017c548c13c`. No reenviar.

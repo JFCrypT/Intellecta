@@ -1,0 +1,11 @@
+{
+  "sha256": "207a97ab8074c6a80ae1db22fe203c8f630c2c7a53935b3cfd505da6b72d3e50",
+  "expected": "generan tantas operaciones como el cuadrado de ene.",
+  "synthesis": "generan tantas operaciones como el cuadrado de ene.",
+  "results": {
+    "small": "generan tantas operaciones como el cuadrado de M.",
+    "small_ctx": "Generan tantas operaciones como el cuadrado de m.",
+    "medium": "generan tantas operaciones como el cuadrado de M.",
+    "medium_ctx": "Generan tantas operaciones como el cuadrado de M."
+  }
+}

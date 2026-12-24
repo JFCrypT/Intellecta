@@ -1,0 +1,11 @@
+{
+  "sha256": "4a1445938786df4be50dd80946be594a7a70e925b174b82acd64adbbc4dbae9c",
+  "expected": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+  "synthesis": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+  "results": {
+    "small": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+    "small_ctx": "Generan tantas operaciones, como el cuadrado del tamaño de entrada.",
+    "medium": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+    "medium_ctx": "Generan tantas operaciones como el cuadrado del tamaño de entrada."
+  }
+}

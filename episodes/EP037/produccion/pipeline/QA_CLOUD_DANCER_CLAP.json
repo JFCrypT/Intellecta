@@ -1,0 +1,292 @@
+[
+  {
+    "window_start_s": 8,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9589397311210632
+      },
+      {
+        "label": "upbeat rock guitar instrumental",
+        "score": 0.031372569501399994
+      },
+      {
+        "label": "a male narrator speaking over electronic instrumental background music",
+        "score": 0.005025725346058607
+      },
+      {
+        "label": "ambient electronic drone music",
+        "score": 0.003965280018746853
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 0.0003796997189056128
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 0.00031695462530478835
+      }
+    ]
+  },
+  {
+    "window_start_s": 28,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9886596202850342
+      },
+      {
+        "label": "upbeat rock guitar instrumental",
+        "score": 0.007468781433999538
+      },
+      {
+        "label": "a male narrator speaking over electronic instrumental background music",
+        "score": 0.0033570181112736464
+      },
+      {
+        "label": "ambient electronic drone music",
+        "score": 0.00043497615843079984
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 4.034769153804518e-05
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 3.929609010810964e-05
+      }
+    ]
+  },
+  {
+    "window_start_s": 48,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9761797189712524
+      },
+      {
+        "label": "upbeat rock guitar instrumental",
+        "score": 0.017771290615200996
+      },
+      {
+        "label": "a male narrator speaking over electronic instrumental background music",
+        "score": 0.0037115453742444515
+      },
+      {
+        "label": "ambient electronic drone music",
+        "score": 0.002176035428419709
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 8.365711255464703e-05
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 7.786219794070348e-05
+      }
+    ]
+  },
+  {
+    "window_start_s": 68,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9444522857666016
+      },
+      {
+        "label": "upbeat rock guitar instrumental",
+        "score": 0.04816986247897148
+      },
+      {
+        "label": "a male narrator speaking over electronic instrumental background music",
+        "score": 0.0036232047714293003
+      },
+      {
+        "label": "ambient electronic drone music",
+        "score": 0.00336452410556376
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 0.00023451153538189828
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 0.0001555878116050735
+      }
+    ]
+  },
+  {
+    "window_start_s": 88,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.989068329334259
+      },
+      {
+        "label": "upbeat rock guitar instrumental",
+        "score": 0.008739662356674671
+      },
+      {
+        "label": "a male narrator speaking over electronic instrumental background music",
+        "score": 0.0012597962049767375
+      },
+      {
+        "label": "ambient electronic drone music",
+        "score": 0.0008970694616436958
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 2.0776391465915367e-05
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 1.4347423530125525e-05
+      }
+    ]
+  },
+  {
+    "window_start_s": 108,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9862274527549744
+      },
+      {
+        "label": "upbeat rock guitar instrumental",
+        "score": 0.00990055687725544
+      },
+      {
+        "label": "a male narrator speaking over electronic instrumental background music",
+        "score": 0.0030188458040356636
+      },
+      {
+        "label": "ambient electronic drone music",
+        "score": 0.0007625711150467396
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 4.6334236685652286e-05
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 4.425111546879634e-05
+      }
+    ]
+  },
+  {
+    "window_start_s": 128,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.917630672454834
+      },
+      {
+        "label": "a male narrator speaking over electronic instrumental background music",
+        "score": 0.038107674568891525
+      },
+      {
+        "label": "upbeat rock guitar instrumental",
+        "score": 0.033229295164346695
+      },
+      {
+        "label": "ambient electronic drone music",
+        "score": 0.009212757460772991
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 0.0010129940928891301
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 0.0008066078880801797
+      }
+    ]
+  },
+  {
+    "window_start_s": 148,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9882745742797852
+      },
+      {
+        "label": "upbeat rock guitar instrumental",
+        "score": 0.009212451055645943
+      },
+      {
+        "label": "a male narrator speaking over electronic instrumental background music",
+        "score": 0.001369796460494399
+      },
+      {
+        "label": "ambient electronic drone music",
+        "score": 0.0010721721919253469
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 3.884514808305539e-05
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 3.2075855415314436e-05
+      }
+    ]
+  },
+  {
+    "window_start_s": 168,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9674035906791687
+      },
+      {
+        "label": "upbeat rock guitar instrumental",
+        "score": 0.02251644805073738
+      },
+      {
+        "label": "a male narrator speaking over electronic instrumental background music",
+        "score": 0.005344568286091089
+      },
+      {
+        "label": "ambient electronic drone music",
+        "score": 0.004386953078210354
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 0.0002034915960393846
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 0.00014497122901957482
+      }
+    ]
+  },
+  {
+    "window_start_s": 188,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9409695267677307
+      },
+      {
+        "label": "upbeat rock guitar instrumental",
+        "score": 0.049190957099199295
+      },
+      {
+        "label": "ambient electronic drone music",
+        "score": 0.00497379619628191
+      },
+      {
+        "label": "a male narrator speaking over electronic instrumental background music",
+        "score": 0.00411241827532649
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 0.00043643926619552076
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 0.00031675506033934653
+      }
+    ]
+  }
+]

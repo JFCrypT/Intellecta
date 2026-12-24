@@ -1,0 +1,504 @@
+[
+  {
+    "cue": 1,
+    "scene": 1,
+    "text": "Dos algoritmos ordenan exactamente la misma lista de mil veinticuatro números.",
+    "synthesis": "Dos algoritmos ordenan exactamente la misma lista de mil veinticuatro números.",
+    "observed": "dos algoritmos ordenan exactamente la misma lista de 1024 números.",
+    "similarity": 1.0,
+    "duration_s": 4.84,
+    "sha256": "8e07851b6fd2d1287fb4f99ca7778ac9260f50f41a8d43d5dfbb2c3a693c6658"
+  },
+  {
+    "cue": 2,
+    "scene": 1,
+    "text": "Uno hace más de quinientas mil comparaciones;",
+    "synthesis": "Uno hace más de quinientas mil comparaciones;",
+    "observed": "Uno hace más de 500.000 comparaciones.",
+    "similarity": 1.0,
+    "duration_s": 2.46,
+    "sha256": "1b324b2e4ddafac9bcac884adffe6d5e4dff26d3444d5a9f89688bf00505e342",
+    "normalization_note": "500.000 = quinientas mil"
+  },
+  {
+    "cue": 3,
+    "scene": 1,
+    "text": "el otro, cinco mil ciento veinte.",
+    "synthesis": "el otro, cinco mil ciento veinte.",
+    "observed": "el otro 5.120",
+    "similarity": 1.0,
+    "duration_s": 1.98,
+    "sha256": "9d9c6045415cc8163ff58d46aea0f4d7863a44a64981200b29b6c290f583af9a"
+  },
+  {
+    "cue": 4,
+    "scene": 1,
+    "text": "¿Por qué? No medimos segundos:",
+    "synthesis": "¿Por qué? No medimos segundos:",
+    "observed": "¿Por qué? No me dimos segundos.",
+    "similarity": 0.7272727272727273,
+    "duration_s": 2.32,
+    "sha256": "1d754b39d142a5e85661c3bc37e87e84a04820f6d3ad250692c505a0b4b8a02d"
+  },
+  {
+    "cue": 5,
+    "scene": 1,
+    "text": "contamos comparaciones reales con la misma entrada.",
+    "synthesis": "contamos comparaciones reales con la misma entrada.",
+    "observed": "Contamos comparaciones reales con la misma entrada.",
+    "similarity": 1.0,
+    "duration_s": 2.54,
+    "sha256": "86f8e9c94f92f0af2bec0471b789c5a07b1caf270a829135f8b461d9db10ca06"
+  },
+  {
+    "cue": 6,
+    "scene": 2,
+    "text": "La complejidad computacional estudia cómo crece el costo de un algoritmo",
+    "synthesis": "La complejidad computacional estudia cómo crece el costo de un algoritmo",
+    "observed": "La complejidad computacional estudia cómo crece el costo de un algoritmo.",
+    "similarity": 1.0,
+    "duration_s": 4.14,
+    "sha256": "d399f87a84c38c6d866a0dc6c319d793b23304e0ef9084269bb33edf2902b5d9"
+  },
+  {
+    "cue": 7,
+    "scene": 2,
+    "text": "con el tamaño de la entrada, ene.",
+    "synthesis": "con el tamaño de la entrada, ene.",
+    "observed": "con el tamaño de la entrada N.",
+    "similarity": 1.0,
+    "duration_s": 2.36,
+    "sha256": "04f31f97578ca3cb94f4ad602e6bc72ae3ffc38c32ee557589d380ab7d5ce625",
+    "normalization_note": "ene = N"
+  },
+  {
+    "cue": 8,
+    "scene": 2,
+    "text": "Puede ser costo temporal, contando operaciones bajo un modelo,",
+    "synthesis": "Puede ser costo temporal, contando operaciones bajo un modelo,",
+    "observed": "puede ser costo temporal, contando operaciones bajo un modelo.",
+    "similarity": 1.0,
+    "duration_s": 3.58,
+    "sha256": "502c26336b125b9b23606296739e4e9f8787afcbdb05dc1b9a7a9e4a0e4724b7"
+  },
+  {
+    "cue": 9,
+    "scene": 2,
+    "text": "o espacial, contando memoria. Interesa el comportamiento cuando ene aumenta.",
+    "synthesis": "o espacial, contando memoria. Interesa el comportamiento cuando ene aumenta.",
+    "observed": "o espacial, contando memoria. Interesa el comportamiento cuando en aumenta.",
+    "similarity": 0.9,
+    "duration_s": 5.52,
+    "sha256": "a7925a9c02be626813393b8032a39d4dff6692ca332cd68f792a20dfd3e54e8d"
+  },
+  {
+    "cue": 10,
+    "scene": 3,
+    "text": "Big O, u O grande, establece una cota superior;",
+    "synthesis": "Big o, u O grande, establece una cota superior;",
+    "observed": "Vigo u o grande. Establece una cota superior.",
+    "similarity": 0.875,
+    "duration_s": 3.66,
+    "sha256": "fb001c73c7f9bdd1178797b53feb3b3e4f1be5f7c55c71b34e5439ce385ebcbc"
+  },
+  {
+    "cue": 11,
+    "scene": 3,
+    "text": "omega, una inferior; theta, ambas.",
+    "synthesis": "omega, una inferior; teta, ambas.",
+    "observed": "Omega, una inferior, theta, ambas.",
+    "similarity": 1.0,
+    "duration_s": 3.74,
+    "sha256": "08b6b839b9070ca3d9ad5f6e31c71560a51a6b6c23fdb88a91b48fb3be879039"
+  },
+  {
+    "cue": 12,
+    "scene": 3,
+    "text": "Por ejemplo, tres por la variable ene al cuadrado, más dos por ene, más uno.",
+    "synthesis": "Por ejemplo, tres por la variable ene al cuadrado, más dos por ene, más uno.",
+    "observed": "Por ejemplo, 3 por la variable n al cuadrado más 2 por n más 1.",
+    "similarity": 1.0,
+    "duration_s": 5.14,
+    "sha256": "16f8d67b0bbd1c8ca825478b351995c5e0323c4052e7e954c77dd0fa4171029e"
+  },
+  {
+    "cue": 13,
+    "scene": 3,
+    "text": "está entre tres y seis veces ene al cuadrado,",
+    "synthesis": "está entre tres y seis veces ene al cuadrado,",
+    "observed": "está entre 3 y 6 veces N al cuadrado.",
+    "similarity": 1.0,
+    "duration_s": 2.82,
+    "sha256": "f30b59e2c5d30b28c87df69571107f7d17c0326d7f2f95a79879a16eff59a79f"
+  },
+  {
+    "cue": 14,
+    "scene": 3,
+    "text": "para la variable ene mayor o igual que uno.",
+    "synthesis": "para la variable ene mayor o igual que uno.",
+    "observed": "para la variable n más oro igual que 1.",
+    "similarity": 0.7777777777777778,
+    "duration_s": 2.34,
+    "sha256": "08173f0680c04b1fa9fb7e295b42f3780070c7ecfc92628e282734f072272934"
+  },
+  {
+    "cue": 15,
+    "scene": 3,
+    "text": "Es theta de ene al cuadrado.",
+    "synthesis": "Es teta de ene al cuadrado.",
+    "observed": "esteta de n al cuadrado.",
+    "similarity": 1.0,
+    "duration_s": 1.82,
+    "sha256": "285c17a985ac4cdf5b654d44c073fcc910dd6c6c200ea5860045bef9881ce684"
+  },
+  {
+    "cue": 16,
+    "scene": 4,
+    "text": "No confundas las cotas con los casos mejor, promedio y peor.",
+    "synthesis": "No confundas las cotas con los casos mejor, promedio y peor.",
+    "observed": "No confundas las cotas con los casos mejor, promedio y peor.",
+    "similarity": 1.0,
+    "duration_s": 3.82,
+    "sha256": "1a33dd01fab2028e935a280a2b7caf8c011126e4268985a5a313fe367576d09c"
+  },
+  {
+    "cue": 17,
+    "scene": 4,
+    "text": "En búsqueda lineal, encontrar el primer elemento cuesta una comparación;",
+    "synthesis": "En búsqueda lineal, encontrar el primer elemento cuesta una comparación;",
+    "observed": "En búsqueda lineal, encontrar el primer elemento cuesta una comparación.",
+    "similarity": 1.0,
+    "duration_s": 4.28,
+    "sha256": "895c80af8ab1e688e42f3b5d7e38e8f9cee9aba924e3dd206979a0162c87d50b"
+  },
+  {
+    "cue": 18,
+    "scene": 4,
+    "text": "si el objetivo existe y su posición es uniforme,",
+    "synthesis": "si el objetivo existe y su posición es uniforme,",
+    "observed": "Si el objetivo existe y su posición es uniforme...",
+    "similarity": 1.0,
+    "duration_s": 2.68,
+    "sha256": "af21c2cdade6c4714803133c8ab646345234710d61bbc6466cde6b00c9496a26"
+  },
+  {
+    "cue": 19,
+    "scene": 4,
+    "text": "el promedio es ene más uno, sobre dos;",
+    "synthesis": "el promedio es ene más uno, sobre dos;",
+    "observed": "El promedio es N plus 1 sobre 2.",
+    "similarity": 0.875,
+    "duration_s": 2.36,
+    "sha256": "ae72089e59a10f379b4b64d53e0411080b892a148285d55911bb83cfe016efa9"
+  },
+  {
+    "cue": 20,
+    "scene": 4,
+    "text": "y el peor caso cuesta ene.",
+    "synthesis": "y el peor caso cuesta ene.",
+    "observed": "y el peor caso cuesta n.",
+    "similarity": 1.0,
+    "duration_s": 1.62,
+    "sha256": "b2956591eff3f3d8726cbdb538acc9b990af56ddcbb51610a7dcce03ec55e743"
+  },
+  {
+    "cue": 21,
+    "scene": 5,
+    "text": "Acceder a un índice válido de un arreglo cuesta orden constante.",
+    "synthesis": "Acceder a un índice válido de un arreglo cuesta orden constante.",
+    "observed": "acceder a un índice válido de una regula cuesta orden constante.",
+    "similarity": 0.8181818181818182,
+    "duration_s": 3.92,
+    "sha256": "2c2f6394dbf70e5c301c1f3294dad210602e35b824f02da4c19f3ea36442c9be"
+  },
+  {
+    "cue": 22,
+    "scene": 5,
+    "text": "En una lista ordenada, búsqueda binaria",
+    "synthesis": "En una lista ordenada, búsqueda binaria",
+    "observed": "En una lista ordenada, búsqueda binaria.",
+    "similarity": 1.0,
+    "duration_s": 2.62,
+    "sha256": "28732e6b0bee39ed129f4e13155941601db3f2cb9c1bd4b0335e115403859afd"
+  },
+  {
+    "cue": 23,
+    "scene": 5,
+    "text": "reduce el intervalo aproximadamente a la mitad en cada paso:",
+    "synthesis": "reduce el intervalo aproximadamente a la mitad en cada paso:",
+    "observed": "reduce el intervalo aproximadamente a la mitad en cada paso.",
+    "similarity": 1.0,
+    "duration_s": 4.1,
+    "sha256": "9d97b892500552710673516cd6796367bcda3abfb5a8ad40eaf8e76acd2b73fc"
+  },
+  {
+    "cue": 24,
+    "scene": 5,
+    "text": "orden logarítmico en el peor caso.",
+    "synthesis": "orden logarítmico en el peor caso.",
+    "observed": "orden logarítmico en el peor caso.",
+    "similarity": 1.0,
+    "duration_s": 2.2,
+    "sha256": "f81a7fbc141b6c66660a7e851679ff8b42eed6bae7c3f86cbe3f0e180c180736"
+  },
+  {
+    "cue": 25,
+    "scene": 5,
+    "text": "Recorrer todos los elementos tiene orden lineal.",
+    "synthesis": "Recorrer todos los elementos tiene orden lineal.",
+    "observed": "Recorrer todos los elementos tiene orden lineal.",
+    "similarity": 1.0,
+    "duration_s": 3.04,
+    "sha256": "18bee57ccc75dde2064af87f303241d3a5e0b13e1a00ec3c93444db4b6fc5544"
+  },
+  {
+    "cue": 26,
+    "scene": 6,
+    "text": "El ordenamiento por mezcla divide la lista, ordena y combina las mitades.",
+    "synthesis": "El ordenamiento por mezcla divide la lista, ordena y combina las mitades.",
+    "observed": "El ordenamiento por mezcla divide la lista, ordena y combina las mitades.",
+    "similarity": 1.0,
+    "duration_s": 4.82,
+    "sha256": "63b76d8d306bc27150661cc6a3f4e8cb832cc53da6ea01ed90ec2dc2365ff26f"
+  },
+  {
+    "cue": 27,
+    "scene": 6,
+    "text": "Hay trabajo lineal por nivel y un número logarítmico de niveles:",
+    "synthesis": "Hay trabajo lineal por nivel y un número logarítmico de niveles:",
+    "observed": "Hay trabajo lineal por nivel y un número logarítmico de niveles.",
+    "similarity": 1.0,
+    "duration_s": 4.2,
+    "sha256": "ee123612775553e80499ce427d6348d7a2d003f94df5934dc623c5ee2cfe82ad"
+  },
+  {
+    "cue": 29,
+    "scene": 6,
+    "text": "Eso explica las cinco mil ciento veinte comparaciones",
+    "synthesis": "Eso explica las cinco mil ciento veinte comparaciones",
+    "observed": "Eso explica las 5.120 comparaciones.",
+    "similarity": 1.0,
+    "duration_s": 3.04,
+    "sha256": "6e35963a7859f132498a013b56b8a94fc9b697e1ad0883c186c35c17920b9c50"
+  },
+  {
+    "cue": 30,
+    "scene": 6,
+    "text": "del ejemplo inicial, que es una entrada particular.",
+    "synthesis": "del ejemplo inicial, que es una entrada particular.",
+    "observed": "del ejempo inicial, que es una entrada particular.",
+    "similarity": 0.875,
+    "duration_s": 3.06,
+    "sha256": "387caf95d6bd18db6775f3fbdac3dca86d5d523fe630a5fd89858743c6c00d48"
+  },
+  {
+    "cue": 31,
+    "scene": 7,
+    "text": "Dos bucles independientes de ene iteraciones",
+    "synthesis": "Dos bucles independientes de ene iteraciones",
+    "observed": "dos bucles independientes de eniteraciones.",
+    "similarity": 0.7272727272727273,
+    "duration_s": 2.32,
+    "sha256": "9dc58debd2e27f0539b623fbcd14dee5d538ce6cef85ce441acb62aa7ef0f9b8"
+  },
+  {
+    "cue": 32,
+    "scene": 7,
+    "text": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+    "synthesis": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+    "observed": "generan tantas operaciones como el cuadrado del tamaño de entrada.",
+    "similarity": 1.0,
+    "duration_s": 3.94,
+    "sha256": "4a1445938786df4be50dd80946be594a7a70e925b174b82acd64adbbc4dbae9c"
+  },
+  {
+    "cue": 33,
+    "scene": 7,
+    "text": "Tres bucles: tantas operaciones como el cubo del tamaño de entrada.",
+    "synthesis": "Tres bucles: tantas operaciones como el cubo del tamaño de entrada.",
+    "observed": "Tres bucles, tantas operaciones como el cubo del tamaño de entrada.",
+    "similarity": 1.0,
+    "duration_s": 4.34,
+    "sha256": "6e310a57021cf1a35ce772605586177526b5fe2794ed87fd41e9ac1b72a94043"
+  },
+  {
+    "cue": 34,
+    "scene": 7,
+    "text": "Duplicar el tamaño multiplica estos conteos",
+    "synthesis": "Duplicar el tamaño multiplica estos conteos",
+    "observed": "Duplicar el tamaño multiplica estos conteos.",
+    "similarity": 1.0,
+    "duration_s": 2.42,
+    "sha256": "b3231eb3d25bc58d53395c0951d062420c40281fb8e176b6ef30c15263eb5fc1"
+  },
+  {
+    "cue": 35,
+    "scene": 7,
+    "text": "por cuatro y por ocho, respectivamente.",
+    "synthesis": "por cuatro y por ocho, respectivamente.",
+    "observed": "por 4 y por 8, respectivamente.",
+    "similarity": 1.0,
+    "duration_s": 2.74,
+    "sha256": "aa38688594c553e1abe49dfdb17be2db38018d569cafdbe064f2a3c37c0760ca"
+  },
+  {
+    "cue": 36,
+    "scene": 8,
+    "text": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada,",
+    "synthesis": "Si enumeramos secuencias binarias de longitud igual al tamaño de entrada,",
+    "observed": "si enumeramos secuencias binarias de longitud igual al tamaño de entrada.",
+    "similarity": 1.0,
+    "duration_s": 4.1,
+    "sha256": "2c5a48855e72a2de1e37932686617dd6b0efdfd9957607cb076207f4619bf3d5"
+  },
+  {
+    "cue": 37,
+    "scene": 8,
+    "text": "tenemos dos elevado a ene alternativas.",
+    "synthesis": "tenemos dos elevado a ene alternativas.",
+    "observed": "Tenemos dos elevado a n alternativas.",
+    "similarity": 1.0,
+    "duration_s": 2.66,
+    "sha256": "72df7aed723a45d5aae10ed65d01bd715bec12b74f43c871f8551d39c6377569"
+  },
+  {
+    "cue": 38,
+    "scene": 8,
+    "text": "Si enumeramos todos los órdenes posibles de ene elementos distintos,",
+    "synthesis": "Si enumeramos todos los órdenes posibles de ene elementos distintos,",
+    "observed": "Si enumeramos todos los órdenes posibles DN elementos distintos.",
+    "similarity": 0.8421052631578947,
+    "duration_s": 3.92,
+    "sha256": "bc4368d70065308c8d68fe9ebdd95d390b67d4f69bee6f3d7451b36809754ce0"
+  },
+  {
+    "cue": 39,
+    "scene": 8,
+    "text": "tenemos el factorial del número de elementos.",
+    "synthesis": "tenemos el factorial del número de elementos.",
+    "observed": "Tenemos el factorial del número de elementos.",
+    "similarity": 1.0,
+    "duration_s": 2.7,
+    "sha256": "167492c0d4a355f6e77082aaf0d51d2385871824c00fca926775b0036b0ef172"
+  },
+  {
+    "cue": 40,
+    "scene": 8,
+    "text": "Son tamaños de búsqueda; procesar cada alternativa puede añadir más costo.",
+    "synthesis": "Son tamaños de búsqueda; procesar cada alternativa puede añadir más costo.",
+    "observed": "Son tamaños de búsqueda, procesar cada alternativa puede añadir más costo.",
+    "similarity": 1.0,
+    "duration_s": 4.44,
+    "sha256": "453a9d884ea43c105f7852b78a66ad550c95d26b66b2f1d186974399d6c3d8c8"
+  },
+  {
+    "cue": 28,
+    "scene": 6,
+    "text": "theta del tamaño de entrada por su logaritmo.",
+    "synthesis": "teta del tamaño de entrada por su logaritmo.",
+    "observed": "Teta del tamaño de entrada por su logaritmo.",
+    "similarity": 1.0,
+    "duration_s": 2.54,
+    "sha256": "a57332a093c3f9ecade8b2a354ca8653e5eaa740855c1e929e29f2d85d552af0"
+  },
+  {
+    "cue": 41,
+    "scene": 9,
+    "text": "Mirá estas familias de crecimiento en escala logarítmica.",
+    "synthesis": "Mirá estas familias de crecimiento en escala logarítmica.",
+    "observed": "Mira estas familias de crecimiento en escala logarítmica.",
+    "similarity": 1.0,
+    "duration_s": 3.6,
+    "sha256": "b3da0fce85df87e83834755c15ba6359fbb739f67eb54a5b29881f8626976059"
+  },
+  {
+    "cue": 42,
+    "scene": 9,
+    "text": "No son tiempos de ejecución medidos: son funciones representativas.",
+    "synthesis": "No son tiempos de ejecución medidos: son funciones representativas.",
+    "observed": "No son tiempos de ejecución medidos, son funciones representativas.",
+    "similarity": 1.0,
+    "duration_s": 4.02,
+    "sha256": "d49ce9f84bd3719cd3afddece2194b24cc414efbf634cb371bba92f40ecfd247"
+  },
+  {
+    "cue": 43,
+    "scene": 9,
+    "text": "En grandes entradas, una complejidad menor puede ser decisiva,",
+    "synthesis": "En grandes entradas, una complejidad menor puede ser decisiva,",
+    "observed": "En grandes entradas, una complejidad menor puede ser decisiva.",
+    "similarity": 1.0,
+    "duration_s": 3.78,
+    "sha256": "5300ecaec3429d4d72a981d62ad9984f9b460af9939a070b6ae65f7711770e4c"
+  },
+  {
+    "cue": 44,
+    "scene": 9,
+    "text": "aunque constantes y recursos también importan.",
+    "synthesis": "aunque constantes y recursos también importan.",
+    "observed": "aunque constantes y recursos también importan.",
+    "similarity": 1.0,
+    "duration_s": 3.02,
+    "sha256": "bad7711755e48b6e8fd927a02db334f9da6aa6cea0ab193906e6e6bc446f77c9"
+  },
+  {
+    "cue": 45,
+    "scene": 10,
+    "text": "El espacio también importa.",
+    "synthesis": "El espacio también importa.",
+    "observed": "El espacio también importa.",
+    "similarity": 1.0,
+    "duration_s": 1.58,
+    "sha256": "659e4527ff60e42753796edd457901efa88ac236d0dac68b4ef58eff1000d883"
+  },
+  {
+    "cue": 46,
+    "scene": 10,
+    "text": "Sumar una lista con un acumulador usa memoria auxiliar constante.",
+    "synthesis": "Sumar una lista con un acumulador usa memoria auxiliar constante.",
+    "observed": "Sumar una lista con un acumulador usa memoria auxiliar constante.",
+    "similarity": 1.0,
+    "duration_s": 3.7,
+    "sha256": "df99cf500e7b1506fec803cde62e341eb77f9906181527f3f65dbd8c364b51a0"
+  },
+  {
+    "cue": 47,
+    "scene": 10,
+    "text": "Copiar sus elementos necesita espacio de salida lineal;",
+    "synthesis": "Copiar sus elementos necesita espacio de salida lineal;",
+    "observed": "Copiar sus elementos necesita espacio de salida lineal.",
+    "similarity": 1.0,
+    "duration_s": 3.52,
+    "sha256": "116741debe53615cbfe617830d8490fc68c4ccab127eba630ca991439e48d1b3"
+  },
+  {
+    "cue": 48,
+    "scene": 10,
+    "text": "si excluimos esa salida, el espacio auxiliar es constante.",
+    "synthesis": "si excluimos esa salida, el espacio auxiliar es constante.",
+    "observed": "si excluimos esa salida en espacio auxiliar es constante.",
+    "similarity": 0.8888888888888888,
+    "duration_s": 3.5,
+    "sha256": "fc4204653c5aeb919de674554349c036af3c0338896d80317f1947f3c91d7852"
+  },
+  {
+    "cue": 49,
+    "scene": 10,
+    "text": "¿Qué conviene optimizar?",
+    "synthesis": "¿Qué conviene optimizar?",
+    "observed": "¿Qué conviene optimizar?",
+    "similarity": 1.0,
+    "duration_s": 1.32,
+    "sha256": "1476d787c893c015cc93e73675cd573e002b10397b3b16ca19e69eef10c0b9ff"
+  },
+  {
+    "cue": 50,
+    "scene": 10,
+    "text": "Depende del problema, tamaño de la entrada y recursos.",
+    "synthesis": "Depende del problema, tamaño de la entrada y recursos.",
+    "observed": "Depende del problema, tamaño de la entrada y recuras.",
+    "similarity": 0.8888888888888888,
+    "duration_s": 3.76,
+    "sha256": "6ff68c7ef773cd8d5870cbf4e1fadd0fd738698df74b7c54a930461e82d2e232"
+  }
+]
