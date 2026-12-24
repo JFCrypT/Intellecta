@@ -1,0 +1,18 @@
+a = [1; 2];
+b = [3; 4];
+c = [1; 2];
+M = a*b.';
+T = cat(3, M, 2*M);
+R = sum(T .* reshape(c,1,1,2),3);
+assert(isequal(M,[3,4;6,8]));
+assert(isequal(size(T),[2,2,2]));
+assert(isequal(R,[15,20;30,40]));
+assert(isequal(R,T(:,:,1)+2*T(:,:,2)));
+S = diag([6,2]);
+q = pi/4;
+Q = [cos(q),sin(q);-sin(q),cos(q)];
+Srot = Q*S*Q.';
+n = [1;0];
+assert(norm(Srot-[4,-2;-2,4],'fro') < 1e-12);
+assert(norm(Srot*(Q*n)-Q*(S*n)) < 1e-12);
+disp(M); disp(T); disp(R); disp(Srot); disp("PASS");
