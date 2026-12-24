@@ -16,14 +16,24 @@
     "status": "published",
     "verified": true,
     "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722920844413963572",
-    "verification": "Buffer Sent y TikTok Studio Everyone con duración 01:20 y descripción correcta"
+    "verification": "Buffer Sent y TikTok Studio Everyone con duración 01:20 y descripción correcta",
+    "published_at_ar": "2026-12-24T14:17:00-03:00"
   },
   "instagram": {
-    "status": "sending",
-    "verified": false,
-    "verification": "Buffer Sending, no reenviar hasta estado definitivo"
+    "status": "published",
+    "verified": true,
+    "url": "https://www.instagram.com/reel/DhVurMrKfAW/",
+    "published_at_ar": "2026-12-24T14:23:00-03:00",
+    "verification": "Buffer Sent; Instagram nativo con cuenta, caption, Reel y AI content"
   },
   "drive": {
-    "status": "pending_confirmation_both_platforms"
+    "status": "uploaded_verified",
+    "verified_at_ar": "2026-12-24T14:25:00-03:00",
+    "bytes": 2599104,
+    "sha256": "189b6e08f80bc8afe806cf05a710636bae9aa6d582faf9bf3ed0df98c4739a11",
+    "private_owner_verified": true,
+    "folder_name": "EP041 - Tensores",
+    "file_name": "Intellecta_EP041_Tensores.mp4",
+    "index": "actualizado y SHA-256 verificado; IDs guardados de forma privada"
   }
 }
