@@ -8,7 +8,7 @@ Intellecta investiga, diseña, produce y distribuye videos educativos originales
 
 ## Estado operativo
 
-Actualización: **23/12/2026, 20:22 AR**. Ocho episodios aprobados y publicados en ambas redes: EP001, EP021, EP032, EP030, EP035, EP036, EP014 y EP013, de los cuales 4/29 pertenecen al catálogo inicial. Primer lote de cinco entregado; segundo lote 3/5. Reserva gráfica: 19 fichas aprobadas, seis publicadas y 13 en reserva. Próximo video EP037 Complejidad computacional. Los CS mantienen el formato de carrusel sin música y los videos synthwave variado.
+Actualización: **23/12/2026, 23:11 AR**. Nueve episodios aprobados y publicados en ambas redes: EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013 y EP037, de los cuales 4/29 pertenecen al catálogo inicial. Primer lote de cinco entregado; segundo lote 4/5. Reserva gráfica: 19 fichas aprobadas, seis publicadas y 13 en reserva. Próximo video EP012 Birch–Swinnerton-Dyer. Los CS mantienen el formato de carrusel sin música y los videos synthwave variado.
 
 | Hito | Estado comprobado |
 |---|---|
@@ -18,16 +18,17 @@ Actualización: **23/12/2026, 20:22 AR**. Ocho episodios aprobados y publicados 
 | EP030: Ziegler–Nichols | 109,97 s; dos métodos independientes, tablas Ogata y ejemplo Arduino simulado. [QA](episodes/EP030/produccion/QA_FINAL_EP030.md). |
 | EP035: Tres cuerpos | 82,87 s; integración newtoniana, sensibilidad a condiciones iniciales y órbita en ocho. [QA](episodes/EP035/produccion/QA_FINAL_EP035.md). |
 | EP013: Hipótesis de Riemann | 143,77 s; QA PASS, 9 escenas, 35 cues verificados, fuentes oficiales Clay/Lean/MIT. [QA](episodes/EP013/produccion/pipeline/QA_FINAL_EP013.md). |
+| EP037: Complejidad computacional | 172,37 s; QA PASS, diez escenas, 50 subtítulos, conteos y cotas contrastados con NIST/MIT. [QA](episodes/EP037/produccion/pipeline/QA_FINAL_EP037.md), [Instagram](https://www.instagram.com/reel/DhUF0svhkuv/), [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722686069069647124). |
 | Instagram | [EP001 publicado](https://www.instagram.com/reel/DhPVB3cAnew/); [EP021 publicado](https://www.instagram.com/reel/DhPkRKoPxt7/); [EP032](https://www.instagram.com/reel/DhQfnf7NpZH/); [EP030](https://www.instagram.com/reel/DhQ44hxhlAI/); [EP035](https://www.instagram.com/reel/DhSl8ecvY5u/). |
 | TikTok | [EP001 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370), reemplazo vigente de las 03:02 (Argentina), visibilidad Everyone; [EP021 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401); [EP032](https://www.tiktok.com/@intellecta.knowledge/video/7722167689719893269); [EP030](https://www.tiktok.com/@intellecta.knowledge/video/7722224533574339860); [EP035](https://www.tiktok.com/@intellecta.knowledge/video/7722469684548848916), Everyone. |
 | Voz | Orpheus Rioplatense 1795, GGUF Q4_K_M, voz de catálogo masculina `male`, inferencia remota. |
-| Música | Recortes de *Newer Wave* (Kevin MacLeod, EP001) y *Twilight Echo (No Synth Lead)* (Scott Buckley, EP021), *Neon* (Scott Buckley, EP032) *Electric Dreams* (Scott Buckley, EP030) y *Voltaic* (Kevin MacLeod, EP035); licencias y atribución en CREDITOS.md; completar al menos diez pistas durante el catálogo. |
+| Música | Recortes de *Newer Wave* (Kevin MacLeod, EP001) y *Twilight Echo (No Synth Lead)* (Scott Buckley, EP021), *Neon* (Scott Buckley, EP032) *Electric Dreams* (Scott Buckley, EP030) y *Voltaic* (Kevin MacLeod, EP035), *Cloud Dancer* (Kevin MacLeod, EP037); licencias y atribución en CREDITOS.md; completar al menos diez pistas durante el catálogo. |
 | Identidad | Isotipo de doble L, avatares y bienvenida pública en ambas plataformas. |
 | Pruebas | Validación de EP030: 134 pruebas aprobadas, incluyendo modelo y ejemplo C++ con Serial simulado; no ensayo físico. |
-| Siguiente episodio | EP037 Complejidad computacional → EP012 Birch–Swinnerton-Dyer → CS004; fichas automáticas sin música. EP029 diferido. Ver [catálogo](docs/CATALOGO.md) y [catálogo gráfico](docs/CATALOGO_CHEATSHEETS.md). |
-| Entrega | Un ZIP privado de recursos y videos nuevos por cada cinco finales aprobados. Lote 01 de cinco videos entregado; lote 02 en 3/5. |
+| Siguiente episodio | EP012 Birch–Swinnerton-Dyer → CS004; fichas automáticas sin música. EP029 diferido. Ver [catálogo](docs/CATALOGO.md) y [catálogo gráfico](docs/CATALOGO_CHEATSHEETS.md). |
+| Entrega | Un ZIP privado de recursos y videos nuevos por cada cinco finales aprobados. Lote 01 de cinco videos entregado; lote 02 en 4/5. |
 
-La producción, la aprobación autónoma y la publicación real de ocho episodios fueron verificadas mediante los recibos de publicación. No se afirma todavía una operación desatendida continua, un servidor permanente o métricas de rendimiento maduras. El dashboard queda como documentación y prototipo reservado en el repositorio, no como servicio ni tarea de despliegue. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y controles de [EP001](episodes/EP001/produccion/QA_FINAL_EP001.md) y [EP021](episodes/EP021/produccion/QA_FINAL_EP021.md).
+La producción, la aprobación autónoma y la publicación real de nueve episodios fueron verificadas mediante los recibos de publicación. No se afirma todavía una operación desatendida continua, un servidor permanente o métricas de rendimiento maduras. El dashboard queda como documentación y prototipo reservado en el repositorio, no como servicio ni tarea de despliegue. Ver [estado detallado](docs/ESTADO.md), [recibos de publicación](docs/PUBLICACIONES.md) y controles de [EP001](episodes/EP001/produccion/QA_FINAL_EP001.md) y [EP021](episodes/EP021/produccion/QA_FINAL_EP021.md).
 
 [Créditos públicos por episodio](CREDITOS.md): fuentes, autores, licencias y cambios de música. Las descripciones de redes solo indican título y autor de la música; la atribución completa se verifica en el video o en otro mecanismo permitido por licencia y destino. Las etiquetas obligatorias de IA se conservan.
 
@@ -218,3 +219,7 @@ EP035 se publicó en ambas redes; el primer ZIP de cinco videos fue entregado pr
 ## Riemann · actualización 23/12/2026, 20:22 AR
 
 [Instagram](https://www.instagram.com/reel/DhTyz8hSuRK/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722643183577926964). Ocho videos publicados, segundo lote 3/5. Ver [catálogo](docs/CATALOGO.md) y [recibos](docs/PUBLICACIONES.md); próximo EP037.
+
+## Complejidad computacional · 23/12/2026, 23:11 AR
+
+EP037 publicado en [Instagram](https://www.instagram.com/reel/DhUF0svhkuv/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722686069069647124); nueve videos, 4/5 del lote 02. Próximo EP012.

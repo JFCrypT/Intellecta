@@ -1,0 +1,28 @@
+{
+  "episode": "EP037",
+  "version": "v1.0",
+  "mp4_sha256": "2a07d6f11702be7eb02907729a8595e803830c09799fc5d9ae59e017c548c13c",
+  "qa": "PASS",
+  "sent_time_ar": "2026-12-23T23:06:00-03:00",
+  "caption": "¿Por qué dos algoritmos que ordenan la misma lista pueden tener costos tan distintos? 📐\n\nPara 1.024 números en orden descendente, inserción realiza 523.776 comparaciones y merge sort, 5.120. La complejidad computacional explica cómo crece el costo: Big O, Ω, Θ, ocho familias de crecimiento y memoria auxiliar. No son tiempos medidos.\n\n¿Qué usarías para comparar tus algoritmos: tiempo, memoria o ambas cosas?\n\nMúsica: «Cloud Dancer», Kevin MacLeod.\n\n#Intellecta #ComplejidadComputacional #BigO #Algoritmos #Programación",
+  "platforms": {
+    "instagram": {
+      "account": "@intellecta.knowledge",
+      "status": "published_native_verified",
+      "url": "https://www.instagram.com/reel/DhUF0svhkuv/",
+      "buffer_sent": "23:09 AR",
+      "native_verified": "23:11 AR",
+      "ai_content": true,
+      "share_to_feed": true
+    },
+    "tiktok": {
+      "account": "@intellecta.knowledge",
+      "status": "published_buffer_confirmed",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722686069069647124",
+      "buffer_sent": "23:08 AR",
+      "ai_generated_enabled_before_send": true,
+      "native_verified": false
+    }
+  },
+  "duplicate": false
+}
