@@ -107,10 +107,11 @@ Obtenemos el bloque cifrado de NIST.
 Para descifrar, se aplican las
 
 23
-00:01:41,575 --> 00:01:45,777
+00:01:41,575 --> 00:01:45,575
 transformaciones inversas en orden
-inverso. En aplicaciones reales se usa
+inverso. Para cifrar mensajes completos
 
 24
-00:01:45,777 --> 00:01:47,938
-un modo autenticado como GCM.
+00:01:45,575 --> 00:01:50,593
+se utiliza un modo de operación. Eso lo
+veremos en otro video.

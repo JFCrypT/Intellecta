@@ -4,6 +4,12 @@ Registro cronológico de hitos, incidencias, correcciones, aprobaciones y verifi
 
 ## Entradas nuevas
 
+### 24/12/2026, 18:23 AR — EP038 aprobado y EP042 añadido
+
+EP038 AES v1.1 aprobado expresamente a las 18:20 AR con condición de separar modos; v1.2 cambia solo cierre y narración final según decisión de 18:21. Primeros nueve SHA idénticos, último corregido. Habilitada producción de EP038, no publicado. 12 videos y 7 fichas publicados. Próximos: CS005 → EP042 Modos → EP039 → EP040 → CS006.
+
+Separar AES (EP038) de los modos de operación (EP042). El video AES conserva las nueve láminas aprobadas y el cierre v1.2 sin GCM: solo menciona que los mensajes requieren un modo de operación. EP042 explica visualmente ECB, CBC, CFB, OFB, CTR y GCM con bloques animados, XOR, IV y contadores/nonce, diferenciando sus condiciones de unicidad/imprevisibilidad; no llamarlos ruido ni afirmar que evitan por sí solos romper el cifrado. Mostrar patrones de ECB, el tag de GCM y sus requisitos; distinguir confidencialidad de autenticación. Breve, preferir 60–90 s y máximo 120 s justificado. Incorporar EP042 después de CS005 para respetar 3+1, antes de Fourier; conservar orden relativo restante. Ninguna pieza se produce sin aprobación visual previa.
+
 ### 24/12/2026, 18:16 AR — EP038 AES revisión v1.1
 
 EP038 AES v1.1 sustituye v1.0 por corrección editorial expresa: definición simétrica, esquema general con expansión de claves y rondas, estados intermedios encadenados y descifrado. 10 fotogramas, 257 palabras, 24 cues, 107,938 s estimados. 40 estados NIST, 120 bloques OpenSSL y descifrados verificados. Espera aprobación visual v1.1; no producir voz ni montaje. 12 videos y 7 fichas publicados. Después de EP038 cerrado, CS005.
