@@ -1,0 +1,17 @@
+{
+  "method": "Audio AAC decodificado menos stem musical original alineado, no mezcla publicada; corroboración de preservar locución.",
+  "rows": [
+    {
+      "cue": 11,
+      "variant": "small",
+      "expected": "La conjetura afirma que el rango coincide con el orden de anulación de",
+      "observed": "La conjetura afirma que el rango coincide con el orden de anulación de"
+    },
+    {
+      "cue": 11,
+      "variant": "medium",
+      "expected": "La conjetura afirma que el rango coincide con el orden de anulación de",
+      "observed": "La conjetura afirma que el rango coincide con el orden de anulación D."
+    }
+  ]
+}
