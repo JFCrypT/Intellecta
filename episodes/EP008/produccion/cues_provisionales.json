@@ -1,0 +1,236 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo pueden Alicia y Bruno acordar un secreto si cualquiera puede escuchar la",
+    "start_ms": 0,
+    "end_ms": 4457,
+    "lines": [
+      "¿Cómo pueden Alicia y Bruno acordar un",
+      "secreto si cualquiera puede escuchar la"
+    ]
+  },
+  {
+    "scene": 1,
+    "text": "conversación?",
+    "start_ms": 4457,
+    "end_ms": 6057,
+    "lines": [
+      "conversación?"
+    ]
+  },
+  {
+    "scene": 1,
+    "text": "Diffie–Hellman permite hacerlo sin transmitir ese secreto.",
+    "start_ms": 6057,
+    "end_ms": 9371,
+    "lines": [
+      "Diffie–Hellman permite hacerlo sin",
+      "transmitir ese secreto."
+    ]
+  },
+  {
+    "scene": 2,
+    "text": "Primero acuerdan un número primo y un generador públicos.",
+    "start_ms": 9371,
+    "end_ms": 12629,
+    "lines": [
+      "Primero acuerdan un número primo y un",
+      "generador públicos."
+    ]
+  },
+  {
+    "scene": 2,
+    "text": "Para ver las cuentas, usamos veintitrés y cinco.",
+    "start_ms": 12629,
+    "end_ms": 15371,
+    "lines": [
+      "Para ver las cuentas, usamos veintitrés",
+      "y cinco."
+    ]
+  },
+  {
+    "scene": 2,
+    "text": "Alicia elige seis en privado; Bruno, quince.",
+    "start_ms": 15371,
+    "end_ms": 17886,
+    "lines": [
+      "Alicia elige seis en privado; Bruno,",
+      "quince."
+    ]
+  },
+  {
+    "scene": 3,
+    "text": "Alicia eleva cinco a la sexta potencia y calcula el resto al dividir por",
+    "start_ms": 17886,
+    "end_ms": 22000,
+    "lines": [
+      "Alicia eleva cinco a la sexta potencia",
+      "y calcula el resto al dividir por"
+    ]
+  },
+  {
+    "scene": 3,
+    "text": "veintitrés.",
+    "start_ms": 22000,
+    "end_ms": 23600,
+    "lines": [
+      "veintitrés."
+    ]
+  },
+  {
+    "scene": 3,
+    "text": "Obtiene ocho.",
+    "start_ms": 23600,
+    "end_ms": 25200,
+    "lines": [
+      "Obtiene ocho."
+    ]
+  },
+  {
+    "scene": 3,
+    "text": "Bruno hace lo mismo con quince y obtiene diecinueve.",
+    "start_ms": 25200,
+    "end_ms": 28171,
+    "lines": [
+      "Bruno hace lo mismo con quince y",
+      "obtiene diecinueve."
+    ]
+  },
+  {
+    "scene": 4,
+    "text": "Intercambian únicamente esos dos resultados.",
+    "start_ms": 28171,
+    "end_ms": 30686,
+    "lines": [
+      "Intercambian únicamente esos dos",
+      "resultados."
+    ]
+  },
+  {
+    "scene": 4,
+    "text": "Pero acá viene lo interesante: ¿cómo llegan ambos al mismo secreto sin",
+    "start_ms": 30686,
+    "end_ms": 34686,
+    "lines": [
+      "Pero acá viene lo interesante: ¿cómo",
+      "llegan ambos al mismo secreto sin"
+    ]
+  },
+  {
+    "scene": 4,
+    "text": "compartir sus exponentes privados?",
+    "start_ms": 34686,
+    "end_ms": 36629,
+    "lines": [
+      "compartir sus exponentes privados?"
+    ]
+  },
+  {
+    "scene": 5,
+    "text": "Alicia eleva diecinueve a seis; Bruno, ocho a quince.",
+    "start_ms": 36629,
+    "end_ms": 39657,
+    "lines": [
+      "Alicia eleva diecinueve a seis; Bruno,",
+      "ocho a quince."
+    ]
+  },
+  {
+    "scene": 5,
+    "text": "Ambos calculan módulo veintitrés y obtienen dos.",
+    "start_ms": 39657,
+    "end_ms": 42400,
+    "lines": [
+      "Ambos calculan módulo veintitrés y",
+      "obtienen dos."
+    ]
+  },
+  {
+    "scene": 5,
+    "text": "Es la misma potencia: cinco elevado al producto de sus exponentes.",
+    "start_ms": 42400,
+    "end_ms": 46171,
+    "lines": [
+      "Es la misma potencia: cinco elevado al",
+      "producto de sus exponentes."
+    ]
+  },
+  {
+    "scene": 6,
+    "text": "Con números tan chicos cualquiera puede probar las posibilidades.",
+    "start_ms": 46171,
+    "end_ms": 49886,
+    "lines": [
+      "Con números tan chicos cualquiera puede",
+      "probar las posibilidades."
+    ]
+  },
+  {
+    "scene": 6,
+    "text": "En grupos criptográficos adecuados, obtener el secreto compartido a partir",
+    "start_ms": 49886,
+    "end_ms": 54114,
+    "lines": [
+      "En grupos criptográficos adecuados,",
+      "obtener el secreto compartido a partir"
+    ]
+  },
+  {
+    "scene": 6,
+    "text": "de los datos públicos es computacionalmente difícil para un",
+    "start_ms": 54114,
+    "end_ms": 57486,
+    "lines": [
+      "de los datos públicos es",
+      "computacionalmente difícil para un"
+    ]
+  },
+  {
+    "scene": 6,
+    "text": "adversario clásico.",
+    "start_ms": 57486,
+    "end_ms": 59086,
+    "lines": [
+      "adversario clásico."
+    ]
+  },
+  {
+    "scene": 7,
+    "text": "Pero Diffie–Hellman, por sí solo, no autentica a los participantes.",
+    "start_ms": 59086,
+    "end_ms": 62914,
+    "lines": [
+      "Pero Diffie–Hellman, por sí solo, no",
+      "autentica a los participantes."
+    ]
+  },
+  {
+    "scene": 7,
+    "text": "Los protocolos reales autentican el intercambio y derivan claves con una",
+    "start_ms": 62914,
+    "end_ms": 67029,
+    "lines": [
+      "Los protocolos reales autentican el",
+      "intercambio y derivan claves con una"
+    ]
+  },
+  {
+    "scene": 7,
+    "text": "función especial.",
+    "start_ms": 67029,
+    "end_ms": 68629,
+    "lines": [
+      "función especial."
+    ]
+  },
+  {
+    "scene": 7,
+    "text": "Esas claves permiten cifrar datos, por ejemplo, con AES.",
+    "start_ms": 68629,
+    "end_ms": 71829,
+    "lines": [
+      "Esas claves permiten cifrar datos, por",
+      "ejemplo, con AES."
+    ]
+  }
+]
