@@ -1,0 +1,142 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Qué les pasa a dieciséis bytes cuando los cifrás con AES? Veamos las",
+    "subtitle": "¿Qué les pasa a dieciséis bytes cuando\nlos cifrás con AES? Veamos las",
+    "start_ms": 0,
+    "end_ms": 5427
+  },
+  {
+    "scene": 1,
+    "text": "operaciones internas con un ejemplo oficial.",
+    "subtitle": "operaciones internas con un ejemplo\noficial.",
+    "start_ms": 5427,
+    "end_ms": 7996
+  },
+  {
+    "scene": 2,
+    "text": "El bloque ocupa ciento veintiocho bits. Se ordena por columnas en una matriz de",
+    "subtitle": "El bloque ocupa ciento veintiocho bits.\nSe ordena por columnas en una matriz de",
+    "start_ms": 7996,
+    "end_ms": 13831
+  },
+  {
+    "scene": 2,
+    "text": "cuatro por cuatro, y se combina con la clave mediante XOR.",
+    "subtitle": "cuatro por cuatro, y se combina con la\nclave mediante XOR.",
+    "start_ms": 13831,
+    "end_ms": 18441
+  },
+  {
+    "scene": 3,
+    "text": "SubBytes reemplaza cada byte usando una tabla no lineal. Por ejemplo, cuarenta",
+    "subtitle": "SubBytes reemplaza cada byte usando una\ntabla no lineal. Por ejemplo, cuarenta",
+    "start_ms": 18441,
+    "end_ms": 23459
+  },
+  {
+    "scene": 3,
+    "text": "hexadecimal se transforma en cero nueve.",
+    "subtitle": "hexadecimal se transforma en cero nueve.",
+    "start_ms": 23459,
+    "end_ms": 26028
+  },
+  {
+    "scene": 4,
+    "text": "ShiftRows desplaza circularmente cada fila a la izquierda, cero, uno, dos y",
+    "subtitle": "ShiftRows desplaza circularmente cada\nfila a la izquierda, cero, uno, dos y",
+    "start_ms": 26028,
+    "end_ms": 31046
+  },
+  {
+    "scene": 4,
+    "text": "tres lugares.",
+    "subtitle": "tres lugares.",
+    "start_ms": 31046,
+    "end_ms": 32646
+  },
+  {
+    "scene": 5,
+    "text": "Pero acá está lo interesante: MixColumns multiplica cada columna por una matriz",
+    "subtitle": "Pero acá está lo interesante: MixColumns\nmultiplica cada columna por una matriz",
+    "start_ms": 32646,
+    "end_ms": 37664
+  },
+  {
+    "scene": 5,
+    "text": "fija en un campo finito. Se combinan productos mediante XOR, reduciendo con",
+    "subtitle": "fija en un campo finito. Se combinan\nproductos mediante XOR, reduciendo con",
+    "start_ms": 37664,
+    "end_ms": 42682
+  },
+  {
+    "scene": 5,
+    "text": "un polinomio de grado ocho.",
+    "subtitle": "un polinomio de grado ocho.",
+    "start_ms": 42682,
+    "end_ms": 44843
+  },
+  {
+    "scene": 6,
+    "text": "La clave original se expande con rotación de palabras, sustitución y",
+    "subtitle": "La clave original se expande con\nrotación de palabras, sustitución y",
+    "start_ms": 44843,
+    "end_ms": 49453
+  },
+  {
+    "scene": 6,
+    "text": "constantes de ronda. Así se generan las subclaves.",
+    "subtitle": "constantes de ronda. Así se generan las\nsubclaves.",
+    "start_ms": 49453,
+    "end_ms": 52839
+  },
+  {
+    "scene": 7,
+    "text": "AddRoundKey combina cada byte del estado con su correspondiente byte de la",
+    "subtitle": "AddRoundKey combina cada byte del estado\ncon su correspondiente byte de la",
+    "start_ms": 52839,
+    "end_ms": 57857
+  },
+  {
+    "scene": 7,
+    "text": "subclave, mediante XOR.",
+    "subtitle": "subclave, mediante XOR.",
+    "start_ms": 57857,
+    "end_ms": 59457
+  },
+  {
+    "scene": 8,
+    "text": "AES usa diez, doce o catorce rondas según la longitud de clave: ciento",
+    "subtitle": "AES usa diez, doce o catorce rondas\nsegún la longitud de clave: ciento",
+    "start_ms": 59457,
+    "end_ms": 64884
+  },
+  {
+    "scene": 8,
+    "text": "veintiocho, ciento noventa y dos o doscientos cincuenta y seis bits. La",
+    "subtitle": "veintiocho, ciento noventa y dos o\ndoscientos cincuenta y seis bits. La",
+    "start_ms": 64884,
+    "end_ms": 69902
+  },
+  {
+    "scene": 8,
+    "text": "última omite MixColumns.",
+    "subtitle": "última omite MixColumns.",
+    "start_ms": 69902,
+    "end_ms": 71502
+  },
+  {
+    "scene": 9,
+    "text": "El bloque obtenido coincide con el resultado de NIST. Para proteger",
+    "subtitle": "El bloque obtenido coincide con el\nresultado de NIST. Para proteger",
+    "start_ms": 71502,
+    "end_ms": 76112
+  },
+  {
+    "scene": 9,
+    "text": "mensajes reales, usá un modo autenticado como GCM, con un nonce único por clave.",
+    "subtitle": "mensajes reales, usá un modo autenticado\ncomo GCM, con un nonce único por clave.",
+    "start_ms": 76112,
+    "end_ms": 81947
+  }
+]

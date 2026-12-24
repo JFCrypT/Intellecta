@@ -4,6 +4,12 @@ Registro cronológico de hitos, incidencias, correcciones, aprobaciones y verifi
 
 ## Entradas nuevas
 
+### 24/12/2026, 18:07 AR — EP038 AES preparado
+
+EP038 AES v1.0 en preproducción, 9 fotogramas representativos, guion de 192 palabras y 20 cues, 40 estados NIST y 120 bloques OpenSSL verificados. Espera aprobación visual expresa; no producir voz ni montar video hasta obtenerla. EP008 cerrado. 12 videos y 7 fichas publicados; siguiente CS005 solo tras cerrar EP038.
+
+Validación y fuentes: [QA previo](../episodes/EP038/produccion/QA_PREPRODUCCION.md).
+
 ### 24/12/2026, 17:02 AR — Separación documental
 
 Por indicación del propietario, el README principal pasa a ser una presentación estable del proyecto. Se conserva íntegramente el registro anterior a continuación, con rutas Markdown adaptadas a su nueva ubicación. En adelante registrar avances y resultados por fecha aquí, sin repetirlos en el README. Las publicaciones individuales y los QA conservan su registro específico.
