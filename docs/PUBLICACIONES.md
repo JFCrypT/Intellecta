@@ -1,5 +1,7 @@
 # Publicaciones verificadas de Intellecta
 
+**Vigente 24/12/2026, 12:06 AR:** CS004 Álgebra de bloques v2.0 publicado; 4 PNG aprobados (SHA exactos), [Instagram](https://www.instagram.com/p/DhVeTvZEdRs/) verificado nativamente y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722885304276831496) verificado por Buffer Sent. 10 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores activo: 7 fotogramas v1.0 enviados, 191 palabras, 19 subtítulos provisionales (79,65 s), NumPy y GNU Octave 9.4.0 nativos PASS, [QA preproducción](../episodes/EP041/produccion/QA_PREPRODUCCION.md). Esperar aprobación visual expresa antes de voz, montaje o publicación; no iniciar EP008. Lotes 01 y 02 entregados; Drive pendiente de acceso.
+
 **Destinos exclusivos:** Instagram Reels y TikTok, ambos `@intellecta.knowledge`. Publicación de episodios aprobados mediante Buffer Free; una pieza por destino, con clave episodio/plataforma y comprobación previa a reintentos. La bienvenida inaugural es un recurso de marca independiente, no un episodio del catálogo.
 
 ## Registro de episodios
@@ -94,3 +96,7 @@ Un único envío por plataforma, Buffer Sent 32 (antes 30). [TikTok](https://www
 | TikTok | 09:21 | 09:23 Sent, enlace directo Buffer (sin afirmar verificación nativa adicional) | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7722844773882629396) |
 
 Un envío por destino; Buffer Free Sent34, Queue0, Drafts0. [Recibos](../episodes/EP012/produccion/PUBLICACION.json). No reenviar.
+
+## CS004 Álgebra de bloques · 24/12/2026
+
+[Recibo por plataforma](../cheatsheets/CS004/PUBLICACION.json). Envío único 11:59; Instagram Sent 11:59, verificación nativa 12:01 con AI content. TikTok Sent 12:01, enlace de Buffer. Cuatro PNG v2.0 exactos, sin música por decisión vigente. No reenviar.
