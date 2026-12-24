@@ -253,3 +253,8 @@ El ZIP contiene cinco videos, recursos y manifiesto bajo episodes/ID/final, 94.3
 
 ## 24/12/2026 — preparación para migración a modelos locales
 Por indicación del propietario, emprolijar estructura y documentación para reflejar el flujo comprobado y facilitar el futuro despliegue local. Conservar versiones publicadas, criterios de aprobación y separación de medios. Los componentes y capacidades pendientes se especifican en [MIGRACION_LOCAL.md](MIGRACION_LOCAL.md). No presentar prototipos como servicios productivos ni ejecutar en el equipo del propietario antes de su autorización.
+
+
+## 24/12/2026, 17:02 AR — Organización documental
+
+**Organización documental (24/12/2026, 17:02 AR):** mantener `README.md` como presentación estable del proyecto (misión, arquitectura, estructura, uso y enlaces). No añadir al README fechas de producción, contadores, recibos, aprobaciones, logs, prioridades puntuales ni resultados de QA. Registrar hitos cronológicos en `docs/BITACORA.md`, el estado vigente en `docs/ESTADO.md`, decisiones duraderas en `docs/DECISIONES.md`, orden en los catálogos, recibos en `docs/PUBLICACIONES.md` y evidencias detalladas por pieza. Mantener AGENTS y Prompt Maestro como mandato; referenciar la bitácora en vez de duplicarla. Cambios de arquitectura o instrucciones permanentes sí pueden modificar el README cuando afecten su presentación. Conservar registros anteriores, sin alterar publicaciones, archivos audiovisuales, ni decisiones vigentes.

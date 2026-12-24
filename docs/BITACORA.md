@@ -1,0 +1,253 @@
+# Bitácora operativa de Intellecta
+
+Registro cronológico de hitos, incidencias, correcciones, aprobaciones y verificaciones. El estado vigente se consulta en [ESTADO.md](ESTADO.md); las reglas y decisiones se consultan en [AGENTS.md](../AGENTS.md), [Prompt Maestro](Intellecta_Prompt_Maestro_v3.0.md) y [DECISIONES.md](DECISIONES.md). Las entradas históricas no son instrucciones vigentes. No registrar credenciales, material privado ni enlaces privados de Drive.
+
+## Entradas nuevas
+
+### 24/12/2026, 17:02 AR — Separación documental
+
+Por indicación del propietario, el README principal pasa a ser una presentación estable del proyecto. Se conserva íntegramente el registro anterior a continuación, con rutas Markdown adaptadas a su nueva ubicación. En adelante registrar avances y resultados por fecha aquí, sin repetirlos en el README. Las publicaciones individuales y los QA conservan su registro específico.
+
+## Archivo del README anterior · corte 24/12/2026
+
+Documento histórico completo del [README anterior](https://github.com/JFCrypT/Intellecta/blob/8e6f4f8de0b6567c09b4f13d7cf46785a5c324d9/README.md). Algunas entradas describen situaciones superadas (lotes ZIP, próximos episodios, aprobaciones, republicaciones). No ejecutar esas instrucciones como si fueran actuales. Los encabezados conservan su texto original.
+
+# Intellecta
+
+**Vigente 24/12/2026, 15:54 AR:** EP008 Diffie–Hellman QA final PASS (78,87 s), publicado y verificado nativamente en [Instagram](https://www.instagram.com/reel/DhV4389PIyF/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722945213475343624). Archivo individual Drive verificado por SHA-256, bytes y propietario privado. Total 12 videos (6/29 originales), 7 fichas, 62 medios privados (12 MP4 + 50 PNG). Próximo EP038 AES, mostrar fotogramas antes de producir; después CS005 según la cadencia.
+
+**Vigente 24/12/2026, 14:25 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 11 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores QA final PASS, publicado y archivado en Drive individualmente; próximo EP008 Diffie–Hellman, presentar fotogramas antes de producir. Lotes 01 y 02 entregados (históricos), Drive privado operativo y verificado.
+
+**24/12/2026, 11:29 AR — prioridad editorial EP041 «Tensores».** Próximo video, antes de EP008 Diffie–Hellman (después de CS004 según cadencia 3+1). Retomar inmediatamente el orden restante sin renumerar IDs ni alterar el hito de 29 originales. Comparar escalar, vector, matriz y tensor: índices, orden, dimensiones, ley de transformación bajo cambio de base y diferencia entre tensor geométrico y arreglo multidimensional. Mostrar producto exterior, contracción, usos en física/ingeniería (tensiones o inercia) y computación/IA; implementar el mismo ejemplo mínimo en Python/NumPy y GNU Octave, cotejando documentación oficial y ejecutando ambos ejemplos antes de aprobar. Mantener hook/rehook, 60–90 s (máximo 120 justificado), aprobación previa de fotogramas y QA bibliográfico y audiovisual.
+
+**Archivo audiovisual vigente (24/12/2026, 14:14 AR):** Google Drive privado de Intellecta conectado y verificado: 10 MP4, 7 cheat sheets (50 PNG), 60/60 SHA-256, tamaño y propietario comprobados, organizados por ID y tema. Por decisión del propietario del 24/12 a las 10:13 AR, se sustituye la entrega por lotes ZIP por subida individual de cada MP4 o carrusel PNG apenas se confirme publicado en ambas plataformas. Verificar cuenta, carpeta, hash, tamaño, ausencia de duplicados y permisos privados; conservar recibo. Si falla acceso o subida, guardar el original privado y reintentar sin declarar entregado. No crear nuevos lotes ZIP por rutina. Conservar los lotes 01 y 02 históricos. Git sigue reservado para código/documentación y los IDs de Drive se guardan en privado. El usuario puede hacer `git pull --ff-only origin main` cuando quiera actualizar sus fuentes. Mantener cadencia 3+1 y resumen semanal.
+
+**Sistema autónomo de divulgación científica, ingeniería, matemáticas y tecnología.**
+
+Intellecta investiga, diseña, produce y distribuye videos educativos originales en español rioplatense. Está orientado a estudiantes, profesionales, docentes y personas curiosas, inicialmente en Argentina y América Latina. Explica conceptos complejos mediante simulaciones, animaciones dinámicas y narración accesible, sin sacrificar rigor científico.
+
+**Canales oficiales:** [Instagram Reels](https://www.instagram.com/intellecta.knowledge/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge), ambos `@intellecta.knowledge`.
+
+## Estado operativo
+
+**Duración de los próximos videos:** desde EP012, objetivo 60–90 s, o menos si basta; hasta 120 s únicamente con justificación por complejidad. EP037 se conserva tal como fue publicado. Ver [política audiovisual](IDENTIDAD_AUDIOVISUAL.md).
+
+Actualización: **24/12/2026, 09:25 AR**. Diez episodios aprobados y publicados en ambas redes: EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013, EP037 y EP012; 5/29 del catálogo inicial. Primer lote de cinco entregado; segundo lote completo 5/5, ZIP generado, verificado y entregado. Reserva gráfica: 19 fichas aprobadas, seis publicadas y 13 en reserva. Próxima ficha CS004 álgebra de bloques; después EP041 Tensores y EP008 Diffie–Hellman. Fichas carrusel sin música y videos synthwave variado.
+
+| Hito | Estado comprobado |
+|---|---|
+| EP001: Péndulo invertido y PID | 66 s, 1080 × 1920, 30 fps, H.264/AAC; QA científico, visual, técnico, documental de derechos y perceptivo automatizado aprobados. |
+| EP021: PLC y tanque autónomo | 73,50 s, 1080 × 1920, 30 fps, H.264/AAC; QA aprobado, sin afirmar escucha humana. |
+| EP032: PLC, Ladder y ST | 86,40 s; mismo tanque, lógica equivalente en ambos lenguajes, sin PID. [QA](../episodes/EP032/produccion/QA_FINAL_EP032.md). |
+| EP030: Ziegler–Nichols | 109,97 s; dos métodos independientes, tablas Ogata y ejemplo Arduino simulado. [QA](../episodes/EP030/produccion/QA_FINAL_EP030.md). |
+| EP035: Tres cuerpos | 82,87 s; integración newtoniana, sensibilidad a condiciones iniciales y órbita en ocho. [QA](../episodes/EP035/produccion/QA_FINAL_EP035.md). |
+| EP013: Hipótesis de Riemann | 143,77 s; QA PASS, 9 escenas, 35 cues verificados, fuentes oficiales Clay/Lean/MIT. [QA](../episodes/EP013/produccion/pipeline/QA_FINAL_EP013.md). |
+| EP012: Birch–Swinnerton-Dyer | 77,77 s; QA PASS, 7 escenas, 20 subtítulos, verificación Clay/Wiles, MIT, OpenAI y LMFDB. [QA](../episodes/EP012/produccion/pipeline/QA_FINAL_EP012.md), [Instagram](https://www.instagram.com/reel/DhVMYX6ve9B/), [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722844773882629396). |
+| EP037: Complejidad computacional | 172,37 s; QA PASS, diez escenas, 50 subtítulos, conteos y cotas contrastados con NIST/MIT. [QA](../episodes/EP037/produccion/pipeline/QA_FINAL_EP037.md), [Instagram](https://www.instagram.com/reel/DhUF0svhkuv/), [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722686069069647124). |
+| Instagram | [EP001 publicado](https://www.instagram.com/reel/DhPVB3cAnew/); [EP021 publicado](https://www.instagram.com/reel/DhPkRKoPxt7/); [EP032](https://www.instagram.com/reel/DhQfnf7NpZH/); [EP030](https://www.instagram.com/reel/DhQ44hxhlAI/); [EP035](https://www.instagram.com/reel/DhSl8ecvY5u/). |
+| TikTok | [EP001 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722004716858756370), reemplazo vigente de las 03:02 (Argentina), visibilidad Everyone; [EP021 publicado](https://www.tiktok.com/@intellecta.knowledge/video/7722034055000198401); [EP032](https://www.tiktok.com/@intellecta.knowledge/video/7722167689719893269); [EP030](https://www.tiktok.com/@intellecta.knowledge/video/7722224533574339860); [EP035](https://www.tiktok.com/@intellecta.knowledge/video/7722469684548848916), Everyone. |
+| Voz | Orpheus Rioplatense 1795, GGUF Q4_K_M, voz de catálogo masculina `male`, inferencia remota. |
+| Música | Recortes de *Newer Wave* (Kevin MacLeod, EP001) y *Twilight Echo (No Synth Lead)* (Scott Buckley, EP021), *Neon* (Scott Buckley, EP032) *Electric Dreams* (Scott Buckley, EP030) y *Voltaic* (Kevin MacLeod, EP035), *Cloud Dancer* (Kevin MacLeod, EP037) y *Eighties Action* (Kevin MacLeod, EP012); licencias y atribución en CREDITOS.md; completar al menos diez pistas durante el catálogo. |
+| Identidad | Isotipo de doble L, avatares y bienvenida pública en ambas plataformas. |
+| Pruebas | Validación de EP030: 134 pruebas aprobadas, incluyendo modelo y ejemplo C++ con Serial simulado; no ensayo físico. |
+| Siguiente episodio | EP012 Birch–Swinnerton-Dyer → CS004; fichas automáticas sin música. EP029 diferido. Ver [catálogo](CATALOGO.md) y [catálogo gráfico](CATALOGO_CHEATSHEETS.md). |
+| Entrega | Archivo privado Google Drive, subida individual tras publicación en ambas redes. Lotes ZIP 01 y 02 históricos. |
+
+La producción, la aprobación autónoma y la publicación real de nueve episodios fueron verificadas mediante los recibos de publicación. No se afirma todavía una operación desatendida continua, un servidor permanente o métricas de rendimiento maduras. El dashboard queda como documentación y prototipo reservado en el repositorio, no como servicio ni tarea de despliegue. Ver [estado detallado](ESTADO.md), [recibos de publicación](PUBLICACIONES.md) y controles de [EP001](../episodes/EP001/produccion/QA_FINAL_EP001.md) y [EP021](../episodes/EP021/produccion/QA_FINAL_EP021.md).
+
+[Créditos públicos por episodio](../CREDITOS.md): fuentes, autores, licencias y cambios de música. Las descripciones de redes solo indican título y autor de la música; la atribución completa se verifica en el video o en otro mecanismo permitido por licencia y destino. Las etiquetas obligatorias de IA se conservan.
+
+## Objetivos
+
+- Automatizar la investigación, selección, guion, simulación y vistas previas. Mostrar fotogramas representativos y esperar el visto bueno visual explícito del propietario antes de sintetizar voz y montar el final. Tras ese visto bueno, la validación final y la publicación no requieren otra ronda rutinaria.
+- Generar recursos originales a partir de modelos matemáticos y físicos; utilizar herramientas generativas solo cuando aporten valor.
+- Mantener una identidad visual coherente y narración sintética masculina rioplatense, sin clonación de voz.
+- Verificar rigor científico, sincronización, calidad audiovisual, licencias, atribución y originalidad antes de publicar.
+- Adaptar la estrategia mediante métricas reales de alcance, retención, guardados, compartidos y comentarios.
+- Trabajar íntegramente online con costo incremental comprometido cero, sin contratar servicios pagos ni depender del equipo del propietario.
+
+## Áreas de divulgación
+
+| Área | Temáticas |
+|---|---|
+| Matemáticas | Álgebra, análisis, geometría, probabilidad, cálculo numérico, ecuaciones diferenciales y problemas abiertos. |
+| Sistemas de control | Modelado, estabilidad, realimentación, PID, sintonización, LQR, observadores, Kalman y control avanzado. |
+| Electrónica y comunicaciones | Circuitos, señales, sensores, actuadores, comunicaciones, instrumentación y automatización. |
+| Sistemas embebidos | Microcontroladores, firmware, IoT, adquisición de datos y control de sistemas físicos. |
+| Ciberseguridad industrial | IT/OT, ICS, PLC, SCADA, infraestructuras críticas, seguridad funcional, segmentación y protocolos. |
+| Informática | Programación, algoritmos, arquitectura, sistemas operativos, redes, criptografía y seguridad informática. |
+| Inteligencia artificial | Aprendizaje automático, redes neuronales, modelos de lenguaje, agentes y aplicaciones científicas. |
+
+## Arquitectura y flujo
+
+```mermaid
+flowchart TD
+    A[Investigación y tendencias] --> B[Catálogo y pedidos pendientes]
+    B --> C[Un episodio activo]
+    C --> D[Fuentes, guion y simulación]
+    D --> E[Animación original]
+    D --> F[Orpheus masculino rioplatense]
+    E --> G[Montaje, synthwave y subtítulos]
+    F --> G
+    G --> H{Control de calidad autónomo}
+    H -->|No aprobado| I[Corrección y revisión]
+    I --> D
+    H -->|Aprobado| J[Buffer: publicación inmediata]
+    J --> K[Instagram Reels]
+    J --> L[TikTok]
+    K --> M[Recibos y métricas]
+    L --> M
+    M --> B
+    H -->|Aprobado| N[Respaldo privado por lote de cinco]
+```
+
+| Componente | Herramienta y alcance |
+|---|---|
+| Orquestación editorial y ejecución | Dot de ChatGPT; tareas recurrentes configuradas. Cómputo remoto Dot Cloud mediante Python y FFmpeg; Codex Cloud únicamente si hace falta y está disponible. |
+| Modelos y animación | Python, NumPy, SciPy y Pillow/Mathtext; renderizadores temáticos procedimentales. |
+| Voz | Orpheus GGUF + llama.cpp y SNAC; faster-whisper para ASR. |
+| Audio y video | FFmpeg, mezcla y ducking en Python; exportación MP4 reproducible. |
+| Revisión | Pruebas automatizadas, evidencia científica, inspección visual, modelos acústicos y de descripción de audio sobre señales reales. No se afirma escucha humana cuando no ocurrió. |
+| Repositorio y CI | GitHub `JFCrypT/Intellecta`; GitHub Actions para validación con artefactos exclusivamente textuales, no para producción continua. |
+| Publicación | Buffer Free, navegador cloud autorizado, los dos canales conectados y EP001 verificado. El adaptador SQLite de pruebas sigue siendo simulado. |
+| Dashboard | Reservado y documentado en [operación](OPERACION.md). Conservar el prototipo FastAPI/SQLite y sus pruebas; no desplegar ni activar demo. Retomar solo cuando el propietario lo indique en la futura evolución hacia modelos completamente locales. |
+
+## Identidad de marca
+
+El isotipo de doble L es la marca inicial oficial y puede evolucionar según decisiones del propietario. Los archivos [imagen de perfil](../assets/identidad/Intellecta_Imagen_Perfil.png) y [publicación inaugural](../assets/identidad/Intellecta_Publicacion_Inaugural.png) se versionan como excepción explícita de identidad visual. El encabezado de los videos actuales incorpora esa marca. Los medios de episodios, modelos y credenciales permanecen fuera de Git.
+
+## Operación, catálogo y entregas
+
+- Ocho ciclos diarios flexibles, aproximadamente 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00 y 21:00 en Argentina. Son oportunidades de ejecución, no un compromiso de ocho videos diarios.
+- Un único episodio activo: si un filtro falla, corregirlo y reprocesarlo. Una vez aprobado, publicar en ambas plataformas y registrar recibo o impedimento por destino antes de pasar al siguiente.
+- El agente decide la aprobación autónomamente con evidencia; no requiere un visto bueno por episodio. La revisión de audio de EP001 fue perceptiva automatizada por modelos que recibieron las ondas reales, además de ASR y métricas; se registran también sus errores y límites.
+- Publicar inmediatamente cada final aprobado, con ganchos relevantes, descripciones buscables, hashtags temáticos (sin spam), atribución y disclosure IA cuando corresponda. No esperar el ZIP.
+- Catálogo inicial de 29 IDs; entrega cada cinco nuevos finales aprobados. Al completar el hito de los 29 IDs originales, entregar en un ZIP únicamente el remanente real todavía no entregado, si lo hay; no forzar cuatro ni duplicar. Los adicionales aprobados cuentan para el lote, no para el hito 29/29. Resumen semanal separado, sin duplicar ZIP.
+- Prevalece el orden indicado por el propietario en el catálogo. Los otros pedidos manuales serán FIFO cuando el planificador esté conectado. No iniciar episodios posteriores en paralelo.
+
+Al recibir el ZIP, reemplazá `ZIP_DESCARGADO` por la ruta absoluta al archivo descargado. El pull actualiza el código y la documentación; el ZIP agrega medios sin sobrescribir los existentes.
+
+```bash
+ZIP_DESCARGADO="/ruta/real/al/archivo-que-descargaste.zip"
+test -f "$ZIP_DESCARGADO" &&
+  cd "$HOME/Documents/Proyectos/Intellecta" &&
+  git pull --ff-only origin main &&
+  unzip -n "$ZIP_DESCARGADO" -d .
+```
+
+## Organización del repositorio
+
+```text
+Intellecta/
+├── .github/workflows/        # Validación remota del software
+├── assets/identidad/         # Recursos oficiales de marca versionados
+├── docs/                     # Dirección, arquitectura, operación, estado y recibos
+├── episodes/
+│   ├── EP001/produccion/     # Guion, fuentes y QA
+│   ├── EP001/final/          # Medios aprobados; privado, ignorado por Git
+│   ├── EP002/                # RC, RL y RLC
+│   └── EP003/ ... EP029/      # Catálogo inicial
+├── scripts/                  # Producción, validación y remaster reproducibles
+├── src/
+│   ├── operacion/            # Persistencia, cola simulada y dashboard
+│   ├── produccion/           # Catálogo, renderizadores y validación
+│   ├── audio/                # Mezcla y ducking
+│   └── voz/                  # Síntesis, montaje y reconocimiento
+├── tests/                    # Pruebas de software
+├── requirements.txt
+├── requirements-voz.txt
+└── requirements-operacion.txt
+```
+
+El repositorio contiene código, documentación, metadatos y evidencias ligeras. MP4, WAV, música original de episodios, pesos, cachés, checkpoints, bases y secretos quedan fuera de Git. Las referencias audiovisuales y archivos históricos se conservan en respaldos privados cuando están disponibles.
+
+## Verificación de software
+
+En infraestructura remota autorizada con Python 3.12, FFmpeg y las fuentes necesarias:
+
+```bash
+python -m pip install -r requirements.txt -r requirements-operacion.txt
+python -m unittest discover -s tests -v
+python -m src.operacion.piloto
+```
+
+`src.operacion.piloto` es una simulación, no publica. Para sintetizar, montar y validar audio y video reales, consultar [Operación](OPERACION.md) y [QA final](../episodes/EP001/produccion/QA_FINAL_EP001.md). No ejecutar producción en la computadora del propietario.
+
+## Documentación
+
+- [Prompt Maestro v3.0 vigente](Intellecta_Prompt_Maestro_v3.0.md) y [AGENTS.md](../AGENTS.md): mandato y reglas operativas.
+- [Decisiones](DECISIONES.md), [estado](ESTADO.md), [cambios](CHANGELOG.md) y [catálogo](CATALOGO.md).
+- [Arquitectura](ARQUITECTURA.md), [infraestructura online](INFRAESTRUCTURA.md) y [operación](OPERACION.md).
+- [Publicaciones verificadas](PUBLICACIONES.md) y [crecimiento orgánico](ESTRATEGIA_CRECIMIENTO.md).
+- [Pedidos prioritarios](PEDIDOS_PRIORITARIOS.md) y [agenda científica](AGENDA_CIENTIFICA_v0.8.md).
+- [Identidad audiovisual](IDENTIDAD_AUDIOVISUAL.md), [voz](VOZ_MASCULINA.md), [Orpheus](VOZ_ORPHEUS.md) y [catálogo musical](MUSICA_SYNTHWAVE.md).
+- [Archivo histórico del Prompt Maestro v2.1](Prompt_Maestro_v2.1.md) y [revisión histórica v0.7](REVISION_EPISODIOS_v0.7.md): no representan el estado operativo actual.
+
+**Criterio de fuentes:** 22/12/2026, 19:54–19:55 AR: el propietario indicó revisar todas las láminas y futuros contenidos contra el material de cátedra pertinente y sus ejercicios de examen/recuperatorio. Priorizar las topologías, nomenclatura y métodos efectivamente estudiados. En CS001 representar explícitamente la construcción pasa-banda mediante cascada pasa-altos + pasa-bajos Sallen–Key (por ejemplo cuarto + cuarto = octavo orden, con bandas solapadas); rehacer discrepancias. CS002 se rige por el material de amplificadores operacionales de Teoría de Circuitos. Contrastar con fuentes técnicas y pruebas independientes, explicar toda discrepancia y no afirmar cotejo si el material no está disponible. Emplear esquemas originales, no publicar material privado de cátedra ni informes personales. Agregar CS015 pequeña señal BJT y CS016 pequeña señal MOSFET con las configuraciones/modelos tratados en el examen y recuperatorio. La v1 de CS001–CS014 no está aprobada; suspender publicación e inicio de EP014 hasta correcciones, presentación y aprobación visual de CS001. La cadencia 3+1 no cambia.
+
+## Antecedente: primera revisión gráfica (22/12/2026, 20:00 AR)
+
+Revisión de cátedra completada: reserva CS001–CS016 de 74 PNG, 16 piezas; corregidos CS001, CS002, CS008, CS009 y CS010; nuevas CS015–CS016. Las otras nueve piezas mantienen su versión. Cotejo de fuentes y límites explícitos en AUDITORIA_CATEDRA.md. 43 PNG de piezas modificadas/nuevas regenerados con SHA idéntico; 74 PNG decodificados y verificados. No se publicó ni se aprobó ninguna lámina; esperar revisión visual de la versión vigente.
+
+## Segundo cotejo vigente · 22/12, 23:44 AR
+
+22/12/2026, 23:44 AR: usar estrictamente la topología, nomenclatura y secuencias de resolución del material de cátedra y ejercicios estudiados. CS001: pasa banda mediante pasa bajos y pasa altos en cascada (producto de transferencias); rechaza banda mediante ramas pasa bajos y pasa altos en paralelo con sumador activo (suma compleja, sin unir salidas); cuarto orden dos etapas de segundo en cascada, octavo cuatro. No sustituir por células alternativas. No identificar la institución, docentes ni compañeros en publicaciones, gráficos, captions o documentación pública; utilizar materiales privados solo como referencia interna. Si no se recupera material específico, declarar el límite y no inventar coincidencias. Toda discrepancia se corrige antes de la aprobación visual. El silencio no aprueba.
+
+Segundo cotejo completado: reserva CS001–CS016 de 83 láminas, revisadas contra materiales disponibles. Actualizadas CS001–005, CS009–010, CS012–013 y CS015–016; mantenidas CS006–008, CS011 y CS014 tras comprobación y con límites explícitos de fuente. Las 16 piezas esperan aprobación visual de su versión exacta. Ninguna publicada; EP014 sigue pendiente de CS001; primer ZIP de videos 4/5.
+
+## Auditoría teórica final · 23/12/2026
+
+Auditoría teórica final solicitada el 23/12, 00:00 AR: evaluadas las 83 láminas de las 16 piezas. Sin errores detectados en 11 piezas; cinco piezas tienen precisiones puntuales en 10 láminas (CS002 v3.1, CS009 v3.1, CS011 v1.1, CS015 v2.1, CS016 v2.1). Las otras 73 conservan hash exacto, incluidos los 10 PNG de CS001 v3.0, que superó los controles de circuito y normalización. Cotejo y evidencia en `cheatsheets/AUDITORIA_FINAL.md`. No se alteraron catálogo, identidad ni topologías solicitadas; ninguna publicación. Falta aprobación visual de la versión final.
+
+## Aprobación visual vigente y excepción de lanzamiento · 23/12/2026
+
+00:44 AR: el propietario aprobó expresamente los 16 cheat sheets de la reserva final (83 láminas, versiones y SHA exactos en `cheatsheets/APROBACION_VISUAL.json`), tras el último cotejo. Queda sustituida toda espera de aprobación de esta reserva. 00:45 AR: indicó publicar tres; excepción de lanzamiento, publicar CS001 filtros activos, CS002 operacionales y CS003 Laplace en ambas redes, verificando cada destino y sin duplicar. No se publica el resto. Una vez verificadas, iniciar EP014 y retomar tres nuevos videos por una ficha; la siguiente será CS004 álgebra de bloques. Las 13 piezas restantes se mantienen aprobadas en reserva, sin otra aprobación rutinaria para la misma versión; cambio material exige nueva revisión. Lote videos 4/5; las fichas no cuentan como videos. Ninguna ficha se declara publicada hasta recibo real.
+
+## Lanzamiento verificado y ampliación · 23/12/2026, 00:54 AR
+
+CS001 v3.0 (10 láminas), CS002 v3.1 (7) y CS003 v2.0 (4) enviados una vez por red 00:48–00:49 AR y verificados en Instagram y TikTok (seis publicaciones, TikTok Everyone; 10/7/4 imágenes confirmadas en carruseles IG y preenvío Buffer en ambos destinos). No reenviar. Restan 13 piezas de la reserva inicial aprobadas. Registro individual en `cheatsheets/CSxxx/PUBLICACION.json` y [publicaciones](https://github.com/JFCrypT/Intellecta/blob/main/docs/PUBLICACIONES.md).
+
+00:46–00:53 AR: el propietario pidió CS017 GNU Octave y CS018 Scilab para circuitos y control, cada uno de seis láminas, ejemplos RC/RLC/lazo cerrado comparables y código verificable. Presentados en privado para nueva aprobación. Ambas piezas pasaron validación matemática independiente y prueba nativa de cálculos: GNU Octave 9.4.0/Control 4.1.1 y Scilab 6.1.0, sin afirmar ejecución gráfica. Ampliación separada de reserva original: manifiestos exactos y fuentes en sus directorios, sin alterar los 83 PNG aprobados. El propietario indicó publicarlos a continuación tras su aprobación y QA; después cerrar por hoy y retomar videos mañana, no iniciar EP014 esta noche. Al retomar, continuar orden EP014 y cadencia 3+1 (próxima ficha CS004); ningún CS cuenta en el lote de cinco videos.
+
+## Revisión ampliada CS017–CS018 · 23/12/2026, 00:56–01:00 AR
+
+Por indicación del propietario, ampliar `rlocus` en GNU Octave y dar prioridad a Xcos como alternativa a Simulink en Scilab. Las versiones v1.0 no quedan aprobadas; reemplazadas por candidatas v1.1. CS017: ocho láminas, dos nuevas sobre lugar de raíces, polos de lazo abierto/cerrado, ruptura K=1, interpretación de amortiguamiento y estabilidad; 320 pares calculados por motor nativo Octave 9.4.0 Control 4.1.1, contraste independiente PASS. CS018: diez láminas, primeras cuatro Xcos con bloques, configuración y respuesta, seis de Scilab numérico; modelo XML `lazo_cerrado.xcos` exportado, reimportado y simulado por Scilab 6.1.0 (1000 muestras, error máximo 2,68043068e-7 vs solución analítica, XCOS PASS). Se distingue diagrama original de captura gráfica. Manifiestos v1.1 registran los 18 PNG exactos; se conservan respaldo privado y código/QA textual. Las dos revisiones se mostraron al propietario; pendiente aprobación visual expresa. No publicar versiones anteriores. Tras esa aprobación, publicar ambas en las dos redes, verificar los cuatro recibos y cerrar la sesión nocturna. EP014 no iniciado y lote videos 4/5.
+
+## CS017 v1.2: condiciones de fase y módulo · 23/12/2026, 01:01 AR
+
+Por indicación del propietario, presentar lugar de raíces como se estudió en Teoría de Control: primero verificar condición de fase (pertenencia) y luego condición de módulo (valor de K), en vez de encabezar con la resolución directa de la ecuación característica. Se cotejó Guía de lugar de raíces, ejercicio 3, y Ogata §6-2. Ejemplo propio para G=1/[s(s+2)], H=1: s=−1+j, fase −180°, K=2 por módulo. Se mantienen gráfico de rlocus, tabla, polo doble e interpretación. Verificación nativa e independiente de fase y módulo sobre 320 pares PASS. CS017 v1.2 modifica solo las láminas 7–8; las otras seis conservan SHA. CS018 v1.1 (10 láminas) permanece intacta. Las versiones vigentes se presentaron al propietario; esperan aprobación visual antes de publicar. No comenzar videos esta noche.
+
+## Cierre editorial nocturno · 23/12/2026, 01:09 AR
+
+El propietario aprobó expresamente CS017 v1.2 (8 láminas) y CS018 v1.1 (10 láminas) a las 01:04:50 AR y ordenó publicar ambas. Versiones y hashes en `cheatsheets/APROBACION_VISUAL.json`. Se enviaron una vez por red a las 01:06–01:07 AR. Ambas verificadas nativamente en Instagram (carrusel de 8 y 10 imágenes, AI content visible) y TikTok Studio (Everyone y descripciones exactas); Buffer aún podía mostrar envío en procesamiento para TikTok, pero la publicación pública nativa está comprobada: no duplicar ni reintentar.
+
+Estado: 18 fichas aprobadas, 5 ya publicadas en ambas redes (CS001–CS003, CS017, CS018; 10 publicaciones de fichas), 13 aprobadas y reservadas (CS004–CS016). Publicaciones registradas por destino en `cheatsheets/CSxxx/PUBLICACION.json` y docs/PUBLICACIONES.md. Se cierra el trabajo nocturno por indicación del propietario. Retomar los videos en el siguiente ciclo diurno o al indicarlo, no iniciar EP014 esta madrugada. Próximo video EP014 Navier–Stokes, verificar estado científico actual y preparar fotogramas para aprobación visual. Reanudar cadencia tres videos y una ficha; siguiente CS004. Primer lote de videos 4/5; las fichas no suman al lote.
+
+## Música en cheat sheets · 23/12/2026, 01:21–01:23 AR
+
+El propietario indicó que TODOS los cheat sheets deben llevar música instrumental synthwave variada, sin repetir pistas; republicar los cinco ya publicados si hace falta, en su orden original CS001 → CS002 → CS003 → CS017 → CS018, en ambos destinos. Mantener todo lo demás igual: los mismos carruseles de fotografías, orden, versiones, textos y recursos visuales originales; no convertir a video por decisión propia. Los 13 restantes se conservan en reserva y se aplica a próximos CS. No contratar servicios pagos; mantener derechos y etiquetas correspondientes. Verificar pista concreta y disponibilidad en ambas redes, no asumir que la música se añadió.
+
+Limitación comprobada: [Buffer documenta que música de Instagram Posts/Stories y audio de TikTok requieren publicación por notificación y finalización en las apps móviles](https://support.buffer.com/articles/adding-music-stickers-and-other-effects-to-instagram-and-tiktok-posts-G5QrWfQL4k). El editor de carrusel Instagram web no ofrece agregar audio, el nuevo compositor devolvió error y TikTok Studio solo muestra pin/borrar, sin editar audio. No se eliminó ni cambió ninguna publicación ni se inició envío duplicado. Antes de borrar, resolver flujo seguro que preserve carrusel y pista; registrar recibos antiguos y nuevos, verificar que la sustitución no produce duplicado. La decisión de formato permanece: solo fotos, no video. No declarar cumplida esta corrección hasta comprobar audio y destino. En espera de una vía autorizada para terminal móvil/confirmación del propietario si requiere su intervención. Se mantiene pausa nocturna de videos.
+
+## Prioridad excepcional · 23/12/2026, 01:52–01:57 AR
+
+El propietario encargó EP035 «El problema de los tres cuerpos» como prioridad inmediata y EP036 «Convolución» a continuación, antes de retomar el itinerario EP014 → EP013 → EP012 → resto de la cola vigente. Ambos son adicionales fuera de los 29 originales. Excepción explícita al trabajo de un solo episodio: preparar **solamente guion, simulación, renderer y fotogramas** de los dos durante la noche para revisión de ambos a las 10:00 AR. Después de esa revisión, gestionar los cinco carruseles CS001 → CS002 → CS003 → CS017 → CS018 con música synthwave distinta, manteniendo PNG, orden y captions; el propietario aceptó Buffer Notify Me y finalización móvil (no Metricool). Verificar reemplazos y audio, retirar anteriores de forma segura sin duplicados. No publicar el video EP035 antes de resolver la republicación de los CS; después EP035 y EP036 en ese orden. Vuelve a regir la secuencia estricta para voz, montaje, QA final y publicación. El visto bueno explícito de las imágenes de cada versión sigue siendo obligatorio; no confundir preproducción o silencio con aprobación. Si alguna revisión se modifica, corregir guion y SRT, mostrar nuevamente. Mantener hook/rehook riguroso y resolución al cierre.
+
+Preproducción v1.0 comprobada: ocho fotogramas 1080×1920 por episodio; EP035 integra ecuaciones newtonianas con DOP853, contraste RK45 (error máximo 6,35e−11), solución circular analítica (<1,16e−10), perturbación relativa 0,01 % y amplificación de diferencia posicional ≈28.874 en t=24, órbita en ocho (cierre del estado <7,55e−8). No es una prueba general de caos. EP036 sigue Ogata §2-2, definición general, inversión/desplazamiento/producto/integración, pulsos rectangulares → triángulo, RC causal y suma discreta/transformada Z. Pruebas 401 puntos de cuadratura (error 0), 501 RC (cuadratura ≤3,34e−16, EDO ≤2,12e−12), suma discreta [1,3,3,1]. Los guiones, SRT provisionales, fuentes, modelos y renderer están en episodes/EP035 y EP036; las imágenes quedan privadas. EP035 mostrado para revisión; EP036 preparado para revisar por la mañana. **No hay voz, música ni video final aprobado en ninguno.** Cuatro videos finales publicados, 4/5 del primer lote. EP035 será el quinto al completarse; entregar ZIP conforme a regla existente. No contar EP035/036 como IDs originales. Las 18 fichas siguen aprobadas, cinco publicadas sin música y 13 en reserva. No confundir programación de recordatorio con publicación verificada.
+
+
+## Estado vigente de publicación · 23/12/2026, 09:21 AR
+
+EP035 se publicó en ambas redes; el primer ZIP de cinco videos fue entregado privadamente. EP036 es el siguiente episodio activo. Los carruseles sin música siguen automatizados (decisión de 06:22 AR), sin republicar los cinco existentes. Las notas históricas anteriores se conservan como tales.
+
+
+## Riemann · actualización 23/12/2026, 20:22 AR
+
+[Instagram](https://www.instagram.com/reel/DhTyz8hSuRK/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722643183577926964). Ocho videos publicados, segundo lote 3/5. Ver [catálogo](CATALOGO.md) y [recibos](PUBLICACIONES.md); próximo EP037.
+
+## Complejidad computacional · 23/12/2026, 23:11 AR
+
+EP037 publicado en [Instagram](https://www.instagram.com/reel/DhUF0svhkuv/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722686069069647124); nueve videos, 4/5 del lote 02. Próximo EP012.
+
+## Preparación para modelos locales
+Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependencias/modelos y reproducción visual por episodio. El motor editorial sigue coordinado online; el dashboard se reserva para la fase local. No trasladar credenciales ni medios a Git. Las versiones publicadas se conservan.

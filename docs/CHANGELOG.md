@@ -96,3 +96,10 @@
 - EP030 Ziegler–Nichols incorporado a pendientes; revisión integral de documentación solicitada antes de EP002, referencias activas ajustadas a producción real. Los antecedentes permanecen rotulados.
 - El workflow audiovisual de validación conserva únicamente artefactos textuales (JSON/TXT); se excluyen videos, WAV y subtítulos generados, sin lanzar ejecución adicional.
 - Suite de software en revisión documental: 103 pruebas, 100 pasan y 3 omitidas por medios históricos ausentes.
+
+
+## 24/12/2026 — Separación del README y la bitácora
+
+- README estable, sin registros cronológicos; se corrigieron referencias obsoletas a entregas ZIP y flujo de aprobación.
+- `docs/BITACORA.md` conserva el README histórico completo como antecedente y será el registro de hitos nuevos.
+- AGENTS, Prompt Maestro y decisiones especifican responsabilidades de cada documento. Sin modificaciones de software, medios ni publicaciones.
