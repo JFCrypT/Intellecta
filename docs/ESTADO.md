@@ -1,5 +1,7 @@
 # Estado actual de Intellecta · 24/12/2026
 
+**Vigente 24/12/2026, 18:42 AR:** 36 videos y CS020 preproducidos y presentados para aprobación explícita en 12 PDF de ciclos (228 páginas/fotogramas, imagen original exacta). Manifiesto docs/APROBACION_VISUAL_LOTES_20261224.json. EP038 AES v1.2 aprobado y único activo en producción de voz. No se publica nada nuevo ni se da por satisfecho QA final por la presentación. EP024 pendiente de ejecución Lean nativa adicional antes de final.
+
 **Vigente 24/12/2026, 18:32 AR:** preproducción paralela autorizada para vistas de 36 videos pendientes y CS020; aprobar por versión antes de producción final. EP038 AES en síntesis, no publicado. 12 videos y 7 fichas publicados, 37 videos y 13 fichas pendientes.
 
 **Vigente 24/12/2026, 18:30 AR:** 37 videos y 13 cheat sheets pendientes (12 videos y 7 fichas publicados). Todos los ciclos 3+1 cerrados en el plan. EP038 AES v1.2 único activo con voz en producción. EP029 diferido.

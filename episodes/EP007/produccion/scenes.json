@@ -1,0 +1,50 @@
+[
+  [
+    "01 / OPTIMIZACIÓN",
+    "¿Cómo aprende un modelo?",
+    [
+      "Ejemplo: minimizar una pérdida.",
+      "La derivada indica cómo cambia."
+    ]
+  ],
+  [
+    "02 / OBJETIVO",
+    "La pérdida de un parámetro",
+    [
+      "J(w) = (w − 2)².",
+      "El mínimo está en w = 2."
+    ]
+  ],
+  [
+    "03 / ACTUALIZACIÓN",
+    "Seguir la pendiente contraria",
+    [
+      "w nuevo = w − η J′(w).",
+      "η controla el tamaño del paso."
+    ]
+  ],
+  [
+    "04 / ITERACIONES",
+    "Acercarse al mínimo",
+    [
+      "η = 0,2: el error se reduce.",
+      "Ejemplo cuadrático, no regla universal."
+    ]
+  ],
+  [
+    "05 / REHOOK",
+    "¿Y si el paso es grande?",
+    [
+      "η = 0,9: oscila y converge.",
+      "η = 1,1: el error crece."
+    ]
+  ],
+  [
+    "06 / APRENDIZAJE",
+    "La elección de η importa",
+    [
+      "Minimizar una pérdida no garantiza",
+      "un buen desempeño fuera del entrenamiento."
+    ]
+  ]
+]

@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:04,610
+¿Qué hay detrás de un proceso
+automatizado? Un sistema de control
+
+2
+00:00:04,610 --> 00:00:09,220
+industrial, o ICS, reúne equipos y
+funciones para medir, controlar y
+
+3
+00:00:09,220 --> 00:00:10,820
+supervisar variables físicas.
+
+4
+00:00:10,820 --> 00:00:17,879
+Un sensor mide el nivel de un tanque. El
+PLC calcula una acción de control y la
+
+5
+00:00:17,879 --> 00:00:23,306
+aplica a una válvula. El cambio físico
+vuelve al sensor y retroalimenta el
+
+6
+00:00:23,306 --> 00:00:24,906
+lazo.
+
+7
+00:00:24,906 --> 00:00:30,333
+Un PLC suele ejecutar lógica de control.
+Una RTU suele adquirir o transmitir
+
+8
+00:00:30,333 --> 00:00:34,535
+datos de instalaciones remotas y puede
+ejercer control. Sus capacidades
+
+9
+00:00:34,535 --> 00:00:37,104
+dependen del diseño y pueden solaparse.
+
+10
+00:00:37,104 --> 00:00:41,306
+Un sistema de control distribuido
+coordina varios controladores en una
+
+11
+00:00:41,306 --> 00:00:46,324
+instalación. En cambio, SCADA enfatiza
+la supervisión y adquisición de datos, a
+
+12
+00:00:46,324 --> 00:00:49,189
+menudo en instalaciones geográficamente
+distribuidas.
+
+13
+00:00:49,189 --> 00:00:54,616
+La HMI permite que una persona observe
+variables, alarmas y estados, y realice
+
+14
+00:00:54,616 --> 00:00:58,410
+acciones autorizadas. No es
+necesariamente quien ejecuta el control
+
+15
+00:00:58,410 --> 00:01:00,571
+que mantiene la variable física.
+
+16
+00:01:00,571 --> 00:01:05,589
+ICS pertenece al ámbito más amplio de
+OT. Comprender estas funciones permite
+
+17
+00:01:05,589 --> 00:01:10,199
+diseñar sistemas que respondan a
+necesidades reales de operación y de
+
+18
+00:01:10,199 --> 00:01:11,799
+seguridad.

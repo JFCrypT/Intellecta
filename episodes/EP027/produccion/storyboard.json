@@ -1,0 +1,72 @@
+{
+  "episode": "EP027",
+  "label": "MODBUS / OPC UA",
+  "title": "Modbus y OPC UA: comunicar datos industriales",
+  "scenes": [
+    [
+      "Dos protocolos, dos enfoques",
+      "Ambos comunican datos industriales; no son equivalentes.",
+      [
+        "Modbus|registros",
+        "OPC UA|modelo de información"
+      ],
+      "¿Cómo intercambian información un controlador y una aplicación? Modbus y OPC UA ofrecen mecanismos de comunicación industrial, pero organizan los datos y servicios de maneras diferentes.",
+      "compare"
+    ],
+    [
+      "Modbus: solicitud y respuesta",
+      "Ejemplo ficticio de lectura; sin operación de campo.",
+      [
+        "Cliente|consulta",
+        "Servidor|procesa",
+        "Respuesta|valor"
+      ],
+      "Modbus usa solicitudes y respuestas. En un ejemplo didáctico, un cliente consulta un registro y el servidor devuelve su valor, cuyo significado debe conocer la aplicación.",
+      "flow"
+    ],
+    [
+      "Interpretar el registro",
+      "El mapa del dispositivo define significado, escala y unidades.",
+      [
+        "Registro|640",
+        "Escala|× 0,1",
+        "Nivel|64 %"
+      ],
+      "El valor del registro no explica por sí mismo qué significa. Si el mapa ficticio define una escala de cero coma uno por ciento, seiscientos cuarenta representa sesenta y cuatro por ciento.",
+      "budget2"
+    ],
+    [
+      "OPC UA: información estructurada",
+      "Un nodo puede organizar datos, relaciones y atributos.",
+      [
+        "Objeto|Tanque",
+        "Variable|Nivel",
+        "Atributos|unidad · valor"
+      ],
+      "OPC UA permite modelar información mediante nodos, relaciones y servicios. Una variable de nivel puede tener tipos y propiedades; un cliente puede explorar la estructura según lo implementado.",
+      "flow"
+    ],
+    [
+      "Seguridad e interoperabilidad",
+      "Dependen de perfiles, configuración y arquitectura.",
+      [
+        "Modbus|perfil aplicable",
+        "OPC UA|políticas y certificados",
+        "Arquitectura|controles reales"
+      ],
+      "Modbus clásico no proporciona autenticación ni cifrado por sí mismo; existe un perfil Modbus Security. OPC UA ofrece mecanismos de seguridad, pero la protección depende de configuración, perfiles y controles del sistema.",
+      "three"
+    ],
+    [
+      "Elegir por requisitos",
+      "Compatibilidad, significado de datos y seguridad.",
+      [
+        "Datos|qué intercambiar",
+        "Requisitos|equipo y servicio",
+        "Validación|interoperabilidad"
+      ],
+      "No hay un ganador universal. Se elige según los equipos, el significado de los datos y las necesidades de comunicación y seguridad; luego se prueba la interoperabilidad.",
+      "flow"
+    ]
+  ]
+}

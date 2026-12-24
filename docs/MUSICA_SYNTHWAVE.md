@@ -51,3 +51,25 @@ Pista seleccionada y usada: Voltaic — Kevin MacLeod, ISRC USUAN1600056, 120 BP
 ## EP013 · Brain Dance
 
 Kevin MacLeod, ISRC USUAN2300006, 124 BPM. Recorte desde 16 s de MP3 oficial, CC BY 4.0. CLAP 8/8 ventanas de pista original y 6/6 fondo instrumental, AAC de mezcla -20,2 LUFS, -2,0 dBTP, separación 22,0715 dB. QA automatizado triangulado, no escucha humana; [QA](../episodes/EP013/produccion/pipeline/QA_FINAL_EP013.md).
+
+
+## 24/12/2026 — Diez nuevas candidatas, aún no disponibles como audio autorizado
+
+Metadatos de fuentes oficiales consultados; no se descargó ni reprodujo audio externo. CC BY 4.0 declarada, verificar licencia y cadena de derechos antes de utilizar. No afirmar que una pista candidata ya está incorporada o que todas son synthwave puro.
+
+| Título | Autor | Duración | Estilo declarado | Fuente |
+|---|---|---|---|---|
+| Rhinoceros | Kevin MacLeod | 3:24 | Synth-pop retro / 8 bit, 126 BPM | [Autor](https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1500040) |
+| Reformat | Kevin MacLeod | 3:39 | Glitch retro, 140 BPM | [Autor](https://wwww.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1500020) |
+| Cyborg Ninja | Kevin MacLeod | 3:00 | Videojuego retro, 160 BPM | [Autor](https://www1.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600008) |
+| Pinball Spring | Kevin MacLeod | 3:56 | Arcade, 116 BPM | [Autor](https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1100741) |
+| Voxel Revolution | Kevin MacLeod | 2:10 | Electrónica retro ochentera | [Autor](https://remote.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN2000025) |
+| Laser Groove | Kevin MacLeod | 2:48 | Synth ochentero/trap, 140 BPM | [Autor](https://remote.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1700017) |
+| Killing Time | Kevin MacLeod | 3:24 | Electrónica con sintetizadores, 100 BPM | [Autor](https://www.incompetech.com/music/royalty-free/index.html?isrc=USUAN1100570) |
+| Powers Rising | Mikael Hellman & Lennart 3000 | 3:18 | Synthwave épico, 136 BPM | [Autor](https://mikaelhellman.com/tracks/powers-rising/) |
+| My Story | Mikael Hellman & Lennart 3000 | 2:00 | Synthwave relajado, 99 BPM | [Autor](https://mikaelhellman.com/tracks/my-story-synthwave/) |
+| Synthwave Love | Mikael Hellman & Lennart 3000 | 3:29 | Retro, batería gated, 99 BPM | [Autor](https://mikaelhellman.com/tracks/true-love-synthwave/) |
+
+Mikael Hellman declara asistencia de IA y licencia CC BY 4.0; cadena de derechos no auditada de manera independiente. Las diez Neon Husky ya registradas M04–M13 siguen siendo candidatas; no contarlas como nuevas. Antes de mezclar, confirmar archivo autorizado, licencia aplicable, recorte inédito y análisis de pista y mezcla reales. Revisión semanal o cada cinco nuevos videos. No usar fuentes de descarga ajenas a la biblioteca autorizada. No improvisar música por código.
+
+El propietario exige que si se reutiliza una pista, el segmento no haya sido usado antes (18:34 AR). Antes de producir verificar el ledger de pista, archivo, SHA-256 y offsets históricos; usar solo grabaciones disponibles y autorizadas, con licencia y atribución verificadas; no descargar ni reproducir música externa. En EP038, candidato Neon de Scott Buckley, archivo original de la reserva autorizada (SHA 3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59), tramo 135–258,5 s, fuera del tramo 48–134,4 s publicado en EP032. EP029 no publicado. Revisar diez candidatas nuevas y ampliar el catálogo periódicamente, cada cinco nuevos videos publicados o semanalmente; las candidatas no son archivos aprobados ni adquiridos. Mantener derechos y revisión perceptiva, sin servicios pagos.

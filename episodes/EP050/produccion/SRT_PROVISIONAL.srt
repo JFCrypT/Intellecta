@@ -1,0 +1,85 @@
+1
+00:00:00,000 --> 00:00:05,934
+¿Cómo integra un Arduino el error de un
+controlador PID? No recibe la función
+
+2
+00:00:05,934 --> 00:00:11,034
+continua, sino una muestra de error en
+cada período. Supondremos un error
+
+3
+00:00:11,034 --> 00:00:13,218
+lineal ilustrativo, medido en radianes.
+
+4
+00:00:13,218 --> 00:00:18,735
+La integral es un estado que acumula
+área con signo. Multiplicada por la
+
+5
+00:00:18,735 --> 00:00:23,835
+ganancia integral, produce una acción de
+control; por ejemplo, en voltios. Las
+
+6
+00:00:23,835 --> 00:00:27,685
+unidades de la ganancia dependen de
+entrada y salida.
+
+7
+00:00:27,685 --> 00:00:32,369
+Con rectángulo izquierdo, sumamos el
+producto del error anterior por el
+
+8
+00:00:32,369 --> 00:00:37,469
+período de muestreo. En un segundo
+obtenemos uno coma tres siete cinco
+
+9
+00:00:37,469 --> 00:00:38,969
+radián segundos.
+
+10
+00:00:38,969 --> 00:00:44,069
+Con trapecios usamos también la muestra
+actual. El promedio de ambas alturas
+
+11
+00:00:44,069 --> 00:00:49,169
+multiplicado por el período da el área
+aproximada. No evaluamos un punto
+
+12
+00:00:49,169 --> 00:00:50,669
+intermedio.
+
+13
+00:00:50,669 --> 00:00:56,186
+En Arduino, precalculamos la mitad del
+período. A cada nueva muestra sumamos el
+
+14
+00:00:56,186 --> 00:01:00,036
+trapecio y actualizamos el error
+anterior. La diferencia computacional
+
+15
+00:01:00,036 --> 00:01:02,220
+respecto al rectángulo es pequeña.
+
+16
+00:01:02,220 --> 00:01:07,320
+La referencia analítica es uno coma
+cinco radián segundos. Aquí el trapecio
+
+17
+00:01:07,320 --> 00:01:12,837
+es exacto porque el error es lineal. Un
+controlador real debe contemplar tiempo
+
+18
+00:01:12,837 --> 00:01:16,271
+de muestreo y antiwindup si el actuador
+satura.

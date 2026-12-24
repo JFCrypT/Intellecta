@@ -1,0 +1,135 @@
+[
+  {
+    "scene": 1,
+    "text": "Una señal eléctrica puede contener frecuencias mezcladas. ¿Cómo",
+    "subtitle": "Una señal eléctrica puede contener\nfrecuencias mezcladas. ¿Cómo",
+    "start_ms": 0,
+    "end_ms": 3806
+  },
+  {
+    "scene": 1,
+    "text": "seleccionamos unas sin eliminar las otras? Vamos a observar cuatro filtros,",
+    "subtitle": "seleccionamos unas sin eliminar las\notras? Vamos a observar cuatro filtros,",
+    "start_ms": 3806,
+    "end_ms": 8945
+  },
+  {
+    "scene": 1,
+    "text": "tanto en el tiempo como en frecuencia.",
+    "subtitle": "tanto en el tiempo como en frecuencia.",
+    "start_ms": 8945,
+    "end_ms": 12307
+  },
+  {
+    "scene": 2,
+    "text": "Representamos la entrada como la suma de tres senoidales de igual amplitud. El",
+    "subtitle": "Representamos la entrada como la suma de\ntres senoidales de igual amplitud. El",
+    "start_ms": 12307,
+    "end_ms": 18335
+  },
+  {
+    "scene": 2,
+    "text": "espectro muestra tres componentes. Cada filtro modifica sus amplitudes y fases.",
+    "subtitle": "espectro muestra tres componentes. Cada\nfiltro modifica sus amplitudes y fases.",
+    "start_ms": 18335,
+    "end_ms": 23474
+  },
+  {
+    "scene": 3,
+    "text": "El pasa bajos atenúa frecuencias altas. Con este corte, la componente de veinte",
+    "subtitle": "El pasa bajos atenúa frecuencias altas.\nCon este corte, la componente de veinte",
+    "start_ms": 23474,
+    "end_ms": 29502
+  },
+  {
+    "scene": 3,
+    "text": "hertz domina la salida. Las otras no desaparecen completamente porque el",
+    "subtitle": "hertz domina la salida. Las otras no\ndesaparecen completamente porque el",
+    "start_ms": 29502,
+    "end_ms": 34641
+  },
+  {
+    "scene": 3,
+    "text": "filtro es realista, no ideal.",
+    "subtitle": "filtro es realista, no ideal.",
+    "start_ms": 34641,
+    "end_ms": 37114
+  },
+  {
+    "scene": 4,
+    "text": "El pasa altos hace lo contrario: atenúa las frecuencias bajas. La señal de",
+    "subtitle": "El pasa altos hace lo contrario: atenúa\nlas frecuencias bajas. La señal de",
+    "start_ms": 37114,
+    "end_ms": 43142
+  },
+  {
+    "scene": 4,
+    "text": "quinientos hertz domina ahora la respuesta.",
+    "subtitle": "quinientos hertz domina ahora la\nrespuesta.",
+    "start_ms": 43142,
+    "end_ms": 46059
+  },
+  {
+    "scene": 5,
+    "text": "Si conectamos un pasa altos y un pasa bajos en cascada, sus transferencias se",
+    "subtitle": "Si conectamos un pasa altos y un pasa\nbajos en cascada, sus transferencias se",
+    "start_ms": 46059,
+    "end_ms": 52532
+  },
+  {
+    "scene": 5,
+    "text": "multiplican. Con los cortes elegidos, la componente de cien hertz pasa",
+    "subtitle": "multiplican. Con los cortes elegidos, la\ncomponente de cien hertz pasa",
+    "start_ms": 52532,
+    "end_ms": 57671
+  },
+  {
+    "scene": 5,
+    "text": "preferentemente.",
+    "subtitle": "preferentemente.",
+    "start_ms": 57671,
+    "end_ms": 59171
+  },
+  {
+    "scene": 6,
+    "text": "En cambio, para rechazar una banda, combinamos ramas en paralelo mediante un",
+    "subtitle": "En cambio, para rechazar una banda,\ncombinamos ramas en paralelo mediante un",
+    "start_ms": 59171,
+    "end_ms": 64755
+  },
+  {
+    "scene": 6,
+    "text": "sumador. Se atenúa la región central. No se suman los módulos: cada rama tiene",
+    "subtitle": "sumador. Se atenúa la región central. No\nse suman los módulos: cada rama tiene",
+    "start_ms": 64755,
+    "end_ms": 71228
+  },
+  {
+    "scene": 6,
+    "text": "una fase.",
+    "subtitle": "una fase.",
+    "start_ms": 71228,
+    "end_ms": 72728
+  },
+  {
+    "scene": 7,
+    "text": "El filtrado cambia forma de onda y espectro. Aumentar el orden puede",
+    "subtitle": "El filtrado cambia forma de onda y\nespectro. Aumentar el orden puede",
+    "start_ms": 72728,
+    "end_ms": 78312
+  },
+  {
+    "scene": 7,
+    "text": "mejorar la selectividad, con mayor complejidad y desfase. El diseño exige",
+    "subtitle": "mejorar la selectividad, con mayor\ncomplejidad y desfase. El diseño exige",
+    "start_ms": 78312,
+    "end_ms": 83451
+  },
+  {
+    "scene": 7,
+    "text": "medir o calcular ambos efectos.",
+    "subtitle": "medir o calcular ambos efectos.",
+    "start_ms": 83451,
+    "end_ms": 85924
+  }
+]

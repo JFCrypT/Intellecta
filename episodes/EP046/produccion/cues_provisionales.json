@@ -1,0 +1,149 @@
+[
+  {
+    "scene": 1,
+    "text": "Una computadora cuántica suficientemente potente amenazaría varios algoritmos",
+    "subtitle": "Una computadora cuántica suficientemente\npotente amenazaría varios algoritmos",
+    "start_ms": 0,
+    "end_ms": 4163
+  },
+  {
+    "scene": 1,
+    "text": "actuales. ML-KEM es un mecanismo estandarizado para establecer claves,",
+    "subtitle": "actuales. ML-KEM es un mecanismo\nestandarizado para establecer claves,",
+    "start_ms": 4163,
+    "end_ms": 7957
+  },
+  {
+    "scene": 1,
+    "text": "con resistencia cuántica esperada.",
+    "subtitle": "con resistencia cuántica esperada.",
+    "start_ms": 7957,
+    "end_ms": 9795
+  },
+  {
+    "scene": 2,
+    "text": "El receptor crea una clave pública y otra privada. El emisor encapsula un",
+    "subtitle": "El receptor crea una clave pública y\notra privada. El emisor encapsula un",
+    "start_ms": 9795,
+    "end_ms": 15222
+  },
+  {
+    "scene": 2,
+    "text": "secreto con la pública y transmite un criptograma. El receptor lo decapsula.",
+    "subtitle": "secreto con la pública y transmite un\ncriptograma. El receptor lo decapsula.",
+    "start_ms": 15222,
+    "end_ms": 20240
+  },
+  {
+    "scene": 3,
+    "text": "La dificultad matemática está relacionada con aprender secretos a",
+    "subtitle": "La dificultad matemática está\nrelacionada con aprender secretos a",
+    "start_ms": 20240,
+    "end_ms": 24034
+  },
+  {
+    "scene": 3,
+    "text": "partir de ecuaciones modulares con pequeños errores. Aquí vemos un ejemplo",
+    "subtitle": "partir de ecuaciones modulares con\npequeños errores. Aquí vemos un ejemplo",
+    "start_ms": 24034,
+    "end_ms": 28644
+  },
+  {
+    "scene": 3,
+    "text": "diminuto, que no es seguro.",
+    "subtitle": "diminuto, que no es seguro.",
+    "start_ms": 28644,
+    "end_ms": 30805
+  },
+  {
+    "scene": 4,
+    "text": "ML-KEM extiende esta idea a vectores y matrices de polinomios en un anillo de",
+    "subtitle": "ML-KEM extiende esta idea a vectores y\nmatrices de polinomios en un anillo de",
+    "start_ms": 30805,
+    "end_ms": 36640
+  },
+  {
+    "scene": 4,
+    "text": "coeficientes modulares. No es simplemente una matriz de enteros.",
+    "subtitle": "coeficientes modulares. No es\nsimplemente una matriz de enteros.",
+    "start_ms": 36640,
+    "end_ms": 40434
+  },
+  {
+    "scene": 5,
+    "text": "Durante la encapsulación, la clave pública y valores aleatorios permiten",
+    "subtitle": "Durante la encapsulación, la clave\npública y valores aleatorios permiten",
+    "start_ms": 40434,
+    "end_ms": 44636
+  },
+  {
+    "scene": 5,
+    "text": "generar un secreto compartido junto con el encapsulado. Solo se transmite este",
+    "subtitle": "generar un secreto compartido junto con\nel encapsulado. Solo se transmite este",
+    "start_ms": 44636,
+    "end_ms": 49654
+  },
+  {
+    "scene": 5,
+    "text": "último.",
+    "subtitle": "último.",
+    "start_ms": 49654,
+    "end_ms": 51254
+  },
+  {
+    "scene": 6,
+    "text": "La decapsulación comprueba internamente el criptograma. Si está modificado,",
+    "subtitle": "La decapsulación comprueba internamente\nel criptograma. Si está modificado,",
+    "start_ms": 51254,
+    "end_ms": 55309
+  },
+  {
+    "scene": 6,
+    "text": "genera un secreto sustituto: rechazo implícito, no un mensaje de error que",
+    "subtitle": "genera un secreto sustituto: rechazo\nimplícito, no un mensaje de error que",
+    "start_ms": 55309,
+    "end_ms": 60327
+  },
+  {
+    "scene": 6,
+    "text": "revele detalles.",
+    "subtitle": "revele detalles.",
+    "start_ms": 60327,
+    "end_ms": 61927
+  },
+  {
+    "scene": 7,
+    "text": "El estándar define tres conjuntos de parámetros. A mayor nivel, aumenta el",
+    "subtitle": "El estándar define tres conjuntos de\nparámetros. A mayor nivel, aumenta el",
+    "start_ms": 61927,
+    "end_ms": 66945
+  },
+  {
+    "scene": 7,
+    "text": "tamaño de las claves y del encapsulado. Los secretos miden siempre treinta y dos",
+    "subtitle": "tamaño de las claves y del encapsulado.\nLos secretos miden siempre treinta y dos",
+    "start_ms": 66945,
+    "end_ms": 72780
+  },
+  {
+    "scene": 7,
+    "text": "bytes.",
+    "subtitle": "bytes.",
+    "start_ms": 72780,
+    "end_ms": 74380
+  },
+  {
+    "scene": 8,
+    "text": "ML-KEM no autentica identidades por sí solo. Hay que integrarlo en un protocolo",
+    "subtitle": "ML-KEM no autentica identidades por sí\nsolo. Hay que integrarlo en un protocolo",
+    "start_ms": 74380,
+    "end_ms": 79807
+  },
+  {
+    "scene": 8,
+    "text": "autenticado y usar las claves derivadas con un cifrado simétrico.",
+    "subtitle": "autenticado y usar las claves derivadas\ncon un cifrado simétrico.",
+    "start_ms": 79807,
+    "end_ms": 84009
+  }
+]

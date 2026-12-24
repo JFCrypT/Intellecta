@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:05,532
+Las teorías de Yang Mills son centrales
+en física de partículas. El problema
+
+2
+00:00:05,532 --> 00:00:09,787
+matemático pide construir rigurosamente
+una teoría cuántica y demostrar una
+
+3
+00:00:09,787 --> 00:00:11,387
+propiedad sorprendente.
+
+4
+00:00:11,387 --> 00:00:16,068
+Estas teorías se basan en simetrías
+gauge locales. Una descripción puede
+
+5
+00:00:16,068 --> 00:00:21,174
+cambiar de punto a punto sin cambiar las
+cantidades físicas observables. El
+
+6
+00:00:21,174 --> 00:00:22,774
+dibujo es esquemático.
+
+7
+00:00:22,774 --> 00:00:27,455
+El campo de conexión tiene una
+curvatura. A diferencia del caso
+
+8
+00:00:27,455 --> 00:00:32,136
+abeliano, aparece un término cuadrático
+que expresa la estructura no conmutativa
+
+9
+00:00:32,136 --> 00:00:33,736
+del grupo.
+
+10
+00:00:33,736 --> 00:00:40,119
+Al pasar a la teoría cuántica, se espera
+un espectro con un vacío y una
+
+11
+00:00:40,119 --> 00:00:44,374
+separación positiva antes de las
+excitaciones. Esa separación se denomina
+
+12
+00:00:44,374 --> 00:00:45,974
+brecha de masa.
+
+13
+00:00:45,974 --> 00:00:50,655
+Las simulaciones en redes ofrecen
+evidencia, pero eso no constituye una
+
+14
+00:00:50,655 --> 00:00:55,761
+demostración en el continuo. Hay que
+justificar el límite y controlar los
+
+15
+00:00:55,761 --> 00:00:57,594
+objetos matemáticos involucrados.
+
+16
+00:00:57,594 --> 00:01:03,551
+El enunciado de Clay exige construir una
+teoría cuántica de Yang Mills no trivial
+
+17
+00:01:03,551 --> 00:01:08,657
+en cuatro dimensiones para cada grupo
+compacto simple y demostrar una brecha
+
+18
+00:01:08,657 --> 00:01:11,213
+positiva. La resolución general sigue
+abierta.

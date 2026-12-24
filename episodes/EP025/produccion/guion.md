@@ -1,15 +1,12 @@
-# Así funciona un sistema de control industrial
+# EP025 · ICS: sistemas de control industrial
 
-**Gancho visual:** Del sensor a la máquina y a la pantalla.
+Versión visual v1.0, pendiente de aprobación. Diagramas conceptuales ficticios; no son instrucciones de configuración real.
 
-## Narración propuesta
-
-¿Cómo se coordina toda una planta? Los sensores miden variables físicas y los actuadores modifican el proceso. Los PLC y otros controladores ejecutan la lógica local. Un DCS puede distribuir el control de procesos complejos, mientras una HMI permite interactuar con equipos y un SCADA supervisa instalaciones. Estas funciones pueden solaparse según el diseño. Un sistema de control industrial no es una sola computadora: es un conjunto de componentes coordinados para operar un proceso.
-
-## Animación
-
-Capas animadas de instrumentación, control, supervisión y operador; sin topología real sensible.
-
-## Estado
-
-Borrador editorial; requiere revisión científica, storyboard, voz, mezcla, render y QA. No es un video final.
+| Escena | Narración |
+|---|---|
+| 1 | ¿Qué hay detrás de un proceso automatizado? Un sistema de control industrial, o ICS, reúne equipos y funciones para medir, controlar y supervisar variables físicas. |
+| 2 | Un sensor mide el nivel de un tanque. El PLC calcula una acción de control y la aplica a una válvula. El cambio físico vuelve al sensor y retroalimenta el lazo. |
+| 3 | Un PLC suele ejecutar lógica de control. Una RTU suele adquirir o transmitir datos de instalaciones remotas y puede ejercer control. Sus capacidades dependen del diseño y pueden solaparse. |
+| 4 | Un sistema de control distribuido coordina varios controladores en una instalación. En cambio, SCADA enfatiza la supervisión y adquisición de datos, a menudo en instalaciones geográficamente distribuidas. |
+| 5 | La HMI permite que una persona observe variables, alarmas y estados, y realice acciones autorizadas. No es necesariamente quien ejecuta el control que mantiene la variable física. |
+| 6 | ICS pertenece al ámbito más amplio de OT. Comprender estas funciones permite diseñar sistemas que respondan a necesidades reales de operación y de seguridad. |

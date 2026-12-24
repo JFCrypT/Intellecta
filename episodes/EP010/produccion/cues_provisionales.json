@@ -1,0 +1,114 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo encontrar una raíz sin resolver exactamente la ecuación? Newton propone",
+    "subtitle": "¿Cómo encontrar una raíz sin resolver\nexactamente la ecuación? Newton propone",
+    "start_ms": 0,
+    "end_ms": 4681
+  },
+  {
+    "scene": 1,
+    "text": "aproximar la curva por una recta tangente y repetir.",
+    "subtitle": "aproximar la curva por una recta\ntangente y repetir.",
+    "start_ms": 4681,
+    "end_ms": 8511
+  },
+  {
+    "scene": 2,
+    "text": "Para calcular la raíz positiva de dos buscamos el cero de equis cuadrado menos",
+    "subtitle": "Para calcular la raíz positiva de dos\nbuscamos el cero de equis cuadrado menos",
+    "start_ms": 8511,
+    "end_ms": 14468
+  },
+  {
+    "scene": 2,
+    "text": "dos. La pendiente de la tangente es dos por equis.",
+    "subtitle": "dos. La pendiente de la tangente es dos\npor equis.",
+    "start_ms": 14468,
+    "end_ms": 18723
+  },
+  {
+    "scene": 3,
+    "text": "Empezamos con equis igual a dos. El valor de la función vale dos, la",
+    "subtitle": "Empezamos con equis igual a dos. El\nvalor de la función vale dos, la",
+    "start_ms": 18723,
+    "end_ms": 24680
+  },
+  {
+    "scene": 3,
+    "text": "derivada vale cuatro. Restamos dos dividido cuatro y obtenemos uno coma",
+    "subtitle": "derivada vale cuatro. Restamos dos\ndividido cuatro y obtenemos uno coma",
+    "start_ms": 24680,
+    "end_ms": 29361
+  },
+  {
+    "scene": 3,
+    "text": "cinco.",
+    "subtitle": "cinco.",
+    "start_ms": 29361,
+    "end_ms": 30961
+  },
+  {
+    "scene": 4,
+    "text": "Aplicamos la misma fórmula al valor nuevo. Aparecen uno coma cuatro uno seis",
+    "subtitle": "Aplicamos la misma fórmula al valor\nnuevo. Aparecen uno coma cuatro uno seis",
+    "start_ms": 30961,
+    "end_ms": 36493
+  },
+  {
+    "scene": 4,
+    "text": "seis seis siete, luego uno coma cuatro uno cuatro dos uno seis. La estimación",
+    "subtitle": "seis seis siete, luego uno coma cuatro\nuno cuatro dos uno seis. La estimación",
+    "start_ms": 36493,
+    "end_ms": 42450
+  },
+  {
+    "scene": 4,
+    "text": "mejora rápidamente.",
+    "subtitle": "mejora rápidamente.",
+    "start_ms": 42450,
+    "end_ms": 44050
+  },
+  {
+    "scene": 5,
+    "text": "Si la función es suficientemente suave, la raíz es simple y el inicio está",
+    "subtitle": "Si la función es suficientemente suave,\nla raíz es simple y el inicio está",
+    "start_ms": 44050,
+    "end_ms": 50007
+  },
+  {
+    "scene": 5,
+    "text": "cerca, la convergencia es cuadrática. Eso significa que el error nuevo es del",
+    "subtitle": "cerca, la convergencia es cuadrática.\nEso significa que el error nuevo es del",
+    "start_ms": 50007,
+    "end_ms": 55539
+  },
+  {
+    "scene": 5,
+    "text": "orden del error anterior al cuadrado.",
+    "subtitle": "orden del error anterior al cuadrado.",
+    "start_ms": 55539,
+    "end_ms": 58092
+  },
+  {
+    "scene": 6,
+    "text": "No es una garantía universal. Si la derivada se anula o el inicio es malo",
+    "subtitle": "No es una garantía universal. Si la\nderivada se anula o el inicio es malo",
+    "start_ms": 58092,
+    "end_ms": 64475
+  },
+  {
+    "scene": 6,
+    "text": "puede fallar. Por eso se comprueba el residuo y se impone un límite de",
+    "subtitle": "puede fallar. Por eso se comprueba el\nresiduo y se impone un límite de",
+    "start_ms": 64475,
+    "end_ms": 70432
+  },
+  {
+    "scene": 6,
+    "text": "iteraciones.",
+    "subtitle": "iteraciones.",
+    "start_ms": 70432,
+    "end_ms": 72032
+  }
+]

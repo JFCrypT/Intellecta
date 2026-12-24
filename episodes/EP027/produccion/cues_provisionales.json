@@ -1,0 +1,128 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo intercambian información un controlador y una aplicación? Modbus y",
+    "subtitle": "¿Cómo intercambian información un\ncontrolador y una aplicación? Modbus y",
+    "start_ms": 0,
+    "end_ms": 4202
+  },
+  {
+    "scene": 1,
+    "text": "OPC UA ofrecen mecanismos de comunicación industrial, pero organizan",
+    "subtitle": "OPC UA ofrecen mecanismos de\ncomunicación industrial, pero organizan",
+    "start_ms": 4202,
+    "end_ms": 7996
+  },
+  {
+    "scene": 1,
+    "text": "los datos y servicios de maneras diferentes.",
+    "subtitle": "los datos y servicios de maneras\ndiferentes.",
+    "start_ms": 7996,
+    "end_ms": 10974
+  },
+  {
+    "scene": 2,
+    "text": "Modbus usa solicitudes y respuestas. En un ejemplo didáctico, un cliente",
+    "subtitle": "Modbus usa solicitudes y respuestas. En\nun ejemplo didáctico, un cliente",
+    "start_ms": 10974,
+    "end_ms": 15584
+  },
+  {
+    "scene": 2,
+    "text": "consulta un registro y el servidor devuelve su valor, cuyo significado debe",
+    "subtitle": "consulta un registro y el servidor\ndevuelve su valor, cuyo significado debe",
+    "start_ms": 15584,
+    "end_ms": 20602
+  },
+  {
+    "scene": 2,
+    "text": "conocer la aplicación.",
+    "subtitle": "conocer la aplicación.",
+    "start_ms": 20602,
+    "end_ms": 22202
+  },
+  {
+    "scene": 3,
+    "text": "El valor del registro no explica por sí mismo qué significa. Si el mapa ficticio",
+    "subtitle": "El valor del registro no explica por sí\nmismo qué significa. Si el mapa ficticio",
+    "start_ms": 22202,
+    "end_ms": 28445
+  },
+  {
+    "scene": 3,
+    "text": "define una escala de cero coma uno por ciento, seiscientos cuarenta representa",
+    "subtitle": "define una escala de cero coma uno por\nciento, seiscientos cuarenta representa",
+    "start_ms": 28445,
+    "end_ms": 33463
+  },
+  {
+    "scene": 3,
+    "text": "sesenta y cuatro por ciento.",
+    "subtitle": "sesenta y cuatro por ciento.",
+    "start_ms": 33463,
+    "end_ms": 35624
+  },
+  {
+    "scene": 4,
+    "text": "OPC UA permite modelar información mediante nodos, relaciones y servicios.",
+    "subtitle": "OPC UA permite modelar información\nmediante nodos, relaciones y servicios.",
+    "start_ms": 35624,
+    "end_ms": 39826
+  },
+  {
+    "scene": 4,
+    "text": "Una variable de nivel puede tener tipos y propiedades; un cliente puede explorar",
+    "subtitle": "Una variable de nivel puede tener tipos\ny propiedades; un cliente puede explorar",
+    "start_ms": 39826,
+    "end_ms": 45253
+  },
+  {
+    "scene": 4,
+    "text": "la estructura según lo implementado.",
+    "subtitle": "la estructura según lo implementado.",
+    "start_ms": 45253,
+    "end_ms": 47414
+  },
+  {
+    "scene": 5,
+    "text": "Modbus clásico no proporciona autenticación ni cifrado por sí mismo;",
+    "subtitle": "Modbus clásico no proporciona\nautenticación ni cifrado por sí mismo;",
+    "start_ms": 47414,
+    "end_ms": 51616
+  },
+  {
+    "scene": 5,
+    "text": "existe un perfil Modbus Security. OPC UA ofrece mecanismos de seguridad, pero la",
+    "subtitle": "existe un perfil Modbus Security. OPC UA\nofrece mecanismos de seguridad, pero la",
+    "start_ms": 51616,
+    "end_ms": 57043
+  },
+  {
+    "scene": 5,
+    "text": "protección depende de configuración, perfiles y controles del sistema.",
+    "subtitle": "protección depende de configuración,\nperfiles y controles del sistema.",
+    "start_ms": 57043,
+    "end_ms": 60837
+  },
+  {
+    "scene": 6,
+    "text": "No hay un ganador universal. Se elige según los equipos, el significado de los",
+    "subtitle": "No hay un ganador universal. Se elige\nsegún los equipos, el significado de los",
+    "start_ms": 60837,
+    "end_ms": 66672
+  },
+  {
+    "scene": 6,
+    "text": "datos y las necesidades de comunicación y seguridad; luego se prueba la",
+    "subtitle": "datos y las necesidades de comunicación\ny seguridad; luego se prueba la",
+    "start_ms": 66672,
+    "end_ms": 71690
+  },
+  {
+    "scene": 6,
+    "text": "interoperabilidad.",
+    "subtitle": "interoperabilidad.",
+    "start_ms": 71690,
+    "end_ms": 73290
+  }
+]

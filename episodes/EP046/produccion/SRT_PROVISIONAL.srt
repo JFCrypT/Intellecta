@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:04,163
+Una computadora cuántica suficientemente
+potente amenazaría varios algoritmos
+
+2
+00:00:04,163 --> 00:00:07,957
+actuales. ML-KEM es un mecanismo
+estandarizado para establecer claves,
+
+3
+00:00:07,957 --> 00:00:09,795
+con resistencia cuántica esperada.
+
+4
+00:00:09,795 --> 00:00:15,222
+El receptor crea una clave pública y
+otra privada. El emisor encapsula un
+
+5
+00:00:15,222 --> 00:00:20,240
+secreto con la pública y transmite un
+criptograma. El receptor lo decapsula.
+
+6
+00:00:20,240 --> 00:00:24,034
+La dificultad matemática está
+relacionada con aprender secretos a
+
+7
+00:00:24,034 --> 00:00:28,644
+partir de ecuaciones modulares con
+pequeños errores. Aquí vemos un ejemplo
+
+8
+00:00:28,644 --> 00:00:30,805
+diminuto, que no es seguro.
+
+9
+00:00:30,805 --> 00:00:36,640
+ML-KEM extiende esta idea a vectores y
+matrices de polinomios en un anillo de
+
+10
+00:00:36,640 --> 00:00:40,434
+coeficientes modulares. No es
+simplemente una matriz de enteros.
+
+11
+00:00:40,434 --> 00:00:44,636
+Durante la encapsulación, la clave
+pública y valores aleatorios permiten
+
+12
+00:00:44,636 --> 00:00:49,654
+generar un secreto compartido junto con
+el encapsulado. Solo se transmite este
+
+13
+00:00:49,654 --> 00:00:51,254
+último.
+
+14
+00:00:51,254 --> 00:00:55,309
+La decapsulación comprueba internamente
+el criptograma. Si está modificado,
+
+15
+00:00:55,309 --> 00:01:00,327
+genera un secreto sustituto: rechazo
+implícito, no un mensaje de error que
+
+16
+00:01:00,327 --> 00:01:01,927
+revele detalles.
+
+17
+00:01:01,927 --> 00:01:06,945
+El estándar define tres conjuntos de
+parámetros. A mayor nivel, aumenta el
+
+18
+00:01:06,945 --> 00:01:12,780
+tamaño de las claves y del encapsulado.
+Los secretos miden siempre treinta y dos
+
+19
+00:01:12,780 --> 00:01:14,380
+bytes.
+
+20
+00:01:14,380 --> 00:01:19,807
+ML-KEM no autentica identidades por sí
+solo. Hay que integrarlo en un protocolo
+
+21
+00:01:19,807 --> 00:01:24,009
+autenticado y usar las claves derivadas
+con un cifrado simétrico.

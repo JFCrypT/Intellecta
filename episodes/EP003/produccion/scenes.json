@@ -1,0 +1,50 @@
+[
+  [
+    "01 / CAOS",
+    "¿Predecible para siempre?",
+    [
+      "Un sistema puede ser determinista",
+      "y perder predictibilidad práctica."
+    ]
+  ],
+  [
+    "02 / MODELO",
+    "Tres variables, tres ecuaciones",
+    [
+      "Parámetros clásicos de Lorenz.",
+      "Un modelo simplificado de convección."
+    ]
+  ],
+  [
+    "03 / FASE",
+    "La mariposa de Lorenz",
+    [
+      "Cada punto es el estado (x, y, z).",
+      "Proyección en el plano x–z."
+    ]
+  ],
+  [
+    "04 / EXPERIMENTO",
+    "Dos estados casi iguales",
+    [
+      "Mismos parámetros y ecuaciones.",
+      "Solo cambia x inicial en 0,000001."
+    ]
+  ],
+  [
+    "05 / DIVERGENCIA",
+    "La pequeña diferencia crece",
+    [
+      "Distancia euclídea entre estados.",
+      "No crece uniformemente en el tiempo."
+    ]
+  ],
+  [
+    "06 / INTERPRETACIÓN",
+    "Determinismo no es certeza",
+    [
+      "El ejemplo no predice el clima real.",
+      "Ilustra sensibilidad a condiciones iniciales."
+    ]
+  ]
+]

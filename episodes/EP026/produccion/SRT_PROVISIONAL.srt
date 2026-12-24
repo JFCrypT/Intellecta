@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:04,202
+¿Por qué separar redes en una
+instalación? La segmentación organiza
+
+2
+00:00:04,202 --> 00:00:10,037
+los sistemas según su función y riesgo,
+en vez de permitir que todos los
+
+3
+00:00:10,037 --> 00:00:12,198
+dispositivos se comuniquen con todos.
+
+4
+00:00:12,198 --> 00:00:17,216
+Una zona agrupa activos con requisitos
+comunes de seguridad. Este ejemplo es
+
+5
+00:00:17,216 --> 00:00:21,162
+abstracto: oficina, servicios de
+intercambio y operación, sin representar
+
+6
+00:00:21,162 --> 00:00:23,731
+la red real de una planta.
+
+7
+00:00:23,731 --> 00:00:27,933
+Un conducto organiza las comunicaciones
+entre zonas. Se definen intercambios
+
+8
+00:00:27,933 --> 00:00:32,543
+necesarios, se aplican controles
+adecuados y se vigilan los flujos según
+
+9
+00:00:32,543 --> 00:00:34,704
+el diseño y los riesgos.
+
+10
+00:00:34,704 --> 00:00:38,906
+En este ejemplo conceptual, gestión
+consulta información de producción a
+
+11
+00:00:38,906 --> 00:00:43,924
+través de una zona intermedia. No se
+presupone acceso directo a dispositivos
+
+12
+00:00:43,924 --> 00:00:45,524
+de campo.
+
+13
+00:00:45,524 --> 00:00:50,134
+¿Alcanza dividir la red? No. La
+segmentación debe combinarse con control
+
+14
+00:00:50,134 --> 00:00:54,744
+de acceso, mantenimiento, supervisión y
+pruebas. Un diagrama no demuestra que
+
+15
+00:00:54,744 --> 00:00:56,344
+los controles funcionen.
+
+16
+00:00:56,344 --> 00:01:01,362
+La arquitectura concreta se diseña para
+cada instalación. El objetivo es limitar
+
+17
+00:01:01,362 --> 00:01:05,200
+comunicaciones innecesarias, preservar
+la función segura y verificar el
+
+18
+00:01:05,200 --> 00:01:07,687
+comportamiento bajo las condiciones
+previstas.

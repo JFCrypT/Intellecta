@@ -1,0 +1,85 @@
+1
+00:00:00,000 --> 00:00:04,202
+¿Cómo intercambian información un
+controlador y una aplicación? Modbus y
+
+2
+00:00:04,202 --> 00:00:07,996
+OPC UA ofrecen mecanismos de
+comunicación industrial, pero organizan
+
+3
+00:00:07,996 --> 00:00:10,974
+los datos y servicios de maneras
+diferentes.
+
+4
+00:00:10,974 --> 00:00:15,584
+Modbus usa solicitudes y respuestas. En
+un ejemplo didáctico, un cliente
+
+5
+00:00:15,584 --> 00:00:20,602
+consulta un registro y el servidor
+devuelve su valor, cuyo significado debe
+
+6
+00:00:20,602 --> 00:00:22,202
+conocer la aplicación.
+
+7
+00:00:22,202 --> 00:00:28,445
+El valor del registro no explica por sí
+mismo qué significa. Si el mapa ficticio
+
+8
+00:00:28,445 --> 00:00:33,463
+define una escala de cero coma uno por
+ciento, seiscientos cuarenta representa
+
+9
+00:00:33,463 --> 00:00:35,624
+sesenta y cuatro por ciento.
+
+10
+00:00:35,624 --> 00:00:39,826
+OPC UA permite modelar información
+mediante nodos, relaciones y servicios.
+
+11
+00:00:39,826 --> 00:00:45,253
+Una variable de nivel puede tener tipos
+y propiedades; un cliente puede explorar
+
+12
+00:00:45,253 --> 00:00:47,414
+la estructura según lo implementado.
+
+13
+00:00:47,414 --> 00:00:51,616
+Modbus clásico no proporciona
+autenticación ni cifrado por sí mismo;
+
+14
+00:00:51,616 --> 00:00:57,043
+existe un perfil Modbus Security. OPC UA
+ofrece mecanismos de seguridad, pero la
+
+15
+00:00:57,043 --> 00:01:00,837
+protección depende de configuración,
+perfiles y controles del sistema.
+
+16
+00:01:00,837 --> 00:01:06,672
+No hay un ganador universal. Se elige
+según los equipos, el significado de los
+
+17
+00:01:06,672 --> 00:01:11,690
+datos y las necesidades de comunicación
+y seguridad; luego se prueba la
+
+18
+00:01:11,690 --> 00:01:13,290
+interoperabilidad.

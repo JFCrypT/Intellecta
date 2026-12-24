@@ -1,0 +1,128 @@
+[
+  {
+    "scene": 1,
+    "text": "Las teorías de Yang Mills son centrales en física de partículas. El problema",
+    "subtitle": "Las teorías de Yang Mills son centrales\nen física de partículas. El problema",
+    "start_ms": 0,
+    "end_ms": 5532
+  },
+  {
+    "scene": 1,
+    "text": "matemático pide construir rigurosamente una teoría cuántica y demostrar una",
+    "subtitle": "matemático pide construir rigurosamente\nuna teoría cuántica y demostrar una",
+    "start_ms": 5532,
+    "end_ms": 9787
+  },
+  {
+    "scene": 1,
+    "text": "propiedad sorprendente.",
+    "subtitle": "propiedad sorprendente.",
+    "start_ms": 9787,
+    "end_ms": 11387
+  },
+  {
+    "scene": 2,
+    "text": "Estas teorías se basan en simetrías gauge locales. Una descripción puede",
+    "subtitle": "Estas teorías se basan en simetrías\ngauge locales. Una descripción puede",
+    "start_ms": 11387,
+    "end_ms": 16068
+  },
+  {
+    "scene": 2,
+    "text": "cambiar de punto a punto sin cambiar las cantidades físicas observables. El",
+    "subtitle": "cambiar de punto a punto sin cambiar las\ncantidades físicas observables. El",
+    "start_ms": 16068,
+    "end_ms": 21174
+  },
+  {
+    "scene": 2,
+    "text": "dibujo es esquemático.",
+    "subtitle": "dibujo es esquemático.",
+    "start_ms": 21174,
+    "end_ms": 22774
+  },
+  {
+    "scene": 3,
+    "text": "El campo de conexión tiene una curvatura. A diferencia del caso",
+    "subtitle": "El campo de conexión tiene una\ncurvatura. A diferencia del caso",
+    "start_ms": 22774,
+    "end_ms": 27455
+  },
+  {
+    "scene": 3,
+    "text": "abeliano, aparece un término cuadrático que expresa la estructura no conmutativa",
+    "subtitle": "abeliano, aparece un término cuadrático\nque expresa la estructura no conmutativa",
+    "start_ms": 27455,
+    "end_ms": 32136
+  },
+  {
+    "scene": 3,
+    "text": "del grupo.",
+    "subtitle": "del grupo.",
+    "start_ms": 32136,
+    "end_ms": 33736
+  },
+  {
+    "scene": 4,
+    "text": "Al pasar a la teoría cuántica, se espera un espectro con un vacío y una",
+    "subtitle": "Al pasar a la teoría cuántica, se espera\nun espectro con un vacío y una",
+    "start_ms": 33736,
+    "end_ms": 40119
+  },
+  {
+    "scene": 4,
+    "text": "separación positiva antes de las excitaciones. Esa separación se denomina",
+    "subtitle": "separación positiva antes de las\nexcitaciones. Esa separación se denomina",
+    "start_ms": 40119,
+    "end_ms": 44374
+  },
+  {
+    "scene": 4,
+    "text": "brecha de masa.",
+    "subtitle": "brecha de masa.",
+    "start_ms": 44374,
+    "end_ms": 45974
+  },
+  {
+    "scene": 5,
+    "text": "Las simulaciones en redes ofrecen evidencia, pero eso no constituye una",
+    "subtitle": "Las simulaciones en redes ofrecen\nevidencia, pero eso no constituye una",
+    "start_ms": 45974,
+    "end_ms": 50655
+  },
+  {
+    "scene": 5,
+    "text": "demostración en el continuo. Hay que justificar el límite y controlar los",
+    "subtitle": "demostración en el continuo. Hay que\njustificar el límite y controlar los",
+    "start_ms": 50655,
+    "end_ms": 55761
+  },
+  {
+    "scene": 5,
+    "text": "objetos matemáticos involucrados.",
+    "subtitle": "objetos matemáticos involucrados.",
+    "start_ms": 55761,
+    "end_ms": 57594
+  },
+  {
+    "scene": 6,
+    "text": "El enunciado de Clay exige construir una teoría cuántica de Yang Mills no trivial",
+    "subtitle": "El enunciado de Clay exige construir una\nteoría cuántica de Yang Mills no trivial",
+    "start_ms": 57594,
+    "end_ms": 63551
+  },
+  {
+    "scene": 6,
+    "text": "en cuatro dimensiones para cada grupo compacto simple y demostrar una brecha",
+    "subtitle": "en cuatro dimensiones para cada grupo\ncompacto simple y demostrar una brecha",
+    "start_ms": 63551,
+    "end_ms": 68657
+  },
+  {
+    "scene": 6,
+    "text": "positiva. La resolución general sigue abierta.",
+    "subtitle": "positiva. La resolución general sigue\nabierta.",
+    "start_ms": 68657,
+    "end_ms": 71213
+  }
+]

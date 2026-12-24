@@ -1,0 +1,85 @@
+1
+00:00:00,000 --> 00:00:04,255
+La conjetura de Hodge enfrenta una
+pregunta profunda: ¿cuánta información
+
+2
+00:00:04,255 --> 00:00:08,199
+topológica de ciertas variedades
+algebraicas puede describirse mediante
+
+3
+00:00:08,199 --> 00:00:09,799
+ecuaciones?
+
+4
+00:00:09,799 --> 00:00:14,905
+Se parte de una variedad proyectiva
+compleja y lisa. Aquí un esquema
+
+5
+00:00:14,905 --> 00:00:19,160
+bidimensional ilustra un conjunto
+definido por un polinomio. No está
+
+6
+00:00:19,160 --> 00:00:21,438
+representando toda su geometría
+compleja.
+
+7
+00:00:21,438 --> 00:00:25,327
+La cohomología organiza información
+global. La descomposición de Hodge
+
+8
+00:00:25,327 --> 00:00:30,433
+separa las clases complejas según pares
+de grados. En particular, nos interesan
+
+9
+00:00:30,433 --> 00:00:33,412
+clases racionales de tipo p coma p.
+
+10
+00:00:33,412 --> 00:00:38,518
+Por otro lado, los ciclos algebraicos se
+construyen a partir de subvariedades
+
+11
+00:00:38,518 --> 00:00:44,050
+dadas por ecuaciones. Un divisor sobre
+una variedad lisa aporta una clase de
+
+12
+00:00:44,050 --> 00:00:45,752
+tipo uno coma uno.
+
+13
+00:00:45,752 --> 00:00:51,284
+En el plano proyectivo complejo, la
+clase de una recta proyectiva genera la
+
+14
+00:00:51,284 --> 00:00:56,390
+cohomología racional en grado dos. Es un
+ejemplo sencillo conocido, no la
+
+15
+00:00:56,390 --> 00:00:58,092
+solución del problema general.
+
+16
+00:00:58,092 --> 00:01:03,624
+La conjetura pide que toda clase
+racional de tipo p coma p sea
+
+17
+00:01:03,624 --> 00:01:08,730
+combinación racional de clases de ciclos
+algebraicos de codimensión p. Hay casos
+
+18
+00:01:08,730 --> 00:01:12,134
+demostrados, pero Clay mantiene abierta
+la conjetura general.

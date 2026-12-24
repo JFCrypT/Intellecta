@@ -1,0 +1,50 @@
+[
+  [
+    "01 / BÚSQUEDA",
+    "Encontrar sin recorrer todo",
+    [
+      "Buscar 29 en una lista ordenada.",
+      "Reducimos el intervalo a la mitad."
+    ]
+  ],
+  [
+    "02 / PRECONDICIÓN",
+    "Primero, ordenar",
+    [
+      "Cada comparación descarta valores",
+      "solo si la lista ya está ordenada."
+    ]
+  ],
+  [
+    "03 / ITERACIÓN 1",
+    "Comparar el punto medio",
+    [
+      "29 > 15: se descarta el tramo inicial.",
+      "La búsqueda continúa a la derecha."
+    ]
+  ],
+  [
+    "04 / ITERACIÓN 2",
+    "Repetir en la mitad",
+    [
+      "23 y luego 27 son menores que 29.",
+      "Avanzamos el límite inferior."
+    ]
+  ],
+  [
+    "05 / RESULTADO",
+    "El elemento coincide",
+    [
+      "Cuatro comparaciones en este ejemplo.",
+      "Posición 14, índices desde cero."
+    ]
+  ],
+  [
+    "06 / COSTO",
+    "¿Y con un millón?",
+    [
+      "Peor caso: ⌊log₂ n⌋ + 1.",
+      "Requiere acceso directo y datos ordenados."
+    ]
+  ]
+]

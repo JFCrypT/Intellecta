@@ -1,0 +1,114 @@
+[
+  {
+    "scene": 1,
+    "text": "Imaginá un depósito cuyo nivel real es aproximadamente constante, pero el",
+    "subtitle": "Imaginá un depósito cuyo nivel real es\naproximadamente constante, pero el",
+    "start_ms": 0,
+    "end_ms": 5139
+  },
+  {
+    "scene": 1,
+    "text": "sensor oscila. ¿Cómo podés estimar el nivel sin seguir cada fluctuación de la",
+    "subtitle": "sensor oscila. ¿Cómo podés estimar el\nnivel sin seguir cada fluctuación de la",
+    "start_ms": 5139,
+    "end_ms": 11167
+  },
+  {
+    "scene": 1,
+    "text": "medición?",
+    "subtitle": "medición?",
+    "start_ms": 11167,
+    "end_ms": 12667
+  },
+  {
+    "scene": 2,
+    "text": "El modelo escalar supone una evolución aleatoria lenta del nivel. La medición",
+    "subtitle": "El modelo escalar supone una evolución\naleatoria lenta del nivel. La medición",
+    "start_ms": 12667,
+    "end_ms": 18251
+  },
+  {
+    "scene": 2,
+    "text": "agrega ruido. Las varianzas Q y R representan incertidumbre del modelo y",
+    "subtitle": "agrega ruido. Las varianzas Q y R\nrepresentan incertidumbre del modelo y",
+    "start_ms": 18251,
+    "end_ms": 23835
+  },
+  {
+    "scene": 2,
+    "text": "del sensor.",
+    "subtitle": "del sensor.",
+    "start_ms": 23835,
+    "end_ms": 25335
+  },
+  {
+    "scene": 3,
+    "text": "Antes de incorporar la medición, se predice el nivel con el modelo. La",
+    "subtitle": "Antes de incorporar la medición, se\npredice el nivel con el modelo. La",
+    "start_ms": 25335,
+    "end_ms": 31363
+  },
+  {
+    "scene": 3,
+    "text": "incertidumbre aumenta con la varianza del proceso.",
+    "subtitle": "incertidumbre aumenta con la varianza\ndel proceso.",
+    "start_ms": 31363,
+    "end_ms": 34725
+  },
+  {
+    "scene": 4,
+    "text": "La ganancia de Kalman pondera la innovación, que es la medición menos la",
+    "subtitle": "La ganancia de Kalman pondera la\ninnovación, que es la medición menos la",
+    "start_ms": 34725,
+    "end_ms": 40753
+  },
+  {
+    "scene": 4,
+    "text": "predicción. Si el sensor es muy incierto, la ganancia disminuye.",
+    "subtitle": "predicción. Si el sensor es muy\nincierto, la ganancia disminuye.",
+    "start_ms": 40753,
+    "end_ms": 45448
+  },
+  {
+    "scene": 5,
+    "text": "El ciclo se repite con cada dato. En este ejemplo sintético la estimación",
+    "subtitle": "El ciclo se repite con cada dato. En\neste ejemplo sintético la estimación",
+    "start_ms": 45448,
+    "end_ms": 51476
+  },
+  {
+    "scene": 5,
+    "text": "resulta más cercana al nivel real que las mediciones individuales, sin usar",
+    "subtitle": "resulta más cercana al nivel real que\nlas mediciones individuales, sin usar",
+    "start_ms": 51476,
+    "end_ms": 57060
+  },
+  {
+    "scene": 5,
+    "text": "datos futuros.",
+    "subtitle": "datos futuros.",
+    "start_ms": 57060,
+    "end_ms": 58560
+  },
+  {
+    "scene": 6,
+    "text": "La corrección reduce la covarianza de error. La calidad depende del modelo y",
+    "subtitle": "La corrección reduce la covarianza de\nerror. La calidad depende del modelo y",
+    "start_ms": 58560,
+    "end_ms": 64588
+  },
+  {
+    "scene": 6,
+    "text": "las varianzas elegidas; con hipótesis equivocadas no podemos garantizar la",
+    "subtitle": "las varianzas elegidas; con hipótesis\nequivocadas no podemos garantizar la",
+    "start_ms": 64588,
+    "end_ms": 69283
+  },
+  {
+    "scene": 6,
+    "text": "estimación.",
+    "subtitle": "estimación.",
+    "start_ms": 69283,
+    "end_ms": 70783
+  }
+]

@@ -1,0 +1,90 @@
+1
+00:00:00,000 --> 00:00:04,610
+¿Qué diferencia hay entre una
+computadora que administra datos y otra
+
+2
+00:00:04,610 --> 00:00:09,628
+que controla una máquina? Las dos
+procesan información; pero en la segunda
+
+3
+00:00:09,628 --> 00:00:11,228
+hay consecuencias físicas.
+
+4
+00:00:11,228 --> 00:00:16,246
+En tecnologías de la información, una
+aplicación registra una orden, la guarda
+
+5
+00:00:16,246 --> 00:00:21,264
+en una base de datos y permite
+consultarla. Su objetivo principal es
+
+6
+00:00:21,264 --> 00:00:23,017
+procesar y proteger información.
+
+7
+00:00:23,017 --> 00:00:28,035
+En tecnología operacional, un sensor
+mide el nivel de un tanque. El
+
+8
+00:00:28,035 --> 00:00:33,462
+controlador recibe esa medida, toma una
+decisión y actúa sobre una válvula. El
+
+9
+00:00:33,462 --> 00:00:36,031
+nivel cambia y vuelve a medirse.
+
+10
+00:00:36,031 --> 00:00:39,221
+En ambos ámbitos necesitamos
+confidencialidad, integridad y
+
+11
+00:00:39,221 --> 00:00:43,330
+disponibilidad. Una medida incorrecta
+puede generar una decisión equivocada;
+
+12
+00:00:43,330 --> 00:00:47,532
+interrumpir el control puede tener
+efectos sobre personas, equipos y
+
+13
+00:00:47,532 --> 00:00:49,132
+ambiente.
+
+14
+00:00:49,132 --> 00:00:54,559
+No conviene asumir que una práctica
+válida en una oficina se puede copiar
+
+15
+00:00:54,559 --> 00:00:57,945
+directamente en planta. Una
+actualización requiere evaluar el
+
+16
+00:00:57,945 --> 00:01:02,147
+riesgo, el estado del proceso y una
+ventana de mantenimiento.
+
+17
+00:01:02,147 --> 00:01:06,349
+La integración permite usar datos de
+producción para tomar mejores
+
+18
+00:01:06,349 --> 00:01:11,367
+decisiones. La clave es entender qué
+controla cada sistema y proteger la
+
+19
+00:01:11,367 --> 00:01:15,569
+continuidad y seguridad del proceso, no
+enfrentar IT contra OT.

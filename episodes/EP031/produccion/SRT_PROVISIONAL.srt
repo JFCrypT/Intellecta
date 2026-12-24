@@ -1,0 +1,89 @@
+1
+00:00:00,000 --> 00:00:03,806
+Una señal eléctrica puede contener
+frecuencias mezcladas. ¿Cómo
+
+2
+00:00:03,806 --> 00:00:08,945
+seleccionamos unas sin eliminar las
+otras? Vamos a observar cuatro filtros,
+
+3
+00:00:08,945 --> 00:00:12,307
+tanto en el tiempo como en frecuencia.
+
+4
+00:00:12,307 --> 00:00:18,335
+Representamos la entrada como la suma de
+tres senoidales de igual amplitud. El
+
+5
+00:00:18,335 --> 00:00:23,474
+espectro muestra tres componentes. Cada
+filtro modifica sus amplitudes y fases.
+
+6
+00:00:23,474 --> 00:00:29,502
+El pasa bajos atenúa frecuencias altas.
+Con este corte, la componente de veinte
+
+7
+00:00:29,502 --> 00:00:34,641
+hertz domina la salida. Las otras no
+desaparecen completamente porque el
+
+8
+00:00:34,641 --> 00:00:37,114
+filtro es realista, no ideal.
+
+9
+00:00:37,114 --> 00:00:43,142
+El pasa altos hace lo contrario: atenúa
+las frecuencias bajas. La señal de
+
+10
+00:00:43,142 --> 00:00:46,059
+quinientos hertz domina ahora la
+respuesta.
+
+11
+00:00:46,059 --> 00:00:52,532
+Si conectamos un pasa altos y un pasa
+bajos en cascada, sus transferencias se
+
+12
+00:00:52,532 --> 00:00:57,671
+multiplican. Con los cortes elegidos, la
+componente de cien hertz pasa
+
+13
+00:00:57,671 --> 00:00:59,171
+preferentemente.
+
+14
+00:00:59,171 --> 00:01:04,755
+En cambio, para rechazar una banda,
+combinamos ramas en paralelo mediante un
+
+15
+00:01:04,755 --> 00:01:11,228
+sumador. Se atenúa la región central. No
+se suman los módulos: cada rama tiene
+
+16
+00:01:11,228 --> 00:01:12,728
+una fase.
+
+17
+00:01:12,728 --> 00:01:18,312
+El filtrado cambia forma de onda y
+espectro. Aumentar el orden puede
+
+18
+00:01:18,312 --> 00:01:23,451
+mejorar la selectividad, con mayor
+complejidad y desfase. El diseño exige
+
+19
+00:01:23,451 --> 00:01:25,924
+medir o calcular ambos efectos.

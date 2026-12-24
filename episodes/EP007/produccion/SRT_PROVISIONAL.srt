@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:05,532
+Al entrenar un modelo queremos reducir
+una función de pérdida. El descenso por
+
+2
+00:00:05,532 --> 00:00:10,638
+gradiente actualiza sus parámetros
+usando la dirección en la que la pérdida
+
+3
+00:00:10,638 --> 00:00:12,238
+disminuye localmente.
+
+4
+00:00:12,238 --> 00:00:17,344
+Consideremos una pérdida muy sencilla,
+el cuadrado de la diferencia entre el
+
+5
+00:00:17,344 --> 00:00:23,727
+parámetro y dos. Su mínimo vale cero y
+se alcanza cuando el parámetro vale dos.
+
+6
+00:00:23,727 --> 00:00:28,833
+La derivada vale dos por el parámetro
+menos dos. Restamos esa derivada
+
+7
+00:00:28,833 --> 00:00:32,663
+multiplicada por una tasa de
+aprendizaje. En varias dimensiones
+
+8
+00:00:32,663 --> 00:00:34,365
+usamos el vector gradiente.
+
+9
+00:00:34,365 --> 00:00:40,322
+Empezamos en menos uno con tasa cero
+coma dos. Primero llegamos a cero coma
+
+10
+00:00:40,322 --> 00:00:46,279
+dos, después a cero coma noventa y dos.
+Las iteraciones se acercan al mínimo.
+
+11
+00:00:46,279 --> 00:00:51,385
+Pero un paso demasiado grande puede
+sobrepasarlo. Con cero coma nueve, la
+
+12
+00:00:51,385 --> 00:00:56,066
+trayectoria oscila y converge
+lentamente. Con uno coma uno, se aleja
+
+13
+00:00:56,066 --> 00:00:57,666
+cada vez más.
+
+14
+00:00:57,666 --> 00:01:02,347
+En este ejemplo la condición de
+convergencia es una tasa estrictamente
+
+15
+00:01:02,347 --> 00:01:07,879
+entre cero y uno. Para problemas reales
+esa condición depende de la superficie
+
+16
+00:01:07,879 --> 00:01:09,479
+de pérdida.

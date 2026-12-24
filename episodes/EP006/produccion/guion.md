@@ -1,15 +1,8 @@
-# Encontrar un dato sin mirar todos
+# EP006 · Guion v1.0 candidato
 
-**Gancho visual:** Una fila ordenada se reduce a la mitad.
-
-## Narración propuesta
-
-¿Buscarías un nombre en una guía leyendo todas sus páginas? Si los datos están ordenados, podés comparar con el elemento del medio y descartar media lista. Repetís la operación hasta encontrarlo o comprobar que no existe. Con un millón de elementos, unas veinte comparaciones pueden alcanzar. Eso es búsqueda binaria: el número de pasos crece logarítmicamente. La condición esencial es que los datos permitan ese acceso y estén ordenados.
-
-## Animación
-
-Animar un vector ordenado y el intervalo decreciente; contrastar búsqueda lineal.
-
-## Estado
-
-Borrador editorial; requiere revisión científica, storyboard, voz, mezcla, render y QA. No es un video final.
+| 1 | Imaginá buscar un número en una lista ordenada. La búsqueda binaria no necesita recorrer uno por uno los elementos, porque aprovecha el orden. |
+| 2 | Usaremos dieciséis números impares, desde uno hasta treinta y uno, y buscaremos veintinueve. Cada paso compara el elemento central del intervalo todavía posible. |
+| 3 | Con índices desde cero, el primer punto medio es siete: el valor es quince. Como veintinueve es mayor, descartamos todo hasta ese punto. |
+| 4 | El nuevo medio vale veintitrés. Tenemos que avanzar otra vez a la derecha. Después aparece veintisiete, también menor que el número buscado. |
+| 5 | En el cuarto paso encontramos veintinueve, en la posición catorce. Si el intervalo quedara vacío, sabríamos que el elemento no aparece. |
+| 6 | En el peor caso el número de comparaciones crece logarítmicamente: para un millón de elementos, como máximo veinte comparaciones de valores. Pero el arreglo ya tiene que estar ordenado. |

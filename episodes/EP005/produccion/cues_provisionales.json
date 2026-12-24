@@ -1,0 +1,121 @@
+[
+  {
+    "scene": 1,
+    "text": "Un microcontrolador recibe señales físicas en instantes discretos. Si medís",
+    "subtitle": "Un microcontrolador recibe señales\nfísicas en instantes discretos. Si medís",
+    "start_ms": 0,
+    "end_ms": 4695
+  },
+  {
+    "scene": 1,
+    "text": "demasiado lentamente, una frecuencia alta puede parecer otra frecuencia",
+    "subtitle": "demasiado lentamente, una frecuencia\nalta puede parecer otra frecuencia",
+    "start_ms": 4695,
+    "end_ms": 8945
+  },
+  {
+    "scene": 1,
+    "text": "distinta. Veámoslo.",
+    "subtitle": "distinta. Veámoslo.",
+    "start_ms": 8945,
+    "end_ms": 10445
+  },
+  {
+    "scene": 2,
+    "text": "Tomamos doce muestras por segundo de una señal senoidal de tres hertz. La",
+    "subtitle": "Tomamos doce muestras por segundo de una\nseñal senoidal de tres hertz. La",
+    "start_ms": 10445,
+    "end_ms": 16473
+  },
+  {
+    "scene": 2,
+    "text": "secuencia conserva información suficiente para reconstruirla bajo las",
+    "subtitle": "secuencia conserva información\nsuficiente para reconstruirla bajo las",
+    "start_ms": 16473,
+    "end_ms": 20307
+  },
+  {
+    "scene": 2,
+    "text": "condiciones ideales del teorema de muestreo.",
+    "subtitle": "condiciones ideales del teorema de\nmuestreo.",
+    "start_ms": 20307,
+    "end_ms": 23224
+  },
+  {
+    "scene": 3,
+    "text": "Pero si la frecuencia sube a quince hertz, obtenemos exactamente las mismas",
+    "subtitle": "Pero si la frecuencia sube a quince\nhertz, obtenemos exactamente las mismas",
+    "start_ms": 23224,
+    "end_ms": 28808
+  },
+  {
+    "scene": 3,
+    "text": "muestras. La razón es que quince menos doce es tres.",
+    "subtitle": "muestras. La razón es que quince menos\ndoce es tres.",
+    "start_ms": 28808,
+    "end_ms": 33503
+  },
+  {
+    "scene": 4,
+    "text": "La frecuencia observable se pliega al intervalo entre cero y la mitad de la",
+    "subtitle": "La frecuencia observable se pliega al\nintervalo entre cero y la mitad de la",
+    "start_ms": 33503,
+    "end_ms": 39976
+  },
+  {
+    "scene": 4,
+    "text": "frecuencia de muestreo. Aumentar la frecuencia física no garantiza que la",
+    "subtitle": "frecuencia de muestreo. Aumentar la\nfrecuencia física no garantiza que la",
+    "start_ms": 39976,
+    "end_ms": 45115
+  },
+  {
+    "scene": 4,
+    "text": "secuencia cambie.",
+    "subtitle": "secuencia cambie.",
+    "start_ms": 45115,
+    "end_ms": 46615
+  },
+  {
+    "scene": 5,
+    "text": "Para reconstrucción ideal de una señal limitada en banda, el muestreo debe",
+    "subtitle": "Para reconstrucción ideal de una señal\nlimitada en banda, el muestreo debe",
+    "start_ms": 46615,
+    "end_ms": 52199
+  },
+  {
+    "scene": 5,
+    "text": "superar el doble de su máxima frecuencia. Un filtro antialias",
+    "subtitle": "superar el doble de su máxima\nfrecuencia. Un filtro antialias",
+    "start_ms": 52199,
+    "end_ms": 56894
+  },
+  {
+    "scene": 5,
+    "text": "analógico atenúa componentes fuera de banda.",
+    "subtitle": "analógico atenúa componentes fuera de\nbanda.",
+    "start_ms": 56894,
+    "end_ms": 59811
+  },
+  {
+    "scene": 6,
+    "text": "En control, el filtro puede introducir desfase y alterar la estabilidad. Hay",
+    "subtitle": "En control, el filtro puede introducir\ndesfase y alterar la estabilidad. Hay",
+    "start_ms": 59811,
+    "end_ms": 65395
+  },
+  {
+    "scene": 6,
+    "text": "que comprobar el lazo completo. Muestreo y filtrado no se eligen de manera",
+    "subtitle": "que comprobar el lazo completo. Muestreo\ny filtrado no se eligen de manera",
+    "start_ms": 65395,
+    "end_ms": 71423
+  },
+  {
+    "scene": 6,
+    "text": "aislada.",
+    "subtitle": "aislada.",
+    "start_ms": 71423,
+    "end_ms": 72923
+  }
+]

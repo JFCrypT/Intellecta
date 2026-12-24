@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:05,018
+¿Cómo supervisar dos instalaciones desde
+un mismo lugar? Un sistema SCADA permite
+
+2
+00:00:05,018 --> 00:00:09,220
+adquirir datos, visualizar estados y
+realizar acciones de supervisión sobre
+
+3
+00:00:09,220 --> 00:00:10,820
+procesos distribuidos.
+
+4
+00:00:10,820 --> 00:00:16,247
+El sensor mide una magnitud física. Un
+PLC o una unidad terminal remota
+
+5
+00:00:16,247 --> 00:00:21,265
+adquiere esa información y la comunica
+al sistema supervisor, que la presenta
+
+6
+00:00:21,265 --> 00:00:22,865
+al operador.
+
+7
+00:00:22,865 --> 00:00:28,292
+En este ejemplo, el PLC mantiene el
+nivel del tanque mediante control local.
+
+8
+00:00:28,292 --> 00:00:32,494
+SCADA puede recibir mediciones y enviar
+consignas autorizadas, sin ejecutar
+
+9
+00:00:32,494 --> 00:00:34,655
+necesariamente cada cálculo del lazo.
+
+10
+00:00:34,655 --> 00:00:39,265
+La interfaz humana muestra valores
+actuales y tendencias. Una alarma indica
+
+11
+00:00:39,265 --> 00:00:43,875
+una condición que requiere atención
+conforme a sus reglas; no es
+
+12
+00:00:43,875 --> 00:00:45,475
+automáticamente una avería.
+
+13
+00:00:45,475 --> 00:00:50,902
+¿Puede el operador cambiar la consigna?
+Sí, dentro de permisos y límites del
+
+14
+00:00:50,902 --> 00:00:55,920
+sistema. El controlador local aplica la
+lógica prevista y el operador verifica
+
+15
+00:00:55,920 --> 00:00:58,489
+el nuevo estado mediante las mediciones.
+
+16
+00:00:58,489 --> 00:01:03,099
+SCADA es una arquitectura de supervisión
+y adquisición, no simplemente una
+
+17
+00:01:03,099 --> 00:01:07,301
+pantalla. Su diseño depende de la
+instalación, los requisitos de
+
+18
+00:01:07,301 --> 00:01:10,279
+comunicación y las funciones de control
+necesarias.

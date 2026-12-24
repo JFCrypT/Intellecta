@@ -1,0 +1,90 @@
+1
+00:00:00,000 --> 00:00:04,202
+Una señal puede parecer complicada, pero
+¿qué frecuencias contiene? Fourier
+
+2
+00:00:04,202 --> 00:00:07,770
+permite representarla mediante
+componentes sinusoidales. Veamos un
+
+3
+00:00:07,770 --> 00:00:09,370
+ejemplo.
+
+4
+00:00:09,370 --> 00:00:15,613
+Sumamos dos ondas: una de ocho hercios y
+otra de veinticuatro, con la mitad de
+
+5
+00:00:15,613 --> 00:00:18,182
+amplitud. En el tiempo aparecen
+mezcladas.
+
+6
+00:00:18,182 --> 00:00:22,792
+Tomamos doscientas cincuenta y seis
+muestras en un segundo. La separación
+
+7
+00:00:22,792 --> 00:00:27,402
+entre frecuencias discretas es un
+hercio, y Nyquist está en ciento
+
+8
+00:00:27,402 --> 00:00:29,002
+veintiocho.
+
+9
+00:00:29,002 --> 00:00:33,002
+La transformada discreta compara las
+muestras con exponenciales complejas.
+
+10
+00:00:33,002 --> 00:00:37,204
+Cada índice corresponde a una
+frecuencia: ka por frecuencia de
+
+11
+00:00:37,204 --> 00:00:41,406
+muestreo, dividida por ene. La suma da
+magnitud y fase.
+
+12
+00:00:41,406 --> 00:00:46,833
+Pero calcular cada suma directamente es
+costoso. La FFT de base dos separa
+
+13
+00:00:46,833 --> 00:00:51,443
+índices pares e impares y combina
+resultados parciales con factores de
+
+14
+00:00:51,443 --> 00:00:53,043
+fase.
+
+15
+00:00:53,043 --> 00:00:58,878
+La DFT directa crece cuadráticamente. La
+FFT crece como ene por logaritmo de ene:
+
+16
+00:00:58,878 --> 00:01:01,856
+para grandes conjuntos, la diferencia es
+enorme.
+
+17
+00:01:01,856 --> 00:01:06,127
+Encontramos dos picos, exactamente ocho
+y veinticuatro hercios. La transformada
+
+18
+00:01:06,127 --> 00:01:10,329
+inversa recupera la señal. Así podemos
+analizar vibraciones, comunicaciones y
+
+19
+00:01:10,329 --> 00:01:11,929
+mediciones.

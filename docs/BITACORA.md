@@ -4,6 +4,12 @@ Registro cronológico de hitos, incidencias, correcciones, aprobaciones y verifi
 
 ## Entradas nuevas
 
+### 24/12/2026, 18:42 AR — 12 ciclos presentados
+
+36 videos y CS020 preproducidos y presentados para aprobación explícita en 12 PDF de ciclos (228 páginas/fotogramas, imagen original exacta). Manifiesto docs/APROBACION_VISUAL_LOTES_20261224.json. EP038 AES v1.2 aprobado y único activo en producción de voz. No se publica nada nuevo ni se da por satisfecho QA final por la presentación. EP024 pendiente de ejecución Lean nativa adicional antes de final.
+
+Entrega de 12 PDF con imágenes exactas; las fuentes textuales y manifiestos se integran, no medios.
+
 ### 24/12/2026, 18:32 AR — Preproducción en tandas
 
 El propietario (18:30:16 AR) autorizó preparar en paralelo todos los fotogramas de episodios pendientes y la ficha nueva CS020 para aprobación en tandas. Esta excepción sustituye temporalmente la prohibición de preproducción paralela: se limita a investigación, guion, modelo, renderer, SRT provisional, fotogramas y QA previo. La aprobación es por ID, versión y manifiesto SHA; las piezas previamente aprobadas sin cambios no necesitan nueva aprobación. No producir voz, música ni montaje final de piezas sin aprobación explícita. Mantener producción final y publicación secuenciales en el orden del catálogo 3+1, QA de cada final, recibos verificados por destino, archivo privado Drive por pieza una vez publicada en ambas redes y no duplicar. Los cambios materiales exigen reaprobación. Después de las aprobaciones, trabajar autónomamente hasta completar todos los ciclos; estimación orientativa 3–5 días, condicionada a capacidad, calidad y publicación, no SLA. Se mantiene EP038 como único video en producción final hasta su cierre.

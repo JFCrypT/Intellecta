@@ -1,0 +1,107 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo aproximamos la evolución de un sistema cuando no tenemos una solución",
+    "subtitle": "¿Cómo aproximamos la evolución de un\nsistema cuando no tenemos una solución",
+    "start_ms": 0,
+    "end_ms": 5018
+  },
+  {
+    "scene": 1,
+    "text": "exacta? Comparamos Euler y Runge Kutta de cuarto orden.",
+    "subtitle": "exacta? Comparamos Euler y Runge Kutta\nde cuarto orden.",
+    "start_ms": 5018,
+    "end_ms": 8812
+  },
+  {
+    "scene": 2,
+    "text": "Usamos la ecuación diferencial y prima igual a menos y, con condición inicial",
+    "subtitle": "Usamos la ecuación diferencial y prima\nigual a menos y, con condición inicial",
+    "start_ms": 8812,
+    "end_ms": 14239
+  },
+  {
+    "scene": 2,
+    "text": "uno. Como conocemos la solución exponencial exacta, podemos medir el",
+    "subtitle": "uno. Como conocemos la solución\nexponencial exacta, podemos medir el",
+    "start_ms": 14239,
+    "end_ms": 18441
+  },
+  {
+    "scene": 2,
+    "text": "error.",
+    "subtitle": "error.",
+    "start_ms": 18441,
+    "end_ms": 20041
+  },
+  {
+    "scene": 3,
+    "text": "Euler evalúa la pendiente inicial y avanza una distancia proporcional al",
+    "subtitle": "Euler evalúa la pendiente inicial y\navanza una distancia proporcional al",
+    "start_ms": 20041,
+    "end_ms": 24651
+  },
+  {
+    "scene": 3,
+    "text": "paso. Con medio segundo, el primer resultado es cero coma cinco.",
+    "subtitle": "paso. Con medio segundo, el primer\nresultado es cero coma cinco.",
+    "start_ms": 24651,
+    "end_ms": 29261
+  },
+  {
+    "scene": 4,
+    "text": "Runge Kutta usa cuatro pendientes: al inicio, dos estimaciones intermedias y",
+    "subtitle": "Runge Kutta usa cuatro pendientes: al\ninicio, dos estimaciones intermedias y",
+    "start_ms": 29261,
+    "end_ms": 33871
+  },
+  {
+    "scene": 4,
+    "text": "al final. Las combina con pesos uno, dos, dos y uno.",
+    "subtitle": "al final. Las combina con pesos uno,\ndos, dos y uno.",
+    "start_ms": 33871,
+    "end_ms": 38481
+  },
+  {
+    "scene": 5,
+    "text": "Mismo paso, distinta precisión. La curva verde sigue mucho mejor a la exacta. Al",
+    "subtitle": "Mismo paso, distinta precisión. La curva\nverde sigue mucho mejor a la exacta. Al",
+    "start_ms": 38481,
+    "end_ms": 44316
+  },
+  {
+    "scene": 5,
+    "text": "segundo dos, el error de Runge Kutta es mucho menor.",
+    "subtitle": "segundo dos, el error de Runge Kutta es\nmucho menor.",
+    "start_ms": 44316,
+    "end_ms": 48518
+  },
+  {
+    "scene": 6,
+    "text": "Reducir el paso reduce el error global: típicamente, Euler tiene orden uno y",
+    "subtitle": "Reducir el paso reduce el error global:\ntípicamente, Euler tiene orden uno y",
+    "start_ms": 48518,
+    "end_ms": 53945
+  },
+  {
+    "scene": 6,
+    "text": "Runge Kutta orden cuatro, bajo condiciones de suavidad.",
+    "subtitle": "Runge Kutta orden cuatro, bajo\ncondiciones de suavidad.",
+    "start_ms": 53945,
+    "end_ms": 57331
+  },
+  {
+    "scene": 7,
+    "text": "Pero Runge Kutta evalúa cuatro veces la función por paso. La elección depende de",
+    "subtitle": "Pero Runge Kutta evalúa cuatro veces la\nfunción por paso. La elección depende de",
+    "start_ms": 57331,
+    "end_ms": 63166
+  },
+  {
+    "scene": 7,
+    "text": "precisión, estabilidad y costo computacional.",
+    "subtitle": "precisión, estabilidad y costo\ncomputacional.",
+    "start_ms": 63166,
+    "end_ms": 65599
+  }
+]

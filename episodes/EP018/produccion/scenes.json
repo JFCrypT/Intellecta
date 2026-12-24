@@ -1,0 +1,50 @@
+[
+  [
+    "01 / POINCARÉ",
+    "¿Qué forma tiene el espacio?",
+    [
+      "Problema del milenio resuelto.",
+      "La pregunta es topológica."
+    ]
+  ],
+  [
+    "02 / SUPERFICIES",
+    "Un lazo que se contrae",
+    [
+      "En una esfera 2D, todo lazo",
+      "se puede deformar a un punto."
+    ]
+  ],
+  [
+    "03 / TORO",
+    "Un agujero lo cambia todo",
+    [
+      "Un lazo alrededor del agujero",
+      "no puede contraerse en el toro."
+    ]
+  ],
+  [
+    "04 / DIMENSIÓN 3",
+    "El enunciado verdadero",
+    [
+      "Variedad 3D cerrada y simplemente",
+      "conexa → homeomorfa a S³."
+    ]
+  ],
+  [
+    "05 / PRUEBA",
+    "El flujo de Ricci",
+    [
+      "Hamilton desarrolló el método.",
+      "Perelman completó el argumento."
+    ]
+  ],
+  [
+    "06 / RESULTADO",
+    "De conjetura a teorema",
+    [
+      "Preprints de 2002–2003.",
+      "Clay reconoce la resolución."
+    ]
+  ]
+]

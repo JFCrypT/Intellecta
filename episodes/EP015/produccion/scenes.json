@@ -1,0 +1,50 @@
+[
+  [
+    "01 / P VS NP",
+    "Encontrar vs verificar",
+    [
+      "Un problema de decisión.",
+      "¿Existe un camino que visita todo?"
+    ]
+  ],
+  [
+    "02 / GRAFO",
+    "Buscar un camino hamiltoniano",
+    [
+      "Visitar cada vértice una sola vez.",
+      "Solo se permiten aristas del grafo."
+    ]
+  ],
+  [
+    "03 / CERTIFICADO",
+    "Un candidato concreto",
+    [
+      "A → B → C → D → E → F",
+      "Comprobar cinco conexiones y seis vértices."
+    ]
+  ],
+  [
+    "04 / BÚSQUEDA",
+    "Las posibilidades crecen",
+    [
+      "6! = 720 permutaciones posibles.",
+      "No es una cota inferior de dificultad."
+    ]
+  ],
+  [
+    "05 / CLASES",
+    "P está contenido en NP",
+    [
+      "P: decidir en tiempo polinómico.",
+      "NP: certificar sí en tiempo polinómico."
+    ]
+  ],
+  [
+    "06 / FRONTERA",
+    "¿P es igual a NP?",
+    [
+      "Problema abierto según Clay.",
+      "NP no significa «no polinómico»."
+    ]
+  ]
+]

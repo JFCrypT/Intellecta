@@ -1,0 +1,114 @@
+[
+  {
+    "scene": 1,
+    "text": "Cuando conectás una fuente a un circuito, los elementos que almacenan",
+    "subtitle": "Cuando conectás una fuente a un\ncircuito, los elementos que almacenan",
+    "start_ms": 0,
+    "end_ms": 5139
+  },
+  {
+    "scene": 1,
+    "text": "energía determinan cómo evoluciona la tensión o la corriente. Comparemos tres",
+    "subtitle": "energía determinan cómo evoluciona la\ntensión o la corriente. Comparemos tres",
+    "start_ms": 5139,
+    "end_ms": 10278
+  },
+  {
+    "scene": 1,
+    "text": "circuitos serie ideales.",
+    "subtitle": "circuitos serie ideales.",
+    "start_ms": 10278,
+    "end_ms": 11862
+  },
+  {
+    "scene": 2,
+    "text": "En el circuito RC, la ley de mallas da R por C por la derivada de la tensión del",
+    "subtitle": "En el circuito RC, la ley de mallas da R\npor C por la derivada de la tensión del",
+    "start_ms": 11862,
+    "end_ms": 20557
+  },
+  {
+    "scene": 2,
+    "text": "capacitor, más esa tensión, igual a la entrada.",
+    "subtitle": "capacitor, más esa tensión, igual a la\nentrada.",
+    "start_ms": 20557,
+    "end_ms": 24363
+  },
+  {
+    "scene": 3,
+    "text": "En el circuito RL, la bobina limita la rapidez de cambio de la corriente. Con",
+    "subtitle": "En el circuito RL, la bobina limita la\nrapidez de cambio de la corriente. Con",
+    "start_ms": 24363,
+    "end_ms": 31280
+  },
+  {
+    "scene": 3,
+    "text": "un escalón de un volt, el valor final es cero coma uno amperes.",
+    "subtitle": "un escalón de un volt, el valor final es\ncero coma uno amperes.",
+    "start_ms": 31280,
+    "end_ms": 37308
+  },
+  {
+    "scene": 4,
+    "text": "¿Por qué puede oscilar la tensión del capacitor? En el RLC, el inductor y el",
+    "subtitle": "¿Por qué puede oscilar la tensión del\ncapacitor? En el RLC, el inductor y el",
+    "start_ms": 37308,
+    "end_ms": 44225
+  },
+  {
+    "scene": 4,
+    "text": "capacitor intercambian energía. La resistencia disipa energía y modifica el",
+    "subtitle": "capacitor intercambian energía. La\nresistencia disipa energía y modifica el",
+    "start_ms": 44225,
+    "end_ms": 48920
+  },
+  {
+    "scene": 4,
+    "text": "amortiguamiento.",
+    "subtitle": "amortiguamiento.",
+    "start_ms": 48920,
+    "end_ms": 50420
+  },
+  {
+    "scene": 5,
+    "text": "Para el mismo inductor y capacitor, cambiamos únicamente la resistencia. Con",
+    "subtitle": "Para el mismo inductor y capacitor,\ncambiamos únicamente la resistencia. Con",
+    "start_ms": 50420,
+    "end_ms": 55559
+  },
+  {
+    "scene": 5,
+    "text": "resistencia pequeña aparece sobreimpulso; la resistencia crítica",
+    "subtitle": "resistencia pequeña aparece\nsobreimpulso; la resistencia crítica",
+    "start_ms": 55559,
+    "end_ms": 59115
+  },
+  {
+    "scene": 5,
+    "text": "elimina la oscilación y otra mayor vuelve lenta la respuesta.",
+    "subtitle": "elimina la oscilación y otra mayor\nvuelve lenta la respuesta.",
+    "start_ms": 59115,
+    "end_ms": 63810
+  },
+  {
+    "scene": 6,
+    "text": "La constante de tiempo caracteriza los modelos de primer orden. En segundo",
+    "subtitle": "La constante de tiempo caracteriza los\nmodelos de primer orden. En segundo",
+    "start_ms": 63810,
+    "end_ms": 69394
+  },
+  {
+    "scene": 6,
+    "text": "orden se agregan la frecuencia natural y el amortiguamiento. Así podemos predecir",
+    "subtitle": "orden se agregan la frecuencia natural y\nel amortiguamiento. Así podemos predecir",
+    "start_ms": 69394,
+    "end_ms": 74978
+  },
+  {
+    "scene": 6,
+    "text": "un transitorio antes de construirlo.",
+    "subtitle": "un transitorio antes de construirlo.",
+    "start_ms": 74978,
+    "end_ms": 77451
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "episode": "EP022",
+  "label": "SCADA",
+  "title": "SCADA: supervisar y adquirir datos",
+  "scenes": [
+    [
+      "Ver procesos a distancia",
+      "SCADA: Supervisory Control and Data Acquisition.",
+      [
+        "Planta A|nivel",
+        "Centro SCADA|supervisión",
+        "Planta B|caudal"
+      ],
+      "¿Cómo supervisar dos instalaciones desde un mismo lugar? Un sistema SCADA permite adquirir datos, visualizar estados y realizar acciones de supervisión sobre procesos distribuidos.",
+      "compare3"
+    ],
+    [
+      "Medición en campo",
+      "Sensores, controladores locales y comunicaciones.",
+      [
+        "Sensor|variable medida",
+        "PLC / RTU|adquiere datos",
+        "SCADA|visualiza"
+      ],
+      "El sensor mide una magnitud física. Un PLC o una unidad terminal remota adquiere esa información y la comunica al sistema supervisor, que la presenta al operador.",
+      "flow"
+    ],
+    [
+      "El lazo local permanece local",
+      "El supervisor no reemplaza el controlador del proceso.",
+      [
+        "Sensor|nivel",
+        "PLC|control local",
+        "Válvula|actuación",
+        "Tanque|proceso"
+      ],
+      "En este ejemplo, el PLC mantiene el nivel del tanque mediante control local. SCADA puede recibir mediciones y enviar consignas autorizadas, sin ejecutar necesariamente cada cálculo del lazo.",
+      "loop"
+    ],
+    [
+      "Pantalla del operador",
+      "La interfaz HMI muestra medición, tendencia y alarmas.",
+      [
+        "Nivel|64 %",
+        "Consigna|60 %",
+        "Alarma|nivel alto"
+      ],
+      "La interfaz humana muestra valores actuales y tendencias. Una alarma indica una condición que requiere atención conforme a sus reglas; no es automáticamente una avería.",
+      "dashboard"
+    ],
+    [
+      "Consigna y confirmación",
+      "Una orden autorizada sigue un flujo supervisado.",
+      [
+        "Operador|consigna",
+        "SCADA|comunicación",
+        "PLC|evalúa y ejecuta"
+      ],
+      "¿Puede el operador cambiar la consigna? Sí, dentro de permisos y límites del sistema. El controlador local aplica la lógica prevista y el operador verifica el nuevo estado mediante las mediciones.",
+      "flow"
+    ],
+    [
+      "Más que una pantalla",
+      "SCADA integra adquisición y supervisión.",
+      [
+        "Adquisición|mediciones",
+        "Supervisión|HMI y alarmas",
+        "Registro|histórico"
+      ],
+      "SCADA es una arquitectura de supervisión y adquisición, no simplemente una pantalla. Su diseño depende de la instalación, los requisitos de comunicación y las funciones de control necesarias.",
+      "three"
+    ]
+  ]
+}

@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,681
+¿Cómo encontrar una raíz sin resolver
+exactamente la ecuación? Newton propone
+
+2
+00:00:04,681 --> 00:00:08,511
+aproximar la curva por una recta
+tangente y repetir.
+
+3
+00:00:08,511 --> 00:00:14,468
+Para calcular la raíz positiva de dos
+buscamos el cero de equis cuadrado menos
+
+4
+00:00:14,468 --> 00:00:18,723
+dos. La pendiente de la tangente es dos
+por equis.
+
+5
+00:00:18,723 --> 00:00:24,680
+Empezamos con equis igual a dos. El
+valor de la función vale dos, la
+
+6
+00:00:24,680 --> 00:00:29,361
+derivada vale cuatro. Restamos dos
+dividido cuatro y obtenemos uno coma
+
+7
+00:00:29,361 --> 00:00:30,961
+cinco.
+
+8
+00:00:30,961 --> 00:00:36,493
+Aplicamos la misma fórmula al valor
+nuevo. Aparecen uno coma cuatro uno seis
+
+9
+00:00:36,493 --> 00:00:42,450
+seis seis siete, luego uno coma cuatro
+uno cuatro dos uno seis. La estimación
+
+10
+00:00:42,450 --> 00:00:44,050
+mejora rápidamente.
+
+11
+00:00:44,050 --> 00:00:50,007
+Si la función es suficientemente suave,
+la raíz es simple y el inicio está
+
+12
+00:00:50,007 --> 00:00:55,539
+cerca, la convergencia es cuadrática.
+Eso significa que el error nuevo es del
+
+13
+00:00:55,539 --> 00:00:58,092
+orden del error anterior al cuadrado.
+
+14
+00:00:58,092 --> 00:01:04,475
+No es una garantía universal. Si la
+derivada se anula o el inicio es malo
+
+15
+00:01:04,475 --> 00:01:10,432
+puede fallar. Por eso se comprueba el
+residuo y se impone un límite de
+
+16
+00:01:10,432 --> 00:01:12,032
+iteraciones.

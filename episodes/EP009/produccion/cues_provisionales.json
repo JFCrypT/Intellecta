@@ -1,0 +1,107 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo regula un microcontrolador la energía que entrega si su salida es",
+    "subtitle": "¿Cómo regula un microcontrolador la\nenergía que entrega si su salida es",
+    "start_ms": 0,
+    "end_ms": 5018
+  },
+  {
+    "scene": 1,
+    "text": "digital? Puede usar modulación por ancho de pulso, o PWM.",
+    "subtitle": "digital? Puede usar modulación por ancho\nde pulso, o PWM.",
+    "start_ms": 5018,
+    "end_ms": 9220
+  },
+  {
+    "scene": 2,
+    "text": "El período es el tiempo de una repetición. El ciclo de trabajo",
+    "subtitle": "El período es el tiempo de una\nrepetición. El ciclo de trabajo",
+    "start_ms": 9220,
+    "end_ms": 14238
+  },
+  {
+    "scene": 2,
+    "text": "corresponde a la fracción durante la cual la salida permanece en alto.",
+    "subtitle": "corresponde a la fracción durante la\ncual la salida permanece en alto.",
+    "start_ms": 14238,
+    "end_ms": 19256
+  },
+  {
+    "scene": 3,
+    "text": "Con cinco voltios y una frecuencia fija, cambiamos el ciclo entre veinticinco,",
+    "subtitle": "Con cinco voltios y una frecuencia fija,\ncambiamos el ciclo entre veinticinco,",
+    "start_ms": 19256,
+    "end_ms": 24274
+  },
+  {
+    "scene": 3,
+    "text": "cincuenta y setenta y cinco por ciento. La amplitud no cambia, pero la media sí.",
+    "subtitle": "cincuenta y setenta y cinco por ciento.\nLa amplitud no cambia, pero la media sí.",
+    "start_ms": 24274,
+    "end_ms": 30517
+  },
+  {
+    "scene": 4,
+    "text": "Un temporizador produce estos pulsos. En Arduino se puede usar analogWrite en",
+    "subtitle": "Un temporizador produce estos pulsos. En\nArduino se puede usar analogWrite en",
+    "start_ms": 30517,
+    "end_ms": 35535
+  },
+  {
+    "scene": 4,
+    "text": "pines compatibles. Para cargas de potencia usamos una etapa de manejo",
+    "subtitle": "pines compatibles. Para cargas de\npotencia usamos una etapa de manejo",
+    "start_ms": 35535,
+    "end_ms": 40145
+  },
+  {
+    "scene": 4,
+    "text": "adecuada.",
+    "subtitle": "adecuada.",
+    "start_ms": 40145,
+    "end_ms": 41745
+  },
+  {
+    "scene": 5,
+    "text": "Si filtramos los pulsos con un circuito RC cuya constante de tiempo supera",
+    "subtitle": "Si filtramos los pulsos con un circuito\nRC cuya constante de tiempo supera",
+    "start_ms": 41745,
+    "end_ms": 47172
+  },
+  {
+    "scene": 5,
+    "text": "ampliamente el período, obtenemos una tensión más suave, con un pequeño",
+    "subtitle": "ampliamente el período, obtenemos una\ntensión más suave, con un pequeño",
+    "start_ms": 47172,
+    "end_ms": 51782
+  },
+  {
+    "scene": 5,
+    "text": "rizado.",
+    "subtitle": "rizado.",
+    "start_ms": 51782,
+    "end_ms": 53382
+  },
+  {
+    "scene": 6,
+    "text": "Cuidado: tensión media y eficaz no son lo mismo. La energía entregada depende",
+    "subtitle": "Cuidado: tensión media y eficaz no son\nlo mismo. La energía entregada depende",
+    "start_ms": 53382,
+    "end_ms": 58809
+  },
+  {
+    "scene": 6,
+    "text": "de la carga. Así PWM permite regular sistemas sin convertir toda la señal en",
+    "subtitle": "de la carga. Así PWM permite regular\nsistemas sin convertir toda la señal en",
+    "start_ms": 58809,
+    "end_ms": 64644
+  },
+  {
+    "scene": 6,
+    "text": "una tensión analógica.",
+    "subtitle": "una tensión analógica.",
+    "start_ms": 64644,
+    "end_ms": 66244
+  }
+]

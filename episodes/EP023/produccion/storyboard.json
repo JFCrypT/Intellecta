@@ -1,0 +1,73 @@
+{
+  "episode": "EP023",
+  "label": "INFRAESTRUCTURAS CRÍTICAS",
+  "title": "Infraestructuras críticas: servicios y dependencias",
+  "scenes": [
+    [
+      "Lo importante es el servicio",
+      "Infraestructura crítica: activos y sistemas cuya pérdida puede tener impactos graves.",
+      [
+        "Agua|servicio",
+        "Energía|servicio",
+        "Salud|servicio"
+      ],
+      "¿Qué hace crítica a una infraestructura? No es solo su tamaño, sino el impacto que tendría perder el servicio para las personas, la economía, la seguridad o la función esencial correspondiente.",
+      "three"
+    ],
+    [
+      "Activos visibles e invisibles",
+      "Lo físico depende de información, personas y suministros.",
+      [
+        "Equipos|activos físicos",
+        "Personas|operación",
+        "Sistemas|información"
+      ],
+      "Una planta dispone de maquinaria, personal y sistemas informáticos. A la vez necesita suministros, mantenimiento y comunicaciones. Proteger solamente las computadoras no protege todo el servicio.",
+      "three"
+    ],
+    [
+      "Dependencias de servicio",
+      "Ejemplo conceptual sin infraestructura real.",
+      [
+        "Energía|suministro",
+        "Agua|tratamiento",
+        "Salud|atención"
+      ],
+      "Los servicios pueden depender entre sí. La energía facilita el tratamiento de agua, mientras que los centros sanitarios necesitan agua y electricidad. Una perturbación puede tener consecuencias más allá de su origen.",
+      "flow"
+    ],
+    [
+      "No todos los activos son críticos",
+      "Evaluar el impacto antes de asignar recursos.",
+      [
+        "Servicio|qué debe seguir",
+        "Impacto|consecuencia",
+        "Prioridad|recursos"
+      ],
+      "¿Todos los equipos de una instalación tienen igual importancia? No. Primero se identifica la función esencial, se analiza el impacto de una interrupción y se priorizan los recursos según el riesgo.",
+      "flow"
+    ],
+    [
+      "Resiliencia",
+      "Preparar, responder y recuperar funciones.",
+      [
+        "Preparación|planes",
+        "Respuesta|coordinación",
+        "Recuperación|servicio"
+      ],
+      "La resiliencia implica prepararse para dificultades, coordinar la respuesta y recuperar funciones. Algunas medidas incluyen mantenimiento, formación, planes de continuidad y recursos alternativos cuando son adecuados.",
+      "flow"
+    ],
+    [
+      "El objetivo: continuidad segura",
+      "La clasificación concreta depende del país y contexto.",
+      [
+        "Servicios|esenciales",
+        "Riesgo|evaluado",
+        "Resiliencia|comprobada"
+      ],
+      "La clasificación legal varía entre países. Lo que comparten estos enfoques es la atención al impacto y la continuidad de los servicios, considerando tanto riesgos físicos como digitales.",
+      "three"
+    ]
+  ]
+}

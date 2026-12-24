@@ -1,0 +1,73 @@
+1
+00:00:00,000 --> 00:00:05,018
+¿Cómo aproximamos la evolución de un
+sistema cuando no tenemos una solución
+
+2
+00:00:05,018 --> 00:00:08,812
+exacta? Comparamos Euler y Runge Kutta
+de cuarto orden.
+
+3
+00:00:08,812 --> 00:00:14,239
+Usamos la ecuación diferencial y prima
+igual a menos y, con condición inicial
+
+4
+00:00:14,239 --> 00:00:18,441
+uno. Como conocemos la solución
+exponencial exacta, podemos medir el
+
+5
+00:00:18,441 --> 00:00:20,041
+error.
+
+6
+00:00:20,041 --> 00:00:24,651
+Euler evalúa la pendiente inicial y
+avanza una distancia proporcional al
+
+7
+00:00:24,651 --> 00:00:29,261
+paso. Con medio segundo, el primer
+resultado es cero coma cinco.
+
+8
+00:00:29,261 --> 00:00:33,871
+Runge Kutta usa cuatro pendientes: al
+inicio, dos estimaciones intermedias y
+
+9
+00:00:33,871 --> 00:00:38,481
+al final. Las combina con pesos uno,
+dos, dos y uno.
+
+10
+00:00:38,481 --> 00:00:44,316
+Mismo paso, distinta precisión. La curva
+verde sigue mucho mejor a la exacta. Al
+
+11
+00:00:44,316 --> 00:00:48,518
+segundo dos, el error de Runge Kutta es
+mucho menor.
+
+12
+00:00:48,518 --> 00:00:53,945
+Reducir el paso reduce el error global:
+típicamente, Euler tiene orden uno y
+
+13
+00:00:53,945 --> 00:00:57,331
+Runge Kutta orden cuatro, bajo
+condiciones de suavidad.
+
+14
+00:00:57,331 --> 00:01:03,166
+Pero Runge Kutta evalúa cuatro veces la
+función por paso. La elección depende de
+
+15
+00:01:03,166 --> 00:01:05,599
+precisión, estabilidad y costo
+computacional.

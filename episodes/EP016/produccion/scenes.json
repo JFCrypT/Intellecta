@@ -1,0 +1,50 @@
+[
+  [
+    "01 / HODGE",
+    "Geometría escrita en álgebra",
+    [
+      "Problema del milenio abierto.",
+      "Conecta cohomología y ciclos algebraicos."
+    ]
+  ],
+  [
+    "02 / ESPACIO",
+    "Soluciones de polinomios",
+    [
+      "X proyectiva, compleja y lisa.",
+      "Ejemplo gráfico solo ilustrativo."
+    ]
+  ],
+  [
+    "03 / TOPOLOGÍA",
+    "Clases de cohomología",
+    [
+      "Las clases registran información global.",
+      "Hodge distingue grados (p,q)."
+    ]
+  ],
+  [
+    "04 / CICLOS",
+    "Subvariedades algebraicas",
+    [
+      "Una hipersuperficie satisface f = 0.",
+      "Su clase pertenece al tipo (1,1)."
+    ]
+  ],
+  [
+    "05 / EJEMPLO",
+    "Plano proyectivo complejo",
+    [
+      "En ℂP², una recta proyectiva",
+      "genera H²(ℂP², ℚ)."
+    ]
+  ],
+  [
+    "06 / CONJETURA",
+    "¿Todas vienen de ciclos?",
+    [
+      "Clases racionales de tipo (p,p).",
+      "Combinaciones racionales de ciclos."
+    ]
+  ]
+]

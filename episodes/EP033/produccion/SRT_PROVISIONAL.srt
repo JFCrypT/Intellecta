@@ -1,0 +1,81 @@
+1
+00:00:00,000 --> 00:00:05,584
+Los modelos de primer y segundo orden
+permiten anticipar cómo responde un
+
+2
+00:00:05,584 --> 00:00:10,723
+sistema dinámico. Comparemos dos modelos
+estándar de ganancia unitaria ante el
+
+3
+00:00:10,723 --> 00:00:12,223
+mismo escalón.
+
+4
+00:00:12,223 --> 00:00:19,140
+El primer orden tiene un polo real en
+menos uno sobre T. La respuesta alcanza
+
+5
+00:00:19,140 --> 00:00:25,168
+aproximadamente el sesenta y tres por
+ciento luego de una constante de tiempo.
+
+6
+00:00:25,168 --> 00:00:29,863
+En segundo orden aparece una ecuación
+característica cuadrática. La frecuencia
+
+7
+00:00:29,863 --> 00:00:35,002
+natural define una escala temporal y el
+coeficiente de amortiguamiento determina
+
+8
+00:00:35,002 --> 00:00:37,475
+el carácter de los polos.
+
+9
+00:00:37,475 --> 00:00:42,170
+Manteniendo fija la frecuencia natural,
+cambiamos solo el amortiguamiento. Un
+
+10
+00:00:42,170 --> 00:00:46,420
+sistema subamortiguado presenta
+sobreimpulso. En el modelo crítico se
+
+11
+00:00:46,420 --> 00:00:49,782
+separan las respuestas oscilatorias y no
+oscilatorias.
+
+12
+00:00:49,782 --> 00:00:56,255
+En este caso, el pico aparece cerca de
+cero coma nueve segundos y supera
+
+13
+00:00:56,255 --> 00:01:01,839
+dieciséis por ciento el valor final. Un
+diseño puede buscar reducir este
+
+14
+00:01:01,839 --> 00:01:03,339
+sobreimpulso.
+
+15
+00:01:03,339 --> 00:01:07,145
+Una respuesta rápida puede tener
+demasiado sobreimpulso. Las
+
+16
+00:01:07,145 --> 00:01:11,034
+especificaciones deben analizar en
+conjunto rapidez, amortiguamiento y
+
+17
+00:01:11,034 --> 00:01:15,729
+estabilidad. El modelo se compara
+después con la respuesta real.

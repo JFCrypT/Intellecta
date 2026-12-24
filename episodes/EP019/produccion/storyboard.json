@@ -1,0 +1,73 @@
+{
+  "episode": "EP019",
+  "label": "IT VS OT",
+  "title": "IT y OT: datos frente a procesos físicos",
+  "scenes": [
+    [
+      "Una computadora, dos mundos",
+      "IT organiza información; OT actúa sobre el mundo físico.",
+      [
+        "OFICINA|IT|documentos · datos",
+        "PLANTA|OT|sensores · actuadores"
+      ],
+      "¿Qué diferencia hay entre una computadora que administra datos y otra que controla una máquina? Las dos procesan información; pero en la segunda hay consecuencias físicas.",
+      "compare"
+    ],
+    [
+      "IT: gestionar información",
+      "Ejemplo: gestionar una orden de compra.",
+      [
+        "Persona|solicitud",
+        "Aplicación|procesa datos",
+        "Base de datos|registra orden"
+      ],
+      "En tecnologías de la información, una aplicación registra una orden, la guarda en una base de datos y permite consultarla. Su objetivo principal es procesar y proteger información.",
+      "flow"
+    ],
+    [
+      "OT: medir y actuar",
+      "El controlador cierra el lazo sobre una variable física.",
+      [
+        "Sensor|nivel medido",
+        "PLC|compara y decide",
+        "Válvula|caudal de entrada",
+        "Tanque|nivel real"
+      ],
+      "En tecnología operacional, un sensor mide el nivel de un tanque. El controlador recibe esa medida, toma una decisión y actúa sobre una válvula. El nivel cambia y vuelve a medirse.",
+      "loop"
+    ],
+    [
+      "La misma tríada, otro contexto",
+      "Confidencialidad, integridad y disponibilidad importan en ambos.",
+      [
+        "Confidencialidad|acceso autorizado",
+        "Integridad|dato correcto",
+        "Disponibilidad|servicio operativo"
+      ],
+      "En ambos ámbitos necesitamos confidencialidad, integridad y disponibilidad. Una medida incorrecta puede generar una decisión equivocada; interrumpir el control puede tener efectos sobre personas, equipos y ambiente.",
+      "three"
+    ],
+    [
+      "¿Por qué no reiniciar sin más?",
+      "El mantenimiento depende del proceso físico.",
+      [
+        "IT|servicio de consulta",
+        "Pausa planificada|ventana acordada",
+        "OT|proceso en marcha"
+      ],
+      "No conviene asumir que una práctica válida en una oficina se puede copiar directamente en planta. Una actualización requiere evaluar el riesgo, el estado del proceso y una ventana de mantenimiento.",
+      "compare3"
+    ],
+    [
+      "Conectar sin confundir",
+      "IT y OT colaboran, con controles adaptados al riesgo.",
+      [
+        "Producción|datos de proceso",
+        "Intercambio|controlado",
+        "Gestión|decisiones"
+      ],
+      "La integración permite usar datos de producción para tomar mejores decisiones. La clave es entender qué controla cada sistema y proteger la continuidad y seguridad del proceso, no enfrentar IT contra OT.",
+      "flow"
+    ]
+  ]
+}

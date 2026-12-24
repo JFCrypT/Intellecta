@@ -1,0 +1,128 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Por qué proteger una fábrica no consiste simplemente en aplicar las",
+    "subtitle": "¿Por qué proteger una fábrica no\nconsiste simplemente en aplicar las",
+    "start_ms": 0,
+    "end_ms": 4610
+  },
+  {
+    "scene": 1,
+    "text": "mismas medidas de un escritorio? Porque el sistema informático interactúa con",
+    "subtitle": "mismas medidas de un escritorio? Porque\nel sistema informático interactúa con",
+    "start_ms": 4610,
+    "end_ms": 9220
+  },
+  {
+    "scene": 1,
+    "text": "equipos físicos y debe satisfacer requisitos operativos.",
+    "subtitle": "equipos físicos y debe satisfacer\nrequisitos operativos.",
+    "start_ms": 9220,
+    "end_ms": 12248
+  },
+  {
+    "scene": 2,
+    "text": "La disponibilidad importa, pero mantener el proceso funcionando no es suficiente.",
+    "subtitle": "La disponibilidad importa, pero mantener\nel proceso funcionando no es suficiente.",
+    "start_ms": 12248,
+    "end_ms": 16858
+  },
+  {
+    "scene": 2,
+    "text": "Si el sistema actúa incorrectamente, puede comprometer a las personas, los",
+    "subtitle": "Si el sistema actúa incorrectamente,\npuede comprometer a las personas, los",
+    "start_ms": 16858,
+    "end_ms": 21468
+  },
+  {
+    "scene": 2,
+    "text": "equipos y el ambiente.",
+    "subtitle": "equipos y el ambiente.",
+    "start_ms": 21468,
+    "end_ms": 23221
+  },
+  {
+    "scene": 3,
+    "text": "Muchos lazos necesitan respuestas dentro de límites temporales. En este ejemplo",
+    "subtitle": "Muchos lazos necesitan respuestas dentro\nde límites temporales. En este ejemplo",
+    "start_ms": 23221,
+    "end_ms": 27831
+  },
+  {
+    "scene": 3,
+    "text": "ilustrativo, medir, calcular y actuar consume treinta y cinco milisegundos.",
+    "subtitle": "ilustrativo, medir, calcular y actuar\nconsume treinta y cinco milisegundos.",
+    "start_ms": 27831,
+    "end_ms": 32033
+  },
+  {
+    "scene": 3,
+    "text": "Agregar demoras modifica el presupuesto temporal.",
+    "subtitle": "Agregar demoras modifica el presupuesto\ntemporal.",
+    "start_ms": 32033,
+    "end_ms": 34682
+  },
+  {
+    "scene": 4,
+    "text": "También hay equipos con una vida útil larga y software de distintas",
+    "subtitle": "También hay equipos con una vida útil\nlarga y software de distintas",
+    "start_ms": 34682,
+    "end_ms": 39700
+  },
+  {
+    "scene": 4,
+    "text": "generaciones. No todos admiten las mismas actualizaciones. La",
+    "subtitle": "generaciones. No todos admiten las\nmismas actualizaciones. La",
+    "start_ms": 39700,
+    "end_ms": 43086
+  },
+  {
+    "scene": 4,
+    "text": "compatibilidad debe probarse antes de introducir cambios.",
+    "subtitle": "compatibilidad debe probarse antes de\nintroducir cambios.",
+    "start_ms": 43086,
+    "end_ms": 46168
+  },
+  {
+    "scene": 5,
+    "text": "¿Entonces nunca se actualiza? Sí, pero de forma controlada. Se evalúan riesgos,",
+    "subtitle": "¿Entonces nunca se actualiza? Sí, pero\nde forma controlada. Se evalúan riesgos,",
+    "start_ms": 46168,
+    "end_ms": 51186
+  },
+  {
+    "scene": 5,
+    "text": "se hacen pruebas representativas y se acuerda una intervención con los",
+    "subtitle": "se hacen pruebas representativas y se\nacuerda una intervención con los",
+    "start_ms": 51186,
+    "end_ms": 55796
+  },
+  {
+    "scene": 5,
+    "text": "responsables de operación.",
+    "subtitle": "responsables de operación.",
+    "start_ms": 55796,
+    "end_ms": 57396
+  },
+  {
+    "scene": 6,
+    "text": "El resultado es una seguridad contextual: inventario, controles",
+    "subtitle": "El resultado es una seguridad\ncontextual: inventario, controles",
+    "start_ms": 57396,
+    "end_ms": 60802
+  },
+  {
+    "scene": 6,
+    "text": "adecuados y procedimientos de recuperación. La prioridad se decide",
+    "subtitle": "adecuados y procedimientos de\nrecuperación. La prioridad se decide",
+    "start_ms": 60802,
+    "end_ms": 64596
+  },
+  {
+    "scene": 6,
+    "text": "según los peligros y la misión de cada proceso, no por una receta universal.",
+    "subtitle": "según los peligros y la misión de cada\nproceso, no por una receta universal.",
+    "start_ms": 64596,
+    "end_ms": 70431
+  }
+]

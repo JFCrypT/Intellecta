@@ -1,0 +1,121 @@
+[
+  {
+    "scene": 1,
+    "text": "Un sistema lineal transforma una sinusoide en otra sinusoidal de igual",
+    "subtitle": "Un sistema lineal transforma una\nsinusoide en otra sinusoidal de igual",
+    "start_ms": 0,
+    "end_ms": 5139
+  },
+  {
+    "scene": 1,
+    "text": "frecuencia, pero distinta amplitud y fase. Bode nos permite observar esos",
+    "subtitle": "frecuencia, pero distinta amplitud y\nfase. Bode nos permite observar esos",
+    "start_ms": 5139,
+    "end_ms": 10278
+  },
+  {
+    "scene": 1,
+    "text": "cambios.",
+    "subtitle": "cambios.",
+    "start_ms": 10278,
+    "end_ms": 11778
+  },
+  {
+    "scene": 2,
+    "text": "Tomamos este ejemplo de tres polos estables. Evaluamos la transferencia de",
+    "subtitle": "Tomamos este ejemplo de tres polos\nestables. Evaluamos la transferencia de",
+    "start_ms": 11778,
+    "end_ms": 16917
+  },
+  {
+    "scene": 2,
+    "text": "lazo en ese igual a jota omega. El módulo se expresa en decibeles, sobre un",
+    "subtitle": "lazo en ese igual a jota omega. El\nmódulo se expresa en decibeles, sobre un",
+    "start_ms": 16917,
+    "end_ms": 23834
+  },
+  {
+    "scene": 2,
+    "text": "eje logarítmico.",
+    "subtitle": "eje logarítmico.",
+    "start_ms": 23834,
+    "end_ms": 25334
+  },
+  {
+    "scene": 3,
+    "text": "El segundo gráfico registra el desfase. A frecuencias bajas se aproxima a cero",
+    "subtitle": "El segundo gráfico registra el desfase.\nA frecuencias bajas se aproxima a cero",
+    "start_ms": 25334,
+    "end_ms": 31362
+  },
+  {
+    "scene": 3,
+    "text": "grados; cada polo aporta retraso de fase al aumentar la frecuencia.",
+    "subtitle": "grados; cada polo aporta retraso de fase\nal aumentar la frecuencia.",
+    "start_ms": 31362,
+    "end_ms": 36501
+  },
+  {
+    "scene": 4,
+    "text": "Cuando el módulo cruza cero decibeles, miramos la fase. La diferencia respecto",
+    "subtitle": "Cuando el módulo cruza cero decibeles,\nmiramos la fase. La diferencia respecto",
+    "start_ms": 36501,
+    "end_ms": 42085
+  },
+  {
+    "scene": 4,
+    "text": "de menos ciento ochenta grados es el margen de fase.",
+    "subtitle": "de menos ciento ochenta grados es el\nmargen de fase.",
+    "start_ms": 42085,
+    "end_ms": 46780
+  },
+  {
+    "scene": 5,
+    "text": "En el cruce de menos ciento ochenta grados, medimos cuánto podría aumentar",
+    "subtitle": "En el cruce de menos ciento ochenta\ngrados, medimos cuánto podría aumentar",
+    "start_ms": 46780,
+    "end_ms": 52364
+  },
+  {
+    "scene": 5,
+    "text": "la ganancia antes de alcanzar cero decibeles. Aquí queda un margen positivo",
+    "subtitle": "la ganancia antes de alcanzar cero\ndecibeles. Aquí queda un margen positivo",
+    "start_ms": 52364,
+    "end_ms": 57948
+  },
+  {
+    "scene": 5,
+    "text": "de aproximadamente seis decibeles.",
+    "subtitle": "de aproximadamente seis decibeles.",
+    "start_ms": 57948,
+    "end_ms": 59976
+  },
+  {
+    "scene": 6,
+    "text": "En este lazo concreto, aumentando la ganancia hasta ocho alcanzamos",
+    "subtitle": "En este lazo concreto, aumentando la\nganancia hasta ocho alcanzamos",
+    "start_ms": 59976,
+    "end_ms": 64671
+  },
+  {
+    "scene": 6,
+    "text": "estabilidad marginal. Con diez, la respuesta crece. Los márgenes ayudan a",
+    "subtitle": "estabilidad marginal. Con diez, la\nrespuesta crece. Los márgenes ayudan a",
+    "start_ms": 64671,
+    "end_ms": 69810
+  },
+  {
+    "scene": 6,
+    "text": "diseñar, pero para casos generales también verificamos la estabilidad de",
+    "subtitle": "diseñar, pero para casos generales\ntambién verificamos la estabilidad de",
+    "start_ms": 69810,
+    "end_ms": 74505
+  },
+  {
+    "scene": 6,
+    "text": "lazo cerrado.",
+    "subtitle": "lazo cerrado.",
+    "start_ms": 74505,
+    "end_ms": 76005
+  }
+]

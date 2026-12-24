@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,202
+¿Qué diferencia hay entre seguridad
+funcional y ciberseguridad? En un
+
+2
+00:00:04,202 --> 00:00:08,812
+proceso industrial se relacionan, pero
+sus objetivos y métodos no son
+
+3
+00:00:08,812 --> 00:00:10,412
+idénticos.
+
+4
+00:00:10,412 --> 00:00:16,247
+Safety se ocupa de mantener el riesgo de
+daño a niveles aceptables. Por ejemplo,
+
+5
+00:00:16,247 --> 00:00:21,674
+una protección prevista de alto nivel
+busca evitar que un tanque alcance una
+
+6
+00:00:21,674 --> 00:00:23,274
+situación peligrosa.
+
+7
+00:00:23,274 --> 00:00:28,701
+Security protege frente a amenazas a los
+sistemas de información y control. Un
+
+8
+00:00:28,701 --> 00:00:32,903
+dato incorrecto, un acceso indebido o
+una interrupción pueden afectar
+
+9
+00:00:32,903 --> 00:00:34,503
+funciones importantes.
+
+10
+00:00:34,503 --> 00:00:39,113
+Un dato de proceso incorrecto puede
+inducir una acción física inadecuada,
+
+11
+00:00:39,113 --> 00:00:44,131
+cualquiera sea su origen. Por eso los
+requisitos de seguridad funcional y
+
+12
+00:00:44,131 --> 00:00:45,731
+ciberseguridad se coordinan.
+
+13
+00:00:45,731 --> 00:00:49,933
+Una protección de ciberseguridad no
+sustituye una función de seguridad
+
+14
+00:00:49,933 --> 00:00:55,360
+física. A su vez, una protección física
+no elimina la necesidad de gestionar
+
+15
+00:00:55,360 --> 00:00:56,960
+amenazas digitales.
+
+16
+00:00:56,960 --> 00:01:01,162
+En instalaciones industriales se
+analizan peligros y amenazas, se diseñan
+
+17
+00:01:01,162 --> 00:01:06,180
+medidas y se valida su funcionamiento
+conjunto. El objetivo final es una
+
+18
+00:01:06,180 --> 00:01:08,343
+operación segura, confiable y protegida.

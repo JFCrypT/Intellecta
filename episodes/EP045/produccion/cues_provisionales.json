@@ -1,0 +1,114 @@
+[
+  {
+    "scene": 1,
+    "text": "En control digital, las señales se representan por muestras. La",
+    "subtitle": "En control digital, las señales se\nrepresentan por muestras. La",
+    "start_ms": 0,
+    "end_ms": 4267
+  },
+  {
+    "scene": 1,
+    "text": "transformada Z permite estudiar esas secuencias y sus sistemas mediante una",
+    "subtitle": "transformada Z permite estudiar esas\nsecuencias y sus sistemas mediante una",
+    "start_ms": 4267,
+    "end_ms": 8951
+  },
+  {
+    "scene": 1,
+    "text": "variable compleja.",
+    "subtitle": "variable compleja.",
+    "start_ms": 8951,
+    "end_ms": 10451
+  },
+  {
+    "scene": 2,
+    "text": "Partimos de una planta de primer orden con ganancia unitaria. Si la entrada se",
+    "subtitle": "Partimos de una planta de primer orden\ncon ganancia unitaria. Si la entrada se",
+    "start_ms": 10451,
+    "end_ms": 16385
+  },
+  {
+    "scene": 2,
+    "text": "mantiene constante entre muestras, el modelo discreto tiene un factor",
+    "subtitle": "mantiene constante entre muestras, el\nmodelo discreto tiene un factor",
+    "start_ms": 16385,
+    "end_ms": 20652
+  },
+  {
+    "scene": 2,
+    "text": "exponencial. Elegimos el período para que valga cero coma cinco.",
+    "subtitle": "exponencial. Elegimos el período para\nque valga cero coma cinco.",
+    "start_ms": 20652,
+    "end_ms": 24919
+  },
+  {
+    "scene": 3,
+    "text": "La Z de una secuencia suma sus valores multiplicados por z elevado a menos k.",
+    "subtitle": "La Z de una secuencia suma sus valores\nmultiplicados por z elevado a menos k.",
+    "start_ms": 24919,
+    "end_ms": 31269
+  },
+  {
+    "scene": 3,
+    "text": "Un retardo de una muestra equivale a multiplicar por z inversa.",
+    "subtitle": "Un retardo de una muestra equivale a\nmultiplicar por z inversa.",
+    "start_ms": 31269,
+    "end_ms": 35953
+  },
+  {
+    "scene": 4,
+    "text": "Con condiciones iniciales nulas despejamos la función de transferencia.",
+    "subtitle": "Con condiciones iniciales nulas\ndespejamos la función de transferencia.",
+    "start_ms": 35953,
+    "end_ms": 39803
+  },
+  {
+    "scene": 4,
+    "text": "El polo está en cero coma cinco, dentro del círculo unitario; para esta planta",
+    "subtitle": "El polo está en cero coma cinco, dentro\ndel círculo unitario; para esta planta",
+    "start_ms": 39803,
+    "end_ms": 45737
+  },
+  {
+    "scene": 4,
+    "text": "causal, el sistema es estable.",
+    "subtitle": "causal, el sistema es estable.",
+    "start_ms": 45737,
+    "end_ms": 47921
+  },
+  {
+    "scene": 5,
+    "text": "La respuesta empieza en cero y sube a cero coma cinco, cero coma setenta y",
+    "subtitle": "La respuesta empieza en cero y sube a\ncero coma cinco, cero coma setenta y",
+    "start_ms": 47921,
+    "end_ms": 54271
+  },
+  {
+    "scene": 5,
+    "text": "cinco y cero coma ochocientos setenta y cinco. Se acerca a uno.",
+    "subtitle": "cinco y cero coma ochocientos setenta y\ncinco. Se acerca a uno.",
+    "start_ms": 54271,
+    "end_ms": 59371
+  },
+  {
+    "scene": 6,
+    "text": "En el microcontrolador la ecuación en diferencias se implementa de forma",
+    "subtitle": "En el microcontrolador la ecuación en\ndiferencias se implementa de forma",
+    "start_ms": 59371,
+    "end_ms": 64055
+  },
+  {
+    "scene": 6,
+    "text": "directa. La transformada Z conecta el modelo, la estabilidad y el algoritmo",
+    "subtitle": "directa. La transformada Z conecta el\nmodelo, la estabilidad y el algoritmo",
+    "start_ms": 64055,
+    "end_ms": 69155
+  },
+  {
+    "scene": 6,
+    "text": "que se ejecuta a cada período.",
+    "subtitle": "que se ejecuta a cada período.",
+    "start_ms": 69155,
+    "end_ms": 71755
+  }
+]

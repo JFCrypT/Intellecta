@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:04,684
+Un MOSFET puede actuar como interruptor
+electrónico. En apagado prácticamente no
+
+2
+00:00:04,684 --> 00:00:09,368
+conduce y en encendido presenta una
+resistencia pequeña. Pero las pérdidas
+
+3
+00:00:09,368 --> 00:00:10,868
+no son cero.
+
+4
+00:00:10,868 --> 00:00:16,802
+En este ejemplo ideal, un MOSFET de
+canal N controla una carga resistiva de
+
+5
+00:00:16,802 --> 00:00:22,319
+seis ohmios alimentada con doce voltios.
+El driver controla la tensión de puerta
+
+6
+00:00:22,319 --> 00:00:23,819
+respecto de fuente.
+
+7
+00:00:23,819 --> 00:00:28,503
+Supongamos una resistencia en conducción
+de cincuenta miliohmios. La corriente se
+
+8
+00:00:28,503 --> 00:00:34,853
+aproxima a dos amperios y la pérdida de
+conducción es casi dos décimas de vatio.
+
+9
+00:00:34,853 --> 00:00:40,787
+Con un ciclo de trabajo del cincuenta
+por ciento, el promedio es la mitad.
+
+10
+00:00:40,787 --> 00:00:46,721
+El umbral no asegura plena conducción.
+El driver debe cargar la puerta y las
+
+11
+00:00:46,721 --> 00:00:51,405
+capacitancias, y eso lleva un tiempo.
+Durante ese intervalo conviven corriente
+
+12
+00:00:51,405 --> 00:00:52,905
+y tensión.
+
+13
+00:00:52,905 --> 00:00:58,005
+La potencia instantánea es el producto
+de tensión drenador fuente y corriente.
+
+14
+00:00:58,005 --> 00:01:03,522
+Integrar esa potencia en la transición
+da la energía perdida, que se transforma
+
+15
+00:01:03,522 --> 00:01:05,022
+en calor.
+
+16
+00:01:05,022 --> 00:01:10,122
+Multiplicamos las energías por ciclo por
+la frecuencia de conmutación. En un
+
+17
+00:01:10,122 --> 00:01:15,222
+diseño real debemos consultar la hoja de
+datos, temperatura, condición de puerta
+
+18
+00:01:15,222 --> 00:01:17,822
+y límites de corriente y tensión.
