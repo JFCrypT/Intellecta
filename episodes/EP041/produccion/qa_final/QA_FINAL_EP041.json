@@ -13,5 +13,5 @@
   "audio": "-20.3 LUFS, -1.9 dBTP, stems ratio 22.02 dB; AAC min corr .9991; DNSMOS SIG3.59 BAK3.05 OVRL2.79 vs degraded 1.64; F0 medians 99.4–146.3 Hz; CLAP 6/6 male narrator with electronic bg, 6/6 isolated music synthwave; model incorrectly labeled isolated voice as mixed so no claim that this classifier proves absence of music or accent. No human listening; approved voice preset, observed Spanish, prior identity retained.",
   "music": "Newer Wave, Kevin MacLeod; existing authorized Library audio excerpt 67–147.367s, CC BY 4.0 attribution on end frame, title/author caption, rotation after nine different tracks; no new music generated.",
   "theory": "PASS, previously verified ETH MIT UC Davis NumPy and Octave; no change of scientific content.",
-  "publication": "not yet"
+  "publication": "both verified; see ../PUBLICACION.json"
 }
