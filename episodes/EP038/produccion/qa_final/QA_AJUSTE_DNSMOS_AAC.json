@@ -1,0 +1,42 @@
+{
+  "voice": {
+    "windows": 35,
+    "mean_SIG_BAK_OVRL": [
+      3.6831285851004174,
+      4.177464242930653,
+      3.46922512829988
+    ],
+    "p10_SIG_BAK_OVRL": [
+      3.6144250605741646,
+      4.140971961062498,
+      3.37886707084462
+    ]
+  },
+  "mix": {
+    "windows": 35,
+    "mean_SIG_BAK_OVRL": [
+      3.7098651649467222,
+      3.3599275749707362,
+      3.0448293632315773
+    ],
+    "p10_SIG_BAK_OVRL": [
+      3.651079119453661,
+      3.066260723931405,
+      2.890047838867628
+    ]
+  },
+  "mix_degraded": {
+    "windows": 35,
+    "mean_SIG_BAK_OVRL": [
+      3.193124998061139,
+      1.4228043104659394,
+      1.6697764257262366
+    ],
+    "p10_SIG_BAK_OVRL": [
+      3.0134680255566666,
+      1.3149695466443498,
+      1.5449377945495153
+    ]
+  },
+  "limitations": "DNSMOS P.835 sobre audio real; no acredita por sí solo timbre masculino, acento ni género musical. Sin escucha humana."
+}

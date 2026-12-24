@@ -1,5 +1,7 @@
 # Publicaciones verificadas de Intellecta
 
+**Vigente 24/12/2026, 19:09 AR:** EP038 AES v1.2 QA final PASS (112,13 s), publicado y verificado nativamente en [Instagram](https://www.instagram.com/reel/DhWPQHetRfm/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722995463951191317). MP4 archivado en Drive individualmente, hash, bytes y propietario privado comprobados; índice 63/63. Total 13 videos y 7 fichas publicados. Siguiente CS005 (aprobado anteriormente), luego EP042 únicamente tras aprobación explícita de su tanda visual. Las 36 piezas de video pendientes y CS020 esperan aprobación de sus fotogramas.
+
 **Vigente 24/12/2026, 15:54 AR:** EP008 Diffie–Hellman QA final PASS (78,87 s), publicado y verificado nativamente en [Instagram](https://www.instagram.com/reel/DhV4389PIyF/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722945213475343624). Archivo individual Drive verificado por SHA-256, bytes y propietario privado. Total 12 videos (6/29 originales), 7 fichas, 62 medios privados (12 MP4 + 50 PNG). Próximo EP038 AES, mostrar fotogramas antes de producir; después CS005 según la cadencia.
 
 **Vigente 24/12/2026, 14:25 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 11 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores QA final PASS, publicado y archivado en Drive individualmente; próximo EP008 Diffie–Hellman, presentar fotogramas antes de producir. Lotes 01 y 02 entregados (históricos), Drive privado operativo y verificado.
@@ -10,6 +12,8 @@
 
 | Episodio | Plataforma | Fecha (Argentina) | Estado | Recibo |
 |---|---|---|---|---|
+| EP038 | Instagram | 24/12/2026, 19:06 (envío) | Publicado; reel nativo, AI content | [Reel](https://www.instagram.com/reel/DhWPQHetRfm/) |
+| EP038 | TikTok | 24/12/2026, 19:06 (envío) | Publicado; Studio Everyone, 01:52 | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7722995463951191317) |
 | EP008 | Instagram | 24/12/2026, 15:52 | Publicado; reel nativo, AI content | [Reel DhV4389PIyF](https://www.instagram.com/reel/DhV4389PIyF/) |
 | EP008 | TikTok | 24/12/2026, 15:53 | Publicado, Studio Everyone | [Video 7722945213475343624](https://www.tiktok.com/@intellecta.knowledge/video/7722945213475343624) |
 | EP001 | Instagram | 22/12/2026, 02:43 | Publicado | [Reel DhPVB3cAnew](https://www.instagram.com/reel/DhPVB3cAnew/) |

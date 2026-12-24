@@ -1,5 +1,7 @@
 # Estado actual de Intellecta · 24/12/2026
 
+**Vigente 24/12/2026, 19:09 AR:** EP038 AES v1.2 QA final PASS (112,13 s), publicado y verificado nativamente en [Instagram](https://www.instagram.com/reel/DhWPQHetRfm/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722995463951191317). MP4 archivado en Drive individualmente, hash, bytes y propietario privado comprobados; índice 63/63. Total 13 videos y 7 fichas publicados. Siguiente CS005 (aprobado anteriormente), luego EP042 únicamente tras aprobación explícita de su tanda visual. Las 36 piezas de video pendientes y CS020 esperan aprobación de sus fotogramas.
+
 **Vigente 24/12/2026, 18:42 AR:** 36 videos y CS020 preproducidos y presentados para aprobación explícita en 12 PDF de ciclos (228 páginas/fotogramas, imagen original exacta). Manifiesto docs/APROBACION_VISUAL_LOTES_20261224.json. EP038 AES v1.2 aprobado y único activo en producción de voz. No se publica nada nuevo ni se da por satisfecho QA final por la presentación. EP024 pendiente de ejecución Lean nativa adicional antes de final.
 
 **Vigente 24/12/2026, 18:32 AR:** preproducción paralela autorizada para vistas de 36 videos pendientes y CS020; aprobar por versión antes de producción final. EP038 AES en síntesis, no publicado. 12 videos y 7 fichas publicados, 37 videos y 13 fichas pendientes.

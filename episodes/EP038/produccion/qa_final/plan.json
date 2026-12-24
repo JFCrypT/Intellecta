@@ -1,0 +1,567 @@
+{
+  "frame_count": 3364,
+  "duration_s": 112.13333333333334,
+  "scene_groups": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7,
+    8,
+    8,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10
+  ],
+  "music": "Neon - Scott Buckley",
+  "music_source_sections_s": [
+    [
+      135,
+      247.13333333333333
+    ]
+  ],
+  "music_crossfade_s": 0.0,
+  "active_ratio_dB": 22.00666046142578,
+  "max_abs": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 112,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.62,
+      "text": "AES es el estándar para el cifrado simétrico por bloques.",
+      "sha256": "bd8a586b206d6268c5a3f60779c1f2fb373ac171a1590ad409b589202a1de0a8"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 112,
+      "last_frame_exclusive": 279,
+      "voice_start_s": 3.7933333333333334,
+      "voice_end_s": 9.053333333333335,
+      "text": "utiliza la misma clave secreta para cifrar y descifrar. Veamos cómo transforma un bloque completo.",
+      "sha256": "cdcbe5876fa9619a993363f7e183464d73e857076e24f86b9d104f011edbb7b6"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 279,
+      "last_frame_exclusive": 425,
+      "voice_start_s": 9.360000000000001,
+      "voice_end_s": 14.040000000000001,
+      "text": "Veamos el esquema general del algoritmo con una clave de ciento veintiocho bits.",
+      "sha256": "96f113309a3160662163b0446d4370fccefc804bb810ee796e860ae8a9babfe8"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 425,
+      "last_frame_exclusive": 582,
+      "voice_start_s": 14.226666666666667,
+      "voice_end_s": 19.286666666666665,
+      "text": "una combinación inicial, nueve rondas completas y una décima sin MixColumns.",
+      "sha256": "a47f752d28b329ca5fc10314943c4835e4249da47f2e163b6f89448bd3dfab05"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 582,
+      "last_frame_exclusive": 669,
+      "voice_start_s": 19.459999999999997,
+      "voice_end_s": 22.08,
+      "text": "La clave se expande en once subclaves.",
+      "sha256": "41aabdf0d893aba1273788667ad45b300844bd8011d6f9e31290f961bcfd90d8"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 669,
+      "last_frame_exclusive": 840,
+      "voice_start_s": 22.36,
+      "voice_end_s": 27.9,
+      "text": "El bloque de entrada tiene dieciséis bytes, ordenados por columnas en una matriz de estado.",
+      "sha256": "a201b6033163a04ab280d0fd2f8e07600f0093ec9971f3f9f743b2378e3002c0"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 840,
+      "last_frame_exclusive": 957,
+      "voice_start_s": 28.06,
+      "voice_end_s": 31.68,
+      "text": "Primero se combina con la clave de ronda inicial mediante XOR.",
+      "sha256": "1168688121b7541dd3547240dc022fd14143de7d8104fff88a319c8f1b1ba967"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 957,
+      "last_frame_exclusive": 1078,
+      "voice_start_s": 31.959999999999997,
+      "voice_end_s": 35.82,
+      "text": "La primera ronda comienza con una sustitución no lineal de bytes.",
+      "sha256": "a82c21d3d99839d73ba45297e5ba7c24ac7bb16dff7754332a4cd3d7b8a2affe"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 1078,
+      "last_frame_exclusive": 1229,
+      "voice_start_s": 35.99333333333333,
+      "voice_end_s": 40.73333333333333,
+      "text": "La tabla de sustitución es invertible. Observá cómo cambia el primer byte.",
+      "sha256": "2e1e306f4b672b2c252aacf0864e3a7634791ed0c72ebcd5ff25c51d8d5fc15e"
+    },
+    {
+      "cue": 10,
+      "scene": 5,
+      "first_frame": 1229,
+      "last_frame_exclusive": 1424,
+      "voice_start_s": 41.02666666666667,
+      "voice_end_s": 47.34666666666667,
+      "text": "¿Por qué no alcanza con sustituir? El desplazamiento de filas redistribuye los bytes entre columnas.",
+      "sha256": "52db4943d60ae2105bd17db94a7e4131261eed587dcbec1d1b983c43cf5fe47e"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1424,
+      "last_frame_exclusive": 1583,
+      "voice_start_s": 47.52666666666667,
+      "voice_end_s": 52.52666666666667,
+      "text": "Cada fila rota a la izquierda: cero, uno, dos o tres posiciones.",
+      "sha256": "4e097c62362ca7a18c971b418dd8ab52b6fa503f56fa8685263cedf2f110d72f"
+    },
+    {
+      "cue": 12,
+      "scene": 6,
+      "first_frame": 1583,
+      "last_frame_exclusive": 1705,
+      "voice_start_s": 52.82666666666667,
+      "voice_end_s": 56.72666666666667,
+      "text": "La mezcla de columnas multiplica cada columna por una matriz fija.",
+      "sha256": "29b2c258c0983eb9136aeb320afb7195edd304daf280ca86af085fec81dea858"
+    },
+    {
+      "cue": 13,
+      "scene": 6,
+      "first_frame": 1705,
+      "last_frame_exclusive": 1797,
+      "voice_start_s": 56.89333333333334,
+      "voice_end_s": 59.79333333333334,
+      "text": "Cada byte de salida depende de los cuatro de entrada.",
+      "sha256": "cec3b09358ea8680f1a97bcfa7c8b8ba82ccfd277a2f62ca11ca5d5c1212f162"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1797,
+      "last_frame_exclusive": 1908,
+      "voice_start_s": 59.96,
+      "voice_end_s": 63.36,
+      "text": "Los productos se calculan en un campo finito y se suman con XOR.",
+      "sha256": "4c1aeb3c44fac41208c906d4128a0ec8befeaf860fc2513fcca3bd98c05bbe60"
+    },
+    {
+      "cue": 15,
+      "scene": 7,
+      "first_frame": 1908,
+      "last_frame_exclusive": 2059,
+      "voice_start_s": 63.660000000000004,
+      "voice_end_s": 68.52,
+      "text": "La expansión genera claves de ronda mediante rotación de palabras y sustitución.",
+      "sha256": "9819f014bdab95dce9e10b4677a0eb1f5754eac2febd9126d53c6c0853d85fc8"
+    },
+    {
+      "cue": 16,
+      "scene": 7,
+      "first_frame": 2059,
+      "last_frame_exclusive": 2212,
+      "voice_start_s": 68.69333333333334,
+      "voice_end_s": 73.49333333333334,
+      "text": "Aplica constantes de ronda y XOR. No son claves independientes.",
+      "sha256": "97de51969c26561d1ddc652c752317d017215c1b67ddac1794c1bcf689120f8c"
+    },
+    {
+      "cue": 17,
+      "scene": 8,
+      "first_frame": 2212,
+      "last_frame_exclusive": 2346,
+      "voice_start_s": 73.79333333333334,
+      "voice_end_s": 78.07333333333334,
+      "text": "Se combina el estado con la clave de ronda por medio de un o exclusivo.",
+      "sha256": "e24db0ac5c0663ed03efce1f38c69312e6547365ea4c1f811df900ee195113c1"
+    },
+    {
+      "cue": 18,
+      "scene": 8,
+      "first_frame": 2346,
+      "last_frame_exclusive": 2551,
+      "voice_start_s": 78.26,
+      "voice_end_s": 84.8,
+      "text": "Así termina la primera ronda: el primer byte es efe dos, y el estado completo alimenta la segunda.",
+      "sha256": "1829b9950be241726c40c00ebace3b589ed0e0ce389cef2285e7baaba58c044d"
+    },
+    {
+      "cue": 19,
+      "scene": 9,
+      "first_frame": 2551,
+      "last_frame_exclusive": 2650,
+      "voice_start_s": 85.09333333333333,
+      "voice_end_s": 88.21333333333334,
+      "text": "Las operaciones se repiten para difundir los cambios.",
+      "sha256": "b16ca30fecbe26dc21e3f32e04321f3bbe538278b920c8162abf564a3d72d015"
+    },
+    {
+      "cue": 20,
+      "scene": 9,
+      "first_frame": 2650,
+      "last_frame_exclusive": 2810,
+      "voice_start_s": 88.39333333333333,
+      "voice_end_s": 93.55333333333333,
+      "text": "Las claves de ciento veintiocho, ciento noventa y dos y doscientos cincuenta y seis bits",
+      "sha256": "7a01f406b082ebef3e428a6910d8df0f9fa0036b81b8629fb15cb7df0d693227"
+    },
+    {
+      "cue": 21,
+      "scene": 9,
+      "first_frame": 2810,
+      "last_frame_exclusive": 2975,
+      "voice_start_s": 93.72666666666667,
+      "voice_end_s": 98.92666666666668,
+      "text": "requieren diez, doce y catorce rondas. En la última se omite la mezcla de columnas.",
+      "sha256": "c83cb506402f579db0122dde2a927364c0d01bb11ed0cd97131e577dc5ac41af"
+    },
+    {
+      "cue": 22,
+      "scene": 10,
+      "first_frame": 2975,
+      "last_frame_exclusive": 3059,
+      "voice_start_s": 99.22666666666667,
+      "voice_end_s": 101.84666666666668,
+      "text": "Obtenemos el bloque cifrado de NIST.",
+      "sha256": "28ee40eadac386f0599c8b435312a2ea1b4898452ad1fe243b531fd8e147bc72"
+    },
+    {
+      "cue": 23,
+      "scene": 10,
+      "first_frame": 3059,
+      "last_frame_exclusive": 3193,
+      "voice_start_s": 102.02666666666667,
+      "voice_end_s": 106.32666666666667,
+      "text": "Para descifrar, se aplican las transformaciones inversas en orden inverso.",
+      "sha256": "3e4c1449aac7d4e4a7d7dba0aeb960360308b262994c9afb558a27741343f00c"
+    },
+    {
+      "cue": 24,
+      "scene": 10,
+      "first_frame": 3193,
+      "last_frame_exclusive": 3364,
+      "voice_start_s": 106.49333333333334,
+      "voice_end_s": 111.91333333333334,
+      "text": "Para proteger mensajes completos se utiliza un modo de operación. Eso lo veremos en otro video.",
+      "sha256": "dfcb15167d271ad7588d1349360a6cf487e90ca2c58d82d70b3be0775cf5ba1c"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 112,
+      "lines": [
+        "AES es el estándar para el",
+        "cifrado simétrico por bloques."
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 112,
+      "last_frame_exclusive": 215,
+      "lines": [
+        "utiliza la misma clave secreta",
+        "para cifrar y descifrar."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 215,
+      "last_frame_exclusive": 279,
+      "lines": [
+        "Veamos cómo transforma",
+        "un bloque completo."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 279,
+      "last_frame_exclusive": 425,
+      "lines": [
+        "Veamos el esquema general del algoritmo",
+        "con una clave de ciento veintiocho bits."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 425,
+      "last_frame_exclusive": 582,
+      "lines": [
+        "una combinación inicial, nueve rondas",
+        "completas y una décima sin MixColumns."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 582,
+      "last_frame_exclusive": 669,
+      "lines": [
+        "La clave se expande en once subclaves."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 669,
+      "last_frame_exclusive": 769,
+      "lines": [
+        "El bloque de entrada",
+        "tiene dieciséis bytes,"
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 769,
+      "last_frame_exclusive": 840,
+      "lines": [
+        "ordenados por columnas",
+        "en una matriz de estado."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 840,
+      "last_frame_exclusive": 957,
+      "lines": [
+        "Primero se combina con la clave",
+        "de ronda inicial mediante XOR."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 957,
+      "last_frame_exclusive": 1078,
+      "lines": [
+        "La primera ronda comienza con una",
+        "sustitución no lineal de bytes."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1078,
+      "last_frame_exclusive": 1229,
+      "lines": [
+        "La tabla de sustitución es invertible.",
+        "Observá cómo cambia el primer byte."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1229,
+      "last_frame_exclusive": 1320,
+      "lines": [
+        "¿Por qué no alcanza con",
+        "sustituir? El desplazamiento"
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1320,
+      "last_frame_exclusive": 1424,
+      "lines": [
+        "de filas redistribuye",
+        "los bytes entre columnas."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1424,
+      "last_frame_exclusive": 1583,
+      "lines": [
+        "Cada fila rota a la izquierda:",
+        "cero, uno, dos o tres posiciones."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1583,
+      "last_frame_exclusive": 1705,
+      "lines": [
+        "La mezcla de columnas multiplica",
+        "cada columna por una matriz fija."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1705,
+      "last_frame_exclusive": 1797,
+      "lines": [
+        "Cada byte de salida depende",
+        "de los cuatro de entrada."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1797,
+      "last_frame_exclusive": 1908,
+      "lines": [
+        "Los productos se calculan en un",
+        "campo finito y se suman con XOR."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1908,
+      "last_frame_exclusive": 1976,
+      "lines": [
+        "La expansión genera claves de ronda"
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1976,
+      "last_frame_exclusive": 2059,
+      "lines": [
+        "mediante rotación de",
+        "palabras y sustitución."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 2059,
+      "last_frame_exclusive": 2212,
+      "lines": [
+        "Aplica constantes de ronda y XOR.",
+        "No son claves independientes."
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 2212,
+      "last_frame_exclusive": 2346,
+      "lines": [
+        "Se combina el estado con la clave de",
+        "ronda por medio de un o exclusivo."
+      ],
+      "cue": 17
+    },
+    {
+      "first_frame": 2346,
+      "last_frame_exclusive": 2445,
+      "lines": [
+        "Así termina la primera",
+        "ronda: el primer byte es"
+      ],
+      "cue": 18
+    },
+    {
+      "first_frame": 2445,
+      "last_frame_exclusive": 2551,
+      "lines": [
+        "efe dos, y el estado",
+        "completo alimenta la segunda."
+      ],
+      "cue": 18
+    },
+    {
+      "first_frame": 2551,
+      "last_frame_exclusive": 2650,
+      "lines": [
+        "Las operaciones se repiten",
+        "para difundir los cambios."
+      ],
+      "cue": 19
+    },
+    {
+      "first_frame": 2650,
+      "last_frame_exclusive": 2736,
+      "lines": [
+        "Las claves de ciento",
+        "veintiocho, ciento noventa"
+      ],
+      "cue": 20
+    },
+    {
+      "first_frame": 2736,
+      "last_frame_exclusive": 2810,
+      "lines": [
+        "y dos y doscientos cincuenta y seis bits"
+      ],
+      "cue": 20
+    },
+    {
+      "first_frame": 2810,
+      "last_frame_exclusive": 2975,
+      "lines": [
+        "requieren diez, doce y catorce rondas. En",
+        "la última se omite la mezcla de columnas."
+      ],
+      "cue": 21
+    },
+    {
+      "first_frame": 2975,
+      "last_frame_exclusive": 3059,
+      "lines": [
+        "Obtenemos el bloque cifrado de NIST."
+      ],
+      "cue": 22
+    },
+    {
+      "first_frame": 3059,
+      "last_frame_exclusive": 3117,
+      "lines": [
+        "Para descifrar, se aplican las"
+      ],
+      "cue": 23
+    },
+    {
+      "first_frame": 3117,
+      "last_frame_exclusive": 3193,
+      "lines": [
+        "transformaciones inversas",
+        "en orden inverso."
+      ],
+      "cue": 23
+    },
+    {
+      "first_frame": 3193,
+      "last_frame_exclusive": 3265,
+      "lines": [
+        "Para proteger mensajes",
+        "completos se utiliza"
+      ],
+      "cue": 24
+    },
+    {
+      "first_frame": 3265,
+      "last_frame_exclusive": 3364,
+      "lines": [
+        "un modo de operación. Eso",
+        "lo veremos en otro video."
+      ],
+      "cue": 24
+    }
+  ]
+}

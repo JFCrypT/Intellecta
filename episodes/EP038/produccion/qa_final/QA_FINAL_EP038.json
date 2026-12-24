@@ -1,0 +1,39 @@
+{
+  "result": "PASS",
+  "sha256": "7db274f66dd2e7b0cd7c271c50afd362793767db3ed2d9f20d5edadacd120f92",
+  "bytes": 4672300,
+  "duration_s": 112.13333333333334,
+  "frames": 3364,
+  "codec": "H.264/AAC, 1080x1920, 30 fps",
+  "voice": "Orpheus Rioplatense 1795 male",
+  "source_asr_exact": 24,
+  "aac_asr_small_exact": 21,
+  "aac_asr_medium_resolved": 3,
+  "aac_verified_cues": 24,
+  "scenes_source_exact": 10,
+  "decoded_core_mae_max": 1.8678469970855027,
+  "min_aac_cue_corr": 0.9988773428877938,
+  "subtitles": 32,
+  "max_cps": 19.859154929577464,
+  "min_subtitle_s": 1.9333333333333333,
+  "max_line_chars": 41,
+  "lufs_I": -20.2,
+  "true_peak_dBTP": -2.0,
+  "active_voice_music_dB": 22.00666046142578,
+  "music": "Neon, Scott Buckley, CC BY 4.0; inédito 135–247.1333 s (original autorizado); histórico publicado 48–134.4 s",
+  "music_source_sha256": "3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59",
+  "music_original_CLAP_synthwave_windows": 6,
+  "music_stem_correlation": 0.9999989428543682,
+  "mix_CLAP_male_windows": 6,
+  "F0_median_Hz_range": [
+    98.95867942501212,
+    145.36907898006112
+  ],
+  "DNSMOS_mix_SIG_BAK_OVRL": [
+    3.7098651649467222,
+    3.3599275749707362,
+    3.0448293632315773
+  ],
+  "DNSMOS_control_degraded_OVRL": 1.6697764257262366,
+  "limitations": "Revisión perceptiva automatizada. No escucha humana ni certificación de acento. CLAP stem baja amplitud y control voz produjeron falsos positivos; evidencia de fuente autorizada, correlación del stem y CLAP original 6/6 triangulada. ASR contextual varía morfología/acento, cue directo final comprobado. No afirmar seguridad del código didáctico."
+}

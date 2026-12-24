@@ -1,0 +1,5 @@
+# EP038 · Créditos y fuentes
+- Gráficos, animación, guion y ejercicios propios de Intellecta. Vector didáctico AES-128: NIST AES_Core128 y FIPS 197-upd1. Exactitud matemática en model.py y QA.
+- Música: **Neon**, Scott Buckley (scottbuckley.com.au), [fuente del autor](https://www.scottbuckley.com.au/library/neon/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original autorizado de biblioteca privada, SHA-256 3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59, segmento desde 135 s durante 112,133 s, nuevo respecto de 48–134,4 s usado en EP032. Recorte, nivel y fundidos; atribución visible en cierre. No se descargó música externa ni se creó musicalmente por código.
+- Voz de catálogo Orpheus Rioplatense 1795 male, GGUF Q4_K_M, sin clonación. Retomas para precisión de pronunciación y subtítulos sincronizados al audio. Revisión automática, no escucha humana.
+- Referencia pedagógica Thoth 30, de Jorge Ramió Aguirre (identificación por título y autor; no reproducción del fotograma original); esquema propio basado en FIPS 197.

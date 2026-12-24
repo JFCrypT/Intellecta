@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "sha256": "0e18408ddba6532db8f873d3a73b8b4ef7f85e7a5261aad8b98eba059c834690",
+    "source_core_exact": true,
+    "motion_MAE": 1.5613286750499393,
+    "decoded_core_MAE": 1.5061581032845401
+  },
+  {
+    "scene": 2,
+    "sha256": "48ebae85cd32ed617aa16ff73b24db99a611a9c7a07645dc4013fa3f3be2b51f",
+    "source_core_exact": true,
+    "motion_MAE": 0.022801437600288174,
+    "decoded_core_MAE": 1.4015425958673084
+  },
+  {
+    "scene": 3,
+    "sha256": "f3b88409426cc6f92733c978698b27ffe5162017d4ad6a28359567cd6cc39dcb",
+    "source_core_exact": true,
+    "motion_MAE": 1.5623829289059175,
+    "decoded_core_MAE": 1.6055191243409634
+  },
+  {
+    "scene": 4,
+    "sha256": "03889a84e12435c4a5cad5f030e2ae5cc079cf522c5719e40840ecfde300bdba",
+    "source_core_exact": true,
+    "motion_MAE": 1.5505468775583717,
+    "decoded_core_MAE": 1.5947340521334774
+  },
+  {
+    "scene": 5,
+    "sha256": "1e9bd7a3d9ca85ad6b676cf62fd4a4d76082dcae495de4fe37d0d1413b166426",
+    "source_core_exact": true,
+    "motion_MAE": 6.777663572060124,
+    "decoded_core_MAE": 1.6146740020303239
+  },
+  {
+    "scene": 6,
+    "sha256": "79167d11c92032033e5110c271fa59bb2900fdc9efc8ab25a9958a2fb94bae2f",
+    "source_core_exact": true,
+    "motion_MAE": 6.202563693224612,
+    "decoded_core_MAE": 1.8451808461865933
+  },
+  {
+    "scene": 7,
+    "sha256": "075f0962d3bdd7c531d3b1bd7afc18287a6cf1e5afbde1a4381fdd1f6687ab4a",
+    "source_core_exact": true,
+    "motion_MAE": 1.561861635065658,
+    "decoded_core_MAE": 1.723470502996365
+  },
+  {
+    "scene": 8,
+    "sha256": "f2c14e9f476c1cfda76f6120acc52db4b83ff06143fb4feabbecf098ad8697bd",
+    "source_core_exact": true,
+    "motion_MAE": 2.0812811098012247,
+    "decoded_core_MAE": 1.8678469970855027
+  },
+  {
+    "scene": 9,
+    "sha256": "e0eb774473b7f172f3de568be9242afc3b3477b0345f5282e49bac2aa4b700d0",
+    "source_core_exact": true,
+    "motion_MAE": 3.1136230228902644,
+    "decoded_core_MAE": 1.775840169302813
+  },
+  {
+    "scene": 10,
+    "sha256": "b908dfabb9ffecb23227d141b774cb525c79c4ada27df1229bf9fb718bbc6578",
+    "source_core_exact": true,
+    "motion_MAE": 1.5606559255984542,
+    "decoded_core_MAE": 1.7267724399908309
+  }
+]
