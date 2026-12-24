@@ -1,94 +1,116 @@
 1
 00:00:00,000 --> 00:00:05,427
-¿Qué les pasa a dieciséis bytes cuando
-los cifrás con AES? Veamos las
+AES es el estándar de cifrado simétrico
+por bloques: utiliza la misma clave
 
 2
-00:00:05,427 --> 00:00:07,996
-operaciones internas con un ejemplo
-oficial.
+00:00:05,427 --> 00:00:10,037
+secreta para cifrar y descifrar. Veamos
+cómo transforma un bloque completo.
 
 3
-00:00:07,996 --> 00:00:13,831
-El bloque ocupa ciento veintiocho bits.
-Se ordena por columnas en una matriz de
+00:00:10,037 --> 00:00:15,872
+Este es el esquema general para AES de
+ciento veintiocho bits de clave: una
 
 4
-00:00:13,831 --> 00:00:18,441
-cuatro por cuatro, y se combina con la
-clave mediante XOR.
+00:00:15,872 --> 00:00:20,074
+combinación inicial, nueve rondas
+completas y una décima sin MixColumns.
 
 5
-00:00:18,441 --> 00:00:23,459
-SubBytes reemplaza cada byte usando una
-tabla no lineal. Por ejemplo, cuarenta
+00:00:20,074 --> 00:00:23,052
+La clave se expande en once subclaves.
 
 6
-00:00:23,459 --> 00:00:26,028
-hexadecimal se transforma en cero nueve.
+00:00:23,052 --> 00:00:28,070
+El bloque de entrada tiene dieciséis
+bytes, ordenados por columnas en una
 
 7
-00:00:26,028 --> 00:00:31,046
-ShiftRows desplaza circularmente cada
-fila a la izquierda, cero, uno, dos y
+00:00:28,070 --> 00:00:33,088
+matriz de estado. Primero se combina con
+la subclave inicial mediante XOR.
 
 8
-00:00:31,046 --> 00:00:32,646
-tres lugares.
+00:00:33,088 --> 00:00:37,290
+Comienza la primera ronda. SubBytes
+introduce no linealidad: sustituye cada
 
 9
-00:00:32,646 --> 00:00:37,664
-Pero acá está lo interesante: MixColumns
-multiplica cada columna por una matriz
+00:00:37,290 --> 00:00:41,900
+byte con una tabla invertible. Cuarenta
+hexadecimal pasa a cero nueve.
 
 10
-00:00:37,664 --> 00:00:42,682
-fija en un campo finito. Se combinan
-productos mediante XOR, reduciendo con
+00:00:41,900 --> 00:00:46,510
+¿Por qué no alcanza con sustituir?
+ShiftRows redistribuye los bytes entre
 
 11
-00:00:42,682 --> 00:00:44,843
-un polinomio de grado ocho.
+00:00:46,510 --> 00:00:51,120
+columnas, rotando circularmente las
+filas cero, uno, dos y tres posiciones.
 
 12
-00:00:44,843 --> 00:00:49,453
-La clave original se expande con
-rotación de palabras, sustitución y
+00:00:51,120 --> 00:00:56,138
+MixColumns multiplica cada columna por
+una matriz fija. Cada byte de salida
 
 13
-00:00:49,453 --> 00:00:52,839
-constantes de ronda. Así se generan las
-subclaves.
+00:00:56,138 --> 00:01:01,973
+depende de los cuatro de entrada. Los
+productos se calculan en un campo finito
 
 14
-00:00:52,839 --> 00:00:57,857
-AddRoundKey combina cada byte del estado
-con su correspondiente byte de la
+00:01:01,973 --> 00:01:04,134
+y se suman con XOR.
 
 15
-00:00:57,857 --> 00:00:59,457
-subclave, mediante XOR.
+00:01:04,134 --> 00:01:08,336
+En paralelo, la expansión deriva
+subclaves por rotación de palabras,
 
 16
-00:00:59,457 --> 00:01:04,884
-AES usa diez, doce o catorce rondas
-según la longitud de clave: ciento
+00:01:08,336 --> 00:01:12,538
+sustitución, constantes de ronda y XOR.
+No son claves independientes.
 
 17
-00:01:04,884 --> 00:01:09,902
-veintiocho, ciento noventa y dos o
-doscientos cincuenta y seis bits. La
+00:01:12,538 --> 00:01:16,484
+AddRoundKey incorpora la subclave
+correspondiente. Así termina la primera
 
 18
-00:01:09,902 --> 00:01:11,502
-última omite MixColumns.
+00:01:16,484 --> 00:01:22,319
+ronda: el primer byte es efe dos, y el
+estado completo alimenta la segunda.
 
 19
-00:01:11,502 --> 00:01:16,112
-El bloque obtenido coincide con el
-resultado de NIST. Para proteger
+00:01:22,319 --> 00:01:27,337
+Las operaciones se repiten para difundir
+los cambios. Las claves de ciento
 
 20
-00:01:16,112 --> 00:01:21,947
-mensajes reales, usá un modo autenticado
-como GCM, con un nonce único por clave.
+00:01:27,337 --> 00:01:31,947
+veintiocho, ciento noventa y dos y
+doscientos cincuenta y seis bits
+
+21
+00:01:31,947 --> 00:01:36,965
+requieren diez, doce y catorce rondas.
+En la última se omite MixColumns.
+
+22
+00:01:36,965 --> 00:01:41,575
+Obtenemos el bloque cifrado de NIST.
+Para descifrar, se aplican las
+
+23
+00:01:41,575 --> 00:01:45,777
+transformaciones inversas en orden
+inverso. En aplicaciones reales se usa
+
+24
+00:01:45,777 --> 00:01:47,938
+un modo autenticado como GCM.
