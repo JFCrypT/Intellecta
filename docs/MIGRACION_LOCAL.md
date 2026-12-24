@@ -1,4 +1,7 @@
 # Intellecta: preparación para ejecución local
+
+**Archivo audiovisual vigente (24/12/2026, 14:14 AR):** Google Drive privado de Intellecta conectado y verificado: 10 MP4, 7 cheat sheets (50 PNG), 60/60 SHA-256, tamaño y propietario comprobados, organizados por ID y tema. Por decisión del propietario del 24/12 a las 10:13 AR, se sustituye la entrega por lotes ZIP por subida individual de cada MP4 o carrusel PNG apenas se confirme publicado en ambas plataformas. Verificar cuenta, carpeta, hash, tamaño, ausencia de duplicados y permisos privados; conservar recibo. Si falla acceso o subida, guardar el original privado y reintentar sin declarar entregado. No crear nuevos lotes ZIP por rutina. Conservar los lotes 01 y 02 históricos. Git sigue reservado para código/documentación y los IDs de Drive se guardan en privado. El usuario puede hacer `git pull --ff-only origin main` cuando quiera actualizar sus fuentes. Mantener cadencia 3+1 y resumen semanal.
+
 **Estado al 24/12/2026.** La operación efectiva sigue en Dot Cloud, no en un servidor autónomo de GitHub ni en la computadora del propietario. Este documento separa lo comprobado de la migración futura. No sustituye el Prompt Maestro ni autoriza volver a publicar.
 
 ## Flujo actual y equivalentes locales
@@ -13,7 +16,7 @@
 | Montaje | FFmpeg + Python, WAV por toma, MP4 H264/AAC y SRT | Reusar pipelines específicos; adaptar a contratos comunes sin cambiar versiones aprobadas |
 | QA | Pruebas, fuentes, reconocimiento de voz y verificaciones de audio/imagen | Requerir modelos de QA y archivos; conservar métricas y límites; no equiparar a escucha humana |
 | Publicación y métricas | Buffer Free, IG y TikTok, recibos reales en Git | Adaptador real local aún no integrado; nada publica automáticamente desde scripts |
-| Persistencia | Git para código/texto, Biblioteca para medios; Google Drive pendiente de verificación | Carpeta persistente privada, archivos finales por episodio, sin credenciales ni medios en Git |
+| Persistencia | Git para código/texto, Biblioteca para medios; Google Drive operativo para publicados; respaldo privado | Carpeta persistente privada, archivos finales por episodio, sin credenciales ni medios en Git |
 | Orquestación y dashboard | Ciclos flexibles de Dot; dashboard y SQLite del repo son prototipos | Reutilizar cola/contrato, integrar worker temático, planificador, panel y publicación más adelante |
 
 ## Preparar entorno en Linux

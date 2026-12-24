@@ -1,0 +1,140 @@
+[
+  {
+    "cue": 1,
+    "model": "small",
+    "observed": "una matriz puede describir las tensiones.",
+    "sha256": "66743411318622ec9e47ace4cf921b6b63834e05ee4692825d9f0907131df5a8"
+  },
+  {
+    "cue": 2,
+    "model": "small",
+    "observed": "en distintas direcciones de un material.",
+    "sha256": "ab820b41b6b16a5109f341dac37346fdee1a84a61ba12f53dca85a2675ec9bfe"
+  },
+  {
+    "cue": 3,
+    "model": "small",
+    "observed": "Para entenderlo, empecemos por los tensores.",
+    "sha256": "fc4d054d00afcfe613617b10a7ff22e2f7d29e3b8395fca7719a1fb64b2646e6"
+  },
+  {
+    "cue": 4,
+    "model": "small",
+    "observed": "Un escalar tiene orden 0, un vector 1.",
+    "sha256": "7dbbb0938918d135fd49d822470ddf65963c39a72601ffaed32bb6d26123c235"
+  },
+  {
+    "cue": 5,
+    "model": "small",
+    "observed": "Un tensor de segundo orden puede representarse con una matriz.",
+    "sha256": "6beac71a054133e6cd6e80fd12d678d93abb03a42f9de770a48f89eaec0a405b"
+  },
+  {
+    "cue": 6,
+    "model": "small",
+    "observed": "Tomemos 2 vectores, su producto tensorial o diádico.",
+    "sha256": "aec482a310ae50f6015166913466707462eba07a4e22f1c3fc501e8228bd4b2f"
+  },
+  {
+    "cue": 7,
+    "model": "small",
+    "observed": "multiplica cada componente de un vector por las del otro.",
+    "sha256": "d146827b4a325d9a5937a6cd483b0d2cef211bb03a7ca896373b3c8a5985c872"
+  },
+  {
+    "cue": 8,
+    "model": "small",
+    "observed": "El resultado es esta matriz, 3, 4, 6 y 8.",
+    "sha256": "379b0063f7d9fc9d4e45fb9e54d81509adb38643d332e6b9576c182baf00c03e"
+  },
+  {
+    "cue": 9,
+    "model": "small",
+    "observed": "y si agregamos otro vector, aparece un tercer índice.",
+    "sha256": "b5a72aab407c90e10f2c952575b4ce8f89b07f5602c4670de2e199fa148d026e"
+  },
+  {
+    "cue": 10,
+    "model": "small",
+    "observed": "Dos matrices que forman un tensor de orden 3.",
+    "sha256": "3e7181fa3c19f26ede2c551fe98afbb47aaf46445d2446fae341d3028d945f38"
+  },
+  {
+    "cue": 11,
+    "model": "medium",
+    "observed": "La contracción con el vector nos devuelve una matriz.",
+    "sha256": "91cfcf4c1198b3f94c9561f9484132a54c78fb4f7470f21e6bbc4ee0b2a12de0"
+  },
+  {
+    "cue": 12,
+    "model": "small",
+    "observed": "pero un tensor geométrico no es solo un arreglo",
+    "sha256": "ee8553430c4b9f782334e6e8372de81e3bc2e217a4fe37f6b97e18bc664c4dea"
+  },
+  {
+    "cue": 13,
+    "model": "small",
+    "observed": "Sus componentes cambian según reglas al cambiar la base.",
+    "sha256": "1e1812bb8f3f886d63b168252a0059b68da62cc891070144c843df82aab2f141"
+  },
+  {
+    "cue": 14,
+    "model": "medium",
+    "observed": "En mecánica, el tensor de tensiones da la tracción.",
+    "sha256": "9ba24f71f265da8e9526710515ab3d363c2f37e3502a7b70b86b96f27a679c2b"
+  },
+  {
+    "cue": 15,
+    "model": "small",
+    "observed": "sobre una superficie con normal unitaria.",
+    "sha256": "d2a829e08ba6d3d4d048bf4be7424a765c26b031c5cb4d46942669b69c4e4017"
+  },
+  {
+    "cue": 16,
+    "model": "medium",
+    "observed": "También describe la inercia y aparece en las ecuaciones de fluidos.",
+    "sha256": "e7f23b42bbef6c5924a026eb53f48670dcde3dc3184ec3aae260f7e5de535ecf"
+  },
+  {
+    "cue": 17,
+    "model": "small",
+    "observed": "En inteligencia artificial los arreglos de varias dimensiones se llaman tensores.",
+    "sha256": "3e68251a35aef175a3cf3dc4e952bafd42005e5e89ae5d11a45b13626a5e7c89"
+  },
+  {
+    "cue": 18,
+    "model": "small",
+    "observed": "Por ejemplo, una imagen RGB.",
+    "sha256": "f25d82d6e482e9557b524de58ce8c957202258e244b439b8b54f4c3eb605ea0e"
+  },
+  {
+    "cue": 19,
+    "model": "small",
+    "observed": "En Python, NumPy permite calcular el producto tensorial y la contracción.",
+    "sha256": "664423152c9cc088362f4bb63a38bf60ad89e1ae47ee2ac4c60a9b804bebea90"
+  },
+  {
+    "cue": 20,
+    "model": "small",
+    "observed": "con la suma de Einstein que indica que índices quedan y cuales se suman.",
+    "sha256": "fef55dd4d153c22c34ee6a1fd6664de73f819a023a6b0028d4fde169b34aa577"
+  },
+  {
+    "cue": 21,
+    "model": "small",
+    "observed": "En Octave, podemos construir las dos capas.",
+    "sha256": "7bad2ea54c298000b331d9c8641537acf2ca19b368305acdc9d86c8d54771631"
+  },
+  {
+    "cue": 22,
+    "model": "small",
+    "observed": "y contraerlas con una suma ponderada.",
+    "sha256": "4b25da9bf616190458fad66bd75f4148644ee2ec7a1dac3f7d5cd9e60a3ad179"
+  },
+  {
+    "cue": 23,
+    "model": "small",
+    "observed": "Mismo resultado en ambos. ¿Dónde usarías tensores?",
+    "sha256": "cec7922b020819d066175aecfeca42330350f119a6d214eb2b0c6586829822a5"
+  }
+]

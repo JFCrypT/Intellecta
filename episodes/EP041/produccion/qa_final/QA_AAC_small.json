@@ -1,0 +1,140 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Una matriz puede describir las tensiones",
+    "observed": "Una matriz puede describir las tensiones.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 2,
+    "expected": "en distintas direcciones de un material?",
+    "observed": "en distintas direcciones de un material",
+    "similarity": 1.0
+  },
+  {
+    "cue": 3,
+    "expected": "Para entenderlo, empecemos por los tensores.",
+    "observed": "Para entenderlo, empecemos por los tensores.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 4,
+    "expected": "Un escalar tiene orden cero; un vector, uno;",
+    "observed": "Un escalar tiene orden 0, un vector 1.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 5,
+    "expected": "Un tensor de segundo orden puede representarse con una matriz.",
+    "observed": "Un tensor de segundo orden puede representarse con una matriz.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 6,
+    "expected": "Tomemos dos vectores. Su producto tensorial, o diádico,",
+    "observed": "Tomemos dos vectores, su producto tensorial o diádico.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 7,
+    "expected": "multiplica cada componente de un vector por las del otro.",
+    "observed": "multiplica cada componente de un vector por las del otro.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 8,
+    "expected": "El resultado es esta matriz: tres, cuatro, seis y ocho.",
+    "observed": "El resultado es esta matriz, 3, 4, 6 y 8.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 9,
+    "expected": "¿Y si agregamos otro vector? Aparece un tercer índice:",
+    "observed": "y si agregamos otro vector aparece un tercer índice.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 10,
+    "expected": "dos matrices que forman un tensor de orden tres.",
+    "observed": "dos matrices que forman un tensor de orden 3.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 11,
+    "expected": "La contracción con el vector nos devuelve una matriz.",
+    "observed": "La contracción con el vector nos devuelve una matriz.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 12,
+    "expected": "Pero un tensor geométrico no es solo un arreglo.",
+    "observed": "pero un tensor geométrico no es solo un arreglo",
+    "similarity": 1.0
+  },
+  {
+    "cue": 13,
+    "expected": "Sus componentes cambian según reglas al cambiar la base.",
+    "observed": "Sus componentes cambian según reilas al cambiar la base.",
+    "similarity": 0.8888888888888888
+  },
+  {
+    "cue": 14,
+    "expected": "En mecánica, el tensor de tensiones da la tracción",
+    "observed": "en mecánica el tensor de tensiones da la atracción.",
+    "similarity": 0.8888888888888888
+  },
+  {
+    "cue": 15,
+    "expected": "sobre una superficie con normal unitaria.",
+    "observed": "sobre una superficie con normal unitaria.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 16,
+    "expected": "También describe la inercia y aparece en las ecuaciones de fluidos.",
+    "observed": "También describre la inancia y aparece en las ecuaciones de fluidos.",
+    "similarity": 0.8181818181818182
+  },
+  {
+    "cue": 17,
+    "expected": "En inteligencia artificial, los arreglos de varias dimensiones se llaman tensores.",
+    "observed": "En inteligencia artificial los arreglos de varias dimensiones se llaman tensores.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 18,
+    "expected": "por ejemplo una imagen RGB.",
+    "observed": "Por ejemplo, una imagen RGB.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 19,
+    "expected": "En Python, NumPy permite calcular el producto tensorial y la contracción",
+    "observed": "En Python, NumPy permite calcular el producto tensorial y la contracción.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 20,
+    "expected": "con la suma de Einstein, que indica qué índices quedan y cuáles se suman.",
+    "observed": "con la suma de Einstein que indica que índices quedan y cuales se suman.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 21,
+    "expected": "En Octave podemos construir las dos capas",
+    "observed": "En Octave podemos construir las dos capas.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 22,
+    "expected": "y contraerlas con una suma ponderada.",
+    "observed": "y contraerlas con una suma ponderada.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 23,
+    "expected": "Mismo resultado en ambos. ¿Dónde usarías tensores?",
+    "observed": "Mismo resultado en ambos. ¿Dónde usarías tensores?",
+    "similarity": 1.0
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "id": "EP041",
+  "version": "v1.1",
+  "mp4_sha256": "189b6e08f80bc8afe806cf05a710636bae9aa6d582faf9bf3ed0df98c4739a11",
+  "bytes_mp4": 2599104,
+  "duration_s": 80.366667,
+  "qa": "PASS",
+  "submitted_at_ar": "2026-12-24T14:17:00-03:00",
+  "publisher": "Buffer Free",
+  "ai_generated": {
+    "instagram": true,
+    "tiktok": true
+  },
+  "caption": "¿Cómo puede una matriz representar tensiones en diferentes direcciones? 📐\n\nLos tensores permiten describir magnitudes con varios índices y sus cambios de base. Mirá el producto tensorial, la contracción, aplicaciones en mecánica e IA y el mismo ejemplo ejecutado en Python (NumPy) y GNU Octave.\n\n¿Dónde usarías tensores? Guardá el ejemplo para probarlo.\n\nMúsica: «Newer Wave», Kevin MacLeod.\n\n#Intellecta #Tensores #Matemáticas #Ingeniería #Python",
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722920844413963572",
+    "verification": "Buffer Sent y TikTok Studio Everyone con duración 01:20 y descripción correcta"
+  },
+  "instagram": {
+    "status": "sending",
+    "verified": false,
+    "verification": "Buffer Sending, no reenviar hasta estado definitivo"
+  },
+  "drive": {
+    "status": "pending_confirmation_both_platforms"
+  }
+}

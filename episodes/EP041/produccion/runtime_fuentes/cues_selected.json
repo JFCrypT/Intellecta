@@ -1,0 +1,140 @@
+[
+  {
+    "cue": 1,
+    "scene": 1,
+    "text": "¿Una matriz puede describir las tensiones",
+    "synth": "¿Una matriz puede describir las tensiones"
+  },
+  {
+    "cue": 2,
+    "scene": 1,
+    "text": "en distintas direcciones de un material?",
+    "synth": "en distintas direcciones de un material?"
+  },
+  {
+    "cue": 3,
+    "scene": 1,
+    "text": "Para entenderlo, empecemos por los tensores.",
+    "synth": "Para entenderlo, empecemos por los tensores."
+  },
+  {
+    "cue": 4,
+    "scene": 1,
+    "text": "Un escalar tiene orden cero; un vector, uno;",
+    "synth": "Un escalar tiene orden cero; un vector, uno;"
+  },
+  {
+    "cue": 5,
+    "scene": 1,
+    "text": "Un tensor de segundo orden puede representarse con una matriz.",
+    "synth": "Un tensor de segundo orden puede representarse con una matriz."
+  },
+  {
+    "cue": 6,
+    "scene": 2,
+    "text": "Tomemos dos vectores. Su producto tensorial, o diádico,",
+    "synth": "Tomemos dos vectores. Su producto tensorial, o diádico,"
+  },
+  {
+    "cue": 7,
+    "scene": 2,
+    "text": "multiplica cada componente de un vector por las del otro.",
+    "synth": "multiplica cada componente de un vector por las del otro."
+  },
+  {
+    "cue": 8,
+    "scene": 2,
+    "text": "El resultado es esta matriz: tres, cuatro, seis y ocho.",
+    "synth": "El resultado es esta matriz: tres, cuatro, seis y ocho."
+  },
+  {
+    "cue": 9,
+    "scene": 3,
+    "text": "¿Y si agregamos otro vector? Aparece un tercer índice:",
+    "synth": "¿Y si agregamos otro vector? Aparece un tercer índice:"
+  },
+  {
+    "cue": 10,
+    "scene": 3,
+    "text": "dos matrices que forman un tensor de orden tres.",
+    "synth": "dos matrices que forman un tensor de orden tres."
+  },
+  {
+    "cue": 11,
+    "scene": 3,
+    "text": "La contracción con el vector nos devuelve una matriz.",
+    "synth": "La contracción con el vector nos devuelve una matriz."
+  },
+  {
+    "cue": 12,
+    "scene": 4,
+    "text": "Pero un tensor geométrico no es solo un arreglo.",
+    "synth": "Pero un tensor geométrico no es solo un arreglo."
+  },
+  {
+    "cue": 13,
+    "scene": 4,
+    "text": "Sus componentes cambian según reglas al cambiar la base.",
+    "synth": "Sus componentes cambian según reglas al cambiar la base."
+  },
+  {
+    "cue": 14,
+    "scene": 4,
+    "text": "En mecánica, el tensor de tensiones da la tracción",
+    "synth": "En mecánica, el tensor de tensiones da la tracción"
+  },
+  {
+    "cue": 15,
+    "scene": 4,
+    "text": "sobre una superficie con normal unitaria.",
+    "synth": "sobre una superficie con normal unitaria."
+  },
+  {
+    "cue": 16,
+    "scene": 5,
+    "text": "También describe la inercia y aparece en las ecuaciones de fluidos.",
+    "synth": "También describe la inercia y aparece en las ecuaciones de fluidos."
+  },
+  {
+    "cue": 17,
+    "scene": 5,
+    "text": "En inteligencia artificial, los arreglos de varias dimensiones se llaman tensores.",
+    "synth": "En inteligencia artificial, los arreglos de varias dimensiones se llaman tensores."
+  },
+  {
+    "cue": 18,
+    "scene": 5,
+    "text": "por ejemplo una imagen RGB.",
+    "synth": "por ejemplo una imagen erre ge be."
+  },
+  {
+    "cue": 19,
+    "scene": 6,
+    "text": "En Python, NumPy permite calcular el producto tensorial y la contracción",
+    "synth": "En Páiton, Námpai permite calcular el producto tensorial y la contracción"
+  },
+  {
+    "cue": 20,
+    "scene": 6,
+    "text": "con la suma de Einstein, que indica qué índices quedan y cuáles se suman.",
+    "synth": "con la suma de Einstein, que indica qué índices quedan y cuáles se suman."
+  },
+  {
+    "cue": 21,
+    "scene": 7,
+    "text": "En Octave podemos construir las dos capas",
+    "synth": "En Octéiv podemos construir las dos capas"
+  },
+  {
+    "cue": 22,
+    "scene": 7,
+    "text": "y contraerlas con una suma ponderada.",
+    "synth": "y contraerlas con una suma ponderada."
+  },
+  {
+    "cue": 23,
+    "scene": 7,
+    "text": "Mismo resultado en ambos. ¿Dónde usarías tensores?",
+    "synth": "Mismo resultado en ambos. ¿Dónde usarías tensores?"
+  }
+]

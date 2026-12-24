@@ -1,0 +1,109 @@
+1
+00:00:00,000 --> 00:00:02,633
+¿Una matriz puede describir las tensiones
+
+2
+00:00:02,633 --> 00:00:04,767
+en distintas direcciones de un material?
+
+3
+00:00:04,767 --> 00:00:07,667
+Para entenderlo, empecemos
+por los tensores.
+
+4
+00:00:07,667 --> 00:00:11,267
+Un escalar tiene orden
+cero; un vector, uno;
+
+5
+00:00:11,267 --> 00:00:15,167
+Un tensor de segundo orden puede
+representarse con una matriz.
+
+6
+00:00:15,167 --> 00:00:19,633
+Tomemos dos vectores. Su
+producto tensorial, o diádico,
+
+7
+00:00:19,633 --> 00:00:23,133
+multiplica cada componente
+de un vector por las del otro.
+
+8
+00:00:23,133 --> 00:00:27,967
+El resultado es esta matriz:
+tres, cuatro, seis y ocho.
+
+9
+00:00:27,967 --> 00:00:31,467
+¿Y si agregamos otro vector?
+Aparece un tercer índice:
+
+10
+00:00:31,467 --> 00:00:34,167
+dos matrices que forman
+un tensor de orden tres.
+
+11
+00:00:34,167 --> 00:00:37,367
+La contracción con el vector
+nos devuelve una matriz.
+
+12
+00:00:37,367 --> 00:00:40,467
+Pero un tensor geométrico
+no es solo un arreglo.
+
+13
+00:00:40,467 --> 00:00:43,867
+Sus componentes cambian
+según reglas al cambiar la base.
+
+14
+00:00:43,867 --> 00:00:47,233
+En mecánica, el tensor de
+tensiones da la tracción
+
+15
+00:00:47,233 --> 00:00:50,033
+sobre una superficie con normal unitaria.
+
+16
+00:00:50,033 --> 00:00:53,933
+También describe la inercia y
+aparece en las ecuaciones de fluidos.
+
+17
+00:00:53,933 --> 00:00:59,100
+En inteligencia artificial, los arreglos
+de varias dimensiones se llaman tensores.
+
+18
+00:00:59,100 --> 00:01:01,700
+por ejemplo una imagen RGB.
+
+19
+00:01:01,700 --> 00:01:07,100
+En Python, NumPy permite calcular
+el producto tensorial y la contracción
+
+20
+00:01:07,100 --> 00:01:11,400
+con la suma de Einstein, que indica
+qué índices quedan y cuáles se suman.
+
+21
+00:01:11,400 --> 00:01:14,100
+En Octave podemos
+construir las dos capas
+
+22
+00:01:14,100 --> 00:01:16,633
+y contraerlas con una suma ponderada.
+
+23
+00:01:16,633 --> 00:01:20,367
+Mismo resultado en ambos.
+¿Dónde usarías tensores?
