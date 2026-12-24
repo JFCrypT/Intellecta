@@ -1,0 +1,319 @@
+{
+  "frame_count": 2333,
+  "duration_s": 77.76666666666667,
+  "scene_groups": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7
+  ],
+  "music": "Eighties Action - Kevin MacLeod",
+  "music_source_sections_s": [
+    [
+      30,
+      78
+    ],
+    [
+      100,
+      140
+    ]
+  ],
+  "music_crossfade_s": 0.45,
+  "active_ratio_dB": 22.003211975097656,
+  "max_abs": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 135,
+      "voice_start_s": 0.06,
+      "voice_end_s": 4.38,
+      "text": "¿Cómo sabés si una ecuación tiene infinitas soluciones racionales, sin",
+      "sha256": "7194cb5b6cdf992af381ec43d7802cce1a61741ad290ba1f82a893712726355b",
+      "lines": [
+        "¿Cómo sabés si una ecuación tiene",
+        "infinitas soluciones racionales, sin"
+      ]
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 135,
+      "last_frame_exclusive": 222,
+      "voice_start_s": 4.56,
+      "voice_end_s": 7.279999999999999,
+      "text": "encontrarlas una por una? Esa es la pregunta",
+      "sha256": "f609ed98a3bc6fd21abbeb1447c5aef424d8349cddb4e9752134ee0b661ed2cb",
+      "lines": [
+        "encontrarlas una por",
+        "una? Esa es la pregunta"
+      ]
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 222,
+      "last_frame_exclusive": 299,
+      "voice_start_s": 7.46,
+      "voice_end_s": 9.72,
+      "text": "de esta famosa conjetura matemática.",
+      "sha256": "1f25d744e85637a527684710957a51749ba204918c243f478d9211a92a1ced68",
+      "lines": [
+        "de esta famosa conjetura matemática."
+      ]
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 299,
+      "last_frame_exclusive": 413,
+      "voice_start_s": 10.026666666666667,
+      "voice_end_s": 13.666666666666668,
+      "text": "Mirá estas curvas elípticas. La primera tiene",
+      "sha256": "ed8fe040178a13f78780ec7b5421f666c29d6ee711ee32fece58b5ae6a8ea189",
+      "lines": [
+        "Mirá estas curvas",
+        "elípticas. La primera tiene"
+      ]
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 413,
+      "last_frame_exclusive": 553,
+      "voice_start_s": 13.826666666666668,
+      "voice_end_s": 18.206666666666667,
+      "text": "cuatro puntos racionales, incluyendo el infinito. Su rango es cero.",
+      "sha256": "461774b3f334bb00c892595b14d02ebb49aa1a8c39acee6aa16857d211d3df53",
+      "lines": [
+        "cuatro puntos racionales, incluyendo",
+        "el infinito. Su rango es cero."
+      ]
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 553,
+      "last_frame_exclusive": 674,
+      "voice_start_s": 18.493333333333332,
+      "voice_end_s": 22.35333333333333,
+      "text": "En la segunda, sumar repetidamente un punto generador produce infinitos",
+      "sha256": "acab385c962c80a8e137616a99d05c9730713c1fff8651b7e8c5569a31f96d39",
+      "lines": [
+        "En la segunda, sumar repetidamente",
+        "un punto generador produce infinitos"
+      ]
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 674,
+      "last_frame_exclusive": 798,
+      "voice_start_s": 22.526666666666664,
+      "voice_end_s": 26.486666666666665,
+      "text": "puntos. El rango cuenta a los generadores independientes de orden",
+      "sha256": "7a40bfd54c6c5399129f68aedad1fe473883009c435e108d5e8293e8ab4147ab",
+      "lines": [
+        "puntos. El rango cuenta a los",
+        "generadores independientes de orden"
+      ]
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 798,
+      "last_frame_exclusive": 860,
+      "voice_start_s": 26.66,
+      "voice_end_s": 28.44,
+      "text": "infinito. Acá vale uno.",
+      "sha256": "4c4dc4b04a4d4aeded105bdfde72e3ad6d907f0c669e72b71ae64486cd4ae370",
+      "lines": [
+        "infinito. Acá vale uno."
+      ]
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 860,
+      "last_frame_exclusive": 986,
+      "voice_start_s": 28.726666666666667,
+      "voice_end_s": 32.74666666666667,
+      "text": "La sorpresa: al contar puntos módulo distintos primos de buena",
+      "sha256": "7de93e3a48fe0022a7a4cd539be7be20aa810ccbdd93605d912a4c847554d121",
+      "lines": [
+        "La sorpresa: al contar puntos",
+        "módulo distintos primos de buena"
+      ]
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 986,
+      "last_frame_exclusive": 1111,
+      "voice_start_s": 32.92666666666667,
+      "voice_end_s": 36.78666666666667,
+      "text": "reducción construimos los factores de la función L de la curva.",
+      "sha256": "ae0f28346befea6f125a47f5fa0e09ba81512556fe8a353f4f248e2ae2047ebf",
+      "lines": [
+        "reducción construimos los factores",
+        "de la función L de la curva."
+      ]
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1111,
+      "last_frame_exclusive": 1238,
+      "voice_start_s": 37.093333333333334,
+      "voice_end_s": 41.15333333333333,
+      "text": "La conjetura afirma que el rango coincide con el orden de anulación de",
+      "sha256": "7be27e3fc5b088b7a60a77d798d7977b6c654ca0b1a3837ef616a6e04540709d",
+      "lines": [
+        "La conjetura afirma que el rango",
+        "coincide con el orden de anulación de"
+      ]
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1238,
+      "last_frame_exclusive": 1438,
+      "voice_start_s": 41.32666666666667,
+      "voice_end_s": 47.806666666666665,
+      "text": "esa función en s igual a uno. En la primera curva, L es distinta de cero.",
+      "sha256": "34ee9880b5275687bc91eeb3a532c7b614c1b01ff9d240fe5879ccbb983c60d8",
+      "lines": [
+        "esa función en s igual a uno. En la",
+        "primera curva, L es distinta de cero."
+      ]
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1438,
+      "last_frame_exclusive": 1516,
+      "voice_start_s": 47.99333333333333,
+      "voice_end_s": 50.29333333333333,
+      "text": "En la segunda, la función tiene un cero simple.",
+      "sha256": "db127a0911023aab7e48e1c60e43840c51f26d70022adc42e47439b573fc35b4",
+      "lines": [
+        "En la segunda, la función",
+        "tiene un cero simple."
+      ]
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1516,
+      "last_frame_exclusive": 1659,
+      "voice_start_s": 50.593333333333334,
+      "voice_end_s": 55.17333333333333,
+      "text": "El diecinueve de diciembre de dos mil veintiséis, OpenAI publicó una",
+      "sha256": "ccae6c78a3561c2a462e89e4d228c59747f0206bdf83789674523ec97c6a8033",
+      "lines": [
+        "El diecinueve de diciembre de dos",
+        "mil veintiséis, OpenAI publicó una"
+      ]
+    },
+    {
+      "cue": 15,
+      "scene": 6,
+      "first_frame": 1659,
+      "last_frame_exclusive": 1799,
+      "voice_start_s": 55.36,
+      "voice_end_s": 59.839999999999996,
+      "text": "propuesta de demostración de la igualdad de rangos. Andrew Sutherland",
+      "sha256": "3f9f309e6c23b5d73508394a6f94a41c11eb843300e0d61124730054c63310c1",
+      "lines": [
+        "propuesta de demostración de la",
+        "igualdad de rangos. Andrew Sutherland"
+      ]
+    },
+    {
+      "cue": 16,
+      "scene": 6,
+      "first_frame": 1799,
+      "last_frame_exclusive": 1937,
+      "voice_start_s": 60.02666666666667,
+      "voice_end_s": 64.44666666666667,
+      "text": "del MIT reportó ocho verificaciones exitosas",
+      "sha256": "5a9bb931b40008e7598b91a5c37074782ea855d8eb683f313fc867f384349631",
+      "lines": [
+        "del MIT reportó ocho",
+        "verificaciones exitosas"
+      ]
+    },
+    {
+      "cue": 17,
+      "scene": 6,
+      "first_frame": 1937,
+      "last_frame_exclusive": 1993,
+      "voice_start_s": 64.62666666666667,
+      "voice_end_s": 66.20666666666666,
+      "text": "del enunciado con Lean.",
+      "sha256": "1d1c8749efbdee9b3cda99c21beb5b0dec292dbf270be38f1af13a01463583a6",
+      "lines": [
+        "del enunciado con Lean."
+      ]
+    },
+    {
+      "cue": 18,
+      "scene": 7,
+      "first_frame": 1993,
+      "last_frame_exclusive": 2108,
+      "voice_start_s": 66.49333333333334,
+      "voice_end_s": 70.15333333333334,
+      "text": "La fórmula refinada completa no queda demostrada en general.",
+      "sha256": "751560bd566de6bcf138490d5ceb10f1b4072ddffadef2c1ec960c382a167028",
+      "lines": [
+        "La fórmula refinada completa no",
+        "queda demostrada en general."
+      ]
+    },
+    {
+      "cue": 19,
+      "scene": 7,
+      "first_frame": 2108,
+      "last_frame_exclusive": 2219,
+      "voice_start_s": 70.32666666666667,
+      "voice_end_s": 73.86666666666666,
+      "text": "El Instituto Clay mantiene el problema activo. ¿Te sorprende",
+      "sha256": "44051e5a6bcc2dffd2fecfa7dbd9f172944a3bd52f5b9f69ee9739d11859eba0",
+      "lines": [
+        "El Instituto Clay mantiene el",
+        "problema activo. ¿Te sorprende"
+      ]
+    },
+    {
+      "cue": 20,
+      "scene": 7,
+      "first_frame": 2219,
+      "last_frame_exclusive": 2333,
+      "voice_start_s": 74.02666666666667,
+      "voice_end_s": 77.52666666666667,
+      "text": "que los conteos módulo primos revelen la estructura racional?",
+      "sha256": "fd03e80ba17478a1a2575f81f232d96226d8b3a6b5b3ecab810c1aa3398675ca",
+      "lines": [
+        "que los conteos módulo primos",
+        "revelen la estructura racional?"
+      ]
+    }
+  ]
+}
