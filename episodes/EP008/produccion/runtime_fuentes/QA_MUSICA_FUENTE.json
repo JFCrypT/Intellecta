@@ -1,0 +1,152 @@
+[
+  {
+    "start_s": 86,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9956457018852234
+      },
+      {
+        "label": "instrumental rock music with electric guitar",
+        "score": 0.003554745577275753
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 0.0006427507032640278
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 0.00015136445290409029
+      },
+      {
+        "label": "a man speaking alone without music",
+        "score": 5.48443904335727e-06
+      }
+    ]
+  },
+  {
+    "start_s": 101,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9995502829551697
+      },
+      {
+        "label": "instrumental rock music with electric guitar",
+        "score": 0.00038010842399671674
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 4.273153899703175e-05
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 2.603765096864663e-05
+      },
+      {
+        "label": "a man speaking alone without music",
+        "score": 6.771194307475525e-07
+      }
+    ]
+  },
+  {
+    "start_s": 116,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9844509363174438
+      },
+      {
+        "label": "instrumental rock music with electric guitar",
+        "score": 0.012757904827594757
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 0.0018669171258807182
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 0.0009088065125979483
+      },
+      {
+        "label": "a man speaking alone without music",
+        "score": 1.5456487744813785e-05
+      }
+    ]
+  },
+  {
+    "start_s": 131,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.999544084072113
+      },
+      {
+        "label": "instrumental rock music with electric guitar",
+        "score": 0.00043399041169323027
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 1.1326084859319963e-05
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 7.831870789232198e-06
+      },
+      {
+        "label": "a man speaking alone without music",
+        "score": 2.7387673071643803e-06
+      }
+    ]
+  },
+  {
+    "start_s": 146,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9848092198371887
+      },
+      {
+        "label": "instrumental rock music with electric guitar",
+        "score": 0.013648346066474915
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 0.0010735623072832823
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 0.00044787151273339987
+      },
+      {
+        "label": "a man speaking alone without music",
+        "score": 2.0942574337823316e-05
+      }
+    ]
+  },
+  {
+    "start_s": 161,
+    "ranking": [
+      {
+        "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+        "score": 0.9949623346328735
+      },
+      {
+        "label": "instrumental rock music with electric guitar",
+        "score": 0.004571766126900911
+      },
+      {
+        "label": "instrumental acoustic classical orchestral music",
+        "score": 0.0002450293686706573
+      },
+      {
+        "label": "sad slow acoustic piano music",
+        "score": 0.00021510026999749243
+      },
+      {
+        "label": "a man speaking alone without music",
+        "score": 5.6819267229002435e-06
+      }
+    ]
+  }
+]

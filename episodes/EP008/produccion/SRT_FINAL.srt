@@ -1,0 +1,114 @@
+1
+00:00:00,000 --> 00:00:02,633
+¿Cómo pueden dos
+personas acordar un secreto
+
+2
+00:00:02,633 --> 00:00:05,167
+si cualquiera puede
+escuchar la conversación?
+
+3
+00:00:05,167 --> 00:00:09,067
+Diffie–Hellman permite hacerlo
+sin transmitir ese secreto.
+
+4
+00:00:09,067 --> 00:00:12,433
+Primero acuerdan un número
+primo y un generador públicos.
+
+5
+00:00:12,433 --> 00:00:15,433
+Para ver las cuentas,
+usamos veintitrés y cinco.
+
+6
+00:00:15,433 --> 00:00:18,833
+Alicia elige seis en
+privado; Bruno, quince.
+
+7
+00:00:18,833 --> 00:00:21,667
+Alicia eleva cinco a la sexta potencia
+
+8
+00:00:21,667 --> 00:00:24,333
+y calcula el resto de
+dividir por veintitrés.
+
+9
+00:00:24,333 --> 00:00:26,100
+El resultado es ocho.
+
+10
+00:00:26,100 --> 00:00:29,633
+Bruno hace lo mismo con
+quince y obtiene diecinueve.
+
+11
+00:00:29,633 --> 00:00:32,700
+Intercambian únicamente
+esos dos resultados.
+
+12
+00:00:32,700 --> 00:00:34,467
+Pero acá viene lo interesante:
+
+13
+00:00:34,467 --> 00:00:38,533
+¿Cómo llegan ambos al mismo secreto
+sin revelar sus exponentes privados?
+
+14
+00:00:38,533 --> 00:00:43,100
+Alicia calcula diecinueve elevado
+a seis; Bruno, ocho a quince.
+
+15
+00:00:43,100 --> 00:00:46,467
+Ambos calculan módulo
+veintitrés y obtienen dos.
+
+16
+00:00:46,467 --> 00:00:50,267
+Es cinco elevado al producto
+de los dos exponentes.
+
+17
+00:00:50,267 --> 00:00:53,733
+Con números tan chicos cualquiera
+puede probar las posibilidades.
+
+18
+00:00:53,733 --> 00:00:58,300
+En grupos criptográficos adecuados,
+obtener el secreto compartido
+
+19
+00:00:58,300 --> 00:01:02,100
+a partir de los datos públicos
+es computacionalmente difícil
+
+20
+00:01:02,100 --> 00:01:04,233
+para un adversario clásico.
+
+21
+00:01:04,233 --> 00:01:08,800
+Pero Diffie–Hellman, por sí solo,
+no autentica a los participantes.
+
+22
+00:01:08,800 --> 00:01:12,100
+Los protocolos reales
+autentican el intercambio
+
+23
+00:01:12,100 --> 00:01:14,767
+y derivan claves con una función especial.
+
+24
+00:01:14,767 --> 00:01:18,867
+Esas claves permiten cifrar los
+datos con un algoritmo simétrico.

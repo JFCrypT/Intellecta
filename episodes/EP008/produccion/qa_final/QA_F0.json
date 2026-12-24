@@ -1,0 +1,122 @@
+[
+  {
+    "cue": "voz_01",
+    "median_f0_hz": 128.3422459893048,
+    "voiced_windows": 63
+  },
+  {
+    "cue": "voz_02",
+    "median_f0_hz": 120.0,
+    "voiced_windows": 61
+  },
+  {
+    "cue": "voz_03",
+    "median_f0_hz": 135.97842835130973,
+    "voiced_windows": 102
+  },
+  {
+    "cue": "voz_04",
+    "median_f0_hz": 113.4758114995976,
+    "voiced_windows": 96
+  },
+  {
+    "cue": "voz_05",
+    "median_f0_hz": 129.03225806451613,
+    "voiced_windows": 67
+  },
+  {
+    "cue": "voz_06",
+    "median_f0_hz": 117.6470588235294,
+    "voiced_windows": 76
+  },
+  {
+    "cue": "voz_07",
+    "median_f0_hz": 117.08431498536447,
+    "voiced_windows": 66
+  },
+  {
+    "cue": "voz_08",
+    "median_f0_hz": 119.40594059405942,
+    "voiced_windows": 68
+  },
+  {
+    "cue": "voz_09",
+    "median_f0_hz": 134.8314606741573,
+    "voiced_windows": 42
+  },
+  {
+    "cue": "voz_10",
+    "median_f0_hz": 117.36011477761836,
+    "voiced_windows": 96
+  },
+  {
+    "cue": "voz_11",
+    "median_f0_hz": 126.6499582289056,
+    "voiced_windows": 94
+  },
+  {
+    "cue": "voz_12",
+    "median_f0_hz": 131.86813186813185,
+    "voiced_windows": 44
+  },
+  {
+    "cue": "voz_13",
+    "median_f0_hz": 108.5972850678733,
+    "voiced_windows": 99
+  },
+  {
+    "cue": "voz_14",
+    "median_f0_hz": 106.66666666666667,
+    "voiced_windows": 109
+  },
+  {
+    "cue": "voz_15",
+    "median_f0_hz": 127.65957446808511,
+    "voiced_windows": 95
+  },
+  {
+    "cue": "voz_16",
+    "median_f0_hz": 101.26582278481013,
+    "voiced_windows": 87
+  },
+  {
+    "cue": "voz_17",
+    "median_f0_hz": 112.14953271028037,
+    "voiced_windows": 86
+  },
+  {
+    "cue": "voz_18",
+    "median_f0_hz": 113.4758114995976,
+    "voiced_windows": 94
+  },
+  {
+    "cue": "voz_19",
+    "median_f0_hz": 120.0,
+    "voiced_windows": 93
+  },
+  {
+    "cue": "voz_20",
+    "median_f0_hz": 101.26582278481013,
+    "voiced_windows": 45
+  },
+  {
+    "cue": "voz_21",
+    "median_f0_hz": 118.81188118811882,
+    "voiced_windows": 113
+  },
+  {
+    "cue": "voz_22",
+    "median_f0_hz": 106.4306784660767,
+    "voiced_windows": 82
+  },
+  {
+    "cue": "voz_23",
+    "median_f0_hz": 112.14953271028037,
+    "voiced_windows": 69
+  },
+  {
+    "cue": "voz_24",
+    "median_f0_hz": 131.86813186813185,
+    "voiced_windows": 110
+  }
+]
