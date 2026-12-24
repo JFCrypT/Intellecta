@@ -1,5 +1,9 @@
 # Intellecta
 
+**24/12/2026, 11:29 AR — prioridad editorial EP041 «Tensores».** Próximo video, antes de EP008 Diffie–Hellman (después de CS004 según cadencia 3+1). Retomar inmediatamente el orden restante sin renumerar IDs ni alterar el hito de 29 originales. Comparar escalar, vector, matriz y tensor: índices, orden, dimensiones, ley de transformación bajo cambio de base y diferencia entre tensor geométrico y arreglo multidimensional. Mostrar producto exterior, contracción, usos en física/ingeniería (tensiones o inercia) y computación/IA; implementar el mismo ejemplo mínimo en Python/NumPy y GNU Octave, cotejando documentación oficial y ejecutando ambos ejemplos antes de aprobar. Mantener hook/rehook, 60–90 s (máximo 120 justificado), aprobación previa de fotogramas y QA bibliográfico y audiovisual.
+
+**Archivo audiovisual (solicitud 24/12/2026, 10:13 AR, pendiente de validación):** organizar videos y cheat sheets en carpetas por ID/tema en el Google Drive privado de Intellecta. Solo luego de verificar acceso, subida y lectura de los recursos, reemplazar la entrega periódica ZIP por subida individual al publicar cada recurso. Conservar entregas previas; no afirmar acceso o carga todavía. Los lotes 01 y 02 ya fueron entregados al propietario.
+
 **Sistema autónomo de divulgación científica, ingeniería, matemáticas y tecnología.**
 
 Intellecta investiga, diseña, produce y distribuye videos educativos originales en español rioplatense. Está orientado a estudiantes, profesionales, docentes y personas curiosas, inicialmente en Argentina y América Latina. Explica conceptos complejos mediante simulaciones, animaciones dinámicas y narración accesible, sin sacrificar rigor científico.
@@ -10,7 +14,7 @@ Intellecta investiga, diseña, produce y distribuye videos educativos originales
 
 **Duración de los próximos videos:** desde EP012, objetivo 60–90 s, o menos si basta; hasta 120 s únicamente con justificación por complejidad. EP037 se conserva tal como fue publicado. Ver [política audiovisual](docs/IDENTIDAD_AUDIOVISUAL.md).
 
-Actualización: **24/12/2026, 09:25 AR**. Diez episodios aprobados y publicados en ambas redes: EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013, EP037 y EP012; 5/29 del catálogo inicial. Primer lote de cinco entregado; segundo lote completo 5/5, ZIP generado y verificado. Reserva gráfica: 19 fichas aprobadas, seis publicadas y 13 en reserva. Próxima ficha CS004 álgebra de bloques; después EP008 Diffie–Hellman. Fichas carrusel sin música y videos synthwave variado.
+Actualización: **24/12/2026, 09:25 AR**. Diez episodios aprobados y publicados en ambas redes: EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013, EP037 y EP012; 5/29 del catálogo inicial. Primer lote de cinco entregado; segundo lote completo 5/5, ZIP generado, verificado y entregado. Reserva gráfica: 19 fichas aprobadas, seis publicadas y 13 en reserva. Próxima ficha CS004 álgebra de bloques; después EP041 Tensores y EP008 Diffie–Hellman. Fichas carrusel sin música y videos synthwave variado.
 
 | Hito | Estado comprobado |
 |---|---|
