@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:04,375
+¿Cómo sabés si una ecuación tiene
+infinitas soluciones racionales, sin
+
+2
+00:00:04,375 --> 00:00:08,250
+encontrarlas una por una? Esa es la
+pregunta detrás de Birch y
+
+3
+00:00:08,250 --> 00:00:09,950
+Swinnerton-Dyer.
+
+4
+00:00:09,950 --> 00:00:13,950
+Mirá estas curvas elípticas. La
+primera tiene solo cuatro puntos
+
+5
+00:00:13,950 --> 00:00:17,888
+racionales, incluyendo el punto del
+infinito. Su rango es cero.
+
+6
+00:00:17,888 --> 00:00:22,326
+En la segunda, sumar repetidamente un
+punto generador produce infinitos
+
+7
+00:00:22,326 --> 00:00:26,264
+puntos. El rango cuenta los
+generadores independientes de orden
+
+8
+00:00:26,264 --> 00:00:27,964
+infinito. Acá vale uno.
+
+9
+00:00:27,964 --> 00:00:31,839
+La sorpresa: al contar puntos módulo
+distintos primos de buena
+
+10
+00:00:31,839 --> 00:00:35,777
+reducción construimos los factores de
+la función L de la curva.
+
+11
+00:00:35,777 --> 00:00:40,152
+La conjetura afirma que el rango
+coincide con el orden de anulación de
+
+12
+00:00:40,152 --> 00:00:44,402
+esa función en s igual a uno. En la
+primera curva no se anula; en la
+
+13
+00:00:44,402 --> 00:00:46,215
+segunda tiene un cero simple.
+
+14
+00:00:46,215 --> 00:00:50,465
+El diecinueve de diciembre de dos mil
+veintiséis, OpenAI publicó una
+
+15
+00:00:50,465 --> 00:00:54,778
+propuesta de demostración de la
+igualdad de rangos. Andrew Sutherland
+
+16
+00:00:54,778 --> 00:00:58,591
+del MIT reportó ocho verificaciones
+exitosas en Lean para ese
+
+17
+00:00:58,591 --> 00:01:00,291
+enunciado.
+
+18
+00:01:00,291 --> 00:01:04,479
+La fórmula refinada completa no queda
+demostrada en general, y Clay
+
+19
+00:01:04,479 --> 00:01:08,667
+mantiene el problema activo. ¿Te
+sorprende que contar puntos módulo
+
+20
+00:01:08,667 --> 00:01:12,230
+primos revele la estructura de las
+soluciones racionales?
