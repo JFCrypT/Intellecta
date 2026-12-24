@@ -1,0 +1,1487 @@
+[
+  {
+    "scene": 1,
+    "expected": "AES es el estándar para el cifrado simétrico por bloques. utiliza la misma clave secreta para cifrar y descifrar. Veamos cómo transforma un bloque completo.",
+    "decoded": "AES es el estándar para el cifrado simétrico por bloques. Utiliza la misma clave secreta para cifrar y descifrar. Veamos cómo transforma un bloque completo.",
+    "words": [
+      {
+        "word": " AES",
+        "start": 0.0,
+        "end": 0.66
+      },
+      {
+        "word": " es",
+        "start": 0.66,
+        "end": 0.88
+      },
+      {
+        "word": " el",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "word": " estándar",
+        "start": 1.04,
+        "end": 1.5
+      },
+      {
+        "word": " para",
+        "start": 1.5,
+        "end": 1.72
+      },
+      {
+        "word": " el",
+        "start": 1.72,
+        "end": 1.84
+      },
+      {
+        "word": " cifrado",
+        "start": 1.84,
+        "end": 2.2
+      },
+      {
+        "word": " simétrico",
+        "start": 2.2,
+        "end": 2.94
+      },
+      {
+        "word": " por",
+        "start": 2.94,
+        "end": 3.22
+      },
+      {
+        "word": " bloques.",
+        "start": 3.22,
+        "end": 3.76
+      },
+      {
+        "word": " Utiliza",
+        "start": 3.88,
+        "end": 4.38
+      },
+      {
+        "word": " la",
+        "start": 4.38,
+        "end": 4.5
+      },
+      {
+        "word": " misma",
+        "start": 4.5,
+        "end": 4.76
+      },
+      {
+        "word": " clave",
+        "start": 4.76,
+        "end": 5.04
+      },
+      {
+        "word": " secreta",
+        "start": 5.04,
+        "end": 5.5
+      },
+      {
+        "word": " para",
+        "start": 5.5,
+        "end": 5.74
+      },
+      {
+        "word": " cifrar",
+        "start": 5.74,
+        "end": 6.08
+      },
+      {
+        "word": " y",
+        "start": 6.08,
+        "end": 6.2
+      },
+      {
+        "word": " descifrar.",
+        "start": 6.2,
+        "end": 6.98
+      },
+      {
+        "word": " Veamos",
+        "start": 7.16,
+        "end": 7.44
+      },
+      {
+        "word": " cómo",
+        "start": 7.44,
+        "end": 7.66
+      },
+      {
+        "word": " transforma",
+        "start": 7.66,
+        "end": 8.18
+      },
+      {
+        "word": " un",
+        "start": 8.18,
+        "end": 8.28
+      },
+      {
+        "word": " bloque",
+        "start": 8.28,
+        "end": 8.44
+      },
+      {
+        "word": " completo.",
+        "start": 8.44,
+        "end": 8.92
+      }
+    ]
+  },
+  {
+    "scene": 2,
+    "expected": "Veamos el esquema general del algoritmo con una clave de ciento veintiocho bits. una combinación inicial, nueve rondas completas y una décima sin MixColumns. La clave se expande en once subclaves.",
+    "decoded": "Veamos el esquema general del algoritmo con una clave de 128 bits, una combinación inicial, nueve rondas completas y una décima sin mix columns. La clave se expande en 11 subclaves.",
+    "words": [
+      {
+        "word": " Veamos",
+        "start": 9.3,
+        "end": 9.940000000000001
+      },
+      {
+        "word": " el",
+        "start": 9.940000000000001,
+        "end": 10.180000000000001
+      },
+      {
+        "word": " esquema",
+        "start": 10.180000000000001,
+        "end": 10.48
+      },
+      {
+        "word": " general",
+        "start": 10.48,
+        "end": 11.0
+      },
+      {
+        "word": " del",
+        "start": 11.0,
+        "end": 11.260000000000002
+      },
+      {
+        "word": " algoritmo",
+        "start": 11.260000000000002,
+        "end": 11.9
+      },
+      {
+        "word": " con",
+        "start": 11.9,
+        "end": 12.100000000000001
+      },
+      {
+        "word": " una",
+        "start": 12.100000000000001,
+        "end": 12.34
+      },
+      {
+        "word": " clave",
+        "start": 12.34,
+        "end": 12.56
+      },
+      {
+        "word": " de",
+        "start": 12.56,
+        "end": 12.920000000000002
+      },
+      {
+        "word": " 128",
+        "start": 12.920000000000002,
+        "end": 13.600000000000001
+      },
+      {
+        "word": " bits,",
+        "start": 13.600000000000001,
+        "end": 14.14
+      },
+      {
+        "word": " una",
+        "start": 14.46,
+        "end": 14.64
+      },
+      {
+        "word": " combinación",
+        "start": 14.64,
+        "end": 15.16
+      },
+      {
+        "word": " inicial,",
+        "start": 15.16,
+        "end": 15.86
+      },
+      {
+        "word": " nueve",
+        "start": 16.18,
+        "end": 16.380000000000003
+      },
+      {
+        "word": " rondas",
+        "start": 16.380000000000003,
+        "end": 16.740000000000002
+      },
+      {
+        "word": " completas",
+        "start": 16.740000000000002,
+        "end": 17.48
+      },
+      {
+        "word": " y",
+        "start": 17.48,
+        "end": 17.64
+      },
+      {
+        "word": " una",
+        "start": 17.64,
+        "end": 17.8
+      },
+      {
+        "word": " décima",
+        "start": 17.8,
+        "end": 18.3
+      },
+      {
+        "word": " sin",
+        "start": 18.3,
+        "end": 18.5
+      },
+      {
+        "word": " mix",
+        "start": 18.5,
+        "end": 18.740000000000002
+      },
+      {
+        "word": " columns.",
+        "start": 18.740000000000002,
+        "end": 19.18
+      },
+      {
+        "word": " La",
+        "start": 19.64,
+        "end": 19.8
+      },
+      {
+        "word": " clave",
+        "start": 19.8,
+        "end": 20.060000000000002
+      },
+      {
+        "word": " se",
+        "start": 20.060000000000002,
+        "end": 20.34
+      },
+      {
+        "word": " expande",
+        "start": 20.34,
+        "end": 20.86
+      },
+      {
+        "word": " en",
+        "start": 20.86,
+        "end": 21.060000000000002
+      },
+      {
+        "word": " 11",
+        "start": 21.060000000000002,
+        "end": 21.36
+      },
+      {
+        "word": " subclaves.",
+        "start": 21.36,
+        "end": 21.98
+      }
+    ]
+  },
+  {
+    "scene": 3,
+    "expected": "El bloque de entrada tiene dieciséis bytes, ordenados por columnas en una matriz de estado. Primero se combina con la clave de ronda inicial mediante XOR.",
+    "decoded": "El bloque de entrada tiene 16 bytes, ordenados por columnas en una matriz de estado. Primero se combina con la clave de ronda inicial mediante XOR.",
+    "words": [
+      {
+        "word": " El",
+        "start": 22.3,
+        "end": 22.68
+      },
+      {
+        "word": " bloque",
+        "start": 22.68,
+        "end": 22.94
+      },
+      {
+        "word": " de",
+        "start": 22.94,
+        "end": 23.240000000000002
+      },
+      {
+        "word": " entrada",
+        "start": 23.240000000000002,
+        "end": 23.48
+      },
+      {
+        "word": " tiene",
+        "start": 23.48,
+        "end": 23.82
+      },
+      {
+        "word": " 16",
+        "start": 23.82,
+        "end": 24.400000000000002
+      },
+      {
+        "word": " bytes,",
+        "start": 24.400000000000002,
+        "end": 25.080000000000002
+      },
+      {
+        "word": " ordenados",
+        "start": 25.6,
+        "end": 25.92
+      },
+      {
+        "word": " por",
+        "start": 25.92,
+        "end": 26.22
+      },
+      {
+        "word": " columnas",
+        "start": 26.22,
+        "end": 26.64
+      },
+      {
+        "word": " en",
+        "start": 26.64,
+        "end": 26.8
+      },
+      {
+        "word": " una",
+        "start": 26.8,
+        "end": 26.98
+      },
+      {
+        "word": " matriz",
+        "start": 26.98,
+        "end": 27.26
+      },
+      {
+        "word": " de",
+        "start": 27.26,
+        "end": 27.54
+      },
+      {
+        "word": " estado.",
+        "start": 27.54,
+        "end": 27.9
+      },
+      {
+        "word": " Primero",
+        "start": 28.32,
+        "end": 28.52
+      },
+      {
+        "word": " se",
+        "start": 28.52,
+        "end": 28.76
+      },
+      {
+        "word": " combina",
+        "start": 28.76,
+        "end": 29.1
+      },
+      {
+        "word": " con",
+        "start": 29.1,
+        "end": 29.28
+      },
+      {
+        "word": " la",
+        "start": 29.28,
+        "end": 29.48
+      },
+      {
+        "word": " clave",
+        "start": 29.48,
+        "end": 29.740000000000002
+      },
+      {
+        "word": " de",
+        "start": 29.740000000000002,
+        "end": 29.94
+      },
+      {
+        "word": " ronda",
+        "start": 29.94,
+        "end": 30.200000000000003
+      },
+      {
+        "word": " inicial",
+        "start": 30.200000000000003,
+        "end": 30.68
+      },
+      {
+        "word": " mediante",
+        "start": 30.68,
+        "end": 31.26
+      },
+      {
+        "word": " XOR.",
+        "start": 31.26,
+        "end": 31.66
+      }
+    ]
+  },
+  {
+    "scene": 4,
+    "expected": "La primera ronda comienza con una sustitución no lineal de bytes. La tabla de sustitución es invertible. Observá cómo cambia el primer byte.",
+    "decoded": "La primera ronda comienza con una sustitución no lineal de bytes. La tabla de sustitución es invertible, observad como cambia el primer byte.",
+    "words": [
+      {
+        "word": " La",
+        "start": 31.9,
+        "end": 32.32
+      },
+      {
+        "word": " primera",
+        "start": 32.32,
+        "end": 32.6
+      },
+      {
+        "word": " ronda",
+        "start": 32.6,
+        "end": 32.94
+      },
+      {
+        "word": " comienza",
+        "start": 32.94,
+        "end": 33.46
+      },
+      {
+        "word": " con",
+        "start": 33.46,
+        "end": 33.699999999999996
+      },
+      {
+        "word": " una",
+        "start": 33.699999999999996,
+        "end": 33.92
+      },
+      {
+        "word": " sustitución",
+        "start": 33.92,
+        "end": 34.54
+      },
+      {
+        "word": " no",
+        "start": 34.54,
+        "end": 34.8
+      },
+      {
+        "word": " lineal",
+        "start": 34.8,
+        "end": 35.199999999999996
+      },
+      {
+        "word": " de",
+        "start": 35.199999999999996,
+        "end": 35.8
+      },
+      {
+        "word": " bytes.",
+        "start": 35.8,
+        "end": 35.8
+      },
+      {
+        "word": " La",
+        "start": 36.16,
+        "end": 36.28
+      },
+      {
+        "word": " tabla",
+        "start": 36.28,
+        "end": 36.58
+      },
+      {
+        "word": " de",
+        "start": 36.58,
+        "end": 36.72
+      },
+      {
+        "word": " sustitución",
+        "start": 36.72,
+        "end": 37.46
+      },
+      {
+        "word": " es",
+        "start": 37.46,
+        "end": 37.879999999999995
+      },
+      {
+        "word": " invertible,",
+        "start": 37.879999999999995,
+        "end": 38.54
+      },
+      {
+        "word": " observad",
+        "start": 38.96,
+        "end": 39.26
+      },
+      {
+        "word": " como",
+        "start": 39.26,
+        "end": 39.519999999999996
+      },
+      {
+        "word": " cambia",
+        "start": 39.519999999999996,
+        "end": 39.92
+      },
+      {
+        "word": " el",
+        "start": 39.92,
+        "end": 40.14
+      },
+      {
+        "word": " primer",
+        "start": 40.14,
+        "end": 40.36
+      },
+      {
+        "word": " byte.",
+        "start": 40.36,
+        "end": 40.64
+      }
+    ]
+  },
+  {
+    "scene": 5,
+    "expected": "¿Por qué no alcanza con sustituir? El desplazamiento de filas redistribuye los bytes entre columnas. Cada fila rota a la izquierda: cero, uno, dos o tres posiciones.",
+    "decoded": "¿Por qué no alcanza con sustituir? El desplazamiento de filas redistribuye los bytes entre columnas. Cada fila rota a la izquierda. 0, 1, 2 o 3 posiciones.",
+    "words": [
+      {
+        "word": " ¿Por",
+        "start": 40.966625,
+        "end": 41.326625
+      },
+      {
+        "word": " qué",
+        "start": 41.326625,
+        "end": 41.406625
+      },
+      {
+        "word": " no",
+        "start": 41.406625,
+        "end": 41.606625
+      },
+      {
+        "word": " alcanza",
+        "start": 41.606625,
+        "end": 41.966625
+      },
+      {
+        "word": " con",
+        "start": 41.966625,
+        "end": 42.166625
+      },
+      {
+        "word": " sustituir?",
+        "start": 42.166625,
+        "end": 42.766625
+      },
+      {
+        "word": " El",
+        "start": 43.166625,
+        "end": 43.446625
+      },
+      {
+        "word": " desplazamiento",
+        "start": 43.446625,
+        "end": 44.006625
+      },
+      {
+        "word": " de",
+        "start": 44.006625,
+        "end": 44.266625
+      },
+      {
+        "word": " filas",
+        "start": 44.266625,
+        "end": 44.766625
+      },
+      {
+        "word": " redistribuye",
+        "start": 44.766625,
+        "end": 45.546625
+      },
+      {
+        "word": " los",
+        "start": 45.546625,
+        "end": 45.746625
+      },
+      {
+        "word": " bytes",
+        "start": 45.746625,
+        "end": 46.126625000000004
+      },
+      {
+        "word": " entre",
+        "start": 46.126625000000004,
+        "end": 46.706625
+      },
+      {
+        "word": " columnas.",
+        "start": 46.706625,
+        "end": 47.526625
+      },
+      {
+        "word": " Cada",
+        "start": 47.706625,
+        "end": 47.886625
+      },
+      {
+        "word": " fila",
+        "start": 47.886625,
+        "end": 48.326625
+      },
+      {
+        "word": " rota",
+        "start": 48.326625,
+        "end": 48.706625
+      },
+      {
+        "word": " a",
+        "start": 48.706625,
+        "end": 48.846625
+      },
+      {
+        "word": " la",
+        "start": 48.846625,
+        "end": 49.046625
+      },
+      {
+        "word": " izquierda.",
+        "start": 49.046625,
+        "end": 49.746625
+      },
+      {
+        "word": " 0,",
+        "start": 49.966625,
+        "end": 50.326625
+      },
+      {
+        "word": " 1,",
+        "start": 50.486625000000004,
+        "end": 50.906625
+      },
+      {
+        "word": " 2",
+        "start": 51.046625,
+        "end": 51.446625
+      },
+      {
+        "word": " o",
+        "start": 51.446625,
+        "end": 51.666624999999996
+      },
+      {
+        "word": " 3",
+        "start": 51.666624999999996,
+        "end": 51.886625
+      },
+      {
+        "word": " posiciones.",
+        "start": 51.886625,
+        "end": 52.446625
+      }
+    ]
+  },
+  {
+    "scene": 6,
+    "expected": "La mezcla de columnas multiplica cada columna por una matriz fija. Cada byte de salida depende de los cuatro de entrada. Los productos se calculan en un campo finito y se suman con XOR.",
+    "decoded": "La mezcla de columnas multiplica cada columna por una matriz fija. Cada byte de salida depende de los cuatro de entrada. Los productos se calculan en un campo finito y se suman con XOR.",
+    "words": [
+      {
+        "word": " La",
+        "start": 52.766625,
+        "end": 53.126625
+      },
+      {
+        "word": " mezcla",
+        "start": 53.126625,
+        "end": 53.526624999999996
+      },
+      {
+        "word": " de",
+        "start": 53.526624999999996,
+        "end": 53.786625
+      },
+      {
+        "word": " columnas",
+        "start": 53.786625,
+        "end": 54.106625
+      },
+      {
+        "word": " multiplica",
+        "start": 54.106625,
+        "end": 54.726625
+      },
+      {
+        "word": " cada",
+        "start": 54.726625,
+        "end": 54.946625
+      },
+      {
+        "word": " columna",
+        "start": 54.946625,
+        "end": 55.446625
+      },
+      {
+        "word": " por",
+        "start": 55.446625,
+        "end": 55.706624999999995
+      },
+      {
+        "word": " una",
+        "start": 55.706624999999995,
+        "end": 55.886624999999995
+      },
+      {
+        "word": " matriz",
+        "start": 55.886624999999995,
+        "end": 56.306625
+      },
+      {
+        "word": " fija.",
+        "start": 56.306625,
+        "end": 56.846624999999996
+      },
+      {
+        "word": " Cada",
+        "start": 57.126625,
+        "end": 57.266625
+      },
+      {
+        "word": " byte",
+        "start": 57.266625,
+        "end": 57.586625
+      },
+      {
+        "word": " de",
+        "start": 57.586625,
+        "end": 57.806625
+      },
+      {
+        "word": " salida",
+        "start": 57.806625,
+        "end": 58.186625
+      },
+      {
+        "word": " depende",
+        "start": 58.186625,
+        "end": 58.566624999999995
+      },
+      {
+        "word": " de",
+        "start": 58.566624999999995,
+        "end": 58.746624999999995
+      },
+      {
+        "word": " los",
+        "start": 58.746624999999995,
+        "end": 58.946625
+      },
+      {
+        "word": " cuatro",
+        "start": 58.946625,
+        "end": 59.166624999999996
+      },
+      {
+        "word": " de",
+        "start": 59.166624999999996,
+        "end": 59.446625
+      },
+      {
+        "word": " entrada.",
+        "start": 59.446625,
+        "end": 59.726625
+      },
+      {
+        "word": " Los",
+        "start": 60.126625,
+        "end": 60.286625
+      },
+      {
+        "word": " productos",
+        "start": 60.286625,
+        "end": 60.586625
+      },
+      {
+        "word": " se",
+        "start": 60.586625,
+        "end": 60.806625
+      },
+      {
+        "word": " calculan",
+        "start": 60.806625,
+        "end": 61.226625
+      },
+      {
+        "word": " en",
+        "start": 61.226625,
+        "end": 61.346624999999996
+      },
+      {
+        "word": " un",
+        "start": 61.346624999999996,
+        "end": 61.446625
+      },
+      {
+        "word": " campo",
+        "start": 61.446625,
+        "end": 61.686625
+      },
+      {
+        "word": " finito",
+        "start": 61.686625,
+        "end": 62.126625
+      },
+      {
+        "word": " y",
+        "start": 62.126625,
+        "end": 62.366625
+      },
+      {
+        "word": " se",
+        "start": 62.366625,
+        "end": 62.546625
+      },
+      {
+        "word": " suman",
+        "start": 62.546625,
+        "end": 62.806625
+      },
+      {
+        "word": " con",
+        "start": 62.806625,
+        "end": 62.96662499999999
+      },
+      {
+        "word": " XOR.",
+        "start": 62.96662499999999,
+        "end": 63.286625
+      }
+    ]
+  },
+  {
+    "scene": 7,
+    "expected": "La expansión genera claves de ronda mediante rotación de palabras y sustitución. Aplica constantes de ronda y XOR. No son claves independientes.",
+    "decoded": "La expansión genera claves de ronda mediante rotación de palabras y sustitución. Aplica constantes de ronda y XOR. No son claves independientes.",
+    "words": [
+      {
+        "word": " La",
+        "start": 63.6,
+        "end": 64.0
+      },
+      {
+        "word": " expansión",
+        "start": 64.0,
+        "end": 64.48
+      },
+      {
+        "word": " genera",
+        "start": 64.48,
+        "end": 65.0
+      },
+      {
+        "word": " claves",
+        "start": 65.0,
+        "end": 65.28
+      },
+      {
+        "word": " de",
+        "start": 65.28,
+        "end": 65.58
+      },
+      {
+        "word": " ronda",
+        "start": 65.58,
+        "end": 65.84
+      },
+      {
+        "word": " mediante",
+        "start": 65.84,
+        "end": 66.32000000000001
+      },
+      {
+        "word": " rotación",
+        "start": 66.32000000000001,
+        "end": 66.82000000000001
+      },
+      {
+        "word": " de",
+        "start": 66.82000000000001,
+        "end": 67.08
+      },
+      {
+        "word": " palabras",
+        "start": 67.08,
+        "end": 67.44
+      },
+      {
+        "word": " y",
+        "start": 67.44,
+        "end": 67.8
+      },
+      {
+        "word": " sustitución.",
+        "start": 67.8,
+        "end": 68.64
+      },
+      {
+        "word": " Aplica",
+        "start": 68.78,
+        "end": 69.24
+      },
+      {
+        "word": " constantes",
+        "start": 69.24,
+        "end": 69.88
+      },
+      {
+        "word": " de",
+        "start": 69.88,
+        "end": 70.04
+      },
+      {
+        "word": " ronda",
+        "start": 70.04,
+        "end": 70.38
+      },
+      {
+        "word": " y",
+        "start": 70.38,
+        "end": 70.68
+      },
+      {
+        "word": " XOR.",
+        "start": 70.68,
+        "end": 71.0
+      },
+      {
+        "word": " No",
+        "start": 71.74000000000001,
+        "end": 71.94
+      },
+      {
+        "word": " son",
+        "start": 71.94,
+        "end": 72.2
+      },
+      {
+        "word": " claves",
+        "start": 72.2,
+        "end": 72.56
+      },
+      {
+        "word": " independientes.",
+        "start": 72.56,
+        "end": 73.34
+      }
+    ]
+  },
+  {
+    "scene": 8,
+    "expected": "Se combina el estado con la clave de ronda por medio de un o exclusivo. Así termina la primera ronda: el primer byte es efe dos, y el estado completo alimenta la segunda.",
+    "decoded": "se combina el estado con la clave de ronda por medio de un O exclusivo. Así termina la primera ronda, el primer byte es F2, y el estado completo alimenta la segunda.",
+    "words": [
+      {
+        "word": " se",
+        "start": 73.7333125,
+        "end": 74.1733125
+      },
+      {
+        "word": " combina",
+        "start": 74.1733125,
+        "end": 74.4533125
+      },
+      {
+        "word": " el",
+        "start": 74.4533125,
+        "end": 74.6733125
+      },
+      {
+        "word": " estado",
+        "start": 74.6733125,
+        "end": 74.8533125
+      },
+      {
+        "word": " con",
+        "start": 74.8533125,
+        "end": 75.0933125
+      },
+      {
+        "word": " la",
+        "start": 75.0933125,
+        "end": 75.2933125
+      },
+      {
+        "word": " clave",
+        "start": 75.2933125,
+        "end": 75.5333125
+      },
+      {
+        "word": " de",
+        "start": 75.5333125,
+        "end": 75.7333125
+      },
+      {
+        "word": " ronda",
+        "start": 75.7333125,
+        "end": 75.9933125
+      },
+      {
+        "word": " por",
+        "start": 75.9933125,
+        "end": 76.2933125
+      },
+      {
+        "word": " medio",
+        "start": 76.2933125,
+        "end": 76.55331249999999
+      },
+      {
+        "word": " de",
+        "start": 76.55331249999999,
+        "end": 76.7933125
+      },
+      {
+        "word": " un",
+        "start": 76.7933125,
+        "end": 76.9533125
+      },
+      {
+        "word": " O",
+        "start": 76.9533125,
+        "end": 77.33331249999999
+      },
+      {
+        "word": " exclusivo.",
+        "start": 77.33331249999999,
+        "end": 78.2733125
+      },
+      {
+        "word": " Así",
+        "start": 78.3133125,
+        "end": 78.6533125
+      },
+      {
+        "word": " termina",
+        "start": 78.6533125,
+        "end": 79.0933125
+      },
+      {
+        "word": " la",
+        "start": 79.0933125,
+        "end": 79.3133125
+      },
+      {
+        "word": " primera",
+        "start": 79.3133125,
+        "end": 79.5933125
+      },
+      {
+        "word": " ronda,",
+        "start": 79.5933125,
+        "end": 80.0333125
+      },
+      {
+        "word": " el",
+        "start": 80.33331249999999,
+        "end": 80.47331249999999
+      },
+      {
+        "word": " primer",
+        "start": 80.47331249999999,
+        "end": 80.7333125
+      },
+      {
+        "word": " byte",
+        "start": 80.7333125,
+        "end": 81.0733125
+      },
+      {
+        "word": " es",
+        "start": 81.0733125,
+        "end": 81.5733125
+      },
+      {
+        "word": " F2,",
+        "start": 81.5733125,
+        "end": 82.1333125
+      },
+      {
+        "word": " y",
+        "start": 82.47331249999999,
+        "end": 82.5933125
+      },
+      {
+        "word": " el",
+        "start": 82.5933125,
+        "end": 82.7733125
+      },
+      {
+        "word": " estado",
+        "start": 82.7733125,
+        "end": 82.97331249999999
+      },
+      {
+        "word": " completo",
+        "start": 82.97331249999999,
+        "end": 83.4933125
+      },
+      {
+        "word": " alimenta",
+        "start": 83.4933125,
+        "end": 84.2133125
+      },
+      {
+        "word": " la",
+        "start": 84.2133125,
+        "end": 84.3733125
+      },
+      {
+        "word": " segunda.",
+        "start": 84.3733125,
+        "end": 84.69331249999999
+      }
+    ]
+  },
+  {
+    "scene": 9,
+    "expected": "Las operaciones se repiten para difundir los cambios. Las claves de ciento veintiocho, ciento noventa y dos y doscientos cincuenta y seis bits requieren diez, doce y catorce rondas. En la última se omite la mezcla de columnas.",
+    "decoded": "Las operaciones se repiten para difundir los cambios. Las claves de 128, 192 y 256 bits requieren 10, 12 y 14 rondas. En la última se omite la mezcla de columnas.",
+    "words": [
+      {
+        "word": " Las",
+        "start": 85.0333125,
+        "end": 85.47331249999999
+      },
+      {
+        "word": " operaciones",
+        "start": 85.47331249999999,
+        "end": 85.99331249999999
+      },
+      {
+        "word": " se",
+        "start": 85.99331249999999,
+        "end": 86.2933125
+      },
+      {
+        "word": " repiten",
+        "start": 86.2933125,
+        "end": 86.61331249999999
+      },
+      {
+        "word": " para",
+        "start": 86.61331249999999,
+        "end": 86.91331249999999
+      },
+      {
+        "word": " difundir",
+        "start": 86.91331249999999,
+        "end": 87.47331249999999
+      },
+      {
+        "word": " los",
+        "start": 87.47331249999999,
+        "end": 87.7133125
+      },
+      {
+        "word": " cambios.",
+        "start": 87.7133125,
+        "end": 88.3733125
+      },
+      {
+        "word": " Las",
+        "start": 88.5933125,
+        "end": 88.75331249999999
+      },
+      {
+        "word": " claves",
+        "start": 88.75331249999999,
+        "end": 88.97331249999999
+      },
+      {
+        "word": " de",
+        "start": 88.97331249999999,
+        "end": 89.2933125
+      },
+      {
+        "word": " 128,",
+        "start": 89.2933125,
+        "end": 90.0133125
+      },
+      {
+        "word": " 192",
+        "start": 90.5733125,
+        "end": 91.49331249999999
+      },
+      {
+        "word": " y",
+        "start": 91.49331249999999,
+        "end": 91.91331249999999
+      },
+      {
+        "word": " 256",
+        "start": 91.91331249999999,
+        "end": 93.0933125
+      },
+      {
+        "word": " bits",
+        "start": 93.0933125,
+        "end": 93.63331249999999
+      },
+      {
+        "word": " requieren",
+        "start": 93.63331249999999,
+        "end": 94.25331249999999
+      },
+      {
+        "word": " 10,",
+        "start": 94.25331249999999,
+        "end": 94.5933125
+      },
+      {
+        "word": " 12",
+        "start": 94.7933125,
+        "end": 95.05331249999999
+      },
+      {
+        "word": " y",
+        "start": 95.05331249999999,
+        "end": 95.1733125
+      },
+      {
+        "word": " 14",
+        "start": 95.1733125,
+        "end": 95.55331249999999
+      },
+      {
+        "word": " rondas.",
+        "start": 95.55331249999999,
+        "end": 96.4933125
+      },
+      {
+        "word": " En",
+        "start": 96.8733125,
+        "end": 96.9533125
+      },
+      {
+        "word": " la",
+        "start": 96.9533125,
+        "end": 97.13331249999999
+      },
+      {
+        "word": " última",
+        "start": 97.13331249999999,
+        "end": 97.3733125
+      },
+      {
+        "word": " se",
+        "start": 97.3733125,
+        "end": 97.55331249999999
+      },
+      {
+        "word": " omite",
+        "start": 97.55331249999999,
+        "end": 97.8133125
+      },
+      {
+        "word": " la",
+        "start": 97.8133125,
+        "end": 97.9933125
+      },
+      {
+        "word": " mezcla",
+        "start": 97.9933125,
+        "end": 98.25331249999999
+      },
+      {
+        "word": " de",
+        "start": 98.25331249999999,
+        "end": 98.47331249999999
+      },
+      {
+        "word": " columnas.",
+        "start": 98.47331249999999,
+        "end": 98.8733125
+      }
+    ]
+  },
+  {
+    "scene": 10,
+    "expected": "Obtenemos el bloque cifrado de NIST. Para descifrar, se aplican las transformaciones inversas en orden inverso. Para proteger mensajes completos se utiliza un modo de operación. Eso lo veremos en otro video.",
+    "decoded": "obtenemos el bloque cifrado de NIST. Para descifrar, se aplican las transformaciones inversas en orden inverso. Para proteger mensajes completos, se utiliza un modo de operación. Eso lo veremos en otro video.",
+    "words": [
+      {
+        "word": " obtenemos",
+        "start": 99.166625,
+        "end": 100.146625
+      },
+      {
+        "word": " el",
+        "start": 100.146625,
+        "end": 100.40662499999999
+      },
+      {
+        "word": " bloque",
+        "start": 100.40662499999999,
+        "end": 100.666625
+      },
+      {
+        "word": " cifrado",
+        "start": 100.666625,
+        "end": 101.246625
+      },
+      {
+        "word": " de",
+        "start": 101.246625,
+        "end": 101.48662499999999
+      },
+      {
+        "word": " NIST.",
+        "start": 101.48662499999999,
+        "end": 101.886625
+      },
+      {
+        "word": " Para",
+        "start": 102.246625,
+        "end": 102.32662499999999
+      },
+      {
+        "word": " descifrar,",
+        "start": 102.32662499999999,
+        "end": 102.966625
+      },
+      {
+        "word": " se",
+        "start": 103.206625,
+        "end": 103.286625
+      },
+      {
+        "word": " aplican",
+        "start": 103.286625,
+        "end": 103.62662499999999
+      },
+      {
+        "word": " las",
+        "start": 103.62662499999999,
+        "end": 103.886625
+      },
+      {
+        "word": " transformaciones",
+        "start": 103.886625,
+        "end": 104.586625
+      },
+      {
+        "word": " inversas",
+        "start": 104.586625,
+        "end": 105.286625
+      },
+      {
+        "word": " en",
+        "start": 105.286625,
+        "end": 105.486625
+      },
+      {
+        "word": " orden",
+        "start": 105.486625,
+        "end": 105.746625
+      },
+      {
+        "word": " inverso.",
+        "start": 105.746625,
+        "end": 106.426625
+      },
+      {
+        "word": " Para",
+        "start": 106.68662499999999,
+        "end": 106.82662499999999
+      },
+      {
+        "word": " proteger",
+        "start": 106.82662499999999,
+        "end": 107.226625
+      },
+      {
+        "word": " mensajes",
+        "start": 107.226625,
+        "end": 107.666625
+      },
+      {
+        "word": " completos,",
+        "start": 107.666625,
+        "end": 108.34662499999999
+      },
+      {
+        "word": " se",
+        "start": 108.506625,
+        "end": 108.526625
+      },
+      {
+        "word": " utiliza",
+        "start": 108.526625,
+        "end": 108.84662499999999
+      },
+      {
+        "word": " un",
+        "start": 108.84662499999999,
+        "end": 108.986625
+      },
+      {
+        "word": " modo",
+        "start": 108.986625,
+        "end": 109.18662499999999
+      },
+      {
+        "word": " de",
+        "start": 109.18662499999999,
+        "end": 109.466625
+      },
+      {
+        "word": " operación.",
+        "start": 109.466625,
+        "end": 110.286625
+      },
+      {
+        "word": " Eso",
+        "start": 110.526625,
+        "end": 110.666625
+      },
+      {
+        "word": " lo",
+        "start": 110.666625,
+        "end": 110.866625
+      },
+      {
+        "word": " veremos",
+        "start": 110.866625,
+        "end": 111.166625
+      },
+      {
+        "word": " en",
+        "start": 111.166625,
+        "end": 111.32662499999999
+      },
+      {
+        "word": " otro",
+        "start": 111.32662499999999,
+        "end": 111.466625
+      },
+      {
+        "word": " video.",
+        "start": 111.466625,
+        "end": 111.806625
+      }
+    ]
+  }
+]

@@ -4,6 +4,12 @@ Registro cronológico de hitos, incidencias, correcciones, aprobaciones y verifi
 
 ## Entradas nuevas
 
+### 24/12/2026, 19:09 AR — EP038 cerrado
+
+**Vigente 24/12/2026, 19:09 AR:** EP038 AES v1.2 QA final PASS (112,13 s), publicado y verificado nativamente en [Instagram](https://www.instagram.com/reel/DhWPQHetRfm/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722995463951191317). MP4 archivado en Drive individualmente, hash, bytes y propietario privado comprobados; índice 63/63. Total 13 videos y 7 fichas publicados. Siguiente CS005 (aprobado anteriormente), luego EP042 únicamente tras aprobación explícita de su tanda visual. Las 36 piezas de video pendientes y CS020 esperan aprobación de sus fotogramas.
+
+[QA final](../episodes/EP038/produccion/QA_FINAL_EP038.md) y [recibo](../episodes/EP038/produccion/PUBLICACION.json). 143 pruebas: 140 aprobadas, 3 omitidas. No reenviar.
+
 ### 24/12/2026, 18:42 AR — 12 ciclos presentados
 
 36 videos y CS020 preproducidos y presentados para aprobación explícita en 12 PDF de ciclos (228 páginas/fotogramas, imagen original exacta). Manifiesto docs/APROBACION_VISUAL_LOTES_20261224.json. EP038 AES v1.2 aprobado y único activo en producción de voz. No se publica nada nuevo ni se da por satisfecho QA final por la presentación. EP024 pendiente de ejecución Lean nativa adicional antes de final.

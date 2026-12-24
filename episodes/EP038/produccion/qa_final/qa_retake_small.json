@@ -1,0 +1,786 @@
+{
+  "1": {
+    "expected": "AES es el estándar para el cifrado simétrico por bloques.",
+    "transcription": "AES es el estándar para el cifrado simétrico por bloques.",
+    "sha256": "bd8a586b206d6268c5a3f60779c1f2fb373ac171a1590ad409b589202a1de0a8",
+    "words": [
+      {
+        "word": " AES",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "word": " es",
+        "start": 0.5,
+        "end": 0.72
+      },
+      {
+        "word": " el",
+        "start": 0.72,
+        "end": 0.84
+      },
+      {
+        "word": " estándar",
+        "start": 0.84,
+        "end": 1.34
+      },
+      {
+        "word": " para",
+        "start": 1.34,
+        "end": 1.54
+      },
+      {
+        "word": " el",
+        "start": 1.54,
+        "end": 1.64
+      },
+      {
+        "word": " cifrado",
+        "start": 1.64,
+        "end": 2.04
+      },
+      {
+        "word": " simétrico",
+        "start": 2.04,
+        "end": 2.7
+      },
+      {
+        "word": " por",
+        "start": 2.7,
+        "end": 3.04
+      },
+      {
+        "word": " bloques.",
+        "start": 3.04,
+        "end": 3.36
+      }
+    ]
+  },
+  "3": {
+    "expected": "Veamos el esquema general del algoritmo con una clave de ciento veintiocho bits.",
+    "transcription": "Veamos el esquema general del algoritmo con una clave de 128 bits.",
+    "sha256": "96f113309a3160662163b0446d4370fccefc804bb810ee796e860ae8a9babfe8",
+    "words": [
+      {
+        "word": " Veamos",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "word": " el",
+        "start": 0.4,
+        "end": 0.68
+      },
+      {
+        "word": " esquema",
+        "start": 0.68,
+        "end": 1.06
+      },
+      {
+        "word": " general",
+        "start": 1.06,
+        "end": 1.48
+      },
+      {
+        "word": " del",
+        "start": 1.48,
+        "end": 1.8
+      },
+      {
+        "word": " algoritmo",
+        "start": 1.8,
+        "end": 2.38
+      },
+      {
+        "word": " con",
+        "start": 2.38,
+        "end": 2.68
+      },
+      {
+        "word": " una",
+        "start": 2.68,
+        "end": 2.86
+      },
+      {
+        "word": " clave",
+        "start": 2.86,
+        "end": 3.14
+      },
+      {
+        "word": " de",
+        "start": 3.14,
+        "end": 3.28
+      },
+      {
+        "word": " 128",
+        "start": 3.28,
+        "end": 4.06
+      },
+      {
+        "word": " bits.",
+        "start": 4.06,
+        "end": 4.44
+      }
+    ]
+  },
+  "7": {
+    "expected": "Primero se combina con la clave de ronda inicial mediante XOR.",
+    "transcription": "Primero se combina con la clave de ronda inicial mediante XOR.",
+    "sha256": "1168688121b7541dd3547240dc022fd14143de7d8104fff88a319c8f1b1ba967",
+    "words": [
+      {
+        "word": " Primero",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "word": " se",
+        "start": 0.42,
+        "end": 0.54
+      },
+      {
+        "word": " combina",
+        "start": 0.54,
+        "end": 0.98
+      },
+      {
+        "word": " con",
+        "start": 0.98,
+        "end": 1.1
+      },
+      {
+        "word": " la",
+        "start": 1.1,
+        "end": 1.24
+      },
+      {
+        "word": " clave",
+        "start": 1.24,
+        "end": 1.58
+      },
+      {
+        "word": " de",
+        "start": 1.58,
+        "end": 1.72
+      },
+      {
+        "word": " ronda",
+        "start": 1.72,
+        "end": 2.04
+      },
+      {
+        "word": " inicial",
+        "start": 2.04,
+        "end": 2.52
+      },
+      {
+        "word": " mediante",
+        "start": 2.52,
+        "end": 3.06
+      },
+      {
+        "word": " XOR.",
+        "start": 3.06,
+        "end": 3.5
+      }
+    ]
+  },
+  "8": {
+    "expected": "La primera ronda comienza con una sustitución no lineal de bytes.",
+    "transcription": "La primera ronda comienza con una sustitución no lineal de bytes.",
+    "sha256": "a82c21d3d99839d73ba45297e5ba7c24ac7bb16dff7754332a4cd3d7b8a2affe",
+    "words": [
+      {
+        "word": " La",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": " primera",
+        "start": 0.2,
+        "end": 0.48
+      },
+      {
+        "word": " ronda",
+        "start": 0.48,
+        "end": 0.9
+      },
+      {
+        "word": " comienza",
+        "start": 0.9,
+        "end": 1.42
+      },
+      {
+        "word": " con",
+        "start": 1.42,
+        "end": 1.64
+      },
+      {
+        "word": " una",
+        "start": 1.64,
+        "end": 1.8
+      },
+      {
+        "word": " sustitución",
+        "start": 1.8,
+        "end": 2.5
+      },
+      {
+        "word": " no",
+        "start": 2.5,
+        "end": 2.72
+      },
+      {
+        "word": " lineal",
+        "start": 2.72,
+        "end": 3.14
+      },
+      {
+        "word": " de",
+        "start": 3.14,
+        "end": 3.26
+      },
+      {
+        "word": " bytes.",
+        "start": 3.26,
+        "end": 3.5
+      }
+    ]
+  },
+  "9": {
+    "expected": "La tabla de sustitución es invertible. Observá cómo cambia el primer byte.",
+    "transcription": "La tabla de sustitución es invertible. Observa cómo cambia el primer byte.",
+    "sha256": "2e1e306f4b672b2c252aacf0864e3a7634791ed0c72ebcd5ff25c51d8d5fc15e",
+    "words": [
+      {
+        "word": " La",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": " tabla",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "word": " de",
+        "start": 0.48,
+        "end": 0.58
+      },
+      {
+        "word": " sustitución",
+        "start": 0.58,
+        "end": 1.28
+      },
+      {
+        "word": " es",
+        "start": 1.28,
+        "end": 1.74
+      },
+      {
+        "word": " invertible.",
+        "start": 1.74,
+        "end": 2.4
+      },
+      {
+        "word": " Observa",
+        "start": 2.7,
+        "end": 3.2
+      },
+      {
+        "word": " cómo",
+        "start": 3.2,
+        "end": 3.4
+      },
+      {
+        "word": " cambia",
+        "start": 3.4,
+        "end": 3.84
+      },
+      {
+        "word": " el",
+        "start": 3.84,
+        "end": 3.98
+      },
+      {
+        "word": " primer",
+        "start": 3.98,
+        "end": 4.22
+      },
+      {
+        "word": " byte.",
+        "start": 4.22,
+        "end": 4.5
+      }
+    ]
+  },
+  "10": {
+    "expected": "¿Por qué no alcanza con sustituir? El desplazamiento de filas redistribuye los bytes entre columnas.",
+    "transcription": "¿Por qué no alcanza con sustituir? El desplazamiento de filas redistribuye los bytes entre columnas.",
+    "sha256": "52db4943d60ae2105bd17db94a7e4131261eed587dcbec1d1b983c43cf5fe47e",
+    "words": [
+      {
+        "word": " ¿Por",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": " qué",
+        "start": 0.2,
+        "end": 0.34
+      },
+      {
+        "word": " no",
+        "start": 0.34,
+        "end": 0.46
+      },
+      {
+        "word": " alcanza",
+        "start": 0.46,
+        "end": 0.88
+      },
+      {
+        "word": " con",
+        "start": 0.88,
+        "end": 1.02
+      },
+      {
+        "word": " sustituir?",
+        "start": 1.02,
+        "end": 1.62
+      },
+      {
+        "word": " El",
+        "start": 2.04,
+        "end": 2.22
+      },
+      {
+        "word": " desplazamiento",
+        "start": 2.22,
+        "end": 2.84
+      },
+      {
+        "word": " de",
+        "start": 2.84,
+        "end": 3.06
+      },
+      {
+        "word": " filas",
+        "start": 3.06,
+        "end": 3.48
+      },
+      {
+        "word": " redistribuye",
+        "start": 3.48,
+        "end": 4.48
+      },
+      {
+        "word": " los",
+        "start": 4.48,
+        "end": 4.6
+      },
+      {
+        "word": " bytes",
+        "start": 4.6,
+        "end": 4.96
+      },
+      {
+        "word": " entre",
+        "start": 4.96,
+        "end": 5.56
+      },
+      {
+        "word": " columnas.",
+        "start": 5.56,
+        "end": 6.18
+      }
+    ]
+  },
+  "11": {
+    "expected": "Cada fila rota a la izquierda: cero, uno, dos o tres posiciones.",
+    "transcription": "cada fila rota a la izquierda, cero, uno, dos o tres posiciones.",
+    "sha256": "4e097c62362ca7a18c971b418dd8ab52b6fa503f56fa8685263cedf2f110d72f",
+    "words": [
+      {
+        "word": " cada",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": " fila",
+        "start": 0.22,
+        "end": 0.64
+      },
+      {
+        "word": " rota",
+        "start": 0.64,
+        "end": 1.06
+      },
+      {
+        "word": " a",
+        "start": 1.06,
+        "end": 1.22
+      },
+      {
+        "word": " la",
+        "start": 1.22,
+        "end": 1.32
+      },
+      {
+        "word": " izquierda,",
+        "start": 1.32,
+        "end": 2.18
+      },
+      {
+        "word": " cero,",
+        "start": 2.18,
+        "end": 2.7
+      },
+      {
+        "word": " uno,",
+        "start": 2.86,
+        "end": 3.16
+      },
+      {
+        "word": " dos",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "word": " o",
+        "start": 3.76,
+        "end": 4.06
+      },
+      {
+        "word": " tres",
+        "start": 4.06,
+        "end": 4.24
+      },
+      {
+        "word": " posiciones.",
+        "start": 4.24,
+        "end": 4.78
+      }
+    ]
+  },
+  "12": {
+    "expected": "La mezcla de columnas multiplica cada columna por una matriz fija.",
+    "transcription": "La mezcla de columnas multiplica cada columna por una matriz fija.",
+    "sha256": "29b2c258c0983eb9136aeb320afb7195edd304daf280ca86af085fec81dea858",
+    "words": [
+      {
+        "word": " La",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": " mezcla",
+        "start": 0.2,
+        "end": 0.6
+      },
+      {
+        "word": " de",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "word": " columnas",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "word": " multiplica",
+        "start": 1.2,
+        "end": 1.8
+      },
+      {
+        "word": " cada",
+        "start": 1.8,
+        "end": 2.0
+      },
+      {
+        "word": " columna",
+        "start": 2.0,
+        "end": 2.56
+      },
+      {
+        "word": " por",
+        "start": 2.56,
+        "end": 2.78
+      },
+      {
+        "word": " una",
+        "start": 2.78,
+        "end": 2.92
+      },
+      {
+        "word": " matriz",
+        "start": 2.92,
+        "end": 3.4
+      },
+      {
+        "word": " fija.",
+        "start": 3.4,
+        "end": 3.72
+      }
+    ]
+  },
+  "15": {
+    "expected": "La expansión genera claves de ronda mediante rotación de palabras y sustitución.",
+    "transcription": "La expansión genera claves de ronda mediante rotación de palabras y sustitución.",
+    "sha256": "9819f014bdab95dce9e10b4677a0eb1f5754eac2febd9126d53c6c0853d85fc8",
+    "words": [
+      {
+        "word": " La",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": " expansión",
+        "start": 0.18,
+        "end": 0.74
+      },
+      {
+        "word": " genera",
+        "start": 0.74,
+        "end": 1.2
+      },
+      {
+        "word": " claves",
+        "start": 1.2,
+        "end": 1.54
+      },
+      {
+        "word": " de",
+        "start": 1.54,
+        "end": 1.72
+      },
+      {
+        "word": " ronda",
+        "start": 1.72,
+        "end": 2.12
+      },
+      {
+        "word": " mediante",
+        "start": 2.12,
+        "end": 2.52
+      },
+      {
+        "word": " rotación",
+        "start": 2.52,
+        "end": 3.04
+      },
+      {
+        "word": " de",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "word": " palabras",
+        "start": 3.2,
+        "end": 3.66
+      },
+      {
+        "word": " y",
+        "start": 3.66,
+        "end": 4.0
+      },
+      {
+        "word": " sustitución.",
+        "start": 4.0,
+        "end": 4.68
+      }
+    ]
+  },
+  "16": {
+    "expected": "Aplica constantes de ronda y XOR. No son claves independientes.",
+    "transcription": "Aplica constantes de ronda y exor, no son claves independientes.",
+    "sha256": "97de51969c26561d1ddc652c752317d017215c1b67ddac1794c1bcf689120f8c",
+    "words": [
+      {
+        "word": " Aplica",
+        "start": 0.0,
+        "end": 0.44
+      },
+      {
+        "word": " constantes",
+        "start": 0.44,
+        "end": 1.12
+      },
+      {
+        "word": " de",
+        "start": 1.12,
+        "end": 1.22
+      },
+      {
+        "word": " ronda",
+        "start": 1.22,
+        "end": 1.54
+      },
+      {
+        "word": " y",
+        "start": 1.54,
+        "end": 1.82
+      },
+      {
+        "word": " exor,",
+        "start": 1.82,
+        "end": 2.18
+      },
+      {
+        "word": " no",
+        "start": 2.92,
+        "end": 3.14
+      },
+      {
+        "word": " son",
+        "start": 3.14,
+        "end": 3.36
+      },
+      {
+        "word": " claves",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "word": " independientes.",
+        "start": 3.76,
+        "end": 4.52
+      }
+    ]
+  },
+  "17": {
+    "expected": "La operación XOR incorpora la clave de esta ronda.",
+    "transcription": "La operación XERAE incorpora la clave de esta ronda.",
+    "sha256": "84fb54549ec3d756ab7eeddab1e1c2005fc87527e165d5f3baa5af93423d33c5",
+    "words": [
+      {
+        "word": " La",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": " operación",
+        "start": 0.22,
+        "end": 0.74
+      },
+      {
+        "word": " XERAE",
+        "start": 0.74,
+        "end": 1.5
+      },
+      {
+        "word": " incorpora",
+        "start": 1.5,
+        "end": 2.16
+      },
+      {
+        "word": " la",
+        "start": 2.16,
+        "end": 2.26
+      },
+      {
+        "word": " clave",
+        "start": 2.26,
+        "end": 2.6
+      },
+      {
+        "word": " de",
+        "start": 2.6,
+        "end": 2.74
+      },
+      {
+        "word": " esta",
+        "start": 2.74,
+        "end": 2.9
+      },
+      {
+        "word": " ronda.",
+        "start": 2.9,
+        "end": 3.24
+      }
+    ]
+  },
+  "21": {
+    "expected": "requieren diez, doce y catorce rondas. En la última se omite la mezcla de columnas.",
+    "transcription": "requieren 10, 12 y 14 rondas. En la última se omite la mezcla de columnas.",
+    "sha256": "c83cb506402f579db0122dde2a927364c0d01bb11ed0cd97131e577dc5ac41af",
+    "words": [
+      {
+        "word": " requieren",
+        "start": 0.0,
+        "end": 0.44
+      },
+      {
+        "word": " 10,",
+        "start": 0.44,
+        "end": 0.68
+      },
+      {
+        "word": " 12",
+        "start": 0.92,
+        "end": 1.24
+      },
+      {
+        "word": " y",
+        "start": 1.24,
+        "end": 1.4
+      },
+      {
+        "word": " 14",
+        "start": 1.4,
+        "end": 1.64
+      },
+      {
+        "word": " rondas.",
+        "start": 1.64,
+        "end": 2.28
+      },
+      {
+        "word": " En",
+        "start": 2.9,
+        "end": 3.16
+      },
+      {
+        "word": " la",
+        "start": 3.16,
+        "end": 3.26
+      },
+      {
+        "word": " última",
+        "start": 3.26,
+        "end": 3.48
+      },
+      {
+        "word": " se",
+        "start": 3.48,
+        "end": 3.74
+      },
+      {
+        "word": " omite",
+        "start": 3.74,
+        "end": 4.02
+      },
+      {
+        "word": " la",
+        "start": 4.02,
+        "end": 4.16
+      },
+      {
+        "word": " mezcla",
+        "start": 4.16,
+        "end": 4.46
+      },
+      {
+        "word": " de",
+        "start": 4.46,
+        "end": 4.56
+      },
+      {
+        "word": " columnas.",
+        "start": 4.56,
+        "end": 5.02
+      }
+    ]
+  }
+}

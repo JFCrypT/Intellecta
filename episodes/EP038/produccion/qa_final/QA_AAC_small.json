@@ -1,0 +1,146 @@
+[
+  {
+    "cue": 1,
+    "expected": "AES es el estándar para el cifrado simétrico por bloques.",
+    "observed": "AES es el estándar para el cifrado simétrico por bloques.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 2,
+    "expected": "utiliza la misma clave secreta para cifrar y descifrar. Veamos cómo transforma un bloque completo.",
+    "observed": "utiliza la misma clave secreta para cifrar y descifrar. Veamos cómo transforma un bloque completo.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 3,
+    "expected": "Veamos el esquema general del algoritmo con una clave de ciento veintiocho bits.",
+    "observed": "Veamos el esquema general del algoritmo con una clave de 128 bits.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 4,
+    "expected": "una combinación inicial, nueve rondas completas y una décima sin MixColumns.",
+    "observed": "una combinación inicial, nueve rondas completas y una décima sin mix columns.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 5,
+    "expected": "La clave se expande en once subclaves.",
+    "observed": "La clave se expande en 11 subclaves.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 6,
+    "expected": "El bloque de entrada tiene dieciséis bytes, ordenados por columnas en una matriz de estado.",
+    "observed": "El bloque de entrada tiene 16 bytes, ordenados por columnas en una matriz de estado.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 7,
+    "expected": "Primero se combina con la clave de ronda inicial mediante XOR.",
+    "observed": "Primero se combina con la clave de ronda inicial mediante EXOR.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 8,
+    "expected": "La primera ronda comienza con una sustitución no lineal de bytes.",
+    "observed": "La primera ronda comienza con una sustitución no lineal de bytes.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 9,
+    "expected": "La tabla de sustitución es invertible. Observá cómo cambia el primer byte.",
+    "observed": "La tabla de sustitución es invertible, observa cómo cambia el primer byte.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 10,
+    "expected": "¿Por qué no alcanza con sustituir? El desplazamiento de filas redistribuye los bytes entre columnas.",
+    "observed": "¿Por qué no alcanza con sustituir? El desplazamiento de filas redistribuye los bytes entre columnas.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 11,
+    "expected": "Cada fila rota a la izquierda: cero, uno, dos o tres posiciones.",
+    "observed": "cada fila rota a la izquierda, cero, uno, dos o tres posiciones",
+    "similarity": 1.0
+  },
+  {
+    "cue": 12,
+    "expected": "La mezcla de columnas multiplica cada columna por una matriz fija.",
+    "observed": "La mezcla de columnas multiplica cada columna por una matriz fija.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 13,
+    "expected": "Cada byte de salida depende de los cuatro de entrada.",
+    "observed": "Cada baite de salida depende de los cuatro de entrada.",
+    "similarity": 0.9
+  },
+  {
+    "cue": 14,
+    "expected": "Los productos se calculan en un campo finito y se suman con XOR.",
+    "observed": "Los productos se calculan en un campo finito y se suman con exor.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 15,
+    "expected": "La expansión genera claves de ronda mediante rotación de palabras y sustitución.",
+    "observed": "La expansión genera claves de ronda mediante rotación de palabras y sustitución.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 16,
+    "expected": "Aplica constantes de ronda y XOR. No son claves independientes.",
+    "observed": "Aplica constantes de ronda y exor. No son claves independientes.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 17,
+    "expected": "Se combina el estado con la clave de ronda por medio de un o exclusivo.",
+    "observed": "se combina el estado con la clave de ronda por medio de un o exclusivo.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 18,
+    "expected": "Así termina la primera ronda: el primer byte es efe dos, y el estado completo alimenta la segunda.",
+    "observed": "Así termina la primera ronda, el primer byte SF2 y el estado completo alimenta la segunda.",
+    "similarity": 0.9090909090909091
+  },
+  {
+    "cue": 19,
+    "expected": "Las operaciones se repiten para difundir los cambios.",
+    "observed": "Las operaciones se repiten para difundir los cambios.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 20,
+    "expected": "Las claves de ciento veintiocho, ciento noventa y dos y doscientos cincuenta y seis bits",
+    "observed": "las claves de 128, 192 y 256 bits.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 21,
+    "expected": "requieren diez, doce y catorce rondas. En la última se omite la mezcla de columnas.",
+    "observed": "Requieren 10, 12 y 14 rondas. En la última se omite la mezcla de columnas.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 22,
+    "expected": "Obtenemos el bloque cifrado de NIST.",
+    "observed": "obtenemos el bloque cifrado de NIST",
+    "similarity": 1.0
+  },
+  {
+    "cue": 23,
+    "expected": "Para descifrar, se aplican las transformaciones inversas en orden inverso.",
+    "observed": "Para descifrar, se aplican las transformaciones inversas en orden inverso.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 24,
+    "expected": "Para proteger mensajes completos se utiliza un modo de operación. Eso lo veremos en otro video.",
+    "observed": "Para proteger mensajes completos, su utiliza un modo de operación, eso lo veremos en otro vídeo.",
+    "similarity": 0.9375
+  }
+]

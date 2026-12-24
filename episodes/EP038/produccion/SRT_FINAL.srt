@@ -1,0 +1,154 @@
+1
+00:00:00,000 --> 00:00:03,733
+AES es el estándar para el
+cifrado simétrico por bloques.
+
+2
+00:00:03,733 --> 00:00:07,167
+utiliza la misma clave secreta
+para cifrar y descifrar.
+
+3
+00:00:07,167 --> 00:00:09,300
+Veamos cómo transforma
+un bloque completo.
+
+4
+00:00:09,300 --> 00:00:14,167
+Veamos el esquema general del algoritmo
+con una clave de ciento veintiocho bits.
+
+5
+00:00:14,167 --> 00:00:19,400
+una combinación inicial, nueve rondas
+completas y una décima sin MixColumns.
+
+6
+00:00:19,400 --> 00:00:22,300
+La clave se expande en once subclaves.
+
+7
+00:00:22,300 --> 00:00:25,633
+El bloque de entrada
+tiene dieciséis bytes,
+
+8
+00:00:25,633 --> 00:00:28,000
+ordenados por columnas
+en una matriz de estado.
+
+9
+00:00:28,000 --> 00:00:31,900
+Primero se combina con la clave
+de ronda inicial mediante XOR.
+
+10
+00:00:31,900 --> 00:00:35,933
+La primera ronda comienza con una
+sustitución no lineal de bytes.
+
+11
+00:00:35,933 --> 00:00:40,967
+La tabla de sustitución es invertible.
+Observá cómo cambia el primer byte.
+
+12
+00:00:40,967 --> 00:00:44,000
+¿Por qué no alcanza con
+sustituir? El desplazamiento
+
+13
+00:00:44,000 --> 00:00:47,467
+de filas redistribuye
+los bytes entre columnas.
+
+14
+00:00:47,467 --> 00:00:52,767
+Cada fila rota a la izquierda:
+cero, uno, dos o tres posiciones.
+
+15
+00:00:52,767 --> 00:00:56,833
+La mezcla de columnas multiplica
+cada columna por una matriz fija.
+
+16
+00:00:56,833 --> 00:00:59,900
+Cada byte de salida depende
+de los cuatro de entrada.
+
+17
+00:00:59,900 --> 00:01:03,600
+Los productos se calculan en un
+campo finito y se suman con XOR.
+
+18
+00:01:03,600 --> 00:01:05,867
+La expansión genera claves de ronda
+
+19
+00:01:05,867 --> 00:01:08,633
+mediante rotación de
+palabras y sustitución.
+
+20
+00:01:08,633 --> 00:01:13,733
+Aplica constantes de ronda y XOR.
+No son claves independientes.
+
+21
+00:01:13,733 --> 00:01:18,200
+Se combina el estado con la clave de
+ronda por medio de un o exclusivo.
+
+22
+00:01:18,200 --> 00:01:21,500
+Así termina la primera
+ronda: el primer byte es
+
+23
+00:01:21,500 --> 00:01:25,033
+efe dos, y el estado
+completo alimenta la segunda.
+
+24
+00:01:25,033 --> 00:01:28,333
+Las operaciones se repiten
+para difundir los cambios.
+
+25
+00:01:28,333 --> 00:01:31,200
+Las claves de ciento
+veintiocho, ciento noventa
+
+26
+00:01:31,200 --> 00:01:33,667
+y dos y doscientos cincuenta y seis bits
+
+27
+00:01:33,667 --> 00:01:39,167
+requieren diez, doce y catorce rondas. En
+la última se omite la mezcla de columnas.
+
+28
+00:01:39,167 --> 00:01:41,967
+Obtenemos el bloque cifrado de NIST.
+
+29
+00:01:41,967 --> 00:01:43,900
+Para descifrar, se aplican las
+
+30
+00:01:43,900 --> 00:01:46,433
+transformaciones inversas
+en orden inverso.
+
+31
+00:01:46,433 --> 00:01:48,833
+Para proteger mensajes
+completos se utiliza
+
+32
+00:01:48,833 --> 00:01:52,133
+un modo de operación. Eso
+lo veremos en otro video.

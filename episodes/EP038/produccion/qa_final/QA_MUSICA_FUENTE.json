@@ -1,0 +1,89 @@
+{
+  "source_sha256": "3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59",
+  "source_range_s": [
+    135,
+    247.13333333333333
+  ],
+  "historic_used_s": [
+    48,
+    134.4
+  ],
+  "corr_excluding_fades": 0.9999989428543682,
+  "linear_gain": 0.03423349931836128,
+  "snr_db": 56.74794006347656,
+  "qa_original_clap": [
+    {
+      "start_s": 135,
+      "top": "instrumental energetic retro electronic synthwave music with drums and synthesizers",
+      "scores": {
+        "instrumental energetic retro electronic synthwave music with drums and synthesizers": 0.9094871878623962,
+        "instrumental classical orchestral music": 0.0568278506398201,
+        "slow sad acoustic piano": 0.028083134442567825,
+        "spoken word narrator": 0.00014284435019362718,
+        "music with sung vocals": 0.004650819581001997,
+        "environmental noise": 0.0008080194238573313
+      }
+    },
+    {
+      "start_s": 157,
+      "top": "instrumental energetic retro electronic synthwave music with drums and synthesizers",
+      "scores": {
+        "instrumental energetic retro electronic synthwave music with drums and synthesizers": 0.609158456325531,
+        "instrumental classical orchestral music": 0.2874513864517212,
+        "slow sad acoustic piano": 0.09969710558652878,
+        "spoken word narrator": 0.00044011586578562856,
+        "music with sung vocals": 0.0017244498012587428,
+        "environmental noise": 0.0015285394620150328
+      }
+    },
+    {
+      "start_s": 179,
+      "top": "instrumental energetic retro electronic synthwave music with drums and synthesizers",
+      "scores": {
+        "instrumental energetic retro electronic synthwave music with drums and synthesizers": 0.8728328347206116,
+        "instrumental classical orchestral music": 0.03633565455675125,
+        "slow sad acoustic piano": 0.0862567350268364,
+        "spoken word narrator": 0.0001902464427985251,
+        "music with sung vocals": 0.002175065688788891,
+        "environmental noise": 0.0022095348685979843
+      }
+    },
+    {
+      "start_s": 201,
+      "top": "instrumental energetic retro electronic synthwave music with drums and synthesizers",
+      "scores": {
+        "instrumental energetic retro electronic synthwave music with drums and synthesizers": 0.7141455411911011,
+        "instrumental classical orchestral music": 0.11373241990804672,
+        "slow sad acoustic piano": 0.1664227843284607,
+        "spoken word narrator": 0.00019675040675792843,
+        "music with sung vocals": 0.002953015733510256,
+        "environmental noise": 0.0025494417641311884
+      }
+    },
+    {
+      "start_s": 223,
+      "top": "instrumental energetic retro electronic synthwave music with drums and synthesizers",
+      "scores": {
+        "instrumental energetic retro electronic synthwave music with drums and synthesizers": 0.648646354675293,
+        "instrumental classical orchestral music": 0.09937552362680435,
+        "slow sad acoustic piano": 0.23934021592140198,
+        "spoken word narrator": 0.0003371142374817282,
+        "music with sung vocals": 0.008393130265176296,
+        "environmental noise": 0.003907687962055206
+      }
+    },
+    {
+      "start_s": 245,
+      "top": "instrumental energetic retro electronic synthwave music with drums and synthesizers",
+      "scores": {
+        "instrumental energetic retro electronic synthwave music with drums and synthesizers": 0.9167468547821045,
+        "instrumental classical orchestral music": 0.008368710987269878,
+        "slow sad acoustic piano": 0.032465167343616486,
+        "spoken word narrator": 0.0006496428395621479,
+        "music with sung vocals": 0.03910047933459282,
+        "environmental noise": 0.0026692200917750597
+      }
+    }
+  ],
+  "note": "Stem solo de pista autorizada, ganancia y fades. Clasificador de stem puede emitir falsos positivos. Sin escucha humana."
+}

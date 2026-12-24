@@ -9,7 +9,7 @@ Priorizar synthwave instrumental enérgica y luminosa con groove, sin voz cantad
 | ID | Pista | Autor | Fuente oficial | Estado |
 |---|---|---|---|---|
 | M01 | Electric Dreams | Scott Buckley | https://www.scottbuckley.com.au/library/electric-dreams/ | Aprobada solo en corte final EP030 desde 35 s; [fuente](../episodes/EP030/produccion/FUENTES_Y_DERECHOS.md), [QA](../episodes/EP030/produccion/QA_FINAL_EP030.md) |
-| M02 | Neon | Scott Buckley | https://www.scottbuckley.com.au/library/neon/ | Aprobada solo en mezcla EP032; [QA](../episodes/EP032/produccion/QA_FINAL_EP032.md) |
+| M02 | Neon | Scott Buckley | https://www.scottbuckley.com.au/library/neon/ | Aprobada en mezclas EP032 y EP038 (segmentos sin solapamiento); [QA](../episodes/EP032/produccion/QA_FINAL_EP032.md) |
 | M03 | Twilight Echo (No Synth Lead) | Scott Buckley | https://www.scottbuckley.com.au/library/twilight-echo/ | Recorte desde 34 s aprobado solo en la mezcla final de EP021 |
 | M04 | Initial Commit | Neon Husky | https://neonhusky.dev/tracks/initial-commit/ | Candidata |
 | M05 | First Push | Neon Husky | https://neonhusky.dev/tracks/first-push/ | Candidata |
@@ -72,4 +72,8 @@ Metadatos de fuentes oficiales consultados; no se descargó ni reprodujo audio e
 
 Mikael Hellman declara asistencia de IA y licencia CC BY 4.0; cadena de derechos no auditada de manera independiente. Las diez Neon Husky ya registradas M04–M13 siguen siendo candidatas; no contarlas como nuevas. Antes de mezclar, confirmar archivo autorizado, licencia aplicable, recorte inédito y análisis de pista y mezcla reales. Revisión semanal o cada cinco nuevos videos. No usar fuentes de descarga ajenas a la biblioteca autorizada. No improvisar música por código.
 
-El propietario exige que si se reutiliza una pista, el segmento no haya sido usado antes (18:34 AR). Antes de producir verificar el ledger de pista, archivo, SHA-256 y offsets históricos; usar solo grabaciones disponibles y autorizadas, con licencia y atribución verificadas; no descargar ni reproducir música externa. En EP038, candidato Neon de Scott Buckley, archivo original de la reserva autorizada (SHA 3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59), tramo 135–258,5 s, fuera del tramo 48–134,4 s publicado en EP032. EP029 no publicado. Revisar diez candidatas nuevas y ampliar el catálogo periódicamente, cada cinco nuevos videos publicados o semanalmente; las candidatas no son archivos aprobados ni adquiridos. Mantener derechos y revisión perceptiva, sin servicios pagos.
+El propietario exige que si se reutiliza una pista, el segmento no haya sido usado antes (18:34 AR). Antes de producir verificar el ledger de pista, archivo, SHA-256 y offsets históricos; usar solo grabaciones disponibles y autorizadas, con licencia y atribución verificadas; no descargar ni reproducir música externa. En EP038, Neon de Scott Buckley, archivo original de la reserva autorizada (SHA 3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59), tramo 135–247,1333 s, fuera del tramo 48–134,4 s publicado en EP032. EP029 no publicado. Revisar diez candidatas nuevas y ampliar el catálogo periódicamente, cada cinco nuevos videos publicados o semanalmente; las candidatas no son archivos aprobados ni adquiridos. Mantener derechos y revisión perceptiva, sin servicios pagos.
+
+## EP038 — Neon
+
+Recorte publicado 135–247,133333 s, sin solapamiento con 48–134,4 s de EP032. Original autorizado SHA-256 `3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59`. [QA final](../episodes/EP038/produccion/QA_FINAL_EP038.md). No reutilizar ninguno de estos intervalos.

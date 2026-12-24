@@ -1,0 +1,98 @@
+[
+  {
+    "scene": 1,
+    "text": "AES es el estándar de cifrado simétrico por bloques:"
+  },
+  {
+    "scene": 1,
+    "text": "utiliza la misma clave secreta para cifrar y descifrar. Veamos cómo transforma un bloque completo."
+  },
+  {
+    "scene": 2,
+    "text": "Este es el esquema general para AES de ciento veintiocho bits de clave:"
+  },
+  {
+    "scene": 2,
+    "text": "una combinación inicial, nueve rondas completas y una décima sin MixColumns."
+  },
+  {
+    "scene": 2,
+    "text": "La clave se expande en once subclaves."
+  },
+  {
+    "scene": 3,
+    "text": "El bloque de entrada tiene dieciséis bytes, ordenados por columnas en una matriz de estado."
+  },
+  {
+    "scene": 3,
+    "text": "Primero se combina con la subclave inicial mediante XOR."
+  },
+  {
+    "scene": 4,
+    "text": "Comienza la primera ronda. SubBytes introduce no linealidad:"
+  },
+  {
+    "scene": 4,
+    "text": "sustituye cada byte con una tabla invertible. Cuarenta hexadecimal pasa a cero nueve."
+  },
+  {
+    "scene": 5,
+    "text": "¿Por qué no alcanza con sustituir? ShiftRows redistribuye los bytes entre columnas,"
+  },
+  {
+    "scene": 5,
+    "text": "rotando circularmente las filas cero, uno, dos y tres posiciones."
+  },
+  {
+    "scene": 6,
+    "text": "MixColumns multiplica cada columna por una matriz fija."
+  },
+  {
+    "scene": 6,
+    "text": "Cada byte de salida depende de los cuatro de entrada."
+  },
+  {
+    "scene": 6,
+    "text": "Los productos se calculan en un campo finito y se suman con XOR."
+  },
+  {
+    "scene": 7,
+    "text": "En paralelo, la expansión deriva subclaves por rotación de palabras, sustitución,"
+  },
+  {
+    "scene": 7,
+    "text": "constantes de ronda y XOR. No son claves independientes."
+  },
+  {
+    "scene": 8,
+    "text": "AddRoundKey incorpora la subclave correspondiente."
+  },
+  {
+    "scene": 8,
+    "text": "Así termina la primera ronda: el primer byte es efe dos, y el estado completo alimenta la segunda."
+  },
+  {
+    "scene": 9,
+    "text": "Las operaciones se repiten para difundir los cambios."
+  },
+  {
+    "scene": 9,
+    "text": "Las claves de ciento veintiocho, ciento noventa y dos y doscientos cincuenta y seis bits"
+  },
+  {
+    "scene": 9,
+    "text": "requieren diez, doce y catorce rondas. En la última se omite MixColumns."
+  },
+  {
+    "scene": 10,
+    "text": "Obtenemos el bloque cifrado de NIST."
+  },
+  {
+    "scene": 10,
+    "text": "Para descifrar, se aplican las transformaciones inversas en orden inverso."
+  },
+  {
+    "scene": 10,
+    "text": "Para cifrar mensajes completos se utiliza un modo de operación. Eso lo veremos en otro video."
+  }
+]

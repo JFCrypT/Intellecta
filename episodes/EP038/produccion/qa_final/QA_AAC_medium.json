@@ -1,0 +1,20 @@
+[
+  {
+    "cue": 13,
+    "expected": "Cada byte de salida depende de los cuatro de entrada.",
+    "observed": "Cada byte de salida depende de los cuatro de entrada.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 18,
+    "expected": "Así termina la primera ronda: el primer byte es efe dos, y el estado completo alimenta la segunda.",
+    "observed": "Así termina la primera ronda, el primer byte es F2, y el estado completo alimenta la segunda.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 24,
+    "expected": "Para proteger mensajes completos se utiliza un modo de operación. Eso lo veremos en otro video.",
+    "observed": "Para proteger mensajes completos se utiliza un modo de operación. Eso lo veremos en otro video.",
+    "similarity": 1.0
+  }
+]

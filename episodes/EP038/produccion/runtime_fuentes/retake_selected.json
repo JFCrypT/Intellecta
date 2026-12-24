@@ -1,0 +1,98 @@
+[
+  {
+    "scene": 1,
+    "text": "AES es el estándar para el cifrado simétrico por bloques."
+  },
+  {
+    "scene": 1,
+    "text": "utiliza la misma clave secreta para cifrar y descifrar. Veamos cómo transforma un bloque completo."
+  },
+  {
+    "scene": 2,
+    "text": "Veamos el esquema general del algoritmo con una clave de ciento veintiocho bits."
+  },
+  {
+    "scene": 2,
+    "text": "una combinación inicial, nueve rondas completas y una décima sin MixColumns."
+  },
+  {
+    "scene": 2,
+    "text": "La clave se expande en once subclaves."
+  },
+  {
+    "scene": 3,
+    "text": "El bloque de entrada tiene dieciséis bytes, ordenados por columnas en una matriz de estado."
+  },
+  {
+    "scene": 3,
+    "text": "Primero se combina con la clave de ronda inicial mediante XOR."
+  },
+  {
+    "scene": 4,
+    "text": "La primera ronda comienza con una sustitución no lineal de bytes."
+  },
+  {
+    "scene": 4,
+    "text": "La tabla de sustitución es invertible. Observá cómo cambia el primer byte."
+  },
+  {
+    "scene": 5,
+    "text": "¿Por qué no alcanza con sustituir? El desplazamiento de filas redistribuye los bytes entre columnas."
+  },
+  {
+    "scene": 5,
+    "text": "Cada fila rota a la izquierda: cero, uno, dos o tres posiciones."
+  },
+  {
+    "scene": 6,
+    "text": "La mezcla de columnas multiplica cada columna por una matriz fija."
+  },
+  {
+    "scene": 6,
+    "text": "Cada byte de salida depende de los cuatro de entrada."
+  },
+  {
+    "scene": 6,
+    "text": "Los productos se calculan en un campo finito y se suman con XOR."
+  },
+  {
+    "scene": 7,
+    "text": "La expansión genera claves de ronda mediante rotación de palabras y sustitución."
+  },
+  {
+    "scene": 7,
+    "text": "Aplica constantes de ronda y XOR. No son claves independientes."
+  },
+  {
+    "scene": 8,
+    "text": "Se combina el estado con la clave de ronda por medio de un o exclusivo."
+  },
+  {
+    "scene": 8,
+    "text": "Así termina la primera ronda: el primer byte es efe dos, y el estado completo alimenta la segunda."
+  },
+  {
+    "scene": 9,
+    "text": "Las operaciones se repiten para difundir los cambios."
+  },
+  {
+    "scene": 9,
+    "text": "Las claves de ciento veintiocho, ciento noventa y dos y doscientos cincuenta y seis bits"
+  },
+  {
+    "scene": 9,
+    "text": "requieren diez, doce y catorce rondas. En la última se omite la mezcla de columnas."
+  },
+  {
+    "scene": 10,
+    "text": "Obtenemos el bloque cifrado de NIST."
+  },
+  {
+    "scene": 10,
+    "text": "Para descifrar, se aplican las transformaciones inversas en orden inverso."
+  },
+  {
+    "scene": 10,
+    "text": "Para proteger mensajes completos se utiliza un modo de operación. Eso lo veremos en otro video."
+  }
+]
