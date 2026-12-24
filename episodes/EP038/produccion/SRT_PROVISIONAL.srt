@@ -1,0 +1,94 @@
+1
+00:00:00,000 --> 00:00:05,427
+¿Qué les pasa a dieciséis bytes cuando
+los cifrás con AES? Veamos las
+
+2
+00:00:05,427 --> 00:00:07,996
+operaciones internas con un ejemplo
+oficial.
+
+3
+00:00:07,996 --> 00:00:13,831
+El bloque ocupa ciento veintiocho bits.
+Se ordena por columnas en una matriz de
+
+4
+00:00:13,831 --> 00:00:18,441
+cuatro por cuatro, y se combina con la
+clave mediante XOR.
+
+5
+00:00:18,441 --> 00:00:23,459
+SubBytes reemplaza cada byte usando una
+tabla no lineal. Por ejemplo, cuarenta
+
+6
+00:00:23,459 --> 00:00:26,028
+hexadecimal se transforma en cero nueve.
+
+7
+00:00:26,028 --> 00:00:31,046
+ShiftRows desplaza circularmente cada
+fila a la izquierda, cero, uno, dos y
+
+8
+00:00:31,046 --> 00:00:32,646
+tres lugares.
+
+9
+00:00:32,646 --> 00:00:37,664
+Pero acá está lo interesante: MixColumns
+multiplica cada columna por una matriz
+
+10
+00:00:37,664 --> 00:00:42,682
+fija en un campo finito. Se combinan
+productos mediante XOR, reduciendo con
+
+11
+00:00:42,682 --> 00:00:44,843
+un polinomio de grado ocho.
+
+12
+00:00:44,843 --> 00:00:49,453
+La clave original se expande con
+rotación de palabras, sustitución y
+
+13
+00:00:49,453 --> 00:00:52,839
+constantes de ronda. Así se generan las
+subclaves.
+
+14
+00:00:52,839 --> 00:00:57,857
+AddRoundKey combina cada byte del estado
+con su correspondiente byte de la
+
+15
+00:00:57,857 --> 00:00:59,457
+subclave, mediante XOR.
+
+16
+00:00:59,457 --> 00:01:04,884
+AES usa diez, doce o catorce rondas
+según la longitud de clave: ciento
+
+17
+00:01:04,884 --> 00:01:09,902
+veintiocho, ciento noventa y dos o
+doscientos cincuenta y seis bits. La
+
+18
+00:01:09,902 --> 00:01:11,502
+última omite MixColumns.
+
+19
+00:01:11,502 --> 00:01:16,112
+El bloque obtenido coincide con el
+resultado de NIST. Para proteger
+
+20
+00:01:16,112 --> 00:01:21,947
+mensajes reales, usá un modo autenticado
+como GCM, con un nonce único por clave.
