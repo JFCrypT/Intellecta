@@ -1,0 +1,406 @@
+{
+  "episode": "EP027",
+  "version": "v2.0",
+  "status": "candidato_no_aprobado",
+  "frames": [
+    {
+      "file": "EP027_v2.0_01.png",
+      "sha256": "9c3e177b5676ca9a584c15d4c88d4cce9cc4eb324119dab3e665e3ff52ade74a",
+      "bytes": 165398,
+      "scene": 1,
+      "title": "Modbus frente a OPC UA",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP027_v2.0_02.png",
+      "sha256": "751b9d9f08e72b373fddca15342bf306091e13051b26e6343ef96e2bccc0f80f",
+      "bytes": 165618,
+      "scene": 2,
+      "title": "Modbus: solicitud y respuesta",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP027_v2.0_03.png",
+      "sha256": "4eb44ff0e04546330fb2cd8f2753b69e76f058ec7d9c85efe15b28c6a99a9993",
+      "bytes": 160282,
+      "scene": 3,
+      "title": "Modbus: escala del registro",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            586,
+            56
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP027_v2.0_04.png",
+      "sha256": "841040fe9946f1a56bc38a806d8d9173241852a28d706dbab085572ff3a5d43b",
+      "bytes": 167454,
+      "scene": 4,
+      "title": "OPC UA: nodos y servicios",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP027_v2.0_05.png",
+      "sha256": "d0a991b79a490d869dc3368077dd7f2a2e0b43d56d2bd25c7bbfe15d60d6bc96",
+      "bytes": 172781,
+      "scene": 5,
+      "title": "Modbus Security y seguridad OPC UA",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP027_v2.0_06.png",
+      "sha256": "5b3163e695de9d40005564dd9ffa137703fd66b1c0aebfa4a2a12823a96ca71f",
+      "bytes": 180075,
+      "scene": 6,
+      "title": "Elección e interoperabilidad",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    }
+  ],
+  "no_audio": true,
+  "no_publicacion": true
+}

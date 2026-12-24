@@ -1,0 +1,41 @@
+{
+  "episode_title": "Transformada Z y control digital",
+  "scenes": [
+    {
+      "title": "Definición de la transformada Z",
+      "formula": "X(z)=\\sum_{k=-\\infty}^{\\infty}x[k]z^{-k}",
+      "definition": "Convierte una secuencia x[k] al dominio complejo z donde converge la suma.",
+      "application": "Ejemplo: la respuesta digital y[k] es 0, 0,5, 0,75, 0,875."
+    },
+    {
+      "title": "Discretización exacta con retención ZOH",
+      "formula": "y[k]=ay[k-1]+(1-a)u[k-1]",
+      "definition": "ZOH: la entrada permanece constante entre dos muestras consecutivas.",
+      "application": "a=exp(−Ts/τ); con Ts=τ ln 2 resulta a=0,5."
+    },
+    {
+      "title": "Propiedad de retardo de una muestra",
+      "formula": "\\mathcal{Z}\\{x[k-1]\\}=z^{-1}X(z)",
+      "definition": "La transformada bilateral convierte retardos en potencias de z⁻¹.",
+      "application": "Con reposo inicial: Y=0,5 z⁻¹Y+0,5 z⁻¹U."
+    },
+    {
+      "title": "Función de transferencia y estabilidad",
+      "formula": "H(z)=\\frac{Y(z)}{U(z)}=\\frac{0{,}5}{z-0{,}5}",
+      "definition": "Para esta planta causal, estabilidad BIBO: el polo debe estar en |z|<1.",
+      "application": "Polo z=0,5; ROC |z|>0,5 contiene el círculo unitario."
+    },
+    {
+      "title": "Respuesta al escalón unitario",
+      "formula": "y[k]=1-(0{,}5)^k,\\quad k\\geq0",
+      "definition": "Con y[0]=0 y u[k]=1 para k≥0, la salida converge a 1.",
+      "application": "y[1]=0,5; y[2]=0,75; y[3]=0,875."
+    },
+    {
+      "title": "Implementación de la ecuación discreta",
+      "formula": "y[k]=0{,}5y[k-1]+0{,}5u[k-1]",
+      "definition": "En cada período Ts se actualiza el estado y se guarda la entrada.",
+      "application": "Código: y=0.5*y+0.5*uPrev; luego uPrev=u."
+    }
+  ]
+}

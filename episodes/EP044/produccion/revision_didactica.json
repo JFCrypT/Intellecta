@@ -1,0 +1,41 @@
+{
+  "episode_title": "Amplificador BJT en emisor común",
+  "scenes": [
+    {
+      "title": "Amplificación de tensión con BJT",
+      "formula": "A_v=\\frac{\\Delta v_C}{\\Delta v_{BE}}",
+      "definition": "Una señal pequeña de base controla corriente; la alimentación entrega energía.",
+      "application": "Ejemplo NPN: 2 mV de entrada producen unos 0,387 V pico en salida."
+    },
+    {
+      "title": "Circuito en emisor común",
+      "formula": "v_C=V_{CC}-i_CR_C",
+      "definition": "Emisor a masa; entrada en base y salida en colector; carga externa ausente.",
+      "application": "VCC=10 V, RC=5 kΩ y polarización ideal que fija ICQ=1 mA."
+    },
+    {
+      "title": "Polarización y punto Q",
+      "formula": "V_{CQ}=V_{CC}-I_{CQ}R_C=10-5=5\\,\\mathrm{V}",
+      "definition": "El punto Q fija corrientes y tensiones de continua en región activa.",
+      "application": "ICQ=1 mA y VCQ=5 V, entre corte y saturación aproximada de 0,2 V."
+    },
+    {
+      "title": "Modelo incremental y signo de salida",
+      "formula": "\\Delta i_C\\approx g_m\\Delta v_{BE},\\quad\\Delta v_C\\approx-R_C\\Delta i_C",
+      "definition": "Una subida de vBE aumenta iC, por lo que baja la tensión de colector.",
+      "application": "El modelo funciona alrededor de Q para amplitudes pequeñas."
+    },
+    {
+      "title": "Calcular transconductancia y ganancia",
+      "formula": "g_m=\\frac{I_{CQ}}{V_T},\\quad A_v\\approx-g_mR_C",
+      "definition": "Tensión térmica VT≈25,85 mV a 300 K; sin carga ni efecto Early.",
+      "application": "gm≈38,7 mS; Av≈−193,4 V/V; rπ=β/gm si se conoce β."
+    },
+    {
+      "title": "Validez local: corte y saturación",
+      "formula": "i_C=I_{CQ}e^{\\Delta v_{BE}/V_T}",
+      "definition": "Modelo exponencial en activa; linealización válida si |ΔvBE|≪VT.",
+      "application": "2 mV ≈ 0,077 VT; amplitud mayor distorsiona y puede causar recorte."
+    }
+  ]
+}

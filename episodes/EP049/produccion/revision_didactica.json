@@ -1,0 +1,41 @@
+{
+  "episode_title": "Integración numérica: método de Simpson 1/3",
+  "scenes": [
+    {
+      "title": "Definición de la regla de Simpson 1/3",
+      "formula": "I=\\int_0^2x^4\\,dx=\\frac{32}{5}",
+      "definition": "Simpson aproxima el integrando por una parábola en dos intervalos iguales.",
+      "application": "Ejemplo f(x)=x⁴, [0,2], n=4; h=0,5 e integral exacta 6,4."
+    },
+    {
+      "title": "Interpolación cuadrática por tres puntos",
+      "formula": "p_2(x_i)=f_i,\\quad i=0,1,2",
+      "definition": "La parábola coincide en tres nodos equiespaciados, no en toda la curva.",
+      "application": "Primer par: f₀=0; f₁=0,0625; f₂=1."
+    },
+    {
+      "title": "Fórmula de Simpson 1/3 simple",
+      "formula": "S=\\frac{h}{3}(f_0+4f_1+f_2)",
+      "definition": "h es la distancia entre dos muestras; la central recibe peso cuatro.",
+      "application": "Primer par: S=(0,5/3)(0+4×0,0625+1)=0,2083."
+    },
+    {
+      "title": "Fórmula de Simpson 1/3 compuesta",
+      "formula": "S=\\frac{h}{3}(f_0+4f_1+2f_2+4f_3+f_4)",
+      "definition": "Para n=4, pesos 1,4,2,4,1. En general, n debe ser par y h constante.",
+      "application": "n=4; h=0,5; S=6,4167 frente a T=7,0625."
+    },
+    {
+      "title": "Exactitud y comparación de errores",
+      "formula": "|E_S|\\leq\\frac{b-a}{180}h^4M_4",
+      "definition": "M₄=max|f⁽⁴⁾| para f de clase C⁴. Simpson es exacto hasta grado 3.",
+      "application": "En f=x⁴: error Simpson 0,0167; trapecios 0,6625."
+    },
+    {
+      "title": "Convergencia y costo por intervalo",
+      "formula": "E_T=O(h^2),\\quad E_S=O(h^4)",
+      "definition": "Con suavidad suficiente, Simpson converge de cuarto orden; requiere pares.",
+      "application": "Para x⁴, dividir h por dos reduce su error 16 veces; ruido puede empeorarlo."
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "episode": "EP004",
+  "version": "v2.0",
+  "status": "candidato_no_aprobado",
+  "frames": [
+    {
+      "file": "EP004_v2.0_01.png",
+      "sha256": "bd857150c8afd8c7b4fae5607d7fb45b36a6ff27cd038eee1a6f682cfc4ad46e",
+      "bytes": 159792,
+      "scene": 1,
+      "title": "Estimar el estado con ruido",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            356,
+            51
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP004_v2.0_02.png",
+      "sha256": "249d7190f0059f8915e104fca2b6951680ce6628871ff59a22997298b27883a8",
+      "bytes": 160601,
+      "scene": 2,
+      "title": "Modelo escalar de estado y medida",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.936,
+          "size": [
+            853,
+            48
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP004_v2.0_03.png",
+      "sha256": "40062aa7c36738af14bf795da26298ad4ccf6f4892bd3fa3e6aa7465beaaa862",
+      "bytes": 142632,
+      "scene": 3,
+      "title": "Predicción a priori",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.958,
+          "size": [
+            853,
+            74
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP004_v2.0_04.png",
+      "sha256": "ba45b755b04693d1d874dd0889b709bd955811818eab2fff7c500b3375a0f97e",
+      "bytes": 165319,
+      "scene": 4,
+      "title": "Corrección con la ganancia de Kalman",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.782,
+          "size": [
+            853,
+            88
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP004_v2.0_05.png",
+      "sha256": "9ede796b7f3d80f4b033aeeb474341a062f5ca1002077c04a8a09a22be8e643f",
+      "bytes": 204404,
+      "scene": 5,
+      "title": "Error de medición frente a estimación",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.578,
+          "size": [
+            462,
+            115
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP004_v2.0_06.png",
+      "sha256": "136d73b04c32984f76699f7c4af30be28cb3f0179fca6ca8c99b5cc99bab80f7",
+      "bytes": 132733,
+      "scene": 6,
+      "title": "Actualización de la covarianza",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            475,
+            68
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    }
+  ],
+  "no_audio": true,
+  "no_publicacion": true
+}

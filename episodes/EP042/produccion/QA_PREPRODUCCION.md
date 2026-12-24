@@ -1,3 +1,7 @@
 - Verificados 5 vectores NIST de dos bloques (ECB, CBC, CFB128, OFB, CTR), contraste independiente con cryptography/OpenSSL; vector GCM de 16 bytes con clave/nonce cero de prueba y rechazo de alteración. Cinco pruebas de patrón repetido; sólo ECB dio los mismos C en ambos bloques.
 - IV de CBC/CFB imprevisible; OFB IV único; CTR secuencia de contadores única por clave; GCM nonce único, GHASH(AAD,C,longitudes) y máscara de etiqueta, verificar antes de aceptar. No recomendar ECB, no equiparar IV/nonce a ruido, no afirmar seguridad por sí solo. Los ejemplos son vectores didácticos, no parámetro operativo.
 - 8/8 PNG reproducidos sin diferencia de píxel, movimiento entre muestras y contacto visual comprobados. Guion, SRT provisional, manifiesto y código; sin voz ni montaje. Pendiente aprobación explícita.
+
+## Revisión didáctica (pendiente nueva aprobación)
+- Nombres explícitos ECB/CBC/CFB-128/OFB/CTR/GCM, fórmulas de cada etapa, significado P/C/E_K, ejemplos hexadecimales trazables, requisito IV/contador/nonce según NIST SP 800-38A §6 y SP 800-38D; se diferencia autenticación de confidencialidad. GCM muestra ecuación para etiqueta de 128 bits. Comprobado model.py otra vez con 5 vectores NIST de dos bloques + 5 contrastes independientes OpenSSL, GCM y rechazo de modificación, 5 controles de repetición. Validez didáctica del vector; nunca se propone usar las claves e IV de prueba para mensajes reales.
+- MathText analizó 7/7 fórmulas de esta versión. Diagramas y modelo originales conservados.

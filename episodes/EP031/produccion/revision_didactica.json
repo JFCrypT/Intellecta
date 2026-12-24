@@ -1,0 +1,47 @@
+{
+  "episode_title": "Filtros activos: PB, PA, banda y rechazo",
+  "scenes": [
+    {
+      "title": "Función de transferencia de un filtro",
+      "formula": "H(s)=\\frac{V_o(s)}{V_i(s)}",
+      "definition": "Un filtro modifica amplitud y fase según la frecuencia de una señal.",
+      "application": "Evaluar H(jω) con ω=2πf; H(jω) es complejo."
+    },
+    {
+      "title": "Señal de entrada y espectro",
+      "formula": "x(t)=\\sin(40\\pi t)+\\sin(200\\pi t)+\\sin(1000\\pi t)",
+      "definition": "Cada componente tiene su propia frecuencia y amplitud.",
+      "application": "Ejemplo: tres senoidales de 20, 100 y 500 Hz, de 1 V pico cada una."
+    },
+    {
+      "title": "Pasa bajos de segundo orden",
+      "formula": "H_{PB}(s)=\\frac{\\omega_c^2}{s^2+\\sqrt{2}\\omega_cs+\\omega_c^2}",
+      "definition": "Butterworth de ganancia unitaria; ωc=2πfc; atenúa frecuencias altas.",
+      "application": "fc=50 Hz: gana 0,987 a 20 Hz y 0,010 a 500 Hz."
+    },
+    {
+      "title": "Pasa altos de segundo orden",
+      "formula": "H_{PA}(s)=\\frac{s^2}{s^2+\\sqrt{2}\\omega_cs+\\omega_c^2}",
+      "definition": "Butterworth de ganancia unitaria; atenúa frecuencias bajas.",
+      "application": "fc=200 Hz: gana 0,010 a 20 Hz y 0,987 a 500 Hz."
+    },
+    {
+      "title": "Pasa banda: conexión en cascada",
+      "formula": "H_{PBand}(s)=H_{PA,50}(s)H_{PB,200}(s)",
+      "definition": "Conectar PA y PB en cascada; dos etapas de orden 2 dan orden 4.",
+      "application": "PA=50 Hz; PB=200 Hz; ganancia 0,941 a 100 Hz."
+    },
+    {
+      "title": "Rechaza banda: ramas en paralelo",
+      "formula": "H_{RB}(s)=H_{PB,50}(s)+H_{PA,200}(s)",
+      "definition": "Un sumador suma transferencias complejas: no módulos ni salidas directas.",
+      "application": "PB=50 Hz; PA=200 Hz; ganancia 0,353 a 100 Hz."
+    },
+    {
+      "title": "Componer filtros de órdenes 4 y 8",
+      "formula": "H_4=H_{2,1}H_{2,2}\\qquad H_8=\\prod_{k=1}^{4}H_{2,k}",
+      "definition": "En cascada se multiplican secciones de orden 2, con parámetros de diseño.",
+      "application": "Dos secciones dan orden 4 y cuatro dan orden 8, sin cancelaciones."
+    }
+  ]
+}

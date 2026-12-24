@@ -1,0 +1,441 @@
+{
+  "episode": "EP050",
+  "version": "v2.0",
+  "status": "candidato_no_aprobado",
+  "frames": [
+    {
+      "file": "EP050_v2.0_01.png",
+      "sha256": "dbe4d2f9f26245feec45494dada7d5cb71dc0f8a22f4ca0a405df4bf2ed9e468",
+      "bytes": 141831,
+      "scene": 1,
+      "title": "Qué integra un controlador PID",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            522,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP050_v2.0_02.png",
+      "sha256": "3dbacf090765063c3d53e4d9ae4c71aa335587d2a6c3ef46867a5eedd1cfcfd1",
+      "bytes": 162067,
+      "scene": 2,
+      "title": "Término integral del controlador PID",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.943,
+          "size": [
+            733,
+            115
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    },
+    {
+      "file": "EP050_v2.0_03.png",
+      "sha256": "6b42ed5c8fed685e4d6f1663e4751b7b93c790f2bcb4bbeab4421e5b77d5f4d1",
+      "bytes": 126451,
+      "scene": 3,
+      "title": "Integración por rectángulo izquierdo",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            804,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP050_v2.0_04.png",
+      "sha256": "fb27d15db2b7061b70059fcc1a896d98dad3a5a5151bc5da1facad03b8610d0e",
+      "bytes": 148178,
+      "scene": 4,
+      "title": "Integración por trapecio discreto",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 55,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.812,
+          "size": [
+            853,
+            77
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP050_v2.0_05.png",
+      "sha256": "59caffbf961b7f0bcd98e9383186948831692fc7aa2d4cf3152a936ae91662df",
+      "bytes": 172781,
+      "scene": 5,
+      "title": "Algoritmo de integración para Arduino",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            700,
+            95
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    },
+    {
+      "file": "EP050_v2.0_06.png",
+      "sha256": "69270a796e083dbdafab1d53d7885fa920ace5b98c6e5335abdf00ad949cd2bc",
+      "bytes": 207816,
+      "scene": 6,
+      "title": "Comparación y antiwindup del PID",
+      "layout": {
+        "topic": {
+          "font_px": 40,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.92,
+          "size": [
+            728,
+            115
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": false
+    }
+  ],
+  "no_audio": true,
+  "no_publicacion": true
+}

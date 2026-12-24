@@ -1,0 +1,578 @@
+{
+  "episode": "EP046",
+  "version": "v2.0",
+  "status": "candidato_no_aprobado",
+  "frames": [
+    {
+      "file": "EP046_v2.0_01.png",
+      "sha256": "8a015b040dbce64db0c843befe4d0240496bde3d17346cf464dd4faf3dce6c48",
+      "bytes": 174891,
+      "scene": 1,
+      "title": "Qué es ML-KEM y qué problema resuelve",
+      "layout": {
+        "topic": {
+          "font_px": 41,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP046_v2.0_02.png",
+      "sha256": "4d494fc73696ce8d0651cbcfc69658f85c1a8270911d54332330795cf82c1803",
+      "bytes": 189428,
+      "scene": 2,
+      "title": "Generación de claves e intercambio",
+      "layout": {
+        "topic": {
+          "font_px": 41,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            701,
+            65
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP046_v2.0_03.png",
+      "sha256": "0bf037e2d60498499bdedc19c3c49f09430dd5dd91be5ef807adb093af55f025",
+      "bytes": 167104,
+      "scene": 3,
+      "title": "LWE: ecuaciones modulares con error",
+      "layout": {
+        "topic": {
+          "font_px": 41,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            590,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP046_v2.0_04.png",
+      "sha256": "d0b6240ef0af23a5b678b926da86f292add303af4ad67502dcd7c09e5abe41e9",
+      "bytes": 179134,
+      "scene": 4,
+      "title": "Álgebra de polinomios de ML-KEM",
+      "layout": {
+        "topic": {
+          "font_px": 41,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            641,
+            80
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP046_v2.0_05.png",
+      "sha256": "ff3de1181d775f08987724c88a1655b7e6fa6b3d449b4975e1f0f28c348205f6",
+      "bytes": 163422,
+      "scene": 5,
+      "title": "Encapsulación con clave pública",
+      "layout": {
+        "topic": {
+          "font_px": 41,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 55,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            593,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP046_v2.0_06.png",
+      "sha256": "4dfa2e64bee926baadd5de309fc45ae20f436325733945fd4748949779f226e2",
+      "bytes": 188099,
+      "scene": 6,
+      "title": "Decapsulación y rechazo implícito",
+      "layout": {
+        "topic": {
+          "font_px": 41,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            574,
+            65
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP046_v2.0_07.png",
+      "sha256": "8438f075555fbb9a00b37442c780193b8190ed9e51ded1b6f02168bebdf51026",
+      "bytes": 198155,
+      "scene": 7,
+      "title": "Niveles de seguridad y tamaños",
+      "layout": {
+        "topic": {
+          "font_px": 41,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 56,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            438,
+            66
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP046_v2.0_08.png",
+      "sha256": "b586cca2daa2d2857aeddb8e7d605a9faaf383a199ba2e0166159d6ddc70182f",
+      "bytes": 156973,
+      "scene": 8,
+      "title": "Uso en comunicaciones autenticadas",
+      "layout": {
+        "topic": {
+          "font_px": 41,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            584,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    }
+  ],
+  "no_audio": true,
+  "no_publicacion": true
+}

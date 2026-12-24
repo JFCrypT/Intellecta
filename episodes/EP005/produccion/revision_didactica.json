@@ -1,0 +1,41 @@
+{
+  "episode_title": "Muestreo, Nyquist y aliasing",
+  "scenes": [
+    {
+      "title": "Muestreo de una señal continua",
+      "formula": "x[k]=x(kT_s),\\quad T_s=1/f_s",
+      "definition": "Muestrear es evaluar una señal continua en instantes discretos.",
+      "application": "Una frecuencia de 12 Hz de muestreo implica Tₛ=83,3 ms."
+    },
+    {
+      "title": "Muestreo de una onda sinusoidal",
+      "formula": "x[k]=\\sin(2\\pi\\,3k/12)",
+      "definition": "Con fs=12 Hz y f=3 Hz hay cuatro muestras por período.",
+      "application": "Para k=0,1,2,3: muestras 0, 1, 0, −1."
+    },
+    {
+      "title": "Aliasing: señales indistinguibles",
+      "formula": "\\sin(2\\pi\\,15k/12)=\\sin(2\\pi\\,3k/12)",
+      "definition": "Frecuencias que difieren en múltiplos de fs pueden dar iguales muestras.",
+      "application": "15 Hz − 12 Hz = 3 Hz: son indistinguibles para este muestreo."
+    },
+    {
+      "title": "Frecuencia de Nyquist y plegado",
+      "formula": "f_a=|f-mf_s|,\\quad 0\\leq f_a\\leq f_s/2",
+      "definition": "Elegir el entero m que deja la frecuencia aparente en la banda base.",
+      "application": "Con fs=12 Hz, Nyquist=6 Hz; 15 Hz se pliega a 3 Hz."
+    },
+    {
+      "title": "Teorema de muestreo y filtro antialias",
+      "formula": "f_s>2f_{\\max}",
+      "definition": "Una señal limitada en banda puede reconstruirse idealmente sin alias.",
+      "application": "Atenuar componentes superiores a la banda útil antes del ADC."
+    },
+    {
+      "title": "Filtro antialias en un lazo de control",
+      "formula": "H(j2\\pi f)=\\frac{1}{1+jf/f_c}",
+      "definition": "Un pasabajo RC atenúa las frecuencias altas e introduce desfase.",
+      "application": "Para fc=4 Hz, a 4 Hz: ganancia 0,707 y fase −45°."
+    }
+  ]
+}

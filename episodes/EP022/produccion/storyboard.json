@@ -34,7 +34,7 @@
         "Válvula|actuación",
         "Tanque|proceso"
       ],
-      "En este ejemplo, el PLC mantiene el nivel del tanque mediante control local. SCADA puede recibir mediciones y enviar consignas autorizadas, sin ejecutar necesariamente cada cálculo del lazo.",
+      "En este ejemplo, el PLC mantiene el nivel del tanque. El error del lazo es referencia menos nivel medido. SCADA recibe mediciones y puede enviar consignas autorizadas sin reemplazar ese cálculo local.",
       "loop"
     ],
     [
@@ -45,7 +45,7 @@
         "Consigna|60 %",
         "Alarma|nivel alto"
       ],
-      "La interfaz humana muestra valores actuales y tendencias. Una alarma indica una condición que requiere atención conforme a sus reglas; no es automáticamente una avería.",
+      "La HMI muestra valores y tendencias. Si la consigna es sesenta por ciento y el nivel sesenta y cuatro, el error es menos cuatro puntos porcentuales. La alarma depende de sus propias reglas.",
       "dashboard"
     ],
     [

@@ -1,0 +1,41 @@
+{
+  "episode_title": "Filtro de Kalman escalar",
+  "scenes": [
+    {
+      "title": "Estimar el estado con ruido",
+      "formula": "z_k=x_k+v_k",
+      "definition": "xₖ es el nivel real; zₖ es la lectura; vₖ, el ruido de medición.",
+      "application": "Nivel simulado 5 m; desviación típica del sensor 0,6 m."
+    },
+    {
+      "title": "Modelo escalar de estado y medida",
+      "formula": "x_k=x_{k-1}+w_k,\\quad z_k=x_k+v_k",
+      "definition": "Q y R: varianzas del ruido de proceso y de medición, respectivamente.",
+      "application": "Modelo ilustrativo: Q=0,01 m², R=0,36 m²."
+    },
+    {
+      "title": "Predicción a priori",
+      "formula": "\\hat{x}_k^-=\\hat{x}_{k-1},\\quad P_k^-=P_{k-1}+Q",
+      "definition": "P mide la varianza del error de estimación; Q aumenta la incertidumbre.",
+      "application": "Si P anterior=1 m², tras predecir P⁻=1,01 m²."
+    },
+    {
+      "title": "Corrección con la ganancia de Kalman",
+      "formula": "K_k=\\frac{P_k^-}{P_k^-+R},\\quad\\hat{x}_k=\\hat{x}_k^-+K_k(z_k-\\hat{x}_k^-)",
+      "definition": "La innovación es zₖ − x̂⁻ₖ; K pondera cuánto corrige la medición.",
+      "application": "Primer paso: K=0,737; z=5,215 m; x̂⁻=3 m; x̂=4,633 m."
+    },
+    {
+      "title": "Error de medición frente a estimación",
+      "formula": "\\mathrm{RMSE}=\\sqrt{\\frac{1}{N}\\sum_{k=0}^{N-1}(\\hat{x}_k-x_k)^2}",
+      "definition": "RMSE: raíz del error cuadrático medio respecto del estado real.",
+      "application": "En 61 muestras simuladas: sensor 0,58 m; filtro 0,15 m."
+    },
+    {
+      "title": "Actualización de la covarianza",
+      "formula": "P_k=(1-K_k)P_k^-",
+      "definition": "La corrección reduce la incertidumbre en el modelo escalar.",
+      "application": "Primer P=0,265 m²; converge hacia 0,0552 m² en este ejemplo."
+    }
+  ]
+}

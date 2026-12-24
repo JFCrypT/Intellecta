@@ -1,0 +1,41 @@
+{
+  "episode_title": "Diagramas de Bode y márgenes de estabilidad",
+  "scenes": [
+    {
+      "title": "Respuesta sinusoidal en régimen permanente",
+      "formula": "y(t)=|L(j\\omega)|\\sin(\\omega t+\\angle L(j\\omega))",
+      "definition": "Bode muestra magnitud y fase de un sistema lineal en función de ω.",
+      "application": "En el ejemplo, ω=1 rad/s: magnitud 1,414; fase −135°."
+    },
+    {
+      "title": "Bode: magnitud en decibeles",
+      "formula": "A(\\omega)=20\\log_{10}|L(j\\omega)|",
+      "definition": "L es la transferencia de lazo abierto; graficar A en eje ω logarítmico.",
+      "application": "L(s)=4/(s+1)³: a ω=1 rad/s, A=3,01 dB."
+    },
+    {
+      "title": "Bode: fase y polos",
+      "formula": "\\phi(\\omega)=-3\\arctan(\\omega)",
+      "definition": "Cada polo real en −1 aporta fase desde 0° hasta −90° en este lazo.",
+      "application": "Tres polos: fase total −135° a ω=1 rad/s y asíntota −270°."
+    },
+    {
+      "title": "Margen de fase: cruce de 0 dB",
+      "formula": "MF=180^\\circ+\\angle L(j\\omega_{cg})",
+      "definition": "ωcg es la frecuencia donde el módulo de L(jω) vale 1 (0 dB).",
+      "application": "Aquí ωcg=1,233 rad/s; fase −152,86°; MF=27,14°."
+    },
+    {
+      "title": "Margen de ganancia: cruce de −180°",
+      "formula": "MG_{dB}=-20\\log_{10}|L(j\\omega_{cp})|",
+      "definition": "ωcp es la frecuencia de cruce de fase −180°; MG=1/|L| en valor lineal.",
+      "application": "Aquí ωcp=√3 rad/s; |L|=0,5; MG=6,02 dB (factor 2)."
+    },
+    {
+      "title": "Verificar los polos del lazo cerrado",
+      "formula": "M(s)=\\frac{K}{(s+1)^3+K}",
+      "definition": "El criterio de estabilidad del ejemplo se verifica con raíces del denominador.",
+      "application": "K=4 estable; K=8 marginal (±j√3); K=10 inestable."
+    }
+  ]
+}

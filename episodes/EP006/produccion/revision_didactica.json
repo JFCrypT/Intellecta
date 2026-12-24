@@ -1,0 +1,41 @@
+{
+  "episode_title": "Algoritmo de búsqueda binaria",
+  "scenes": [
+    {
+      "title": "Búsqueda binaria: dividir el intervalo",
+      "formula": "A[0]\\leq A[1]\\leq\\cdots\\leq A[n-1]",
+      "definition": "Busca en un arreglo ordenado descartando al menos la mitad en cada paso.",
+      "application": "Buscar x=29 entre 16 impares ordenados de 1 a 31."
+    },
+    {
+      "title": "Inicializar límites e índice medio",
+      "formula": "\\ell=0,\\quad r=n-1,\\quad m=\\lfloor(\\ell+r)/2\\rfloor",
+      "definition": "Los índices ℓ y r delimitan las posiciones que aún pueden contener x.",
+      "application": "Para n=16: ℓ=0, r=15 y m=7; A[7]=15."
+    },
+    {
+      "title": "Iteración 1: descartar a la izquierda",
+      "formula": "A[m]<x\\quad\\Rightarrow\\quad\\ell\\leftarrow m+1",
+      "definition": "Si el centro es menor al objetivo, descartar ese valor y los anteriores.",
+      "application": "A[7]=15 < 29: actualizar ℓ=8, r=15."
+    },
+    {
+      "title": "Iteraciones 2 y 3: reducir intervalo",
+      "formula": "A[m]<x:\\ \\ell\\leftarrow m+1;\\quad A[m]>x:\\ r\\leftarrow m-1",
+      "definition": "Si el centro es mayor, descartar a la derecha; si es menor, a la izquierda.",
+      "application": "A[11]=23 y A[13]=27; avanzar hasta ℓ=14, r=15."
+    },
+    {
+      "title": "Condición de salida y resultado",
+      "formula": "A[m]=x\\quad\\mathrm{o}\\quad\\ell>r",
+      "definition": "Centro igual: devolver su índice. Intervalo vacío: dato ausente.",
+      "application": "Cuarto paso: m=14, A[14]=29. Índices desde cero."
+    },
+    {
+      "title": "Complejidad en el peor caso",
+      "formula": "\\lfloor\\log_2 n\\rfloor+1=O(\\log n),\\quad n\\geq1",
+      "definition": "Cota de inspecciones del centro; cada paso realiza pruebas de orden.",
+      "application": "Con 1.000.000 de elementos: hasta 20 pasos; arreglo ordenado."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "episode_title": "SCADA: supervisión y adquisición de datos",
+  "scenes": [
+    {
+      "title": "SCADA: definición y alcance",
+      "formula": "",
+      "definition": "Sistema que adquiere datos y supervisa procesos distribuidos.",
+      "application": "Ej.: ver el nivel de una planta y el caudal de otra."
+    },
+    {
+      "title": "Adquisición de datos de campo",
+      "formula": "",
+      "definition": "Cada medición tiene valor, unidad y contexto temporal.",
+      "application": "Sensor de nivel → PLC/RTU → supervisor: nivel = 64 %."
+    },
+    {
+      "title": "SCADA frente al control local",
+      "formula": "e(t)=r(t)-y(t)",
+      "definition": "r: consigna; y: nivel medido; e: error del lazo local.",
+      "application": "El PLC actúa en la válvula; SCADA recibe el nivel."
+    },
+    {
+      "title": "HMI: medición y alarmas",
+      "formula": "e=60\\%-64\\%=-4\\,\\mathrm{pp}",
+      "definition": "HMI: interfaz humano-máquina; pp: puntos porcentuales.",
+      "application": "Distinguir consigna, medida y alarma según límites."
+    },
+    {
+      "title": "Consigna y confirmación",
+      "formula": "",
+      "definition": "La consigna fija el objetivo; el controlador decide la acción.",
+      "application": "Verificar que la medida cambia luego de una orden autorizada."
+    },
+    {
+      "title": "SCADA: funciones principales",
+      "formula": "",
+      "definition": "Adquisición, supervisión, alarmas e histórico de datos.",
+      "application": "Consultar la tendencia de nivel para interpretar el proceso."
+    }
+  ]
+}

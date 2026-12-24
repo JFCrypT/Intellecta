@@ -1,0 +1,47 @@
+{
+  "episode_title": "Transformada de Fourier y FFT",
+  "scenes": [
+    {
+      "title": "Transformada de Fourier continua",
+      "formula": "X(f)=\\int_{-\\infty}^{\\infty}x(t)e^{-j2\\pi ft}\\,dt",
+      "definition": "Pasa del tiempo a frecuencia; integral usual para x absolutamente integrable.",
+      "application": "Analizamos una ventana de 1 s de una mezcla sinusoidal mediante DFT."
+    },
+    {
+      "title": "Ejemplo: señal de dos frecuencias",
+      "formula": "x(t)=\\sin(16\\pi t)+0.5\\sin(48\\pi t)",
+      "definition": "Superposición de ondas de 8 Hz y 24 Hz, con amplitudes 1 y 0,5.",
+      "application": "Si t=1/32 s: x=1−0,5=0,5. En el tiempo ambas ondas se mezclan."
+    },
+    {
+      "title": "Muestreo y resolución de frecuencia",
+      "formula": "T_s=1/f_s,\\quad\\Delta f=f_s/N",
+      "definition": "N: número de muestras; Tₛ: intervalo de muestreo; fₛ: frecuencia.",
+      "application": "N=256, fₛ=256 Hz: Δf=1 Hz y frecuencia de Nyquist=128 Hz."
+    },
+    {
+      "title": "DFT · Transformada discreta",
+      "formula": "X[k]=\\sum_{n=0}^{N-1}x[n]e^{-j2\\pi kn/N}",
+      "definition": "Cada X[k] es complejo; para el semiespectro positivo, fₖ=k·fₛ/N.",
+      "application": "En este ejemplo k=8 → 8 Hz. En NumPy: X = np.fft.fft(x)."
+    },
+    {
+      "title": "FFT · Algoritmo rápido radix-2",
+      "formula": "X[k]=E[k]+e^{-j2\\pi k/N}O[k]",
+      "definition": "E y O son las DFT de índices pares e impares; k=0,…,N/2−1.",
+      "application": "Dividir N=8 en dos DFT de 4; combinar con suma y resta de mariposa."
+    },
+    {
+      "title": "DFT y FFT · Complejidad",
+      "formula": "\\mathcal{O}(N^2)\\quad\\mathrm{vs.}\\quad\\mathcal{O}(N\\log_2 N)",
+      "definition": "FFT calcula la misma DFT, reorganizando y reutilizando operaciones.",
+      "application": "Para N=256: escalas 65.536 y 2.048; no son tiempos ni conteos exactos."
+    },
+    {
+      "title": "Magnitud e inversa de Fourier",
+      "formula": "x[n]=\\frac{1}{N}\\sum_{k=0}^{N-1}X[k]e^{j2\\pi kn/N}",
+      "definition": "Amplitud unilateral: 2|X[k]|/N, salvo DC y Nyquist (sin factor 2).",
+      "application": "A[8]=1; A[24]=0,5. IFFT usa X complejo, no solo su magnitud."
+    }
+  ]
+}

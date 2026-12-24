@@ -1,0 +1,41 @@
+{
+  "episode_title": "Atractor de Lorenz y sensibilidad inicial",
+  "scenes": [
+    {
+      "title": "Sistema dinámico caótico",
+      "formula": "\\dot{\\mathbf{x}}=\\mathbf{F}(\\mathbf{x})",
+      "definition": "Un modelo determinista puede ser no periódico y sensible al estado inicial.",
+      "application": "Lorenz-63: tres estados, mismas reglas, dos condiciones iniciales."
+    },
+    {
+      "title": "Ecuaciones del sistema de Lorenz",
+      "formula": "\\sigma=10,\\quad\\rho=28,\\quad\\beta=8/3",
+      "definition": "Tres EDO no lineales acopladas; x, y, z son variables de estado.",
+      "application": "Sustituir estos parámetros en las tres EDO del gráfico."
+    },
+    {
+      "title": "Espacio de estados y trayectoria",
+      "formula": "\\mathbf{x}(t)=(x(t),y(t),z(t))",
+      "definition": "Cada punto es un estado; la trayectoria muestra su evolución.",
+      "application": "Integrar desde (1,1,1) y proyectar en el plano x-z."
+    },
+    {
+      "title": "Sensibilidad a condiciones iniciales",
+      "formula": "\\mathbf{x}_0=(1,1,1),\\quad\\mathbf{x}^{*}_0=(1+10^{-6},1,1)",
+      "definition": "Se modifica una sola coordenada inicial, sin modificar las ecuaciones.",
+      "application": "Resolver ambas trayectorias con el mismo integrador y tolerancia."
+    },
+    {
+      "title": "Separación de las trayectorias",
+      "formula": "d(t)=\\|\\mathbf{x}(t)-\\mathbf{x}^{*}(t)\\|_2",
+      "definition": "La distancia euclídea cuantifica la separación en cada instante.",
+      "application": "d(0)=10⁻⁶; el crecimiento observado es irregular, no un teorema."
+    },
+    {
+      "title": "Caos y horizonte de predicción",
+      "formula": "",
+      "definition": "Sensibilidad inicial no significa que las reglas sean aleatorias.",
+      "application": "Exigir predicciones a plazos compatibles con la incertidumbre inicial."
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "episode": "EP025",
+  "version": "v2.0",
+  "status": "candidato_no_aprobado",
+  "frames": [
+    {
+      "file": "EP025_v2.0_01.png",
+      "sha256": "555c01485fb6eb56eb0af795953b5ace84ac2d2e2d1276b065f53a18cc61089d",
+      "bytes": 173489,
+      "scene": 1,
+      "title": "ICS: definición",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP025_v2.0_02.png",
+      "sha256": "b384d42519e1a47a6c6243f3c99f7884803ea19c163a0ba5909ec79dee515685",
+      "bytes": 151132,
+      "scene": 2,
+      "title": "Lazo cerrado de control",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            486,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP025_v2.0_03.png",
+      "sha256": "b05b40213f31d12691bedeff5e03a8a54c0e11e2ac5e26e50b5cae9980c2f54d",
+      "bytes": 151910,
+      "scene": 3,
+      "title": "PLC y RTU: diferencias",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP025_v2.0_04.png",
+      "sha256": "b8f1cf2f81a5fe028df6e6b6771ab1cddd533569a1af803f0a5f2b40ce4d92a0",
+      "bytes": 157795,
+      "scene": 4,
+      "title": "DCS frente a SCADA",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP025_v2.0_05.png",
+      "sha256": "16b864c33208481b721d0a7889afd824a40a847dddc7483dcc07ab287877b167",
+      "bytes": 150256,
+      "scene": 5,
+      "title": "HMI: interfaz humano-máquina",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "visual_motion": true
+    },
+    {
+      "file": "EP025_v2.0_06.png",
+      "sha256": "63855668c59850a883896975ec586f20e3029d8f3eae7d31d48c7f0ab742e505",
+      "bytes": 190568,
+      "scene": 6,
+      "title": "ICS y tecnología operacional",
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            269,
+            49
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "visual_motion": true
+    }
+  ],
+  "no_audio": true,
+  "no_publicacion": true
+}

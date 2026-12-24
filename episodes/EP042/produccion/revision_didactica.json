@@ -1,0 +1,53 @@
+{
+  "episode_title": "Modos de operación de AES",
+  "scenes": [
+    {
+      "title": "Modos de cifrado por bloques",
+      "formula": "P_i,C_i\\in\\{0,1\\}^{128}",
+      "definition": "P: bloque de texto plano; C: bloque cifrado; Eₖ: AES con clave K.",
+      "application": "Ejemplo: 48 bytes corresponden a tres bloques AES de 16 bytes."
+    },
+    {
+      "title": "ECB · Bloques independientes",
+      "formula": "C_i=E_K(P_i)",
+      "definition": "Electronic Codebook: cifra cada bloque sin IV ni encadenamiento.",
+      "application": "Si P₁=P₂, C₁=C₂ con K fija: 3AD77BB4…; revela patrones."
+    },
+    {
+      "title": "CBC · Encadenamiento de bloques",
+      "formula": "C_i=E_K(P_i\\oplus C_{i-1}),\\ C_0=IV",
+      "definition": "Cipher Block Chaining: XOR con el bloque cifrado previo; IV imprevisible.",
+      "application": "Vector de prueba: C₁ empieza 7649ABAC; C₂ empieza 5086CB9B."
+    },
+    {
+      "title": "CFB-128 · Realimentación del cifrado",
+      "formula": "C_i=P_i\\oplus E_K(C_{i-1}),\\ C_0=IV",
+      "definition": "Cipher Feedback: se cifra el criptograma previo, no P; IV imprevisible.",
+      "application": "Vector de prueba: C₁ empieza 3B3FD92E; C₂ empieza C8A64537."
+    },
+    {
+      "title": "OFB · Realimentación de la salida",
+      "formula": "O_i=E_K(O_{i-1}),\\ C_i=P_i\\oplus O_i",
+      "definition": "Output Feedback: O₀=IV; flujo independiente de P y C; IV único por clave.",
+      "application": "Vector de prueba: C₁ empieza 3B3FD92E; C₂ empieza 7789508D."
+    },
+    {
+      "title": "CTR · Modo contador",
+      "formula": "C_i=P_i\\oplus E_K(T_i)",
+      "definition": "Counter: los Tᵢ son bloques contador distintos bajo una misma clave.",
+      "application": "Vector de prueba: C₁ empieza 874D6191; C₂ empieza 9806F66B."
+    },
+    {
+      "title": "GCM · Cifrado autenticado",
+      "formula": "T=E_K(J_0)\\oplus S\\quad(128\\,\\mathrm{bits})",
+      "definition": "Galois/Counter Mode: CTR + S=GHASH de AAD, C y longitudes.",
+      "application": "Nonce único por clave; AAD se autentica sin cifrar. Verificar T o rechazar."
+    },
+    {
+      "title": "Comparación de modos y seguridad",
+      "formula": "",
+      "definition": "ECB/CBC/CFB/OFB/CTR no autentican. GCM es cifrado autenticado (AEAD).",
+      "application": "IV imprevisible CBC/CFB; IV OFB, contadores CTR y nonce GCM únicos por clave."
+    }
+  ]
+}

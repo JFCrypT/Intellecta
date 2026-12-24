@@ -1,0 +1,41 @@
+{
+  "episode_title": "Conjetura de Hodge",
+  "scenes": [
+    {
+      "title": "Definición: clases y ciclos",
+      "formula": "H^{2p}(X,\\mathbb{Q})\\cap H^{p,p}(X)",
+      "definition": "Pregunta si las clases racionales de Hodge provienen de ciclos algebraicos.",
+      "application": "Caso de estudio: variedades proyectivas complejas lisas."
+    },
+    {
+      "title": "Variedad algebraica proyectiva lisa",
+      "formula": "X=\\{P_1=\\cdots=P_r=0\\}\\subset\\mathbb{P}^N",
+      "definition": "X es un espacio de ceros de polinomios homogéneos, sin singularidades.",
+      "application": "La circunferencia x²+y²=1 es analogía real, no una variedad de este tipo."
+    },
+    {
+      "title": "Descomposición de Hodge",
+      "formula": "H^k(X,\\mathbb{C})=\\bigoplus_{p+q=k}H^{p,q}(X)",
+      "definition": "Descompone la cohomología compleja por tipos (p,q).",
+      "application": "En grado 2 se obtienen tres tipos: (2,0), (1,1) y (0,2)."
+    },
+    {
+      "title": "Ciclo algebraico y clase dual",
+      "formula": "[Z]\\in H^{2p}(X,\\mathbb{Q})\\cap H^{p,p}(X)",
+      "definition": "Un ciclo de codimensión p define una clase de tipo (p,p).",
+      "application": "Un divisor tiene codimensión 1; aporta una clase de tipo (1,1)."
+    },
+    {
+      "title": "Ejemplo: plano proyectivo complejo",
+      "formula": "H^2(\\mathbb{P}^2(\\mathbb{C}),\\mathbb{Q})=\\mathbb{Q}h",
+      "definition": "h es la clase dual de la recta proyectiva; genera H² racional.",
+      "application": "La recta z₂=0 representa h. Ejemplo conocido, no prueba general."
+    },
+    {
+      "title": "Enunciado general de Hodge",
+      "formula": "\\alpha=\\sum_i q_i[Z_i],\\quad q_i\\in\\mathbb{Q}",
+      "definition": "Toda clase racional de tipo (p,p) ¿es combinación de clases de ciclos?",
+      "application": "Zi tienen codimensión p. Clay mantiene abierta la cuestión general."
+    }
+  ]
+}

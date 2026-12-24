@@ -1,0 +1,41 @@
+{
+  "episode_title": "Seguridad OT · Complejidad y requisitos",
+  "scenes": [
+    {
+      "title": "Seguridad OT · Requisitos particulares",
+      "formula": "",
+      "definition": "OT controla el entorno físico: seguridad, fiabilidad y tiempos importan.",
+      "application": "Ejemplo: garantizar control de nivel durante operación, no solo acceso a datos."
+    },
+    {
+      "title": "Disponibilidad y seguridad operacional",
+      "formula": "",
+      "definition": "Disponibilidad: servicio accesible; safety: evitar consecuencias físicas dañinas.",
+      "application": "Una medición incorrecta puede causar un mal comando aunque el sistema siga activo."
+    },
+    {
+      "title": "OT · Presupuesto temporal del lazo",
+      "formula": "\\tau_{tot}=20+10+5=35\\,\\mathrm{ms}",
+      "definition": "Latencia total: muestreo, cálculo y actuación; debe respetar el plazo del lazo.",
+      "application": "Si plazo=40 ms (ejemplo), margen=5 ms antes de añadir demoras."
+    },
+    {
+      "title": "OT · Ciclo de vida y compatibilidad",
+      "formula": "",
+      "definition": "En planta coexisten equipos y software de distintas generaciones.",
+      "application": "Probar una actualización con hardware equivalente antes de aplicarla en planta."
+    },
+    {
+      "title": "OT · Gestión de cambios",
+      "formula": "",
+      "definition": "Cambio controlado: evaluar riesgos, validar y coordinar con operación.",
+      "application": "Ejemplo: usar entorno de prueba, plan de reversión y ventana acordada."
+    },
+    {
+      "title": "OT · Gestión de riesgos y recuperación",
+      "formula": "",
+      "definition": "Inventario, medidas proporcionales al riesgo y procedimientos de recuperación.",
+      "application": "Ejemplo: disponer de un respaldo verificable del PLC y probar recuperación."
+    }
+  ]
+}

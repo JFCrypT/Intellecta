@@ -1,0 +1,41 @@
+{
+  "episode_title": "ICS: sistemas de control industrial",
+  "scenes": [
+    {
+      "title": "ICS: definición",
+      "formula": "",
+      "definition": "Conjunto de sistemas que miden, controlan y supervisan procesos.",
+      "application": "Tanque: sensor, controlador, válvula e interfaz de supervisión."
+    },
+    {
+      "title": "Lazo cerrado de control",
+      "formula": "e(t)=r(t)-y(t)",
+      "definition": "r: referencia; y: medida; e: diferencia del lazo.",
+      "application": "El nivel medido realimenta la decisión del controlador."
+    },
+    {
+      "title": "PLC y RTU: diferencias",
+      "formula": "",
+      "definition": "PLC: controlador lógico programable. RTU: unidad terminal remota.",
+      "application": "PLC ejecuta lógica; RTU adquiere o transmite datos remotos."
+    },
+    {
+      "title": "DCS frente a SCADA",
+      "formula": "",
+      "definition": "DCS: sistema de control distribuido; SCADA: supervisión remota.",
+      "application": "DCS coordina áreas de planta; SCADA reúne datos de sitios."
+    },
+    {
+      "title": "HMI: interfaz humano-máquina",
+      "formula": "",
+      "definition": "Visualiza estado, alarmas y acciones autorizadas del operador.",
+      "application": "El PLC controla el nivel; la HMI muestra la tendencia."
+    },
+    {
+      "title": "ICS y tecnología operacional",
+      "formula": "\\mathrm{ICS}\\subset\\mathrm{OT}",
+      "definition": "OT: tecnología que monitorea o modifica procesos físicos.",
+      "application": "Distinguir un sistema de control de otros dispositivos OT."
+    }
+  ]
+}

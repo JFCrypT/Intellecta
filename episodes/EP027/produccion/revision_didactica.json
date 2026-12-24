@@ -1,0 +1,41 @@
+{
+  "episode_title": "Protocolos industriales: Modbus y OPC UA",
+  "scenes": [
+    {
+      "title": "Modbus frente a OPC UA",
+      "formula": "",
+      "definition": "Modbus intercambia datos; OPC UA además modela información.",
+      "application": "Distinguir registro numérico de una variable con propiedades."
+    },
+    {
+      "title": "Modbus: solicitud y respuesta",
+      "formula": "",
+      "definition": "Protocolo de aplicación cliente/servidor con funciones de datos.",
+      "application": "Un registro contiene 16 bits; interpretar según el mapa acordado."
+    },
+    {
+      "title": "Modbus: escala del registro",
+      "formula": "640\\times0{,}1\\%=64\\%",
+      "definition": "El mapa ficticio define escala de 0,1 puntos porcentuales por unidad.",
+      "application": "640 unidades del registro representan un nivel de 64 %."
+    },
+    {
+      "title": "OPC UA: nodos y servicios",
+      "formula": "",
+      "definition": "Espacio de direcciones: nodos, referencias y atributos.",
+      "application": "Objeto Tanque → Variable Nivel; valor, tipo y unidad."
+    },
+    {
+      "title": "Modbus Security y seguridad OPC UA",
+      "formula": "",
+      "definition": "Modbus clásico no incluye cifrado; Modbus Security incorpora TLS.",
+      "application": "En OPC UA, políticas y certificados dependen del perfil y configuración."
+    },
+    {
+      "title": "Elección e interoperabilidad",
+      "formula": "",
+      "definition": "Seleccionar protocolo según datos, perfiles y requisitos.",
+      "application": "Comprobar significado del nivel y compatibilidad entre equipos."
+    }
+  ]
+}

@@ -1,0 +1,1871 @@
+{
+  "version": "v2.0",
+  "fecha": "24/12/2026",
+  "status": "presentado_pendiente_aprobacion_explicita",
+  "replaces": "v1.0 rechazada por el propietario el 24/12/2026 19:42 AR",
+  "notes": "36 videos + CS020, sin narración final ni publicación. Las fichas preaprobadas sin cambios no requieren nueva aprobación. Cada PDF contiene las imágenes originales exactas, verificación al reabrir 228/228. Verificación por readback de los PDF entregables: 228/228 RGB iguales; Library puede modificar metadatos del PDF. No aprobación implícita por presentación; esperar respuesta expresa.",
+  "video_frames": 223,
+  "frames_with_equations": 175,
+  "visual_changes_detected": 180,
+  "cs020_plates": 5,
+  "cycles": {
+    "1": {
+      "episodes": [
+        "EP042",
+        "EP039",
+        "EP040"
+      ],
+      "topics": [
+        "Modos de operación de AES",
+        "Transformada de Fourier y FFT",
+        "Euler y Runge–Kutta de cuarto orden (RK4)"
+      ],
+      "filename": "Ciclo_01_Modos_AES_Fourier_Euler_RK4_v2.pdf",
+      "pdf_sha256": "6e7728aa50e76c8628590ba07b849ca22c00f3beea5825ad16da1026b8656fa0",
+      "pdf_bytes": 3549547,
+      "pages": 22,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP042",
+          "file": "EP042_v2.0_01.png",
+          "sha256": "b07b4a8cbd7217e6fd31d729a1e4ec1b7a6ece5e96799bf23b7a4eb0ec570403",
+          "bytes": 160927,
+          "title": "Modos de cifrado por bloques"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v2.0_02.png",
+          "sha256": "377b8a7cfaaf7a5c9b22eda1aab5d81330a269be201ae2a8bd4309c842f56f40",
+          "bytes": 155016,
+          "title": "ECB · Bloques independientes"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v2.0_03.png",
+          "sha256": "3c7867e838051a1c6ac4c4ed47e4d671a5b9f4933a2bc9415545359ccee169d6",
+          "bytes": 185638,
+          "title": "CBC · Encadenamiento de bloques"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v2.0_04.png",
+          "sha256": "90b7d7dc1567471bf2043f80f2830b37c53189a541578ce8d8b63862f9a06916",
+          "bytes": 188161,
+          "title": "CFB-128 · Realimentación del cifrado"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v2.0_05.png",
+          "sha256": "22542aae449e6d15ef1e7aaeb0f0d83e1ee6a68a62a44e5342aa54159c551418",
+          "bytes": 186064,
+          "title": "OFB · Realimentación de la salida"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v2.0_06.png",
+          "sha256": "088c48f4d1f1753e68373c706e1e4aeb86212c01550bcdf5c4ed75ba43946151",
+          "bytes": 184476,
+          "title": "CTR · Modo contador"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v2.0_07.png",
+          "sha256": "e39219126de4ee4635a51416d0bf12d3c3457e97e9aeb6ab011241c0171c8e45",
+          "bytes": 189278,
+          "title": "GCM · Cifrado autenticado"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v2.0_08.png",
+          "sha256": "ea05b87846c38cc97020837f4818d592829e3d8783d1c7a8ff32491a4eae6a95",
+          "bytes": 188157,
+          "title": "Comparación de modos y seguridad"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v2.0_01.png",
+          "sha256": "a73375e08d4d0f02eac3d8cdafc0364ded686e0e96f2a6d6930be14c2f1fb2a6",
+          "bytes": 179589,
+          "title": "Transformada de Fourier continua"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v2.0_02.png",
+          "sha256": "d7662c9b32ee781edd910312ee99d6573022c0dd9fde6ede6750041ed8f2ef9e",
+          "bytes": 230695,
+          "title": "Ejemplo: señal de dos frecuencias"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v2.0_03.png",
+          "sha256": "ef4313e705a7cd604eb5a863b46d7a7ca3df13e00d387b3718564bb21bb74c4a",
+          "bytes": 155626,
+          "title": "Muestreo y resolución de frecuencia"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v2.0_04.png",
+          "sha256": "15f0d42e2fb0fa5fa36d5e29520b66cceb08ea46b2c374e34b5a9145a21a3e86",
+          "bytes": 145871,
+          "title": "DFT · Transformada discreta"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v2.0_05.png",
+          "sha256": "9d3b77035380bb6727b299494055d4ecac2252adcc514cfe99b12a3581c835cf",
+          "bytes": 185614,
+          "title": "FFT · Algoritmo rápido radix-2"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v2.0_06.png",
+          "sha256": "50b17205185ddd1927a44299f0a83f941762e6601bbdaa83d601b3c9a47e0aeb",
+          "bytes": 143994,
+          "title": "DFT y FFT · Complejidad"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v2.0_07.png",
+          "sha256": "6a8b2c1745e3a1a161bf946ae78c068b73d1485dd7bb760c5b17b0dd0395c537",
+          "bytes": 191187,
+          "title": "Magnitud e inversa de Fourier"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v2.0_01.png",
+          "sha256": "c9822f5106990625c2ced906c9b453535df432f9edd0dc4a81f9282cd817c1fe",
+          "bytes": 193747,
+          "title": "Resolver una EDO numéricamente"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v2.0_02.png",
+          "sha256": "69dffcde0ef8c166369ab954f34e6141fce91eb320c633e18f94f31a96428338",
+          "bytes": 159332,
+          "title": "EDO de prueba y solución exacta"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v2.0_03.png",
+          "sha256": "25d37f013653cea3135fb2aa73e1577be1a33175c76c027244c202e517a1672e",
+          "bytes": 166275,
+          "title": "Euler explícito · Fórmula de avance"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v2.0_04.png",
+          "sha256": "c5c8be5c36f085c874376285bc829333f71bd48a0dfb9e74321354862755a77f",
+          "bytes": 188271,
+          "title": "RK4 clásico · Cuatro pendientes"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v2.0_05.png",
+          "sha256": "300e6ed315552e9874d438390836ddbcc22f400a7a0589006df6722612bf2eaf",
+          "bytes": 187851,
+          "title": "Euler frente a RK4 · Error absoluto"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v2.0_06.png",
+          "sha256": "7536a2a31e6da13d56047aeb237fa1fcd34ca5aa10477ec36ac7e15658beaf8d",
+          "bytes": 207616,
+          "title": "Orden global de convergencia"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v2.0_07.png",
+          "sha256": "39a382c00e832b935b42dc80e01fa4aa67f8eef608a0b708007f4867a295b7eb",
+          "bytes": 188856,
+          "title": "Euler o RK4 · Costo y estabilidad"
+        }
+      ],
+      "delivered_pdf_sha256": "1d9b0c32bc2abb30017140807923f7f058b1c8851db9712e8508bd8e9832d444",
+      "delivered_pdf_bytes": 3574503,
+      "readback_images_exact": 22
+    },
+    "2": {
+      "episodes": [
+        "EP009",
+        "EP019",
+        "EP020"
+      ],
+      "topics": [
+        "PWM · Modulación por ancho de pulso",
+        "IT frente a OT · Información y procesos",
+        "Seguridad OT · Complejidad y requisitos"
+      ],
+      "filename": "Ciclo_02_PWM_IT_OT_v2.pdf",
+      "pdf_sha256": "aafb6b66b908be0b85d46b51eeb796843b8b6f85436d53b5bc77713ab4b824f3",
+      "pdf_bytes": 2673212,
+      "pages": 18,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP009",
+          "file": "EP009_v2.0_01.png",
+          "sha256": "a943c65d22210addd800c97757a1cd85a947bfafbb1afa0d63af97e0158a4f78",
+          "bytes": 117039,
+          "title": "PWM · Principio de modulación"
+        },
+        {
+          "episode": "EP009",
+          "file": "EP009_v2.0_02.png",
+          "sha256": "4b9e481089d5682bd80ea7b0368c12bb08451e66e310d7c6bdb2d80d526e8f30",
+          "bytes": 120725,
+          "title": "PWM · Frecuencia y ciclo de trabajo"
+        },
+        {
+          "episode": "EP009",
+          "file": "EP009_v2.0_03.png",
+          "sha256": "f1addb307320eab192a91065eaa8ccb708d30aedfee91a8ae0b62af94de31736",
+          "bytes": 172674,
+          "title": "PWM · Valor medio de los pulsos"
+        },
+        {
+          "episode": "EP009",
+          "file": "EP009_v2.0_04.png",
+          "sha256": "7fb9ab4bd3bee4690f7d86eadc17115e435f8be48ff7f53461f64f64c60759e1",
+          "bytes": 178090,
+          "title": "PWM · Implementación digital"
+        },
+        {
+          "episode": "EP009",
+          "file": "EP009_v2.0_05.png",
+          "sha256": "fde47fc6b4823ec8365f0895b0233990e30dc4cdaa849eb7297d236567e0e9f0",
+          "bytes": 167553,
+          "title": "Filtro RC · Valor medio y rizado"
+        },
+        {
+          "episode": "EP009",
+          "file": "EP009_v2.0_06.png",
+          "sha256": "5a34c0fdad29965d52d135708ca23c50371b17bf0827cdcbd0922fb60a942633",
+          "bytes": 158333,
+          "title": "PWM · Valor eficaz y potencia"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v2.0_01.png",
+          "sha256": "0f7a80d81907378c101454811b047d00d876bcad9237723709080c6a56f56a2e",
+          "bytes": 165090,
+          "title": "IT y OT · Diferencias fundamentales"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v2.0_02.png",
+          "sha256": "cf27a57649f5d8bc53e0d54a32db4777af9b240e9eba26bee7667f61beaf5905",
+          "bytes": 167173,
+          "title": "IT · Tecnologías de la información"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v2.0_03.png",
+          "sha256": "d2974438507b7bd08e0d2f82f11c9dac53e8138b864511ede333a2190837bf8a",
+          "bytes": 182301,
+          "title": "OT · Tecnologías de operación"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v2.0_04.png",
+          "sha256": "d0773d310b66836d42cc099bf924e60380614f23253b8772ee3ad32d681b8f64",
+          "bytes": 182326,
+          "title": "Tríada CID · Seguridad de información"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v2.0_05.png",
+          "sha256": "280e9d928d348ac197e25d8e7aaa5112eaad531a0c86f2cb0ac8994b1469ac31",
+          "bytes": 162548,
+          "title": "IT y OT · Mantenimiento según riesgo"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v2.0_06.png",
+          "sha256": "e8e3f0e22ce4b64d90babbb85e93acbcfe44934ea435212045b1c87b3b0ee8a5",
+          "bytes": 183225,
+          "title": "IT/OT · Integración de procesos y datos"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v2.0_01.png",
+          "sha256": "a830a4f9f02fffa9a05e7f678dafc76188dedec6ed8189fe8c9886035f91cd21",
+          "bytes": 173154,
+          "title": "Seguridad OT · Requisitos particulares"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v2.0_02.png",
+          "sha256": "9d21e761d1cc45971c125a5fa8d190d31f49e08f3574738cd4bc3df8e6c77444",
+          "bytes": 182781,
+          "title": "Disponibilidad y seguridad operacional"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v2.0_03.png",
+          "sha256": "e469539f985a9e50e61e0c8ccac39249b954f84521b15b41d4ba67a52493f730",
+          "bytes": 172512,
+          "title": "OT · Presupuesto temporal del lazo"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v2.0_04.png",
+          "sha256": "422c1958cd3063940e00bcafb9ba21a15765c2d91eba1006f4c4d3d449a67c66",
+          "bytes": 187787,
+          "title": "OT · Ciclo de vida y compatibilidad"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v2.0_05.png",
+          "sha256": "30b89c74971c17713843bea285ffd91f69d734f0cd325b80f2f1318b1e4a9c93",
+          "bytes": 176843,
+          "title": "OT · Gestión de cambios"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v2.0_06.png",
+          "sha256": "074609adfc9f63e0376a8bcb42ad814f992d86ea910944aecee2f1af836cdf1b",
+          "bytes": 173644,
+          "title": "OT · Gestión de riesgos y recuperación"
+        }
+      ],
+      "delivered_pdf_sha256": "ec2187d6f04beb82205ae97d1e784357201ffbbc0c4240d07d82289f883a1744",
+      "delivered_pdf_bytes": 2698168,
+      "readback_images_exact": 18
+    },
+    "3": {
+      "episodes": [
+        "EP022",
+        "EP023",
+        "EP024"
+      ],
+      "topics": [
+        "SCADA: supervisión y adquisición de datos",
+        "Infraestructuras críticas y resiliencia",
+        "IA y verificación formal con Lean"
+      ],
+      "filename": "Ciclo_03_SCADA_Infraestructura_Lean_v2.pdf",
+      "pdf_sha256": "bf26dfa189e42eb71c63ee9ad3531179cad1d6893ba6c11ef4e3a0882b144766",
+      "pdf_bytes": 2339771,
+      "pages": 18,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP022",
+          "file": "EP022_v2.0_01.png",
+          "sha256": "d5eb004f020c803aee8d02a14b8a7192fa158d4526b7c90c70f194424f3509c2",
+          "bytes": 151007,
+          "title": "SCADA: definición y alcance"
+        },
+        {
+          "episode": "EP022",
+          "file": "EP022_v2.0_02.png",
+          "sha256": "3047ac99347b4b8c6d3614dc0df62ee1e7ebdbcd2a3965b363122e001b6cce78",
+          "bytes": 173883,
+          "title": "Adquisición de datos de campo"
+        },
+        {
+          "episode": "EP022",
+          "file": "EP022_v2.0_03.png",
+          "sha256": "a7aba6ab0c3a74edeaa26f9aa748140ef1f7cff1a37f30c62f7c693d0d69a1f9",
+          "bytes": 166473,
+          "title": "SCADA frente al control local"
+        },
+        {
+          "episode": "EP022",
+          "file": "EP022_v2.0_04.png",
+          "sha256": "55816b2b999bc5b8ce9e1cf5178db6135a3d7eaaafcad2b14553fc7f5a9c3d05",
+          "bytes": 170709,
+          "title": "HMI: medición y alarmas"
+        },
+        {
+          "episode": "EP022",
+          "file": "EP022_v2.0_05.png",
+          "sha256": "798bee24151367ea721a91a6a299654077a890380c433ded20443dbf0643bf54",
+          "bytes": 163179,
+          "title": "Consigna y confirmación"
+        },
+        {
+          "episode": "EP022",
+          "file": "EP022_v2.0_06.png",
+          "sha256": "2cb1092a73b188f965afe52e7d02f2605becf073a158fc5fd0930263fccd6e0f",
+          "bytes": 155611,
+          "title": "SCADA: funciones principales"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v2.0_01.png",
+          "sha256": "5ab8ede334c4a52ed55bd30f866e422769665e1c9eecff90dd5c16cf15bf94d4",
+          "bytes": 151020,
+          "title": "Infraestructura crítica: definición"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v2.0_02.png",
+          "sha256": "29233ae6f19a1a28f390356856c2e30d2a5f42ed6fd1a4cd442d946a028dc276",
+          "bytes": 151117,
+          "title": "Activos y recursos esenciales"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v2.0_03.png",
+          "sha256": "32b732530186121a62611162b47ff4dc4927090c7b533d188ad46a33f06e6e2f",
+          "bytes": 150254,
+          "title": "Dependencias entre servicios"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v2.0_04.png",
+          "sha256": "5ab451a9f7a0c04b42fa86636f629069a2d8f535481414d8f97c23a44385ca38",
+          "bytes": 175227,
+          "title": "Criticidad y evaluación del riesgo"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v2.0_05.png",
+          "sha256": "9b4b8bfbbce768172a87624a5a7d127ad3f204adec9ac29b163a3371bc3bb2c2",
+          "bytes": 180629,
+          "title": "Resiliencia y disponibilidad"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v2.0_06.png",
+          "sha256": "bf686ab6d5f469e27228677f10a3d7dc118123975d1c0b1bca5fc153631080a5",
+          "bytes": 157145,
+          "title": "Continuidad de funciones esenciales"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_v2.0_01.png",
+          "sha256": "6686e319f9cf467ef93eb5621272e569d0ea5ef2dbba3d4a305deed0cd9841ff",
+          "bytes": 121229,
+          "title": "Verificación formal: definición"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_v2.0_02.png",
+          "sha256": "f5040524b5187fc04cab1b81e06a7fce100a260291c4614e497b7675475b02aa",
+          "bytes": 117620,
+          "title": "IA propone; Lean comprueba"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_v2.0_03.png",
+          "sha256": "435722fb0f36f244bc41171bf49de4659e0a29a7f76da9918337c44d9f0b2dd1",
+          "bytes": 113189,
+          "title": "Lean: formalizar un teorema"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_v2.0_04.png",
+          "sha256": "a91e48ee8035fddf6df6fe73c71a3282283f1cde61e7b9199d6f9f9e4ae2d0f9",
+          "bytes": 108983,
+          "title": "Kernel y término de prueba"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_v2.0_05.png",
+          "sha256": "afa6892c689b4cebb32343167aeb8fc6741f1509a39aaccb80c4c1f85a432568",
+          "bytes": 120206,
+          "title": "Lean: prueba negativa y sorry"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_v2.0_06.png",
+          "sha256": "79c29df01e1e813bf6dc0b4ff1af157578193003ad7c10737608c9e3eca055e8",
+          "bytes": 125155,
+          "title": "Límites de la verificación"
+        }
+      ],
+      "delivered_pdf_sha256": "b0b74f81dec691e1dd38ccce9671bd1076b5eaa5e700922ac56c77b84fa57659",
+      "delivered_pdf_bytes": 2364727,
+      "readback_images_exact": 18
+    },
+    "4": {
+      "episodes": [
+        "EP025",
+        "EP026",
+        "EP027"
+      ],
+      "topics": [
+        "ICS: sistemas de control industrial",
+        "Segmentación industrial: zonas y conductos",
+        "Protocolos industriales: Modbus y OPC UA"
+      ],
+      "filename": "Ciclo_04_ICS_Segmentacion_Protocolos_v2.pdf",
+      "pdf_sha256": "f369d6b24b059f64d802b0e391cea3e54f9b803790d41a4bcd9b367e1b8597f6",
+      "pdf_bytes": 2612381,
+      "pages": 18,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP025",
+          "file": "EP025_v2.0_01.png",
+          "sha256": "555c01485fb6eb56eb0af795953b5ace84ac2d2e2d1276b065f53a18cc61089d",
+          "bytes": 173489,
+          "title": "ICS: definición"
+        },
+        {
+          "episode": "EP025",
+          "file": "EP025_v2.0_02.png",
+          "sha256": "b384d42519e1a47a6c6243f3c99f7884803ea19c163a0ba5909ec79dee515685",
+          "bytes": 151132,
+          "title": "Lazo cerrado de control"
+        },
+        {
+          "episode": "EP025",
+          "file": "EP025_v2.0_03.png",
+          "sha256": "b05b40213f31d12691bedeff5e03a8a54c0e11e2ac5e26e50b5cae9980c2f54d",
+          "bytes": 151910,
+          "title": "PLC y RTU: diferencias"
+        },
+        {
+          "episode": "EP025",
+          "file": "EP025_v2.0_04.png",
+          "sha256": "b8f1cf2f81a5fe028df6e6b6771ab1cddd533569a1af803f0a5f2b40ce4d92a0",
+          "bytes": 157795,
+          "title": "DCS frente a SCADA"
+        },
+        {
+          "episode": "EP025",
+          "file": "EP025_v2.0_05.png",
+          "sha256": "16b864c33208481b721d0a7889afd824a40a847dddc7483dcc07ab287877b167",
+          "bytes": 150256,
+          "title": "HMI: interfaz humano-máquina"
+        },
+        {
+          "episode": "EP025",
+          "file": "EP025_v2.0_06.png",
+          "sha256": "63855668c59850a883896975ec586f20e3029d8f3eae7d31d48c7f0ab742e505",
+          "bytes": 190568,
+          "title": "ICS y tecnología operacional"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v2.0_01.png",
+          "sha256": "31fca249e0c803f990de57e40550a65dd20d4b642385650fbc65f8da1a9aeb30",
+          "bytes": 147668,
+          "title": "Segmentación: definición"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v2.0_02.png",
+          "sha256": "3d46435326447872abc574fc1273abc595f9d277ec86a4b31b348e3a2f22150b",
+          "bytes": 155728,
+          "title": "Zona de seguridad"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v2.0_03.png",
+          "sha256": "64cca98355817fcbaca98ca7164fb63d89b5dbb0d2ed7e80eacf78c95cb50c36",
+          "bytes": 169410,
+          "title": "Conducto de comunicación"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v2.0_04.png",
+          "sha256": "9954ba1fef44dc9ca10170e390322914005b0b01d9767fbddb833010ddcbd851",
+          "bytes": 173625,
+          "title": "Intercambio entre zonas"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v2.0_05.png",
+          "sha256": "8076f02526192456734128fd2860f2f26cd804531165bc5ca6a675cb87383c96",
+          "bytes": 157073,
+          "title": "Segmentación y defensa en profundidad"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v2.0_06.png",
+          "sha256": "007c82f0d1f4536bf976efb3ed676b8d89f4229d5bdcf696a0b1dd32f35f4abd",
+          "bytes": 183635,
+          "title": "Diseño basado en riesgo"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v2.0_01.png",
+          "sha256": "9c3e177b5676ca9a584c15d4c88d4cce9cc4eb324119dab3e665e3ff52ade74a",
+          "bytes": 165398,
+          "title": "Modbus frente a OPC UA"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v2.0_02.png",
+          "sha256": "751b9d9f08e72b373fddca15342bf306091e13051b26e6343ef96e2bccc0f80f",
+          "bytes": 165618,
+          "title": "Modbus: solicitud y respuesta"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v2.0_03.png",
+          "sha256": "4eb44ff0e04546330fb2cd8f2753b69e76f058ec7d9c85efe15b28c6a99a9993",
+          "bytes": 160282,
+          "title": "Modbus: escala del registro"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v2.0_04.png",
+          "sha256": "841040fe9946f1a56bc38a806d8d9173241852a28d706dbab085572ff3a5d43b",
+          "bytes": 167454,
+          "title": "OPC UA: nodos y servicios"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v2.0_05.png",
+          "sha256": "d0a991b79a490d869dc3368077dd7f2a2e0b43d56d2bd25c7bbfe15d60d6bc96",
+          "bytes": 172781,
+          "title": "Modbus Security y seguridad OPC UA"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v2.0_06.png",
+          "sha256": "5b3163e695de9d40005564dd9ffa137703fd66b1c0aebfa4a2a12823a96ca71f",
+          "bytes": 180075,
+          "title": "Elección e interoperabilidad"
+        }
+      ],
+      "delivered_pdf_sha256": "dabd0541b746487e2cee14928a136ce8e3e5ec33d50a1414c8676fde35c4e4f0",
+      "delivered_pdf_bytes": 2637337,
+      "readback_images_exact": 18
+    },
+    "5": {
+      "episodes": [
+        "EP028",
+        "EP002",
+        "EP003"
+      ],
+      "topics": [
+        "Safety y Security en automatización",
+        "Circuitos transitorios RC, RL y RLC",
+        "Atractor de Lorenz y sensibilidad inicial"
+      ],
+      "filename": "Ciclo_05_Safety_Circuitos_Lorenz_v2.pdf",
+      "pdf_sha256": "034a4ea1ce790f4c6be762a19cb2520158893b26f8d1feb74000abfa041fa5c9",
+      "pdf_bytes": 3021458,
+      "pages": 18,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP028",
+          "file": "EP028_v2.0_01.png",
+          "sha256": "5d08175264009fc7810a1f2b9578ffa5ed4ed0434c089e61e1d660f5689ee24e",
+          "bytes": 169211,
+          "title": "Safety frente a Security"
+        },
+        {
+          "episode": "EP028",
+          "file": "EP028_v2.0_02.png",
+          "sha256": "36f461f5afedf82926364236bd9f2da06447f480bf5926a5cc1be387dd5323a0",
+          "bytes": 186170,
+          "title": "Safety: seguridad funcional"
+        },
+        {
+          "episode": "EP028",
+          "file": "EP028_v2.0_03.png",
+          "sha256": "cd3e825487f3f04cdce257257060e2befae09cf81af1f10007888583de90dfe6",
+          "bytes": 151964,
+          "title": "Security: ciberseguridad en OT"
+        },
+        {
+          "episode": "EP028",
+          "file": "EP028_v2.0_04.png",
+          "sha256": "ec03d29186d5508e4ac3b67be325b600e65c1e8a99eacf189d157c117b78c9fa",
+          "bytes": 165129,
+          "title": "Interacción entre dato y proceso"
+        },
+        {
+          "episode": "EP028",
+          "file": "EP028_v2.0_05.png",
+          "sha256": "f040759b6016bdad05ce27e1439080fb53607742f4d4700e2cfe0b18d0677eca",
+          "bytes": 173221,
+          "title": "Protecciones complementarias"
+        },
+        {
+          "episode": "EP028",
+          "file": "EP028_v2.0_06.png",
+          "sha256": "3927f0ce3c648438f5749e8536b1281498be9c7b968dfae1b0afac77f33c5609",
+          "bytes": 169993,
+          "title": "Gestión conjunta del riesgo"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_v2.0_01.png",
+          "sha256": "229625048a544b4180ec95cded9e9408babc0ec986c4301aac86a71f252ec7e7",
+          "bytes": 147247,
+          "title": "Ley de mallas y transitorio"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_v2.0_02.png",
+          "sha256": "e7722fc1c01c1b6e373db0c1714163e0fcf9ab660300766b8ed293d45f2d3932",
+          "bytes": 151662,
+          "title": "RC serie: tensión del capacitor"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_v2.0_03.png",
+          "sha256": "75c4584f5c21960eb529c5e3c91c9ac2ed31c8a15c1b8c3c2b938b63917abbf6",
+          "bytes": 129325,
+          "title": "RL serie: corriente del inductor"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_v2.0_04.png",
+          "sha256": "36f924e4df5a2b4cfff045590f57ae850a3d701cbc843a9c1d976b614fce1361",
+          "bytes": 144662,
+          "title": "RLC serie: ecuación diferencial"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_v2.0_05.png",
+          "sha256": "56caa086e75df36eb78ede6ae3b15ff14ddfddb1e2de281b220b6c975d857ed5",
+          "bytes": 184957,
+          "title": "RLC: frecuencia natural y amortiguamiento"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_v2.0_06.png",
+          "sha256": "a7199ab0e3ca9beb014b83518bf389e87067105be2f0260e6f1170c97ab3fa70",
+          "bytes": 153047,
+          "title": "RC y RL: respuesta normalizada"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_v2.0_01.png",
+          "sha256": "21ee9af8aa3527155a3b8eaa2b0dba77e0e27d6c9462006e9735c572e488ac36",
+          "bytes": 456336,
+          "title": "Sistema dinámico caótico"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_v2.0_02.png",
+          "sha256": "db49fc074e6e14fd77eab864a66fa8712310e05e2be380dcc6b64b5f6d401219",
+          "bytes": 129431,
+          "title": "Ecuaciones del sistema de Lorenz"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_v2.0_03.png",
+          "sha256": "6e120c3b4747d2ece61541a39d2e74a905743149a15a5818f7c35e2a7af38213",
+          "bytes": 366033,
+          "title": "Espacio de estados y trayectoria"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_v2.0_04.png",
+          "sha256": "0e6762f0f72076cc034923cfa81189aeb987d23a1b1c27b8d17abb4df2a846cc",
+          "bytes": 180694,
+          "title": "Sensibilidad a condiciones iniciales"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_v2.0_05.png",
+          "sha256": "9be81136287e4396b8f83e9e9108ad378400b90c831a58f9c78253387efbdc5f",
+          "bytes": 141228,
+          "title": "Separación de las trayectorias"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_v2.0_06.png",
+          "sha256": "6c78b7b7fa1f8a48ce7f601961aa9d72ed3bef6af2d21982c3cec2a6f5117fbc",
+          "bytes": 130333,
+          "title": "Caos y horizonte de predicción"
+        }
+      ],
+      "delivered_pdf_sha256": "b12e97c97cac41cf513f3fa43ddc45d0bb0036c8acdef7804672b814ec2306f6",
+      "delivered_pdf_bytes": 3046414,
+      "readback_images_exact": 18
+    },
+    "6": {
+      "episodes": [
+        "EP004",
+        "EP005",
+        "EP006"
+      ],
+      "topics": [
+        "Filtro de Kalman escalar",
+        "Muestreo, Nyquist y aliasing",
+        "Algoritmo de búsqueda binaria"
+      ],
+      "filename": "Ciclo_06_Kalman_Muestreo_Busqueda_v2.pdf",
+      "pdf_sha256": "dfcb97f4e57d7ee6365ea846221f1d60bd541e1dcf4af0f4e78c4a54e917fc54",
+      "pdf_bytes": 2663220,
+      "pages": 18,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP004",
+          "file": "EP004_v2.0_01.png",
+          "sha256": "bd857150c8afd8c7b4fae5607d7fb45b36a6ff27cd038eee1a6f682cfc4ad46e",
+          "bytes": 159792,
+          "title": "Estimar el estado con ruido"
+        },
+        {
+          "episode": "EP004",
+          "file": "EP004_v2.0_02.png",
+          "sha256": "249d7190f0059f8915e104fca2b6951680ce6628871ff59a22997298b27883a8",
+          "bytes": 160601,
+          "title": "Modelo escalar de estado y medida"
+        },
+        {
+          "episode": "EP004",
+          "file": "EP004_v2.0_03.png",
+          "sha256": "40062aa7c36738af14bf795da26298ad4ccf6f4892bd3fa3e6aa7465beaaa862",
+          "bytes": 142632,
+          "title": "Predicción a priori"
+        },
+        {
+          "episode": "EP004",
+          "file": "EP004_v2.0_04.png",
+          "sha256": "ba45b755b04693d1d874dd0889b709bd955811818eab2fff7c500b3375a0f97e",
+          "bytes": 165319,
+          "title": "Corrección con la ganancia de Kalman"
+        },
+        {
+          "episode": "EP004",
+          "file": "EP004_v2.0_05.png",
+          "sha256": "9ede796b7f3d80f4b033aeeb474341a062f5ca1002077c04a8a09a22be8e643f",
+          "bytes": 204404,
+          "title": "Error de medición frente a estimación"
+        },
+        {
+          "episode": "EP004",
+          "file": "EP004_v2.0_06.png",
+          "sha256": "136d73b04c32984f76699f7c4af30be28cb3f0179fca6ca8c99b5cc99bab80f7",
+          "bytes": 132733,
+          "title": "Actualización de la covarianza"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_v2.0_01.png",
+          "sha256": "4b38e20955704dd8f86e7c0433f16aeb3448ee863a7ee036d67b2a5ad89edbf7",
+          "bytes": 135448,
+          "title": "Muestreo de una señal continua"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_v2.0_02.png",
+          "sha256": "1fbfabab1d7ba9b69c9002efff1c7c6913c409716a13334e71abd42323d9de07",
+          "bytes": 167366,
+          "title": "Muestreo de una onda sinusoidal"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_v2.0_03.png",
+          "sha256": "90a2f22b5b850f1635dbeec925da0ae1af7b260309afbc85166f99bbba21abd5",
+          "bytes": 251984,
+          "title": "Aliasing: señales indistinguibles"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_v2.0_04.png",
+          "sha256": "899b1f031e7d5f35b2290696480fbc06d390811a9e6532a2e9255d53860515b0",
+          "bytes": 167829,
+          "title": "Frecuencia de Nyquist y plegado"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_v2.0_05.png",
+          "sha256": "ca606d2a333cf443a1fd4d2032823c51c21bd6e154bb270d224bdbdfe5363322",
+          "bytes": 162543,
+          "title": "Teorema de muestreo y filtro antialias"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_v2.0_06.png",
+          "sha256": "1d34e4a9e9f73221f134b3dd707b370c79da52161e2495f0665890c0ca369aa7",
+          "bytes": 148871,
+          "title": "Filtro antialias en un lazo de control"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_v2.0_01.png",
+          "sha256": "75e794baecc44c180b6be03e082073b281bace2419bf2223b5f5b460602e0834",
+          "bytes": 140171,
+          "title": "Búsqueda binaria: dividir el intervalo"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_v2.0_02.png",
+          "sha256": "d0fd3846abccce0a6367933d4176c70ff48c2b30e24a45636c400e8105b5a87a",
+          "bytes": 147580,
+          "title": "Inicializar límites e índice medio"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_v2.0_03.png",
+          "sha256": "9393125f3092cc1fab8b9a64933e99ea4a91a5ad224717e52ae7f27b86f6681c",
+          "bytes": 115300,
+          "title": "Iteración 1: descartar a la izquierda"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_v2.0_04.png",
+          "sha256": "e5ecedb43e2ec997e3cbca77c3c14c07660b4decf546afc03211bf0271d15db1",
+          "bytes": 163288,
+          "title": "Iteraciones 2 y 3: reducir intervalo"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_v2.0_05.png",
+          "sha256": "0f510e347a2f87b75a85d8c6cfc369843b1f2d9908673b09bea17e4c40a3f5b8",
+          "bytes": 218787,
+          "title": "Condición de salida y resultado"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_v2.0_06.png",
+          "sha256": "d2a2388c59cd3997bd2f512f322cd0610bfee3b1dc0db6cf515262dd2d5c6977",
+          "bytes": 149892,
+          "title": "Complejidad en el peor caso"
+        }
+      ],
+      "delivered_pdf_sha256": "f157cb9c9332992b52eeea5d746b3073614daa899643a4809f70684b0b7705c5",
+      "delivered_pdf_bytes": 2688176,
+      "readback_images_exact": 18
+    },
+    "7": {
+      "episodes": [
+        "EP007",
+        "EP010",
+        "EP011"
+      ],
+      "topics": [
+        "Descenso por gradiente",
+        "Método de Newton–Raphson",
+        "Transformada de Laplace aplicada a RC"
+      ],
+      "filename": "Ciclo_07_Gradiente_Newton_Laplace_v2.pdf",
+      "pdf_sha256": "c2df45ef2bc5e138588acb8f439d2f5f26e6ab96e7fad81aad2fe3b93bff7c03",
+      "pdf_bytes": 2115336,
+      "pages": 18,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP007",
+          "file": "EP007_v2.0_01.png",
+          "sha256": "b71091b41796736b80191c88b5b532c262fd3855a3a4a1785e4b25144844ea3f",
+          "bytes": 128485,
+          "title": "Definición: descenso por gradiente"
+        },
+        {
+          "episode": "EP007",
+          "file": "EP007_v2.0_02.png",
+          "sha256": "85c6b51cfc1fd24f49665e5a4f058467d0834aa687d8cea3074c92ad02bc8112",
+          "bytes": 117858,
+          "title": "Función de pérdida y mínimo"
+        },
+        {
+          "episode": "EP007",
+          "file": "EP007_v2.0_03.png",
+          "sha256": "0b7928b33259da5b094e64a6de7866dca03d5cd72d62e826ceffeeef477024ea",
+          "bytes": 102979,
+          "title": "Regla de actualización"
+        },
+        {
+          "episode": "EP007",
+          "file": "EP007_v2.0_04.png",
+          "sha256": "eb37ee6c21f020f96cdb74e1805450acb75dc0a5de20fbbcedbd801d59882f79",
+          "bytes": 106980,
+          "title": "Iteraciones de descenso"
+        },
+        {
+          "episode": "EP007",
+          "file": "EP007_v2.0_05.png",
+          "sha256": "bcf5721d6313f3fe3e90f211442982c11dedcbd494132a85e95c0882aa2de9a7",
+          "bytes": 142635,
+          "title": "Tasa de aprendizaje: sobrepaso"
+        },
+        {
+          "episode": "EP007",
+          "file": "EP007_v2.0_06.png",
+          "sha256": "8b46897c6ccd8f87f57c347e49958470d504bcaf3d6d9a45d21eb81af39ae568",
+          "bytes": 128976,
+          "title": "Convergencia y límites"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_v2.0_01.png",
+          "sha256": "28f212c1c211d1d620844eb4afe2a4a2e3ecd77e5b32e9de38beedf13efdcb90",
+          "bytes": 126347,
+          "title": "Definición: hallar raíces"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_v2.0_02.png",
+          "sha256": "a04a23e154b07a246f2d623b85a103d10a19edda24e85459b2702a9432fc15d5",
+          "bytes": 132604,
+          "title": "Recta tangente y actualización"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_v2.0_03.png",
+          "sha256": "cb3601698b4f9dd2d3ab0010bd5b225d2ed7b73fdd4b53aa7b621ddb4ded86a5",
+          "bytes": 130923,
+          "title": "Primera iteración de Newton"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_v2.0_04.png",
+          "sha256": "9fc0a4f3c0459eb7c9322dfe393a6953fb2aacf0cbfd2eafeecb5df995d884f3",
+          "bytes": 128202,
+          "title": "Segunda iteración y siguientes"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_v2.0_05.png",
+          "sha256": "fcc370fff994617c982906ef2e71024279ff6f23eb9ccfc486d90e5644d8bb0e",
+          "bytes": 120896,
+          "title": "Convergencia cuadrática local"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_v2.0_06.png",
+          "sha256": "ce34d9de0f5e4d5234ef6acf7f259fd05dc3566eb949b0a256ac7c45102067fb",
+          "bytes": 134597,
+          "title": "Criterio de parada y fallos"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_v2.0_01.png",
+          "sha256": "5e377c93e8e6a91c4761d63e523e09d8d61f887751c9d1fe248b0a65a2fa2453",
+          "bytes": 165334,
+          "title": "Definición: transformada de Laplace"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_v2.0_02.png",
+          "sha256": "0fe61772ab881b42811807293622942b9d0c63b42d3578c12bf854acd7b59baf",
+          "bytes": 139936,
+          "title": "Modelo diferencial del circuito RC"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_v2.0_03.png",
+          "sha256": "7ae6c1af93e5b85befc676d954e11e9292f334191a446e4f95d42266afdba8be",
+          "bytes": 143499,
+          "title": "Transformada de una derivada"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_v2.0_04.png",
+          "sha256": "eb7a35aba53614a4be92ef1db4a497dedea2df7bda6539d8b74ee6a93f0fa9a9",
+          "bytes": 131358,
+          "title": "Función de transferencia y salida"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_v2.0_05.png",
+          "sha256": "3100858c61c877041569632434e96b97a85d7a44b710652661267e3480931c9b",
+          "bytes": 120967,
+          "title": "Fracciones parciales e inversa"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_v2.0_06.png",
+          "sha256": "0ff7828993a3b2c975adf4ad7d223e0d43a5e9e036712e0cf82f1c8eccc5a910",
+          "bytes": 142315,
+          "title": "Validación: valor final y constante"
+        }
+      ],
+      "delivered_pdf_sha256": "cd6b96a9763ab5f9a9b113e58cc1205720158ecbd7223d321d808947e2760e19",
+      "delivered_pdf_bytes": 2140292,
+      "readback_images_exact": 18
+    },
+    "8": {
+      "episodes": [
+        "EP015",
+        "EP016",
+        "EP017"
+      ],
+      "topics": [
+        "Problema P versus NP",
+        "Conjetura de Hodge",
+        "Yang–Mills y brecha de masa"
+      ],
+      "filename": "Ciclo_08_P_NP_Hodge_Yang_Mills_v2.pdf",
+      "pdf_sha256": "10297b30c1405c96e9383b2a1f30c45d0311b4d09a4c04e1ffc7a48555fa07e7",
+      "pdf_bytes": 2191267,
+      "pages": 18,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP015",
+          "file": "EP015_v2.0_01.png",
+          "sha256": "503d83b00dfde03bdb55607f8c446debc5b5c7c4a6073ce3e9182d88da8e5f46",
+          "bytes": 152032,
+          "title": "Definición: decisión y verificación"
+        },
+        {
+          "episode": "EP015",
+          "file": "EP015_v2.0_02.png",
+          "sha256": "aaef4c69246f0da39c3726be5114f352f359b38a15dfd4b92f3878b003093e64",
+          "bytes": 158466,
+          "title": "Camino hamiltoniano en un grafo"
+        },
+        {
+          "episode": "EP015",
+          "file": "EP015_v2.0_03.png",
+          "sha256": "931f725b5ce92163282817422e90b2f66318a00e2193b8903701aed6c9dc2cd1",
+          "bytes": 159553,
+          "title": "Verificación de un certificado"
+        },
+        {
+          "episode": "EP015",
+          "file": "EP015_v2.0_04.png",
+          "sha256": "a6a428e4d5cc419b55da803dc3edea2d79989d72891bfd9e5680c51d01bfc650",
+          "bytes": 171574,
+          "title": "Búsqueda por enumeración"
+        },
+        {
+          "episode": "EP015",
+          "file": "EP015_v2.0_05.png",
+          "sha256": "1a2f9180517b64fa23a87c11b55380b47c3007dcdabc90cb06e9958a0a1d9273",
+          "bytes": 133722,
+          "title": "Definición de las clases P y NP"
+        },
+        {
+          "episode": "EP015",
+          "file": "EP015_v2.0_06.png",
+          "sha256": "5287a08bd4e17c42cd5d4029e24d18bf722f6893c8b3459c43b5a95679406c02",
+          "bytes": 135695,
+          "title": "NP-completitud y cuestión abierta"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_v2.0_01.png",
+          "sha256": "afad9c3fd20e303e41a8b51969fe1b59c5b98b3a10bc8a0ea0352cf7a9a00de4",
+          "bytes": 129896,
+          "title": "Definición: clases y ciclos"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_v2.0_02.png",
+          "sha256": "c4d760e0eff959f8d6544c7917dd972a5093a5fb6a92da6c578e83d00fcac73c",
+          "bytes": 135791,
+          "title": "Variedad algebraica proyectiva lisa"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_v2.0_03.png",
+          "sha256": "df5b36ce5e40feb7e6a13ee95e9003d843e35c113a8284b1fdd43bd627b13a70",
+          "bytes": 132872,
+          "title": "Descomposición de Hodge"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_v2.0_04.png",
+          "sha256": "03889af96a305028ab4e3b2dfb16713eaa9fc8971fb80f8bdc59e464d26f777f",
+          "bytes": 119041,
+          "title": "Ciclo algebraico y clase dual"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_v2.0_05.png",
+          "sha256": "c123ecaea56cce1ee449d2c66e38960b02ba257e98b7258b94d20696940b2b3b",
+          "bytes": 140416,
+          "title": "Ejemplo: plano proyectivo complejo"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_v2.0_06.png",
+          "sha256": "4610162a18bc581df81f732b3d6913fe98ba951228b1b49e30cd361fd3c0d7c9",
+          "bytes": 151646,
+          "title": "Enunciado general de Hodge"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_v2.0_01.png",
+          "sha256": "ff16a61b7abb469609f4fe923c31f469b1f4264b06dd231540a523dd0c20a62a",
+          "bytes": 108800,
+          "title": "Problema: existencia y brecha de masa"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_v2.0_02.png",
+          "sha256": "209d1bea046eb560ef28a136e5a9a6732ce9550748d6bf981d12919065517f86",
+          "bytes": 146114,
+          "title": "Simetría gauge local"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_v2.0_03.png",
+          "sha256": "be80ddc31dce8cf9b9ba84c1761716551684ca311ae5c655981107c7141b4287",
+          "bytes": 115543,
+          "title": "Curvatura de Yang–Mills"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_v2.0_04.png",
+          "sha256": "872e7677e69e936da0af665842859466409d418e18f5bc9c4d6dee42a9f70a23",
+          "bytes": 118704,
+          "title": "Definición: espectro y brecha de masa"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_v2.0_05.png",
+          "sha256": "b08494832353b670923632cce89267ff8e195918555adf76586ec46c5dd55cdd",
+          "bytes": 116621,
+          "title": "Red y límite al espacio continuo"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_v2.0_06.png",
+          "sha256": "39e5d22ea7e4aae7db62b3a2af296f953b7a9f6486781d07e74db63484e7dee3",
+          "bytes": 165264,
+          "title": "Enunciado del problema del milenio"
+        }
+      ],
+      "delivered_pdf_sha256": "5373f6a9e78195e1b2be34bdc934325d3c213cf67ee7aab1b4f6ec5c1cf2d426",
+      "delivered_pdf_bytes": 2216223,
+      "readback_images_exact": 18
+    },
+    "9": {
+      "episodes": [
+        "EP018",
+        "EP031",
+        "EP034"
+      ],
+      "topics": [
+        "Teorema de Poincaré",
+        "Filtros activos: PB, PA, banda y rechazo",
+        "Álgebra de bloques y realimentación"
+      ],
+      "filename": "Ciclo_09_Poincare_Filtros_Bloques_v2.pdf",
+      "pdf_sha256": "98975fb55a663def7f042541ee479116c28cf9744d42fa332902872479a14609",
+      "pdf_bytes": 2908146,
+      "pages": 19,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP018",
+          "file": "EP018_v2.0_01.png",
+          "sha256": "fe204fce91bd948b89a2b832dc1f2101764d55f89f18cf15341d8151e6421819",
+          "bytes": 174126,
+          "title": "¿Qué es una esfera tridimensional?"
+        },
+        {
+          "episode": "EP018",
+          "file": "EP018_v2.0_02.png",
+          "sha256": "94543badc7074e41742a7bec70c87d716bab12a66603355fec3d6c9050a5b9dd",
+          "bytes": 165872,
+          "title": "Esfera S²: lazos contraíbles"
+        },
+        {
+          "episode": "EP018",
+          "file": "EP018_v2.0_03.png",
+          "sha256": "b4b3f13249833fc8f04719e065a357f83701c37c848e6512bddfef89866d859a",
+          "bytes": 173792,
+          "title": "Toro T²: lazos no contraíbles"
+        },
+        {
+          "episode": "EP018",
+          "file": "EP018_v2.0_04.png",
+          "sha256": "d5abf4485bfbacb88657dc07595ed1c86c36cf6267f77027b624be6d8db6466a",
+          "bytes": 140947,
+          "title": "Enunciado del teorema de Poincaré"
+        },
+        {
+          "episode": "EP018",
+          "file": "EP018_v2.0_05.png",
+          "sha256": "a8b461657122e770a339db8ed4895a10dc979c8a624b275c7244faa0bb668456",
+          "bytes": 129604,
+          "title": "Flujo de Ricci y geometrización"
+        },
+        {
+          "episode": "EP018",
+          "file": "EP018_v2.0_06.png",
+          "sha256": "d0d92a6d6176b036c14059bb93d67c81cac40e5122a4f2b0286be8dcbfdcf416",
+          "bytes": 129985,
+          "title": "Poincaré: un problema resuelto"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_v2.0_01.png",
+          "sha256": "715899f7e4cb906b0f64e51af12904358493064070e1945cf7925867bf83f8b9",
+          "bytes": 169983,
+          "title": "Función de transferencia de un filtro"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_v2.0_02.png",
+          "sha256": "2453be99a6ce9e3ba9203dbb2c2eebae4c76f2c18a0a4e4dee57b97bb06b1c51",
+          "bytes": 163181,
+          "title": "Señal de entrada y espectro"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_v2.0_03.png",
+          "sha256": "863397f7f6427bd06fc332a71948aec1590f85d04a24318582b0f19bc13e8bff",
+          "bytes": 209467,
+          "title": "Pasa bajos de segundo orden"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_v2.0_04.png",
+          "sha256": "f573e42af689fcdc96d9eb343092c35b6603bf8082fa783d73086e9f5f44f152",
+          "bytes": 214452,
+          "title": "Pasa altos de segundo orden"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_v2.0_05.png",
+          "sha256": "968e5ce62d2a9baeeec5ae032ca2b4cee8a9eb4264d9250613a661ddb6941f7e",
+          "bytes": 233314,
+          "title": "Pasa banda: conexión en cascada"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_v2.0_06.png",
+          "sha256": "9c35a35e845efa3e0c7a5c9c5fbd6dac29f086006f097b2452c1661ea31c065a",
+          "bytes": 235340,
+          "title": "Rechaza banda: ramas en paralelo"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_v2.0_07.png",
+          "sha256": "65bf993af83a049094dcf78d0b7995ba8847c747a144cdfebca5b3c0d5c9b135",
+          "bytes": 165390,
+          "title": "Componer filtros de órdenes 4 y 8"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_v2.0_01.png",
+          "sha256": "ff910341560ededcaec78d24e72ab3aa9fa6642442eef45e1c93803ab31c5858",
+          "bytes": 130043,
+          "title": "Transferencia equivalente"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_v2.0_02.png",
+          "sha256": "8f952d490067e2044662b5215c815526d52f6e831ea42bec8c173406aa3d9a60",
+          "bytes": 126766,
+          "title": "Bloques conectados en serie"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_v2.0_03.png",
+          "sha256": "2db802e28fc3c665284309c62b6a3812b5e04abb55c776cefc8adaa82b47ad77",
+          "bytes": 119122,
+          "title": "Cerrar una realimentación negativa"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_v2.0_04.png",
+          "sha256": "7e5249c46d3e1701be2fb64b1ae8529a91084568f71ebb1e61e755df8fe37318",
+          "bytes": 141475,
+          "title": "Regla de reducción: NG, DG, NH, DH"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_v2.0_05.png",
+          "sha256": "2da6aa033c20758370e9935457618bb4517543596d5033d09dfd30e0d5341947",
+          "bytes": 158510,
+          "title": "Comprobar respuesta del lazo reducido"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_v2.0_06.png",
+          "sha256": "2de12c25f98b9b259ee510b3d8eb8bef87837fb8144ba3eb154f4d3629469448",
+          "bytes": 140174,
+          "title": "Signo del sumador y estabilidad"
+        }
+      ],
+      "delivered_pdf_sha256": "91678d7cafa72bdee1bd72243d16521f16cbcb199f1ced48024f654aad224186",
+      "delivered_pdf_bytes": 2933102,
+      "readback_images_exact": 19
+    },
+    "10": {
+      "episodes": [
+        "EP033",
+        "EP043",
+        "EP044"
+      ],
+      "topics": [
+        "Sistemas dinámicos de primer y segundo orden",
+        "Diagramas de Bode y márgenes de estabilidad",
+        "Amplificador BJT en emisor común"
+      ],
+      "filename": "Ciclo_10_Sistemas_Bode_BJT_v2.pdf",
+      "pdf_sha256": "f7540bad98d51aa798fcf319e838622309a67201f35ab713765e6c7574785d25",
+      "pdf_bytes": 2867906,
+      "pages": 18,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP033",
+          "file": "EP033_v2.0_01.png",
+          "sha256": "a3f52540cf59ee0525b3186037155b7cbeeabd2fc8678d69335c028a092bbdec",
+          "bytes": 168211,
+          "title": "Comparar dos modelos con el escalón"
+        },
+        {
+          "episode": "EP033",
+          "file": "EP033_v2.0_02.png",
+          "sha256": "cf6a80b56448480cd3f0906b220dfb4331ade0c7ea7b9085b2d45205fd0416c6",
+          "bytes": 150456,
+          "title": "Primer orden: constante de tiempo"
+        },
+        {
+          "episode": "EP033",
+          "file": "EP033_v2.0_03.png",
+          "sha256": "d0813812baa83936291675b09a646b9f3a04c56907b0cb1a18b4750b4ed03c0d",
+          "bytes": 198094,
+          "title": "Segundo orden: frecuencia y amortiguación"
+        },
+        {
+          "episode": "EP033",
+          "file": "EP033_v2.0_04.png",
+          "sha256": "b75413495301b4fb99e3a5ee7404e20cc6b8482595149d9ae938bd8469753d03",
+          "bytes": 165902,
+          "title": "Polos y regímenes de amortiguamiento"
+        },
+        {
+          "episode": "EP033",
+          "file": "EP033_v2.0_05.png",
+          "sha256": "a7088c896e64ca36972fc1214c7e6588b070a610a9397c6b9698ee11e6b404e6",
+          "bytes": 169697,
+          "title": "Calcular sobreimpulso y primer pico"
+        },
+        {
+          "episode": "EP033",
+          "file": "EP033_v2.0_06.png",
+          "sha256": "ba997b76a8812e32e6a8192cdd096472255ff38a35437f7e30b6030038f7c681",
+          "bytes": 156673,
+          "title": "Tiempo de establecimiento y diseño"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_v2.0_01.png",
+          "sha256": "8e9db51f145ce04bfad10481e7b4fe510dbfcfb6a31e1d7e0f30d8a6429bd359",
+          "bytes": 221275,
+          "title": "Respuesta sinusoidal en régimen permanente"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_v2.0_02.png",
+          "sha256": "ed748b4d0a8fc712d9369eb228c2c8586835c029d9199098b63833ef01c3b66e",
+          "bytes": 149330,
+          "title": "Bode: magnitud en decibeles"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_v2.0_03.png",
+          "sha256": "c02ad49385cdde97c8419ea3cd0cd8a6982ec3f7bb2500695cb67eecbb44bb8e",
+          "bytes": 154162,
+          "title": "Bode: fase y polos"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_v2.0_04.png",
+          "sha256": "40603ddae7c63d1890aff002f53eb41f730114243f694e26455eed563d59b34a",
+          "bytes": 163118,
+          "title": "Margen de fase: cruce de 0 dB"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_v2.0_05.png",
+          "sha256": "8d71401fe0e3ee671f8072a725ad3e2d43b6015574014da243ecbef1653c114e",
+          "bytes": 172483,
+          "title": "Margen de ganancia: cruce de −180°"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_v2.0_06.png",
+          "sha256": "339d5c037f14ea815aef291f52b0bb8e3b7db714269ce4668f4693c3b19de5f1",
+          "bytes": 206911,
+          "title": "Verificar los polos del lazo cerrado"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_v2.0_01.png",
+          "sha256": "44a58d5843df288c31a618d04e3fccf50718100a0de7e1113781d479aa16080a",
+          "bytes": 187974,
+          "title": "Amplificación de tensión con BJT"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_v2.0_02.png",
+          "sha256": "aafe8989d390b17407c38e5345afbc10b2598dda85a1295477f5de639715a823",
+          "bytes": 159930,
+          "title": "Circuito en emisor común"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_v2.0_03.png",
+          "sha256": "2ded44f25b49ff21cb0051a89d19fc94f9d3b9f4ef68f7cb6cda847425b355b8",
+          "bytes": 195512,
+          "title": "Polarización y punto Q"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_v2.0_04.png",
+          "sha256": "e7faf6e088bcf94b9f137e3de87f55c34fb6310cdb667d97cd5536944d8d08fd",
+          "bytes": 205749,
+          "title": "Modelo incremental y signo de salida"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_v2.0_05.png",
+          "sha256": "209e456ff1d7e7b998c12dd6f38e1213b43aa1c0568f39bc0dff39db08c11c61",
+          "bytes": 199411,
+          "title": "Calcular transconductancia y ganancia"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_v2.0_06.png",
+          "sha256": "d1e829470c0a78f2420b705f71a1d6d7c53c468083637bdd3be442a579bd7803",
+          "bytes": 166904,
+          "title": "Validez local: corte y saturación"
+        }
+      ],
+      "delivered_pdf_sha256": "de6f65a05dc1dffa494b4a237319910d49d9a2c16dc5de47fbb8beb0e2709da4",
+      "delivered_pdf_bytes": 2892862,
+      "readback_images_exact": 18
+    },
+    "11": {
+      "episodes": [
+        "EP045",
+        "EP046",
+        "EP047"
+      ],
+      "topics": [
+        "Transformada Z y control digital",
+        "ML-KEM: encapsulación poscuántica",
+        "MOSFET como interruptor electrónico"
+      ],
+      "filename": "Ciclo_11_Z_MLKEM_MOSFET_v2.pdf",
+      "pdf_sha256": "c0839f901e1804ea204ea9d16a337b314153b92b23fd1b56c3df77090f8fa1bf",
+      "pdf_bytes": 3031501,
+      "pages": 20,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP045",
+          "file": "EP045_v2.0_01.png",
+          "sha256": "787655be36e65585de29f089c94a729d65c43d323e0afbcfeb3199667aea287a",
+          "bytes": 144402,
+          "title": "Definición de la transformada Z"
+        },
+        {
+          "episode": "EP045",
+          "file": "EP045_v2.0_02.png",
+          "sha256": "cc11918c23a46756c792675909bfdb31d1032b254ae5b6c05327063fe868088d",
+          "bytes": 198358,
+          "title": "Discretización exacta con retención ZOH"
+        },
+        {
+          "episode": "EP045",
+          "file": "EP045_v2.0_03.png",
+          "sha256": "662c1e37762024810d408852fee99f849569ed1396f458c8560c0190d87b3532",
+          "bytes": 175959,
+          "title": "Propiedad de retardo de una muestra"
+        },
+        {
+          "episode": "EP045",
+          "file": "EP045_v2.0_04.png",
+          "sha256": "e56106253ef743868d885ef7752aee233aadfaa1cb3ce5aaeacf465bca75f6fd",
+          "bytes": 171128,
+          "title": "Función de transferencia y estabilidad"
+        },
+        {
+          "episode": "EP045",
+          "file": "EP045_v2.0_05.png",
+          "sha256": "89bdf1b7e01cfff4bb84c11cad9401c083b9088435cb2b873eb3a877628a57ac",
+          "bytes": 122913,
+          "title": "Respuesta al escalón unitario"
+        },
+        {
+          "episode": "EP045",
+          "file": "EP045_v2.0_06.png",
+          "sha256": "af692b25de7164fe0ebce33c0958d7aa023647246a9ef0ad81b1d2bd5891bb04",
+          "bytes": 173695,
+          "title": "Implementación de la ecuación discreta"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v2.0_01.png",
+          "sha256": "8a015b040dbce64db0c843befe4d0240496bde3d17346cf464dd4faf3dce6c48",
+          "bytes": 174891,
+          "title": "Qué es ML-KEM y qué problema resuelve"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v2.0_02.png",
+          "sha256": "4d494fc73696ce8d0651cbcfc69658f85c1a8270911d54332330795cf82c1803",
+          "bytes": 189428,
+          "title": "Generación de claves e intercambio"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v2.0_03.png",
+          "sha256": "0bf037e2d60498499bdedc19c3c49f09430dd5dd91be5ef807adb093af55f025",
+          "bytes": 167104,
+          "title": "LWE: ecuaciones modulares con error"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v2.0_04.png",
+          "sha256": "d0b6240ef0af23a5b678b926da86f292add303af4ad67502dcd7c09e5abe41e9",
+          "bytes": 179134,
+          "title": "Álgebra de polinomios de ML-KEM"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v2.0_05.png",
+          "sha256": "ff3de1181d775f08987724c88a1655b7e6fa6b3d449b4975e1f0f28c348205f6",
+          "bytes": 163422,
+          "title": "Encapsulación con clave pública"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v2.0_06.png",
+          "sha256": "4dfa2e64bee926baadd5de309fc45ae20f436325733945fd4748949779f226e2",
+          "bytes": 188099,
+          "title": "Decapsulación y rechazo implícito"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v2.0_07.png",
+          "sha256": "8438f075555fbb9a00b37442c780193b8190ed9e51ded1b6f02168bebdf51026",
+          "bytes": 198155,
+          "title": "Niveles de seguridad y tamaños"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v2.0_08.png",
+          "sha256": "b586cca2daa2d2857aeddb8e7d605a9faaf383a199ba2e0166159d6ddc70182f",
+          "bytes": 156973,
+          "title": "Uso en comunicaciones autenticadas"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_v2.0_01.png",
+          "sha256": "23394f60422043684f496ffc72e892b29772a0f94315df5754751e5304d0a4bd",
+          "bytes": 144988,
+          "title": "MOSFET de canal N: estados ON y OFF"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_v2.0_02.png",
+          "sha256": "8b0e1e2542a90b65ea461c5f8fed65514e368f737352659e16f5f2fb7e093eac",
+          "bytes": 162003,
+          "title": "Circuito NMOS de lado bajo"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_v2.0_03.png",
+          "sha256": "5e82ff7dc88949d839f5ada39226cdb8aecf8a4431f1de7cb2fb2579d91cdd94",
+          "bytes": 206901,
+          "title": "Pérdidas por conducción del MOSFET"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_v2.0_04.png",
+          "sha256": "7cd7a08aa6b20638dce9ab3f8036ab6b11b9792b85e7ac71e543d3ca9e5bc1c5",
+          "bytes": 169912,
+          "title": "Transición de encendido y carga de puerta"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_v2.0_05.png",
+          "sha256": "cbcdc95f37204e4155989baf1777cf25e9d5828e56e63ff15eb3b192c04c409e",
+          "bytes": 177837,
+          "title": "Energía perdida durante una transición"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_v2.0_06.png",
+          "sha256": "a7e2f3ed73f2dc09d4b47df0abd9de90e8e07225b3064945ba66e298dcdfbf20",
+          "bytes": 188597,
+          "title": "Potencia media y límites de diseño"
+        }
+      ],
+      "delivered_pdf_sha256": "b351a8ebb439cc0cb6df682c5792e040bec61c353852693aa9263d47bfc07310",
+      "delivered_pdf_bytes": 3056457,
+      "readback_images_exact": 20
+    },
+    "12": {
+      "episodes": [
+        "EP048",
+        "EP049",
+        "EP050",
+        "CS020"
+      ],
+      "topics": [
+        "Integración numérica: rectángulos y trapecios",
+        "Integración numérica: método de Simpson 1/3",
+        "Integración digital del PID en Arduino",
+        "CS020 Integración numérica"
+      ],
+      "filename": "Ciclo_12_Rectangulos_Trapecios_Simpson_PID_v2.pdf",
+      "pdf_sha256": "9ee1366773e59b057b64ebb91ed7f0998f6dbac7f01d4d86ad9879b8fea7f2eb",
+      "pdf_bytes": 2988659,
+      "pages": 23,
+      "status": "presentado_pendiente_aprobacion",
+      "frames": [
+        {
+          "episode": "EP048",
+          "file": "EP048_v2.0_01.png",
+          "sha256": "45754f6869a5fd576c2c43ebe49f7c5aa901e3efdcc70099cbeffe0a585114ca",
+          "bytes": 154781,
+          "title": "Qué es la integración numérica"
+        },
+        {
+          "episode": "EP048",
+          "file": "EP048_v2.0_02.png",
+          "sha256": "5ccf3280b821c3a1646f37cd099fce4086a5cc81667b48d99ce181a2c9bc17d4",
+          "bytes": 139782,
+          "title": "Método de rectángulos izquierdos"
+        },
+        {
+          "episode": "EP048",
+          "file": "EP048_v2.0_03.png",
+          "sha256": "0b11a6191e0652b911a23833bc3ea0f2d499528e11b480bf2037020c008d4899",
+          "bytes": 144174,
+          "title": "Método de trapecios compuesto"
+        },
+        {
+          "episode": "EP048",
+          "file": "EP048_v2.0_04.png",
+          "sha256": "92d542894ad05e150507f7482371151ee8a507479d3b537087f4818ce7583231",
+          "bytes": 162988,
+          "title": "Error absoluto en la misma malla"
+        },
+        {
+          "episode": "EP048",
+          "file": "EP048_v2.0_05.png",
+          "sha256": "06a3f66e7b30f5a893e642b140f1313f89a37c2a39b37fa26a8e0f4c49a5bd25",
+          "bytes": 155403,
+          "title": "Orden del error y tamaño de paso"
+        },
+        {
+          "episode": "EP048",
+          "file": "EP048_v2.0_06.png",
+          "sha256": "a080176a735a82ba1e17f521d1f8159b2c394e34edd75e27532f7f1f5af381c8",
+          "bytes": 212196,
+          "title": "Implementar con muestras del sensor"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_v2.0_01.png",
+          "sha256": "0f945d35d0e2a23e97020c218fd58f5884b9664194524f4a8815e721585cb5a8",
+          "bytes": 158639,
+          "title": "Definición de la regla de Simpson 1/3"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_v2.0_02.png",
+          "sha256": "8efa003b07a3dc7f864c776eedeb062d03e5d8de7cc941f4e971ad365cab0bfa",
+          "bytes": 161835,
+          "title": "Interpolación cuadrática por tres puntos"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_v2.0_03.png",
+          "sha256": "5975386c389bc63d1d230afc5f8aeb70e24504beacabb5c43400680dc439fe71",
+          "bytes": 141305,
+          "title": "Fórmula de Simpson 1/3 simple"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_v2.0_04.png",
+          "sha256": "0afad7aca5be9b8214f2ecce0999cfc84136e9656e68271ebe252e96bd0a37b0",
+          "bytes": 179145,
+          "title": "Fórmula de Simpson 1/3 compuesta"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_v2.0_05.png",
+          "sha256": "b9302d3db707ba53540ac13a1b9a99f53a02d1d71212c2272c0d220552fc3d38",
+          "bytes": 168887,
+          "title": "Exactitud y comparación de errores"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_v2.0_06.png",
+          "sha256": "e1468c23168b66f292ea9a3695a09c99eba5600d26f93d6b08df797fa956f95f",
+          "bytes": 177764,
+          "title": "Convergencia y costo por intervalo"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_v2.0_01.png",
+          "sha256": "dbe4d2f9f26245feec45494dada7d5cb71dc0f8a22f4ca0a405df4bf2ed9e468",
+          "bytes": 141831,
+          "title": "Qué integra un controlador PID"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_v2.0_02.png",
+          "sha256": "3dbacf090765063c3d53e4d9ae4c71aa335587d2a6c3ef46867a5eedd1cfcfd1",
+          "bytes": 162067,
+          "title": "Término integral del controlador PID"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_v2.0_03.png",
+          "sha256": "6b42ed5c8fed685e4d6f1663e4751b7b93c790f2bcb4bbeab4421e5b77d5f4d1",
+          "bytes": 126451,
+          "title": "Integración por rectángulo izquierdo"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_v2.0_04.png",
+          "sha256": "fb27d15db2b7061b70059fcc1a896d98dad3a5a5151bc5da1facad03b8610d0e",
+          "bytes": 148178,
+          "title": "Integración por trapecio discreto"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_v2.0_05.png",
+          "sha256": "59caffbf961b7f0bcd98e9383186948831692fc7aa2d4cf3152a936ae91662df",
+          "bytes": 172781,
+          "title": "Algoritmo de integración para Arduino"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_v2.0_06.png",
+          "sha256": "69270a796e083dbdafab1d53d7885fa920ace5b98c6e5335abdf00ad949cd2bc",
+          "bytes": 207816,
+          "title": "Comparación y antiwindup del PID"
+        },
+        {
+          "episode": "CS020",
+          "file": "CS020_01.png",
+          "sha256": "5098e6cc7d109db04d6b4a679293fe5866fbc355bb0e5c7e906fe3e6e4db8bb7",
+          "bytes": 84826
+        },
+        {
+          "episode": "CS020",
+          "file": "CS020_02.png",
+          "sha256": "aaf47fd8aa910836bd5f7a59e618effb30306fc8c012a1d58cea5006acb1bc9a",
+          "bytes": 79320
+        },
+        {
+          "episode": "CS020",
+          "file": "CS020_03.png",
+          "sha256": "ec031d5499e1ebc173fc936d43c2aa9ff58febc1f83f13ba9a89f178e56eab2d",
+          "bytes": 103830
+        },
+        {
+          "episode": "CS020",
+          "file": "CS020_04.png",
+          "sha256": "219ba55290e84b0521bc6385626b40e3c5b22ea863706fed7864df30d053e16f",
+          "bytes": 110609
+        },
+        {
+          "episode": "CS020",
+          "file": "CS020_05.png",
+          "sha256": "09766ac70d3523eb8e31906036c115d3759f951c9d0def3846da623c99322582",
+          "bytes": 102853
+        }
+      ],
+      "delivered_pdf_sha256": "a3debfaea22c3b074d20b8aa7aa5466d11a2eb8fdf921595eb37ac0de2cc1805",
+      "delivered_pdf_bytes": 3013615,
+      "readback_images_exact": 23
+    }
+  },
+  "fecha_presentacion_ar": "2026-12-24T19:51:00-03:00"
+}

@@ -1,0 +1,41 @@
+{
+  "episode_title": "Transformada de Laplace aplicada a RC",
+  "scenes": [
+    {
+      "title": "Definición: transformada de Laplace",
+      "formula": "F(s)=\\int_0^\\infty f(t)e^{-st}\\,dt",
+      "definition": "Transformada unilateral: pasa de una señal temporal al dominio complejo s.",
+      "application": "Se aplica a la EDO de un circuito RC con entrada escalón."
+    },
+    {
+      "title": "Modelo diferencial del circuito RC",
+      "formula": "RC\\frac{dv_C}{dt}+v_C=v_i",
+      "definition": "Con salida en C, la ley de mallas suma la tensión de R y la de C.",
+      "application": "R=1 kΩ, C=100 μF ⇒ RC=0,1 s; entrada 1 V y vC(0)=0."
+    },
+    {
+      "title": "Transformada de una derivada",
+      "formula": "\\mathcal{L}\\{v_C'\\}=sV_C(s)-v_C(0^-)",
+      "definition": "Transformar convierte la derivada en una expresión algebraica.",
+      "application": "Como vC(0⁻)=0, resulta (0,1s+1)VC(s)=1/s."
+    },
+    {
+      "title": "Función de transferencia y salida",
+      "formula": "H(s)=\\frac{V_C(s)}{V_i(s)}=\\frac{1}{1+0{,}1s}",
+      "definition": "H(s) es la razón de salida a entrada para condiciones iniciales nulas.",
+      "application": "Vi(s)=1/s; multiplicar H(s) por Vi(s) da VC(s)."
+    },
+    {
+      "title": "Fracciones parciales e inversa",
+      "formula": "V_C(s)=\\frac{1}{s}-\\frac{1}{s+10}",
+      "definition": "Separar términos permite usar los pares elementales de Laplace.",
+      "application": "Antitransformar ambos: vC(t)=1−exp(−10t), t≥0."
+    },
+    {
+      "title": "Validación: valor final y constante",
+      "formula": "v_C(t)=1-e^{-t/\\tau},\\quad\\tau=RC",
+      "definition": "τ es el tiempo para alcanzar el 63,2 % del valor final de este escalón.",
+      "application": "vC(0)=0 V; vC(0,1 s)=0,632 V; vC(∞)=1 V."
+    }
+  ]
+}

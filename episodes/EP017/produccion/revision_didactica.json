@@ -1,0 +1,41 @@
+{
+  "episode_title": "Yang–Mills y brecha de masa",
+  "scenes": [
+    {
+      "title": "Problema: existencia y brecha de masa",
+      "formula": "\\Delta>0",
+      "definition": "Se pide construir la teoría cuántica gauge no trivial en 4 dimensiones.",
+      "application": "¿Hay una separación positiva entre el vacío y las excitaciones?"
+    },
+    {
+      "title": "Simetría gauge local",
+      "formula": "A'=g^{-1}Ag+g^{-1}dg",
+      "definition": "La conexión A cambia con la elección de gauge g, que depende de la posición.",
+      "application": "La curvatura se transforma por conjugación: F′=g⁻¹Fg."
+    },
+    {
+      "title": "Curvatura de Yang–Mills",
+      "formula": "F=dA+A\\wedge A",
+      "definition": "El producto A∧A incluye la estructura no conmutativa del grupo gauge.",
+      "application": "En una teoría abeliana el término cuadrático se anula; F=dA."
+    },
+    {
+      "title": "Definición: espectro y brecha de masa",
+      "formula": "\\mathrm{spec}(H)\\cap(0,\\Delta)=\\varnothing",
+      "definition": "Energía del vacío: 0; Δ>0 excluye excitaciones de energía menor a Δ.",
+      "application": "El espectro dibujado es cualitativo; no predice valores medidos."
+    },
+    {
+      "title": "Red y límite al espacio continuo",
+      "formula": "a\\to0",
+      "definition": "La discretización aproxima la teoría en una red con espaciado a.",
+      "application": "Refinar a no prueba la existencia ni la brecha en el límite continuo."
+    },
+    {
+      "title": "Enunciado del problema del milenio",
+      "formula": "G\\ \\mathrm{compacto\\ simple},\\quad\\Delta>0",
+      "definition": "Construir Yang–Mills cuántico no trivial sobre ℝ⁴ para todo G compacto simple.",
+      "application": "Probar además la brecha positiva: Clay mantiene abierta la cuestión."
+    }
+  ]
+}

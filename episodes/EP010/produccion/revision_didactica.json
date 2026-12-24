@@ -1,0 +1,41 @@
+{
+  "episode_title": "Método de Newton–Raphson",
+  "scenes": [
+    {
+      "title": "Definición: hallar raíces",
+      "formula": "f(x)=0",
+      "definition": "Newton aproxima una raíz con iteraciones basadas en la recta tangente.",
+      "application": "Para √2, resolver f(x)=x²−2=0 con x>0."
+    },
+    {
+      "title": "Recta tangente y actualización",
+      "formula": "x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}",
+      "definition": "La nueva estimación es el corte de la tangente con el eje x.",
+      "application": "Para f(x)=x²−2, la derivada es f′(x)=2x."
+    },
+    {
+      "title": "Primera iteración de Newton",
+      "formula": "x_1=2-\\frac{2}{4}=1{,}5",
+      "definition": "Evaluar f y f′ en el valor inicial antes de aplicar la fórmula.",
+      "application": "Con x₀=2 se obtiene f(2)=2 y f′(2)=4."
+    },
+    {
+      "title": "Segunda iteración y siguientes",
+      "formula": "x_2=\\frac{3}{2}-\\frac{(3/2)^2-2}{3}=\\frac{17}{12}",
+      "definition": "Reemplazar xₙ por el nuevo valor y repetir el procedimiento.",
+      "application": "1,5 → 1,416667 → 1,414216 → 1,414214."
+    },
+    {
+      "title": "Convergencia cuadrática local",
+      "formula": "|e_{n+1}|=O(|e_n|^2)",
+      "definition": "Si f es suave, raíz simple y buen inicio, el error decrece cuadráticamente.",
+      "application": "Con x₀=2, tras cuatro iteraciones |x₄−√2| < 2×10⁻¹²."
+    },
+    {
+      "title": "Criterio de parada y fallos",
+      "formula": "|f(x_n)|\\leq\\varepsilon,\\quad f'(x_n)\\neq0",
+      "definition": "Residuo pequeño, derivada no nula y máximo de pasos son controles útiles.",
+      "application": "Si f′=0 no hacer el cociente; si no converge, revisar x₀ o el método."
+    }
+  ]
+}
