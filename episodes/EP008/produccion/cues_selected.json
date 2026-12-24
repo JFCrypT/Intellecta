@@ -1,0 +1,98 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo pueden Alicia y Bruno acordar un secreto"
+  },
+  {
+    "scene": 1,
+    "text": "si cualquiera puede escuchar la conversación?"
+  },
+  {
+    "scene": 1,
+    "text": "Diffie–Hellman permite hacerlo sin transmitir ese secreto."
+  },
+  {
+    "scene": 2,
+    "text": "Primero acuerdan un número primo y un generador públicos."
+  },
+  {
+    "scene": 2,
+    "text": "Para ver las cuentas, usamos veintitrés y cinco."
+  },
+  {
+    "scene": 2,
+    "text": "Alicia elige seis en privado; Bruno, quince."
+  },
+  {
+    "scene": 3,
+    "text": "Alicia eleva cinco a la sexta potencia"
+  },
+  {
+    "scene": 3,
+    "text": "y calcula el resto al dividir por veintitrés."
+  },
+  {
+    "scene": 3,
+    "text": "Obtiene ocho."
+  },
+  {
+    "scene": 3,
+    "text": "Bruno hace lo mismo con quince y obtiene diecinueve."
+  },
+  {
+    "scene": 4,
+    "text": "Intercambian únicamente esos dos resultados."
+  },
+  {
+    "scene": 4,
+    "text": "Pero acá viene lo interesante:"
+  },
+  {
+    "scene": 4,
+    "text": "¿cómo llegan ambos al mismo secreto sin compartir sus exponentes privados?"
+  },
+  {
+    "scene": 5,
+    "text": "Alicia eleva diecinueve a seis; Bruno, ocho a quince."
+  },
+  {
+    "scene": 5,
+    "text": "Ambos calculan módulo veintitrés y obtienen dos."
+  },
+  {
+    "scene": 5,
+    "text": "Es la misma potencia: cinco elevado al producto de sus exponentes."
+  },
+  {
+    "scene": 6,
+    "text": "Con números tan chicos cualquiera puede probar las posibilidades."
+  },
+  {
+    "scene": 6,
+    "text": "En grupos criptográficos adecuados, obtener el secreto compartido"
+  },
+  {
+    "scene": 6,
+    "text": "a partir de los datos públicos es computacionalmente difícil"
+  },
+  {
+    "scene": 6,
+    "text": "para un adversario clásico."
+  },
+  {
+    "scene": 7,
+    "text": "Pero Diffie–Hellman, por sí solo, no autentica a los participantes."
+  },
+  {
+    "scene": 7,
+    "text": "Los protocolos reales autentican el intercambio"
+  },
+  {
+    "scene": 7,
+    "text": "y derivan claves con una función especial."
+  },
+  {
+    "scene": 7,
+    "text": "Esas claves permiten cifrar datos, por ejemplo, con AES."
+  }
+]

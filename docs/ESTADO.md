@@ -1,5 +1,7 @@
 # Estado actual de Intellecta · 24/12/2026
 
+**Vigente 24/12/2026, 15:27 AR:** EP008 Diffie–Hellman v1.0 recibió aprobación visual expresa. Siete fotogramas íntegros verificados; producir narración y montaje, luego QA final y publicación. No iniciar EP038 hasta cerrar EP008.
+
 **Vigente 24/12/2026, 14:59 AR:** EP008 Diffie–Hellman v1.0 en preproducción. Siete fotogramas, guion y SRT provisional preparados; verificación de 441 pares de exponentes y fuentes primarias (Diffie–Hellman 1976, NIST SP 800-56A/56C, RFC 7919). Espera aprobación visual expresa; sin voz ni MP4. 11 videos y 7 fichas publicados y archivados individualmente en Drive. No iniciar EP038 hasta cierre de EP008.
 
 **Vigente 24/12/2026, 14:25 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 11 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores QA final PASS, publicado y archivado en Drive individualmente; próximo EP008 Diffie–Hellman, presentar fotogramas antes de producir. Lotes 01 y 02 históricos. Drive privado: 11 MP4 y 50 PNG (61 medios) verificados, primer archivo individual EP041 a las 14:25 AR.

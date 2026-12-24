@@ -1,5 +1,7 @@
 # Catálogo editorial de Intellecta — estado vigente 24/12/2026
 
+**Vigente 24/12/2026, 15:27 AR:** EP008 Diffie–Hellman v1.0 recibió aprobación visual expresa. Siete fotogramas íntegros verificados; producir narración y montaje, luego QA final y publicación. No iniciar EP038 hasta cerrar EP008.
+
 **Vigente 24/12/2026, 14:59 AR:** EP008 Diffie–Hellman v1.0 en preproducción. Siete fotogramas, guion y SRT provisional preparados; verificación de 441 pares de exponentes y fuentes primarias (Diffie–Hellman 1976, NIST SP 800-56A/56C, RFC 7919). Espera aprobación visual expresa; sin voz ni MP4. 11 videos y 7 fichas publicados y archivados individualmente en Drive. No iniciar EP038 hasta cierre de EP008.
 
 **Vigente 24/12/2026, 14:25 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 11 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores QA final PASS, publicado y archivado en Drive individualmente; próximo EP008 Diffie–Hellman, presentar fotogramas antes de producir. Lotes 01 y 02 entregados (históricos), Drive privado operativo y verificado.
@@ -41,7 +43,7 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → 
 | EP005 | Comunicaciones | Muestreo y aliasing | Señales y frecuencia de muestreo | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP006 | Informática | Búsqueda binaria | División de intervalo ordenado | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP007 | IA | Descenso por gradiente | Superficie de pérdida | Guion editorial v0.11; render y narración pendientes | Normal |
-| EP008 | Criptografía | Intercambio Diffie-Hellman | Exponenciación modular didáctica | Preproducción v1.0 verificada; espera aprobación visual expresa | Normal |
+| EP008 | Criptografía | Intercambio Diffie-Hellman | Exponenciación modular didáctica | Aprobación visual v1.0; en producción | Normal |
 | EP009 | Sistemas embebidos | PWM | Ciclo de trabajo | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP010 | Matemáticas | Método de Newton | Aproximación iterativa de raíz | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP011 | Matemáticas / control | Transformada de Laplace | Definición, EDO a álgebra, plano s y frecuencia | Guion vigente y renderer; voz y música pendientes | Alta |
