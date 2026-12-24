@@ -2,6 +2,10 @@
 
 Complemento operativo del Prompt Maestro v3.0. No altera su misión ni permite obviar sus filtros.
 
+## 23/12/2026 — duración de próximos videos (vigente)
+
+**Duración editorial vigente (23/12/2026, 23:46 AR):** por indicación del propietario, EP037 (172,37 s) se conserva publicado tal como está; no recortarlo, borrarlo ni republicarlo. Desde EP012 y para los próximos videos, apuntar a 60–90 s; una pieza más corta es válida cuando explica toda la idea sin relleno. Reservar hasta 120 s únicamente para temas especialmente complejos y justificados. Planificar la duración en guion y storyboard, incluyendo pausas y tiempo de lectura, y comprobarla en el MP4 final antes de aprobar/publicar. Si excede 120 s, simplificar el alcance o dividir en partes, volver a mostrar fotogramas si cambia el contenido o el diseño; no acelerar artificialmente la voz ni sacrificar rigor. Esta decisión prevalece sobre las pautas históricas de duración. Mantener cadencia 3+1 y controles vigentes.
+
 ## 21/12/2026 — infraestructura y presupuesto (antecedente)
 
 El propietario indicó evitar nuevas suscripciones y continuar con los recursos existentes. Los proveedores de infraestructura evaluados y no utilizados quedan como antecedentes, no parte de la arquitectura operativa. ChatGPT/Codex se utiliza para investigación, dirección, desarrollo y ejecución remota por trabajo; GitHub conserva el código y Actions valida el software conforme a sus condiciones. No se presume que ChatGPT permita mantener un servicio permanente o que GitHub Actions pueda sustituirlo. El backend y dashboard online persistentes, la programación autónoma de producción y la publicación siguen sujetos a comprobación.

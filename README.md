@@ -8,6 +8,8 @@ Intellecta investiga, diseña, produce y distribuye videos educativos originales
 
 ## Estado operativo
 
+**Duración de los próximos videos:** desde EP012, objetivo 60–90 s, o menos si basta; hasta 120 s únicamente con justificación por complejidad. EP037 se conserva tal como fue publicado. Ver [política audiovisual](docs/IDENTIDAD_AUDIOVISUAL.md).
+
 Actualización: **23/12/2026, 23:11 AR**. Nueve episodios aprobados y publicados en ambas redes: EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013 y EP037, de los cuales 4/29 pertenecen al catálogo inicial. Primer lote de cinco entregado; segundo lote 4/5. Reserva gráfica: 19 fichas aprobadas, seis publicadas y 13 en reserva. Próximo video EP012 Birch–Swinnerton-Dyer. Los CS mantienen el formato de carrusel sin música y los videos synthwave variado.
 
 | Hito | Estado comprobado |
