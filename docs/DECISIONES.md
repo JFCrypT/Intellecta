@@ -232,3 +232,8 @@ Fuentes verificadas: [Meta Content Publishing](https://developers.facebook.com/d
 ## Actualización editorial · 23/12/2026, 19:17 AR
 
 23/12/2026 19:17 AR: tras el análisis de métricas, el propietario añadió dos videos, EP039 «Transformada de Fourier y FFT» y EP040 «Euler frente a Runge–Kutta de orden cuatro», en ese orden inmediatamente después de EP038 AES y antes de EP009 PWM. Mantener el resto del itinerario, cadencia 3+1 y aprobación previa de fotogramas. No iniciar antes de su turno. Las otras tres sugerencias (Bode/márgenes, transformada Z, ML-KEM) quedan sin aprobación editorial, fuera de cola.
+
+
+## 24/12/2026 · EP012 aprobado para producción
+
+24/12/2026, 08:59:58 AR: el propietario delegó el visto bueno visual de EP012 v1.0 condicionado a la revisión teórica final. Condición satisfecha a las 09:00 AR: aprobado para producción de los siete fotogramas exactos del manifiesto FOTOGRAMAS_SHA256.txt, sin aprobar todavía el MP4. Cotejo Wiles/Clay, LMFDB, historial OpenAI y Sutherland/MIT actualizado 24/12. No iniciar otra pieza hasta QA y publicación.
