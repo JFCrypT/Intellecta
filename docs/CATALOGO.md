@@ -10,6 +10,20 @@
 
 ## Prioridad 24/12/2026: EP012 publicado; siguiente CS004 (álgebra de bloques) v2.0 ya aprobado y después EP041 (Tensores) → EP008 → EP038 (AES) → EP039 (Fourier/FFT) → CS005 → EP040 (Euler/RK4).
 
+## Cadencia vigente desde CS004 · 24/12/2026
+El orden de videos conserva los IDs del propietario; desde la ficha CS004, EP041 cuenta como primer video del próximo ciclo. Secuencia exacta de tres videos + ficha:
+- EP041 → EP008 → EP038 → CS005
+- EP039 → EP040 → EP009 → CS006
+- EP019 → EP020 → EP022 → CS007
+- EP023 → EP024 → EP025 → CS008
+- EP026 → EP027 → EP028 → CS009
+- EP002 → EP003 → EP004 → CS010
+- EP005 → EP006 → EP007 → CS011
+- EP010 → EP011 → EP015 → CS012
+- EP016 → EP017 → EP018 → CS013
+- EP031 → EP034 → EP033 → CS014
+CS015 y CS016 quedan en reserva para ciclos posteriores. EP029 continúa diferido. No iniciar otro episodio antes de su turno y la publicación del anterior.
+
 ## Orden de producción vigente · 23/12/2026, 06:21 AR
 
 Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021, EP032, EP030, EP035, EP036 y EP014 constan publicados en ambos destinos. **23/12/2026, 06:22 AR — automatización prioritaria de cheat sheets:** constatada la ausencia de una vía automática verificada, gratuita y compatible con carruseles de fotos con synthwave elegida sin repeticiones en ambas plataformas, el propietario decidió continuar sin música. Mantener el formato de fotos y publicación automática por Buffer Free, sin intervención móvil, sin conversión a videos y sin nuevas cuentas. Conservar los cinco CS existentes; no borrarlos, no republicarlos y no exigir música para próximos CS. Mantener música synthwave variada en videos, todos los demás controles y cadencia tres videos/una ficha. EP035 → EP036 → EP014 siguen en orden. Reevaluar solo si aparece capacidad oficial automática que cumpla requisitos; no usar vías privadas/no autorizadas.

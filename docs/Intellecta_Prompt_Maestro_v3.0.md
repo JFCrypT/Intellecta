@@ -357,3 +357,6 @@ Por indicación del propietario se establece revisión diaria de los videos y ch
 ## Cierre EP012 · 24/12/2026
 
 **Vigente 24/12/2026, 09:25 AR:** diez videos aprobados y publicados en ambas redes (5/29 originales). EP012 (Birch–Swinnerton-Dyer) 77,77 s, QA integral PASS, MP4 entregado al propietario y publicación confirmada: [Instagram](https://www.instagram.com/reel/DhVMYX6ve9B/) Sent 09:24 y verificado nativamente, [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722844773882629396) Sent 09:23 con enlace verificado por Buffer. Lote 02 completo 5/5 (EP036, EP014, EP013, EP037 y EP012), ZIP único generado y verificado; no repetir medios del lote 01. Próxima pieza CS004 álgebra de bloques v2.0, cuatro imágenes ya aprobadas, sin música; después EP008 Diffie–Hellman y el itinerario vigente. No duplicar EP012.
+
+## Preparación de migración local (24/12/2026, 12:15 AR)
+Mantener estructura reproducible y fiel al flujo de trabajo online actual, documentación prolija y explícita sobre componentes locales ya comprobados y etapas aún externas. Ordenar o refactorizar cuando sea necesario sin perder evidencia ni alterar recursos publicados. El dashboard queda reservado; la migración real y la habilitación local posterior requieren validación. Consultar [MIGRACION_LOCAL.md](MIGRACION_LOCAL.md).

@@ -54,3 +54,19 @@ secrets/
 /cheatsheets/**/*.webp
 /cheatsheets/**/*.pdf
 /cheatsheets/**/*.zip
+
+# Renderizados intermedios privados (las copias históricas ya versionadas no se borran)
+/episodes/**/frames/
+/episodes/**/preview/
+/episodes/**/final_candidate/
+/episodes/**/voice-cues/
+/episodes/**/runtime/
+/episodes/**/modelos/
+/models/
+/runtime/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.zip
+/assets/vortice_openai.png

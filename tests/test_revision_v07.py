@@ -18,9 +18,9 @@ class Revision(unittest.TestCase):
     def test_rlc(self):
         t=np.linspace(0,12,1000);self.assertGreater(max(rlc.BAJA(t)[0]),rlc.V);self.assertTrue(np.all(np.diff(rlc.ALTA(t)[0])>=-1e-8));self.assertTrue(np.allclose(rlc.BAJA(0),[0,0]))
     def test_cortina(self):
-        a=cortina(2*SR);self.assertTrue(np.isfinite(a).all());self.assertAlmostEqual(float(np.sqrt(np.mean(a*a))),1,places=5);self.assertEqual(a[0],0)
+        with self.assertRaises(RuntimeError): cortina(2*SR)
     def test_ducking(self):
-        t=np.arange(4*SR)/SR;v=np.zeros(len(t));v[SR:3*SR]=.16*np.sin(2*np.pi*200*t[SR:3*SR]);m,b=mezclar(v)
+        t=np.arange(4*SR)/SR;v=np.zeros(len(t));v[SR:3*SR]=.16*np.sin(2*np.pi*200*t[SR:3*SR]);m,b=mezclar(v,fondo=np.ones_like(v))
         rms=lambda x:np.sqrt(np.mean(x*x));self.assertLess(rms(b[SR+SR//2:2*SR]),rms(b[:SR]));self.assertLess(np.max(abs(m)),.89);self.assertLess(rms(b[SR+SR//2:2*SR])/rms(v[SR+SR//2:2*SR]),.13)
     def test_duracion(self):
         for mod in (pid,rlc):

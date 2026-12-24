@@ -47,7 +47,7 @@ Dashboard con autenticación HTTP Basic, contraseña desde variable de entorno, 
 
 ## Infraestructura
 
-Dot Cloud aporta CPU, Python y FFmpeg; los ocho ciclos flexibles son turnos de coordinación, no un proceso persistente. GitHub Actions se reserva únicamente para validación acotada de software y nunca para publicar ni entregar medios. Usar almacenamiento audio/visual privado y entregar un ZIP por cinco finales aprobados (cuatro al cerrar el catálogo inicial), sin código duplicado. No se usan recursos físicos del propietario ni servicios pagos.
+Dot Cloud aporta CPU, Python y FFmpeg; los ocho ciclos flexibles son turnos de coordinación, no un proceso persistente. GitHub Actions se reserva únicamente para validación acotada de software y nunca para publicar ni entregar medios. Usar almacenamiento audio/visual privado y entregar un ZIP por cinco finales aprobados (remanente real al cerrar el catálogo inicial), hasta verificar Drive, sin código duplicado. No se usan recursos físicos del propietario ni servicios pagos.
 
 ## Cola prioritaria de producción (v0.5)
 
@@ -56,4 +56,7 @@ El planificador editorial autónomo y el panel de pedidos manuales alimentan una
 El dashboard y el planificador mantienen el contrato de prioridad, pero no hay consumo temático desatendido ni conexión con las cuentas de Buffer. La producción secuencial sigue a cargo de Dot. Para los límites y tareas pendientes, ver [infraestructura](INFRAESTRUCTURA.md).
 
 ## Audio, montaje y verificación
-`src/audio/musica.py` admite pista externa con atenuación; la cortina procedimental se conserva para regresión histórica. `src/voz/montaje.py` conserva stems y sincronización. `scripts/ajustar_mezcla_ep001.py` recompone la mezcla desde esos stems sin recodificar H.264 y `scripts/verificar_asr_video.py` verifica el AAC de la pieza exportada por escena. El ASR no dicta aprobación perceptiva o publicación. Ver [reproducción de EP001](../episodes/EP001/produccion/QA_FINAL_EP001.md).
+`src/audio/musica.py` admite pista externa con atenuación; la cortina procedimental queda desactivada: el montaje requiere una pista existente autorizada. `src/voz/montaje.py` conserva stems y sincronización. `scripts/ajustar_mezcla_ep001.py` recompone la mezcla desde esos stems sin recodificar H.264 y `scripts/verificar_asr_video.py` verifica el AAC de la pieza exportada por escena. El ASR no dicta aprobación perceptiva o publicación. Ver [reproducción de EP001](../episodes/EP001/produccion/QA_FINAL_EP001.md).
+
+## Preparación para ejecución local · 24/12/2026
+La operación efectiva y las interfaces de migración se distinguen en [MIGRACION_LOCAL.md](MIGRACION_LOCAL.md). Los scripts de diagnóstico y preproducción no publican, no sintetizan voz ni música y conservan los manifiestos de las versiones aprobadas. Las piezas históricas y el dashboard prototipo no se confunden con una infraestructura productiva.

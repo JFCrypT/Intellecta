@@ -19,7 +19,7 @@ class RevisionV09(unittest.TestCase):
         t,pv,u=plc_pid.simular();self.assertTrue(np.all((u>=0)&(u<=100)))
         self.assertLess(abs(pv[-1]-80),.1);self.assertEqual(pv[0],20.)
     def test_cortina(self):
-        x=cortina(4*SR);self.assertTrue(np.isfinite(x).all());self.assertAlmostEqual(float(np.sqrt(np.mean(x*x))),1,places=5)
+        with self.assertRaises(RuntimeError): cortina(4*SR)
         voz=np.zeros(4*SR,dtype=np.float32);voz[SR:3*SR]=.16*np.sin(2*np.pi*200*np.arange(2*SR)/SR)
-        m,b=mezclar(voz);self.assertLess(np.max(abs(m)),.89)
+        m,b=mezclar(voz,fondo=np.ones_like(voz));self.assertLess(np.max(abs(m)),.89)
         self.assertLess(np.sqrt(np.mean(b[SR:3*SR]**2)),np.sqrt(np.mean(b[:SR]**2)))

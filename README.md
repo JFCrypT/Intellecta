@@ -232,3 +232,6 @@ EP035 se publicó en ambas redes; el primer ZIP de cinco videos fue entregado pr
 ## Complejidad computacional · 23/12/2026, 23:11 AR
 
 EP037 publicado en [Instagram](https://www.instagram.com/reel/DhUF0svhkuv/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722686069069647124); nueve videos, 4/5 del lote 02. Próximo EP012.
+
+## Preparación para modelos locales
+Ver [guía de migración local](docs/MIGRACION_LOCAL.md), comprobación de dependencias/modelos y reproducción visual por episodio. El motor editorial sigue coordinado online; el dashboard se reserva para la fase local. No trasladar credenciales ni medios a Git. Las versiones publicadas se conservan.
