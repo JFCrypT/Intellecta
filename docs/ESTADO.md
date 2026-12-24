@@ -1,5 +1,7 @@
 # Estado actual de Intellecta · 24/12/2026
 
+**Vigente 24/12/2026, 18:16 AR:** EP038 AES v1.1 sustituye v1.0 por corrección editorial expresa: definición simétrica, esquema general con expansión de claves y rondas, estados intermedios encadenados y descifrado. 10 fotogramas, 257 palabras, 24 cues, 107,938 s estimados. 40 estados NIST, 120 bloques OpenSSL y descifrados verificados. Espera aprobación visual v1.1; no producir voz ni montaje. 12 videos y 7 fichas publicados. Después de EP038 cerrado, CS005.
+
 **Vigente 24/12/2026, 18:07 AR:** EP038 AES v1.0 en preproducción, 9 fotogramas representativos, guion de 192 palabras y 20 cues, 40 estados NIST y 120 bloques OpenSSL verificados. Espera aprobación visual expresa; no producir voz ni montar video hasta obtenerla. EP008 cerrado. 12 videos y 7 fichas publicados; siguiente CS005 solo tras cerrar EP038.
 
 **Vigente 24/12/2026, 15:54 AR:** EP008 Diffie–Hellman QA final PASS (78,87 s), publicado y verificado nativamente en [Instagram](https://www.instagram.com/reel/DhV4389PIyF/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722945213475343624). Archivo individual Drive verificado por SHA-256, bytes y propietario privado. Total 12 videos (6/29 originales), 7 fichas, 62 medios privados (12 MP4 + 50 PNG). Próximo EP038 AES, mostrar fotogramas antes de producir; después CS005 según la cadencia.

@@ -46,6 +46,21 @@ def trace(p=P,k=K):
             s=mix(s);states.append((r,'MixColumns',s))
         s=xor(s,keys[r]);states.append((r,'AddRoundKey',s))
     return states
+def decrypt(c,k):
+    """Inverse cipher; educational only."""
+    keys=expand(k)
+    invbox=bytes(SBOX.index(i) for i in range(256))
+    def inv_shift(s):
+        return bytes(s[r+4*((col-r)%4)] for col in range(4) for r in range(4))
+    def inv_mix(s):
+        matrix=((14,11,13,9),(9,14,11,13),(13,9,14,11),(11,13,9,14))
+        return bytes(mul(matrix[r][0],s[4*col])^mul(matrix[r][1],s[4*col+1])^mul(matrix[r][2],s[4*col+2])^mul(matrix[r][3],s[4*col+3]) for col in range(4) for r in range(4))
+    s=xor(c,keys[-1])
+    for r in range(len(keys)-2,0,-1):
+        s=bytes(invbox[x] for x in inv_shift(s))
+        s=inv_mix(xor(s,keys[r]))
+    return xor(bytes(invbox[x] for x in inv_shift(s)),keys[0])
+
 # NIST AES_Core128.pdf, first block, pages 1-2. Each column serialized sequentially.
 EXPECTED="""40BFABF406EE4D3042CA6B997A5C5816
 090862BF6F28E3042C747FEEDA4A6A47
@@ -97,5 +112,7 @@ def verify():
     p=bytes.fromhex("00112233445566778899aabbccddeeff")
     for n,expected in [(16,"69c4e0d86a7b0430d8cdb78070b4c55a"),(24,"dda97ca4864cdfe06eaf70a0ec0d7191"),(32,"8ea2b7ca516745bfeafc49904b496089")]:
         assert trace(p,bytes(range(n)))[-1][-1].hex()==expected
+        assert decrypt(bytes.fromhex(expected),bytes(range(n)))==p
+    assert decrypt(t[-1][-1],K)==P
     return len(t)
 if __name__=="__main__":print("NIST intermediate states:",verify(),"PASS")

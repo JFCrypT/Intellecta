@@ -37,20 +37,21 @@ def code(d,y,ls):
         tx(d,(110,y+23+j*64),s,32,WHITE,False,mono=True)
 def boxtext(d,y,head,sub,col=CYAN):
     panel(d,(85,y,935,y+172),col);tx(d,(114,y+25),head,43,col,True);tx(d,(114,y+93),sub,33,WHITE)
-from model import P,K,trace,expand,SBOX,M,mul
+from model import P,K,trace,expand,SBOX,M,mul,decrypt
 T=trace(); KEYS=expand(K)
 A,B,C,D,E=[t[2] for t in T[:5]]
 Z=T[-1][2]
 SCENES=[
-('01 / AES','¿Qué les pasa a 16 bytes?',['El mismo tamaño de bloque.','Transformado por una clave secreta.']),
-('02 / ESTADO Y XOR','Un bloque, una matriz',['AES siempre opera sobre 128 bits.','Los bytes se colocan por columnas.']),
-('03 / SUBBYTES','Sustituir cada byte',['La S-box es no lineal e invertible.','Se aplica a los 16 bytes, uno por uno.']),
-('04 / SHIFTROWS','Desplazar las filas',['Rotaciones circulares a la izquierda.','Los bytes cambian de columna.']),
-('05 / MIXCOLUMNS','Mezclar las columnas',['Cálculo en el campo finito GF(2⁸).','No es multiplicación entera ordinaria.']),
-('06 / CLAVES DE RONDA','Expandir la clave',['La clave original genera subclaves.','AddRoundKey combina bytes con XOR.']),
-('07 / ADDROUNDKEY','Combinar con la subclave',['XOR entre bytes correspondientes.','No se suma con acarreo.']),
-('08 / RONDAS','Encadenar las operaciones',['La última ronda omite MixColumns.','El bloque siempre tiene 128 bits.']),
-('09 / RESULTADO','Del bloque al cifrado',['AES no autentica por sí solo.','GCM requiere un nonce único por clave.'])
+('01 / AES · CIFRADO SIMÉTRICO','Una clave, dos operaciones',['La misma clave cifra y descifra.','Advanced Encryption Standard (AES).']),
+('02 / ESQUEMA GENERAL','El recorrido de un bloque',['AES-128: nueve rondas completas.','La ronda 10 no lleva MixColumns.']),
+('03 / ESTADO E INICIO','El bloque entra al cifrador',['16 bytes: matriz de 4 × 4 por columnas.','Se aplica XOR con la subclave inicial.']),
+('04 / RONDA 1 · SUBBYTES','Introducir no linealidad',['Una S-box fija sustituye cada byte.','Su inversa permite descifrar.']),
+('05 / RONDA 1 · SHIFTROWS','Redistribuir los bytes',['Cada fila gira a la izquierda.','Así cada columna recibe otros bytes.']),
+('06 / RONDA 1 · MIXCOLUMNS','Difundir cada cambio',['Cada salida mezcla cuatro bytes.','La aritmética se hace en GF(2⁸).']),
+('07 / EXPANSIÓN DE CLAVE','Derivar once subclaves',['AES-128 deriva K₀…K₁₀ de la clave.','No son once claves independientes.']),
+('08 / RONDA 1 · ADDROUNDKEY','Incorporar la subclave K₁',['XOR entre bytes correspondientes.','El resultado alimenta la ronda 2.']),
+('09 / REPETICIÓN DE RONDAS','Volver a transformar el estado',['Clave de 128 / 192 / 256 bits.','10 / 12 / 14 rondas, respectivamente.']),
+('10 / CIFRADO Y DESCIFRADO','Recuperar el bloque original',['AES no autentica por sí solo.','GCM requiere un nonce único por clave.'])
 ]
 def grid(d,x,y,s,cell=85,col=CYAN,active=None,axis='cell'):
     for r in range(4):
@@ -69,9 +70,9 @@ def frame(i,u=1):
     im=Image.new('RGB',(W,H),BG);d=ImageDraw.Draw(im)
     im.paste(Image.open(ASSETS/'identidad/Intellecta_Imagen_Perfil.png').convert('RGB').resize((100,100)),(58,100))
     tx(d,(170,120),'INTELLECTA',31,WHITE,True);tx(d,(170,165),'CRIPTOGRAFÍA / INFORMÁTICA',23,MUTED)
-    tx(d,(955,147),f'{i:02}/09',28,CYAN,True,'rm');d.line((70,230,960,230),fill=GRID,width=3)
+    tx(d,(955,147),f'{i:02}/10',28,CYAN,True,'rm');d.line((70,230,960,230),fill=GRID,width=3)
     tx(d,(72,270),kick,30,CYAN,True)
-    center(d,335,title,55,WHITE,True)
+    center(d,335,title, min(55,int(55*860/max(860,d.textlength(title,font=f(55,True))))),WHITE,True)
     d.rounded_rectangle((70,1508,950,1705),27,fill='#061623',outline=GRID,width=2)
     for j,l in enumerate(subtext):center(d,1545+j*53,l,35,WHITE)
     center(d,1760,'CONOCIMIENTO EN MOVIMIENTO',24,MUTED,True)
@@ -79,33 +80,57 @@ def frame(i,u=1):
     if i==1:
         pair(d,P,Z,560,'TEXTO PLANO','CIFRADO',rc)
         panel(d,(85,980,935,1300),AMBER)
-        line(d,1020,'AES-128 / 192 / 256',48,AMBER)
-        line(d,1110,'128 bits por bloque',42)
-        line(d,1200,'Clave: 128, 192 o 256 bits',35)
+        line(d,1005,'Clave secreta compartida K',41,AMBER)
+        line(d,1090,'C = AESₖ(P)',48)
+        line(d,1165,'P = AESₖ⁻¹(C)',48,GREEN)
+        center(d,1245,'Bloques fijos de 128 bits · clave variable',30,MUTED)
         center(d,1390,'Ejemplo de prueba oficial NIST · AES-128',30,MUTED)
     elif i==2:
-        pair(d,P,A,560,'ENTRADA','XOR CON K₀',rc)
+        # Original overview based on FIPS 197 CIPHER and KEYEXPANSION.
+        panel(d,(85,500,565,595),CYAN);tx(d,(325,548),'Bloque (128 bits)',35,CYAN,True,'mm')
+        panel(d,(630,500,935,595),AMBER);tx(d,(782,548),'Clave K',34,AMBER,True,'mm')
+        arrow(d,(325,600),(325,645),CYAN,5);arrow(d,(782,600),(782,646),AMBER,5)
+        panel(d,(85,650,565,743),CYAN);tx(d,(325,696),'Estado 4 × 4',35,WHITE,True,'mm')
+        panel(d,(630,650,935,790),AMBER);tx(d,(782,685),'Expansión',30,AMBER,True,'mm');tx(d,(782,741),'K₀ … K₁₀',33,WHITE,True,'mm')
+        arrow(d,(325,749),(325,800),CYAN,5)
+        panel(d,(85,805,565,890),AMBER);tx(d,(325,847),'XOR inicial (K₀)',32,WHITE,True,'mm')
+        arrow(d,(325,896),(325,940),CYAN,5)
+        panel(d,(85,945,565,1220),GREEN)
+        tx(d,(325,975),'Rondas 1–9 (×9)',33,GREEN,True,'mt')
+        for j,o in enumerate(['SubBytes','ShiftRows','MixColumns','AddRoundKey']):
+            tx(d,(325,1041+j*44),o,30,WHITE,True,'mm')
+        arrow(d,(325,1226),(325,1265),CYAN,5)
+        panel(d,(85,1270,565,1410),GREEN);tx(d,(325,1290),'Ronda 10',33,GREEN,True,'mt');tx(d,(325,1343),'SubBytes → ShiftRows',27,WHITE,True,'mt');tx(d,(325,1378),'→ AddRoundKey',27,WHITE,True,'mt')
+        d.line((782,790,782,1350),fill=AMBER,width=4)
+        for yy,kk in [(847,'K₀'),(1090,'K₁…K₉'),(1350,'K₁₀')]:
+            arrow(d,(782,yy),(575,yy),AMBER,5);tx(d,(800,yy),kk,30,AMBER,True,'lm')
+        arrow(d,(325,1415),(325,1443),CYAN,5)
+        tx(d,(325,1480),'Bloque cifrado',32,GREEN,True,'mb')
+        # Animated path marker is separate from labels.
+        y=800+610*u;d.ellipse((83,y-7,97,y+7),fill=CYAN)
+    elif i==3:
+        pair(d,P,A,560,'ESTADO DE ENTRADA','ESTADO S₀',rc)
         panel(d,(85,975,935,1390),AMBER)
         line(d,1010,'Primer byte',37,AMBER)
         line(d,1100,'6B  XOR  2B  =  40',49)
         line(d,1190,'01101011  ⊕  00101011',34)
         line(d,1275,'= 01000000',36,GREEN)
         center(d,1430,'Hexadecimal · s[r,c] = entrada[r + 4c]',30,MUTED)
-    elif i==3:
-        pair(d,A,B,560,'ANTES','SUBBYTES',rc)
+    elif i==4:
+        pair(d,A,B,560,'ESTADO S₀','SUBBYTES: S₁',rc)
         panel(d,(85,978,935,1380),AMBER)
         line(d,1010,'S-box: entrada 40',39,AMBER)
         line(d,1100,'fila 4 · columna 0',38)
         line(d,1190,'S(40) = 09',58,GREEN)
         center(d,1300,'Inverso en GF(2⁸) + transformación afín',29,MUTED)
-    elif i==4:
-        rr=min(3,int(u*4)); pair(d,B,C,560,'ANTES','SHIFTROWS',rr,'row')
+    elif i==5:
+        rr=min(3,int(u*4)); pair(d,B,C,560,'ENTRA S₁','SHIFTROWS: S₂',rr,'row')
         for r in range(4):
             panel(d,(85,985+110*r,935,1080+110*r),CYAN if r==rr else GRID)
             tx(d,(125,1030+110*r),f'Fila {r}',37,WHITE,True,'lm')
             tx(d,(888,1030+110*r),f'← {r} posiciones',37,CYAN,True,'rm')
-    elif i==5:
-        cc=0 if u==1 else min(3,int(u*4));pair(d,C,D,560,'ANTES','MIXCOLUMNS',cc,'col')
+    elif i==6:
+        cc=0 if u==1 else min(3,int(u*4));pair(d,C,D,560,'ENTRA S₂','MIXCOLUMNS: S₃',cc,'col')
         panel(d,(85,960,935,1470),AMBER)
         line(d,990,'Primer byte de la primera columna',34,AMBER)
         line(d,1065,'02·09 ⊕ 03·28 ⊕ 7F ⊕ 47',38)
@@ -118,44 +143,45 @@ def frame(i,u=1):
         tx(d,(405,1260),'02·BF = 65 (hex)',31,CYAN,True)
         tx(d,(405,1310),'17E ⊕ 11B = 65',30,MUTED)
         center(d,1410,'Reducción: x⁸ + x⁴ + x³ + x + 1',31,WHITE)
-    elif i==6:
+    elif i==7:
         pair(d,KEYS[0],KEYS[1],560,'K₀ ORIGINAL','K₁ EXPANDIDA',rc)
         panel(d,(85,980,935,1450),AMBER)
         line(d,1010,'AES-128: primera palabra nueva',35,AMBER)
         line(d,1090,'RotWord → SubWord → Rcon',36)
         line(d,1170,'2B7E1516 ⊕ 8B84EB01',35)
         line(d,1240,'= A0FAFE17',42,GREEN)
-        line(d,1350,'En ronda 1: 52 ⊕ A0 = F2',38,CYAN)
-    elif i==7:
-        pair(d,D,E,560,'MIXCOLUMNS','ADDROUNDKEY',rc)
+        line(d,1350,'K₁ se aplica al estado S₃',36,CYAN)
+    elif i==8:
+        pair(d,D,E,560,'ENTRA S₃','SALIDA RONDA 1',rc)
         panel(d,(85,975,935,1450),AMBER)
         line(d,1005,'Subclave de ronda K₁',37,AMBER)
         grid(d,380,1090,KEYS[1],65,AMBER,rc)
         line(d,1390,'52 ⊕ A0 = F2',38,GREEN)
-    elif i==8:
-        panel(d,(85,512,935,660),CYAN);line(d,550,'Inicial: AddRoundKey',40,CYAN)
-        arrow(d,(510,665),(510,700),MUTED)
-        ops=['SubBytes','ShiftRows','MixColumns','AddRoundKey']
-        pos=min(3,int(u*4))
-        for j,o in enumerate(ops):
-            panel(d,(145,720+j*99,875,810+j*99),AMBER if j==pos else GRID)
-            tx(d,(510,765+j*99),o,36,AMBER if j==pos else WHITE,True,'mm')
-        center(d,1135,'Rondas 1 a 9 (AES-128)',33,WHITE,True)
-        panel(d,(85,1200,935,1385),GREEN)
-        line(d,1225,'Ronda 10: sin MixColumns',37,GREEN)
-        line(d,1294,'SubBytes → ShiftRows → XOR K₁₀',31)
-        center(d,1430,'128 / 192 / 256 bits → 10 / 12 / 14 rondas',31,MUTED)
+    elif i==9:
+        pair(d,E,T[8][2],540,'FIN RONDA 1','FIN RONDA 2',rc)
+        center(d,905,'SubBytes → ShiftRows → MixColumns → XOR K₂',27,MUTED)
+        center(d,975,'↓ Se repite hasta la ronda 9',35,GREEN,True)
+        pair(d,T[36][2],Z,1080,'FIN RONDA 9','FIN RONDA 10',rc)
+        center(d,1430,'SubBytes → ShiftRows → XOR K₁₀ (sin mezcla)',29,AMBER,True)
     else:
-        pair(d,P,Z,560,'ENTRADA','RESULTADO NIST',rc)
-        panel(d,(85,975,935,1205),GREEN)
-        center(d,1010,'Bloque cifrado (hex)',35,GREEN,True)
-        line(d,1080,Z.hex().upper()[:16],43)
-        line(d,1140,Z.hex().upper()[16:],43)
-        panel(d,(85,1250,935,1450),AMBER)
-        line(d,1285,'AES-GCM',43,AMBER)
-        line(d,1360,'Confidencialidad + autenticación',33)
+        pair(d,Z,decrypt(Z,K),560,'CIFRADO NIST','TEXTO RECUPERADO',rc)
+        panel(d,(85,975,935,1245),GREEN)
+        center(d,1000,'Cifrado (hex)',35,GREEN,True)
+        line(d,1070,Z.hex().upper()[:16],43)
+        line(d,1130,Z.hex().upper()[16:],43)
+        center(d,1200,'Descifrado: operaciones inversas, misma K',29,MUTED)
+        panel(d,(85,1270,935,1450),AMBER)
+        line(d,1300,'AES-GCM',43,AMBER)
+        line(d,1375,'Confidencialidad + autenticación',33)
+    if i in (3,4,5,6,7,8):
+        labels=['XOR K₀','SubBytes','ShiftRows','MixCols','XOR K₁']
+        current={3:0,4:1,5:2,6:3,7:4,8:4}[i]
+        for j,label in enumerate(labels):
+            x=80+j*174
+            d.rounded_rectangle((x,420,x+160,477),10,fill=AMBER if j==current else PANEL,outline=AMBER if j==current else GRID,width=2)
+            tx(d,(x+80,448),label,23,BG if j==current else MUTED,True,'mm')
     return im
 if __name__=='__main__':
     import sys
     out=Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=True)
-    for i in range(1,10):frame(i,1).save(out/f'EP038_{i:02}.png')
+    for i in range(1,11):frame(i,1).save(out/f'EP038_v1.1_{i:02}.png')
