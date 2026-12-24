@@ -1,0 +1,88 @@
+{
+  "examples": {
+    "E0": {
+      "equation": "y^2=x^3-x",
+      "lmfdb": "32.a3",
+      "rank": 0,
+      "analytic_rank": 0,
+      "torsion": 4
+    },
+    "E1": {
+      "equation": "y^2+y=x^3-x",
+      "lmfdb": "37.a1",
+      "rank": 1,
+      "analytic_rank": 1,
+      "generator": [
+        "0",
+        "0"
+      ]
+    }
+  },
+  "multiples_E1": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0"
+    ],
+    [
+      "-1",
+      "-1"
+    ],
+    [
+      "2",
+      "-3"
+    ],
+    [
+      "1/4",
+      "-5/8"
+    ],
+    [
+      "6",
+      "14"
+    ],
+    [
+      "-5/9",
+      "8/27"
+    ],
+    [
+      "21/25",
+      "-69/125"
+    ]
+  ],
+  "counts": {
+    "5": {
+      "E0": 8,
+      "E1": 8,
+      "a0": -2,
+      "a1": -2
+    },
+    "7": {
+      "E0": 8,
+      "E1": 9,
+      "a0": 0,
+      "a1": -1
+    },
+    "11": {
+      "E0": 12,
+      "E1": 17,
+      "a0": 0,
+      "a1": -5
+    },
+    "13": {
+      "E0": 8,
+      "E1": 16,
+      "a0": 6,
+      "a1": -2
+    },
+    "17": {
+      "E0": 16,
+      "E1": 18,
+      "a0": 2,
+      "a1": 0
+    }
+  },
+  "limits": "Las operaciones y los conteos se verificaron localmente. Los rangos y el carácter de orden infinito del generador proceden de LMFDB, no se deducen de una muestra. Las gráficas analíticas son esquemas de primer término de Taylor."
+}

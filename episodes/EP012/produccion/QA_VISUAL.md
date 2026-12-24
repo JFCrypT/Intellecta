@@ -1,0 +1,7 @@
+# EP012 — QA de propuesta visual v1.0
+
+- Siete fotogramas RGB 1080×1920, SHA256 en FOTOGRAMAS_SHA256.txt; cada uno coincide píxel a píxel con nueva ejecución de frame(i,1). Comparación de frame(i,.30) frente a frame(i,1): siete escenas muestran movimiento.
+- Dos curvas reales parametrizadas sin unir segmentos discontinuos; puntos de muestra exactos, rango y estructura obtenidos de LMFDB. Conteo de puntos en F_7 y coeficiente a_7 reproducidos; contrastados con conteo independiente por carácter cuadrático en cinco primos de buena reducción. Esquemas locales de L etiquetados, no valores numéricos medidos. Se verificó alcance del manuscrito OpenAI, verificación del enunciado en MIT y comunicado/estado de Clay.
+- Marca original SHA256 exacta, tipografías Inter, fórmulas MathText; inspección de dos hojas de contacto y fotograma 4 individual, corregidos rótulo de eje, glifo y notación. No se observan cortes, superposición ni fórmulas alteradas.
+- 182 palabras, 20 subtítulos provisionales, 72,23 s estimados, máximo 16 CPS, 38 caracteres o menos por línea, medido ancho real máximo 786,063 px con Inter 42. Sin huecos ni solapamientos; cotejo íntegro de guion y subtítulos.
+- Duración cumple objetivo 60–90 s en planificación; duración definitiva dependerá de la voz. Si excediera 120 s, recortar alcance o dividir, no acelerar la locución. No sintetizar, mezclar ni publicar antes de aprobación expresa de fotogramas.

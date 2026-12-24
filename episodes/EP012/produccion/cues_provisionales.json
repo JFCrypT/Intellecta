@@ -1,0 +1,198 @@
+[
+  {
+    "scene": 1,
+    "start_ms": 0,
+    "end_ms": 4375,
+    "text": "¿Cómo sabés si una ecuación tiene infinitas soluciones racionales, sin",
+    "lines": [
+      "¿Cómo sabés si una ecuación tiene",
+      "infinitas soluciones racionales, sin"
+    ]
+  },
+  {
+    "scene": 1,
+    "start_ms": 4375,
+    "end_ms": 8250,
+    "text": "encontrarlas una por una? Esa es la pregunta detrás de Birch y",
+    "lines": [
+      "encontrarlas una por una? Esa es la",
+      "pregunta detrás de Birch y"
+    ]
+  },
+  {
+    "scene": 1,
+    "start_ms": 8250,
+    "end_ms": 9950,
+    "text": "Swinnerton-Dyer.",
+    "lines": [
+      "Swinnerton-Dyer."
+    ]
+  },
+  {
+    "scene": 2,
+    "start_ms": 9950,
+    "end_ms": 13950,
+    "text": "Mirá estas curvas elípticas. La primera tiene solo cuatro puntos",
+    "lines": [
+      "Mirá estas curvas elípticas. La",
+      "primera tiene solo cuatro puntos"
+    ]
+  },
+  {
+    "scene": 2,
+    "start_ms": 13950,
+    "end_ms": 17888,
+    "text": "racionales, incluyendo el punto del infinito. Su rango es cero.",
+    "lines": [
+      "racionales, incluyendo el punto del",
+      "infinito. Su rango es cero."
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 17888,
+    "end_ms": 22326,
+    "text": "En la segunda, sumar repetidamente un punto generador produce infinitos",
+    "lines": [
+      "En la segunda, sumar repetidamente un",
+      "punto generador produce infinitos"
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 22326,
+    "end_ms": 26264,
+    "text": "puntos. El rango cuenta los generadores independientes de orden",
+    "lines": [
+      "puntos. El rango cuenta los",
+      "generadores independientes de orden"
+    ]
+  },
+  {
+    "scene": 3,
+    "start_ms": 26264,
+    "end_ms": 27964,
+    "text": "infinito. Acá vale uno.",
+    "lines": [
+      "infinito. Acá vale uno."
+    ]
+  },
+  {
+    "scene": 4,
+    "start_ms": 27964,
+    "end_ms": 31839,
+    "text": "La sorpresa: al contar puntos módulo distintos primos de buena",
+    "lines": [
+      "La sorpresa: al contar puntos módulo",
+      "distintos primos de buena"
+    ]
+  },
+  {
+    "scene": 4,
+    "start_ms": 31839,
+    "end_ms": 35777,
+    "text": "reducción construimos los factores de la función L de la curva.",
+    "lines": [
+      "reducción construimos los factores de",
+      "la función L de la curva."
+    ]
+  },
+  {
+    "scene": 5,
+    "start_ms": 35777,
+    "end_ms": 40152,
+    "text": "La conjetura afirma que el rango coincide con el orden de anulación de",
+    "lines": [
+      "La conjetura afirma que el rango",
+      "coincide con el orden de anulación de"
+    ]
+  },
+  {
+    "scene": 5,
+    "start_ms": 40152,
+    "end_ms": 44402,
+    "text": "esa función en s igual a uno. En la primera curva no se anula; en la",
+    "lines": [
+      "esa función en s igual a uno. En la",
+      "primera curva no se anula; en la"
+    ]
+  },
+  {
+    "scene": 5,
+    "start_ms": 44402,
+    "end_ms": 46215,
+    "text": "segunda tiene un cero simple.",
+    "lines": [
+      "segunda tiene un cero simple."
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 46215,
+    "end_ms": 50465,
+    "text": "El diecinueve de diciembre de dos mil veintiséis, OpenAI publicó una",
+    "lines": [
+      "El diecinueve de diciembre de dos mil",
+      "veintiséis, OpenAI publicó una"
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 50465,
+    "end_ms": 54778,
+    "text": "propuesta de demostración de la igualdad de rangos. Andrew Sutherland",
+    "lines": [
+      "propuesta de demostración de la",
+      "igualdad de rangos. Andrew Sutherland"
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 54778,
+    "end_ms": 58591,
+    "text": "del MIT reportó ocho verificaciones exitosas en Lean para ese",
+    "lines": [
+      "del MIT reportó ocho verificaciones",
+      "exitosas en Lean para ese"
+    ]
+  },
+  {
+    "scene": 6,
+    "start_ms": 58591,
+    "end_ms": 60291,
+    "text": "enunciado.",
+    "lines": [
+      "enunciado."
+    ]
+  },
+  {
+    "scene": 7,
+    "start_ms": 60291,
+    "end_ms": 64479,
+    "text": "La fórmula refinada completa no queda demostrada en general, y Clay",
+    "lines": [
+      "La fórmula refinada completa no queda",
+      "demostrada en general, y Clay"
+    ]
+  },
+  {
+    "scene": 7,
+    "start_ms": 64479,
+    "end_ms": 68667,
+    "text": "mantiene el problema activo. ¿Te sorprende que contar puntos módulo",
+    "lines": [
+      "mantiene el problema activo. ¿Te",
+      "sorprende que contar puntos módulo"
+    ]
+  },
+  {
+    "scene": 7,
+    "start_ms": 68667,
+    "end_ms": 72230,
+    "text": "primos revele la estructura de las soluciones racionales?",
+    "lines": [
+      "primos revele la estructura de las",
+      "soluciones racionales?"
+    ]
+  }
+]
