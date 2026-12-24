@@ -4,6 +4,12 @@ Registro cronológico de hitos, incidencias, correcciones, aprobaciones y verifi
 
 ## Entradas nuevas
 
+### 24/12/2026, 19:16 AR — CS005 cerrado
+
+**Vigente 24/12/2026, 19:16 AR:** CS005 Sistemas de primer y segundo orden v2.0, cinco láminas aprobadas reproducidas exactamente, QA final PASS; [Instagram](https://www.instagram.com/p/DhWP9aEm6Aw/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722997065302723892) verificados nativamente. Carrusel sin música por decisión vigente. Drive privado 5/5 PNG verificados, índice 68/68 (13 MP4, 55 PNG de 8 fichas). Ciclo EP041 → EP008 → EP038 → CS005 cerrado. Quedan 36 videos y 12 fichas de los 12 ciclos; siguiente EP042 tras aprobación explícita de fotogramas del lote. No reenviar CS005.
+
+[QA](../cheatsheets/CS005/QA.md) y [recibo](../cheatsheets/CS005/PUBLICACION.json).
+
 ### 24/12/2026, 19:09 AR — EP038 cerrado
 
 **Vigente 24/12/2026, 19:09 AR:** EP038 AES v1.2 QA final PASS (112,13 s), publicado y verificado nativamente en [Instagram](https://www.instagram.com/reel/DhWPQHetRfm/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722995463951191317). MP4 archivado en Drive individualmente, hash, bytes y propietario privado comprobados; índice 63/63. Total 13 videos y 7 fichas publicados. Siguiente CS005 (aprobado anteriormente), luego EP042 únicamente tras aprobación explícita de su tanda visual. Las 36 piezas de video pendientes y CS020 esperan aprobación de sus fotogramas.

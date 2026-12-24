@@ -1,0 +1,40 @@
+{
+  "id": "CS005",
+  "version": "v2.0",
+  "formato": "carrusel de fotos",
+  "cantidad": 5,
+  "aprobacion_visual_ar": "2026-12-23T00:44:52-03:00",
+  "qa_final": "PASS 5/5 PNG exactos; pruebas analíticas/SciPy independiente",
+  "publisher": "Buffer Free",
+  "submitted_at_ar": "2026-12-24T19:13:00-03:00",
+  "musica": false,
+  "ai_generated": {
+    "instagram": true,
+    "tiktok": true
+  },
+  "title_tiktok": "Sistemas de primer y segundo orden",
+  "caption": "¿Cómo saber si un sistema es de primer o segundo orden? 📐\n\nRepasá las funciones de transferencia, los polos, la constante de tiempo, la frecuencia natural y el amortiguamiento. Compará las respuestas al escalón y calculá el sobreimpulso y los tiempos característicos del modelo de segundo orden.\n\nGuardá estas cinco láminas para tu próximo ejercicio de control. ¿Qué respuesta esperás si aumenta el amortiguamiento?\n\n#Intellecta #TeoríaDeControl #SistemasDeControl #Ingeniería #Matemáticas",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.instagram.com/p/DhWP9aEm6Aw/",
+    "verification": "Post nativo, AI content, texto exacto, cinco páginas navegación completa."
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722997065302723892",
+    "verification": "Studio Everyone, caption exacto, nuevo post 19:13; cinco fotos enviadas en Buffer, AI disclosure activada."
+  },
+  "drive": {
+    "estado": "archivado",
+    "verificacion": "5/5 hashes, bytes, carpeta, propietario único privado; índice 68/68 verificado."
+  },
+  "buffer": {
+    "envios_por_destino": 1,
+    "sent_antes": 44,
+    "sent_despues": 46,
+    "queue": 0,
+    "drafts": 0
+  }
+}
