@@ -90,10 +90,10 @@ def frame(i,u=1.0):
         panel(d,(85,540,935,978),CYAN)
         x,y=290,758; s=108
         d.rectangle((x-s,y-s,x+s,y+s),fill='#123d50',outline=WHITE,width=4)
-        for a,b in [((x+s,y),(x+s+90*u,y)),((x-s,y),(x-s-90*u,y)),((x,y-s),(x,y-s-50*u)),((x,y+s),(x,y+s+50*u))]:arrow(d,a,b,AMBER if a[1]==y else BLUE,5)
-        tx(d,(160,565),'Tensiones (MPa)',34,CYAN,True)
+        for a,b in [((x+s,y),(x+s+90*u,y)),((x-s,y),(x-s-90*u,y)),((x,y-s),(x,y-s-32*u)),((x,y+s),(x,y+s+32*u))]:arrow(d,a,b,AMBER if a[1]==y else BLUE,5)
+        tx(d,(160,565),'Tensiones 2D (MPa)',34,CYAN,True)
         tx(d,(626,605),'σ',43,AMBER,True,'mt');mat(d,(510,690),[[6,0],[0,2]],115,AMBER)
-        center(d,1000,'t = σ n  ·  normal → tracción',40,WHITE,True)
+        center(d,1000,'t = σ n  ·  n: normal unitaria',40,WHITE,True)
         panel(d,(85,1080,935,1452),GREEN)
         center(d,1103,'Cambio de base ortonormal 45°',34,GREEN,True)
         tx(d,(250,1170),'σ′ = QσQ',39,WHITE,True,'mt');tx(d,(334,1169),'T',25,WHITE,True,'lt');tx(d,(260,1230),'Q: ant. → nueva',28,MUTED,False,'mt')
@@ -110,9 +110,9 @@ def frame(i,u=1.0):
         code(d,530,['import numpy as np','a = np.array([1, 2])','b = np.array([3, 4])','c = np.array([1, 2])','M = np.outer(a, b)',"T = np.einsum('ij,k->ijk', M, c)","R = np.einsum('ijk,k->ij', T, c)"])
         center(d,1100,'Resultado R  ·  2 × 2',43,GREEN,True);mat(d,(370,1190),R,140,GREEN,(min(1,int(2*u)),min(1,int(2*u))))
     elif i==7:
-        code(d,530,['a = [1; 2];','b = [3; 4];','c = [1; 2];',"M = a*b.';",'T = cat(3, M, 2*M);','R = sum(T .* reshape(c,1,1,2),3);'])
+        code(d,530,['a = [1; 2];','b = [3; 4];','c = [1; 2];',"M = a*b.';",'T = cat(3, c(1)*M, c(2)*M);','R = sum(T .* reshape(c,1,1,2),3);'])
         center(d,1060,'Resultado R  ·  2 × 2',43,GREEN,True);mat(d,(370,1140),R,140,GREEN,(min(1,int(2*u)),min(1,int(2*u))))
-        center(d,1420,'La misma contracción que en Python',28,MUTED)
+        center(d,1455,'La misma contracción que en Python',28,MUTED)
     return im
 if __name__=='__main__':
     out=HERE.parent/'frames';out.mkdir(exist_ok=True)
