@@ -23,6 +23,7 @@
       "bytes": 92402
     }
   ],
-  "aprobacion_visual": "pendiente",
-  "qa": "Identidades simbólicas ambas señales y ejemplo PASS; primeras 3 idénticas bit a bit a la reserva aprobada"
+  "aprobacion_visual": "aprobada",
+  "qa": "Identidades simbólicas ambas señales y ejemplo PASS; primeras 3 idénticas bit a bit a la reserva aprobada",
+  "fecha_aprobacion": "2026-12-24T12:46:26-03:00"
 }

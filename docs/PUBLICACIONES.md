@@ -1,6 +1,6 @@
 # Publicaciones verificadas de Intellecta
 
-**Vigente 24/12/2026, 12:10 AR:** CS004 Álgebra de bloques v2.0 publicado; 4 PNG aprobados (SHA exactos), [Instagram](https://www.instagram.com/p/DhVeTvZEdRs/) verificado nativamente y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722885304276831496) verificado por Buffer Sent. 10 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores activo: 7 fotogramas v1.1 (dos precisados tras cotejo bibliográfico PASS), 193 palabras, 20 subtítulos provisionales (80,65 s), NumPy y GNU Octave 9.4.0 nativos PASS, [QA preproducción](../episodes/EP041/produccion/QA_PREPRODUCCION.md). Esperar aprobación visual expresa antes de voz, montaje o publicación; no iniciar EP008. Lotes 01 y 02 entregados; Drive pendiente de acceso.
+**Vigente 24/12/2026, 12:55 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 10 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores v1.1 aprobado visualmente 12:12 AR; voz/QA en curso, no iniciar EP008. Lotes 01 y 02 entregados, Drive privado pendiente de autorización de cuenta.
 
 **Destinos exclusivos:** Instagram Reels y TikTok, ambos `@intellecta.knowledge`. Publicación de episodios aprobados mediante Buffer Free; una pieza por destino, con clave episodio/plataforma y comprobación previa a reintentos. La bienvenida inaugural es un recurso de marca independiente, no un episodio del catálogo.
 
@@ -99,4 +99,4 @@ Un envío por destino; Buffer Free Sent34, Queue0, Drafts0. [Recibos](../episode
 
 ## CS004 Álgebra de bloques · 24/12/2026
 
-[Recibo por plataforma](../cheatsheets/CS004/PUBLICACION.json). Envío único 11:59; Instagram Sent 11:59, verificación nativa 12:01 con AI content. TikTok Sent 12:01, enlace de Buffer. Cuatro PNG v2.0 exactos, sin música por decisión vigente. No reenviar.
+[Recibo por plataforma](../cheatsheets/CS004/PUBLICACION.json). Envío único 11:59; Instagram Sent 11:59, verificación nativa 12:01 con AI content. TikTok Sent 12:01, enlace de Buffer. Cuatro PNG v2.0 exactos, sin música por decisión vigente. **Histórico: retirada y reemplazada por v2.1 a las 12:53 AR, enlaces vigentes en recibo.** No reenviar.
