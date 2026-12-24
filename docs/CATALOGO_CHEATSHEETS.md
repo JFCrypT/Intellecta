@@ -1,5 +1,7 @@
 # Catálogo de cheat sheets de Intellecta
 
+**Vigente 24/12/2026, 19:16 AR:** CS005 Sistemas de primer y segundo orden v2.0, cinco láminas aprobadas reproducidas exactamente, QA final PASS; [Instagram](https://www.instagram.com/p/DhWP9aEm6Aw/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722997065302723892) verificados nativamente. Carrusel sin música por decisión vigente. Drive privado 5/5 PNG verificados, índice 68/68 (13 MP4, 55 PNG de 8 fichas). Ciclo EP041 → EP008 → EP038 → CS005 cerrado. Quedan 36 videos y 12 fichas de los 12 ciclos; siguiente EP042 tras aprobación explícita de fotogramas del lote. No reenviar CS005.
+
 **Vigente 24/12/2026, 18:42 AR:** 36 videos y CS020 preproducidos y presentados para aprobación explícita en 12 PDF de ciclos (228 páginas/fotogramas, imagen original exacta). Manifiesto docs/APROBACION_VISUAL_LOTES_20261224.json. EP038 AES v1.2 aprobado y único activo en producción de voz. No se publica nada nuevo ni se da por satisfecho QA final por la presentación. EP024 pendiente de ejecución Lean nativa adicional antes de final.
 
 **Vigente 24/12/2026, 18:30 AR:** 37 videos y 13 cheat sheets pendientes (12 videos y 7 fichas publicados). Todos los ciclos 3+1 cerrados en el plan. EP038 AES v1.2 único activo con voz en producción. EP029 diferido.
