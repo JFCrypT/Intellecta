@@ -1,10 +1,12 @@
 # Catálogo de cheat sheets de Intellecta
 
+**Vigente 24/12/2026, 12:06 AR:** CS004 Álgebra de bloques v2.0 publicado; 4 PNG aprobados (SHA exactos), [Instagram](https://www.instagram.com/p/DhVeTvZEdRs/) verificado nativamente y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722885304276831496) verificado por Buffer Sent. 10 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores activo: 7 fotogramas v1.0 enviados, 191 palabras, 19 subtítulos provisionales (79,65 s), NumPy y GNU Octave 9.4.0 nativos PASS, [QA preproducción](../episodes/EP041/produccion/QA_PREPRODUCCION.md). Esperar aprobación visual expresa antes de voz, montaje o publicación; no iniciar EP008. Lotes 01 y 02 entregados; Drive pendiente de acceso.
+
 Decisión del propietario, 22/12/2026 16:02 AR: incorporar imágenes educativas tipo cheat sheet, en ciclo de tres videos y una pieza gráfica, además del catálogo de episodios. Referencia de formato: [Electrical with Upendra, guía de amplificadores operacionales](https://www.instagram.com/p/Dg9dYP4hB12/) (publicación del 14/12/2026, vista el 22/12). Usar la idea de lámina de consulta por bloques (diagrama, fórmula, propiedad, uso), no copiar arte, circuitos ni diseño de terceros: comprobar cada conexión, hipótesis y ecuación de forma independiente.
 
 ## Prioridad vigente · 23/12/2026
 
-EP014 publicado en ambas redes. CS019 «Lean: programación matemática y demostración formal» v1.0: siete láminas 1080×1350, ejemplos propios ejecutados en Lean 4.37.1, controles correctos y negativos superados. [QA y manifiesto](../cheatsheets/CS019/QA.md). Aprobadas visualmente y tras cotejo final teórico/práctico PASS; [publicadas en ambas redes](../cheatsheets/CS019/PUBLICACION.json) el 23/12/2026. 19 fichas aprobadas, seis publicadas, 13 en reserva. CS019 cierra el ciclo anterior; retomar EP013 → EP037 → EP012 y luego CS004; continuar con EP008. Mantener el orden de videos y la política gráfica sin música.
+EP014 publicado en ambas redes. CS019 «Lean: programación matemática y demostración formal» v1.0: siete láminas 1080×1350, ejemplos propios ejecutados en Lean 4.37.1, controles correctos y negativos superados. [QA y manifiesto](../cheatsheets/CS019/QA.md). Aprobadas visualmente y tras cotejo final teórico/práctico PASS; [publicadas en ambas redes](../cheatsheets/CS019/PUBLICACION.json) el 23/12/2026. 19 fichas aprobadas, siete publicadas, 12 en reserva. CS004 cerrado; proceder EP041 Tensores y luego EP008. Mantener el orden de videos y la política gráfica sin música.
 
 ## Ritmo y flujo
 
