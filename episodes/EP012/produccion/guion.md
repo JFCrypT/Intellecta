@@ -24,4 +24,4 @@ Objetivo: explicar la igualdad de rangos con dos curvas comprobadas, el vínculo
 
 ## Estado
 
-Propuesta de preproducción v1.0. Esperar aprobación del propietario de los fotogramas; no producir voz ni montar.
+24/12/2026, 08:59:58 AR: el propietario delegó el visto bueno visual de EP012 v1.0 condicionado a la revisión teórica final. Condición satisfecha a las 09:00 AR: aprobado para producción de los siete fotogramas exactos del manifiesto FOTOGRAMAS_SHA256.txt, sin aprobar todavía el MP4. Cotejo Wiles/Clay, LMFDB, historial OpenAI y Sutherland/MIT actualizado 24/12. No iniciar otra pieza hasta QA y publicación.
