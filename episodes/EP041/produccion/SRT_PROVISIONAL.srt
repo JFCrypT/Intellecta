@@ -1,0 +1,92 @@
+1
+00:00:00,000 --> 00:00:04,490
+¿Una matriz puede describir todas las
+fuerzas sobre un material? Para
+
+2
+00:00:04,490 --> 00:00:08,247
+entenderlo, empecemos por los
+tensores. Un escalar tiene orden
+
+3
+00:00:08,247 --> 00:00:13,553
+cero; un vector, uno; y una matriz
+puede representar uno de orden dos.
+
+4
+00:00:13,553 --> 00:00:17,857
+Tomemos dos vectores. Su producto
+tensorial, o diádico, multiplica cada
+
+5
+00:00:17,857 --> 00:00:22,754
+componente de uno por cada componente
+del otro. El resultado es esta
+
+6
+00:00:22,754 --> 00:00:25,203
+matriz: tres, cuatro, seis y ocho.
+
+7
+00:00:25,203 --> 00:00:30,101
+¿Y si agregamos otro vector? Aparece
+un tercer índice: dos matrices que
+
+8
+00:00:30,101 --> 00:00:35,408
+forman un tensor de orden tres. Al
+contraer ese índice con el vector,
+
+9
+00:00:35,408 --> 00:00:37,347
+obtenemos nuevamente una matriz.
+
+10
+00:00:37,347 --> 00:00:42,245
+Pero un tensor geométrico no es solo
+un arreglo. Sus componentes cambian
+
+11
+00:00:42,245 --> 00:00:47,551
+según reglas al cambiar la base. En
+mecánica, el tensor de tensiones da
+
+12
+00:00:47,551 --> 00:00:50,816
+la tracción sobre una superficie con
+normal dada.
+
+13
+00:00:50,816 --> 00:00:55,714
+También describe la inercia y aparece
+en las ecuaciones de fluidos. En
+
+14
+00:00:55,714 --> 00:00:59,229
+inteligencia artificial, se suele
+llamar tensor a arreglos
+
+15
+00:00:59,229 --> 00:01:02,078
+multidimensionales, por ejemplo una
+imagen RGB.
+
+16
+00:01:02,078 --> 00:01:06,568
+En Python, NumPy permite calcular el
+producto tensorial y la contracción
+
+17
+00:01:06,568 --> 00:01:11,058
+con einsum, indicando qué índices se
+multiplican y cuáles se suman.
+
+18
+00:01:11,058 --> 00:01:15,955
+En Octave podemos construir las dos
+capas y contraerlas con una suma
+
+19
+00:01:15,955 --> 00:01:19,652
+ponderada. Mismo resultado en ambos.
+¿Dónde usarías tensores?
