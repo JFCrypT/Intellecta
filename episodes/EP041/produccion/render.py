@@ -1,17 +1,21 @@
 """Deterministic previews and animation frames; only brand image reused."""
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
-import numpy as np, math
+import numpy as np, math, os
 from functools import lru_cache
 from model import M,T,R,Srot
 W,H=1080,1920
 BG='#071c29'; PANEL='#0b2b3c'; GRID='#285264'; WHITE='#f5f2e9'; MUTED='#b5c7d0'; CYAN='#0ed6c2'; AMBER='#ffc66a'; PINK='#ff829b'; GREEN='#85de91'; BLUE='#72bbff'
 HERE=Path(__file__).resolve().parent
 ASSETS=next(p/'assets' for p in (HERE,*HERE.parents) if (p/'assets/identidad/Intellecta_Imagen_Perfil.png').exists())
-FONT=Path('/usr/share/fonts/truetype/artifacts/inter')
+FONT=Path(os.environ.get('INTELLECTA_FONT_DIR','/usr/share/fonts/truetype/artifacts/inter'))
 @lru_cache(None)
 def f(n,b=False,mono=False):
-    p='/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf' if mono else str(FONT/('Inter_700Bold.ttf' if b else 'Inter_400Regular.ttf'))
+    if mono: p=os.environ.get('INTELLECTA_MONO_FONT','/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf')
+    else:
+        names=('Inter_700Bold.ttf','Inter-Bold.ttf','Inter-Bold.otf') if b else ('Inter_400Regular.ttf','Inter-Regular.ttf','Inter-Regular.otf')
+        p=next((str(FONT/n) for n in names if (FONT/n).is_file()),None)
+        if p is None: raise FileNotFoundError('Inter Regular/Bold: configurar INTELLECTA_FONT_DIR')
     return ImageFont.truetype(p,n)
 def tx(d,xy,s,n=36,c=WHITE,b=False,anchor=None,mono=False):
     d.text(xy,str(s),font=f(n,b,mono),fill=c,anchor=anchor)

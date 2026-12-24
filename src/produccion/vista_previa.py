@@ -2,16 +2,13 @@
 import argparse, importlib, subprocess
 from pathlib import Path
 from PIL import ImageDraw
-from src.audio.musica import cortina
-from src.voz.montaje import escribir_wav, SR
 from src.produccion.pipeline import tema_validado
 from src.produccion.temas.rc import txt
 
 def producir(clave, salida):
     tema=tema_validado(clave); r=importlib.import_module(tema.render); salida=Path(salida);salida.mkdir(parents=True,exist_ok=True)
-    wav=salida/'cortina.wav';escribir_wav(wav,cortina(round(r.DURATION*SR))*.075)
     mp4=salida/f'Intellecta_{tema.episodio}_v0.9_previsualizacion.mp4'
-    cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{r.W}x{r.H}','-r','15','-i','-','-i',str(wav),'-vf','fps=30','-c:v','libx264','-preset','ultrafast','-crf','22','-pix_fmt','yuv420p','-threads','3','-c:a','aac','-ar','48000','-b:a','128k','-movflags','+faststart','-shortest',str(mp4)]
+    cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{r.W}x{r.H}','-r','15','-i','-','-vf','fps=30','-c:v','libx264','-preset','ultrafast','-crf','22','-pix_fmt','yuv420p','-threads','3','-an','-movflags','+faststart',str(mp4)]
     p=subprocess.Popen(cmd,stdin=subprocess.PIPE)
     try:
         for j in range(round(r.DURATION*15)):

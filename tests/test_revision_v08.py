@@ -18,8 +18,8 @@ class RevisionV08(unittest.TestCase):
         self.assertEqual(laplace.DURATION,84)
     def test_cortina_reproducible(self):
         self.assertEqual(BPM,128)
-        self.assertTrue(np.array_equal(cortina(48000),cortina(48000)))
-        self.assertTrue(np.isfinite(cortina(48000)).all())
+        with self.assertRaises(RuntimeError): cortina(48000)
+        with self.assertRaises(ValueError): mezclar(np.ones(48000)*.1)
     def test_fotogramas(self):
         for t in (0,15,21,45,57,71.9):
             self.assertEqual(laplace.frame(t).size,(1080,1920))

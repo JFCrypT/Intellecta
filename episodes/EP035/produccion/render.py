@@ -12,7 +12,7 @@ W,H=1080,1920
 BG='#071c29'; PANEL='#0b2b3c'; GRID='#214656'; WHITE='#f5f2e9'; MUTED='#b5c7d0'; CYAN='#0ed6c2'; AMBER='#ffc66a'; PINK='#ff829b'; COLORS=[CYAN,AMBER,PINK]
 HERE=Path(__file__).resolve().parent
 ASSETS=next((p/'assets' for p in HERE.parents if (p/'assets'/'identidad'/'Intellecta_Imagen_Perfil.png').is_file()),HERE.parent/'assets')
-def font(n,b=False):return ImageFont.truetype(str(ASSETS/'fonts'/('Inter-Bold.otf' if b else 'Inter-Regular.otf')),n)
+def font(n,b=False):return ImageFont.truetype(str(Path(os.environ.get('INTELLECTA_FONT_DIR',ASSETS/'fonts'))/('Inter-Bold.otf' if b else 'Inter-Regular.otf')),n)
 def tx(d,xy,s,n=40,c=WHITE,b=False,anchor=None):d.text(xy,s,font=font(n,b),fill=c,anchor=anchor)
 def center(d,y,s,n=45,c=WHITE,b=False):tx(d,(510,y),s,n,c,b,'mt')
 def multiline(d,y,ls,n=44,c=WHITE,b=False,gap=12):
