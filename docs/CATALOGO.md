@@ -1,8 +1,8 @@
-# Catálogo editorial de Intellecta — estado vigente 23/12/2026
+# Catálogo editorial de Intellecta — estado vigente 24/12/2026
 
-29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **4/29 aprobados y publicados en ambos destinos (EP001, EP021, EP014 y EP013)**. Nueve videos aprobados y publicados en ambas redes (EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013 y EP037); lote 01 entregado, lote 02 en 4/5. El material histórico no equivale a versiones definitivas.
+29 episodios con IDs estables. Completar este catálogo inicial es un hito; cada final aprobado se publica automáticamente en los destinos con cuentas e integraciones verificadas, sin esperar al resto. El estado de cada pieza se refiere a su versión vigente. **5/29 aprobados y publicados en ambos destinos (EP001, EP021, EP014, EP013 y EP012)**. Diez videos aprobados y publicados en ambas redes (EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013, EP037 y EP012); lote 01 entregado, lote 02 completo 5/5. El material histórico no equivale a versiones definitivas.
 
-## Prioridad 23/12/2026: EP037 Complejidad computacional publicado en ambas redes. EP012 (Birch–Swinnerton-Dyer) activo, preproducción visual v1.0; CS004 tras los tres videos desde CS019 y luego EP008 → EP038 (AES) → EP039 (Fourier/FFT) → EP040 (Euler/RK4).
+## Prioridad 24/12/2026: EP012 publicado; siguiente CS004 (álgebra de bloques) v2.0 ya aprobado y después EP008 → EP038 (AES) → EP039 (Fourier/FFT) → CS005 → EP040 (Euler/RK4).
 
 ## Orden de producción vigente · 23/12/2026, 06:21 AR
 
@@ -23,7 +23,7 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → 
 | EP009 | Sistemas embebidos | PWM | Ciclo de trabajo | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP010 | Matemáticas | Método de Newton | Aproximación iterativa de raíz | Guion editorial v0.11; render y narración pendientes | Normal |
 | EP011 | Matemáticas / control | Transformada de Laplace | Definición, EDO a álgebra, plano s y frecuencia | Guion vigente y renderer; voz y música pendientes | Alta |
-| EP012 | Matemáticas | Birch y Swinnerton-Dyer | Curvas 32.a3 y 37.a1, rango, conteo modular, función L, anuncio y verificación formal | Preproducción visual v1.0 (7 fotogramas, duración estimada 72,23 s); aprobación visual delegada y cotejo teórico PASS 24/12 09:00 AR; producción habilitada, final pendiente. | Máxima |
+| EP012 | Matemáticas | Birch y Swinnerton-Dyer | Curvas 32.a3 y 37.a1, rango, conteo modular, función L, anuncio y verificación formal | Publicado y QA PASS, 77,77 s, 7 escenas, 20 subtítulos; [IG](https://www.instagram.com/reel/DhVMYX6ve9B/) y [TT](https://www.tiktok.com/@intellecta.knowledge/video/7722844773882629396). | Máxima |
 | EP013 | Matemáticas | Hipótesis de Riemann | Primos, ζ, recta crítica, estimación de primos y anuncio Alpöge/Claude | QA final PASS, 143,77 s; publicado 23/12 en [Instagram](https://www.instagram.com/reel/DhTyz8hSuRK/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722643183577926964); [QA](../episodes/EP013/produccion/pipeline/QA_FINAL_EP013.md), [recibo](../episodes/EP013/produccion/PUBLICACION.json) | Máxima |
 | EP014 | Matemáticas | Navier–Stokes | Ecuación, viscosidad, energía, alternativas C/D y avance de 2026 | QA final PASS, MP4 147,57 s; publicado el 23/12 en [Instagram](https://www.instagram.com/reel/DhTIrkrgZQJ/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722547467320839476); [constancia](../episodes/EP014/produccion/PUBLICACION.json) | Máxima |
 | EP015 | Matemáticas | P vs. NP | Búsqueda frente a verificación | Guion editorial v0.11; render y narración pendientes | Normal |
