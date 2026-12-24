@@ -1,0 +1,31 @@
+{
+  "id": "CS004",
+  "version": "v2.0",
+  "formato": "carrusel de fotos",
+  "cantidad": 4,
+  "aprobacion_visual_ar": "2026-12-23T00:44:52-03:00",
+  "qa_final": "PASS: ZIP testzip, cuatro PNG coinciden exactamente en SHA256 y bytes con APROBACION_VISUAL.json",
+  "publisher": "Buffer Free",
+  "submitted_at_ar": "2026-12-24T11:59:00-03:00",
+  "musica": false,
+  "ai_generated": {
+    "instagram": true,
+    "tiktok": true
+  },
+  "title_tiktok": "Álgebra de bloques: guía de control",
+  "caption": "¿Cómo simplificar un sistema de control sin perder su comportamiento? 📐\n\nIdentificá qué señal entra y cuál querés medir: C(s)/R(s) es el cociente salida/entrada, no una etiqueta fija de cada bloque. Repasá las conexiones en serie y paralelo, la realimentación y cómo reducir un diagrama conservando las equivalencias.\n\nGuardá esta guía para tu próximo ejercicio de control.\n\n#Intellecta #TeoríaDeControl #ÁlgebraDeBloques #Ingeniería #SistemasDeControl",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "verification": "Buffer Sent, Instagram nativo: cuenta, caption, carrusel y AI content",
+    "url": "https://www.instagram.com/p/DhVeTvZEdRs/",
+    "published_at_ar": "2026-12-24T11:59:00-03:00"
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "verification": "Buffer Sent y enlace público, cuatro fotos; no se afirma comprobación nativa",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722885304276831496",
+    "published_at_ar": "2026-12-24T12:01:00-03:00"
+  }
+}
