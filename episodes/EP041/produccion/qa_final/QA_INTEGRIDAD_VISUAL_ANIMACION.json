@@ -1,0 +1,51 @@
+{
+  "frames": [
+    {
+      "scene": 1,
+      "source_sha256": "b8ff2387bdfd2499117faa811df7b18360a9f64b65230940c10d23160016e594",
+      "exact_above_subtitles": true,
+      "motion_pixels": 8386
+    },
+    {
+      "scene": 2,
+      "source_sha256": "cb902ca0925a3e3cb60894d35a14896da89e01cb5cb0dfc35fa5e0e21e1b662f",
+      "exact_above_subtitles": true,
+      "motion_pixels": 50498
+    },
+    {
+      "scene": 3,
+      "source_sha256": "a6467ca7a7edc2871029e2858b957fa78deb117d7863929fa35a363bbeaf36b1",
+      "exact_above_subtitles": true,
+      "motion_pixels": 25474
+    },
+    {
+      "scene": 4,
+      "source_sha256": "5b803e69a4d187787b548f8e698028bf20c48915c0f1d73556cf66aaf88bd942",
+      "exact_above_subtitles": true,
+      "motion_pixels": 2401
+    },
+    {
+      "scene": 5,
+      "source_sha256": "66e03888f81f4cd5359fa1621608d573fc1101e99e38087b11a5e3a1926d1183",
+      "exact_above_subtitles": true,
+      "motion_pixels": 72356
+    },
+    {
+      "scene": 6,
+      "source_sha256": "d297b907e4a5916599bcfec0eb5ac8a28efbb1bc374d5383beaf6f0c51ec37aa",
+      "exact_above_subtitles": true,
+      "motion_pixels": 35314
+    },
+    {
+      "scene": 7,
+      "source_sha256": "13b7be88ef6da71d15335687614f30efce7040949b556b8eb0de4b045a8e955c",
+      "exact_above_subtitles": true,
+      "motion_pixels": 35314
+    }
+  ],
+  "duration_s": 80.36666666666666,
+  "max_cps": 18.75,
+  "max_line_width_px": 799.203125,
+  "max_chars": 41,
+  "subtitles": 23
+}

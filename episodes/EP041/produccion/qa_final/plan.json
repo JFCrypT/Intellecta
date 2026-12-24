@@ -1,0 +1,358 @@
+{
+  "frame_count": 2411,
+  "duration_s": 80.36666666666666,
+  "scene_groups": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6,
+    7,
+    7,
+    7
+  ],
+  "music": "Newer Wave - Kevin MacLeod",
+  "music_source_sections_s": [
+    [
+      67,
+      147.36666666666667
+    ]
+  ],
+  "music_crossfade_s": 0.0,
+  "active_ratio_dB": 22.022798538208008,
+  "max_abs": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 79,
+      "voice_start_s": 0.06,
+      "voice_end_s": 2.52,
+      "text": "¿Una matriz puede describir las tensiones",
+      "sha256": "66743411318622ec9e47ace4cf921b6b63834e05ee4692825d9f0907131df5a8",
+      "lines": [
+        "¿Una matriz puede describir las tensiones"
+      ]
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 79,
+      "last_frame_exclusive": 143,
+      "voice_start_s": 2.6933333333333334,
+      "voice_end_s": 4.613333333333333,
+      "text": "en distintas direcciones de un material?",
+      "sha256": "ab820b41b6b16a5109f341dac37346fdee1a84a61ba12f53dca85a2675ec9bfe",
+      "lines": [
+        "en distintas direcciones de un material?"
+      ]
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 143,
+      "last_frame_exclusive": 230,
+      "voice_start_s": 4.826666666666666,
+      "voice_end_s": 7.546666666666667,
+      "text": "Para entenderlo, empecemos por los tensores.",
+      "sha256": "fc4d054d00afcfe613617b10a7ff22e2f7d29e3b8395fca7719a1fb64b2646e6",
+      "lines": [
+        "Para entenderlo, empecemos",
+        "por los tensores."
+      ]
+    },
+    {
+      "cue": 4,
+      "scene": 1,
+      "first_frame": 230,
+      "last_frame_exclusive": 338,
+      "voice_start_s": 7.726666666666667,
+      "voice_end_s": 11.166666666666668,
+      "text": "Un escalar tiene orden cero; un vector, uno;",
+      "sha256": "7dbbb0938918d135fd49d822470ddf65963c39a72601ffaed32bb6d26123c235",
+      "lines": [
+        "Un escalar tiene orden",
+        "cero; un vector, uno;"
+      ]
+    },
+    {
+      "cue": 5,
+      "scene": 1,
+      "first_frame": 338,
+      "last_frame_exclusive": 455,
+      "voice_start_s": 11.326666666666668,
+      "voice_end_s": 14.946666666666667,
+      "text": "Un tensor de segundo orden puede representarse con una matriz.",
+      "sha256": "6beac71a054133e6cd6e80fd12d678d93abb03a42f9de770a48f89eaec0a405b",
+      "lines": [
+        "Un tensor de segundo orden puede",
+        "representarse con una matriz."
+      ]
+    },
+    {
+      "cue": 6,
+      "scene": 2,
+      "first_frame": 455,
+      "last_frame_exclusive": 589,
+      "voice_start_s": 15.226666666666667,
+      "voice_end_s": 19.526666666666667,
+      "text": "Tomemos dos vectores. Su producto tensorial, o diádico,",
+      "sha256": "aec482a310ae50f6015166913466707462eba07a4e22f1c3fc501e8228bd4b2f",
+      "lines": [
+        "Tomemos dos vectores. Su",
+        "producto tensorial, o diádico,"
+      ]
+    },
+    {
+      "cue": 7,
+      "scene": 2,
+      "first_frame": 589,
+      "last_frame_exclusive": 694,
+      "voice_start_s": 19.69333333333333,
+      "voice_end_s": 23.013333333333332,
+      "text": "multiplica cada componente de un vector por las del otro.",
+      "sha256": "d146827b4a325d9a5937a6cd483b0d2cef211bb03a7ca896373b3c8a5985c872",
+      "lines": [
+        "multiplica cada componente",
+        "de un vector por las del otro."
+      ]
+    },
+    {
+      "cue": 8,
+      "scene": 2,
+      "first_frame": 694,
+      "last_frame_exclusive": 839,
+      "voice_start_s": 23.19333333333333,
+      "voice_end_s": 27.733333333333334,
+      "text": "El resultado es esta matriz: tres, cuatro, seis y ocho.",
+      "sha256": "379b0063f7d9fc9d4e45fb9e54d81509adb38643d332e6b9576c182baf00c03e",
+      "lines": [
+        "El resultado es esta matriz:",
+        "tres, cuatro, seis y ocho."
+      ]
+    },
+    {
+      "cue": 9,
+      "scene": 3,
+      "first_frame": 839,
+      "last_frame_exclusive": 944,
+      "voice_start_s": 28.026666666666664,
+      "voice_end_s": 31.346666666666664,
+      "text": "¿Y si agregamos otro vector? Aparece un tercer índice:",
+      "sha256": "b5a72aab407c90e10f2c952575b4ce8f89b07f5602c4670de2e199fa148d026e",
+      "lines": [
+        "¿Y si agregamos otro vector?",
+        "Aparece un tercer índice:"
+      ]
+    },
+    {
+      "cue": 10,
+      "scene": 3,
+      "first_frame": 944,
+      "last_frame_exclusive": 1025,
+      "voice_start_s": 31.526666666666664,
+      "voice_end_s": 34.04666666666667,
+      "text": "dos matrices que forman un tensor de orden tres.",
+      "sha256": "3e7181fa3c19f26ede2c551fe98afbb47aaf46445d2446fae341d3028d945f38",
+      "lines": [
+        "dos matrices que forman",
+        "un tensor de orden tres."
+      ]
+    },
+    {
+      "cue": 11,
+      "scene": 3,
+      "first_frame": 1025,
+      "last_frame_exclusive": 1121,
+      "voice_start_s": 34.22666666666667,
+      "voice_end_s": 37.14666666666666,
+      "text": "La contracción con el vector nos devuelve una matriz.",
+      "sha256": "91cfcf4c1198b3f94c9561f9484132a54c78fb4f7470f21e6bbc4ee0b2a12de0",
+      "lines": [
+        "La contracción con el vector",
+        "nos devuelve una matriz."
+      ]
+    },
+    {
+      "cue": 12,
+      "scene": 4,
+      "first_frame": 1121,
+      "last_frame_exclusive": 1214,
+      "voice_start_s": 37.42666666666667,
+      "voice_end_s": 40.346666666666664,
+      "text": "Pero un tensor geométrico no es solo un arreglo.",
+      "sha256": "ee8553430c4b9f782334e6e8372de81e3bc2e217a4fe37f6b97e18bc664c4dea",
+      "lines": [
+        "Pero un tensor geométrico",
+        "no es solo un arreglo."
+      ]
+    },
+    {
+      "cue": 13,
+      "scene": 4,
+      "first_frame": 1214,
+      "last_frame_exclusive": 1316,
+      "voice_start_s": 40.52666666666667,
+      "voice_end_s": 43.766666666666666,
+      "text": "Sus componentes cambian según reglas al cambiar la base.",
+      "sha256": "1e1812bb8f3f886d63b168252a0059b68da62cc891070144c843df82aab2f141",
+      "lines": [
+        "Sus componentes cambian",
+        "según reglas al cambiar la base."
+      ]
+    },
+    {
+      "cue": 14,
+      "scene": 4,
+      "first_frame": 1316,
+      "last_frame_exclusive": 1417,
+      "voice_start_s": 43.92666666666667,
+      "voice_end_s": 47.126666666666665,
+      "text": "En mecánica, el tensor de tensiones da la tracción",
+      "sha256": "9ba24f71f265da8e9526710515ab3d363c2f37e3502a7b70b86b96f27a679c2b",
+      "lines": [
+        "En mecánica, el tensor de",
+        "tensiones da la tracción"
+      ]
+    },
+    {
+      "cue": 15,
+      "scene": 4,
+      "first_frame": 1417,
+      "last_frame_exclusive": 1501,
+      "voice_start_s": 47.29333333333334,
+      "voice_end_s": 49.81333333333333,
+      "text": "sobre una superficie con normal unitaria.",
+      "sha256": "d2a829e08ba6d3d4d048bf4be7424a765c26b031c5cb4d46942669b69c4e4017",
+      "lines": [
+        "sobre una superficie con normal unitaria."
+      ]
+    },
+    {
+      "cue": 16,
+      "scene": 5,
+      "first_frame": 1501,
+      "last_frame_exclusive": 1618,
+      "voice_start_s": 50.093333333333334,
+      "voice_end_s": 53.81333333333333,
+      "text": "También describe la inercia y aparece en las ecuaciones de fluidos.",
+      "sha256": "e7f23b42bbef6c5924a026eb53f48670dcde3dc3184ec3aae260f7e5de535ecf",
+      "lines": [
+        "También describe la inercia y",
+        "aparece en las ecuaciones de fluidos."
+      ]
+    },
+    {
+      "cue": 17,
+      "scene": 5,
+      "first_frame": 1618,
+      "last_frame_exclusive": 1773,
+      "voice_start_s": 53.99333333333333,
+      "voice_end_s": 58.97333333333333,
+      "text": "En inteligencia artificial, los arreglos de varias dimensiones se llaman tensores.",
+      "sha256": "3e68251a35aef175a3cf3dc4e952bafd42005e5e89ae5d11a45b13626a5e7c89",
+      "lines": [
+        "En inteligencia artificial, los arreglos",
+        "de varias dimensiones se llaman tensores."
+      ]
+    },
+    {
+      "cue": 18,
+      "scene": 5,
+      "first_frame": 1773,
+      "last_frame_exclusive": 1851,
+      "voice_start_s": 59.160000000000004,
+      "voice_end_s": 61.480000000000004,
+      "text": "por ejemplo una imagen RGB.",
+      "sha256": "f25d82d6e482e9557b524de58ce8c957202258e244b439b8b54f4c3eb605ea0e",
+      "lines": [
+        "por ejemplo una imagen RGB."
+      ]
+    },
+    {
+      "cue": 19,
+      "scene": 6,
+      "first_frame": 1851,
+      "last_frame_exclusive": 2013,
+      "voice_start_s": 61.760000000000005,
+      "voice_end_s": 67.0,
+      "text": "En Python, NumPy permite calcular el producto tensorial y la contracción",
+      "sha256": "664423152c9cc088362f4bb63a38bf60ad89e1ae47ee2ac4c60a9b804bebea90",
+      "lines": [
+        "En Python, NumPy permite calcular",
+        "el producto tensorial y la contracción"
+      ]
+    },
+    {
+      "cue": 20,
+      "scene": 6,
+      "first_frame": 2013,
+      "last_frame_exclusive": 2142,
+      "voice_start_s": 67.16,
+      "voice_end_s": 71.17999999999999,
+      "text": "con la suma de Einstein, que indica qué índices quedan y cuáles se suman.",
+      "sha256": "fef55dd4d153c22c34ee6a1fd6664de73f819a023a6b0028d4fde169b34aa577",
+      "lines": [
+        "con la suma de Einstein, que indica",
+        "qué índices quedan y cuáles se suman."
+      ]
+    },
+    {
+      "cue": 21,
+      "scene": 7,
+      "first_frame": 2142,
+      "last_frame_exclusive": 2223,
+      "voice_start_s": 71.46000000000001,
+      "voice_end_s": 74.0,
+      "text": "En Octave podemos construir las dos capas",
+      "sha256": "7bad2ea54c298000b331d9c8641537acf2ca19b368305acdc9d86c8d54771631",
+      "lines": [
+        "En Octave podemos",
+        "construir las dos capas"
+      ]
+    },
+    {
+      "cue": 22,
+      "scene": 7,
+      "first_frame": 2223,
+      "last_frame_exclusive": 2299,
+      "voice_start_s": 74.16,
+      "voice_end_s": 76.52,
+      "text": "y contraerlas con una suma ponderada.",
+      "sha256": "4b25da9bf616190458fad66bd75f4148644ee2ec7a1dac3f7d5cd9e60a3ad179",
+      "lines": [
+        "y contraerlas con una suma ponderada."
+      ]
+    },
+    {
+      "cue": 23,
+      "scene": 7,
+      "first_frame": 2299,
+      "last_frame_exclusive": 2411,
+      "voice_start_s": 76.69333333333334,
+      "voice_end_s": 80.13333333333334,
+      "text": "Mismo resultado en ambos. ¿Dónde usarías tensores?",
+      "sha256": "cec7922b020819d066175aecfeca42330350f119a6d214eb2b0c6586829822a5",
+      "lines": [
+        "Mismo resultado en ambos.",
+        "¿Dónde usarías tensores?"
+      ]
+    }
+  ]
+}

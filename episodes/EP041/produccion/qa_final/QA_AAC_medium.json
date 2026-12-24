@@ -1,0 +1,20 @@
+[
+  {
+    "cue": 13,
+    "expected": "Sus componentes cambian según reglas al cambiar la base.",
+    "observed": "Sus componentes cambian según reglas al cambiar la base.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 14,
+    "expected": "En mecánica, el tensor de tensiones da la tracción",
+    "observed": "En mecánica, el tensor de tensiones da la tracción.",
+    "similarity": 1.0
+  },
+  {
+    "cue": 16,
+    "expected": "También describe la inercia y aparece en las ecuaciones de fluidos.",
+    "observed": "también describe la inercia y aparece en las ecuaciones de fluidos.",
+    "similarity": 1.0
+  }
+]

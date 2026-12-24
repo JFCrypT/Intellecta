@@ -1,6 +1,9 @@
 # Operación y validación remotas
 
-**Vigente 24/12/2026, 12:55 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 10 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores v1.1 aprobado visualmente 12:12 AR; voz/QA en curso, no iniciar EP008. Lotes 01 y 02 entregados, Drive privado pendiente de autorización de cuenta.
+**Archivo audiovisual vigente (24/12/2026, 14:14 AR):** Google Drive privado de Intellecta conectado y verificado: 10 MP4, 7 cheat sheets (50 PNG), 60/60 SHA-256, tamaño y propietario comprobados, organizados por ID y tema. Por decisión del propietario del 24/12 a las 10:13 AR, se sustituye la entrega por lotes ZIP por subida individual de cada MP4 o carrusel PNG apenas se confirme publicado en ambas plataformas. Verificar cuenta, carpeta, hash, tamaño, ausencia de duplicados y permisos privados; conservar recibo. Si falla acceso o subida, guardar el original privado y reintentar sin declarar entregado. No crear nuevos lotes ZIP por rutina. Conservar los lotes 01 y 02 históricos. Git sigue reservado para código/documentación y los IDs de Drive se guardan en privado. El usuario puede hacer `git pull --ff-only origin main` cuando quiera actualizar sus fuentes. Mantener cadencia 3+1 y resumen semanal.
+
+
+**Vigente 24/12/2026, 12:55 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 10 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores v1.1 QA final PASS, MP4 entregado, TikTok publicado 14:17 AR e Instagram aún procesando; no iniciar EP008 ni archivar EP041 hasta confirmación de ambos. Lotes 01 y 02 entregados (históricos), Drive privado operativo y verificado.
 
 
 ## Operación vigente · 23/12/2026
@@ -114,22 +117,12 @@ python -m uvicorn src.operacion.dashboard:desde_entorno --factory --host 127.0.0
 
 La prueba histórica usó acceso de loopback o privado y datos ficticios; `scripts.verificar_dashboard` no habilita el panel ni reemplaza QA de un episodio. Los recibos de la cola SQLite son simulados. Se conserva el diseño del formulario sin worker temático general conectado; ver [pedidos prioritarios](PEDIDOS_PRIORITARIOS.md).
 
-## Entregas de lotes y sincronización local
+## Archivo privado y sincronización local
 
-- Entregar por vía privada un ZIP en cuanto se aprueben cinco nuevos episodios finales. Al completar el hito de los 29 IDs originales, entregar en un ZIP únicamente el remanente real todavía no entregado, si lo hay; no forzar cuatro ni duplicar. Los adicionales aprobados cuentan para el lote, no para el hito 29/29. El resumen semanal de producción, publicaciones y métricas no adjunta otro ZIP con los mismos episodios.
-- El ZIP solo lleva medios, recursos audiovisuales y evidencia del lote bajo `episodes/EPxxx/final/`. No incluye código, borradores, modelos ni archivos de entregas anteriores.
-- Antes de enviar, verificar integridad, ausencia de rutas inseguras, contenido esperado y SHA-256. Registrar IDs de episodios y de entrega, hashes y constancia de envío para evitar duplicados. No forzar la inclusión de archivos de `final/` con `git add -f`; el contenido versionado llega por GitHub.
-- Al entregar, identificar el nombre exacto del ZIP real. El propietario puede actualizar su copia y abrir ese ZIP desde la raíz del proyecto, sin sobrescribir archivos locales. Después de descargarlo, reemplazar el valor de `ZIP_DESCARGADO` por la ruta absoluta real del archivo: usar `$HOME/Descargas`, `$HOME/Downloads` u otra carpeta solo si ahí se guardó. Si `git pull` no puede avanzar limpiamente, detenerse y no forzar un merge ni descomprimir.
-
-```bash
-ZIP_DESCARGADO="/ruta/real/al/archivo-que-descargaste.zip"
-test -f "$ZIP_DESCARGADO" &&
-  cd "$HOME/Documents/Proyectos/Intellecta" &&
-  git pull --ff-only origin main &&
-  unzip -n "$ZIP_DESCARGADO" -d .
-```
-
-La descarga y descompresión son para revisión y resguardo; la producción sigue online.
+- Tras publicación confirmada en ambas redes, comprobar el perfil de Google Drive y localizar o crear la carpeta del ID/tema dentro de Videos o Cheat sheets. No crear duplicados: listar y cotejar nombre, tipo y SHA-256 del archivo aprobado.
+- Subir solo el MP4 final o PNG del carrusel publicado, verificar tamaño, SHA-256, carpeta y permiso exclusivamente privado; mantener un índice de recibos. Ante un fallo, preservar el original y reintentar de forma acotada, sin afirmar entrega ni republicar.
+- El 24/12 se migraron los recursos ya publicados: 10 MP4 y 50 PNG, todos verificados. Lotes 01 y 02 quedan como históricos; sin nuevos ZIP por lote.
+- Git conserva código y documentación. Para sincronizar el repositorio local, desde la raíz ejecutar `git pull --ff-only origin main`; descargar recursos individuales desde Drive si se desea copia local. Ante conflicto detenerse, no forzar reset ni merge.
 
 ## Operación de piezas gráficas: 3 videos + 1 cheat sheet
 

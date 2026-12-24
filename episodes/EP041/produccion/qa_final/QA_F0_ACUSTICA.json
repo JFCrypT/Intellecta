@@ -1,0 +1,143 @@
+{
+  "rows": [
+    {
+      "cue": 1,
+      "frames_voiced": 50,
+      "median_f0_hz": 131.87211303323974,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 2,
+      "frames_voiced": 48,
+      "median_f0_hz": 131.5078364258692,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 3,
+      "frames_voiced": 61,
+      "median_f0_hz": 129.03225806451613,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 4,
+      "frames_voiced": 54,
+      "median_f0_hz": 133.70577281191805,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 5,
+      "frames_voiced": 90,
+      "median_f0_hz": 119.70149253731344,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 6,
+      "frames_voiced": 88,
+      "median_f0_hz": 137.93103448275863,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 7,
+      "frames_voiced": 73,
+      "median_f0_hz": 114.28571428571429,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 8,
+      "frames_voiced": 65,
+      "median_f0_hz": 123.07692307692308,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 9,
+      "frames_voiced": 65,
+      "median_f0_hz": 137.93103448275863,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 10,
+      "frames_voiced": 46,
+      "median_f0_hz": 99.37930797983608,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 11,
+      "frames_voiced": 81,
+      "median_f0_hz": 131.86813186813185,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 12,
+      "frames_voiced": 74,
+      "median_f0_hz": 121.51976618981695,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 13,
+      "frames_voiced": 73,
+      "median_f0_hz": 125.0,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 14,
+      "frames_voiced": 60,
+      "median_f0_hz": 123.39413164155432,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 15,
+      "frames_voiced": 57,
+      "median_f0_hz": 116.50485436893204,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 16,
+      "frames_voiced": 79,
+      "median_f0_hz": 111.11111111111111,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 17,
+      "frames_voiced": 109,
+      "median_f0_hz": 142.01183431952663,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 18,
+      "frames_voiced": 62,
+      "median_f0_hz": 146.34690462911323,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 19,
+      "frames_voiced": 103,
+      "median_f0_hz": 122.44897959183673,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 20,
+      "frames_voiced": 87,
+      "median_f0_hz": 108.5972850678733,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 21,
+      "frames_voiced": 42,
+      "median_f0_hz": 120.0,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 22,
+      "frames_voiced": 62,
+      "median_f0_hz": 125.6544502617801,
+      "peak": 0.89996337890625
+    },
+    {
+      "cue": 23,
+      "frames_voiced": 62,
+      "median_f0_hz": 124.05171492680842,
+      "peak": 0.89996337890625
+    }
+  ],
+  "method": "Autocorrelaci\u00f3n corta, 50 ms; estimador exploratorio F0, no certifica g\u00e9nero ni acento."
+}

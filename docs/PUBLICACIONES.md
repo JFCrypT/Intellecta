@@ -1,6 +1,6 @@
 # Publicaciones verificadas de Intellecta
 
-**Vigente 24/12/2026, 12:55 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 10 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores v1.1 aprobado visualmente 12:12 AR; voz/QA en curso, no iniciar EP008. Lotes 01 y 02 entregados, Drive privado pendiente de autorización de cuenta.
+**Vigente 24/12/2026, 12:55 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 10 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores v1.1 QA final PASS, MP4 entregado, TikTok publicado 14:17 AR e Instagram aún procesando; no iniciar EP008 ni archivar EP041 hasta confirmación de ambos. Lotes 01 y 02 entregados (históricos), Drive privado operativo y verificado.
 
 **Destinos exclusivos:** Instagram Reels y TikTok, ambos `@intellecta.knowledge`. Publicación de episodios aprobados mediante Buffer Free; una pieza por destino, con clave episodio/plataforma y comprobación previa a reintentos. La bienvenida inaugural es un recurso de marca independiente, no un episodio del catálogo.
 
@@ -100,3 +100,7 @@ Un envío por destino; Buffer Free Sent34, Queue0, Drafts0. [Recibos](../episode
 ## CS004 Álgebra de bloques · 24/12/2026
 
 [Recibo por plataforma](../cheatsheets/CS004/PUBLICACION.json). Envío único 11:59; Instagram Sent 11:59, verificación nativa 12:01 con AI content. TikTok Sent 12:01, enlace de Buffer. Cuatro PNG v2.0 exactos, sin música por decisión vigente. **Histórico: retirada y reemplazada por v2.1 a las 12:53 AR, enlaces vigentes en recibo.** No reenviar.
+
+## EP041 Tensores · 24/12/2026
+
+MP4 de 80,37 s QA final PASS, entregado. Envío único a TikTok+Instagram 14:17 AR; TikTok Studio Everyone, [URL](https://www.tiktok.com/@intellecta.knowledge/video/7722920844413963572); Instagram aún en Sending. No duplicar; esperar confirmación y archivar en Drive privado. [Registro provisional](../episodes/EP041/produccion/PUBLICACION.json).

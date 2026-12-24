@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "aprobacion_visual": "2026-12-24T12:12:04-03:00",
+  "video_sha256": "189b6e08f80bc8afe806cf05a710636bae9aa6d582faf9bf3ed0df98c4739a11",
+  "bytes": 2599104,
+  "duration_s": 80.366667,
+  "frames": 2411,
+  "h264_aac": "1080x1920 30fps H264/AAC mono 48 kHz",
+  "ffmpeg_decode": "PASS",
+  "source_voice": "Orpheus Rioplatense 1795 male seed123; 23/23 exact in small or medium",
+  "aac_asr": "20/23 exact small, 3/3 discrepant exact medium (13,14,16)",
+  "visual": "7/7 approved above subtitle area exact; subtitles 23, max 18.75 CPS and 41 chars; decoded MAE 0.98–1.58; visual inspection PASS",
+  "audio": "-20.3 LUFS, -1.9 dBTP, stems ratio 22.02 dB; AAC min corr .9991; DNSMOS SIG3.59 BAK3.05 OVRL2.79 vs degraded 1.64; F0 medians 99.4–146.3 Hz; CLAP 6/6 male narrator with electronic bg, 6/6 isolated music synthwave; model incorrectly labeled isolated voice as mixed so no claim that this classifier proves absence of music or accent. No human listening; approved voice preset, observed Spanish, prior identity retained.",
+  "music": "Newer Wave, Kevin MacLeod; existing authorized Library audio excerpt 67–147.367s, CC BY 4.0 attribution on end frame, title/author caption, rotation after nine different tracks; no new music generated.",
+  "theory": "PASS, previously verified ETH MIT UC Davis NumPy and Octave; no change of scientific content.",
+  "publication": "not yet"
+}
