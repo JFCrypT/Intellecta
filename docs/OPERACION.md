@@ -1,5 +1,8 @@
 # Operación y validación remotas
 
+**Vigente 24/12/2026, 12:55 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 10 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores v1.1 aprobado visualmente 12:12 AR; voz/QA en curso, no iniciar EP008. Lotes 01 y 02 entregados, Drive privado pendiente de autorización de cuenta.
+
+
 ## Operación vigente · 23/12/2026
 
 **Duración editorial vigente (23/12/2026, 23:46 AR):** por indicación del propietario, EP037 (172,37 s) se conserva publicado tal como está; no recortarlo, borrarlo ni republicarlo. Desde EP012 y para los próximos videos, apuntar a 60–90 s; una pieza más corta es válida cuando explica toda la idea sin relleno. Reservar hasta 120 s únicamente para temas especialmente complejos y justificados. Planificar la duración en guion y storyboard, incluyendo pausas y tiempo de lectura, y comprobarla en el MP4 final antes de aprobar/publicar. Si excede 120 s, simplificar el alcance o dividir en partes, volver a mostrar fotogramas si cambia el contenido o el diseño; no acelerar artificialmente la voz ni sacrificar rigor. Esta decisión prevalece sobre las pautas históricas de duración. Mantener cadencia 3+1 y controles vigentes.
