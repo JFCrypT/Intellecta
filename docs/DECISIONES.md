@@ -237,3 +237,9 @@ Fuentes verificadas: [Meta Content Publishing](https://developers.facebook.com/d
 ## 24/12/2026 · EP012 aprobado para producción
 
 24/12/2026, 08:59:58 AR: el propietario delegó el visto bueno visual de EP012 v1.0 condicionado a la revisión teórica final. Condición satisfecha a las 09:00 AR: aprobado para producción de los siete fotogramas exactos del manifiesto FOTOGRAMAS_SHA256.txt, sin aprobar todavía el MP4. Cotejo Wiles/Clay, LMFDB, historial OpenAI y Sutherland/MIT actualizado 24/12. No iniciar otra pieza hasta QA y publicación.
+
+
+## 24/12/2026 · Cierre EP012 y lote 02
+
+**Vigente 24/12/2026, 09:25 AR:** diez videos aprobados y publicados en ambas redes (5/29 originales). EP012 (Birch–Swinnerton-Dyer) 77,77 s, QA integral PASS, MP4 entregado al propietario y publicación confirmada: [Instagram](https://www.instagram.com/reel/DhVMYX6ve9B/) Sent 09:24 y verificado nativamente, [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722844773882629396) Sent 09:23 con enlace verificado por Buffer. Lote 02 completo 5/5 (EP036, EP014, EP013, EP037 y EP012), ZIP único generado y verificado; no repetir medios del lote 01. Próxima pieza CS004 álgebra de bloques v2.0, cuatro imágenes ya aprobadas, sin música; después EP008 Diffie–Hellman y el itinerario vigente. No duplicar EP012.
+El ZIP contiene cinco videos, recursos y manifiesto bajo episodes/ID/final, 94.391.684 bytes, SHA256 965aafcafe87d9302b4e5610e263858219d954277d4c73346e2b50a44c563e4a. Decodificación de 5/5 MP4 y testzip PASS; cero medios en Git.
