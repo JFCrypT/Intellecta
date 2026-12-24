@@ -54,3 +54,9 @@ Música: *Brain Dance*, Kevin MacLeod (incompetech.com), ISRC USUAN2300006, [fue
 - **Fuente:** [ficha oficial](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300007); [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Cambios:** fragmento desde 8 s, recorte, atenuación, fundidos y mezcla con voz. Atribución en escena 10 y título/autor en descripción. SHA-256 de fuente: d329666f15f516b8742532d9dc45309e2019cc1505d4636fdadb7bf6000a8d5c.
 - Fuentes científicas: [NIST DADS y MIT OCW](episodes/EP037/produccion/FUENTES.md). Guion, modelo y visuales originales.
+
+
+## EP012 · Birch–Swinnerton-Dyer
+
+- **Música:** *Eighties Action* (ISRC USUAN1100243), Kevin MacLeod (incompetech.com), [fuente oficial](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100243), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Archivo existente autorizado, recortes 30–78 y 100–140 s con crossfade 0,45 s y adaptación de duración, nivel y mezcla. Atribución en cierre. No usada en episodios anteriores.
+- [Fuentes científicas](episodes/EP012/produccion/FUENTES.md), [QA final](episodes/EP012/produccion/pipeline/QA_FINAL_EP012.md). Voz Orpheus Rioplatense 1795 male, cuantización Q4_K_M, misma configuración documentada en EP001.

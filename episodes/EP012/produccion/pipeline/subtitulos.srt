@@ -1,0 +1,96 @@
+1
+00:00:00,000 --> 00:00:04,500
+¿Cómo sabés si una ecuación tiene
+infinitas soluciones racionales, sin
+
+2
+00:00:04,500 --> 00:00:07,400
+encontrarlas una por
+una? Esa es la pregunta
+
+3
+00:00:07,400 --> 00:00:09,967
+de esta famosa conjetura matemática.
+
+4
+00:00:09,967 --> 00:00:13,767
+Mirá estas curvas
+elípticas. La primera tiene
+
+5
+00:00:13,767 --> 00:00:18,433
+cuatro puntos racionales, incluyendo
+el infinito. Su rango es cero.
+
+6
+00:00:18,433 --> 00:00:22,467
+En la segunda, sumar repetidamente
+un punto generador produce infinitos
+
+7
+00:00:22,467 --> 00:00:26,600
+puntos. El rango cuenta a los
+generadores independientes de orden
+
+8
+00:00:26,600 --> 00:00:28,667
+infinito. Acá vale uno.
+
+9
+00:00:28,667 --> 00:00:32,867
+La sorpresa: al contar puntos
+módulo distintos primos de buena
+
+10
+00:00:32,867 --> 00:00:37,033
+reducción construimos los factores
+de la función L de la curva.
+
+11
+00:00:37,033 --> 00:00:41,267
+La conjetura afirma que el rango
+coincide con el orden de anulación de
+
+12
+00:00:41,267 --> 00:00:47,933
+esa función en s igual a uno. En la
+primera curva, L es distinta de cero.
+
+13
+00:00:47,933 --> 00:00:50,533
+En la segunda, la función
+tiene un cero simple.
+
+14
+00:00:50,533 --> 00:00:55,300
+El diecinueve de diciembre de dos
+mil veintiséis, OpenAI publicó una
+
+15
+00:00:55,300 --> 00:00:59,967
+propuesta de demostración de la
+igualdad de rangos. Andrew Sutherland
+
+16
+00:00:59,967 --> 00:01:04,567
+del MIT reportó ocho
+verificaciones exitosas
+
+17
+00:01:04,567 --> 00:01:06,433
+del enunciado con Lean.
+
+18
+00:01:06,433 --> 00:01:10,267
+La fórmula refinada completa no
+queda demostrada en general.
+
+19
+00:01:10,267 --> 00:01:13,967
+El Instituto Clay mantiene el
+problema activo. ¿Te sorprende
+
+20
+00:01:13,967 --> 00:01:17,767
+que los conteos módulo primos
+revelen la estructura racional?

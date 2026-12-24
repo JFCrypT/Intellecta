@@ -1,0 +1,104 @@
+[
+  {
+    "cue": 2,
+    "original": "encontrarlas una por una? Esa es la pregunta detrás de Birch y",
+    "new": "encontrarlas una por una? Esa es la pregunta",
+    "why": "Reagrupar sin cambiar la afirmación científica; ASR pequeño y mediano detectaron fallas en palabras puntuales."
+  },
+  {
+    "cue": 3,
+    "original": "Swinnerton-Dyer.",
+    "new": "de Birch y Swinnerton-Dyer.",
+    "why": "Reagrupar sin cambiar la afirmación científica; ASR pequeño y mediano detectaron fallas en palabras puntuales."
+  },
+  {
+    "cue": 4,
+    "original": "Mirá estas curvas elípticas. La primera tiene solo cuatro puntos",
+    "new": "Mirá estas curvas elípticas. La primera tiene",
+    "why": "Reagrupar sin cambiar la afirmación científica; ASR pequeño y mediano detectaron fallas en palabras puntuales."
+  },
+  {
+    "cue": 5,
+    "original": "racionales, incluyendo el punto del infinito. Su rango es cero.",
+    "new": "cuatro puntos racionales, incluyendo el infinito. Su rango es cero.",
+    "why": "Reagrupar sin cambiar la afirmación científica; ASR pequeño y mediano detectaron fallas en palabras puntuales."
+  },
+  {
+    "cue": 7,
+    "original": "puntos. El rango cuenta los generadores independientes de orden",
+    "new": "puntos. El rango cuenta a los generadores independientes de orden",
+    "why": "ASR small y medium confirman la preposición a; transcripción literal."
+  },
+  {
+    "cue": 16,
+    "original": "del MIT reportó ocho verificaciones exitosas en Lean para ese",
+    "new": "del MIT reportó ocho verificaciones exitosas",
+    "why": "Reformular límites de frase; ASR detectó errores fonéticos en Lean/Clay y primos. Se conserva el significado."
+  },
+  {
+    "cue": 17,
+    "original": "enunciado.",
+    "new": "en Lean para ese enunciado.",
+    "why": "Reformular límites de frase; ASR detectó errores fonéticos en Lean/Clay y primos. Se conserva el significado."
+  },
+  {
+    "cue": 18,
+    "original": "La fórmula refinada completa no queda demostrada en general, y Clay",
+    "new": "La fórmula refinada completa no queda demostrada en general.",
+    "why": "Reformular límites de frase; ASR detectó errores fonéticos en Lean/Clay y primos. Se conserva el significado."
+  },
+  {
+    "cue": 19,
+    "original": "mantiene el problema activo. ¿Te sorprende que contar puntos módulo",
+    "new": "El Instituto Clay mantiene el problema activo. ¿Te sorprende",
+    "why": "Reformular límites de frase; ASR detectó errores fonéticos en Lean/Clay y primos. Se conserva el significado."
+  },
+  {
+    "cue": 20,
+    "original": "primos revele la estructura de las soluciones racionales?",
+    "new": "que contar puntos módulo primos revele la estructura racional?",
+    "why": "Reformular límites de frase; ASR detectó errores fonéticos en Lean/Clay y primos. Se conserva el significado."
+  },
+  {
+    "cue": 3,
+    "original": "de Birch y Swinnerton-Dyer.",
+    "new": "de esta famosa conjetura matemática.",
+    "why": "Nombres permanecen exactos en título. Ambas retomas de nombres tienen pronunciación no confirmada por ASR; evitar pronunciar incorrectamente y mantener tesis."
+  },
+  {
+    "cue": 16,
+    "original": "del MIT reportó ocho verificaciones exitosas",
+    "new": "del MIT reportó ocho verificaciones exitosas",
+    "why": "Usar pronunciación de sigla comprobada en toma original; ASR small confundió sigla directa."
+  },
+  {
+    "cue": 17,
+    "original": "en Lean para ese enunciado.",
+    "new": "del enunciado con Lean.",
+    "why": "Acortar frase y dejar el nombre al final con separación clara; nombre visual intacto."
+  },
+  {
+    "cue": 20,
+    "original": "que contar puntos módulo primos revele la estructura racional?",
+    "new": "que los conteos módulo primos revelen la estructura racional?",
+    "why": "Mantener pregunta, concordancia plural y misma afirmación; dos ASR discrepan en forma verbal anterior."
+  },
+  {
+    "cue": 12,
+    "original": "esa función en s igual a uno. En la primera curva no se anula; en la",
+    "new": "esa función en s igual a uno. En la primera curva, L es distinta de cero.",
+    "why": "AAC real: dos ASR y residual confundieron se anula por elisión de vocal. Enunciado equivalente explícito, mismos fotogramas."
+  },
+  {
+    "cue": 13,
+    "original": "segunda tiene un cero simple.",
+    "new": "En la segunda, L tiene un cero simple.",
+    "why": "AAC real: dos ASR y residual confundieron se anula por elisión de vocal. Enunciado equivalente explícito, mismos fotogramas."
+  },
+  {
+    "cue": 13,
+    "original": "En la segunda, L tiene un cero simple.",
+    "new": "En la segunda, la función tiene un cero simple.",
+    "why": "Evitar homofonía de la letra L pronunciada ele y pronombre él; contenido idéntico."
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "cue": 6,
+    "exp": "En la segunda, sumar repetidamente un punto generador produce infinitos",
+    "obs": "En la segunda, sumar repetidamente un punto generador produce infinitos.",
+    "exact": true,
+    "dur_s": 4.033375
+  },
+  {
+    "cue": 9,
+    "exp": "La sorpresa: al contar puntos módulo distintos primos de buena",
+    "obs": "La sorpresa, al contar puntos módulo distintos primos de buena.",
+    "exact": true,
+    "dur_s": 4.2
+  },
+  {
+    "cue": 11,
+    "exp": "La conjetura afirma que el rango coincide con el orden de anulación de",
+    "obs": "La conjetura afirma que el rango coincide con el orden de anulación D.",
+    "exact": false,
+    "dur_s": 4.233375
+  },
+  {
+    "cue": 17,
+    "exp": "del enunciado con Lean.",
+    "obs": "del enunciado con Lin.",
+    "exact": true,
+    "dur_s": 1.866625
+  },
+  {
+    "cue": 18,
+    "exp": "La fórmula refinada completa no queda demostrada en general.",
+    "obs": "La fórmula refinada completa no queda demostrada en general.",
+    "exact": true,
+    "dur_s": 3.833375
+  },
+  {
+    "cue": 19,
+    "exp": "El Instituto Clay mantiene el problema activo. ¿Te sorprende",
+    "obs": "El Instituto Clay mantiene el problema activo. ¿Te sorprende?",
+    "exact": true,
+    "dur_s": 3.7
+  },
+  {
+    "cue": 20,
+    "exp": "que los conteos módulo primos revelen la estructura racional?",
+    "obs": "¿Que los conteos módulo primos revelen la estructura racional?",
+    "exact": true,
+    "dur_s": 3.8
+  }
+]

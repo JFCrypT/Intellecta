@@ -1,0 +1,51 @@
+{
+  "frames": [
+    {
+      "scene": 1,
+      "source_sha256": "595800ff2fe3f60d81ee651b0959d3d3a93e876502d9058d5c581c32ed9fe97e",
+      "exact_above_subtitles": true,
+      "motion_pixels": 1535
+    },
+    {
+      "scene": 2,
+      "source_sha256": "2f5d2aea90dfac75fcea378a2e63d8b104aef111f3cd924017bc035ee1815148",
+      "exact_above_subtitles": true,
+      "motion_pixels": 1095
+    },
+    {
+      "scene": 3,
+      "source_sha256": "fd0c369aa05c54372195e9dd8bb5ebed6dc09d86f74c274b1ffaaf24c2f8d7ab",
+      "exact_above_subtitles": true,
+      "motion_pixels": 2183
+    },
+    {
+      "scene": 4,
+      "source_sha256": "34eadc159040dc49dcc698ed83b6407fe9d9eb5c0f19e64a40cacb3b69ea28ab",
+      "exact_above_subtitles": true,
+      "motion_pixels": 2443
+    },
+    {
+      "scene": 5,
+      "source_sha256": "ff55fa769d3f6f68e5a32dc6e91ab36e6b258266e833a094628e5bd0bcce09e7",
+      "exact_above_subtitles": true,
+      "motion_pixels": 7676
+    },
+    {
+      "scene": 6,
+      "source_sha256": "2c83efaf64b9301d3da9cf2dc1d4afc42a36200e614ca0e313ecbf854bd3f957",
+      "exact_above_subtitles": true,
+      "motion_pixels": 23226
+    },
+    {
+      "scene": 7,
+      "source_sha256": "2c9d9aafe2d178dfb02cabcf67e0ae66222f5412b1bc77ee1d1fda42c9cdbfb2",
+      "exact_above_subtitles": true,
+      "motion_pixels": 6246
+    }
+  ],
+  "duration_s": 77.76666666666667,
+  "max_cps": 18.076923076923077,
+  "max_line_width_px": 784.703125,
+  "max_chars": 37,
+  "subtitles": 20
+}
