@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:04,250
+La transformada de Laplace permite
+resolver modelos diferenciales mediante
+
+2
+00:00:04,250 --> 00:00:09,389
+operaciones algebraicas. Apliquémosla a
+un circuito RC sometido a un escalón.
+
+3
+00:00:09,389 --> 00:00:14,973
+La entrada es un volt y el capacitor
+está descargado inicialmente. La
+
+4
+00:00:14,973 --> 00:00:20,557
+corriente depende de la derivada de su
+tensión. Así obtenemos una ecuación
+
+5
+00:00:20,557 --> 00:00:22,585
+diferencial de primer orden.
+
+6
+00:00:22,585 --> 00:00:28,169
+Transformamos cada término. La derivada
+se convierte en ese por la transformada
+
+7
+00:00:28,169 --> 00:00:33,753
+menos el valor inicial. En nuestro
+ejemplo, ese segundo término vale cero.
+
+8
+00:00:33,753 --> 00:00:38,003
+Ahora despejamos la salida
+algebraicamente. La entrada escalón se
+
+9
+00:00:38,003 --> 00:00:43,142
+transforma en uno sobre ese. La
+transferencia del circuito separa el
+
+10
+00:00:43,142 --> 00:00:45,615
+comportamiento dinámico de la entrada.
+
+11
+00:00:45,615 --> 00:00:49,421
+La descomposición en fracciones
+parciales permite aplicar pares
+
+12
+00:00:49,421 --> 00:00:54,116
+elementales. Al invertir Laplace resulta
+una constante menos una exponencial
+
+13
+00:00:54,116 --> 00:00:55,616
+decreciente.
+
+14
+00:00:55,616 --> 00:01:01,200
+Comprobamos valores inicial, final y
+constante de tiempo. Al cabo de una
+
+15
+00:01:01,200 --> 00:01:07,228
+constante de tiempo la tensión llega al
+sesenta y tres por ciento. La
+
+16
+00:01:07,228 --> 00:01:10,617
+transformada nos ahorró resolver la
+diferencial directamente.

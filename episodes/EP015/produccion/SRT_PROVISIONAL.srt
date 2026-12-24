@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:04,681
+Encontrar una respuesta y comprobarla
+parecen tareas diferentes. La pregunta P
+
+2
+00:00:04,681 --> 00:00:09,362
+versus NP intenta establecer si esa
+diferencia es fundamental para ciertos
+
+3
+00:00:09,362 --> 00:00:10,962
+problemas de decisión.
+
+4
+00:00:10,962 --> 00:00:15,643
+Imaginemos seis ciudades conectadas por
+caminos. Preguntamos si existe una ruta
+
+5
+00:00:15,643 --> 00:00:21,175
+que visite cada ciudad exactamente una
+vez, sin saltos entre ciudades que no
+
+6
+00:00:21,175 --> 00:00:22,775
+estén conectadas.
+
+7
+00:00:22,775 --> 00:00:29,158
+Alguien propone la secuencia A, B, C, D,
+E, F. Comprobamos que todas las ciudades
+
+8
+00:00:29,158 --> 00:00:33,839
+son distintas y que cinco aristas
+consecutivas existen. Eso es un
+
+9
+00:00:33,839 --> 00:00:35,439
+certificado.
+
+10
+00:00:35,439 --> 00:00:39,772
+Buscarlo enumerando todos los órdenes
+podría explorar hasta setecientas veinte
+
+11
+00:00:39,772 --> 00:00:43,605
+permutaciones. Pero esa estrategia
+ingenua no demuestra que cualquier
+
+12
+00:00:43,605 --> 00:00:46,158
+algoritmo tenga que ser tan lento.
+
+13
+00:00:46,158 --> 00:00:51,690
+P es la clase de problemas de decisión
+resolubles en tiempo polinómico. NP
+
+14
+00:00:51,690 --> 00:00:55,968
+admite certificados de tamaño polinómico
+verificables en tiempo polinómico. P
+
+15
+00:00:55,968 --> 00:00:57,670
+está contenida en NP.
+
+16
+00:00:57,670 --> 00:01:02,351
+El problema del milenio pregunta si
+ambas clases coinciden. El camino
+
+17
+00:01:02,351 --> 00:01:06,606
+hamiltoniano es NP completo: si pudiera
+decidirse en tiempo polinómico,
+
+18
+00:01:06,606 --> 00:01:11,712
+tendríamos P igual a NP. No existe una
+resolución reconocida por Clay.

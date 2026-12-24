@@ -1,15 +1,8 @@
-# La geometría oculta en dimensiones superiores
+# EP016 · Guion v1.0 candidato
 
-**Gancho visual:** Una superficie se corta y revela ciclos.
-
-## Narración propuesta
-
-¿Podemos describir toda cierta geometría de un objeto usando ecuaciones algebraicas? La conjetura de Hodge conecta objetos definidos por polinomios con su topología. En variedades proyectivas complejas suaves, pregunta si ciertas clases racionales de cohomología del tipo adecuado se expresan como combinaciones de clases de ciclos algebraicos. Es una pregunta sobre la relación entre forma y álgebra, no una afirmación sobre cualquier figura tridimensional. Sigue siendo un problema del milenio abierto.
-
-## Animación
-
-Proyecciones ilustrativas de una variedad; ciclos y diagrama de correspondencia, sin prometer visualizar todas las dimensiones.
-
-## Estado
-
-Borrador editorial; requiere revisión científica, storyboard, voz, mezcla, render y QA. No es un video final.
+| 1 | La conjetura de Hodge enfrenta una pregunta profunda: ¿cuánta información topológica de ciertas variedades algebraicas puede describirse mediante ecuaciones? |
+| 2 | Se parte de una variedad proyectiva compleja y lisa. Aquí un esquema bidimensional ilustra un conjunto definido por un polinomio. No está representando toda su geometría compleja. |
+| 3 | La cohomología organiza información global. La descomposición de Hodge separa las clases complejas según pares de grados. En particular, nos interesan clases racionales de tipo p coma p. |
+| 4 | Por otro lado, los ciclos algebraicos se construyen a partir de subvariedades dadas por ecuaciones. Un divisor sobre una variedad lisa aporta una clase de tipo uno coma uno. |
+| 5 | En el plano proyectivo complejo, la clase de una recta proyectiva genera la cohomología racional en grado dos. Es un ejemplo sencillo conocido, no la solución del problema general. |
+| 6 | La conjetura pide que toda clase racional de tipo p coma p sea combinación racional de clases de ciclos algebraicos de codimensión p. Hay casos demostrados, pero Clay mantiene abierta la conjetura general. |

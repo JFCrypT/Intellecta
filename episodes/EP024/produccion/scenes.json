@@ -1,0 +1,50 @@
+[
+  [
+    "01 / IA Y PRUEBAS",
+    "¿Una respuesta convincente basta?",
+    [
+      "Un argumento puede parecer correcto",
+      "y contener un paso inválido."
+    ]
+  ],
+  [
+    "02 / PROPUESTA",
+    "La IA propone un camino",
+    [
+      "Texto o código de prueba.",
+      "No se lo acepta sin verificar."
+    ]
+  ],
+  [
+    "03 / FORMALIZACIÓN",
+    "Enunciado preciso en Lean",
+    [
+      "∀ n : ℕ, n + 0 = n",
+      "Tipos y reglas explícitas."
+    ]
+  ],
+  [
+    "04 / KERNEL",
+    "Comprobar el objeto de prueba",
+    [
+      "Táctica → término → kernel.",
+      "El kernel verifica la teoría formal."
+    ]
+  ],
+  [
+    "05 / CONTROL",
+    "La afirmación falsa falla",
+    [
+      "2 + 2 = 5: no es un teorema.",
+      "No usar sorry para afirmar éxito."
+    ]
+  ],
+  [
+    "06 / LÍMITES",
+    "Una prueba no lo garantiza todo",
+    [
+      "Comprobar que el enunciado formal",
+      "representa el problema original."
+    ]
+  ]
+]

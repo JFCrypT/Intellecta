@@ -1,0 +1,135 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Qué diferencia hay entre una computadora que administra datos y otra",
+    "subtitle": "¿Qué diferencia hay entre una\ncomputadora que administra datos y otra",
+    "start_ms": 0,
+    "end_ms": 4610
+  },
+  {
+    "scene": 1,
+    "text": "que controla una máquina? Las dos procesan información; pero en la segunda",
+    "subtitle": "que controla una máquina? Las dos\nprocesan información; pero en la segunda",
+    "start_ms": 4610,
+    "end_ms": 9628
+  },
+  {
+    "scene": 1,
+    "text": "hay consecuencias físicas.",
+    "subtitle": "hay consecuencias físicas.",
+    "start_ms": 9628,
+    "end_ms": 11228
+  },
+  {
+    "scene": 2,
+    "text": "En tecnologías de la información, una aplicación registra una orden, la guarda",
+    "subtitle": "En tecnologías de la información, una\naplicación registra una orden, la guarda",
+    "start_ms": 11228,
+    "end_ms": 16246
+  },
+  {
+    "scene": 2,
+    "text": "en una base de datos y permite consultarla. Su objetivo principal es",
+    "subtitle": "en una base de datos y permite\nconsultarla. Su objetivo principal es",
+    "start_ms": 16246,
+    "end_ms": 21264
+  },
+  {
+    "scene": 2,
+    "text": "procesar y proteger información.",
+    "subtitle": "procesar y proteger información.",
+    "start_ms": 21264,
+    "end_ms": 23017
+  },
+  {
+    "scene": 3,
+    "text": "En tecnología operacional, un sensor mide el nivel de un tanque. El",
+    "subtitle": "En tecnología operacional, un sensor\nmide el nivel de un tanque. El",
+    "start_ms": 23017,
+    "end_ms": 28035
+  },
+  {
+    "scene": 3,
+    "text": "controlador recibe esa medida, toma una decisión y actúa sobre una válvula. El",
+    "subtitle": "controlador recibe esa medida, toma una\ndecisión y actúa sobre una válvula. El",
+    "start_ms": 28035,
+    "end_ms": 33462
+  },
+  {
+    "scene": 3,
+    "text": "nivel cambia y vuelve a medirse.",
+    "subtitle": "nivel cambia y vuelve a medirse.",
+    "start_ms": 33462,
+    "end_ms": 36031
+  },
+  {
+    "scene": 4,
+    "text": "En ambos ámbitos necesitamos confidencialidad, integridad y",
+    "subtitle": "En ambos ámbitos necesitamos\nconfidencialidad, integridad y",
+    "start_ms": 36031,
+    "end_ms": 39221
+  },
+  {
+    "scene": 4,
+    "text": "disponibilidad. Una medida incorrecta puede generar una decisión equivocada;",
+    "subtitle": "disponibilidad. Una medida incorrecta\npuede generar una decisión equivocada;",
+    "start_ms": 39221,
+    "end_ms": 43330
+  },
+  {
+    "scene": 4,
+    "text": "interrumpir el control puede tener efectos sobre personas, equipos y",
+    "subtitle": "interrumpir el control puede tener\nefectos sobre personas, equipos y",
+    "start_ms": 43330,
+    "end_ms": 47532
+  },
+  {
+    "scene": 4,
+    "text": "ambiente.",
+    "subtitle": "ambiente.",
+    "start_ms": 47532,
+    "end_ms": 49132
+  },
+  {
+    "scene": 5,
+    "text": "No conviene asumir que una práctica válida en una oficina se puede copiar",
+    "subtitle": "No conviene asumir que una práctica\nválida en una oficina se puede copiar",
+    "start_ms": 49132,
+    "end_ms": 54559
+  },
+  {
+    "scene": 5,
+    "text": "directamente en planta. Una actualización requiere evaluar el",
+    "subtitle": "directamente en planta. Una\nactualización requiere evaluar el",
+    "start_ms": 54559,
+    "end_ms": 57945
+  },
+  {
+    "scene": 5,
+    "text": "riesgo, el estado del proceso y una ventana de mantenimiento.",
+    "subtitle": "riesgo, el estado del proceso y una\nventana de mantenimiento.",
+    "start_ms": 57945,
+    "end_ms": 62147
+  },
+  {
+    "scene": 6,
+    "text": "La integración permite usar datos de producción para tomar mejores",
+    "subtitle": "La integración permite usar datos de\nproducción para tomar mejores",
+    "start_ms": 62147,
+    "end_ms": 66349
+  },
+  {
+    "scene": 6,
+    "text": "decisiones. La clave es entender qué controla cada sistema y proteger la",
+    "subtitle": "decisiones. La clave es entender qué\ncontrola cada sistema y proteger la",
+    "start_ms": 66349,
+    "end_ms": 71367
+  },
+  {
+    "scene": 6,
+    "text": "continuidad y seguridad del proceso, no enfrentar IT contra OT.",
+    "subtitle": "continuidad y seguridad del proceso, no\nenfrentar IT contra OT.",
+    "start_ms": 71367,
+    "end_ms": 75569
+  }
+]

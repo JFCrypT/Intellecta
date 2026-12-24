@@ -1,0 +1,77 @@
+1
+00:00:00,000 --> 00:00:04,255
+Poincaré preguntó cómo reconocer la
+esfera tridimensional a partir de
+
+2
+00:00:04,255 --> 00:00:08,088
+propiedades topológicas, sin necesitar
+una fórmula geométrica exacta.
+
+3
+00:00:08,088 --> 00:00:13,620
+Una analogía de dimensión dos es la
+superficie de una esfera. Cualquier lazo
+
+4
+00:00:13,620 --> 00:00:17,875
+puede contraerse continuamente hasta un
+punto sin abandonar la superficie.
+
+5
+00:00:17,875 --> 00:00:24,684
+En la superficie de un toro esto falla.
+Un lazo que rodea el agujero central no
+
+6
+00:00:24,684 --> 00:00:30,641
+se puede contraer a un punto dentro de
+la superficie. Es una diferencia de
+
+7
+00:00:30,641 --> 00:00:32,343
+topología, no de tamaño.
+
+8
+00:00:32,343 --> 00:00:37,024
+En dimensión tres la afirmación es más
+profunda: toda variedad tridimensional
+
+9
+00:00:37,024 --> 00:00:41,279
+cerrada y simplemente conexa es
+homeomorfa a la esfera tridimensional.
+
+10
+00:00:41,279 --> 00:00:45,534
+Esa esfera no es la superficie ordinaria
+de una pelota.
+
+11
+00:00:45,534 --> 00:00:51,066
+Hamilton introdujo el flujo de Ricci,
+que evoluciona la métrica de acuerdo con
+
+12
+00:00:51,066 --> 00:00:54,455
+la curvatura. Perelman desarrolló
+herramientas para controlar
+
+13
+00:00:54,455 --> 00:00:58,710
+singularidades y completó la prueba
+mediante el programa de geometrización.
+
+14
+00:00:58,710 --> 00:01:04,242
+A diferencia de otras cuestiones del
+milenio, esta ya es un teorema. Los
+
+15
+00:01:04,242 --> 00:01:10,625
+preprints de dos mil dos y dos mil tres
+dieron la resolución. Clay la reconoce
+
+16
+00:01:10,625 --> 00:01:12,225
+como resuelta.

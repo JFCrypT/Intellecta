@@ -1,15 +1,12 @@
-# Por qué proteger una industria es distinto
+# EP020 · ¿Por qué es compleja la seguridad OT?
 
-**Gancho visual:** Una planta sigue funcionando mientras se protege su red.
+Versión visual v1.0, pendiente de aprobación. Diagramas conceptuales ficticios; no son instrucciones de configuración real.
 
-## Narración propuesta
-
-¿Actualizarías una computadora que controla una planta de energía sin planificar la parada? Los sistemas industriales pueden operar durante décadas y tener requisitos estrictos de disponibilidad y tiempo de respuesta. Algunos equipos antiguos no admiten mecanismos modernos de seguridad. Además, un cambio digital puede afectar válvulas, temperaturas y presión. Por eso se evalúa el riesgo con ingeniería de proceso, pruebas, segmentación y mantenimiento planificado. El objetivo es proteger el sistema sin comprometer su operación segura.
-
-## Animación
-
-Simular cambios de disponibilidad y redundancia; mantener enfoque defensivo.
-
-## Estado
-
-Borrador editorial; requiere revisión científica, storyboard, voz, mezcla, render y QA. No es un video final.
+| Escena | Narración |
+|---|---|
+| 1 | ¿Por qué proteger una fábrica no consiste simplemente en aplicar las mismas medidas de un escritorio? Porque el sistema informático interactúa con equipos físicos y debe satisfacer requisitos operativos. |
+| 2 | La disponibilidad importa, pero mantener el proceso funcionando no es suficiente. Si el sistema actúa incorrectamente, puede comprometer a las personas, los equipos y el ambiente. |
+| 3 | Muchos lazos necesitan respuestas dentro de límites temporales. En este ejemplo ilustrativo, medir, calcular y actuar consume treinta y cinco milisegundos. Agregar demoras modifica el presupuesto temporal. |
+| 4 | También hay equipos con una vida útil larga y software de distintas generaciones. No todos admiten las mismas actualizaciones. La compatibilidad debe probarse antes de introducir cambios. |
+| 5 | ¿Entonces nunca se actualiza? Sí, pero de forma controlada. Se evalúan riesgos, se hacen pruebas representativas y se acuerda una intervención con los responsables de operación. |
+| 6 | El resultado es una seguridad contextual: inventario, controles adecuados y procedimientos de recuperación. La prioridad se decide según los peligros y la misión de cada proceso, no por una receta universal. |

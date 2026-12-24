@@ -1,15 +1,8 @@
-# El caos tiene reglas
+# EP003 · Guion v1.0 candidato
 
-**Gancho visual:** Dos trayectorias casi idénticas divergen.
-
-## Narración propuesta
-
-¿Cómo puede un sistema predecible volverse impredecible? Mirá estas dos partículas: empiezan casi en el mismo punto. Las mismas tres ecuaciones de Lorenz gobiernan ambas. Al principio viajan juntas, pero una diferencia minúscula crece hasta separarlas. No es azar: es sensibilidad a las condiciones iniciales. La figura de mariposa que dibujan es un atractor. Por eso predecir el tiempo atmosférico con exactitud tiene límites, aunque conozcamos sus leyes.
-
-## Animación
-
-Integrar Lorenz con dos condiciones iniciales, curva de separación y órbita 3D.
-
-## Estado
-
-Borrador editorial; requiere revisión científica, storyboard, voz, mezcla, render y QA. No es un video final.
+| 1 | ¿Puede un sistema de ecuaciones determinista perder predictibilidad? El atractor de Lorenz muestra que saber las reglas no basta para anticipar el estado a cualquier plazo. |
+| 2 | Lorenz propuso tres ecuaciones diferenciales no lineales para un modelo simplificado de convección. Usamos diez, veintiocho y ocho tercios como parámetros clásicos. |
+| 3 | Integramos las ecuaciones numéricamente. Cada punto representa tres variables del sistema. Esta proyección sobre dos ejes dibuja la conocida forma de mariposa. |
+| 4 | Repitamos exactamente la simulación, pero cambiemos una sola coordenada inicial en una millonésima. Al principio las curvas prácticamente coinciden. |
+| 5 | Medimos la distancia entre ambas trayectorias. La diferencia crece de manera irregular hasta alcanzar un tamaño apreciable. El gráfico no es una demostración general del caos, sino una simulación reproducible. |
+| 6 | Esa sensibilidad limita el horizonte de predicción incluso cuando las leyes son deterministas. Un modelo de tres variables no sustituye a un pronóstico meteorológico real. |

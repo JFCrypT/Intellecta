@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:03,830
+Una inteligencia artificial puede
+redactar una prueba matemática que
+
+2
+00:00:03,830 --> 00:00:08,511
+parezca convincente. ¿Cómo reducimos los
+errores sin depender solo de esa
+
+3
+00:00:08,511 --> 00:00:10,111
+apariencia?
+
+4
+00:00:10,111 --> 00:00:15,643
+Podemos separar el descubrimiento de la
+comprobación. La IA propone pasos, y un
+
+5
+00:00:15,643 --> 00:00:20,749
+asistente de pruebas como Lean formaliza
+las expresiones dentro de un sistema
+
+6
+00:00:20,749 --> 00:00:22,349
+lógico.
+
+7
+00:00:22,349 --> 00:00:27,030
+El enunciado debe ser preciso. Por
+ejemplo, para cualquier número natural,
+
+8
+00:00:27,030 --> 00:00:32,562
+sumarle cero no cambia su valor. Lean
+exige tipos y una expresión formal.
+
+9
+00:00:32,562 --> 00:00:37,243
+Las tácticas pueden automatizar la
+construcción de una prueba. El resultado
+
+10
+00:00:37,243 --> 00:00:43,200
+es un término que el kernel comprueba
+con las reglas del sistema. No hace
+
+11
+00:00:43,200 --> 00:00:45,753
+falta confiar ciegamente en la táctica.
+
+12
+00:00:45,753 --> 00:00:50,859
+Si intentamos justificar que dos más dos
+es cinco mediante una decisión
+
+13
+00:00:50,859 --> 00:00:55,540
+computable, la prueba falla. Y usar
+sorry no constituye una demostración
+
+14
+00:00:55,540 --> 00:00:57,140
+completa.
+
+15
+00:00:57,140 --> 00:01:02,246
+La verificación formal es muy poderosa,
+pero también hay que revisar axiomas,
+
+16
+00:01:02,246 --> 00:01:06,927
+hipótesis y si el enunciado formal
+coincide con la pregunta que
+
+17
+00:01:06,927 --> 00:01:10,757
+pretendíamos contestar. La máquina
+verifica una prueba, no nuestra
+
+18
+00:01:10,757 --> 00:01:12,357
+intención.

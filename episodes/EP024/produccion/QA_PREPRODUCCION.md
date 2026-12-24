@@ -1,0 +1,4 @@
+Ejemplos aritméticos verificados con Python; falta ejecutar Lean si no disponible. Se distinguen claramente prueba y propuesta, no se afirma ejecución nativa en esta etapa.
+No hay voz ni MP4. Pendiente aprobación explícita.
+Comprobación local: 6/6 hashes PNG recreados y movimiento entre fases 0,3 y 0,7.
+Cotejo de evidencia previa versionada en cheatsheets/CS019/QA_LEAN.txt y Ejemplos.lean: Lean 4.37.1 ya había verificado un teorema con idéntico enunciado (n : Nat): n + 0 = n y táctica simp, aunque con nombre "simplificar"; el control negativo análogo 2+3=6 con rfl fue rechazado y sorryAx detectado. En el nuevo video, el control negativo usa 2+2=5 con decide. Antes de publicar repetir ambos ejemplos exactos en versión nativa y archivar el resultado; no afirmar que este nuevo control ya se ejecutó.

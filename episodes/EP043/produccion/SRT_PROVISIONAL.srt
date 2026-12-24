@@ -1,0 +1,80 @@
+1
+00:00:00,000 --> 00:00:05,139
+Un sistema lineal transforma una
+sinusoide en otra sinusoidal de igual
+
+2
+00:00:05,139 --> 00:00:10,278
+frecuencia, pero distinta amplitud y
+fase. Bode nos permite observar esos
+
+3
+00:00:10,278 --> 00:00:11,778
+cambios.
+
+4
+00:00:11,778 --> 00:00:16,917
+Tomamos este ejemplo de tres polos
+estables. Evaluamos la transferencia de
+
+5
+00:00:16,917 --> 00:00:23,834
+lazo en ese igual a jota omega. El
+módulo se expresa en decibeles, sobre un
+
+6
+00:00:23,834 --> 00:00:25,334
+eje logarítmico.
+
+7
+00:00:25,334 --> 00:00:31,362
+El segundo gráfico registra el desfase.
+A frecuencias bajas se aproxima a cero
+
+8
+00:00:31,362 --> 00:00:36,501
+grados; cada polo aporta retraso de fase
+al aumentar la frecuencia.
+
+9
+00:00:36,501 --> 00:00:42,085
+Cuando el módulo cruza cero decibeles,
+miramos la fase. La diferencia respecto
+
+10
+00:00:42,085 --> 00:00:46,780
+de menos ciento ochenta grados es el
+margen de fase.
+
+11
+00:00:46,780 --> 00:00:52,364
+En el cruce de menos ciento ochenta
+grados, medimos cuánto podría aumentar
+
+12
+00:00:52,364 --> 00:00:57,948
+la ganancia antes de alcanzar cero
+decibeles. Aquí queda un margen positivo
+
+13
+00:00:57,948 --> 00:00:59,976
+de aproximadamente seis decibeles.
+
+14
+00:00:59,976 --> 00:01:04,671
+En este lazo concreto, aumentando la
+ganancia hasta ocho alcanzamos
+
+15
+00:01:04,671 --> 00:01:09,810
+estabilidad marginal. Con diez, la
+respuesta crece. Los márgenes ayudan a
+
+16
+00:01:09,810 --> 00:01:14,505
+diseñar, pero para casos generales
+también verificamos la estabilidad de
+
+17
+00:01:14,505 --> 00:01:16,005
+lazo cerrado.

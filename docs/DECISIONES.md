@@ -277,3 +277,8 @@ El propietario (18:30:16 AR) autorizó preparar en paralelo todos los fotogramas
 ## Seguimiento de audiencia
 
 El propietario solicitó seguir de vuelta automáticamente a nuevos seguidores de Instagram y TikTok (18:31 AR). Se revisaron las capacidades documentadas de Meta IGUser, TikTok Scopes y Buffer: permiten estadísticas, publicación y otras interacciones descritas, no se comprobó operación autorizada de seguimiento automático. No activar bots de follow/unfollow, APIs privadas ni prácticas inauténticas; continuar métricas de seguidores por canales oficiales. Reevaluar solo ante capacidad oficial y autorizada.
+
+
+## 24/12/2026, 18:42 AR — Reserva musical y segmentos inéditos
+
+El propietario exige que si se reutiliza una pista, el segmento no haya sido usado antes (18:34 AR). Antes de producir verificar el ledger de pista, archivo, SHA-256 y offsets históricos; usar solo grabaciones disponibles y autorizadas, con licencia y atribución verificadas; no descargar ni reproducir música externa. En EP038, candidato Neon de Scott Buckley, archivo original de la reserva autorizada (SHA 3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59), tramo 135–258,5 s, fuera del tramo 48–134,4 s publicado en EP032. EP029 no publicado. Revisar diez candidatas nuevas y ampliar el catálogo periódicamente, cada cinco nuevos videos publicados o semanalmente; las candidatas no son archivos aprobados ni adquiridos. Mantener derechos y revisión perceptiva, sin servicios pagos.

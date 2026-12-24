@@ -1,0 +1,50 @@
+[
+  [
+    "01 / YANG–MILLS",
+    "¿De dónde surge una brecha?",
+    [
+      "Teoría cuántica de campos gauge.",
+      "El problema matemático sigue abierto."
+    ]
+  ],
+  [
+    "02 / CAMPOS",
+    "Simetría gauge local",
+    [
+      "Cambios de descripción local.",
+      "Los observables físicos deben ser invariantes."
+    ]
+  ],
+  [
+    "03 / CURVATURA",
+    "Interacción no abeliana",
+    [
+      "F = dA + A ∧ A.",
+      "La curvatura depende del campo."
+    ]
+  ],
+  [
+    "04 / ESPECTRO",
+    "El vacío y las excitaciones",
+    [
+      "El vacío se fija en energía cero.",
+      "Δ separa el vacío del espectro positivo."
+    ]
+  ],
+  [
+    "05 / REHOOK",
+    "¿Un resultado numérico basta?",
+    [
+      "La red aproxima la teoría.",
+      "El límite continuo exige control matemático."
+    ]
+  ],
+  [
+    "06 / PROBLEMA",
+    "Existencia y salto de masa",
+    [
+      "Construir Yang–Mills cuántico en ℝ⁴",
+      "y demostrar una brecha Δ > 0."
+    ]
+  ]
+]

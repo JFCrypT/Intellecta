@@ -1,0 +1,2 @@
+- Caso y'=-a y, a=1 s⁻¹, y(0)=1 adimensional, t en s; solución analítica exp(-t) con unidades numéricas adoptadas. Euler paso 0,5 da 0,5; RK4 0,60677083333. Error absoluto en t=2: Euler 0,0728352832; RK4 0,000214487271. Contraste analítico e identidad polinomial RK4; razones log2 de error al reducir h se acercan a 1 y 4 (1,0147 y 4,0753 en último paso). No prometer estabilidad universal.
+- 7/7 PNG 1080×1920 reproducidos exactamente, variación subframes comprobada, contacto visual completo. 153 palabras, 15 cues, 65,599 s provisionales. Pendiente aprobación.

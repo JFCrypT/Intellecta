@@ -1,0 +1,128 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo logra un transistor amplificar unos pocos milivoltios? En emisor común",
+    "subtitle": "¿Cómo logra un transistor amplificar\nunos pocos milivoltios? En emisor común",
+    "start_ms": 0,
+    "end_ms": 4684
+  },
+  {
+    "scene": 1,
+    "text": "una pequeña variación de tensión de base modifica la corriente de colector. La",
+    "subtitle": "una pequeña variación de tensión de base\nmodifica la corriente de colector. La",
+    "start_ms": 4684,
+    "end_ms": 10201
+  },
+  {
+    "scene": 1,
+    "text": "energía adicional viene de la alimentación.",
+    "subtitle": "energía adicional viene de la\nalimentación.",
+    "start_ms": 10201,
+    "end_ms": 12801
+  },
+  {
+    "scene": 2,
+    "text": "Este circuito ilustrativo tiene el emisor conectado a masa. Una fuente de",
+    "subtitle": "Este circuito ilustrativo tiene el\nemisor conectado a masa. Una fuente de",
+    "start_ms": 12801,
+    "end_ms": 17901
+  },
+  {
+    "scene": 2,
+    "text": "polarización ideal ajusta la corriente de reposo en un miliamperio. Tomamos la",
+    "subtitle": "polarización ideal ajusta la corriente\nde reposo en un miliamperio. Tomamos la",
+    "start_ms": 17901,
+    "end_ms": 23001
+  },
+  {
+    "scene": 2,
+    "text": "salida del colector.",
+    "subtitle": "salida del colector.",
+    "start_ms": 23001,
+    "end_ms": 24501
+  },
+  {
+    "scene": 3,
+    "text": "Con diez voltios de alimentación y cinco kiloohmios de resistencia, el colector",
+    "subtitle": "Con diez voltios de alimentación y cinco\nkiloohmios de resistencia, el colector",
+    "start_ms": 24501,
+    "end_ms": 29601
+  },
+  {
+    "scene": 3,
+    "text": "queda en cinco voltios en reposo. Así hay margen para variar en ambas",
+    "subtitle": "queda en cinco voltios en reposo. Así\nhay margen para variar en ambas",
+    "start_ms": 29601,
+    "end_ms": 35118
+  },
+  {
+    "scene": 3,
+    "text": "direcciones.",
+    "subtitle": "direcciones.",
+    "start_ms": 35118,
+    "end_ms": 36618
+  },
+  {
+    "scene": 4,
+    "text": "Cuando aumenta la tensión base emisor, aumenta la corriente. La caída en la",
+    "subtitle": "Cuando aumenta la tensión base emisor,\naumenta la corriente. La caída en la",
+    "start_ms": 36618,
+    "end_ms": 42135
+  },
+  {
+    "scene": 4,
+    "text": "resistencia crece y la tensión del colector baja. La salida amplifica e",
+    "subtitle": "resistencia crece y la tensión del\ncolector baja. La salida amplifica e",
+    "start_ms": 42135,
+    "end_ms": 47235
+  },
+  {
+    "scene": 4,
+    "text": "invierte la señal.",
+    "subtitle": "invierte la señal.",
+    "start_ms": 47235,
+    "end_ms": 48735
+  },
+  {
+    "scene": 5,
+    "text": "Alrededor del punto Q, la transconductancia es corriente de reposo",
+    "subtitle": "Alrededor del punto Q, la\ntransconductancia es corriente de reposo",
+    "start_ms": 48735,
+    "end_ms": 53002
+  },
+  {
+    "scene": 5,
+    "text": "dividida por la tensión térmica. Sin carga externa ni efecto Early la",
+    "subtitle": "dividida por la tensión térmica. Sin\ncarga externa ni efecto Early la",
+    "start_ms": 53002,
+    "end_ms": 58102
+  },
+  {
+    "scene": 5,
+    "text": "ganancia es aproximadamente menos ciento noventa y tres.",
+    "subtitle": "ganancia es aproximadamente menos ciento\nnoventa y tres.",
+    "start_ms": 58102,
+    "end_ms": 61536
+  },
+  {
+    "scene": 6,
+    "text": "La gráfica usa el modelo exponencial en región activa. El modelo lineal solo",
+    "subtitle": "La gráfica usa el modelo exponencial en\nregión activa. El modelo lineal solo",
+    "start_ms": 61536,
+    "end_ms": 67053
+  },
+  {
+    "scene": 6,
+    "text": "aproxima variaciones pequeñas. Si forzamos la entrada, aparecen",
+    "subtitle": "aproxima variaciones pequeñas. Si\nforzamos la entrada, aparecen",
+    "start_ms": 67053,
+    "end_ms": 70487
+  },
+  {
+    "scene": 6,
+    "text": "distorsión, corte o saturación.",
+    "subtitle": "distorsión, corte o saturación.",
+    "start_ms": 70487,
+    "end_ms": 72254
+  }
+]

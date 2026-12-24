@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:05,018
+¿Cómo regula un microcontrolador la
+energía que entrega si su salida es
+
+2
+00:00:05,018 --> 00:00:09,220
+digital? Puede usar modulación por ancho
+de pulso, o PWM.
+
+3
+00:00:09,220 --> 00:00:14,238
+El período es el tiempo de una
+repetición. El ciclo de trabajo
+
+4
+00:00:14,238 --> 00:00:19,256
+corresponde a la fracción durante la
+cual la salida permanece en alto.
+
+5
+00:00:19,256 --> 00:00:24,274
+Con cinco voltios y una frecuencia fija,
+cambiamos el ciclo entre veinticinco,
+
+6
+00:00:24,274 --> 00:00:30,517
+cincuenta y setenta y cinco por ciento.
+La amplitud no cambia, pero la media sí.
+
+7
+00:00:30,517 --> 00:00:35,535
+Un temporizador produce estos pulsos. En
+Arduino se puede usar analogWrite en
+
+8
+00:00:35,535 --> 00:00:40,145
+pines compatibles. Para cargas de
+potencia usamos una etapa de manejo
+
+9
+00:00:40,145 --> 00:00:41,745
+adecuada.
+
+10
+00:00:41,745 --> 00:00:47,172
+Si filtramos los pulsos con un circuito
+RC cuya constante de tiempo supera
+
+11
+00:00:47,172 --> 00:00:51,782
+ampliamente el período, obtenemos una
+tensión más suave, con un pequeño
+
+12
+00:00:51,782 --> 00:00:53,382
+rizado.
+
+13
+00:00:53,382 --> 00:00:58,809
+Cuidado: tensión media y eficaz no son
+lo mismo. La energía entregada depende
+
+14
+00:00:58,809 --> 00:01:04,644
+de la carga. Así PWM permite regular
+sistemas sin convertir toda la señal en
+
+15
+00:01:04,644 --> 00:01:06,244
+una tensión analógica.

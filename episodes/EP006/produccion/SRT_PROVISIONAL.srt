@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:05,106
+Imaginá buscar un número en una lista
+ordenada. La búsqueda binaria no
+
+2
+00:00:05,106 --> 00:00:09,787
+necesita recorrer uno por uno los
+elementos, porque aprovecha el orden.
+
+3
+00:00:09,787 --> 00:00:14,468
+Usaremos dieciséis números impares,
+desde uno hasta treinta y uno, y
+
+4
+00:00:14,468 --> 00:00:18,298
+buscaremos veintinueve. Cada paso
+compara el elemento central del
+
+5
+00:00:18,298 --> 00:00:19,898
+intervalo todavía posible.
+
+6
+00:00:19,898 --> 00:00:26,281
+Con índices desde cero, el primer punto
+medio es siete: el valor es quince. Como
+
+7
+00:00:26,281 --> 00:00:29,685
+veintinueve es mayor, descartamos todo
+hasta ese punto.
+
+8
+00:00:29,685 --> 00:00:35,217
+El nuevo medio vale veintitrés. Tenemos
+que avanzar otra vez a la derecha.
+
+9
+00:00:35,217 --> 00:00:39,047
+Después aparece veintisiete, también
+menor que el número buscado.
+
+10
+00:00:39,047 --> 00:00:43,728
+En el cuarto paso encontramos
+veintinueve, en la posición catorce. Si
+
+11
+00:00:43,728 --> 00:00:47,983
+el intervalo quedara vacío, sabríamos
+que el elemento no aparece.
+
+12
+00:00:47,983 --> 00:00:52,238
+En el peor caso el número de
+comparaciones crece logarítmicamente:
+
+13
+00:00:52,238 --> 00:00:57,770
+para un millón de elementos, como máximo
+veinte comparaciones de valores. Pero el
+
+14
+00:00:57,770 --> 00:01:00,323
+arreglo ya tiene que estar ordenado.

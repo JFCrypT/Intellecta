@@ -1,0 +1,114 @@
+[
+  {
+    "scene": 1,
+    "text": "Si un trapecio solo usa rectas, ¿podemos mejorar la aproximación usando curvas?",
+    "subtitle": "Si un trapecio solo usa rectas, ¿podemos\nmejorar la aproximación usando curvas?",
+    "start_ms": 0,
+    "end_ms": 5100
+  },
+  {
+    "scene": 1,
+    "text": "Simpson reemplaza dos intervalos por una parábola que pasa por tres muestras.",
+    "subtitle": "Simpson reemplaza dos intervalos por una\nparábola que pasa por tres muestras.",
+    "start_ms": 5100,
+    "end_ms": 10200
+  },
+  {
+    "scene": 2,
+    "text": "Usamos una misma función conocida, equis a la cuarta, entre cero y dos. El área",
+    "subtitle": "Usamos una misma función conocida, equis\na la cuarta, entre cero y dos. El área",
+    "start_ms": 10200,
+    "end_ms": 16550
+  },
+  {
+    "scene": 2,
+    "text": "exacta es seis coma cuatro. La parábola coincide con las muestras pero no",
+    "subtitle": "exacta es seis coma cuatro. La parábola\ncoincide con las muestras pero no",
+    "start_ms": 16550,
+    "end_ms": 22067
+  },
+  {
+    "scene": 2,
+    "text": "necesariamente con toda la curva.",
+    "subtitle": "necesariamente con toda la curva.",
+    "start_ms": 22067,
+    "end_ms": 24251
+  },
+  {
+    "scene": 3,
+    "text": "En un par de intervalos iguales la aproximación es h sobre tres por la suma",
+    "subtitle": "En un par de intervalos iguales la\naproximación es h sobre tres por la suma",
+    "start_ms": 24251,
+    "end_ms": 30601
+  },
+  {
+    "scene": 3,
+    "text": "de los extremos más cuatro veces la muestra central.",
+    "subtitle": "de los extremos más cuatro veces la\nmuestra central.",
+    "start_ms": 30601,
+    "end_ms": 34451
+  },
+  {
+    "scene": 4,
+    "text": "Para cuatro intervalos, concatenamos dos parábolas. Los pesos son uno, cuatro,",
+    "subtitle": "Para cuatro intervalos, concatenamos dos\nparábolas. Los pesos son uno, cuatro,",
+    "start_ms": 34451,
+    "end_ms": 39135
+  },
+  {
+    "scene": 4,
+    "text": "dos, cuatro, uno. Simpson compuesto requiere número par de intervalos",
+    "subtitle": "dos, cuatro, uno. Simpson compuesto\nrequiere número par de intervalos",
+    "start_ms": 39135,
+    "end_ms": 43402
+  },
+  {
+    "scene": 4,
+    "text": "equiespaciados.",
+    "subtitle": "equiespaciados.",
+    "start_ms": 43402,
+    "end_ms": 44902
+  },
+  {
+    "scene": 5,
+    "text": "El error depende de la cuarta derivada. Aquí Simpson obtiene seis coma cuatro",
+    "subtitle": "El error depende de la cuarta derivada.\nAquí Simpson obtiene seis coma cuatro",
+    "start_ms": 44902,
+    "end_ms": 50419
+  },
+  {
+    "scene": 5,
+    "text": "uno seis siete, mucho más próximo al valor real que trapecios. Es exacto para",
+    "subtitle": "uno seis siete, mucho más próximo al\nvalor real que trapecios. Es exacto para",
+    "start_ms": 50419,
+    "end_ms": 56353
+  },
+  {
+    "scene": 5,
+    "text": "polinomios hasta grado tres.",
+    "subtitle": "polinomios hasta grado tres.",
+    "start_ms": 56353,
+    "end_ms": 58120
+  },
+  {
+    "scene": 6,
+    "text": "Con funciones suaves, al dividir el paso por dos el error puede disminuir",
+    "subtitle": "Con funciones suaves, al dividir el paso\npor dos el error puede disminuir",
+    "start_ms": 58120,
+    "end_ms": 63637
+  },
+  {
+    "scene": 6,
+    "text": "aproximadamente dieciséis veces. Pero con datos ruidosos no hay garantía de",
+    "subtitle": "aproximadamente dieciséis veces. Pero\ncon datos ruidosos no hay garantía de",
+    "start_ms": 63637,
+    "end_ms": 68321
+  },
+  {
+    "scene": 6,
+    "text": "que Simpson sea mejor.",
+    "subtitle": "que Simpson sea mejor.",
+    "start_ms": 68321,
+    "end_ms": 70088
+  }
+]

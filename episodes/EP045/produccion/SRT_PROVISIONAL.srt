@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:04,267
+En control digital, las señales se
+representan por muestras. La
+
+2
+00:00:04,267 --> 00:00:08,951
+transformada Z permite estudiar esas
+secuencias y sus sistemas mediante una
+
+3
+00:00:08,951 --> 00:00:10,451
+variable compleja.
+
+4
+00:00:10,451 --> 00:00:16,385
+Partimos de una planta de primer orden
+con ganancia unitaria. Si la entrada se
+
+5
+00:00:16,385 --> 00:00:20,652
+mantiene constante entre muestras, el
+modelo discreto tiene un factor
+
+6
+00:00:20,652 --> 00:00:24,919
+exponencial. Elegimos el período para
+que valga cero coma cinco.
+
+7
+00:00:24,919 --> 00:00:31,269
+La Z de una secuencia suma sus valores
+multiplicados por z elevado a menos k.
+
+8
+00:00:31,269 --> 00:00:35,953
+Un retardo de una muestra equivale a
+multiplicar por z inversa.
+
+9
+00:00:35,953 --> 00:00:39,803
+Con condiciones iniciales nulas
+despejamos la función de transferencia.
+
+10
+00:00:39,803 --> 00:00:45,737
+El polo está en cero coma cinco, dentro
+del círculo unitario; para esta planta
+
+11
+00:00:45,737 --> 00:00:47,921
+causal, el sistema es estable.
+
+12
+00:00:47,921 --> 00:00:54,271
+La respuesta empieza en cero y sube a
+cero coma cinco, cero coma setenta y
+
+13
+00:00:54,271 --> 00:00:59,371
+cinco y cero coma ochocientos setenta y
+cinco. Se acerca a uno.
+
+14
+00:00:59,371 --> 00:01:04,055
+En el microcontrolador la ecuación en
+diferencias se implementa de forma
+
+15
+00:01:04,055 --> 00:01:09,155
+directa. La transformada Z conecta el
+modelo, la estabilidad y el algoritmo
+
+16
+00:01:09,155 --> 00:01:11,755
+que se ejecuta a cada período.

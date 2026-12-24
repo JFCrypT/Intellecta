@@ -1,0 +1,3 @@
+- NIST FIPS 203 (13/08/2024), https://csrc.nist.gov/pubs/fips/203/final . Ver errata potencial publicada 17/11/2025 al producir.
+- OpenSSL 3.5, mecanismo EVP_KEM ML-KEM; prueba CLI pkeyutl -encap/-decap, sin almacenar secretos.
+- Aritmética de juguete LWE sobre enteros mod 17; no implementación ML-KEM, no seguridad. Álgebra ML-KEM usa Rq=Zq[X]/(X^256+1), q=3329.

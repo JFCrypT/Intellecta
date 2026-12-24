@@ -1,0 +1,114 @@
+[
+  {
+    "scene": 1,
+    "text": "Un diagrama de bloques representa el flujo de señales de un sistema.",
+    "subtitle": "Un diagrama de bloques representa el\nflujo de señales de un sistema.",
+    "start_ms": 0,
+    "end_ms": 5584
+  },
+  {
+    "scene": 1,
+    "text": "Reducirlo no elimina la dinámica: conserva la transferencia entre",
+    "subtitle": "Reducirlo no elimina la dinámica:\nconserva la transferencia entre",
+    "start_ms": 5584,
+    "end_ms": 9834
+  },
+  {
+    "scene": 1,
+    "text": "referencia y salida.",
+    "subtitle": "referencia y salida.",
+    "start_ms": 9834,
+    "end_ms": 11418
+  },
+  {
+    "scene": 2,
+    "text": "En cascada, la salida del primer bloque entra al segundo. Por eso el producto",
+    "subtitle": "En cascada, la salida del primer bloque\nentra al segundo. Por eso el producto",
+    "start_ms": 11418,
+    "end_ms": 17891
+  },
+  {
+    "scene": 2,
+    "text": "representa el efecto total de los dos bloques.",
+    "subtitle": "representa el efecto total de los dos\nbloques.",
+    "start_ms": 17891,
+    "end_ms": 21697
+  },
+  {
+    "scene": 3,
+    "text": "Ahora introducimos realimentación negativa unitaria. La salida retorna al",
+    "subtitle": "Ahora introducimos realimentación\nnegativa unitaria. La salida retorna al",
+    "start_ms": 21697,
+    "end_ms": 25947
+  },
+  {
+    "scene": 3,
+    "text": "sumador y se resta de la referencia. El error cambia dinámicamente.",
+    "subtitle": "sumador y se resta de la referencia. El\nerror cambia dinámicamente.",
+    "start_ms": 25947,
+    "end_ms": 31086
+  },
+  {
+    "scene": 4,
+    "text": "Despejando C sobre R obtenemos seis sobre ese más siete. Con numeradores y",
+    "subtitle": "Despejando C sobre R obtenemos seis\nsobre ese más siete. Con numeradores y",
+    "start_ms": 31086,
+    "end_ms": 37114
+  },
+  {
+    "scene": 4,
+    "text": "denominadores explícitos, se utiliza la misma regla de reducción de lazo",
+    "subtitle": "denominadores explícitos, se utiliza la\nmisma regla de reducción de lazo",
+    "start_ms": 37114,
+    "end_ms": 42253
+  },
+  {
+    "scene": 4,
+    "text": "cerrado.",
+    "subtitle": "cerrado.",
+    "start_ms": 42253,
+    "end_ms": 43753
+  },
+  {
+    "scene": 5,
+    "text": "El sistema equivalente obtiene la misma respuesta a un escalón unitario que el",
+    "subtitle": "El sistema equivalente obtiene la misma\nrespuesta a un escalón unitario que el",
+    "start_ms": 43753,
+    "end_ms": 49781
+  },
+  {
+    "scene": 5,
+    "text": "modelo original. La transferencia conserva la relación entrada salida, no",
+    "subtitle": "modelo original. La transferencia\nconserva la relación entrada salida, no",
+    "start_ms": 49781,
+    "end_ms": 54476
+  },
+  {
+    "scene": 5,
+    "text": "cada señal interna.",
+    "subtitle": "cada señal interna.",
+    "start_ms": 54476,
+    "end_ms": 56060
+  },
+  {
+    "scene": 6,
+    "text": "Cambiando el sumador a positivo se modifica el denominador, e incluso puede",
+    "subtitle": "Cambiando el sumador a positivo se\nmodifica el denominador, e incluso puede",
+    "start_ms": 56060,
+    "end_ms": 61644
+  },
+  {
+    "scene": 6,
+    "text": "surgir inestabilidad. Por eso siempre verificamos los signos, polos y",
+    "subtitle": "surgir inestabilidad. Por eso siempre\nverificamos los signos, polos y",
+    "start_ms": 61644,
+    "end_ms": 66339
+  },
+  {
+    "scene": 6,
+    "text": "condiciones del sistema.",
+    "subtitle": "condiciones del sistema.",
+    "start_ms": 66339,
+    "end_ms": 67923
+  }
+]

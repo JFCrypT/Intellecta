@@ -1,0 +1,3 @@
+- DFT matricial directa y FFT radix-2 propia comparadas con FFT NumPy y siete tamaños 2^k; error máximo del ejemplo vs NumPy 3,3011e-14. IFFT recupera señal, tolerancia 1e-12. Dos picos normalizados en 8 Hz (1) y 24 Hz (0,5), resto <1e-12. No confundir FFT con transformada diferente.
+- N=256, fs=256 Hz, 1 s; resolución 1 Hz y Nyquist 128 Hz. Gráfico de magnitud unilateral, fase necesaria para IFFT. N²=65536 y N log₂N=2048 son escalas indicativas, no conteos exactos ni latencia.
+- 7/7 PNG 1080x1920, reproducción exacta y movimiento comprobado. Ver guion, SRT y cues regenerados; índice k y frecuencia fₖ=k·fₛ/N explícitos.. Pendiente aprobación, sin voz.

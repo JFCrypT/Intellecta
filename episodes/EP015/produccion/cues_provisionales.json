@@ -1,0 +1,128 @@
+[
+  {
+    "scene": 1,
+    "text": "Encontrar una respuesta y comprobarla parecen tareas diferentes. La pregunta P",
+    "subtitle": "Encontrar una respuesta y comprobarla\nparecen tareas diferentes. La pregunta P",
+    "start_ms": 0,
+    "end_ms": 4681
+  },
+  {
+    "scene": 1,
+    "text": "versus NP intenta establecer si esa diferencia es fundamental para ciertos",
+    "subtitle": "versus NP intenta establecer si esa\ndiferencia es fundamental para ciertos",
+    "start_ms": 4681,
+    "end_ms": 9362
+  },
+  {
+    "scene": 1,
+    "text": "problemas de decisión.",
+    "subtitle": "problemas de decisión.",
+    "start_ms": 9362,
+    "end_ms": 10962
+  },
+  {
+    "scene": 2,
+    "text": "Imaginemos seis ciudades conectadas por caminos. Preguntamos si existe una ruta",
+    "subtitle": "Imaginemos seis ciudades conectadas por\ncaminos. Preguntamos si existe una ruta",
+    "start_ms": 10962,
+    "end_ms": 15643
+  },
+  {
+    "scene": 2,
+    "text": "que visite cada ciudad exactamente una vez, sin saltos entre ciudades que no",
+    "subtitle": "que visite cada ciudad exactamente una\nvez, sin saltos entre ciudades que no",
+    "start_ms": 15643,
+    "end_ms": 21175
+  },
+  {
+    "scene": 2,
+    "text": "estén conectadas.",
+    "subtitle": "estén conectadas.",
+    "start_ms": 21175,
+    "end_ms": 22775
+  },
+  {
+    "scene": 3,
+    "text": "Alguien propone la secuencia A, B, C, D, E, F. Comprobamos que todas las ciudades",
+    "subtitle": "Alguien propone la secuencia A, B, C, D,\nE, F. Comprobamos que todas las ciudades",
+    "start_ms": 22775,
+    "end_ms": 29158
+  },
+  {
+    "scene": 3,
+    "text": "son distintas y que cinco aristas consecutivas existen. Eso es un",
+    "subtitle": "son distintas y que cinco aristas\nconsecutivas existen. Eso es un",
+    "start_ms": 29158,
+    "end_ms": 33839
+  },
+  {
+    "scene": 3,
+    "text": "certificado.",
+    "subtitle": "certificado.",
+    "start_ms": 33839,
+    "end_ms": 35439
+  },
+  {
+    "scene": 4,
+    "text": "Buscarlo enumerando todos los órdenes podría explorar hasta setecientas veinte",
+    "subtitle": "Buscarlo enumerando todos los órdenes\npodría explorar hasta setecientas veinte",
+    "start_ms": 35439,
+    "end_ms": 39772
+  },
+  {
+    "scene": 4,
+    "text": "permutaciones. Pero esa estrategia ingenua no demuestra que cualquier",
+    "subtitle": "permutaciones. Pero esa estrategia\ningenua no demuestra que cualquier",
+    "start_ms": 39772,
+    "end_ms": 43605
+  },
+  {
+    "scene": 4,
+    "text": "algoritmo tenga que ser tan lento.",
+    "subtitle": "algoritmo tenga que ser tan lento.",
+    "start_ms": 43605,
+    "end_ms": 46158
+  },
+  {
+    "scene": 5,
+    "text": "P es la clase de problemas de decisión resolubles en tiempo polinómico. NP",
+    "subtitle": "P es la clase de problemas de decisión\nresolubles en tiempo polinómico. NP",
+    "start_ms": 46158,
+    "end_ms": 51690
+  },
+  {
+    "scene": 5,
+    "text": "admite certificados de tamaño polinómico verificables en tiempo polinómico. P",
+    "subtitle": "admite certificados de tamaño polinómico\nverificables en tiempo polinómico. P",
+    "start_ms": 51690,
+    "end_ms": 55968
+  },
+  {
+    "scene": 5,
+    "text": "está contenida en NP.",
+    "subtitle": "está contenida en NP.",
+    "start_ms": 55968,
+    "end_ms": 57670
+  },
+  {
+    "scene": 6,
+    "text": "El problema del milenio pregunta si ambas clases coinciden. El camino",
+    "subtitle": "El problema del milenio pregunta si\nambas clases coinciden. El camino",
+    "start_ms": 57670,
+    "end_ms": 62351
+  },
+  {
+    "scene": 6,
+    "text": "hamiltoniano es NP completo: si pudiera decidirse en tiempo polinómico,",
+    "subtitle": "hamiltoniano es NP completo: si pudiera\ndecidirse en tiempo polinómico,",
+    "start_ms": 62351,
+    "end_ms": 66606
+  },
+  {
+    "scene": 6,
+    "text": "tendríamos P igual a NP. No existe una resolución reconocida por Clay.",
+    "subtitle": "tendríamos P igual a NP. No existe una\nresolución reconocida por Clay.",
+    "start_ms": 66606,
+    "end_ms": 71712
+  }
+]

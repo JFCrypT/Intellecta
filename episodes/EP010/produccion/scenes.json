@@ -1,0 +1,50 @@
+[
+  [
+    "01 / RAÍCES",
+    "Calcular √2 sin fórmula",
+    [
+      "Buscamos dónde f(x) = x² − 2",
+      "corta al eje horizontal."
+    ]
+  ],
+  [
+    "02 / TANGENTE",
+    "Aproximar una curva",
+    [
+      "La tangente tiene pendiente f′(x).",
+      "Un paso proporciona otra estimación."
+    ]
+  ],
+  [
+    "03 / PRIMER PASO",
+    "De 2 a 1,5",
+    [
+      "f(2) = 2; f′(2) = 4.",
+      "La intersección de la tangente es 1,5."
+    ]
+  ],
+  [
+    "04 / REPETIR",
+    "Cada vez más cerca",
+    [
+      "x₀ = 2 → 1,5 → 1,416667",
+      "→ 1,414216 → 1,414214."
+    ]
+  ],
+  [
+    "05 / PRECISIÓN",
+    "Medir el error",
+    [
+      "Con una raíz simple y buen inicio,",
+      "Newton converge cuadráticamente."
+    ]
+  ],
+  [
+    "06 / LÍMITES",
+    "No siempre converge",
+    [
+      "Derivada no nula y buen inicio.",
+      "Comprobar residuo y pasos máximos."
+    ]
+  ]
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "scene": 1,
+    "text": "Imaginá buscar un número en una lista ordenada. La búsqueda binaria no",
+    "subtitle": "Imaginá buscar un número en una lista\nordenada. La búsqueda binaria no",
+    "start_ms": 0,
+    "end_ms": 5106
+  },
+  {
+    "scene": 1,
+    "text": "necesita recorrer uno por uno los elementos, porque aprovecha el orden.",
+    "subtitle": "necesita recorrer uno por uno los\nelementos, porque aprovecha el orden.",
+    "start_ms": 5106,
+    "end_ms": 9787
+  },
+  {
+    "scene": 2,
+    "text": "Usaremos dieciséis números impares, desde uno hasta treinta y uno, y",
+    "subtitle": "Usaremos dieciséis números impares,\ndesde uno hasta treinta y uno, y",
+    "start_ms": 9787,
+    "end_ms": 14468
+  },
+  {
+    "scene": 2,
+    "text": "buscaremos veintinueve. Cada paso compara el elemento central del",
+    "subtitle": "buscaremos veintinueve. Cada paso\ncompara el elemento central del",
+    "start_ms": 14468,
+    "end_ms": 18298
+  },
+  {
+    "scene": 2,
+    "text": "intervalo todavía posible.",
+    "subtitle": "intervalo todavía posible.",
+    "start_ms": 18298,
+    "end_ms": 19898
+  },
+  {
+    "scene": 3,
+    "text": "Con índices desde cero, el primer punto medio es siete: el valor es quince. Como",
+    "subtitle": "Con índices desde cero, el primer punto\nmedio es siete: el valor es quince. Como",
+    "start_ms": 19898,
+    "end_ms": 26281
+  },
+  {
+    "scene": 3,
+    "text": "veintinueve es mayor, descartamos todo hasta ese punto.",
+    "subtitle": "veintinueve es mayor, descartamos todo\nhasta ese punto.",
+    "start_ms": 26281,
+    "end_ms": 29685
+  },
+  {
+    "scene": 4,
+    "text": "El nuevo medio vale veintitrés. Tenemos que avanzar otra vez a la derecha.",
+    "subtitle": "El nuevo medio vale veintitrés. Tenemos\nque avanzar otra vez a la derecha.",
+    "start_ms": 29685,
+    "end_ms": 35217
+  },
+  {
+    "scene": 4,
+    "text": "Después aparece veintisiete, también menor que el número buscado.",
+    "subtitle": "Después aparece veintisiete, también\nmenor que el número buscado.",
+    "start_ms": 35217,
+    "end_ms": 39047
+  },
+  {
+    "scene": 5,
+    "text": "En el cuarto paso encontramos veintinueve, en la posición catorce. Si",
+    "subtitle": "En el cuarto paso encontramos\nveintinueve, en la posición catorce. Si",
+    "start_ms": 39047,
+    "end_ms": 43728
+  },
+  {
+    "scene": 5,
+    "text": "el intervalo quedara vacío, sabríamos que el elemento no aparece.",
+    "subtitle": "el intervalo quedara vacío, sabríamos\nque el elemento no aparece.",
+    "start_ms": 43728,
+    "end_ms": 47983
+  },
+  {
+    "scene": 6,
+    "text": "En el peor caso el número de comparaciones crece logarítmicamente:",
+    "subtitle": "En el peor caso el número de\ncomparaciones crece logarítmicamente:",
+    "start_ms": 47983,
+    "end_ms": 52238
+  },
+  {
+    "scene": 6,
+    "text": "para un millón de elementos, como máximo veinte comparaciones de valores. Pero el",
+    "subtitle": "para un millón de elementos, como máximo\nveinte comparaciones de valores. Pero el",
+    "start_ms": 52238,
+    "end_ms": 57770
+  },
+  {
+    "scene": 6,
+    "text": "arreglo ya tiene que estar ordenado.",
+    "subtitle": "arreglo ya tiene que estar ordenado.",
+    "start_ms": 57770,
+    "end_ms": 60323
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "scene": 1,
+    "text": "AES cifra bloques de ciento veintiocho bits. ¿Qué sucede cuando un mensaje",
+    "subtitle": "AES cifra bloques de ciento veintiocho\nbits. ¿Qué sucede cuando un mensaje",
+    "start_ms": 0,
+    "end_ms": 5018
+  },
+  {
+    "scene": 1,
+    "text": "contiene varios bloques? El modo de operación determina cómo se relacionan.",
+    "subtitle": "contiene varios bloques? El modo de\noperación determina cómo se relacionan.",
+    "start_ms": 5018,
+    "end_ms": 9628
+  },
+  {
+    "scene": 2,
+    "text": "En ECB cada bloque se cifra por separado. Dos bloques iguales, con la",
+    "subtitle": "En ECB cada bloque se cifra por\nseparado. Dos bloques iguales, con la",
+    "start_ms": 9628,
+    "end_ms": 15055
+  },
+  {
+    "scene": 2,
+    "text": "misma clave, producen el mismo criptograma. Así se revelan patrones.",
+    "subtitle": "misma clave, producen el mismo\ncriptograma. Así se revelan patrones.",
+    "start_ms": 15055,
+    "end_ms": 19257
+  },
+  {
+    "scene": 3,
+    "text": "CBC combina cada bloque mediante XOR con el criptograma anterior, antes de",
+    "subtitle": "CBC combina cada bloque mediante XOR con\nel criptograma anterior, antes de",
+    "start_ms": 19257,
+    "end_ms": 24275
+  },
+  {
+    "scene": 3,
+    "text": "cifrar. El primero usa un vector de inicialización imprevisible.",
+    "subtitle": "cifrar. El primero usa un vector de\ninicialización imprevisible.",
+    "start_ms": 24275,
+    "end_ms": 28069
+  },
+  {
+    "scene": 4,
+    "text": "CFB cambia el orden. Cifra el vector de inicialización, hace XOR con el mensaje,",
+    "subtitle": "CFB cambia el orden. Cifra el vector de\ninicialización, hace XOR con el mensaje,",
+    "start_ms": 28069,
+    "end_ms": 33904
+  },
+  {
+    "scene": 4,
+    "text": "y realimenta el criptograma. Vemos la versión de bloque completo.",
+    "subtitle": "y realimenta el criptograma. Vemos la\nversión de bloque completo.",
+    "start_ms": 33904,
+    "end_ms": 38106
+  },
+  {
+    "scene": 5,
+    "text": "OFB realimenta la salida de AES, no el criptograma. Genera una secuencia",
+    "subtitle": "OFB realimenta la salida de AES, no el\ncriptograma. Genera una secuencia",
+    "start_ms": 38106,
+    "end_ms": 43124
+  },
+  {
+    "scene": 5,
+    "text": "independiente del mensaje, con un vector de inicialización único.",
+    "subtitle": "independiente del mensaje, con un vector\nde inicialización único.",
+    "start_ms": 43124,
+    "end_ms": 46918
+  },
+  {
+    "scene": 6,
+    "text": "CTR cifra contadores distintos y combina sus salidas mediante XOR. Puede procesar",
+    "subtitle": "CTR cifra contadores distintos y combina\nsus salidas mediante XOR. Puede procesar",
+    "start_ms": 46918,
+    "end_ms": 51936
+  },
+  {
+    "scene": 6,
+    "text": "bloques en paralelo. Nunca debe repetirse un contador bajo la misma",
+    "subtitle": "bloques en paralelo. Nunca debe\nrepetirse un contador bajo la misma",
+    "start_ms": 51936,
+    "end_ms": 56546
+  },
+  {
+    "scene": 6,
+    "text": "clave.",
+    "subtitle": "clave.",
+    "start_ms": 56546,
+    "end_ms": 58146
+  },
+  {
+    "scene": 7,
+    "text": "Pero ocultar los datos no basta. GCM combina cifrado por contador con",
+    "subtitle": "Pero ocultar los datos no basta. GCM\ncombina cifrado por contador con",
+    "start_ms": 58146,
+    "end_ms": 63164
+  },
+  {
+    "scene": 7,
+    "text": "autenticación. El receptor comprueba una etiqueta antes de aceptar los datos.",
+    "subtitle": "autenticación. El receptor comprueba una\netiqueta antes de aceptar los datos.",
+    "start_ms": 63164,
+    "end_ms": 67774
+  },
+  {
+    "scene": 8,
+    "text": "Estos valores de inicialización no son ruido agregado al mensaje. Respetá sus",
+    "subtitle": "Estos valores de inicialización no son\nruido agregado al mensaje. Respetá sus",
+    "start_ms": 67774,
+    "end_ms": 72792
+  },
+  {
+    "scene": 8,
+    "text": "requisitos. En aplicaciones nuevas, preferí cifrado autenticado y",
+    "subtitle": "requisitos. En aplicaciones nuevas,\npreferí cifrado autenticado y",
+    "start_ms": 72792,
+    "end_ms": 76306
+  },
+  {
+    "scene": 8,
+    "text": "bibliotecas verificadas.",
+    "subtitle": "bibliotecas verificadas.",
+    "start_ms": 76306,
+    "end_ms": 77906
+  }
+]

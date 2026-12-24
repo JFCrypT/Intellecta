@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:03,944
+¿Puede un sistema de ecuaciones
+determinista perder predictibilidad? El
+
+2
+00:00:03,944 --> 00:00:09,901
+atractor de Lorenz muestra que saber las
+reglas no basta para anticipar el estado
+
+3
+00:00:09,901 --> 00:00:11,501
+a cualquier plazo.
+
+4
+00:00:11,501 --> 00:00:15,756
+Lorenz propuso tres ecuaciones
+diferenciales no lineales para un modelo
+
+5
+00:00:15,756 --> 00:00:20,011
+simplificado de convección. Usamos diez,
+veintiocho y ocho tercios como
+
+6
+00:00:20,011 --> 00:00:21,611
+parámetros clásicos.
+
+7
+00:00:21,611 --> 00:00:26,111
+Integramos las ecuaciones numéricamente.
+Cada punto representa tres variables del
+
+8
+00:00:26,111 --> 00:00:31,217
+sistema. Esta proyección sobre dos ejes
+dibuja la conocida forma de mariposa.
+
+9
+00:00:31,217 --> 00:00:35,161
+Repitamos exactamente la simulación,
+pero cambiemos una sola coordenada
+
+10
+00:00:35,161 --> 00:00:39,416
+inicial en una millonésima. Al principio
+las curvas prácticamente coinciden.
+
+11
+00:00:39,416 --> 00:00:43,671
+Medimos la distancia entre ambas
+trayectorias. La diferencia crece de
+
+12
+00:00:43,671 --> 00:00:48,777
+manera irregular hasta alcanzar un
+tamaño apreciable. El gráfico no es una
+
+13
+00:00:48,777 --> 00:00:52,333
+demostración general del caos, sino una
+simulación reproducible.
+
+14
+00:00:52,333 --> 00:00:57,439
+Esa sensibilidad limita el horizonte de
+predicción incluso cuando las leyes son
+
+15
+00:00:57,439 --> 00:01:02,120
+deterministas. Un modelo de tres
+variables no sustituye a un pronóstico
+
+16
+00:01:02,120 --> 00:01:03,720
+meteorológico real.

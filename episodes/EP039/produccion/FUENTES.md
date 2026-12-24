@@ -1,0 +1,3 @@
+- NumPy, Discrete Fourier Transform, convenciones y funciones: https://numpy.org/doc/stable/reference/routines.fft.html
+- Cooley y Tukey, An Algorithm for Machine Calculation of Complex Fourier Series (1965), DOI 10.1090/S0025-5718-1965-0178586-1. FFT radix-2 como caso recursivo.
+- Modelo propio, señal sintética discreta sin audio; dos sinusoides con frecuencias exactas de bin en 1 s. Magnitud unilateral 2|X|/N salvo DC y Nyquist.

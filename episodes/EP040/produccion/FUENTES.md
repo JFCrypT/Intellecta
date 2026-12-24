@@ -1,0 +1,3 @@
+- MIT, Runge-Kutta Methods, https://web.mit.edu/10.001/Web/Course_Notes/Differential_Equations_Notes/node5.html
+- MIT 18.330, Chapter 5, https://math.mit.edu/icg/resources/notes330.pdf#page=48 : explicit RK4, convergencia, estabilidad.
+- Caso propio y'=-y, y(0)=1. Representación de pendientes y resultados calculados, no captura de libro.

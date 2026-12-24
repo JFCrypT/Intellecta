@@ -1,0 +1,66 @@
+1
+00:00:00,000 --> 00:00:05,100
+¿Cómo calculamos un área si tenemos
+solamente muestras? Pensemos en equis al
+
+2
+00:00:05,100 --> 00:00:10,200
+cuadrado entre cero y dos. Acá conocemos
+el valor exacto: ocho tercios.
+
+3
+00:00:10,200 --> 00:00:14,884
+Con rectángulos izquierdos usamos la
+altura de cada muestra y multiplicamos
+
+4
+00:00:14,884 --> 00:00:19,984
+por el paso. La suma queda por debajo
+porque la función crece.
+
+5
+00:00:19,984 --> 00:00:25,918
+El trapecio une cada par de puntos con
+una recta. Promedia sus alturas y
+
+6
+00:00:25,918 --> 00:00:28,518
+multiplica por el paso de muestreo.
+
+7
+00:00:28,518 --> 00:00:32,785
+Con cuatro intervalos, rectángulos
+izquierdos estiman uno coma setenta y
+
+8
+00:00:32,785 --> 00:00:38,719
+cinco; los derechos, tres coma setenta y
+cinco. Trapecios da dos coma setenta y
+
+9
+00:00:38,719 --> 00:00:41,736
+cinco, mucho más cerca en este caso.
+
+10
+00:00:41,736 --> 00:00:48,920
+Al reducir el paso a la mitad, el error
+del trapecio se divide por cuatro. Es un
+
+11
+00:00:48,920 --> 00:00:52,434
+resultado de segundo orden para
+funciones suficientemente suaves.
+
+12
+00:00:52,434 --> 00:00:56,701
+En un microcontrolador reutilizamos la
+muestra anterior. El trapecio necesita
+
+13
+00:00:56,701 --> 00:01:01,385
+una suma adicional, sin evaluar la
+función en puntos intermedios. No
+
+14
+00:01:01,385 --> 00:01:03,152
+siempre garantiza menor error.

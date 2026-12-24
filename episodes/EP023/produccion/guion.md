@@ -1,15 +1,12 @@
-# Qué hace crítica a una infraestructura
+# EP023 · Infraestructuras críticas: servicios y dependencias
 
-**Gancho visual:** Servicios esenciales conectados entre sí.
+Versión visual v1.0, pendiente de aprobación. Diagramas conceptuales ficticios; no son instrucciones de configuración real.
 
-## Narración propuesta
-
-¿Qué tienen en común el agua potable, la energía y el transporte? Si ciertos servicios se interrumpen, pueden aparecer consecuencias graves para la sociedad, la economía o la seguridad. Por eso se consideran infraestructuras críticas según criterios y marcos de cada país. Sus dependencias importan: una estación de bombeo necesita electricidad y comunicaciones. Protegerlas requiere pensar en continuidad, redundancia, recuperación y riesgos físicos y digitales. No toda instalación industrial tiene necesariamente la misma criticidad.
-
-## Animación
-
-Diagrama de dependencias, continuidad y respaldo; no identificar vulnerabilidades de instalaciones reales.
-
-## Estado
-
-Borrador editorial; requiere revisión científica, storyboard, voz, mezcla, render y QA. No es un video final.
+| Escena | Narración |
+|---|---|
+| 1 | ¿Qué hace crítica a una infraestructura? No es solo su tamaño, sino el impacto que tendría perder el servicio para las personas, la economía, la seguridad o la función esencial correspondiente. |
+| 2 | Una planta dispone de maquinaria, personal y sistemas informáticos. A la vez necesita suministros, mantenimiento y comunicaciones. Proteger solamente las computadoras no protege todo el servicio. |
+| 3 | Los servicios pueden depender entre sí. La energía facilita el tratamiento de agua, mientras que los centros sanitarios necesitan agua y electricidad. Una perturbación puede tener consecuencias más allá de su origen. |
+| 4 | ¿Todos los equipos de una instalación tienen igual importancia? No. Primero se identifica la función esencial, se analiza el impacto de una interrupción y se priorizan los recursos según el riesgo. |
+| 5 | La resiliencia implica prepararse para dificultades, coordinar la respuesta y recuperar funciones. Algunas medidas incluyen mantenimiento, formación, planes de continuidad y recursos alternativos cuando son adecuados. |
+| 6 | La clasificación legal varía entre países. Lo que comparten estos enfoques es la atención al impacto y la continuidad de los servicios, considerando tanto riesgos físicos como digitales. |

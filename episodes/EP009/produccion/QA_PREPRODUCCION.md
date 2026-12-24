@@ -1,0 +1,2 @@
+- 100000 muestras centradas por período, D=0,25/0,5/0,75 verificadas: media = 5D, RMS = 5√D. RC ideal de tau=10 ms solución exponencial por intervalo, estacionaria periódica, medias coinciden <1e-7 V; ripple calculado 0,093734/0,124972/0,093734 Vpp. No confundir amplitud con ancho del pulso ni media con RMS. Potencia indicada para R ideal. El 1 kHz es ejemplo, no frecuencia específica Arduino.
+- 6/6 PNG 1080x1920 exactos y movimiento; 152 palabras, 15 cues, 66,244 s estimados. Sin voz ni montaje, pendiente aprobación.

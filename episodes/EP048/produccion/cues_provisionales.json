@@ -1,0 +1,100 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo calculamos un área si tenemos solamente muestras? Pensemos en equis al",
+    "subtitle": "¿Cómo calculamos un área si tenemos\nsolamente muestras? Pensemos en equis al",
+    "start_ms": 0,
+    "end_ms": 5100
+  },
+  {
+    "scene": 1,
+    "text": "cuadrado entre cero y dos. Acá conocemos el valor exacto: ocho tercios.",
+    "subtitle": "cuadrado entre cero y dos. Acá conocemos\nel valor exacto: ocho tercios.",
+    "start_ms": 5100,
+    "end_ms": 10200
+  },
+  {
+    "scene": 2,
+    "text": "Con rectángulos izquierdos usamos la altura de cada muestra y multiplicamos",
+    "subtitle": "Con rectángulos izquierdos usamos la\naltura de cada muestra y multiplicamos",
+    "start_ms": 10200,
+    "end_ms": 14884
+  },
+  {
+    "scene": 2,
+    "text": "por el paso. La suma queda por debajo porque la función crece.",
+    "subtitle": "por el paso. La suma queda por debajo\nporque la función crece.",
+    "start_ms": 14884,
+    "end_ms": 19984
+  },
+  {
+    "scene": 3,
+    "text": "El trapecio une cada par de puntos con una recta. Promedia sus alturas y",
+    "subtitle": "El trapecio une cada par de puntos con\nuna recta. Promedia sus alturas y",
+    "start_ms": 19984,
+    "end_ms": 25918
+  },
+  {
+    "scene": 3,
+    "text": "multiplica por el paso de muestreo.",
+    "subtitle": "multiplica por el paso de muestreo.",
+    "start_ms": 25918,
+    "end_ms": 28518
+  },
+  {
+    "scene": 4,
+    "text": "Con cuatro intervalos, rectángulos izquierdos estiman uno coma setenta y",
+    "subtitle": "Con cuatro intervalos, rectángulos\nizquierdos estiman uno coma setenta y",
+    "start_ms": 28518,
+    "end_ms": 32785
+  },
+  {
+    "scene": 4,
+    "text": "cinco; los derechos, tres coma setenta y cinco. Trapecios da dos coma setenta y",
+    "subtitle": "cinco; los derechos, tres coma setenta y\ncinco. Trapecios da dos coma setenta y",
+    "start_ms": 32785,
+    "end_ms": 38719
+  },
+  {
+    "scene": 4,
+    "text": "cinco, mucho más cerca en este caso.",
+    "subtitle": "cinco, mucho más cerca en este caso.",
+    "start_ms": 38719,
+    "end_ms": 41736
+  },
+  {
+    "scene": 5,
+    "text": "Al reducir el paso a la mitad, el error del trapecio se divide por cuatro. Es un",
+    "subtitle": "Al reducir el paso a la mitad, el error\ndel trapecio se divide por cuatro. Es un",
+    "start_ms": 41736,
+    "end_ms": 48920
+  },
+  {
+    "scene": 5,
+    "text": "resultado de segundo orden para funciones suficientemente suaves.",
+    "subtitle": "resultado de segundo orden para\nfunciones suficientemente suaves.",
+    "start_ms": 48920,
+    "end_ms": 52434
+  },
+  {
+    "scene": 6,
+    "text": "En un microcontrolador reutilizamos la muestra anterior. El trapecio necesita",
+    "subtitle": "En un microcontrolador reutilizamos la\nmuestra anterior. El trapecio necesita",
+    "start_ms": 52434,
+    "end_ms": 56701
+  },
+  {
+    "scene": 6,
+    "text": "una suma adicional, sin evaluar la función en puntos intermedios. No",
+    "subtitle": "una suma adicional, sin evaluar la\nfunción en puntos intermedios. No",
+    "start_ms": 56701,
+    "end_ms": 61385
+  },
+  {
+    "scene": 6,
+    "text": "siempre garantiza menor error.",
+    "subtitle": "siempre garantiza menor error.",
+    "start_ms": 61385,
+    "end_ms": 63152
+  }
+]

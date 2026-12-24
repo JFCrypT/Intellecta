@@ -1,0 +1,3 @@
+- Arduino documentación oficial PWM y analogWrite: https://docs.arduino.cc/learn/microcontrollers/analog-output/ (página identificada, extracción web sin texto; verificar detalles de placa antes de afirmar frecuencia concreta).
+- Arduino API reference: https://docs.arduino.cc/language-reference/en/functions/analog-io/analogWrite/
+- Modelo propio con pulsos ideales 0–5 V, 1 kHz; valores didácticos, no frecuencia de una placa específica. Para RC ideal se resuelve la EDO de primer orden en cada intervalo y se impone periodicidad.

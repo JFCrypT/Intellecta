@@ -1,0 +1,1292 @@
+{
+  "fecha": "24/12/2026, 18:42 AR",
+  "status": "pendiente_aprobacion_explicita",
+  "notas": "EP038 v1.2 ya aprobado por separado. 12 cheat sheets en reserva previas aprobadas; CS020 pendiente. Los 36 videos son solo preproducción. Aprobación no sustituye QA final.",
+  "cycles": {
+    "1": {
+      "episodes": [
+        "EP042",
+        "EP039",
+        "EP040"
+      ],
+      "pdf_sha256": "16e3edbe3925c71bb84fa604002d8a5d7bb9f505ea9633017ce72f9fa7ff72a6",
+      "pages": 22,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP042",
+          "file": "EP042_v1.0_01.png",
+          "sha256": "0483b81836da69ae8138919c7af3177cae3995f41483492eb137bfe6e08929dc"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v1.0_02.png",
+          "sha256": "651a2351dabe31c795afd6cdd6202e83fee96585139744680c8b1822b1e5be09"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v1.0_03.png",
+          "sha256": "a8be84a980ac3085e46298771411f2b8cfca2a345277c1cb9c7ff15617e630f7"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v1.0_04.png",
+          "sha256": "2b101fdb15c3c13db6759e8ed71ddcf4615d08ea73edf273da32af54bf2dfab0"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v1.0_05.png",
+          "sha256": "839ea065a9e8df2b26d0b9e9ece16045e98b77789c6d308cffe64a42fc9cf204"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v1.0_06.png",
+          "sha256": "a576a9157f4a080e1a229a34fbb3d8aa9b65b7b0aa7b7b9daf290a4b32707590"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v1.0_07.png",
+          "sha256": "d25e9c4618e518f9c01df951fb6a79c92d9ab95a523ed157238b175fb8150d78"
+        },
+        {
+          "episode": "EP042",
+          "file": "EP042_v1.0_08.png",
+          "sha256": "94100e3082a073b73af2743743a551c0559110047f6663605a9b4ee99dfe79fe"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v1.0_01.png",
+          "sha256": "86754d22b6cc1deaae8b95a73201ebc3a1c1053c11ad4ffa8ba6d1f81f118f76"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v1.0_02.png",
+          "sha256": "d3e50d7cf5861f22d9a8481f8bb9d8f8ee848b4d9362f0d77d79ed8de2539b72"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v1.0_03.png",
+          "sha256": "89b4487a086588023fa06bb73815eb97fcd18d8ada887f8e4bf352e6e195e127"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v1.0_04.png",
+          "sha256": "4a15872d1b3bbf5593b3a7dbe9f21010493bb5bfccba13f2340f9eaacdcc558e"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v1.0_05.png",
+          "sha256": "94ace2b5375ebcc8ee75aa225867298482701322f4d517f33140e57351d5390f"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v1.0_06.png",
+          "sha256": "0cb2e4e861a1d6da77ee48af74940822361427dc06fa6bb335e7d76a57b01927"
+        },
+        {
+          "episode": "EP039",
+          "file": "EP039_v1.0_07.png",
+          "sha256": "74467cdc2645899b2d74877b8a43259ba0c52723dc4132f9f7890224e6c2c83e"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v1.0_01.png",
+          "sha256": "ba82c8ab58a817c3bf7b3d3c0600b0e6fce1d3b7ef4d2955ca534da8412258b0"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v1.0_02.png",
+          "sha256": "ab374d0c934ca81fc1387236c16f3ca0d9fe61fea2183ccc88b9e99e28b9b2da"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v1.0_03.png",
+          "sha256": "2c02e9610900e8ab9e18c7c1e821c100d3980e5040aaa2385aa5e7e48fcbf94a"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v1.0_04.png",
+          "sha256": "8f9fc034a48262fe8be72eed20d1e39afa416fe7efabdb204a5fc19c6f3b07a7"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v1.0_05.png",
+          "sha256": "4de3a2b0422848afda81d396970ae16ab05c9882ff7211ffa98b806d954d06ec"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v1.0_06.png",
+          "sha256": "f010e1b67a0979d38b7945f9956b81d0e074a7f60b1c3e699fc4639d5c9719e6"
+        },
+        {
+          "episode": "EP040",
+          "file": "EP040_v1.0_07.png",
+          "sha256": "fd7cb88224f5cf0da168ddad97de8bd39514840f4b364d5203a8be6c62c005e4"
+        }
+      ]
+    },
+    "2": {
+      "episodes": [
+        "EP009",
+        "EP019",
+        "EP020"
+      ],
+      "pdf_sha256": "ac5422ac7656d7fb2e64290902799306f1723ef648ad708d57e6e694a3504c2c",
+      "pages": 18,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP009",
+          "file": "EP009_v1.0_01.png",
+          "sha256": "a7236416e4fb7cb63a751c167f9ff668b69c02bd00b3f63d019230d274fa4d33"
+        },
+        {
+          "episode": "EP009",
+          "file": "EP009_v1.0_02.png",
+          "sha256": "6c9e6144a7d75fe011652a9b804746952c862b7b5144ada3165fd793c859ca5e"
+        },
+        {
+          "episode": "EP009",
+          "file": "EP009_v1.0_03.png",
+          "sha256": "b304bfe9e637da1876fff9792a8642ef16faa08d924324c44c97a0975a08ebf3"
+        },
+        {
+          "episode": "EP009",
+          "file": "EP009_v1.0_04.png",
+          "sha256": "6773d8886f7d487e66054f523e2d5e84505aedce70ecd24e2fcfab6fbe17cd99"
+        },
+        {
+          "episode": "EP009",
+          "file": "EP009_v1.0_05.png",
+          "sha256": "bf7ce07704b281e3ba54ce71c0cd17e3429a6e2bcce69ebbe39af157e30b8bc8"
+        },
+        {
+          "episode": "EP009",
+          "file": "EP009_v1.0_06.png",
+          "sha256": "366a5dbd6e9d90cec966ceddaf87b7e63a9045be2c1072b8ec2788ecd7b1ff67"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v1.0_01.png",
+          "sha256": "f92b9a2a2ea0fb1fc8707f41e1c95036b771a859e7476fb541879f786c698482"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v1.0_02.png",
+          "sha256": "884878a0df3f422302f2681b557ccf60f62ba29bdeae9d2eff799245a83be648"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v1.0_03.png",
+          "sha256": "50dbf63c3d1baac76844ef736c38a3470df655739c56603833865de62d4f2b8f"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v1.0_04.png",
+          "sha256": "11eb91a28240255f19c70132d50e59deacad6fa7aaaee900b90b7a0321e41f23"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v1.0_05.png",
+          "sha256": "335d213ba5598e471dd7914095d3e75f02d1d0613f13938cee67b6045ce606ed"
+        },
+        {
+          "episode": "EP019",
+          "file": "EP019_v1.0_06.png",
+          "sha256": "3bb8b6eca00954ff5c7d5dac7a9db7e8c2ef478ac1edd09ba77def268c00554b"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v1.0_01.png",
+          "sha256": "5fe284b99511809965639285b6b3ef759e1096cdfcec38e9a8e17fef2a82e29b"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v1.0_02.png",
+          "sha256": "0226f69f8df3e01c720803f5456756d9402c2e4373f4d405e5a2fac9ea6eab61"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v1.0_03.png",
+          "sha256": "015ba1c6f136f33f63ba37226fd32c4f715f7019ff4da87e91de21af096c860b"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v1.0_04.png",
+          "sha256": "5253e4190ba604bf5f60a3f545df89f01e102b4b893755af522d39afaa8e835b"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v1.0_05.png",
+          "sha256": "6512f20f81f3420e3e7d918b07fc87acf187500b42e852f2700860c36a10ea33"
+        },
+        {
+          "episode": "EP020",
+          "file": "EP020_v1.0_06.png",
+          "sha256": "396f878979fea83faebe1894a52380adc9781febb9a4b17542eb568c6468bfa2"
+        }
+      ]
+    },
+    "3": {
+      "episodes": [
+        "EP022",
+        "EP023",
+        "EP024"
+      ],
+      "pdf_sha256": "931560458705edd1b72f14aa5f5a9e1e3df237ab1faca068734652a932e68bc4",
+      "pages": 18,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP022",
+          "file": "EP022_v1.0_01.png",
+          "sha256": "15a91ff8c22389e9da84286cf66e78b0a6e17083b67da1f2a98173d6119f270f"
+        },
+        {
+          "episode": "EP022",
+          "file": "EP022_v1.0_02.png",
+          "sha256": "cb6b2c7d5fd2cbe3c8385531239e53c7a6bc79f48ccbff36404f7818a1dd8df9"
+        },
+        {
+          "episode": "EP022",
+          "file": "EP022_v1.0_03.png",
+          "sha256": "4d0f71568675e39ec3023d329d3be1f9add68cd551c91921adc4d9340f783ffa"
+        },
+        {
+          "episode": "EP022",
+          "file": "EP022_v1.0_04.png",
+          "sha256": "cb55e433bdc56c5248c2395b9fe4f3fd793b20c4607de143784315ffff6e3de0"
+        },
+        {
+          "episode": "EP022",
+          "file": "EP022_v1.0_05.png",
+          "sha256": "24608d15a3ad166b2efd7aa391811db7c89558ad11a78c38bfccf42ec6ab37cf"
+        },
+        {
+          "episode": "EP022",
+          "file": "EP022_v1.0_06.png",
+          "sha256": "638ca7103d4921d37b89eeb7b1b82139b8cabe03356d1e687074a7cc3b758f46"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v1.0_01.png",
+          "sha256": "eee02e168f3960c8c5e526e2f6524fb116d178ca2eae8a8a01f7e12f9354ba3c"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v1.0_02.png",
+          "sha256": "b8011091b9e4ea047bdf57216591e493339a3b46ce00e828ad6f3b4638158822"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v1.0_03.png",
+          "sha256": "9ead5e5a8981817fab70a85fd917e6cb737879eb3ea8d27aa4787d6ce5e2f728"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v1.0_04.png",
+          "sha256": "db2c482131f7896ca9af2bbc20a42c4f69c5784006df559a24b0c28e4f9aa774"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v1.0_05.png",
+          "sha256": "8cfd59221ea2ed53681e77bb5cb781bf2cf980988f5e7cfa765049a8e8a29fed"
+        },
+        {
+          "episode": "EP023",
+          "file": "EP023_v1.0_06.png",
+          "sha256": "de41f59e84879d1ea620e3e185a2f061ca917406979c2cb4d680568b8a6fe93a"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_01.png",
+          "sha256": "d9a92061dc72aa5b940ee9211160d4878bbfebd7717680ab5b2f203081a9123c"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_02.png",
+          "sha256": "f5a18256c1880014bbf79da368afe1ac99553f7b31991645eadeb1d5289c053e"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_03.png",
+          "sha256": "463c5b174e476e43a634bdb6672b2bbc0a78bbe69883729b25ed5d51dbeb471c"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_04.png",
+          "sha256": "4efa7cd31747c3f53e3818d2821438d43ce8ebe4541f7517add1ba252d5e6702"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_05.png",
+          "sha256": "49ea3802c40f74c0ff7b3c244a3da8ca5d6b6da8a6bebb3cda048927be82c148"
+        },
+        {
+          "episode": "EP024",
+          "file": "EP024_06.png",
+          "sha256": "7251ca61e13464a8cc72c2a1e2f14631d2789b6d5b85ca5953aa0e5ef1c33a18"
+        }
+      ]
+    },
+    "4": {
+      "episodes": [
+        "EP025",
+        "EP026",
+        "EP027"
+      ],
+      "pdf_sha256": "51217cbedd0ce98360bacd8c463cd7c304cd916a193396647b7ba040d468e1c5",
+      "pages": 18,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP025",
+          "file": "EP025_v1.0_01.png",
+          "sha256": "014eb76356f897dae026651f176ca42ea1f0c7709f018306a6f50c1453f77411"
+        },
+        {
+          "episode": "EP025",
+          "file": "EP025_v1.0_02.png",
+          "sha256": "1b23faa0275f2089e1a8d710aa2b68cdc2849c07223020fd726d8080fcfa9775"
+        },
+        {
+          "episode": "EP025",
+          "file": "EP025_v1.0_03.png",
+          "sha256": "34c4753262cd21526bbe56731fde01f14ddbcddf49c83845cc04ed9569891df7"
+        },
+        {
+          "episode": "EP025",
+          "file": "EP025_v1.0_04.png",
+          "sha256": "2cb4bfe79699a09c73aab7a6f3af9d4fc51bb305ae7d14b3005687b788ce277a"
+        },
+        {
+          "episode": "EP025",
+          "file": "EP025_v1.0_05.png",
+          "sha256": "ee7541703cd16f58247f3b7dab57e35e7a379286ac06d655b768b83b622a6828"
+        },
+        {
+          "episode": "EP025",
+          "file": "EP025_v1.0_06.png",
+          "sha256": "dc52a6d84dfec959d982c4e1978e03f6153fa1fa39ca0b4f5efcdf1b0d6ec41b"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v1.0_01.png",
+          "sha256": "62e56c10a3541be0f53f2cee1ba7bcc2294fd64f7334d19d9253ef5233d7ea0b"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v1.0_02.png",
+          "sha256": "b2592ac0f987d3d6a3921b5265ccc691dd0377226db8b5c1f09f86c7edd7a18c"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v1.0_03.png",
+          "sha256": "5b45571e24037a3ad50e80aa9c8a9bf802386fedc5f71811cbab38e8afb9bf11"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v1.0_04.png",
+          "sha256": "63c0125fa4a84a820b36133b636c08db96be10fb21944d015bcb7faea40c8532"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v1.0_05.png",
+          "sha256": "81f333a6c4a34857f4a76a7d59338a299d128d6025d813df754ad824a4ba5588"
+        },
+        {
+          "episode": "EP026",
+          "file": "EP026_v1.0_06.png",
+          "sha256": "80fdbc9f19a1f65156102b305d9b045a00ee1ea7c6e40408db5bbf79dc6ab390"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v1.0_01.png",
+          "sha256": "0e1bf8f29f70922e4bc8a4b84e1696fcde1bba6d23a25ccefd65a2b2bc1699e1"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v1.0_02.png",
+          "sha256": "865b9043644946ec2a4f51c902d3d23bbb4b23279865cbba11c6097609542b4d"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v1.0_03.png",
+          "sha256": "9f555392a03e4b4eafb1905e47c58f357e7c8a09405ea6c8a605dbd21dd35ec0"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v1.0_04.png",
+          "sha256": "b0203740047e142b0359a66e5341aaae35ab0bbac430e6f4245a73ce3a3958a4"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v1.0_05.png",
+          "sha256": "f31515653cce9848a87d8b7c4427a0211a2b857b2c074b41265def8ba3fc5ef0"
+        },
+        {
+          "episode": "EP027",
+          "file": "EP027_v1.0_06.png",
+          "sha256": "5113b17f2c8fb7e7feea2ba94f768d77b5889a5ce2f63820d5635dd677a2bfd9"
+        }
+      ]
+    },
+    "5": {
+      "episodes": [
+        "EP028",
+        "EP002",
+        "EP003"
+      ],
+      "pdf_sha256": "f035fa22cc55f8c72a487ae584abdf3aa02bcc1934cca905583f22eaa97da6ea",
+      "pages": 18,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP028",
+          "file": "EP028_v1.0_01.png",
+          "sha256": "3c8cf1f1ea7183f0975062531ba79f941dbf4d9ff24fd3991b96cb297bd49ea1"
+        },
+        {
+          "episode": "EP028",
+          "file": "EP028_v1.0_02.png",
+          "sha256": "67e79dad7f021efde032b7e24439d2c50ad79409ca317fd98b2cafa26300ce97"
+        },
+        {
+          "episode": "EP028",
+          "file": "EP028_v1.0_03.png",
+          "sha256": "9acacda55c7bdbf70deee97335f5626f24bf0fd626c5aeb5a462319919541484"
+        },
+        {
+          "episode": "EP028",
+          "file": "EP028_v1.0_04.png",
+          "sha256": "e800f169065cccb46483ac84b669679e7071887defdc70a73d24e9e691ceebd8"
+        },
+        {
+          "episode": "EP028",
+          "file": "EP028_v1.0_05.png",
+          "sha256": "56a65fe0bc8d3ff4d210b3dff08effdf5683c503f9ea99b9297426bfd6598251"
+        },
+        {
+          "episode": "EP028",
+          "file": "EP028_v1.0_06.png",
+          "sha256": "f5074f5599f85ecfdb529e59c73bdfc5cf48621477f4688b6b40b39fe2402372"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_01.png",
+          "sha256": "ef72a84baf25a594e13d723733afd153eba78d857e91a0103da2ee5173d7da9d"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_02.png",
+          "sha256": "7e537a9452a0f16ee6fea69de50c16e4ba7f14aa9c3494e9a758fbe36258c8eb"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_03.png",
+          "sha256": "135b4d6bf9dd78e60d51078f066826d954fbc2dcdc6b055a10c86405cfb506db"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_04.png",
+          "sha256": "8564c7ce745708e15ae6096795bdbb92734b6bbf3b9130a33ed025fa9a70a085"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_05.png",
+          "sha256": "4d9dc176bdde7ccd59604919cc961173a3478abaed2f6e86f90d0bc58ffd9012"
+        },
+        {
+          "episode": "EP002",
+          "file": "EP002_06.png",
+          "sha256": "84ec3f4e165049438c9f834253bde4d20c421ea66e406277a0590530770597f0"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_01.png",
+          "sha256": "1ba7329a02c7f5e816df403a5f0e0dd47623c08ea7201927d79f6c7251e83b9e"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_02.png",
+          "sha256": "80b663bb609aebb846d552ccae89a2431cf2d109ca114f6c1e22cfd0dc340c8b"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_03.png",
+          "sha256": "c8b9f2c72da67f09b386ea892da51b985f1498a4091e523869afae7a15e2b6a8"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_04.png",
+          "sha256": "0bdad5896a07e785cbc606fddfd14ae67f5d6e92ad74e30e5cc187bbaf787c1f"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_05.png",
+          "sha256": "450b3d50b7bebce645b48fae84a28f197c99b085c7d61623758e9257b2ee08ee"
+        },
+        {
+          "episode": "EP003",
+          "file": "EP003_06.png",
+          "sha256": "55c78145863d64573cf8e4ea4f3008323898a887388282831a83877be3f9734a"
+        }
+      ]
+    },
+    "6": {
+      "episodes": [
+        "EP004",
+        "EP005",
+        "EP006"
+      ],
+      "pdf_sha256": "c8e5ab76047bf40499606dd360578d6d4651ff324f4022827db99cfcc4df2d89",
+      "pages": 18,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP004",
+          "file": "EP004_01.png",
+          "sha256": "f321e30fe029c58453b19941bf78b96cc25556a2fc8ec078728fea6c2fa92b62"
+        },
+        {
+          "episode": "EP004",
+          "file": "EP004_02.png",
+          "sha256": "57d6375b874200d9943e9fb5ac00daa72467d2ad9f396c4c02668ba2017c31a3"
+        },
+        {
+          "episode": "EP004",
+          "file": "EP004_03.png",
+          "sha256": "2563033de235d280618b974c19614dc942cff84fa64de5be93bbfdd0cf36c5c2"
+        },
+        {
+          "episode": "EP004",
+          "file": "EP004_04.png",
+          "sha256": "dd49532ee4884a01a825a8bf5bbff34fd8c39612ed0e63f11bc0bbd9bf6b6ff8"
+        },
+        {
+          "episode": "EP004",
+          "file": "EP004_05.png",
+          "sha256": "76346f0e96a1aa1ad905db40dc22d4f53aec96a3589bc7b973b6fe9ace7fd1bf"
+        },
+        {
+          "episode": "EP004",
+          "file": "EP004_06.png",
+          "sha256": "01dd2c20680077be34276c06fc0373aaa18012feed06af44395955ab6e1de909"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_01.png",
+          "sha256": "54124cd5b17258267aee3757b716538e8962d3ae58ee27871333034569f47f42"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_02.png",
+          "sha256": "64b4ce0c479e08e76f892126f51824593535044998ec7cd344087b58d3e35ee3"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_03.png",
+          "sha256": "b79658f63480b489f4154632b463291cee41ecf436521356457f3939b97b8b01"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_04.png",
+          "sha256": "42ca16d1f797745123c36d1ee10fbdff322057eca74b6910f6cfe9754ae354d2"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_05.png",
+          "sha256": "a300c3d02bba71fccdfbcb4505304f80666e8a633703be0c3d7169e338c6715b"
+        },
+        {
+          "episode": "EP005",
+          "file": "EP005_06.png",
+          "sha256": "3404565acea72010ffbd799be93bb11bdfbae649280c2d4f41d18df51e2c6063"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_01.png",
+          "sha256": "0082bf3bb9b331cdde90c47ea33a34a1e261e59c0d9d3a0aff81ac4010aa7171"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_02.png",
+          "sha256": "dc5a0f09a91072ed6ea9ea26a8429d76b436cd56468b34770d00abdd0cde999c"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_03.png",
+          "sha256": "4cc3c767d1845b5f0e0f5a8a1a653394fc88b7f1bdaa2b07adf9b015232778d4"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_04.png",
+          "sha256": "b8df47dc1643c43f044f42e55ea549c10515448063a917d51fe34857ee271397"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_05.png",
+          "sha256": "e471f4291d74953df2f711ee2003597ba61986d4ab08704b9bf9820301ec3c31"
+        },
+        {
+          "episode": "EP006",
+          "file": "EP006_06.png",
+          "sha256": "142682fdb6da25789c056be062d25f7aeae136ed9fc514818e0b069ae7f9caa7"
+        }
+      ]
+    },
+    "7": {
+      "episodes": [
+        "EP007",
+        "EP010",
+        "EP011"
+      ],
+      "pdf_sha256": "ee574e45bee55ca2509ce17e8c0687abad6da4e8f865e06ace17da2413f7e535",
+      "pages": 18,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP007",
+          "file": "EP007_01.png",
+          "sha256": "7e4ad6a03339489e2c3e993adc4d7e0bcee2487f5d0286f3f6731c9c2863d463"
+        },
+        {
+          "episode": "EP007",
+          "file": "EP007_02.png",
+          "sha256": "11065b743dec34f8042a5f5b0d167192cca3108cc1f6a87a8baf6bb08d1913e6"
+        },
+        {
+          "episode": "EP007",
+          "file": "EP007_03.png",
+          "sha256": "4eeb4ec812600f61cbbd2b4626ba86e6bc66f26ed7d21485a672b2719f5a5511"
+        },
+        {
+          "episode": "EP007",
+          "file": "EP007_04.png",
+          "sha256": "95fb4dbed03f0ad2d1933086572641033f7ef4cb4ee388290bb6f6340a3b1879"
+        },
+        {
+          "episode": "EP007",
+          "file": "EP007_05.png",
+          "sha256": "36a9c1455bbb2ac45927cabfc14767a72d54ebfbe85e7640c1cb42ddf8eb2504"
+        },
+        {
+          "episode": "EP007",
+          "file": "EP007_06.png",
+          "sha256": "23f74db95db3b8f8ed70d20121748dd4877986861010639d8ef1327e47ad9688"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_01.png",
+          "sha256": "a066883290c25f213c8388aa033ed3d64d026ca54c352d559168556e273741d6"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_02.png",
+          "sha256": "4ecf9788a7d26dd113649ebe6631f9092f8db41f1b8d373e3dde9f1695f07568"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_03.png",
+          "sha256": "593af6b641aeed114c8fd2cca946b00a3d2b89486e536895c8fff61fc9698462"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_04.png",
+          "sha256": "49e89f37c8eeecd4e5ca97929553ce427e9b0a5fc42cea7bb45d43c3be66246b"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_05.png",
+          "sha256": "6a7c2d73836f2daa7776c39c32862c56786726bbc94caa5d42683993f120c058"
+        },
+        {
+          "episode": "EP010",
+          "file": "EP010_06.png",
+          "sha256": "25ab3ca142987caaab48f3d44af3d5324d69281e4c07b2c4646c823084bdc25b"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_01.png",
+          "sha256": "f095500ee1aaab96ddc0eb72744a45ac8e2eaa22115851736e9a11307ac1aa0a"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_02.png",
+          "sha256": "c6f3156c7fab07450c3865a68f1ddc40dbcedf2b8cb2c483d9d4ad5f9d84a30e"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_03.png",
+          "sha256": "966d3b04a2c530e5121553872c69cd9b35195c6b26c77979b486eb775644e153"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_04.png",
+          "sha256": "549951dc4b6e1557f24e43729a5eceb39e81295cc7636f6bb6ac2c559cab9750"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_05.png",
+          "sha256": "735194c38aadca46bf8b5d98759022515ce6e427a30e497427a4e546e461b79c"
+        },
+        {
+          "episode": "EP011",
+          "file": "EP011_06.png",
+          "sha256": "4bddfc031a699e9f629fc3d4d75dedda29574401c4479e9947ee6f7bca4635fb"
+        }
+      ]
+    },
+    "8": {
+      "episodes": [
+        "EP015",
+        "EP016",
+        "EP017"
+      ],
+      "pdf_sha256": "2dce3225afdddd233482b86de3d62667fe06496a23fd919145197c561d81facb",
+      "pages": 18,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP015",
+          "file": "EP015_01.png",
+          "sha256": "339ef28690ee2351983998d5e1177bc407a935a543413962ff69c62a52e6f342"
+        },
+        {
+          "episode": "EP015",
+          "file": "EP015_02.png",
+          "sha256": "13aa9a8e4545cf729ba88e285886155fbd91c7f830f9666a08968667d18c5143"
+        },
+        {
+          "episode": "EP015",
+          "file": "EP015_03.png",
+          "sha256": "7d02e67ba8d5db8b8ea0f9a15abe3b75c0be5872bdd139f4c892434ac22f36f2"
+        },
+        {
+          "episode": "EP015",
+          "file": "EP015_04.png",
+          "sha256": "430b0d3cf5be09a38cfc3121cfe22f7b34f89587b1faa80f678a201343aaf642"
+        },
+        {
+          "episode": "EP015",
+          "file": "EP015_05.png",
+          "sha256": "b79b729792b85ef6973c49b359e01f5760b299791171b60b4cdfbff413e5d8e2"
+        },
+        {
+          "episode": "EP015",
+          "file": "EP015_06.png",
+          "sha256": "6719e9d46a358c3e0854815968d88f2bce49df9787f7001f8ecfd175a9d8c7a2"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_01.png",
+          "sha256": "9a07cea7012034d10d9a739565fca70970e1246ee98038d02cc8b16afc9ffa2d"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_02.png",
+          "sha256": "75ec9f4d94ca8cf07c7a2bceaadb0bdd024e97b2d242513582d46e6374300b84"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_03.png",
+          "sha256": "c8f3833ccd3b63701e2ceab2944e6ec32d5a81513d63a16eb7e210cdbe07710e"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_04.png",
+          "sha256": "7ada9d5608d2200680552a3461db2a0a6b02b2583924e9a09b1a3cb68ce4c7ce"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_05.png",
+          "sha256": "2cafae32ffd6929e6ce0ff7c3f423e9d227c3c075623c761fe4839a347e1b1e8"
+        },
+        {
+          "episode": "EP016",
+          "file": "EP016_06.png",
+          "sha256": "dc0ce9bb7f172f0171c3620436f42786d279824a30501a3e18c3bf931080d593"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_01.png",
+          "sha256": "5483beebcc570e3084747b18e18a679240d7a0772e380f6c5b453306057bc1dc"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_02.png",
+          "sha256": "20eb788f360fb4d43f0a837e82a6b5cc3d250a00cc9163af5d47c5dac5586726"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_03.png",
+          "sha256": "a26799172ef88143d24bcfa7b7191a53ce2f1a95494d1b83a0bf87229dabfc74"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_04.png",
+          "sha256": "5bd36bf9c6c3628fb7d0133cc0ba66d020a7d920f25ad5ab212274a79756b129"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_05.png",
+          "sha256": "6bd22bddb20d51c7bbb8075d3f82508d3aa97aed4e398d628b3cf90fa6159746"
+        },
+        {
+          "episode": "EP017",
+          "file": "EP017_06.png",
+          "sha256": "d2b7f554be72a6e8fa7351847786151d7f862f8ad95c2b984690f8dfb560f0bd"
+        }
+      ]
+    },
+    "9": {
+      "episodes": [
+        "EP018",
+        "EP031",
+        "EP034"
+      ],
+      "pdf_sha256": "ad949a5f04e15ccd03445da5a7fc96a1de20fb5c7a0d87cd73bcab97db6a5373",
+      "pages": 19,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP018",
+          "file": "EP018_01.png",
+          "sha256": "579e9bb66a57570cbe6ca8a8782ff2bf19e77a5a28a40e58f93faa376fc0dec5"
+        },
+        {
+          "episode": "EP018",
+          "file": "EP018_02.png",
+          "sha256": "dfae9472f83cbeb2b7359450a177530d3333547dc7c7d6d699b0ac644648d4a0"
+        },
+        {
+          "episode": "EP018",
+          "file": "EP018_03.png",
+          "sha256": "f292ff39d68881aebe8358c1015b5043bb3199afb18c32485d6fb3cd5c025552"
+        },
+        {
+          "episode": "EP018",
+          "file": "EP018_04.png",
+          "sha256": "ff186072814932289eb03c133e771e0f44f355f7584b366d5cf17e0d3a1574ce"
+        },
+        {
+          "episode": "EP018",
+          "file": "EP018_05.png",
+          "sha256": "3d6d46f5abe184c9ce48a1b67837c4a895b1abbe469ba8642af9b75d00527722"
+        },
+        {
+          "episode": "EP018",
+          "file": "EP018_06.png",
+          "sha256": "5da5ba9e2492c66392f4617645b6ba2233bf70bfde1d680a1590c0a8b351d215"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_01.png",
+          "sha256": "0354a733f48deccb4cadb97679d9161d6ae24804e280cf10761e9ccbf94fe357"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_02.png",
+          "sha256": "12ae7dd6fa3d496405b930faf9470f3893cf1c0216493307bd80289fa48a278a"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_03.png",
+          "sha256": "3900869ae78b97687151c5242e7a2ca265e0d90b28d4a20dd6db1d78c658e4f1"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_04.png",
+          "sha256": "337dc52707e939b85ad1e6932360aaa13517df17a7e4fb056da057cad4a3502f"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_05.png",
+          "sha256": "fcef885cb776c43316c316a233e3ac946d488028a8c3b11cdabdf5e32a579dd1"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_06.png",
+          "sha256": "9d7e525ad5dc917644ce2dd0b1d86e409c16df57be7bc965982e5e43ee9cbab6"
+        },
+        {
+          "episode": "EP031",
+          "file": "EP031_07.png",
+          "sha256": "696df70c658b66331c75fa274b1d4e11531ab95a356a5b8878ff43745fd9af97"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_01.png",
+          "sha256": "56ca39167e0493ef6524d6e7513fc934ecb64c78d0837fb48b0af97f8e143ad3"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_02.png",
+          "sha256": "fa4c3a8009f50211938f8c93a02dad24d56c3e04aa0f16ab256e12564b668f42"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_03.png",
+          "sha256": "b820815a252a6a9b7f5a7cb1e3c32aee83a90cb9f150dc5e7faae6d391f11007"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_04.png",
+          "sha256": "ae954f609cd9042c0f4555c3bb1316dd14bb0295ef8d664ec5e8a01570749c25"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_05.png",
+          "sha256": "836ba9fd58855a16fc9c5ae9cbf55b48fa36d2f32610a006bdb49972126469f9"
+        },
+        {
+          "episode": "EP034",
+          "file": "EP034_06.png",
+          "sha256": "fb1893154821f128fbe270239838c2ae3e084ac090d11702a303ae677208ec4b"
+        }
+      ]
+    },
+    "10": {
+      "episodes": [
+        "EP033",
+        "EP043",
+        "EP044"
+      ],
+      "pdf_sha256": "df213e5a3c03101fce5709dc01ffc5fc0fb3456724dd6fdb15b10563e64fdf62",
+      "pages": 18,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP033",
+          "file": "EP033_01.png",
+          "sha256": "b4bb9dc8359407f0fd7a36adb9cd9f5ebe075aa4d057ebd3a0835e1a00e0e55c"
+        },
+        {
+          "episode": "EP033",
+          "file": "EP033_02.png",
+          "sha256": "4b92e5ac3f8f33ae072736ec14f993f31da8b3fe94060753f42c63a347495039"
+        },
+        {
+          "episode": "EP033",
+          "file": "EP033_03.png",
+          "sha256": "5bc7613233e41336fde2781146ea723ecc11e43e34a53f3dd68e6f7243b7f503"
+        },
+        {
+          "episode": "EP033",
+          "file": "EP033_04.png",
+          "sha256": "efa8a3857ae74c327dde103c345de5a18aacb7477d7ed3947533439af452f478"
+        },
+        {
+          "episode": "EP033",
+          "file": "EP033_05.png",
+          "sha256": "efb2146035e0fbefbb06d207bb6a62c864f5998982adfebdcb5fda8b6d8defc1"
+        },
+        {
+          "episode": "EP033",
+          "file": "EP033_06.png",
+          "sha256": "ec6246994da63e8dd550e3bbfbe90652cf32c1d56f907ab3f088ca3a97cdf628"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_01.png",
+          "sha256": "d649b0bf8a0a8afc46d13dfb60e26eb051f3be4f1bebc758708bd5817e1ffa73"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_02.png",
+          "sha256": "7bfd9b071382c1441077c6d1512006c50456c05422a03b4b658c2ff6e1b9dbc1"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_03.png",
+          "sha256": "b26d461fbf894a335927169f78aba69b9e042a8e379449a15e7634769e55def8"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_04.png",
+          "sha256": "191f304e8e30009873bcc78ba179d8b1006f721e5c3dff951185bb19aa6c5b65"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_05.png",
+          "sha256": "50ff37dc27d2ca5ff1df9b7aa7645343466ad952ef06ae8f40c3ca2501fdcb6a"
+        },
+        {
+          "episode": "EP043",
+          "file": "EP043_06.png",
+          "sha256": "0438520fbd2dc7dd83beca5f898e82cf6a6eb737fb9aae5a7d12c78757f334df"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_01.png",
+          "sha256": "44b8765acb38539bdfc6f7ac8ae548eaa0fd5667e0d87448413da5315cddfd26"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_02.png",
+          "sha256": "7332deaa6f8dd53d253f30a470ad3f6792478a15319f03eeac68610626c2460e"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_03.png",
+          "sha256": "77350240cf563f348fc960acd3b04802f2d176db6b53be4dbb90ce1b29eeb856"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_04.png",
+          "sha256": "c1933346c5af2e5ca3708cc091fecf217fbd53bdc49fa1870ecbdd5d17437bbd"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_05.png",
+          "sha256": "342275a15d643ade9f0a5181a0e026369a26f16900ca34de23a383ff4fb2c517"
+        },
+        {
+          "episode": "EP044",
+          "file": "EP044_06.png",
+          "sha256": "14c3ef9874e0b3c3c5e9b62f0ab3f094785d44324bdce6243556dee6a977605a"
+        }
+      ]
+    },
+    "11": {
+      "episodes": [
+        "EP045",
+        "EP046",
+        "EP047"
+      ],
+      "pdf_sha256": "ff33950bcedaa353ec88109948a26035fd42ce859d6f30ea6c94d3285eb5e984",
+      "pages": 20,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP045",
+          "file": "EP045_01.png",
+          "sha256": "2e50a9aba9797e18fc448573abaee6249f0d07fd5159a3b5318b4a38c4383d70"
+        },
+        {
+          "episode": "EP045",
+          "file": "EP045_02.png",
+          "sha256": "2625e327359aea8eedea48b71939afae08b418c03b51f5d163256f63b80f65dd"
+        },
+        {
+          "episode": "EP045",
+          "file": "EP045_03.png",
+          "sha256": "c96771958c3f632faa7f3a2748df36be2fa75f6fbb7d1bb1843bde45521aa7d3"
+        },
+        {
+          "episode": "EP045",
+          "file": "EP045_04.png",
+          "sha256": "0e4de1c875787f62d5b62cabc93ebf5ff854a8d74b4cdfdcde9c80ea6f6a7691"
+        },
+        {
+          "episode": "EP045",
+          "file": "EP045_05.png",
+          "sha256": "76884730aba2b77908fbc987b656dad377c88897dfe59d7aa255d888b27c0a82"
+        },
+        {
+          "episode": "EP045",
+          "file": "EP045_06.png",
+          "sha256": "6c73b108a2a37bb4b2637ed35f1e006a47736575e3985d158b33bb27a4933aec"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v1.0_01.png",
+          "sha256": "564f1e1881ae90dd4c48f319ad13f69d3ec356ebd17adba1520a8ab35eeb08e2"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v1.0_02.png",
+          "sha256": "fc478ae31c322355f80a9d905d2dd03c43f978eadc15b7bbb32089e720aaae5c"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v1.0_03.png",
+          "sha256": "34fde0f2ff46f35e05ea9e493be91fc7162f4b5df9522136f3a85f62acbb2ced"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v1.0_04.png",
+          "sha256": "d9e60272a6dfb0ae4e4f27f858900ccc184f1e94ceb3d431769293c1b881f966"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v1.0_05.png",
+          "sha256": "9b166a2387793dccd5b015e911f44d797a266dde6236619e1613502420bf103d"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v1.0_06.png",
+          "sha256": "b5751822f92a23511b315b21ca0f02ac29d5d1b1188551108a91fa8d2d728154"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v1.0_07.png",
+          "sha256": "6802e9a6d9bb6bbf7ea0e5177a29b80dc1034ed1c0fab2159d8d640eab1f8c2a"
+        },
+        {
+          "episode": "EP046",
+          "file": "EP046_v1.0_08.png",
+          "sha256": "6001ccda8e938448152b4c781a619187dde7a29bd07976f29ee55cb6b620fccb"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_01.png",
+          "sha256": "ea3d4b616f742761e7921c2c2022d86b0867021c8cd8f11b6b79bc5dab57651d"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_02.png",
+          "sha256": "1fb93c6210921c928ab242d59099c6a9e3cb1d60d8db20510e728bd0abe87f63"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_03.png",
+          "sha256": "f153b8fb02e2c3403f6f7814bee7ad583826921302112b794a167fa292667319"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_04.png",
+          "sha256": "91ba924a2194b0c67c8c8a74b0ecae8f46b7df290a884d80a7726aa481f01824"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_05.png",
+          "sha256": "a0c0e8334fbf16f8193aabd1b6ae25074ea7e9d331d2063ce9c756091a629c1b"
+        },
+        {
+          "episode": "EP047",
+          "file": "EP047_06.png",
+          "sha256": "f24da0b92d4f5da4848b5a6978cbaa012f62e1653ebfac906b0585ceee376d76"
+        }
+      ]
+    },
+    "12": {
+      "episodes": [
+        "EP048",
+        "EP049",
+        "EP050",
+        "CS020"
+      ],
+      "pdf_sha256": "7dc7b307fbe5b8c2c0eb36fd1eeb839f03c0d4e431f6b8248e7a2e3ac3c80dea",
+      "pages": 23,
+      "status": "presentado_para_aprobacion",
+      "frames": [
+        {
+          "episode": "EP048",
+          "file": "EP048_01.png",
+          "sha256": "b8e658743794abb0b0f8d824bad6877d426a2a8a4b5d74310a247a5efa3ea00c"
+        },
+        {
+          "episode": "EP048",
+          "file": "EP048_02.png",
+          "sha256": "f754aec63c949f3af66721aab303355cdda6ea624e38462699d8830294aa7f87"
+        },
+        {
+          "episode": "EP048",
+          "file": "EP048_03.png",
+          "sha256": "a3840287f8dab66a4f643e52162f713359e9cf8019510865a8057dda35f865f9"
+        },
+        {
+          "episode": "EP048",
+          "file": "EP048_04.png",
+          "sha256": "beab9501a513139ec061ddf25004aa01297e6f477c887d562148fdc47ef4d1a1"
+        },
+        {
+          "episode": "EP048",
+          "file": "EP048_05.png",
+          "sha256": "f5a5879b913f7d0b83add12f7fb26b0b47b3bae15f3e906f884692697957efea"
+        },
+        {
+          "episode": "EP048",
+          "file": "EP048_06.png",
+          "sha256": "b800a48b5e67fa340c83dbeaaa86122fdce2790e754fd71bf420bfe321074a95"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_01.png",
+          "sha256": "3fad5e6af66b02a3c0cb213ed264047cc5d14cb0862ea55ec8d7eb59b54820fb"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_02.png",
+          "sha256": "422007a7fb35598d4817c47de29357ac5a1075433f1a9d96d58cb16180921266"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_03.png",
+          "sha256": "315a9bfa679d1acb18ce1def01754667ff9bd6f90290893185c2218f6342bb1e"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_04.png",
+          "sha256": "0fc2c5258ad1df054868821c27f984635683773dc4d0a96768b1a7da61669e29"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_05.png",
+          "sha256": "aec4d89ab9a1c3e1b21858afb7bce7dd942e6c1b9b3c57adccf56490e9bb6593"
+        },
+        {
+          "episode": "EP049",
+          "file": "EP049_06.png",
+          "sha256": "1568185ff09bd34e407c29b7093073bb2a64d288b914117eb7333cb4413167f2"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_01.png",
+          "sha256": "e3705256cefb816f0683838449b456358637540d163c671ae06f77078382dbae"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_02.png",
+          "sha256": "c6fcdc674f1a2515d78ae82abd49f8f2265e6faf1404a48c15027ed4a3273fea"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_03.png",
+          "sha256": "818c4df56517b87932cbba6eda7ae6306e976aa976795def0e377e0a742b6666"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_04.png",
+          "sha256": "c5764469668a6ed73712c40f09ae8e08cf781cadcf4bd457ab6cb8b7585b0f4e"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_05.png",
+          "sha256": "bdd7d52c9427ed6f656ea3b0f7c3a25ac452d57015831751249d9524de0798eb"
+        },
+        {
+          "episode": "EP050",
+          "file": "EP050_06.png",
+          "sha256": "bbac196ef03b8a2d1036fc4e60742e7019bed13c1ae929de7c66ca26c21e9ec7"
+        },
+        {
+          "episode": "CS020",
+          "file": "CS020_01.png",
+          "sha256": "b1cbe71b75180246335d0d3a65ea2862f42fa6c6c86c0757e1df81b06c7a616d"
+        },
+        {
+          "episode": "CS020",
+          "file": "CS020_02.png",
+          "sha256": "9f58492de8f7e6b82bde7593991f9833c9e8e3e6288c86ae15e9fd4a29afb0bd"
+        },
+        {
+          "episode": "CS020",
+          "file": "CS020_03.png",
+          "sha256": "f6143a53849b28775016299453f795a5ff2eb35d636feefa60b479e987faa099"
+        },
+        {
+          "episode": "CS020",
+          "file": "CS020_04.png",
+          "sha256": "6fea931f609887112287648c96e9bd7cc43959771b870ceeeb54c865563861ae"
+        },
+        {
+          "episode": "CS020",
+          "file": "CS020_05.png",
+          "sha256": "32878c265354c6c5d7c4ea2b5b733574d293108316ab8dfadab6c0097a791c4c"
+        }
+      ]
+    }
+  }
+}

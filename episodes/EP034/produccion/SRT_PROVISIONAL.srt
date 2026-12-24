@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:05,584
+Un diagrama de bloques representa el
+flujo de señales de un sistema.
+
+2
+00:00:05,584 --> 00:00:09,834
+Reducirlo no elimina la dinámica:
+conserva la transferencia entre
+
+3
+00:00:09,834 --> 00:00:11,418
+referencia y salida.
+
+4
+00:00:11,418 --> 00:00:17,891
+En cascada, la salida del primer bloque
+entra al segundo. Por eso el producto
+
+5
+00:00:17,891 --> 00:00:21,697
+representa el efecto total de los dos
+bloques.
+
+6
+00:00:21,697 --> 00:00:25,947
+Ahora introducimos realimentación
+negativa unitaria. La salida retorna al
+
+7
+00:00:25,947 --> 00:00:31,086
+sumador y se resta de la referencia. El
+error cambia dinámicamente.
+
+8
+00:00:31,086 --> 00:00:37,114
+Despejando C sobre R obtenemos seis
+sobre ese más siete. Con numeradores y
+
+9
+00:00:37,114 --> 00:00:42,253
+denominadores explícitos, se utiliza la
+misma regla de reducción de lazo
+
+10
+00:00:42,253 --> 00:00:43,753
+cerrado.
+
+11
+00:00:43,753 --> 00:00:49,781
+El sistema equivalente obtiene la misma
+respuesta a un escalón unitario que el
+
+12
+00:00:49,781 --> 00:00:54,476
+modelo original. La transferencia
+conserva la relación entrada salida, no
+
+13
+00:00:54,476 --> 00:00:56,060
+cada señal interna.
+
+14
+00:00:56,060 --> 00:01:01,644
+Cambiando el sumador a positivo se
+modifica el denominador, e incluso puede
+
+15
+00:01:01,644 --> 00:01:06,339
+surgir inestabilidad. Por eso siempre
+verificamos los signos, polos y
+
+16
+00:01:06,339 --> 00:01:07,923
+condiciones del sistema.

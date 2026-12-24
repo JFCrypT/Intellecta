@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:05,139
+Cuando conectás una fuente a un
+circuito, los elementos que almacenan
+
+2
+00:00:05,139 --> 00:00:10,278
+energía determinan cómo evoluciona la
+tensión o la corriente. Comparemos tres
+
+3
+00:00:10,278 --> 00:00:11,862
+circuitos serie ideales.
+
+4
+00:00:11,862 --> 00:00:20,557
+En el circuito RC, la ley de mallas da R
+por C por la derivada de la tensión del
+
+5
+00:00:20,557 --> 00:00:24,363
+capacitor, más esa tensión, igual a la
+entrada.
+
+6
+00:00:24,363 --> 00:00:31,280
+En el circuito RL, la bobina limita la
+rapidez de cambio de la corriente. Con
+
+7
+00:00:31,280 --> 00:00:37,308
+un escalón de un volt, el valor final es
+cero coma uno amperes.
+
+8
+00:00:37,308 --> 00:00:44,225
+¿Por qué puede oscilar la tensión del
+capacitor? En el RLC, el inductor y el
+
+9
+00:00:44,225 --> 00:00:48,920
+capacitor intercambian energía. La
+resistencia disipa energía y modifica el
+
+10
+00:00:48,920 --> 00:00:50,420
+amortiguamiento.
+
+11
+00:00:50,420 --> 00:00:55,559
+Para el mismo inductor y capacitor,
+cambiamos únicamente la resistencia. Con
+
+12
+00:00:55,559 --> 00:00:59,115
+resistencia pequeña aparece
+sobreimpulso; la resistencia crítica
+
+13
+00:00:59,115 --> 00:01:03,810
+elimina la oscilación y otra mayor
+vuelve lenta la respuesta.
+
+14
+00:01:03,810 --> 00:01:09,394
+La constante de tiempo caracteriza los
+modelos de primer orden. En segundo
+
+15
+00:01:09,394 --> 00:01:14,978
+orden se agregan la frecuencia natural y
+el amortiguamiento. Así podemos predecir
+
+16
+00:01:14,978 --> 00:01:17,451
+un transitorio antes de construirlo.

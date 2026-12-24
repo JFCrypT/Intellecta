@@ -1,0 +1,114 @@
+[
+  {
+    "scene": 1,
+    "text": "La transformada de Laplace permite resolver modelos diferenciales mediante",
+    "subtitle": "La transformada de Laplace permite\nresolver modelos diferenciales mediante",
+    "start_ms": 0,
+    "end_ms": 4250
+  },
+  {
+    "scene": 1,
+    "text": "operaciones algebraicas. Apliquémosla a un circuito RC sometido a un escalón.",
+    "subtitle": "operaciones algebraicas. Apliquémosla a\nun circuito RC sometido a un escalón.",
+    "start_ms": 4250,
+    "end_ms": 9389
+  },
+  {
+    "scene": 2,
+    "text": "La entrada es un volt y el capacitor está descargado inicialmente. La",
+    "subtitle": "La entrada es un volt y el capacitor\nestá descargado inicialmente. La",
+    "start_ms": 9389,
+    "end_ms": 14973
+  },
+  {
+    "scene": 2,
+    "text": "corriente depende de la derivada de su tensión. Así obtenemos una ecuación",
+    "subtitle": "corriente depende de la derivada de su\ntensión. Así obtenemos una ecuación",
+    "start_ms": 14973,
+    "end_ms": 20557
+  },
+  {
+    "scene": 2,
+    "text": "diferencial de primer orden.",
+    "subtitle": "diferencial de primer orden.",
+    "start_ms": 20557,
+    "end_ms": 22585
+  },
+  {
+    "scene": 3,
+    "text": "Transformamos cada término. La derivada se convierte en ese por la transformada",
+    "subtitle": "Transformamos cada término. La derivada\nse convierte en ese por la transformada",
+    "start_ms": 22585,
+    "end_ms": 28169
+  },
+  {
+    "scene": 3,
+    "text": "menos el valor inicial. En nuestro ejemplo, ese segundo término vale cero.",
+    "subtitle": "menos el valor inicial. En nuestro\nejemplo, ese segundo término vale cero.",
+    "start_ms": 28169,
+    "end_ms": 33753
+  },
+  {
+    "scene": 4,
+    "text": "Ahora despejamos la salida algebraicamente. La entrada escalón se",
+    "subtitle": "Ahora despejamos la salida\nalgebraicamente. La entrada escalón se",
+    "start_ms": 33753,
+    "end_ms": 38003
+  },
+  {
+    "scene": 4,
+    "text": "transforma en uno sobre ese. La transferencia del circuito separa el",
+    "subtitle": "transforma en uno sobre ese. La\ntransferencia del circuito separa el",
+    "start_ms": 38003,
+    "end_ms": 43142
+  },
+  {
+    "scene": 4,
+    "text": "comportamiento dinámico de la entrada.",
+    "subtitle": "comportamiento dinámico de la entrada.",
+    "start_ms": 43142,
+    "end_ms": 45615
+  },
+  {
+    "scene": 5,
+    "text": "La descomposición en fracciones parciales permite aplicar pares",
+    "subtitle": "La descomposición en fracciones\nparciales permite aplicar pares",
+    "start_ms": 45615,
+    "end_ms": 49421
+  },
+  {
+    "scene": 5,
+    "text": "elementales. Al invertir Laplace resulta una constante menos una exponencial",
+    "subtitle": "elementales. Al invertir Laplace resulta\nuna constante menos una exponencial",
+    "start_ms": 49421,
+    "end_ms": 54116
+  },
+  {
+    "scene": 5,
+    "text": "decreciente.",
+    "subtitle": "decreciente.",
+    "start_ms": 54116,
+    "end_ms": 55616
+  },
+  {
+    "scene": 6,
+    "text": "Comprobamos valores inicial, final y constante de tiempo. Al cabo de una",
+    "subtitle": "Comprobamos valores inicial, final y\nconstante de tiempo. Al cabo de una",
+    "start_ms": 55616,
+    "end_ms": 61200
+  },
+  {
+    "scene": 6,
+    "text": "constante de tiempo la tensión llega al sesenta y tres por ciento. La",
+    "subtitle": "constante de tiempo la tensión llega al\nsesenta y tres por ciento. La",
+    "start_ms": 61200,
+    "end_ms": 67228
+  },
+  {
+    "scene": 6,
+    "text": "transformada nos ahorró resolver la diferencial directamente.",
+    "subtitle": "transformada nos ahorró resolver la\ndiferencial directamente.",
+    "start_ms": 67228,
+    "end_ms": 70617
+  }
+]

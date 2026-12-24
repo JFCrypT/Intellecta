@@ -1,5 +1,7 @@
 # Catálogo editorial de Intellecta — estado vigente 24/12/2026
 
+**Vigente 24/12/2026, 18:42 AR:** 36 videos y CS020 preproducidos y presentados para aprobación explícita en 12 PDF de ciclos (228 páginas/fotogramas, imagen original exacta). Manifiesto docs/APROBACION_VISUAL_LOTES_20261224.json. EP038 AES v1.2 aprobado y único activo en producción de voz. No se publica nada nuevo ni se da por satisfecho QA final por la presentación. EP024 pendiente de ejecución Lean nativa adicional antes de final.
+
 **Vigente 24/12/2026, 18:30 AR:** 37 videos y 13 cheat sheets pendientes (12 videos y 7 fichas publicados). Todos los ciclos 3+1 cerrados en el plan. EP038 AES v1.2 único activo con voz en producción. EP029 diferido.
 
 **Vigente 24/12/2026, 18:23 AR:** EP038 AES v1.1 aprobado expresamente a las 18:20 AR con condición de separar modos; v1.2 cambia solo cierre y narración final según decisión de 18:21. Primeros nueve SHA idénticos, último corregido. Habilitada producción de EP038, no publicado. 12 videos y 7 fichas publicados. Próximos: CS005 → EP042 Modos → EP039 → EP040 → CS006.

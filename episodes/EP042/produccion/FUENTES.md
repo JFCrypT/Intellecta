@@ -1,0 +1,4 @@
+- NIST SP 800-38A (2001), §6.1–6.5 y Apéndice F: https://csrc.nist.gov/pubs/sp/800/38/a/final . Revisión inicial en consulta hasta enero 2027, no sustituye el estándar final.
+- NIST SP 800-38D (2007), §5–8: https://csrc.nist.gov/pubs/sp/800/38/d/final . GCM autenticación de datos asociados, unicidad IV.
+- NIST FIPS 197 upd1: https://csrc.nist.gov/pubs/fips/197/final . AES como primitiva.
+- Visuales originales, sin recursos externos; ejemplos de bloque de prueba, no criptosistema de producción.

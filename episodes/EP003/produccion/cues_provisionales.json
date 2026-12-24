@@ -1,0 +1,114 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Puede un sistema de ecuaciones determinista perder predictibilidad? El",
+    "subtitle": "¿Puede un sistema de ecuaciones\ndeterminista perder predictibilidad? El",
+    "start_ms": 0,
+    "end_ms": 3944
+  },
+  {
+    "scene": 1,
+    "text": "atractor de Lorenz muestra que saber las reglas no basta para anticipar el estado",
+    "subtitle": "atractor de Lorenz muestra que saber las\nreglas no basta para anticipar el estado",
+    "start_ms": 3944,
+    "end_ms": 9901
+  },
+  {
+    "scene": 1,
+    "text": "a cualquier plazo.",
+    "subtitle": "a cualquier plazo.",
+    "start_ms": 9901,
+    "end_ms": 11501
+  },
+  {
+    "scene": 2,
+    "text": "Lorenz propuso tres ecuaciones diferenciales no lineales para un modelo",
+    "subtitle": "Lorenz propuso tres ecuaciones\ndiferenciales no lineales para un modelo",
+    "start_ms": 11501,
+    "end_ms": 15756
+  },
+  {
+    "scene": 2,
+    "text": "simplificado de convección. Usamos diez, veintiocho y ocho tercios como",
+    "subtitle": "simplificado de convección. Usamos diez,\nveintiocho y ocho tercios como",
+    "start_ms": 15756,
+    "end_ms": 20011
+  },
+  {
+    "scene": 2,
+    "text": "parámetros clásicos.",
+    "subtitle": "parámetros clásicos.",
+    "start_ms": 20011,
+    "end_ms": 21611
+  },
+  {
+    "scene": 3,
+    "text": "Integramos las ecuaciones numéricamente. Cada punto representa tres variables del",
+    "subtitle": "Integramos las ecuaciones numéricamente.\nCada punto representa tres variables del",
+    "start_ms": 21611,
+    "end_ms": 26111
+  },
+  {
+    "scene": 3,
+    "text": "sistema. Esta proyección sobre dos ejes dibuja la conocida forma de mariposa.",
+    "subtitle": "sistema. Esta proyección sobre dos ejes\ndibuja la conocida forma de mariposa.",
+    "start_ms": 26111,
+    "end_ms": 31217
+  },
+  {
+    "scene": 4,
+    "text": "Repitamos exactamente la simulación, pero cambiemos una sola coordenada",
+    "subtitle": "Repitamos exactamente la simulación,\npero cambiemos una sola coordenada",
+    "start_ms": 31217,
+    "end_ms": 35161
+  },
+  {
+    "scene": 4,
+    "text": "inicial en una millonésima. Al principio las curvas prácticamente coinciden.",
+    "subtitle": "inicial en una millonésima. Al principio\nlas curvas prácticamente coinciden.",
+    "start_ms": 35161,
+    "end_ms": 39416
+  },
+  {
+    "scene": 5,
+    "text": "Medimos la distancia entre ambas trayectorias. La diferencia crece de",
+    "subtitle": "Medimos la distancia entre ambas\ntrayectorias. La diferencia crece de",
+    "start_ms": 39416,
+    "end_ms": 43671
+  },
+  {
+    "scene": 5,
+    "text": "manera irregular hasta alcanzar un tamaño apreciable. El gráfico no es una",
+    "subtitle": "manera irregular hasta alcanzar un\ntamaño apreciable. El gráfico no es una",
+    "start_ms": 43671,
+    "end_ms": 48777
+  },
+  {
+    "scene": 5,
+    "text": "demostración general del caos, sino una simulación reproducible.",
+    "subtitle": "demostración general del caos, sino una\nsimulación reproducible.",
+    "start_ms": 48777,
+    "end_ms": 52333
+  },
+  {
+    "scene": 6,
+    "text": "Esa sensibilidad limita el horizonte de predicción incluso cuando las leyes son",
+    "subtitle": "Esa sensibilidad limita el horizonte de\npredicción incluso cuando las leyes son",
+    "start_ms": 52333,
+    "end_ms": 57439
+  },
+  {
+    "scene": 6,
+    "text": "deterministas. Un modelo de tres variables no sustituye a un pronóstico",
+    "subtitle": "deterministas. Un modelo de tres\nvariables no sustituye a un pronóstico",
+    "start_ms": 57439,
+    "end_ms": 62120
+  },
+  {
+    "scene": 6,
+    "text": "meteorológico real.",
+    "subtitle": "meteorológico real.",
+    "start_ms": 62120,
+    "end_ms": 63720
+  }
+]

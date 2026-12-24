@@ -1,0 +1,81 @@
+1
+00:00:00,000 --> 00:00:04,695
+Un microcontrolador recibe señales
+físicas en instantes discretos. Si medís
+
+2
+00:00:04,695 --> 00:00:08,945
+demasiado lentamente, una frecuencia
+alta puede parecer otra frecuencia
+
+3
+00:00:08,945 --> 00:00:10,445
+distinta. Veámoslo.
+
+4
+00:00:10,445 --> 00:00:16,473
+Tomamos doce muestras por segundo de una
+señal senoidal de tres hertz. La
+
+5
+00:00:16,473 --> 00:00:20,307
+secuencia conserva información
+suficiente para reconstruirla bajo las
+
+6
+00:00:20,307 --> 00:00:23,224
+condiciones ideales del teorema de
+muestreo.
+
+7
+00:00:23,224 --> 00:00:28,808
+Pero si la frecuencia sube a quince
+hertz, obtenemos exactamente las mismas
+
+8
+00:00:28,808 --> 00:00:33,503
+muestras. La razón es que quince menos
+doce es tres.
+
+9
+00:00:33,503 --> 00:00:39,976
+La frecuencia observable se pliega al
+intervalo entre cero y la mitad de la
+
+10
+00:00:39,976 --> 00:00:45,115
+frecuencia de muestreo. Aumentar la
+frecuencia física no garantiza que la
+
+11
+00:00:45,115 --> 00:00:46,615
+secuencia cambie.
+
+12
+00:00:46,615 --> 00:00:52,199
+Para reconstrucción ideal de una señal
+limitada en banda, el muestreo debe
+
+13
+00:00:52,199 --> 00:00:56,894
+superar el doble de su máxima
+frecuencia. Un filtro antialias
+
+14
+00:00:56,894 --> 00:00:59,811
+analógico atenúa componentes fuera de
+banda.
+
+15
+00:00:59,811 --> 00:01:05,395
+En control, el filtro puede introducir
+desfase y alterar la estabilidad. Hay
+
+16
+00:01:05,395 --> 00:01:11,423
+que comprobar el lazo completo. Muestreo
+y filtrado no se eligen de manera
+
+17
+00:01:11,423 --> 00:01:12,923
+aislada.

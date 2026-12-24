@@ -1,0 +1,128 @@
+[
+  {
+    "scene": 1,
+    "text": "Una inteligencia artificial puede redactar una prueba matemática que",
+    "subtitle": "Una inteligencia artificial puede\nredactar una prueba matemática que",
+    "start_ms": 0,
+    "end_ms": 3830
+  },
+  {
+    "scene": 1,
+    "text": "parezca convincente. ¿Cómo reducimos los errores sin depender solo de esa",
+    "subtitle": "parezca convincente. ¿Cómo reducimos los\nerrores sin depender solo de esa",
+    "start_ms": 3830,
+    "end_ms": 8511
+  },
+  {
+    "scene": 1,
+    "text": "apariencia?",
+    "subtitle": "apariencia?",
+    "start_ms": 8511,
+    "end_ms": 10111
+  },
+  {
+    "scene": 2,
+    "text": "Podemos separar el descubrimiento de la comprobación. La IA propone pasos, y un",
+    "subtitle": "Podemos separar el descubrimiento de la\ncomprobación. La IA propone pasos, y un",
+    "start_ms": 10111,
+    "end_ms": 15643
+  },
+  {
+    "scene": 2,
+    "text": "asistente de pruebas como Lean formaliza las expresiones dentro de un sistema",
+    "subtitle": "asistente de pruebas como Lean formaliza\nlas expresiones dentro de un sistema",
+    "start_ms": 15643,
+    "end_ms": 20749
+  },
+  {
+    "scene": 2,
+    "text": "lógico.",
+    "subtitle": "lógico.",
+    "start_ms": 20749,
+    "end_ms": 22349
+  },
+  {
+    "scene": 3,
+    "text": "El enunciado debe ser preciso. Por ejemplo, para cualquier número natural,",
+    "subtitle": "El enunciado debe ser preciso. Por\nejemplo, para cualquier número natural,",
+    "start_ms": 22349,
+    "end_ms": 27030
+  },
+  {
+    "scene": 3,
+    "text": "sumarle cero no cambia su valor. Lean exige tipos y una expresión formal.",
+    "subtitle": "sumarle cero no cambia su valor. Lean\nexige tipos y una expresión formal.",
+    "start_ms": 27030,
+    "end_ms": 32562
+  },
+  {
+    "scene": 4,
+    "text": "Las tácticas pueden automatizar la construcción de una prueba. El resultado",
+    "subtitle": "Las tácticas pueden automatizar la\nconstrucción de una prueba. El resultado",
+    "start_ms": 32562,
+    "end_ms": 37243
+  },
+  {
+    "scene": 4,
+    "text": "es un término que el kernel comprueba con las reglas del sistema. No hace",
+    "subtitle": "es un término que el kernel comprueba\ncon las reglas del sistema. No hace",
+    "start_ms": 37243,
+    "end_ms": 43200
+  },
+  {
+    "scene": 4,
+    "text": "falta confiar ciegamente en la táctica.",
+    "subtitle": "falta confiar ciegamente en la táctica.",
+    "start_ms": 43200,
+    "end_ms": 45753
+  },
+  {
+    "scene": 5,
+    "text": "Si intentamos justificar que dos más dos es cinco mediante una decisión",
+    "subtitle": "Si intentamos justificar que dos más dos\nes cinco mediante una decisión",
+    "start_ms": 45753,
+    "end_ms": 50859
+  },
+  {
+    "scene": 5,
+    "text": "computable, la prueba falla. Y usar sorry no constituye una demostración",
+    "subtitle": "computable, la prueba falla. Y usar\nsorry no constituye una demostración",
+    "start_ms": 50859,
+    "end_ms": 55540
+  },
+  {
+    "scene": 5,
+    "text": "completa.",
+    "subtitle": "completa.",
+    "start_ms": 55540,
+    "end_ms": 57140
+  },
+  {
+    "scene": 6,
+    "text": "La verificación formal es muy poderosa, pero también hay que revisar axiomas,",
+    "subtitle": "La verificación formal es muy poderosa,\npero también hay que revisar axiomas,",
+    "start_ms": 57140,
+    "end_ms": 62246
+  },
+  {
+    "scene": 6,
+    "text": "hipótesis y si el enunciado formal coincide con la pregunta que",
+    "subtitle": "hipótesis y si el enunciado formal\ncoincide con la pregunta que",
+    "start_ms": 62246,
+    "end_ms": 66927
+  },
+  {
+    "scene": 6,
+    "text": "pretendíamos contestar. La máquina verifica una prueba, no nuestra",
+    "subtitle": "pretendíamos contestar. La máquina\nverifica una prueba, no nuestra",
+    "start_ms": 66927,
+    "end_ms": 70757
+  },
+  {
+    "scene": 6,
+    "text": "intención.",
+    "subtitle": "intención.",
+    "start_ms": 70757,
+    "end_ms": 72357
+  }
+]

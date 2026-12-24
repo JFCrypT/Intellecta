@@ -1,0 +1,135 @@
+[
+  {
+    "scene": 1,
+    "text": "Una señal puede parecer complicada, pero ¿qué frecuencias contiene? Fourier",
+    "subtitle": "Una señal puede parecer complicada, pero\n¿qué frecuencias contiene? Fourier",
+    "start_ms": 0,
+    "end_ms": 4202
+  },
+  {
+    "scene": 1,
+    "text": "permite representarla mediante componentes sinusoidales. Veamos un",
+    "subtitle": "permite representarla mediante\ncomponentes sinusoidales. Veamos un",
+    "start_ms": 4202,
+    "end_ms": 7770
+  },
+  {
+    "scene": 1,
+    "text": "ejemplo.",
+    "subtitle": "ejemplo.",
+    "start_ms": 7770,
+    "end_ms": 9370
+  },
+  {
+    "scene": 2,
+    "text": "Sumamos dos ondas: una de ocho hercios y otra de veinticuatro, con la mitad de",
+    "subtitle": "Sumamos dos ondas: una de ocho hercios y\notra de veinticuatro, con la mitad de",
+    "start_ms": 9370,
+    "end_ms": 15613
+  },
+  {
+    "scene": 2,
+    "text": "amplitud. En el tiempo aparecen mezcladas.",
+    "subtitle": "amplitud. En el tiempo aparecen\nmezcladas.",
+    "start_ms": 15613,
+    "end_ms": 18182
+  },
+  {
+    "scene": 3,
+    "text": "Tomamos doscientas cincuenta y seis muestras en un segundo. La separación",
+    "subtitle": "Tomamos doscientas cincuenta y seis\nmuestras en un segundo. La separación",
+    "start_ms": 18182,
+    "end_ms": 22792
+  },
+  {
+    "scene": 3,
+    "text": "entre frecuencias discretas es un hercio, y Nyquist está en ciento",
+    "subtitle": "entre frecuencias discretas es un\nhercio, y Nyquist está en ciento",
+    "start_ms": 22792,
+    "end_ms": 27402
+  },
+  {
+    "scene": 3,
+    "text": "veintiocho.",
+    "subtitle": "veintiocho.",
+    "start_ms": 27402,
+    "end_ms": 29002
+  },
+  {
+    "scene": 4,
+    "text": "La transformada discreta compara las muestras con exponenciales complejas.",
+    "subtitle": "La transformada discreta compara las\nmuestras con exponenciales complejas.",
+    "start_ms": 29002,
+    "end_ms": 33002
+  },
+  {
+    "scene": 4,
+    "text": "Cada índice corresponde a una frecuencia: ka por frecuencia de",
+    "subtitle": "Cada índice corresponde a una\nfrecuencia: ka por frecuencia de",
+    "start_ms": 33002,
+    "end_ms": 37204
+  },
+  {
+    "scene": 4,
+    "text": "muestreo, dividida por ene. La suma da magnitud y fase.",
+    "subtitle": "muestreo, dividida por ene. La suma da\nmagnitud y fase.",
+    "start_ms": 37204,
+    "end_ms": 41406
+  },
+  {
+    "scene": 5,
+    "text": "Pero calcular cada suma directamente es costoso. La FFT de base dos separa",
+    "subtitle": "Pero calcular cada suma directamente es\ncostoso. La FFT de base dos separa",
+    "start_ms": 41406,
+    "end_ms": 46833
+  },
+  {
+    "scene": 5,
+    "text": "índices pares e impares y combina resultados parciales con factores de",
+    "subtitle": "índices pares e impares y combina\nresultados parciales con factores de",
+    "start_ms": 46833,
+    "end_ms": 51443
+  },
+  {
+    "scene": 5,
+    "text": "fase.",
+    "subtitle": "fase.",
+    "start_ms": 51443,
+    "end_ms": 53043
+  },
+  {
+    "scene": 6,
+    "text": "La DFT directa crece cuadráticamente. La FFT crece como ene por logaritmo de ene:",
+    "subtitle": "La DFT directa crece cuadráticamente. La\nFFT crece como ene por logaritmo de ene:",
+    "start_ms": 53043,
+    "end_ms": 58878
+  },
+  {
+    "scene": 6,
+    "text": "para grandes conjuntos, la diferencia es enorme.",
+    "subtitle": "para grandes conjuntos, la diferencia es\nenorme.",
+    "start_ms": 58878,
+    "end_ms": 61856
+  },
+  {
+    "scene": 7,
+    "text": "Encontramos dos picos, exactamente ocho y veinticuatro hercios. La transformada",
+    "subtitle": "Encontramos dos picos, exactamente ocho\ny veinticuatro hercios. La transformada",
+    "start_ms": 61856,
+    "end_ms": 66127
+  },
+  {
+    "scene": 7,
+    "text": "inversa recupera la señal. Así podemos analizar vibraciones, comunicaciones y",
+    "subtitle": "inversa recupera la señal. Así podemos\nanalizar vibraciones, comunicaciones y",
+    "start_ms": 66127,
+    "end_ms": 70329
+  },
+  {
+    "scene": 7,
+    "text": "mediciones.",
+    "subtitle": "mediciones.",
+    "start_ms": 70329,
+    "end_ms": 71929
+  }
+]

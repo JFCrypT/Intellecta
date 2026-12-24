@@ -1,0 +1,73 @@
+{
+  "episode": "EP026",
+  "label": "ZONAS Y CONDUCTOS",
+  "title": "Segmentación industrial: zonas y conductos",
+  "scenes": [
+    [
+      "Separar por función y riesgo",
+      "Una red plana no distingue necesidades de comunicación.",
+      [
+        "Oficina|gestión",
+        "Planta|control",
+        "Equipo|campo"
+      ],
+      "¿Por qué separar redes en una instalación? La segmentación organiza los sistemas según su función y riesgo, en vez de permitir que todos los dispositivos se comuniquen con todos.",
+      "three"
+    ],
+    [
+      "Zonas",
+      "Agrupar activos con necesidades similares de seguridad.",
+      [
+        "Zona IT|gestión",
+        "Zona intermedia|intercambio",
+        "Zona OT|operación"
+      ],
+      "Una zona agrupa activos con requisitos comunes de seguridad. Este ejemplo es abstracto: oficina, servicios de intercambio y operación, sin representar la red real de una planta.",
+      "three"
+    ],
+    [
+      "Conductos",
+      "Los intercambios entre zonas se gobiernan.",
+      [
+        "Zona A|productora",
+        "Conducto|reglas y control",
+        "Zona B|consumidora"
+      ],
+      "Un conducto organiza las comunicaciones entre zonas. Se definen intercambios necesarios, se aplican controles adecuados y se vigilan los flujos según el diseño y los riesgos.",
+      "flow"
+    ],
+    [
+      "Intercambiar sin acceso indiscriminado",
+      "Una zona intermedia puede facilitar intercambios controlados.",
+      [
+        "Gestión|consulta",
+        "Intermedio|datos publicados",
+        "Operación|control"
+      ],
+      "En este ejemplo conceptual, gestión consulta información de producción a través de una zona intermedia. No se presupone acceso directo a dispositivos de campo.",
+      "flow"
+    ],
+    [
+      "Segmentar no alcanza por sí solo",
+      "Los límites deben mantenerse y verificarse.",
+      [
+        "Permisos|mínimos",
+        "Monitoreo|según diseño",
+        "Cambios|validados"
+      ],
+      "¿Alcanza dividir la red? No. La segmentación debe combinarse con control de acceso, mantenimiento, supervisión y pruebas. Un diagrama no demuestra que los controles funcionen.",
+      "three"
+    ],
+    [
+      "Diseño según el riesgo",
+      "El principio es el aislamiento lógico y los flujos necesarios.",
+      [
+        "Inventario|funciones",
+        "Zonas y conductos|diseño",
+        "Verificación|controles"
+      ],
+      "La arquitectura concreta se diseña para cada instalación. El objetivo es limitar comunicaciones innecesarias, preservar la función segura y verificar el comportamiento bajo las condiciones previstas.",
+      "flow"
+    ]
+  ]
+}

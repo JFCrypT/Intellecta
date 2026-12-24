@@ -1,0 +1,92 @@
+1
+00:00:00,000 --> 00:00:05,835
+¿Qué hace crítica a una infraestructura?
+No es solo su tamaño, sino el impacto
+
+2
+00:00:05,835 --> 00:00:11,670
+que tendría perder el servicio para las
+personas, la economía, la seguridad o la
+
+3
+00:00:11,670 --> 00:00:13,454
+función esencial correspondiente.
+
+4
+00:00:13,454 --> 00:00:18,064
+Una planta dispone de maquinaria,
+personal y sistemas informáticos. A la
+
+5
+00:00:18,064 --> 00:00:22,389
+vez necesita suministros, mantenimiento
+y comunicaciones. Proteger solamente las
+
+6
+00:00:22,389 --> 00:00:24,958
+computadoras no protege todo el
+servicio.
+
+7
+00:00:24,958 --> 00:00:29,976
+Los servicios pueden depender entre sí.
+La energía facilita el tratamiento de
+
+8
+00:00:29,976 --> 00:00:33,770
+agua, mientras que los centros
+sanitarios necesitan agua y
+
+9
+00:00:33,770 --> 00:00:37,972
+electricidad. Una perturbación puede
+tener consecuencias más allá de su
+
+10
+00:00:37,972 --> 00:00:39,572
+origen.
+
+11
+00:00:39,572 --> 00:00:44,590
+¿Todos los equipos de una instalación
+tienen igual importancia? No. Primero se
+
+12
+00:00:44,590 --> 00:00:49,608
+identifica la función esencial, se
+analiza el impacto de una interrupción y
+
+13
+00:00:49,608 --> 00:00:52,586
+se priorizan los recursos según el
+riesgo.
+
+14
+00:00:52,586 --> 00:00:56,788
+La resiliencia implica prepararse para
+dificultades, coordinar la respuesta y
+
+15
+00:00:56,788 --> 00:01:00,626
+recuperar funciones. Algunas medidas
+incluyen mantenimiento, formación,
+
+16
+00:01:00,626 --> 00:01:04,420
+planes de continuidad y recursos
+alternativos cuando son adecuados.
+
+17
+00:01:04,420 --> 00:01:09,030
+La clasificación legal varía entre
+países. Lo que comparten estos enfoques
+
+18
+00:01:09,030 --> 00:01:13,640
+es la atención al impacto y la
+continuidad de los servicios,
+
+19
+00:01:13,640 --> 00:01:16,343
+considerando tanto riesgos físicos como
+digitales.
