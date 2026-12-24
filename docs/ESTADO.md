@@ -1,5 +1,7 @@
 # Estado actual de Intellecta · 24/12/2026
 
+**Vigente 24/12/2026, 15:54 AR:** EP008 Diffie–Hellman QA final PASS (78,87 s), publicado y verificado nativamente en [Instagram](https://www.instagram.com/reel/DhV4389PIyF/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722945213475343624). Archivo individual Drive verificado por SHA-256, bytes y propietario privado. Total 12 videos (6/29 originales), 7 fichas, 62 medios privados (12 MP4 + 50 PNG). Próximo EP038 AES, mostrar fotogramas antes de producir; después CS005 según la cadencia.
+
 **Vigente 24/12/2026, 15:27 AR:** EP008 Diffie–Hellman v1.0 recibió aprobación visual expresa. Siete fotogramas íntegros verificados; producir narración y montaje, luego QA final y publicación. No iniciar EP038 hasta cerrar EP008.
 
 **Vigente 24/12/2026, 14:59 AR:** EP008 Diffie–Hellman v1.0 en preproducción. Siete fotogramas, guion y SRT provisional preparados; verificación de 441 pares de exponentes y fuentes primarias (Diffie–Hellman 1976, NIST SP 800-56A/56C, RFC 7919). Espera aprobación visual expresa; sin voz ni MP4. 11 videos y 7 fichas publicados y archivados individualmente en Drive. No iniciar EP038 hasta cierre de EP008.

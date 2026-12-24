@@ -1,0 +1,122 @@
+[
+  {
+    "kind": "small",
+    "cues": [
+      1,
+      3
+    ],
+    "mode": "sin contexto editorial",
+    "expected": "¿Cómo pueden dos personas acordar un secreto si cualquiera puede escuchar la conversación? Diffie–Hellman permite hacerlo sin transmitir ese secreto.",
+    "observed": "¿Cómo pueden dos personas acordar un secreto? Si cualquiera puede escuchar la conversación, Diffie Hellman permite hacerlo sin transmitir ese secreto."
+  },
+  {
+    "kind": "small",
+    "cues": [
+      1,
+      3
+    ],
+    "mode": "vocabulario técnico general",
+    "expected": "¿Cómo pueden dos personas acordar un secreto si cualquiera puede escuchar la conversación? Diffie–Hellman permite hacerlo sin transmitir ese secreto.",
+    "observed": "¿Cómo pueden dos personas acordar un secreto? Si cualquiera puede escuchar la conversación, Diffie-Hellman permite hacerlo sin transmitir ese secreto."
+  },
+  {
+    "kind": "small",
+    "cues": [
+      4,
+      6
+    ],
+    "mode": "sin contexto editorial",
+    "expected": "Primero acuerdan un número primo y un generador públicos. Para ver las cuentas, usamos veintitrés y cinco. Alicia elige seis en privado; Bruno, quince.",
+    "observed": "Primero, acuerdan un número primo y un generador público. Para ver las cuentas, usamos 23 y 5. Alicía, Alicía, 6 en privado. Bruno, 15."
+  },
+  {
+    "kind": "small",
+    "cues": [
+      4,
+      6
+    ],
+    "mode": "vocabulario técnico general",
+    "expected": "Primero acuerdan un número primo y un generador públicos. Para ver las cuentas, usamos veintitrés y cinco. Alicia elige seis en privado; Bruno, quince.",
+    "observed": "Primero, acuerdan un número primo y un generador público. Para ver las cuentas, usamos 23 y 5. Alicia, Alicia, 6 en privado. Bruno, 15."
+  },
+  {
+    "kind": "small",
+    "cues": [
+      7,
+      10
+    ],
+    "mode": "sin contexto editorial",
+    "expected": "Alicia eleva cinco a la sexta potencia y calcula el resto de dividir por veintitrés. El resultado es ocho. Bruno hace lo mismo con quince y obtiene diecinueve.",
+    "observed": "Alicia eleva 5 a la sexta potencia y calcula el resto de dividir por 23. El resultado es 8. Bruno hace lo mismo con 15 y obtiene 19."
+  },
+  {
+    "kind": "small",
+    "cues": [
+      7,
+      10
+    ],
+    "mode": "vocabulario técnico general",
+    "expected": "Alicia eleva cinco a la sexta potencia y calcula el resto de dividir por veintitrés. El resultado es ocho. Bruno hace lo mismo con quince y obtiene diecinueve.",
+    "observed": "Alicia eleva 5 a la sexta potencia y calcula el resto de dividir por 23. El resultado es 8. Bruno hace lo mismo con 15 y obtiene 19."
+  },
+  {
+    "kind": "medium",
+    "cues": [
+      1,
+      3
+    ],
+    "mode": "sin contexto editorial",
+    "expected": "¿Cómo pueden dos personas acordar un secreto si cualquiera puede escuchar la conversación? Diffie–Hellman permite hacerlo sin transmitir ese secreto.",
+    "observed": "¿Cómo pueden dos personas acordar un secreto? Si cualquiera puede escuchar la conversación, Diffie Hellman permite hacerlo sin transmitir ese secreto."
+  },
+  {
+    "kind": "medium",
+    "cues": [
+      1,
+      3
+    ],
+    "mode": "vocabulario técnico general",
+    "expected": "¿Cómo pueden dos personas acordar un secreto si cualquiera puede escuchar la conversación? Diffie–Hellman permite hacerlo sin transmitir ese secreto.",
+    "observed": "¿Cómo pueden dos personas acordar un secreto? Si cualquiera puede escuchar la conversación, Diffie-Hellman permite hacerlo sin transmitir ese secreto."
+  },
+  {
+    "kind": "medium",
+    "cues": [
+      4,
+      6
+    ],
+    "mode": "sin contexto editorial",
+    "expected": "Primero acuerdan un número primo y un generador públicos. Para ver las cuentas, usamos veintitrés y cinco. Alicia elige seis en privado; Bruno, quince.",
+    "observed": "Primero acuerdan un número primo y un generador públicos. Para ver las cuentas, usamos 23 y 5. Alicia elige 6 en privado. Bruno, 15."
+  },
+  {
+    "kind": "medium",
+    "cues": [
+      4,
+      6
+    ],
+    "mode": "vocabulario técnico general",
+    "expected": "Primero acuerdan un número primo y un generador públicos. Para ver las cuentas, usamos veintitrés y cinco. Alicia elige seis en privado; Bruno, quince.",
+    "observed": "Primero acuerdan un número primo y un generador públicos. Para ver las cuentas, usamos 23 y 5. Alicia elige 6 en privado. Bruno, 15."
+  },
+  {
+    "kind": "medium",
+    "cues": [
+      7,
+      10
+    ],
+    "mode": "sin contexto editorial",
+    "expected": "Alicia eleva cinco a la sexta potencia y calcula el resto de dividir por veintitrés. El resultado es ocho. Bruno hace lo mismo con quince y obtiene diecinueve.",
+    "observed": "Alicia eleva 5 a la sexta potencia y calcula el resto de dividir por 23. El resultado es 8. Bruno hace lo mismo con 15 y obtiene 19."
+  },
+  {
+    "kind": "medium",
+    "cues": [
+      7,
+      10
+    ],
+    "mode": "vocabulario técnico general",
+    "expected": "Alicia eleva cinco a la sexta potencia y calcula el resto de dividir por veintitrés. El resultado es ocho. Bruno hace lo mismo con quince y obtiene diecinueve.",
+    "observed": "Alicia eleva 5 a la sexta potencia y calcula el resto de dividir por 23. El resultado es 8. Bruno hace lo mismo con 15 y obtiene 19."
+  }
+]

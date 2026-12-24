@@ -1,0 +1,33 @@
+{
+  "id": "EP008",
+  "qa": "PASS",
+  "sha256": "2bd0f8e091b48ac8447542b9132526b7f8d0a139204b1a4518ae1d2fb1093ff3",
+  "bytes": 2613998,
+  "duracion_s": 78.866667,
+  "envio_ar": "2026-12-24T15:51:00-03:00",
+  "instagram": {
+    "estado": "publicado",
+    "ai_generated": true,
+    "url": "https://www.instagram.com/reel/DhV4389PIyF/",
+    "sent_ar": "15:52",
+    "verificacion": "reel nativo y texto exacto, AI content"
+  },
+  "tiktok": {
+    "estado": "publicado",
+    "ai_generated": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7722945213475343624",
+    "sent_ar": "15:53",
+    "verificacion": "Studio Everyone, 01:18, texto exacto"
+  },
+  "drive": {
+    "estado": "archivado",
+    "verificacion": "SHA256, bytes, carpeta privada, propietario único; índice 62/62. Identificadores privados fuera de Git"
+  },
+  "buffer": {
+    "envios_por_destino": 1,
+    "sent_antes": 40,
+    "sent_despues": 42,
+    "queue": 0,
+    "drafts": 0
+  }
+}

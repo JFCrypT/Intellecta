@@ -1,0 +1,194 @@
+[
+  {
+    "cue": 1,
+    "source": "cue_01_seed123",
+    "sha256": "fcfca5a2a2d90d083a98b7c33abccf91b72a1ef2cfebec1ab5b404c80140afed",
+    "expected": "¿Cómo pueden dos personas acordar un secreto",
+    "transcribed": "¿Cómo pueden dos personas acordar un secreto?",
+    "method": "asr_small.json"
+  },
+  {
+    "cue": 2,
+    "source": "original",
+    "sha256": "5a683fa13760ffcd8e11d69da60ffe1c9471294e8fb4c817f837fcb677af2dc5",
+    "expected": "si cualquiera puede escuchar la conversación?",
+    "transcribed": "Si cualquiera puede escuchar la conversación.",
+    "method": "asr_02.json"
+  },
+  {
+    "cue": 3,
+    "source": "original",
+    "sha256": "a4f0b130c864ef0fe70cea9848f4963ad7ed735f74f9316150ecead3d35e5c18",
+    "expected": "Diffie–Hellman permite hacerlo sin transmitir ese secreto.",
+    "transcribed": "Diffie Hellman permite hacerlo sin transmitir ese secreto.",
+    "method": "asr_03.json"
+  },
+  {
+    "cue": 4,
+    "source": "original",
+    "sha256": "675aadf9e03566893eb1f29858bf11ce2a7d01edacd366a75a99812fdc04fb85",
+    "expected": "Primero acuerdan un número primo y un generador públicos.",
+    "transcribed": "Primero acuerdan un número primo y un generador públicos.",
+    "method": "asr_medium_04.json"
+  },
+  {
+    "cue": 5,
+    "source": "original",
+    "sha256": "75b8667ecd6ec07da94691a371ec854a043e4bd11e33c22286a7cf48fce88410",
+    "expected": "Para ver las cuentas, usamos veintitrés y cinco.",
+    "transcribed": "Para ver las cuentas usamos 23 y 5.",
+    "method": "asr_05.json"
+  },
+  {
+    "cue": 6,
+    "source": "original",
+    "sha256": "0597ea5a84ded6ac43495387a982f97bf150ea4456cbbf93e8d9c48c24084fa7",
+    "expected": "Alicia elige seis en privado; Bruno, quince.",
+    "transcribed": "Alicia elige 6 en privado, Bruno 15.",
+    "method": "asr_medium_06.json"
+  },
+  {
+    "cue": 7,
+    "source": "original",
+    "sha256": "0185af759e6cd985d9980860e6dc087c3e6cd4898c07e98b0fba7f1e290cea16",
+    "expected": "Alicia eleva cinco a la sexta potencia",
+    "transcribed": "Alicia eleva cinco a la sexta potencia.",
+    "method": "asr_07.json"
+  },
+  {
+    "cue": 8,
+    "source": "cue_08_seed123",
+    "sha256": "025fdcfa55852a90ccd6f3492e489d170c2aac27913e8d68a86864fd5dc8ed75",
+    "expected": "y calcula el resto de dividir por veintitrés.",
+    "transcribed": "y calcula el resto de dividir por 23.",
+    "method": "asr_small.json"
+  },
+  {
+    "cue": 9,
+    "source": "cue_09_seed123",
+    "sha256": "dba65ab47f5604550ef0a655f8d9bbb4906e0787a16fce03a41cba162971d066",
+    "expected": "El resultado es ocho.",
+    "transcribed": "El resultado es 8.",
+    "method": "asr_small.json"
+  },
+  {
+    "cue": 10,
+    "source": "original",
+    "sha256": "911f557aaa6203b42b1755daa490b7fc811aa77feda3ab1f96798215b8fa24f6",
+    "expected": "Bruno hace lo mismo con quince y obtiene diecinueve.",
+    "transcribed": "Bruno hace lo mismo con 15 y obtiene 19.",
+    "method": "asr_10.json"
+  },
+  {
+    "cue": 11,
+    "source": "original",
+    "sha256": "97e0a4fbec64cb116590f1c897fd94633f1d9f51e4c638189c555328d4c869ed",
+    "expected": "Intercambian únicamente esos dos resultados.",
+    "transcribed": "intercambian únicamente esos dos resultados.",
+    "method": "asr_11.json"
+  },
+  {
+    "cue": 12,
+    "source": "original",
+    "sha256": "4e1b0f318a05134e918a707dc1127d77c846698dcec1a0d2c832c7789a41158c",
+    "expected": "Pero acá viene lo interesante:",
+    "transcribed": "Pero acá viene lo interesante.",
+    "method": "asr_12.json"
+  },
+  {
+    "cue": 13,
+    "source": "cue_13_seed123",
+    "sha256": "996e024b343472b085c890f3530126d516a4e79a2a137455a16ba2e9a5ec4537",
+    "expected": "¿Cómo llegan ambos al mismo secreto sin revelar sus exponentes privados?",
+    "transcribed": "¿Cómo llegan ambos al mismo secreto sin revelar sus exponentes privados?",
+    "method": "asr_small.json"
+  },
+  {
+    "cue": 14,
+    "source": "cue_14_seed123",
+    "sha256": "c64815359987480d96b0738aafc105b43c935cccbfa5ec7bf03e9de40eb4c8c0",
+    "expected": "Alicia calcula diecinueve elevado a seis; Bruno, ocho a quince.",
+    "transcribed": "Alicia calcula 19 elevado a 6, Bruno 8 a 15.",
+    "method": "asr_medium.json"
+  },
+  {
+    "cue": 15,
+    "source": "original",
+    "sha256": "b257e61d73951a42fc500299cff2e4af655a4355e8fd16f0519e3a833d0d70ae",
+    "expected": "Ambos calculan módulo veintitrés y obtienen dos.",
+    "transcribed": "Ambos calculan módulo 23 y obtienen 2.",
+    "method": "asr_15.json"
+  },
+  {
+    "cue": 16,
+    "source": "cue_16_seed123",
+    "sha256": "2aca47c699846557a6891b81f7c1b1736a813860f0fe506cd66e4ad6575579dc",
+    "expected": "Es cinco elevado al producto de los dos exponentes.",
+    "transcribed": "es 5 elevado al producto de los dos exponentes.",
+    "method": "asr_small.json"
+  },
+  {
+    "cue": 17,
+    "source": "original",
+    "sha256": "0a8f001a58be9f748463fd49cb4c7540862f78061a5fc9c885addcb298ed4e8b",
+    "expected": "Con números tan chicos cualquiera puede probar las posibilidades.",
+    "transcribed": "Con números tan chicos cualquiera puede probar las posibilidades.",
+    "method": "asr_17.json"
+  },
+  {
+    "cue": 18,
+    "source": "original",
+    "sha256": "5155d795a305b830146fda116c80f847efb5663fa4285ef8d964aa907938a4ef",
+    "expected": "En grupos criptográficos adecuados, obtener el secreto compartido",
+    "transcribed": "en grupos criptográficos adecuados, obtener el secreto compartido.",
+    "method": "asr_18.json"
+  },
+  {
+    "cue": 19,
+    "source": "original",
+    "sha256": "0b9b128d5177cf272b5150955dbb260d5e53f526be9f8013770cb289b17d94b1",
+    "expected": "a partir de los datos públicos es computacionalmente difícil",
+    "transcribed": "a partir de los datos públicos es computacionalmente difícil.",
+    "method": "asr_19.json"
+  },
+  {
+    "cue": 20,
+    "source": "original",
+    "sha256": "a5a1450b1efe66e8c02e91cea22e22cc612f69951b293e5b7c4f47f28f517fda",
+    "expected": "para un adversario clásico.",
+    "transcribed": "para un adversario clásico.",
+    "method": "asr_20.json"
+  },
+  {
+    "cue": 21,
+    "source": "original",
+    "sha256": "11be3bd40ad505809fdd2f049c3ec8bbb56fc8737fc67c4f7e3d18c0f6be9ae1",
+    "expected": "Pero Diffie–Hellman, por sí solo, no autentica a los participantes.",
+    "transcribed": "pero Diffie Hellman, por sí solo no auténtica a los participantes.",
+    "method": "asr_21.json"
+  },
+  {
+    "cue": 22,
+    "source": "original",
+    "sha256": "a2b07debb08f3bd810c3ba64f4ed1bd43d9f9fe2f494d9f07c40f22cabdd7efa",
+    "expected": "Los protocolos reales autentican el intercambio",
+    "transcribed": "los protocolos reales auténtican el intercambio.",
+    "method": "asr_22.json"
+  },
+  {
+    "cue": 23,
+    "source": "original",
+    "sha256": "3eb3b01222dc4da46b5e4f1f640d726cb6f65a624118f760110ede69d689dcf1",
+    "expected": "y derivan claves con una función especial.",
+    "transcribed": "y derivan claves con una función especial.",
+    "method": "asr_23.json"
+  },
+  {
+    "cue": 24,
+    "source": "cue_24_seed917",
+    "sha256": "8a4f74a84751f388361df55570270ade8a8291a98294a6bda1627dc3d8ce4ddf",
+    "expected": "Esas claves permiten cifrar los datos con un algoritmo simétrico.",
+    "transcribed": "Esas claves permiten cifrar los datos con un algoritmo simétrico.",
+    "method": "asr_small.json"
+  }
+]

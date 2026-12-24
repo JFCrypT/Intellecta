@@ -1,0 +1,32 @@
+[
+  {
+    "cue": 3,
+    "expected": "Diffie–Hellman permite hacerlo sin transmitir ese secreto.",
+    "observed": "Duffy Hellman permite hacerlo sin transmitir ese secreto.",
+    "similarity": 0.875
+  },
+  {
+    "cue": 4,
+    "expected": "Primero acuerdan un número primo y un generador públicos.",
+    "observed": "Primero acuerdan un número primo y un generador públicos",
+    "similarity": 1.0
+  },
+  {
+    "cue": 6,
+    "expected": "Alicia elige seis en privado; Bruno, quince.",
+    "observed": "alice alice 6 en privado bruno 15",
+    "similarity": 0.7142857142857143
+  },
+  {
+    "cue": 7,
+    "expected": "Alicia eleva cinco a la sexta potencia",
+    "observed": "Alicia elevó a 5 a la sexta potencia.",
+    "similarity": 0.8
+  },
+  {
+    "cue": 14,
+    "expected": "Alicia calcula diecinueve elevado a seis; Bruno, ocho a quince.",
+    "observed": "Alicia calcula 19 elevado a 6. Bruno, 8 a 15.",
+    "similarity": 1.0
+  }
+]

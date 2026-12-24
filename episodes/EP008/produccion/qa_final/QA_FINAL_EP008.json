@@ -1,0 +1,13 @@
+{
+  "id": "EP008",
+  "duracion_s": 78.866667,
+  "sha256": "2bd0f8e091b48ac8447542b9132526b7f8d0a139204b1a4518ae1d2fb1093ff3",
+  "bytes": 2613998,
+  "qa": "PASS",
+  "teoria": "441 pares, fuentes primarias NIST y artículo original",
+  "voz": "24/24 seleccionadas exactas en ASR small o medium con equivalencia cifra/palabra; 19/24 AAC small; 2 discrepancias medium directas exactas; 3 segmentos 3/6/7 corroborados en recorte contextual sin prompt. Correcciones de pronunciación conservan sentido; no escucha humana ni certificación de acento.",
+  "visual": "7/7 aprobados reproducidos exactamente, motion en siete escenas; MAE decodificado 0.80–1.45; 24 subtítulos max 18.75 CPS, 42 chars, 803px.",
+  "audio": "-19.9 LUFS, -1.8 dBTP, relación 22.03 dB, corr mínima AAC .999337; DNSMOS mix 3.609/3.421/3.015 contra degradado OVRL1.693; CLAP 6/6 masculino con fondo electrónico y 6/6 synthwave, voz sola falso positivo de fondo; F0 101–136 Hz.",
+  "musica": "Voltaic, Kevin MacLeod, CC BY 4.0; fuente autorizada de EP035 original 196.075 s; recorte 86–164.867s, rotación no consecutiva; atribución final visible.",
+  "publicacion": "Ambas redes verificadas, archivo Drive individual verificado"
+}

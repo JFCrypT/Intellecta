@@ -1,0 +1,58 @@
+{
+  "frames": [
+    {
+      "scene": 1,
+      "source_sha256": "5654cd42b7cb3399521a567527840d3b9edab3d12ef3a7fd8a7c633969d6978a",
+      "approved_preview_reproduced_exactly": true,
+      "last_animated_frame_exact": true,
+      "motion_pixels": 28627
+    },
+    {
+      "scene": 2,
+      "source_sha256": "c801a11d0129bd66a17fe29117689ac2f4df963f5d6cb7c94a70c72d0427dadd",
+      "approved_preview_reproduced_exactly": true,
+      "last_animated_frame_exact": true,
+      "motion_pixels": 28608
+    },
+    {
+      "scene": 3,
+      "source_sha256": "3154f9ac01be72300043d626cef18274356b4fa29ac38f6314d04db4b1d135f6",
+      "approved_preview_reproduced_exactly": true,
+      "last_animated_frame_exact": true,
+      "motion_pixels": 21160
+    },
+    {
+      "scene": 4,
+      "source_sha256": "a475e5fc11a5aeb6530bf1050d80a5de3d0437636696bc3c77f5e299fe785fe7",
+      "approved_preview_reproduced_exactly": true,
+      "last_animated_frame_exact": true,
+      "motion_pixels": 52039
+    },
+    {
+      "scene": 5,
+      "source_sha256": "e22df45fb0fa0533f6a4f7ac8a8d9d2c7c915dc222d1c6d82b3b322c80a570b6",
+      "approved_preview_reproduced_exactly": true,
+      "last_animated_frame_exact": true,
+      "motion_pixels": 442
+    },
+    {
+      "scene": 6,
+      "source_sha256": "6873ec2e5bb266c79e6b27ff816ade4ccd5e65e79b0b7d75f323c7a70dd599ea",
+      "approved_preview_reproduced_exactly": true,
+      "last_animated_frame_exact": true,
+      "motion_pixels": 20000
+    },
+    {
+      "scene": 7,
+      "source_sha256": "d20b364798c63bf2e87fda696c15720095df4da3970e2df2038f7883bca2f404",
+      "approved_preview_reproduced_exactly": true,
+      "last_animated_frame_exact": true,
+      "motion_pixels": 884
+    }
+  ],
+  "duration_s": 78.86666666666666,
+  "max_cps": 18.75,
+  "max_line_width_px": 802.96875,
+  "max_chars": 42,
+  "subtitles": 24
+}
