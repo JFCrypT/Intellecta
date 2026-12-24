@@ -1,0 +1,6 @@
+# Cotejo de fuentes primarias EP008 · 24/12/2026
+- Diffie y Hellman, *New Directions in Cryptography* (1976), §III, [original del autor](https://ee.stanford.edu/~hellman/publications/24.pdf): problema de distribución de claves y exponenciación modular sobre un campo finito.
+- [NIST SP 800-56A Rev. 3](https://csrc.nist.gov/pubs/sp/800/56/a/r3/final), esquemas de establecimiento de claves por logaritmo discreto, parámetros, claves y validación. No equiparar exponente recuperado (DLP) con secreto compartido (CDH); el supuesto de dificultad es computacional, condicionado a grupo y adversario.
+- [NIST SP 800-56C Rev. 2](https://csrc.nist.gov/pubs/sp/800/56/c/r2/final): derivación del material de claves a partir de Z, no usar Z directamente como clave AES.
+- [RFC 7919](https://www.rfc-editor.org/rfc/rfc7919.html): grupos de campo finito conocidos y consideraciones de seguridad. No se recomienda un protocolo TLS obsoleto; el ejemplo de 23 no es seguro. La autenticación del intercambio es indispensable contra un intermediario activo; no atribuirla al DH desnudo.
+- [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446.html): TLS 1.3, intercambio, autenticación y derivación HKDF, cifrado autenticado.
