@@ -1,5 +1,7 @@
 # Catálogo de cheat sheets de Intellecta
 
+**Vigente 24/12/2026, 18:30 AR:** 37 videos y 13 cheat sheets pendientes (12 videos y 7 fichas publicados). Todos los ciclos 3+1 cerrados en el plan. EP038 AES v1.2 único activo con voz en producción. EP029 diferido.
+
 **Vigente 24/12/2026, 14:25 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 11 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores QA final PASS, publicado y archivado en Drive individualmente; próximo EP008 Diffie–Hellman, presentar fotogramas antes de producir. Lotes 01 y 02 entregados (históricos), Drive privado operativo y verificado.
 
 Decisión del propietario, 22/12/2026 16:02 AR: incorporar imágenes educativas tipo cheat sheet, en ciclo de tres videos y una pieza gráfica, además del catálogo de episodios. Referencia de formato: [Electrical with Upendra, guía de amplificadores operacionales](https://www.instagram.com/p/Dg9dYP4hB12/) (publicación del 14/12/2026, vista el 22/12). Usar la idea de lámina de consulta por bloques (diagrama, fórmula, propiedad, uso), no copiar arte, circuitos ni diseño de terceros: comprobar cada conexión, hipótesis y ecuación de forma independiente.
@@ -40,6 +42,7 @@ EP014 publicado en ambas redes. CS019 «Lean: programación matemática y demost
 | CS014 | Activaciones en redes neuronales | Sigmoide, tanh, ReLU y otras: expresión, gráfica, derivada y aplicaciones típicas. |
 | CS015 | Modelo de pequeña señal BJT | Configuraciones y variantes estudiadas en Electrónica I; fuentes del examen y recuperatorio. Candidata de 10 láminas, QA verificado, pendiente aprobación visual. |
 | CS016 | Modelo de pequeña señal MOSFET | Configuraciones y variantes estudiadas en Electrónica I; fuentes del examen y recuperatorio. Candidata de 8 láminas, QA verificado, pendiente aprobación visual. |
+| CS020 | Integración numérica | Rectángulos (izquierdo/derecho), trapecio y Simpson 1/3; reglas simples y compuestas, hipótesis, error y costo; integración digital con muestras. Nuevo tema aprobado, aún no producido; al cierre del ciclo EP048–EP050. |
 
 ## CS001 · Filtros activos (primero)
 

@@ -1,5 +1,9 @@
 # Estado actual de Intellecta · 24/12/2026
 
+**Vigente 24/12/2026, 18:32 AR:** preproducción paralela autorizada para vistas de 36 videos pendientes y CS020; aprobar por versión antes de producción final. EP038 AES en síntesis, no publicado. 12 videos y 7 fichas publicados, 37 videos y 13 fichas pendientes.
+
+**Vigente 24/12/2026, 18:30 AR:** 37 videos y 13 cheat sheets pendientes (12 videos y 7 fichas publicados). Todos los ciclos 3+1 cerrados en el plan. EP038 AES v1.2 único activo con voz en producción. EP029 diferido.
+
 **Vigente 24/12/2026, 18:23 AR:** EP038 AES v1.1 aprobado expresamente a las 18:20 AR con condición de separar modos; v1.2 cambia solo cierre y narración final según decisión de 18:21. Primeros nueve SHA idénticos, último corregido. Habilitada producción de EP038, no publicado. 12 videos y 7 fichas publicados. Próximos: CS005 → EP042 Modos → EP039 → EP040 → CS006.
 
 **Vigente 24/12/2026, 18:16 AR:** EP038 AES v1.1 sustituye v1.0 por corrección editorial expresa: definición simétrica, esquema general con expansión de claves y rondas, estados intermedios encadenados y descifrado. 10 fotogramas, 257 palabras, 24 cues, 107,938 s estimados. 40 estados NIST, 120 bloques OpenSSL y descifrados verificados. Espera aprobación visual v1.1; no producir voz ni montaje. 12 videos y 7 fichas publicados. Después de EP038 cerrado, CS005.
