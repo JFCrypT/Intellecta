@@ -102,3 +102,8 @@ Publicado 25/12/2026. Kevin MacLeod, grabaciones autorizadas existentes. Nowhere
 ## EP019 — Cloud Dancer y Neon
 
 Publicado 25/12/2026. Cloud Dancer, Kevin MacLeod, SHA d329666f15f516b8742532d9dc45309e2019cc1505d4636fdadb7bf6000a8d5c, 181–219 s (EP037 usado 8–180,367). Neon, Scott Buckley, SHA 3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59, 20–39,7333333 s (EP032 48–134,4 y EP038 135–247,1333). Fuentes existentes autorizadas CC BY 4.0, sin repetir intervalos. QA 22 dB, CLAP mezcla 6/6, género entre instrumentales 5/6 y DNSMOS 2,892 vs 1,704. [Créditos EP019](../episodes/EP019/produccion/CREDITOS.md).
+
+
+## EP020 — Newer Wave, Voltaic y Neon
+
+Publicado 25/12/2026. Newer Wave, Kevin MacLeod, SHA ba5ae64c93e83b66c978db7f97952e996603175832c242d51ba8f5953e761e77, 148–174 s; Voltaic, Kevin MacLeod SHA 98d6a79a8577c17648ffa533ab213f709005c3a3a51c32e2ad8bd38eb361b5df, 182–196 s; Neon, Scott Buckley, SHA 3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59, 40–47 y 248–255,1666667 s. Fuentes autorizadas CC BY 4.0 sin solapamiento con intervalos publicados. QA 22 dB, CLAP mezcla y género 6/6, DNSMOS 3,148 vs 1,660. [Créditos EP020](../episodes/EP020/produccion/CREDITOS.md).

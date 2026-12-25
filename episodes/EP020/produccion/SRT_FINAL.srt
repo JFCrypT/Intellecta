@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:04,300
+Una fábrica necesita proteger sus datos
+sin perder el control de sus procesos.
+
+2
+00:00:04,300 --> 00:00:07,567
+¿Por qué no alcanza con copiar
+las medidas de una oficina?
+
+3
+00:00:07,567 --> 00:00:11,167
+Un equipo puede estar funcionando
+y fallar al dar una orden.
+
+4
+00:00:11,167 --> 00:00:15,600
+También debemos evitar daños a
+personas, equipos y ambiente.
+
+5
+00:00:15,600 --> 00:00:18,867
+El tiempo de respuesta
+de un lazo tiene un límite.
+
+6
+00:00:18,867 --> 00:00:22,567
+Medir demora veinte,
+calcular diez y actuar cinco.
+
+7
+00:00:22,567 --> 00:00:25,433
+Son treinta y cinco milisegundos en total.
+
+8
+00:00:25,433 --> 00:00:29,300
+Si el plazo es de cuarenta,
+quedan cinco milisegundos de margen.
+
+9
+00:00:29,300 --> 00:00:33,100
+Además, conviven equipos y programas
+de distintas generaciones.
+
+10
+00:00:33,100 --> 00:00:37,000
+Hay que comprobar la compatibilidad
+antes de instalar una actualización.
+
+11
+00:00:37,000 --> 00:00:41,633
+No se trata de evitar las actualizaciones,
+sino de gestionar los cambios.
+
+12
+00:00:41,633 --> 00:00:46,233
+Evaluamos riesgos, hacemos pruebas
+y acordamos una ventana con operación.
+
+13
+00:00:46,233 --> 00:00:50,300
+El inventario y los respaldos
+verificables son parte de la protección.
+
+14
+00:00:50,300 --> 00:00:54,167
+Y debemos probar que podemos
+recuperar el sistema de manera segura.
