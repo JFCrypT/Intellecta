@@ -117,3 +117,6 @@ Publicado 25/12/2026. Scott Buckley, grabación original autorizada SHA 7c570cd7
 ## EP023 — Electric Dreams
 
 Publicado 25/12/2026. Scott Buckley, grabación original autorizada SHA 7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4. Recortes inéditos 8–34, 146–170 y 202–209 s; EP030 35–144,97 y EP022 210–267,5666667 s. QA 22 dB; CLAP mezcla y género instrumental 6/6 (etiquetas amplias 4/6), DNSMOS 2,93963 vs 1,66418. [Créditos EP023](../episodes/EP023/produccion/CREDITOS.md).
+
+## EP024 — mezcla autorizada
+Publicado 25/12/2026. Neon (9–19 y 0–9), Electric Dreams (171–178,6667 y 268–278), Cloud Dancer (0–7), Brain Dance (12–15,9). Duración total 47,5667 s; recortes inéditos. 22 dB voz:música, CLAP instrumental 5/6, DNSMOS 3,075 vs 1,697. SHA exactos y atribuciones en [CREDITOS](../episodes/EP024/produccion/CREDITOS.md) y `qa_final/plan.json`. Reserva energética autorizada restante insuficiente para toda la tanda: incorporar pistas originales autorizadas antes de nuevos montajes; no repetir ni obtener grabaciones protegidas de fuentes externas.

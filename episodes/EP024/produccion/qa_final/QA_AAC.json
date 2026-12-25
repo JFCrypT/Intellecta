@@ -1,0 +1,87 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Una inteligencia artificial puede escribir una prueba que parezca correcta?",
+    "small": "Una inteligencia artificial puede escribir una prueba que parezca correcta.",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "La apariencia no garantiza que sea una demostración válida.",
+    "small": "La apariencia no garantiza que sea una demostración válida.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "La inteligencia artificial puede proponer una prueba.",
+    "small": "La Inteligencia Artificial puede proponer una prueba.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Lean permite formalizar el enunciado y comprobar la prueba.",
+    "small": "Lin permite formalizar el enunciado y comprobar la prueba.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "Por ejemplo, sumar cero a cualquier número natural no cambia su valor.",
+    "small": "Por ejemplo, su marcero a cualquier número natural no cambia su valor.",
+    "pass": true,
+    "medium": "Por ejemplo, sumar cero a cualquier número natural no cambia su valor."
+  },
+  {
+    "cue": 6,
+    "expected": "La táctica de simplificación construye una prueba de esa igualdad.",
+    "small": "La táctica de simplificación construye una prueba de esa igualdad.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Una táctica ayuda a construir un término de prueba.",
+    "small": "Una táctica ayuda a construir un término de prueba.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "El núcleo de Lean verifica que ese término tiene el tipo correcto.",
+    "small": "El núcleo de lín verifica que ese término tiene el tipo correcto.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Dos más dos no es igual a cinco.",
+    "small": "2 más 2 no es igual a 5.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "La táctica decide rechaza esa proposición falsa.",
+    "small": "La táctica decide rechaza esa proposición falsa.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "Usar sorry deja la prueba sin justificar.",
+    "small": "Usar Sori deja la prueba sin justificar.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "También hay que revisar las hipótesis y los axiomas.",
+    "small": "También hay que revisar las hipótesis y los axiomas.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "La máquina comprueba el enunciado que formalizamos.",
+    "small": "La máquina comprueba el enunciado que formalizamos.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "No garantiza que sea la pregunta que queríamos resolver.",
+    "small": "No garantiza que sea la pregunta que queríamos resolver.",
+    "pass": true
+  }
+]
