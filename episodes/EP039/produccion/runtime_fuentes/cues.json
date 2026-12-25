@@ -1,0 +1,97 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Qué frecuencias contiene una señal?",
+    "spoken": "¿Qué frecuencias contiene una señal?"
+  },
+  {
+    "scene": 1,
+    "text": "La transformada de Fourier continua integra la señal multiplicada por una exponencial compleja.",
+    "spoken": "La transformada de Fourier continua integra la señal multiplicada por una exponencial compleja."
+  },
+  {
+    "scene": 1,
+    "text": "Con datos muestreados aplicamos la transformada discreta.",
+    "spoken": "Con datos muestreados aplicamos la transformada discreta."
+  },
+  {
+    "scene": 2,
+    "text": "Sumamos dos ondas: una de ocho hercios y otra de veinticuatro, con la mitad de amplitud.",
+    "spoken": "Sumamos dos ondas: una de ocho hercios y otra de veinticuatro, con la mitad de amplitud."
+  },
+  {
+    "scene": 2,
+    "text": "En el tiempo aparecen mezcladas.",
+    "spoken": "En el tiempo aparecen mezcladas."
+  },
+  {
+    "scene": 3,
+    "text": "Tomamos doscientas cincuenta y seis muestras en un segundo.",
+    "spoken": "Tomamos doscientas cincuenta y seis muestras en un segundo."
+  },
+  {
+    "scene": 3,
+    "text": "La separación entre frecuencias discretas es un hercio, y Nyquist está en ciento veintiocho.",
+    "spoken": "La separación entre frecuencias discretas es un hercio, y Nyquist está en ciento veintiocho."
+  },
+  {
+    "scene": 4,
+    "text": "La transformada discreta suma las muestras multiplicadas por exponenciales complejas.",
+    "spoken": "La transformada discreta suma las muestras multiplicadas por exponenciales complejas."
+  },
+  {
+    "scene": 4,
+    "text": "Hasta Nyquist, la frecuencia es ka por frecuencia de muestreo dividida por ene.",
+    "spoken": "Hasta Nyquist, la frecuencia es ka por frecuencia de muestreo dividida por ene."
+  },
+  {
+    "scene": 4,
+    "text": "El coeficiente tiene magnitud y fase.",
+    "spoken": "El coeficiente tiene magnitud y fase."
+  },
+  {
+    "scene": 5,
+    "text": "Pero calcular cada suma directamente es costoso.",
+    "spoken": "Pero calcular cada suma directamente es costoso."
+  },
+  {
+    "scene": 5,
+    "text": "El algoritmo rápido de Fourier de base dos separa índices pares e impares.",
+    "spoken": "El algoritmo rápido de Fourier de base dos separa índices pares e impares."
+  },
+  {
+    "scene": 5,
+    "text": "Combina los resultados parciales con factores de fase.",
+    "spoken": "Combina los resultados parciales con factores de fase."
+  },
+  {
+    "scene": 6,
+    "text": "La transformada discreta calculada directamente crece cuadráticamente.",
+    "spoken": "La transformada discreta calculada directamente crece cuadráticamente."
+  },
+  {
+    "scene": 6,
+    "text": "El algoritmo rápido crece como ene por logaritmo de ene.",
+    "spoken": "El algoritmo rápido crece como ene por logaritmo de ene."
+  },
+  {
+    "scene": 6,
+    "text": "Para grandes conjuntos, la diferencia es enorme.",
+    "spoken": "Para grandes conjuntos, la diferencia es enorme."
+  },
+  {
+    "scene": 7,
+    "text": "Para obtener amplitudes unilaterales duplicamos el módulo dividido por ene, excepto en continua y Nyquist.",
+    "spoken": "Para obtener amplitudes unilaterales duplicamos el módulo dividido por ene, excepto en continua y Nyquist."
+  },
+  {
+    "scene": 7,
+    "text": "Hallamos dos picos: ocho y veinticuatro hercios.",
+    "spoken": "Hallamos dos picos: ocho y veinticuatro hercios."
+  },
+  {
+    "scene": 7,
+    "text": "La inversa recupera las muestras usando magnitud y fase.",
+    "spoken": "La inversa recupera las muestras usando magnitud y fase."
+  }
+]
