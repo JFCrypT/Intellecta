@@ -1,0 +1,1503 @@
+{
+  "version": "v1.0",
+  "state": "pendiente_aprobacion",
+  "frames": [
+    {
+      "id": "EP051",
+      "file": "EP051_v1.0_01.png",
+      "title": "Qué es el método FEM",
+      "sha256": "ab90792f8f3bcfdb9211255a3b4c8bee4bb82b5ecf133f9336a79e0f03b2cfb1",
+      "bytes": 202836,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.885,
+          "size": [
+            456,
+            115
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP051",
+      "file": "EP051_v1.0_02.png",
+      "title": "Problema diferencial",
+      "sha256": "967adaeb0b9a14d851485a7e69048ad74296bc27c9faf22c2a722ed7076411ba",
+      "bytes": 158216,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            781,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP051",
+      "file": "EP051_v1.0_03.png",
+      "title": "De la forma fuerte a la débil",
+      "sha256": "bae7fdae40af38916a2b166ea959708227313bd2d34a08a86f849c2dc8690249",
+      "bytes": 173825,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.92,
+          "size": [
+            552,
+            115
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP051",
+      "file": "EP051_v1.0_04.png",
+      "title": "Funciones de forma lineales",
+      "sha256": "4925b976ebf1159b89ae36900a78f87303f19a388080275107108569f7969522",
+      "bytes": 153266,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.895,
+          "size": [
+            853,
+            79
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP051",
+      "file": "EP051_v1.0_05.png",
+      "title": "Matriz elemental y ensamblaje",
+      "sha256": "8647dd9ee767f57f4423ee096e1a85b2b530539c13046c7b7173409aabe8a68f",
+      "bytes": 142024,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            454,
+            105
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP051",
+      "file": "EP051_v1.0_06.png",
+      "title": "Resolver y controlar el error",
+      "sha256": "6f178e6d1f7be968db2dcc90593c2d112e0534aeca5ebf90477562f12ce1dcf2",
+      "bytes": 171061,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            513,
+            59
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP052",
+      "file": "EP052_v1.0_01.png",
+      "title": "Una barra escalonada bajo tracción",
+      "sha256": "29baea3162c19a443a4bf186942cd13f93c6354cebd8460ccd7c4900a7961d80",
+      "bytes": 121697,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            461,
+            59
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP052",
+      "file": "EP052_v1.0_02.png",
+      "title": "Rigidez de un elemento axial",
+      "sha256": "022714d2fae689aaf0b3e8c00d5555dcacf126a2fa1542af68acb2537c04d78d",
+      "bytes": 118467,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            227,
+            103
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP052",
+      "file": "EP052_v1.0_03.png",
+      "title": "Matriz global de rigidez",
+      "sha256": "548da62c66bf20a09190986739ac8a527c3b8b16c69dd56082643a72348fd7c1",
+      "bytes": 129128,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            206,
+            49
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP052",
+      "file": "EP052_v1.0_04.png",
+      "title": "Condición de contorno y solución",
+      "sha256": "2d89fa38ac4aefec7664ea256557a9306d8547dbd31c216b9d4ec5cf25fb32f5",
+      "bytes": 180075,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.812,
+          "size": [
+            853,
+            47
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP052",
+      "file": "EP052_v1.0_05.png",
+      "title": "Deformación y tensión",
+      "sha256": "a050a6246d2824f84f228c7f73850c1c8bff18add9254a02000e3205419aa3b0",
+      "bytes": 105699,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            344,
+            109
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP052",
+      "file": "EP052_v1.0_06.png",
+      "title": "Comprobar equilibrio y validez",
+      "sha256": "1576d1de0acd08d4ed5aea22fba436b9e82e42a0f922cf5432e9d54b753b2120",
+      "bytes": 134191,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            308,
+            59
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_01.png",
+      "title": "Difusión térmica estacionaria",
+      "sha256": "85ae1e38d75f9177925c4182a3906c73ccda4b4a0a75938fd83d5f5ae0d32e69",
+      "bytes": 155282,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            276,
+            65
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_02.png",
+      "title": "Ecuaciones por elemento",
+      "sha256": "679eaa3aa5f2f19215f1918a3b793f968fc4abb0e8eb8eba602675e580105047",
+      "bytes": 116790,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            483,
+            105
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_03.png",
+      "title": "Ensamblar con NumPy",
+      "sha256": "86b872fac6e9c9da2116acf72c73431dbed47d9d8bb7d4ce397a6c084181914d",
+      "bytes": 174996,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.935,
+          "size": [
+            370,
+            115
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_04.png",
+      "title": "Imponer temperaturas y resolver",
+      "sha256": "56ca8404704d6df1c4ddc3e868fb2ddcc8fe27d3032520bceea1fbf936517726",
+      "bytes": 168279,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 55,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            497,
+            59
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_05.png",
+      "title": "Solución numérica y exacta",
+      "sha256": "5b3f928b63e25736ab951ac3bbbbe5497b7ae03766ca6d1d04fc44eb70ec3cbd",
+      "bytes": 169026,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            761,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_06.png",
+      "title": "Refinar: ¿cuánto mejora?",
+      "sha256": "2a51f9249e3420c0dde5a23f1a14659875adff8cab8cfe084e61a0ddc84c7da2",
+      "bytes": 124076,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            603,
+            75
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_07.png",
+      "title": "Extensión a dos dimensiones",
+      "sha256": "a400ba71e4d0eec3de713fe199f33620624b2efe40112afe6f1cf467fb0780f9",
+      "bytes": 204801,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            428,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS021",
+      "file": "CS021_01.png",
+      "title": "FEM: formulación débil",
+      "sha256": "9c590df056ab3b253454f6617c9585d01f63675dd0c02502b7c2d9685379ecb6",
+      "bytes": 105781
+    },
+    {
+      "id": "CS021",
+      "file": "CS021_02.png",
+      "title": "FEM: elemento lineal 1D",
+      "sha256": "9ffe0e59872e19b83dbb4567336a685a98baa675cdeeedd6c420b89d0650f37b",
+      "bytes": 99190
+    },
+    {
+      "id": "CS021",
+      "file": "CS021_03.png",
+      "title": "FEM: barra elástica axial",
+      "sha256": "2872f78a7a3d3a8f58314e3312d89e1c760a50b548fb9630b0da688c7a64748a",
+      "bytes": 113908
+    },
+    {
+      "id": "CS021",
+      "file": "CS021_04.png",
+      "title": "FEM: conducción y error",
+      "sha256": "93702430228d05d030089a68f0fa6a0f1620c959b5b30be54e68432493bd73b4",
+      "bytes": 119267
+    }
+  ],
+  "numerical_QA": {
+    "structural": {
+      "U_m": [
+        0.0,
+        2.4999999999999998e-05,
+        7.5e-05
+      ],
+      "reaction_N": -999.9999999999999,
+      "stress_Pa": [
+        10000000.0,
+        20000000.0
+      ]
+    },
+    "thermal": [
+      {
+        "n": 2,
+        "T_at_nodes": [
+          20.0,
+          30.0,
+          20.0
+        ],
+        "max_error_C": 2.5
+      },
+      {
+        "n": 4,
+        "T_at_nodes": [
+          20.0,
+          27.5,
+          30.0,
+          27.5,
+          20.0
+        ],
+        "max_error_C": 0.625
+      },
+      {
+        "n": 8,
+        "T_at_nodes": [
+          20.0,
+          24.374999999999996,
+          27.499999999999996,
+          29.374999999999993,
+          29.99999999999999,
+          29.37499999999999,
+          27.49999999999999,
+          24.374999999999993,
+          20.0
+        ],
+        "max_error_C": 0.15625000000001066
+      },
+      {
+        "n": 16,
+        "T_at_nodes": [
+          20.0,
+          22.343749999999996,
+          24.374999999999996,
+          26.093749999999993,
+          27.49999999999999,
+          28.59374999999999,
+          29.37499999999999,
+          29.843749999999993,
+          30.0,
+          29.843750000000007,
+          29.37500000000001,
+          28.593750000000014,
+          27.50000000000001,
+          26.09375000000001,
+          24.375000000000007,
+          22.343750000000004,
+          20.0
+        ],
+        "max_error_C": 0.03906250000001066
+      },
+      {
+        "n": 32,
+        "T_at_nodes": [
+          20.0,
+          21.210937499999996,
+          22.343749999999996,
+          23.398437499999996,
+          24.375,
+          25.2734375,
+          26.09375,
+          26.835937500000007,
+          27.500000000000014,
+          28.08593750000002,
+          28.593750000000025,
+          29.02343750000003,
+          29.375000000000032,
+          29.648437500000032,
+          29.843750000000032,
+          29.960937500000036,
+          30.00000000000004,
+          29.960937500000043,
+          29.843750000000043,
+          29.648437500000046,
+          29.37500000000005,
+          29.023437500000046,
+          28.593750000000046,
+          28.085937500000043,
+          27.500000000000043,
+          26.835937500000036,
+          26.093750000000036,
+          25.273437500000032,
+          24.375000000000025,
+          23.39843750000002,
+          22.343750000000014,
+          21.210937500000007,
+          20.0
+        ],
+        "max_error_C": 0.009765625000003553
+      }
+    ]
+  },
+  "pdf": {
+    "filename": "Intellecta_Ciclo_FEM_v1.0_Fotogramas.pdf",
+    "pages": 23,
+    "sha256": "fa061f29726889c3fa5f884e9f3cee5cd70cc306f41f5c1953b33b3a11e5b31a",
+    "bytes": 3027794,
+    "pixel_exact_pages": 23
+  }
+}

@@ -1,5 +1,7 @@
 # Catálogo editorial de Intellecta — estado vigente 24/12/2026
 
+**25/12/2026, 13:53 AR — nuevo ciclo FEM:** Por indicación de José, insertar EP051 (fundamentos FEM) → EP052 (FEM estructural) → EP053 (FEM térmico en Python) → CS021 (guía de elementos finitos) inmediatamente después del ciclo EP022 → EP023 → EP024 → CS008, antes de EP025, sin modificar el resto del orden ni renumerar IDs. Nuevo plan: 52 videos + 21 fichas (73 piezas); último cierre verificado al solicitar: 21 videos + 10 CS, pendientes 31 videos + 11 fichas. Preproducción v1.0 presentada: 19 fotogramas y cuatro láminas; QA numérica y bibliográfica preliminar PASS. **Requiere aprobación visual expresa nueva**: no producir voz, música, montaje o publicación de las cuatro piezas antes de OK. La aprobación v3.0 vigente de las otras piezas no cambia. Mantener cierre secuencial 3+1, QA final, archivo individual privado Drive y exclusión de medios en Git. Véase `docs/FEM_CICLO_20261225.md` y `docs/APROBACION_VISUAL_FEM_20261225_v1.json`.
+
 **Vigente 25/12/2026, 12:20 AR:** EP023 Infraestructuras críticas v3.0, 57 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhYFLEghyOX/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723261085192703250) publicados y verificados nativamente, envío único por destino, etiquetas IA activadas. Drive privado MP4 individual con SHA/tamaño/propietario verificados; índice 82/82 (21 MP4 + 61 PNG de 10 fichas). Total 21 videos y 10 fichas publicados; 28 videos + 10 fichas pendientes. Próximo EP024 Lean → CS008. EP029 descartado temporalmente, producción secuencial sin repetición.
 
 **Histórico 25/12/2026, 09:36 AR:** EP022 SCADA v3.0, 57,5667 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhXyZWvzU-_/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723218627960311060) publicados y verificados nativamente, envío único por destino, etiquetas IA activadas. Drive privado MP4 individual con SHA/tamaño/propietario verificados; índice 81/81 (20 MP4 + 61 PNG de 10 fichas). Total 20 videos y 10 fichas publicados; 29 videos + 10 fichas pendientes. Próximo EP023 Infraestructuras críticas → EP024 Lean → CS008. EP029 descartado temporalmente, producción secuencial sin repetición.
@@ -64,6 +66,7 @@ El orden de videos conserva los IDs del propietario; desde la ficha CS004, EP041
 - EP042 → EP039 → EP040 → CS006
 - EP009 → EP019 → EP020 → CS007
 - EP022 → EP023 → EP024 → CS008
+- EP051 → EP052 → EP053 → CS021 (nuevo, pendiente aprobación visual)
 - EP025 → EP026 → EP027 → CS009
 - EP028 → EP002 → EP003 → CS010
 - EP004 → EP005 → EP006 → CS011
@@ -79,7 +82,7 @@ Quedan cerrados todos los ciclos previstos, sin fichas en reserva sin turno. EP0
 
 Después de EP001, esta secuencia explícita del propietario prevalece sobre la tabla y la cola automática. No renumera IDs. EP001, EP021, EP032, EP030, EP035, EP036 y EP014 constan publicados en ambos destinos. **23/12/2026, 06:22 AR — automatización prioritaria de cheat sheets:** constatada la ausencia de una vía automática verificada, gratuita y compatible con carruseles de fotos con synthwave elegida sin repeticiones en ambas plataformas, el propietario decidió continuar sin música. Mantener el formato de fotos y publicación automática por Buffer Free, sin intervención móvil, sin conversión a videos y sin nuevas cuentas. Conservar los cinco CS existentes; no borrarlos, no republicarlos y no exigir música para próximos CS. Mantener música synthwave variada en videos, todos los demás controles y cadencia tres videos/una ficha. EP035 → EP036 → EP014 siguen en orden. Reevaluar solo si aparece capacidad oficial automática que cumpla requisitos; no usar vías privadas/no autorizadas.
 
-EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → EP012 → EP041 → EP008 → EP038 → EP042 → EP039 → EP040 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP034 → EP033 → EP043 → EP044 → EP045 → EP046 → EP047 → EP048 → EP049 → EP050. EP029 queda descartado por ahora, fuera de la cola automática.
+EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → EP012 → EP041 → EP008 → EP038 → EP042 → EP039 → EP040 → EP009 → EP019 → EP020 → EP022 → EP023 → EP024 → EP051 → EP052 → EP053 → EP025 → EP026 → EP027 → EP028 → EP002 → EP003 → EP004 → EP005 → EP006 → EP007 → EP010 → EP011 → EP015 → EP016 → EP017 → EP018 → EP031 → EP034 → EP033 → EP043 → EP044 → EP045 → EP046 → EP047 → EP048 → EP049 → EP050. EP029 queda descartado por ahora, fuera de la cola automática.
 
 | ID | Área | Tema | Recurso visual | Estado | Prioridad |
 |---|---|---|---|---|---|
@@ -134,6 +137,9 @@ EP021 → EP032 → EP030 → EP035 → EP036 → EP014 → EP013 → EP037 → 
 | EP048 | Cálculo numérico | Rectángulos vs trapecios | Misma función, paso y valor exacto; áreas, error simple/compuesto y costo | Adicional, pendiente fotogramas |
 | EP049 | Cálculo numérico | Regla de Simpson 1/3 | Interpolación cuadrática, pesos 1-4-1, n par/equidistante, comparación de precisión | Adicional, pendiente fotogramas |
 | EP050 | Control / embebidos | Integración digital en Arduino | Implementar rectángulo y trapecio sobre muestras del término integral PID; valor previo, paso, error, costo y unidades, material de cátedra | Adicional, pendiente fotogramas |
+| EP051 | Cálculo numérico | Método de elementos finitos (FEM) | Poisson 1D, forma débil, interpolación P1, ensamblaje y condiciones de contorno | Fotogramas v1.0 presentados; pendiente aprobación explícita | Alta |
+| EP052 | Ingeniería / mecánica | FEM estructural | Barra escalonada de dos elementos, rigidez, desplazamiento, tensión y reacción | Fotogramas v1.0 presentados; pendiente aprobación explícita | Alta |
+| EP053 | Ingeniería / cálculo numérico | FEM térmico en Python | Poisson térmico estacionario, implementación NumPy, refinamiento y error | Fotogramas v1.0 presentados; pendiente aprobación explícita | Alta |
 | EP039 | Matemáticas / procesamiento de señales | Transformada de Fourier y FFT | Señal compuesta, espectro, DFT, algoritmo Cooley–Tukey y conteos | QA PASS, publicado y archivado en ambas redes/Drive 25/12/2026 01:06 AR |
 | EP041 | Matemáticas / física / informática | Tensores: vectores, matrices y aplicaciones | Escalares, orden, dimensiones, índices, transformación de base, producto exterior y contracción; ejemplos ejecutables NumPy y GNU Octave | QA final PASS, ambas redes y Drive verificados; terminado |
 | EP040 | Matemáticas / cálculo numérico | Euler vs. Runge–Kutta de cuarto orden | Misma EDO, solución exacta y aproximaciones, error frente al paso | QA PASS, publicado y archivado en ambas redes/Drive 25/12/2026 03:29 AR |
