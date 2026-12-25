@@ -34,3 +34,24 @@ class RevisionDidacticaTests(unittest.TestCase):
         self.assertIn(r'\int',read('EP039')[0]['formula'])
         self.assertIn(r'\sum',read('EP039')[3]['formula'])
         self.assertIn('k_4',read('EP040')[3]['formula'])
+
+    def test_content_change_ignores_legacy_progress(self):
+        from PIL import Image, ImageDraw
+        from src.produccion.revision_didactica import content_pixel_change
+        a = Image.new("RGB", (1080, 1920))
+        b = a.copy()
+        ImageDraw.Draw(a).ellipse((86, 1460, 102, 1476), fill="white")
+        ImageDraw.Draw(b).ellipse((908, 1460, 924, 1476), fill="white")
+        for ep in ("EP009", "EP039", "EP040", "EP042", "EP046"):
+            self.assertFalse(content_pixel_change(a, b, ep))
+        self.assertTrue(content_pixel_change(a, b, "EP048"))
+        ImageDraw.Draw(b).line((100, 600, 800, 900), fill="white", width=5)
+        self.assertTrue(content_pixel_change(a, b, "EP040"))
+
+    def test_motion_report_is_not_semantic_approval(self):
+        data = json.loads((ROOT/'docs/QA_MOVIMIENTO_V2.json').read_text())
+        self.assertFalse(data['semantic_animation_verified'])
+        self.assertEqual(sum(map(len, data['episodes'].values())), 223)
+        self.assertEqual(sum(sum(v) for v in data['episodes'].values()), data['changed'])
+        self.assertEqual(data['episodes']['EP040'], [True, True, True, False, True, False, False])
+        self.assertFalse(any(data['episodes']['EP042']))

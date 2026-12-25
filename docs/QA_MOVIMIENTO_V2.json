@@ -1,0 +1,309 @@
+{
+  "version": "v2.0",
+  "metric": "content_pixel_change",
+  "samples": [
+    0.4,
+    0.75,
+    1.0
+  ],
+  "semantic_animation_verified": false,
+  "frames": 223,
+  "changed": 158,
+  "episodes": {
+    "EP002": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP003": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP004": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP005": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP006": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "EP007": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP009": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "EP010": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      true
+    ],
+    "EP011": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP015": [
+      false,
+      false,
+      true,
+      true,
+      false,
+      true
+    ],
+    "EP016": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+    ],
+    "EP017": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true
+    ],
+    "EP018": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "EP019": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP020": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP022": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP023": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP024": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+    ],
+    "EP025": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP026": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP027": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP028": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP031": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP033": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP034": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP039": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "EP040": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false
+    ],
+    "EP042": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "EP043": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "EP044": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "EP045": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "EP046": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "EP047": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false
+    ],
+    "EP048": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "EP049": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "EP050": [
+      true,
+      false,
+      true,
+      true,
+      false,
+      false
+    ]
+  }
+}

@@ -4,6 +4,10 @@ Registro cronológico de hitos, incidencias, correcciones, aprobaciones y verifi
 
 ## Entradas nuevas
 
+### 24/12/2026, 21:09 AR — auditoría de movimiento v2.0
+
+Corrección exclusiva de QA: 158/223 escenas con cambios de píxeles en el panel sin el marcador decorativo; el dato histórico 180/223 no acredita movimiento explicativo. El render de EP040 conserva 7/7 hashes. Se añade prueba de marcador solo frente a cambios de curva y plan de verificación semántica previo al cierre. Sin cambios de fotogramas, aprobaciones, audio, publicaciones ni Drive.
+
 ### 24/12/2026, 19:51 AR — revisión didáctica integral
 
 **Vigente 24/12/2026, 19:51 AR:** el propietario rechazó como conjunto la primera tanda a las 19:42 por insuficiente claridad temática y utilidad de estudio. Se rehizo la tanda v2.0 con 36 videos (223 fotogramas, 175 expresiones matemáticas pertinentes) y CS020 (5 láminas con ejemplos resueltos). Se entregaron doce PDF v2.0 para revisión; 228/228 imágenes exactas verificadas al reabrir las copias entregables. Manifiesto [v2.0](APROBACION_VISUAL_LOTES_20261224_v2.json), [criterio y QA](REVISION_DIDACTICA_20261224.md). Pendiente aprobación visual explícita; ninguna voz ni montaje final nuevo. Los 13 videos y 8 fichas publicados permanecen sin cambio. Próximo EP042 únicamente tras aprobación de la versión corregida.
