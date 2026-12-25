@@ -11,13 +11,15 @@
   },
   {
     "scene": 1,
-    "text": "Con datos muestreados aplicamos la transformada discreta.",
-    "spoken": "Con datos muestreados aplicamos la transformada discreta."
+    "text": "A partir de las muestras aplicamos la transformada discreta.",
+    "spoken": "A partir de las muestras aplicamos la transformada discreta.",
+    "approved_original": "Con datos muestreados aplicamos la transformada discreta."
   },
   {
     "scene": 2,
-    "text": "Sumamos dos ondas: una de ocho hercios y otra de veinticuatro, con la mitad de amplitud.",
-    "spoken": "Sumamos dos ondas: una de ocho hercios y otra de veinticuatro, con la mitad de amplitud."
+    "text": "Una onda tiene ocho hercios. La otra tiene veinticuatro, con la mitad de amplitud.",
+    "spoken": "Una onda tiene ocho hercios. La otra tiene veinticuatro, con la mitad de amplitud.",
+    "approved_original": "Sumamos dos ondas: una de ocho hercios y otra de veinticuatro, con la mitad de amplitud."
   },
   {
     "scene": 2,
@@ -27,22 +29,26 @@
   {
     "scene": 3,
     "text": "Tomamos doscientas cincuenta y seis muestras en un segundo.",
-    "spoken": "Tomamos doscientas cincuenta y seis muestras en un segundo."
+    "spoken": "Tomamos doscientas cincuenta y seis muestras en un segundo.",
+    "approved_original": "Tomamos doscientas cincuenta y seis muestras en un segundo."
   },
   {
     "scene": 3,
-    "text": "La separación entre frecuencias discretas es un hercio, y Nyquist está en ciento veintiocho.",
-    "spoken": "La separación entre frecuencias discretas es un hercio, y Nyquist está en ciento veintiocho."
+    "text": "Los puntos de frecuencia están separados por un hercio. El límite de Nyquist es ciento veintiocho.",
+    "spoken": "Los puntos de frecuencia están separados por un hercio. El límite de Nyquist es ciento veintiocho.",
+    "approved_original": "La separación entre frecuencias discretas es un hercio, y Nyquist está en ciento veintiocho."
   },
   {
     "scene": 4,
-    "text": "La transformada discreta suma las muestras multiplicadas por exponenciales complejas.",
-    "spoken": "La transformada discreta suma las muestras multiplicadas por exponenciales complejas."
+    "text": "Multiplicamos cada muestra por una exponencial compleja y sumamos todos los términos.",
+    "spoken": "Multiplicamos cada muestra por una exponencial compleja y sumamos todos los términos.",
+    "approved_original": "La transformada discreta suma las muestras multiplicadas por exponenciales complejas."
   },
   {
     "scene": 4,
-    "text": "Hasta Nyquist, la frecuencia es ka por frecuencia de muestreo dividida por ene.",
-    "spoken": "Hasta Nyquist, la frecuencia es ka por frecuencia de muestreo dividida por ene."
+    "text": "Dividimos la frecuencia de muestreo por el número de muestras y multiplicamos por el índice.",
+    "spoken": "Dividimos la frecuencia de muestreo por el número de muestras y multiplicamos por el índice.",
+    "approved_original": "Hasta Nyquist, la frecuencia es ka por frecuencia de muestreo dividida por ene."
   },
   {
     "scene": 4,
@@ -81,8 +87,9 @@
   },
   {
     "scene": 7,
-    "text": "Para obtener amplitudes unilaterales duplicamos el módulo dividido por ene, excepto en continua y Nyquist.",
-    "spoken": "Para obtener amplitudes unilaterales duplicamos el módulo dividido por ene, excepto en continua y Nyquist."
+    "text": "Con una cantidad par de muestras reales, duplicamos el módulo normalizado, excepto en cero y en la mitad de la frecuencia de muestreo.",
+    "spoken": "Con una cantidad par de muestras reales, duplicamos el módulo normalizado, excepto en cero y en la mitad de la frecuencia de muestreo.",
+    "approved_original": "Para obtener amplitudes unilaterales duplicamos el módulo dividido por ene, excepto en continua y Nyquist."
   },
   {
     "scene": 7,

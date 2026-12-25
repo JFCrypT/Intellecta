@@ -1,6 +1,8 @@
 # Publicaciones verificadas de Intellecta
 
-**Vigente 25/12/2026, 00:25 AR:** EP042 modos de operación AES v3.0, 89,9667 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhWzWXGND2M/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723076862859103494) publicados y verificados nativamente. Un envío por destino; etiquetas IA activadas. Drive privado MP4 individual y SHA/tamaño/propietario verificados, índice 69/69 (14 MP4 + 55 PNG de 8 fichas). Total 14 videos y 8 fichas publicados; 35 videos + 12 fichas pendientes. Próximo EP039 Fourier/FFT, v3 aprobado, producción secuencial. EP029 descartado temporalmente por decisión del propietario. Auditoría de solapamiento editorial documentada.
+**Vigente 25/12/2026, 01:06 AR:** EP039 Transformada de Fourier y FFT v3.0, 79,9667 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhW4EVutc3k/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723087485235989812) publicados y verificados nativamente. Un envío por destino; etiquetas IA activadas. Drive privado MP4 individual y SHA/tamaño/propietario verificados, índice 70/70 (15 MP4 + 55 PNG de 8 fichas). Total 15 videos y 8 fichas publicados; 34 videos + 12 fichas pendientes. Próximo EP040 Euler/RK4, luego CS006. EP029 descartado temporalmente; mantener auditoría editorial y producción secuencial.
+
+**Histórico 25/12/2026, 00:25 AR:** EP042 modos de operación AES v3.0, 89,9667 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhWzWXGND2M/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723076862859103494) publicados y verificados nativamente. Un envío por destino; etiquetas IA activadas. Drive privado MP4 individual y SHA/tamaño/propietario verificados, índice 69/69 (14 MP4 + 55 PNG de 8 fichas). Total 14 videos y 8 fichas publicados; 35 videos + 12 fichas pendientes. Próximo EP039 Fourier/FFT, v3 aprobado, producción secuencial. EP029 descartado temporalmente por decisión del propietario. Auditoría de solapamiento editorial documentada.
 
 **Vigente 24/12/2026, 19:16 AR:** CS005 Sistemas de primer y segundo orden v2.0, cinco láminas aprobadas reproducidas exactamente, QA final PASS; [Instagram](https://www.instagram.com/p/DhWP9aEm6Aw/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722997065302723892) verificados nativamente. Carrusel sin música por decisión vigente. Drive privado 5/5 PNG verificados, índice 68/68 (13 MP4, 55 PNG de 8 fichas). Ciclo EP041 → EP008 → EP038 → CS005 cerrado. Quedan 36 videos y 12 fichas de los 12 ciclos; siguiente EP042 tras aprobación explícita de fotogramas del lote. No reenviar CS005.
 
@@ -16,6 +18,8 @@
 
 | Episodio | Plataforma | Fecha (Argentina) | Estado | Recibo |
 |---|---|---|---|---|
+| EP039 | Instagram | 25/12/2026, 01:03 (envío) | Publicado; Reel nativo, AI content, 01:04 | [Reel](https://www.instagram.com/reel/DhW4EVutc3k/) |
+| EP039 | TikTok | 25/12/2026, 01:03 (envío) | Publicado; Studio Everyone, 01:20 | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7723087485235989812) |
 | EP042 | Instagram | 25/12/2026, 00:22 (envío) | Publicado; Reel nativo, AI content, 00:23 | [Reel](https://www.instagram.com/reel/DhWzWXGND2M/) |
 | EP042 | TikTok | 25/12/2026, 00:22 (envío) | Publicado; Studio Everyone, 01:29, 00:23 | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7723076862859103494) |
 | EP038 | Instagram | 24/12/2026, 19:06 (envío) | Publicado; reel nativo, AI content | [Reel](https://www.instagram.com/reel/DhWPQHetRfm/) |

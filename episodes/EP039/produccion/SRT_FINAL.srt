@@ -1,0 +1,113 @@
+1
+00:00:00,000 --> 00:00:02,067
+¿Qué frecuencias contiene una señal?
+
+2
+00:00:02,067 --> 00:00:04,567
+La transformada de Fourier
+continua integra
+
+3
+00:00:04,567 --> 00:00:07,567
+la señal multiplicada
+por una exponencial compleja.
+
+4
+00:00:07,567 --> 00:00:11,233
+A partir de las muestras aplicamos
+la transformada discreta.
+
+5
+00:00:11,233 --> 00:00:16,733
+Una onda tiene ocho hercios. La otra tiene
+veinticuatro, con la mitad de amplitud.
+
+6
+00:00:16,733 --> 00:00:19,300
+En el tiempo aparecen mezcladas.
+
+7
+00:00:19,300 --> 00:00:22,567
+Tomamos doscientas cincuenta
+y seis muestras en un segundo.
+
+8
+00:00:22,567 --> 00:00:26,200
+Los puntos de frecuencia
+están separados por un hercio.
+
+9
+00:00:26,200 --> 00:00:29,000
+El límite de Nyquist es ciento veintiocho.
+
+10
+00:00:29,000 --> 00:00:31,733
+Multiplicamos cada muestra
+por una exponencial
+
+11
+00:00:31,733 --> 00:00:34,000
+compleja y sumamos todos los términos.
+
+12
+00:00:34,000 --> 00:00:36,933
+Dividimos la frecuencia
+de muestreo por el número
+
+13
+00:00:36,933 --> 00:00:39,433
+de muestras y multiplicamos por el índice.
+
+14
+00:00:39,433 --> 00:00:42,300
+El coeficiente tiene magnitud y fase.
+
+15
+00:00:42,300 --> 00:00:45,467
+Pero calcular cada suma
+directamente es costoso.
+
+16
+00:00:45,467 --> 00:00:50,833
+El algoritmo rápido de Fourier de base
+dos separa índices pares e impares.
+
+17
+00:00:50,833 --> 00:00:54,100
+Combina los resultados
+parciales con factores de fase.
+
+18
+00:00:54,100 --> 00:00:58,533
+La transformada discreta calculada
+directamente crece cuadráticamente.
+
+19
+00:00:58,533 --> 00:01:02,500
+El algoritmo rápido crece
+como ene por logaritmo de ene.
+
+20
+00:01:02,500 --> 00:01:05,633
+Para grandes conjuntos,
+la diferencia es enorme.
+
+21
+00:01:05,633 --> 00:01:09,900
+Con una cantidad par de muestras reales,
+duplicamos el módulo normalizado,
+
+22
+00:01:09,900 --> 00:01:13,300
+excepto en cero y en la mitad
+de la frecuencia de muestreo.
+
+23
+00:01:13,300 --> 00:01:16,267
+Hallamos dos picos:
+ocho y veinticuatro hercios.
+
+24
+00:01:16,267 --> 00:01:19,967
+La inversa recupera las muestras
+usando magnitud y fase.

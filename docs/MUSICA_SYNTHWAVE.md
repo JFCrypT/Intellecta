@@ -82,3 +82,8 @@ Recorte publicado 135–247,133333 s, sin solapamiento con 48–134,4 s de EP032
 ## EP042 — Eighties Action y Brain Dance
 
 Publicado 25/12/2026. Kevin MacLeod, ambas CC BY 4.0. Fuentes autorizadas existentes, Eighties Action SHA ae418a7f7e1b4ed77b0b3edb9ae416b34936777fd262e4c30cfe7483a8da45dd, usado 0–29, 79–99 y 141–170 s (antes EP012 30–78 y 100–140 s). Brain Dance SHA 59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e, usado 0–11,9666667 s (antes EP013 16–159,77 s). Sin solapamiento. No reutilizar estos intervalos. QA 22 dB, CLAP género musical 6/6 entre tres géneros instrumentales, 4/6 con etiquetas amplias; DNSMOS 2,997 vs degradada 1,698. Fuentes y atribución en [créditos EP042](../episodes/EP042/produccion/CREDITOS.md).
+
+
+## EP039 — Exit the Premises y Nowhere Land
+
+Publicado 25/12/2026. Kevin MacLeod, ambas CC BY 4.0. Fuentes autorizadas existentes: Exit the Premises SHA 441d1b594a15b0acdac531495e9c56906e3df5d4002fc651b5a0b763f679c70b, usado 0–15 y 164–210 s (EP014 16–163,57); Nowhere Land SHA b4439b5c329f23cd9a650e59c59b0023986e84eba812002dd4509e277e55d2c9, usado 0–15 y 91–94,9667 s (EP036 16–90,8). Sin solapamiento; no reutilizar intervalos. QA 22 dB, CLAP instrumental synthwave 5/6; DNSMOS 3,024 frente a degradado 1,696. [Créditos EP039](../episodes/EP039/produccion/CREDITOS.md).

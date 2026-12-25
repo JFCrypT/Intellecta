@@ -12,8 +12,10 @@ def audio(f,sr=24000):
  return np.frombuffer(cmd(['ffmpeg','-v','error','-i',str(f),'-vn','-ar',str(sr),'-ac','1','-f','f32le','-']),dtype='<f4').copy()
 def normalize(s):
  s=''.join(c for c in unicodedata.normalize('NFD',s.lower()) if not unicodedata.combining(c))
- s=' '.join(re.findall('[a-z0-9]+',s)).replace('128','ciento veintiocho').replace('ciento veinte y ocho','ciento veintiocho').replace('256','doscientas cincuenta y seis').replace('24','veinticuatro').replace('8','ocho').replace('1 hz','un hercio')
+ s=' '.join(re.findall('[a-z0-9]+',s)).replace('128','ciento veintiocho').replace('ciento veinte y ocho','ciento veintiocho').replace('256','doscientas cincuenta y seis').replace('24','veinticuatro').replace('8','ocho').replace('1 hz','un hercio').replace(' hz',' hercios').replace(' hertz',' hercios').replace(' hertzs',' hercios').replace(' herzio',' hercio').replace(' hercios',' hercios')
  for a,b in [('a e ese','aes'),('a e s','aes')]:s=s.replace(a,b)
+ s=re.sub(r"\b0\b","cero",s);s=re.sub(r"\b2\b","dos",s)
+ s=re.sub(r"\bene\b","n",s)
  return s
 probe=json.loads(cmd(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(vid)]))
 v=next(s for s in probe['streams'] if s['codec_type']=='video');a=next(s for s in probe['streams'] if s['codec_type']=='audio')
