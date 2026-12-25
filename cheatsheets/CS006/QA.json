@@ -1,0 +1,57 @@
+{
+  "id": "CS006",
+  "version": "v1.0",
+  "estado": "PASS",
+  "archivos": [
+    {
+      "nombre": "CS006_01.png",
+      "sha256": "99fd2854b301ce849f46733ed4a2c199174bd130d875076836ee97b23d7b583d",
+      "bytes": 102708,
+      "verified": true
+    },
+    {
+      "nombre": "CS006_02.png",
+      "sha256": "0531f5c1f5b433de985d8c87f2bb577a41f9a8b64fa92f0be38b54ce82891062",
+      "bytes": 103310,
+      "verified": true
+    },
+    {
+      "nombre": "CS006_03.png",
+      "sha256": "bef9df6679298f0b66ddb368c611b055fa619e911991eff07aff7e6976560dfb",
+      "bytes": 123292,
+      "verified": true
+    }
+  ],
+  "cotejo": "Ogata 5.a ed. tablas 8-1 y 8-2, Ziegler y Nichols (1942) p.765, fuentes curso/EP030 previamente cotejadas",
+  "max_error_open_321": 9.43689570931383e-16,
+  "max_error_closed_3201": {
+    "6": 7.105427357601002e-15,
+    "10": 4.851674617611934e-14
+  },
+  "L": 0.8054719505346752,
+  "T": 3.6945280494653248,
+  "Ku": 10.0,
+  "Tu_sim": 1.89375,
+  "Tu_analytic": 1.8944516501989659,
+  "picos": [
+    599,
+    978,
+    1357,
+    1735,
+    2114
+  ],
+  "primer_metodo": [
+    5.504144069095714,
+    1.6109439010693505,
+    0.4027359752673376,
+    3.416719890395962,
+    2.2167168296791946
+  ],
+  "segundo_metodo": [
+    6.0,
+    0.946875,
+    0.23671875,
+    6.336633663366336,
+    1.4203125
+  ]
+}
