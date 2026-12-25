@@ -1,0 +1,441 @@
+{
+  "episode": "EP043",
+  "version": "v3.0",
+  "status": "candidato_no_aprobado",
+  "frames": [
+    {
+      "file": "EP043_v3.0_01.png",
+      "sha256": "8e9db51f145ce04bfad10481e7b4fe510dbfcfb6a31e1d7e0f30d8a6429bd359",
+      "bytes": 221275,
+      "scene": 1,
+      "title": "Respuesta sinusoidal en régimen permanente",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.931,
+          "size": [
+            853,
+            61
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "content_pixel_change": true
+    },
+    {
+      "file": "EP043_v3.0_02.png",
+      "sha256": "b560886bd230a89fda42ca02f59d3de0b8049c0aff730fd3de0c96c9eda9ce74",
+      "bytes": 161190,
+      "scene": 2,
+      "title": "Bode: magnitud en decibeles",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            681,
+            66
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "content_pixel_change": true
+    },
+    {
+      "file": "EP043_v3.0_03.png",
+      "sha256": "f95cf263cb972611a89218f02ef1c6f6c9ed158fbf7179f0732b0ab861fb93e2",
+      "bytes": 156699,
+      "scene": 3,
+      "title": "Bode: fase y polos",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            737,
+            70
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "content_pixel_change": true
+    },
+    {
+      "file": "EP043_v3.0_04.png",
+      "sha256": "40603ddae7c63d1890aff002f53eb41f730114243f694e26455eed563d59b34a",
+      "bytes": 163118,
+      "scene": 4,
+      "title": "Margen de fase: cruce de 0 dB",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            692,
+            70
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "content_pixel_change": true
+    },
+    {
+      "file": "EP043_v3.0_05.png",
+      "sha256": "8d71401fe0e3ee671f8072a725ad3e2d43b6015574014da243ecbef1653c114e",
+      "bytes": 172483,
+      "scene": 5,
+      "title": "Margen de ganancia: cruce de −180°",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            805,
+            70
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "content_pixel_change": true
+    },
+    {
+      "file": "EP043_v3.0_06.png",
+      "sha256": "339d5c037f14ea815aef291f52b0bb8e3b7db714269ce4668f4693c3b19de5f1",
+      "bytes": 206911,
+      "scene": 6,
+      "title": "Verificar los polos del lazo cerrado",
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 2,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            474,
+            100
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "content_pixel_change": true
+    }
+  ],
+  "no_audio": true,
+  "no_publicacion": true
+}

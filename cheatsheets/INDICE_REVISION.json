@@ -280,19 +280,22 @@
   },
   {
     "id": "CS010",
-    "version": "v1.2",
+    "version": "v1.3",
     "archivos": [
       {
         "nombre": "CS010_01.png",
-        "sha256": "9a5f14fbea7461f45effb1848ec48a187de90236aa6848a51f21c8d2cdbf4d24",
-        "bytes": 81060
+        "sha256": "a05cd3c7210a1879b2e58f323a16df3ea28ff3f079f2c37400ffde1be856bc44",
+        "bytes": 82993
       },
       {
         "nombre": "CS010_02.png",
-        "sha256": "be51ade3fd8b6ab81c16948e3e49f361e4657c10489e285a67e263522b792565",
-        "bytes": 93707
+        "sha256": "0e710b0075d4ded40ddcffb4fddaacbefff97861821e49a058ee291d7fcae7e2",
+        "bytes": 93844
       }
-    ]
+    ],
+    "estado": "candidata para nueva aprobación visual; no publicar",
+    "formato": "1080x1350 RGB PNG",
+    "auditoria": "Ver QA.md; revisión de notación t_ON/t_OFF"
   },
   {
     "id": "CS011",

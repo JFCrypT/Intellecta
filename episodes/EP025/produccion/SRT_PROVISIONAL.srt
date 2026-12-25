@@ -70,15 +70,26 @@ necesariamente quien ejecuta el control
 que mantiene la variable física.
 
 16
-00:00:53,784 --> 00:00:58,255
-ICS pertenece al ámbito más amplio de
-OT. Comprender estas funciones permite
+00:00:53,784 --> 00:00:56,124
+ICS forma parte de OT. El modelo
+Purdue
 
 17
-00:00:58,255 --> 00:01:02,314
-diseñar sistemas que respondan a
-necesidades reales de operación y de
+00:00:56,124 --> 00:01:00,024
+organiza funciones desde el proceso
+físico, control y supervisión
 
 18
-00:01:02,314 --> 00:01:04,114
-seguridad.
+00:01:00,024 --> 00:01:02,364
+hasta operaciones, logística y
+empresa.
+
+19
+00:01:02,364 --> 00:01:05,664
+Una DMZ industrial puede separar
+operaciones y gestión;
+
+20
+00:01:05,664 --> 00:01:10,044
+los niveles no sustituyen el análisis
+de riesgo ni las zonas y conductos.

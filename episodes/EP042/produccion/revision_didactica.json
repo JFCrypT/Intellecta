@@ -40,8 +40,8 @@
     {
       "title": "GCM · Cifrado autenticado",
       "formula": "T=E_K(J_0)\\oplus S\\quad(128\\,\\mathrm{bits})",
-      "definition": "Galois/Counter Mode: CTR + S=GHASH de AAD, C y longitudes.",
-      "application": "Nonce único por clave; AAD se autentica sin cifrar. Verificar T o rechazar."
+      "definition": "Galois/Counter Mode: CTR + GHASH con H=Eₖ(0¹²⁸). J₀ deriva del nonce.",
+      "application": "GHASH autentica AAD, C y longitudes. Nonce único por clave; validar T."
     },
     {
       "title": "Comparación de modos y seguridad",

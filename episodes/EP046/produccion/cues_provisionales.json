@@ -92,8 +92,8 @@
   },
   {
     "scene": 6,
-    "text": "La decapsulación comprueba internamente el criptograma. Si está modificado,",
-    "subtitle": "La decapsulación comprueba internamente\nel criptograma. Si está modificado,",
+    "text": "La decapsulación compara el criptograma con el recifrado. Si no coinciden,",
+    "subtitle": "La decapsulación compara el criptograma\ncon el recifrado. Si no coinciden,",
     "start_ms": 51254,
     "end_ms": 55309
   },

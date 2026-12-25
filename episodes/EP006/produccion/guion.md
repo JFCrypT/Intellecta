@@ -5,4 +5,4 @@
 | 3 | Con índices desde cero, el primer punto medio es siete: el valor es quince. Como veintinueve es mayor, descartamos todo hasta ese punto. |
 | 4 | El nuevo medio vale veintitrés. Tenemos que avanzar otra vez a la derecha. Después aparece veintisiete, también menor que el número buscado. |
 | 5 | En el cuarto paso encontramos veintinueve, en la posición catorce. Si el intervalo quedara vacío, sabríamos que el elemento no aparece. |
-| 6 | En el peor caso el número de comparaciones crece logarítmicamente: para un millón de elementos, como máximo veinte comparaciones de valores. Pero el arreglo ya tiene que estar ordenado. |
+| 6 | En el peor caso las inspecciones centrales crecen logarítmicamente: para un millón de elementos, como máximo veinte inspecciones del centro. Pero el arreglo ya tiene que estar ordenado. |

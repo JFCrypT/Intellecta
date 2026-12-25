@@ -62,7 +62,7 @@ def frame(i,u=1):
   for j,(x0,l) in enumerate(((85,'EMISOR'),(525,'RECEPTOR'))):box(d,x0,520,410,100,l,CYAN if j==0 else AMBER,38)
   box(d,525,670,410,130,'KeyGen → ek, dk',AMBER,31)
   arrow(d,(525,735),(495,735),CYAN);box(d,85,670,410,130,'Recibe ek pública',CYAN,31)
-  box(d,85,865,410,130,'Encaps(ek) → c, K',CYAN,32);box(d,525,865,410,130,'Decaps(dk,c) → K′',AMBER,30)
+  box(d,85,865,410,130,'Encaps(ek) → K, c',CYAN,32);box(d,525,865,410,130,'Decaps(dk,c) → K′',AMBER,30)
   arrow(d,(495,930),(525,930),CYAN,5);center(d,1040,'c viaja por el canal público',34,MUTED,True)
   box(d,85,1170,850,150,'K = K′ (caso válido)',GREEN,47)
  elif i==3:
@@ -80,8 +80,8 @@ def frame(i,u=1):
   arrow(d,(510,880),(260,1000),CYAN);arrow(d,(510,880),(760,1000),GREEN);box(d,85,1010,350,160,'c público',CYAN,45);box(d,585,1010,350,160,'K privado',GREEN,45);center(d,1350,'c viaja · K permanece local',35,WHITE,True)
  elif i==6:
   box(d,85,520,850,120,'dk privada + c recibido',AMBER,42);arrow(d,(510,645),(510,720),CYAN);box(d,85,730,850,125,'Decapsular y comprobar',CYAN,38)
-  arrow(d,(510,860),(280,960),GREEN);arrow(d,(510,860),(740,960),PINK);box(d,85,970,410,140,'Válido: K′ = K',GREEN,35);box(d,525,970,410,140,'Alterado: K*',PINK,35)
-  center(d,1250,'K* distinto: rechazo implícito',36,WHITE,True);center(d,1320,'Sin liberar el secreto original.',31,MUTED)
+  arrow(d,(510,860),(280,960),GREEN);arrow(d,(510,860),(740,960),PINK);box(d,85,970,410,140,'Coincide: K′',GREEN,35);box(d,525,970,410,140,'No coincide: K*',PINK,35)
+  center(d,1250,'K*: rechazo implícito',36,WHITE,True);center(d,1320,'Sin señal explícita de fallo interno.',31,MUTED)
  elif i==7:
   center(d,480,'Encapsulado (c) · bytes',37,MUTED,True)
   for j,(bits,ek,dk,c) in enumerate(PARAMS):

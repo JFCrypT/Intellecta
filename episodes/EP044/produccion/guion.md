@@ -1,10 +1,10 @@
-# EP044 · Guion v1.0
+# EP044 · BJT · Modelos de pequeña señal · v3.0
 
 | Escena | Narración |
 |---|---|
-| 1 | ¿Cómo logra un transistor amplificar unos pocos milivoltios? En emisor común una pequeña variación de tensión de base modifica la corriente de colector. La energía adicional viene de la alimentación. |
-| 2 | Este circuito ilustrativo tiene el emisor conectado a masa. Una fuente de polarización ideal ajusta la corriente de reposo en un miliamperio. Tomamos la salida del colector. |
-| 3 | Con diez voltios de alimentación y cinco kiloohmios de resistencia, el colector queda en cinco voltios en reposo. Así hay margen para variar en ambas direcciones. |
-| 4 | Cuando aumenta la tensión base emisor, aumenta la corriente. La caída en la resistencia crece y la tensión del colector baja. La salida amplifica e invierte la señal. |
-| 5 | Alrededor del punto Q, la transconductancia es corriente de reposo dividida por la tensión térmica. Sin carga externa ni efecto Early la ganancia es aproximadamente menos ciento noventa y tres. |
-| 6 | La gráfica usa el modelo exponencial en región activa. El modelo lineal solo aproxima variaciones pequeñas. Si forzamos la entrada, aparecen distorsión, corte o saturación. |
+| 1 | Para analizar transistores en pequeña señal empezamos siempre por la polarización. Identificamos la entrada y salida, hallamos el punto Q y recién entonces pasamos a alterna. |
+| 2 | Con polarización fija, diez voltios y novecientos treinta kiloohmios producen diez microamperios de base. Con beta cien, la corriente de colector es un miliamperio y la tensión colector emisor, cinco voltios. |
+| 3 | En banda media, la alimentación ideal se cortocircuita y los capacitores de acople se aproximan a cortos. Sustituimos el transistor por su modelo híbrido pi, T o parámetros h. La ganancia se obtiene del circuito equivalente. |
+| 4 | En emisor común la salida de colector invierte la señal. Las impedancias se calculan mirando los puertos. Sin carga externa y despreciando Early, la ganancia es menos ciento noventa y dos. |
+| 5 | En base común la entrada está en el emisor. La señal no se invierte y la impedancia de entrada es baja, alrededor de veintiséis ohmios. |
+| 6 | En colector común la salida sale del emisor, sigue la tensión de base y tiene baja impedancia. Para obtener ganancia de corriente dividimos la corriente de carga por la de entrada. Para la impedancia de salida retiramos la carga y aplicamos una fuente de prueba. |

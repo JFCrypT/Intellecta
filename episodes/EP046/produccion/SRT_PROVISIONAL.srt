@@ -62,8 +62,8 @@ el encapsulado. Solo se transmite este
 
 14
 00:00:51,254 --> 00:00:55,309
-La decapsulación comprueba internamente
-el criptograma. Si está modificado,
+La decapsulación compara el criptograma
+con el recifrado. Si no coinciden,
 
 15
 00:00:55,309 --> 00:01:00,327

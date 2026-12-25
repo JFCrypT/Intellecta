@@ -32,10 +32,10 @@
       "application": "El PLC controla el nivel; la HMI muestra la tendencia."
     },
     {
-      "title": "ICS y tecnología operacional",
-      "formula": "\\mathrm{ICS}\\subset\\mathrm{OT}",
-      "definition": "OT: tecnología que monitorea o modifica procesos físicos.",
-      "application": "Distinguir un sistema de control de otros dispositivos OT."
+      "title": "Arquitectura Purdue · Niveles",
+      "formula": "",
+      "definition": "Modelo de referencia que organiza las funciones desde campo hasta empresa.",
+      "application": "DMZ industrial entre niveles 3 y 4, según riesgo. No sustituye zonas y conductos ISA/IEC 62443."
     }
   ]
 }

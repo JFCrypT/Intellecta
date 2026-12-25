@@ -1,128 +1,128 @@
 [
   {
     "scene": 1,
-    "text": "¿Cómo integra un Arduino el error de un controlador PID? No recibe la función",
-    "subtitle": "¿Cómo integra un Arduino el error de un\ncontrolador PID? No recibe la función",
+    "text": "¿Cómo integra un Arduino el error de un controlador PID? No recibe una",
+    "subtitle": "¿Cómo integra un Arduino el error de\nun controlador PID? No recibe una",
     "start_ms": 0,
-    "end_ms": 5934
+    "end_ms": 5460
   },
   {
     "scene": 1,
-    "text": "continua, sino una muestra de error en cada período. Supondremos un error",
-    "subtitle": "continua, sino una muestra de error en\ncada período. Supondremos un error",
-    "start_ms": 5934,
-    "end_ms": 11034
-  },
-  {
-    "scene": 1,
-    "text": "lineal ilustrativo, medido en radianes.",
-    "subtitle": "lineal ilustrativo, medido en radianes.",
-    "start_ms": 11034,
-    "end_ms": 13218
+    "text": "función continua, sino muestras. Usaremos una señal lineal en radianes.",
+    "subtitle": "función continua, sino muestras.\nUsaremos una señal lineal en\nradianes.",
+    "start_ms": 5460,
+    "end_ms": 9660
   },
   {
     "scene": 2,
-    "text": "La integral es un estado que acumula área con signo. Multiplicada por la",
-    "subtitle": "La integral es un estado que acumula\nárea con signo. Multiplicada por la",
-    "start_ms": 13218,
-    "end_ms": 18735
+    "text": "La integral acumula área con signo. Multiplicada por la ganancia",
+    "subtitle": "La integral acumula área con signo.\nMultiplicada por la ganancia",
+    "start_ms": 9660,
+    "end_ms": 13860
   },
   {
     "scene": 2,
-    "text": "ganancia integral, produce una acción de control; por ejemplo, en voltios. Las",
-    "subtitle": "ganancia integral, produce una acción de\ncontrol; por ejemplo, en voltios. Las",
-    "start_ms": 18735,
-    "end_ms": 23835
-  },
-  {
-    "scene": 2,
-    "text": "unidades de la ganancia dependen de entrada y salida.",
-    "subtitle": "unidades de la ganancia dependen de\nentrada y salida.",
-    "start_ms": 23835,
-    "end_ms": 27685
+    "text": "integral produce la acción de control, por ejemplo en voltios.",
+    "subtitle": "integral produce la acción de\ncontrol, por ejemplo en voltios.",
+    "start_ms": 13860,
+    "end_ms": 18060
   },
   {
     "scene": 3,
-    "text": "Con rectángulo izquierdo, sumamos el producto del error anterior por el",
-    "subtitle": "Con rectángulo izquierdo, sumamos el\nproducto del error anterior por el",
-    "start_ms": 27685,
-    "end_ms": 32369
+    "text": "Con rectángulo izquierdo, multiplicamos el error anterior por el período",
+    "subtitle": "Con rectángulo izquierdo,\nmultiplicamos el error anterior por\nel período",
+    "start_ms": 18060,
+    "end_ms": 22260
   },
   {
     "scene": 3,
-    "text": "período de muestreo. En un segundo obtenemos uno coma tres siete cinco",
-    "subtitle": "período de muestreo. En un segundo\nobtenemos uno coma tres siete cinco",
-    "start_ms": 32369,
-    "end_ms": 37469
+    "text": "de muestreo. En un segundo obtenemos uno coma tres siete cinco radián",
+    "subtitle": "de muestreo. En un segundo obtenemos\nuno coma tres siete cinco radián",
+    "start_ms": 22260,
+    "end_ms": 27300
   },
   {
     "scene": 3,
-    "text": "radián segundos.",
-    "subtitle": "radián segundos.",
-    "start_ms": 37469,
-    "end_ms": 38969
+    "text": "segundos.",
+    "subtitle": "segundos.",
+    "start_ms": 27300,
+    "end_ms": 29000
   },
   {
     "scene": 4,
-    "text": "Con trapecios usamos también la muestra actual. El promedio de ambas alturas",
-    "subtitle": "Con trapecios usamos también la muestra\nactual. El promedio de ambas alturas",
-    "start_ms": 38969,
-    "end_ms": 44069
+    "text": "Con trapecios promediamos el error anterior y actual. No necesitamos",
+    "subtitle": "Con trapecios promediamos el error\nanterior y actual. No necesitamos",
+    "start_ms": 29000,
+    "end_ms": 33200
   },
   {
     "scene": 4,
-    "text": "multiplicado por el período da el área aproximada. No evaluamos un punto",
-    "subtitle": "multiplicado por el período da el área\naproximada. No evaluamos un punto",
-    "start_ms": 44069,
-    "end_ms": 49169
-  },
-  {
-    "scene": 4,
-    "text": "intermedio.",
-    "subtitle": "intermedio.",
-    "start_ms": 49169,
-    "end_ms": 50669
+    "text": "medir un punto intermedio, solo una suma adicional.",
+    "subtitle": "medir un punto intermedio, solo una\nsuma adicional.",
+    "start_ms": 33200,
+    "end_ms": 36560
   },
   {
     "scene": 5,
-    "text": "En Arduino, precalculamos la mitad del período. A cada nueva muestra sumamos el",
-    "subtitle": "En Arduino, precalculamos la mitad del\nperíodo. A cada nueva muestra sumamos el",
-    "start_ms": 50669,
-    "end_ms": 56186
+    "text": "En el código, inicializamos la integral en cero y el error anterior en",
+    "subtitle": "En el código, inicializamos la\nintegral en cero y el error anterior\nen",
+    "start_ms": 36560,
+    "end_ms": 42020
   },
   {
     "scene": 5,
-    "text": "trapecio y actualizamos el error anterior. La diferencia computacional",
-    "subtitle": "trapecio y actualizamos el error\nanterior. La diferencia computacional",
-    "start_ms": 56186,
-    "end_ms": 60036
+    "text": "uno. El temporizador micros guarda el instante inicial. Usamos una señal",
+    "subtitle": "uno. El temporizador micros guarda el\ninstante inicial. Usamos una señal",
+    "start_ms": 42020,
+    "end_ms": 46640
   },
   {
     "scene": 5,
-    "text": "respecto al rectángulo es pequeña.",
-    "subtitle": "respecto al rectángulo es pequeña.",
-    "start_ms": 60036,
-    "end_ms": 62220
+    "text": "simulada.",
+    "subtitle": "simulada.",
+    "start_ms": 46640,
+    "end_ms": 48340
   },
   {
     "scene": 6,
-    "text": "La referencia analítica es uno coma cinco radián segundos. Aquí el trapecio",
-    "subtitle": "La referencia analítica es uno coma\ncinco radián segundos. Aquí el trapecio",
-    "start_ms": 62220,
-    "end_ms": 67320
+    "text": "En cada ciclo medimos el tiempo transcurrido en segundos. Esta línea",
+    "subtitle": "En cada ciclo medimos el tiempo\ntranscurrido en segundos. Esta línea",
+    "start_ms": 48340,
+    "end_ms": 52960
   },
   {
     "scene": 6,
-    "text": "es exacto porque el error es lineal. Un controlador real debe contemplar tiempo",
-    "subtitle": "es exacto porque el error es lineal. Un\ncontrolador real debe contemplar tiempo",
-    "start_ms": 67320,
-    "end_ms": 72837
+    "text": "suma el área del trapecio. Guardamos el error y enviamos al puerto serie",
+    "subtitle": "suma el área del trapecio. Guardamos\nel error y enviamos al puerto serie",
+    "start_ms": 52960,
+    "end_ms": 58420
   },
   {
     "scene": 6,
-    "text": "de muestreo y antiwindup si el actuador satura.",
-    "subtitle": "de muestreo y antiwindup si el actuador\nsatura.",
-    "start_ms": 72837,
-    "end_ms": 76271
+    "text": "la acción integral.",
+    "subtitle": "la acción integral.",
+    "start_ms": 58420,
+    "end_ms": 60120
+  },
+  {
+    "scene": 7,
+    "text": "Para un segundo exacto, el trapecio da uno coma cinco radián segundos;",
+    "subtitle": "Para un segundo exacto, el trapecio\nda uno coma cinco radián segundos;",
+    "start_ms": 60120,
+    "end_ms": 65160
+  },
+  {
+    "scene": 7,
+    "text": "la acción vale tres voltios. En una planta real hay que contemplar",
+    "subtitle": "la acción vale tres voltios. En una\nplanta real hay que contemplar",
+    "start_ms": 65160,
+    "end_ms": 70200
+  },
+  {
+    "scene": 7,
+    "text": "saturación y antiwindup.",
+    "subtitle": "saturación y antiwindup.",
+    "start_ms": 70200,
+    "end_ms": 71900
   }
 ]

@@ -43,7 +43,7 @@ def verify():
 def visual(d,i,u,g):
  C,A1,G=g['CYAN'],g['AMBER'],g['GREEN']
  if i==6:
-    flow(d,g,['n = 16 → hasta 5','n = 1.024 → hasta 11','n = 1.000.000 → hasta 20','O(log n) comparaciones'],u);return
+    flow(d,g,['n = 16 → hasta 5','n = 1.024 → hasta 11','n = 1.000.000 → hasta 20','O(log n) inspecciones'],u);return
  stages=H[:max(1,min(len(H),i-2))] if i>=3 else [H[0]]
  if i==4:stages=H[1:3]
  if i==5:stages=H

@@ -26,10 +26,16 @@
       "application": "I[1]=0,125×(1+1,25)=0,28125; I[4]=1,5 rad·s."
     },
     {
-      "title": "Algoritmo de integración para Arduino",
-      "formula": "\\Delta I=\\frac{T_s}{2}(e[k]+e[k-1])",
-      "definition": "Inicializar el error previo; con Ts fijo, precalcular Ts/2.",
-      "application": "Código: integral += h2*(e+ePrev); ePrev=e; uI=Ki*integral."
+      "title": "Arduino · Código de inicialización",
+      "formula": "T_s=250000\\,\\mu\\mathrm{s}=0{,}25\\,\\mathrm{s}",
+      "definition": "Inicializar integral y primera muestra ePrev; micros() marca el instante inicial.",
+      "application": "Señal sintética e(t)=1+t, ePrev=1. Ki=2 V/(rad·s). No controla una planta."
+    },
+    {
+      "title": "Arduino · Código de integración",
+      "formula": "\\Delta I=\\frac{\\Delta t}{2}(e[k]+e[k-1])",
+      "definition": "Medir dt real, en segundos; guardar el error y tiempo anteriores tras el paso.",
+      "application": "Serial imprime Ki×integral. En t=1 s, uI=3 V; el paso no requiere muestra intermedia."
     },
     {
       "title": "Comparación y antiwindup del PID",

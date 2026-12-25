@@ -1,85 +1,88 @@
 1
-00:00:00,000 --> 00:00:05,934
-¿Cómo integra un Arduino el error de un
-controlador PID? No recibe la función
+00:00:00,000 --> 00:00:05,460
+¿Cómo integra un Arduino el error de
+un controlador PID? No recibe una
 
 2
-00:00:05,934 --> 00:00:11,034
-continua, sino una muestra de error en
-cada período. Supondremos un error
+00:00:05,460 --> 00:00:09,660
+función continua, sino muestras.
+Usaremos una señal lineal en
+radianes.
 
 3
-00:00:11,034 --> 00:00:13,218
-lineal ilustrativo, medido en radianes.
+00:00:09,660 --> 00:00:13,860
+La integral acumula área con signo.
+Multiplicada por la ganancia
 
 4
-00:00:13,218 --> 00:00:18,735
-La integral es un estado que acumula
-área con signo. Multiplicada por la
+00:00:13,860 --> 00:00:18,060
+integral produce la acción de
+control, por ejemplo en voltios.
 
 5
-00:00:18,735 --> 00:00:23,835
-ganancia integral, produce una acción de
-control; por ejemplo, en voltios. Las
+00:00:18,060 --> 00:00:22,260
+Con rectángulo izquierdo,
+multiplicamos el error anterior por
+el período
 
 6
-00:00:23,835 --> 00:00:27,685
-unidades de la ganancia dependen de
-entrada y salida.
+00:00:22,260 --> 00:00:27,300
+de muestreo. En un segundo obtenemos
+uno coma tres siete cinco radián
 
 7
-00:00:27,685 --> 00:00:32,369
-Con rectángulo izquierdo, sumamos el
-producto del error anterior por el
+00:00:27,300 --> 00:00:29,000
+segundos.
 
 8
-00:00:32,369 --> 00:00:37,469
-período de muestreo. En un segundo
-obtenemos uno coma tres siete cinco
+00:00:29,000 --> 00:00:33,200
+Con trapecios promediamos el error
+anterior y actual. No necesitamos
 
 9
-00:00:37,469 --> 00:00:38,969
-radián segundos.
+00:00:33,200 --> 00:00:36,560
+medir un punto intermedio, solo una
+suma adicional.
 
 10
-00:00:38,969 --> 00:00:44,069
-Con trapecios usamos también la muestra
-actual. El promedio de ambas alturas
+00:00:36,560 --> 00:00:42,020
+En el código, inicializamos la
+integral en cero y el error anterior
+en
 
 11
-00:00:44,069 --> 00:00:49,169
-multiplicado por el período da el área
-aproximada. No evaluamos un punto
+00:00:42,020 --> 00:00:46,640
+uno. El temporizador micros guarda el
+instante inicial. Usamos una señal
 
 12
-00:00:49,169 --> 00:00:50,669
-intermedio.
+00:00:46,640 --> 00:00:48,340
+simulada.
 
 13
-00:00:50,669 --> 00:00:56,186
-En Arduino, precalculamos la mitad del
-período. A cada nueva muestra sumamos el
+00:00:48,340 --> 00:00:52,960
+En cada ciclo medimos el tiempo
+transcurrido en segundos. Esta línea
 
 14
-00:00:56,186 --> 00:01:00,036
-trapecio y actualizamos el error
-anterior. La diferencia computacional
+00:00:52,960 --> 00:00:58,420
+suma el área del trapecio. Guardamos
+el error y enviamos al puerto serie
 
 15
-00:01:00,036 --> 00:01:02,220
-respecto al rectángulo es pequeña.
+00:00:58,420 --> 00:01:00,120
+la acción integral.
 
 16
-00:01:02,220 --> 00:01:07,320
-La referencia analítica es uno coma
-cinco radián segundos. Aquí el trapecio
+00:01:00,120 --> 00:01:05,160
+Para un segundo exacto, el trapecio
+da uno coma cinco radián segundos;
 
 17
-00:01:07,320 --> 00:01:12,837
-es exacto porque el error es lineal. Un
-controlador real debe contemplar tiempo
+00:01:05,160 --> 00:01:10,200
+la acción vale tres voltios. En una
+planta real hay que contemplar
 
 18
-00:01:12,837 --> 00:01:16,271
-de muestreo y antiwindup si el actuador
-satura.
+00:01:10,200 --> 00:01:11,900
+saturación y antiwindup.

@@ -689,5 +689,13 @@
     "fecha_aprobacion": "2026-12-23T01:04:50-03:00",
     "reserva_sha256": "50d116379a71867156dc197ebdc995a0949232b76a8d7b9e49f9c01df43d3677",
     "decision": "Aprobación expresa de las dos versiones corregidas y autorización de publicación inmediata."
-  }
+  },
+  "excepciones_pendientes": [
+    {
+      "id": "CS010",
+      "version": "v1.3",
+      "estado": "requiere nueva aprobación visual",
+      "motivo": "notación de subíndices pedida 24/12 22:32 AR; aprobación histórica de v1.2 no cubre v1.3"
+    }
+  ]
 }

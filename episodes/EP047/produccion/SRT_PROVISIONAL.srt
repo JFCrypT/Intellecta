@@ -1,84 +1,89 @@
 1
-00:00:00,000 --> 00:00:04,684
-Un MOSFET puede actuar como interruptor
-electrónico. En apagado prácticamente no
+00:00:00,000 --> 00:00:04,400
+El MOSFET no es solamente un
+interruptor: también amplifica. En
+saturación,
 
 2
-00:00:04,684 --> 00:00:09,368
-conduce y en encendido presenta una
-resistencia pequeña. Pero las pérdidas
+00:00:04,400 --> 00:00:08,800
+una variación pequeña de tensión puerta
+fuente controla la corriente de
 
 3
-00:00:09,368 --> 00:00:10,868
-no son cero.
+00:00:08,800 --> 00:00:10,300
+drenador.
 
 4
-00:00:10,868 --> 00:00:16,802
-En este ejemplo ideal, un MOSFET de
-canal N controla una carga resistiva de
+00:00:10,300 --> 00:00:15,500
+En continua, la puerta está aislada. Con
+el exceso de tensión de medio
 
 5
-00:00:16,802 --> 00:00:22,319
-seis ohmios alimentada con doce voltios.
-El driver controla la tensión de puerta
+00:00:15,500 --> 00:00:19,100
+voltio, el modelo cuadrático da un
+miliamperio; comprobamos saturación
 
 6
-00:00:22,319 --> 00:00:23,819
-respecto de fuente.
+00:00:19,100 --> 00:00:22,300
+porque la tensión drenador fuente vale
+cinco voltios.
 
 7
-00:00:23,819 --> 00:00:28,503
-Supongamos una resistencia en conducción
-de cincuenta miliohmios. La corriente se
+00:00:22,300 --> 00:00:26,700
+En alterna, reemplazamos el MOSFET por
+una fuente controlada y una
 
 8
-00:00:28,503 --> 00:00:34,853
-aproxima a dos amperios y la pérdida de
-conducción es casi dos décimas de vatio.
+00:00:26,700 --> 00:00:30,300
+resistencia dinámica. En nuestro ejemplo
+la transconductancia es cuatro
 
 9
-00:00:34,853 --> 00:00:40,787
-Con un ciclo de trabajo del cincuenta
-por ciento, el promedio es la mitad.
+00:00:30,300 --> 00:00:33,900
+milisiemens. Podemos despreciar la
+modulación de canal para simplificar.
 
 10
-00:00:40,787 --> 00:00:46,721
-El umbral no asegura plena conducción.
-El driver debe cargar la puerta y las
+00:00:33,900 --> 00:00:39,500
+En fuente común la entrada es la puerta
+y la salida el drenador. La
 
 11
-00:00:46,721 --> 00:00:51,405
-capacitancias, y eso lleva un tiempo.
-Durante ese intervalo conviven corriente
+00:00:39,500 --> 00:00:43,900
+ganancia es negativa: menos veinte sin
+carga externa. La impedancia de
 
 12
-00:00:51,405 --> 00:00:52,905
-y tensión.
+00:00:43,900 --> 00:00:46,700
+entrada depende de la red de
+polarización.
 
 13
-00:00:52,905 --> 00:00:58,005
-La potencia instantánea es el producto
-de tensión drenador fuente y corriente.
+00:00:46,700 --> 00:00:51,900
+En puerta común la entrada es la fuente;
+la salida no invierte. La
 
 14
-00:00:58,005 --> 00:01:03,522
-Integrar esa potencia en la transición
-da la energía perdida, que se transforma
+00:00:51,900 --> 00:00:55,500
+impedancia de entrada vale
+aproximadamente el inverso de la
 
 15
-00:01:03,522 --> 00:01:05,022
-en calor.
+00:00:55,500 --> 00:00:57,100
+transconductancia, doscientos cincuenta
+ohmios.
 
 16
-00:01:05,022 --> 00:01:10,122
-Multiplicamos las energías por ciclo por
-la frecuencia de conmutación. En un
+00:00:57,100 --> 00:01:02,700
+En drenador común obtenemos un seguidor.
+La ganancia se aproxima a uno y la
 
 17
-00:01:10,122 --> 00:01:15,222
-diseño real debemos consultar la hoja de
-datos, temperatura, condición de puerta
+00:01:02,700 --> 00:01:07,100
+impedancia de salida es baja. Para
+calcularla retiramos la carga, anulamos
 
 18
-00:01:15,222 --> 00:01:17,822
-y límites de corriente y tensión.
+00:01:07,100 --> 00:01:10,300
+la entrada y usamos una fuente de
+prueba.

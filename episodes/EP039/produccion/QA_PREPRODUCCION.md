@@ -5,3 +5,5 @@
 ## Revisión didáctica (pendiente nueva aprobación)
 - Se incorpora integral continua, hipótesis de integrabilidad, señal y evaluación numérica, DFT con límites de sumación, bin de frecuencia del semiespectro positivo, aplicación con np.fft.fft, FFT radix-2, comparación asintótica, normalización de magnitudes e inversa. Se incorpora la definición continua y explicación de la magnitud unilateral a guion/cues/SRT; los nuevos tiempos son provisionales, no ASR.
 - MathText analizó 7/7 fórmulas del manifiesto didáctico; model.py ejecutado nuevamente, error FFT vs NumPy 3,3011e-14.
+
+- Auditoría v3: DFT/FFT PASS, error 3,3011043020264055e-14 frente a NumPy. Se hizo explícita la equivalencia radianes/segundo a Hz, ambas salidas de la mariposa radix-2, y la hipótesis real/N par para normalizar la amplitud unilateral. Las gráficas, ejemplo de 256 muestras y dos frecuencias, e IFFT permanecen consistentes.

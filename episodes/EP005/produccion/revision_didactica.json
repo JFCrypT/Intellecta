@@ -28,8 +28,8 @@
     {
       "title": "Teorema de muestreo y filtro antialias",
       "formula": "f_s>2f_{\\max}",
-      "definition": "Una señal limitada en banda puede reconstruirse idealmente sin alias.",
-      "application": "Atenuar componentes superiores a la banda útil antes del ADC."
+      "definition": "Para una señal limitada en banda, el muestreo ideal evita el aliasing si fₛ>2fₘₐₓ.",
+      "application": "Antes del ADC, usar un PB analógico; su desfase importa en control."
     },
     {
       "title": "Filtro antialias en un lazo de control",

@@ -100,7 +100,7 @@ def frame(i,u=1):
   for j,xp in enumerate([285,735]):
    arrow(d,(xp,810),(xp-110,905),AMBER);arrow(d,(xp,810),(xp+110,905),AMBER)
    box(d,xp-190,910,160,100,'2',BLUE);box(d,xp+30,910,160,100,'2',BLUE)
-  center(d,1090,'Recursión hasta N = 1',37,WHITE,True);box(d,85,1170,850,160,'E[k] ± exp(-j2πk/N)·O[k]',GREEN,34)
+  center(d,1090,'Recursión hasta N = 1',37,WHITE,True);box(d,85,1170,850,160,'X[k] = E[k] + exp(-j2πk/N)·O[k]',GREEN,32)
   center(d,1380,'Combinar mariposas y fases',31,MUTED)
  else:
   for j,(s,c,v) in enumerate([('DFT directa: N²',AMBER,65536),('FFT: N log₂N',GREEN,2048)]):

@@ -1,41 +1,41 @@
 {
-  "episode_title": "MOSFET como interruptor electrónico",
+  "episode_title": "MOSFET · Modelos de pequeña señal",
   "scenes": [
     {
-      "title": "MOSFET de canal N: estados ON y OFF",
-      "formula": "V_{GS}=V_G-V_S",
-      "definition": "El campo eléctrico de la puerta controla el canal drenador-fuente.",
-      "application": "OFF: corriente casi nula; ON: canal con resistencia pequeña."
+      "title": "MOSFET · Amplificación de pequeña señal",
+      "definition": "La puerta controla corriente; el MOSFET amplifica alrededor de Q en saturación.",
+      "formula": "V_{OV}=V_{GSQ}-V_t>0,\\quad V_{DSQ}\\geq V_{OV}",
+      "application": "No confundir saturación del MOSFET con la saturación del BJT."
     },
     {
-      "title": "Circuito NMOS de lado bajo",
-      "formula": "I_D=\\frac{V_{DD}}{R_L+R_{DS(on)}}",
-      "definition": "El NMOS está entre carga resistiva y masa; el driver fija VGS.",
-      "application": "VDD=12 V; RL=6 Ω. En ON, la corriente circula por carga y MOSFET."
+      "title": "NMOS · Polarización y punto Q",
+      "definition": "Entrada CA anulada; acoples abiertos; puerta ideal no consume corriente.",
+      "formula": "I_{DQ}=\\frac{k'_n W}{2L}V_{OV}^2,\\quad V_{DSQ}=V_{DD}-I_{DQ}R_D",
+      "application": "VDD=10 V; VG=1,2 V; Vt=0,7 V; k=8 mA/V²; RD=5 kΩ. Q: 1 mA, 5 V."
     },
     {
-      "title": "Pérdidas por conducción del MOSFET",
-      "formula": "P_{\\mathrm{cond}}=D I_D^2R_{DS(on)}",
-      "definition": "D es ciclo de trabajo; se supone corriente constante durante ON.",
-      "application": "RDS(on)=0,05 Ω; ID≈1,98 A; D=0,5 → Pcond≈0,098 W."
+      "title": "NMOS · Equivalente incremental",
+      "definition": "Puerta abierta, fuente controlada y resistencia dinámica en drenador.",
+      "formula": "i_d=g_m v_{gs}+v_{ds}/r_d,\\quad g_m=2I_{DQ}/V_{OV}",
+      "application": "gm=4 mS. Si λ=0,02 V⁻¹, rd≈50 kΩ; μ=gm·rd."
     },
     {
-      "title": "Transición de encendido y carga de puerta",
-      "formula": "t_{\\mathrm{carga}}\\approx\\frac{Q_G}{I_G}",
-      "definition": "El driver aporta carga QG; la estimación supone corriente IG casi constante.",
-      "application": "VGS(th) no garantiza baja RDS(on); consultar la curva de la hoja de datos."
+      "title": "Fuente común (FC) · Invierte",
+      "definition": "Entrada puerta, salida drenador, fuente a masa de CA.",
+      "formula": "A_v=-g_mR'_D,\\quad Z_i\\approx R_G,\\quad Z_o\\approx R_D",
+      "application": "R'D=RD||RL; aquí rd→∞. Sin RL: Av=−20 V/V."
     },
     {
-      "title": "Energía perdida durante una transición",
-      "formula": "E_{\\mathrm{tr}}=\\int_{t_0}^{t_1}v_{DS}(t)i_D(t)\\,dt",
-      "definition": "La potencia instantánea es p=vDS·iD; integrarla produce energía en joules.",
-      "application": "Si la rampa ilustrativa dura 1 µs: E de encendido≈4,03 µJ."
+      "title": "Puerta común (PC) · No invierte",
+      "definition": "Entrada fuente, salida drenador; puerta a masa de CA.",
+      "formula": "A_v=g_mR'_D,\\quad Z_i\\approx 1/g_m,\\quad Z_o\\approx R_D",
+      "application": "Con rd→∞ y sin RL: Av=+20 V/V; Zi≈250 Ω."
     },
     {
-      "title": "Potencia media y límites de diseño",
-      "formula": "P_{\\mathrm{sw}}=f_s(E_{\\mathrm{on}}+E_{\\mathrm{off}})",
-      "definition": "Se suma la pérdida de conmutación a la de conducción; fs es la frecuencia.",
-      "application": "Comprobar temperatura, VGS, VDS, ID y área segura de operación (SOA)."
+      "title": "Drenador común (DC) · Seguidor",
+      "definition": "Entrada puerta, salida fuente; drenador a masa de CA.",
+      "formula": "A_v=\\frac{g_mR'_S}{1+g_mR'_S},\\quad Z_o\\approx R_S\\parallel 1/g_m",
+      "application": "R'S=RS||RL, rd→∞. Si R'S=1 kΩ, Av=0,8; Zi≈RG."
     }
   ]
 }

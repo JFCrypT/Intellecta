@@ -95,9 +95,9 @@ def frame(i,u=1):
             box(d,100+j*450,1310,370,120,c.hex().upper(),GREEN,37)
         if name=='ECB':center(d,1450,'P1 = P2 ⇒ C1 = C2 (con K fija)',27,AMBER,True)
     elif i==7:
-        box(d,85,500,850,90,'Nonce único + K',AMBER,40)
+        box(d,85,500,850,90,'Nonce único → J₀; clave K',AMBER,39)
         v(d,510,595,655);box(d,85,660,850,110,'CTR: P ⊕ flujo → C',CYAN,38)
-        v(d,510,775,835);box(d,85,840,850,135,'GHASH(AAD, C, longitudes)',AMBER,35)
+        v(d,510,775,835);box(d,85,840,850,135,'S = GHASH(AAD, C, longitudes)',AMBER,32)
         v(d,510,980,1040);box(d,85,1045,850,105,'Tag = GHASH ⊕ Eₖ(J₀)',GREEN,38)
         center(d,1190,'RECEPTOR VERIFICA',33,MUTED,True)
         box(d,85,1250,410,145,'Tag válido ✓',GREEN,36);box(d,525,1250,410,145,'Alterado: rechazar',PINK,32)

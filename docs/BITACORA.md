@@ -1,5 +1,9 @@
 # Bitácora operativa de Intellecta
 
+**24/12/2026, 22:40 AR:** v3 entregada en tres PDF de cambios, 49/49 imágenes exactas en copia descargada. Revisión de los 36 videos, CS010 y CS020, 148 pruebas (145 PASS, 3 omitidas). [Informe](REVISION_DIDACTICA_20261224_v3.md) y [manifiesto](APROBACION_VISUAL_LOTES_20261224_v3.json). Pendiente aprobación explícita; sin publicación ni producción.
+
+**Vigente 24/12/2026, 22:32 AR — revisión v3:** el propietario solicita verificar todos los temas contra bibliografía confiable y, donde corresponda, material de cátedra y chats de estudio, sin mencionar institución en publicaciones. Prioridades: código Arduino de integración visible como núcleo del video; BJT y MOSFET DC→Q→pequeña señal, configuraciones y parámetros según recuperatorio; funciones de transferencia y variable Laplace normalizada en filtros; mapa de clase de Hodge sin flechas ambiguas; Purdue en ICS; notación t_ON/t_OFF. No producir audio, música, MP4 ni publicar hasta nuevo OK explícito de la revisión v3; preservar las piezas publicadas y las fichas aprobadas sin cambios (CS010 v1.3 requiere nuevo OK). Cuando concluya el ciclo de autonomía, entregar bloque de comandos para ejecutar pull en el equipo del propietario, sin operar su computadora.
+
 Registro cronológico de hitos, incidencias, correcciones, aprobaciones y verificaciones. El estado vigente se consulta en [ESTADO.md](ESTADO.md); las reglas y decisiones se consultan en [AGENTS.md](../AGENTS.md), [Prompt Maestro](Intellecta_Prompt_Maestro_v3.0.md) y [DECISIONES.md](DECISIONES.md). Las entradas históricas no son instrucciones vigentes. No registrar credenciales, material privado ni enlaces privados de Drive.
 
 ## Entradas nuevas

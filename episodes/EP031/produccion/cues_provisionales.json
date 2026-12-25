@@ -1,135 +1,149 @@
 [
   {
     "scene": 1,
-    "text": "Una señal eléctrica puede contener frecuencias mezcladas. ¿Cómo",
-    "subtitle": "Una señal eléctrica puede contener\nfrecuencias mezcladas. ¿Cómo",
+    "text": "Una señal puede mezclar varias frecuencias. Para diseñar filtros,",
+    "subtitle": "Una señal puede mezclar varias\nfrecuencias. Para diseñar filtros,",
     "start_ms": 0,
-    "end_ms": 3806
+    "end_ms": 3870
   },
   {
     "scene": 1,
-    "text": "seleccionamos unas sin eliminar las otras? Vamos a observar cuatro filtros,",
-    "subtitle": "seleccionamos unas sin eliminar las\notras? Vamos a observar cuatro filtros,",
-    "start_ms": 3806,
-    "end_ms": 8945
+    "text": "normalizamos la variable de Laplace dividiendo ese por omega de corte. Así",
+    "subtitle": "normalizamos la variable de Laplace\ndividiendo ese por omega de corte. Así",
+    "start_ms": 3870,
+    "end_ms": 9030
   },
   {
     "scene": 1,
-    "text": "tanto en el tiempo como en frecuencia.",
-    "subtitle": "tanto en el tiempo como en frecuencia.",
-    "start_ms": 8945,
-    "end_ms": 12307
+    "text": "trabajamos con coeficientes adimensionales.",
+    "subtitle": "trabajamos con coeficientes\nadimensionales.",
+    "start_ms": 9030,
+    "end_ms": 10750
   },
   {
     "scene": 2,
-    "text": "Representamos la entrada como la suma de tres senoidales de igual amplitud. El",
-    "subtitle": "Representamos la entrada como la suma de\ntres senoidales de igual amplitud. El",
-    "start_ms": 12307,
-    "end_ms": 18335
+    "text": "La entrada contiene tres senoidales de igual amplitud, de veinte, cien y",
+    "subtitle": "La entrada contiene tres senoidales de\nigual amplitud, de veinte, cien y",
+    "start_ms": 10750,
+    "end_ms": 15910
   },
   {
     "scene": 2,
-    "text": "espectro muestra tres componentes. Cada filtro modifica sus amplitudes y fases.",
-    "subtitle": "espectro muestra tres componentes. Cada\nfiltro modifica sus amplitudes y fases.",
-    "start_ms": 18335,
-    "end_ms": 23474
+    "text": "quinientos hertz. Cada filtro modifica su amplitud y fase.",
+    "subtitle": "quinientos hertz. Cada filtro modifica\nsu amplitud y fase.",
+    "start_ms": 15910,
+    "end_ms": 19780
   },
   {
     "scene": 3,
-    "text": "El pasa bajos atenúa frecuencias altas. Con este corte, la componente de veinte",
-    "subtitle": "El pasa bajos atenúa frecuencias altas.\nCon este corte, la componente de veinte",
-    "start_ms": 23474,
-    "end_ms": 29502
+    "text": "Para una célula pasa bajos Sallen Key de segundo orden, la transferencia",
+    "subtitle": "Para una célula pasa bajos Sallen Key de\nsegundo orden, la transferencia",
+    "start_ms": 19780,
+    "end_ms": 24940
   },
   {
     "scene": 3,
-    "text": "hertz domina la salida. Las otras no desaparecen completamente porque el",
-    "subtitle": "hertz domina la salida. Las otras no\ndesaparecen completamente porque el",
-    "start_ms": 29502,
-    "end_ms": 34641
+    "text": "normalizada vale uno sobre el polinomio con coeficientes a y b. En",
+    "subtitle": "normalizada vale uno sobre el polinomio\ncon coeficientes a y b. En",
+    "start_ms": 24940,
+    "end_ms": 30100
   },
   {
     "scene": 3,
-    "text": "filtro es realista, no ideal.",
-    "subtitle": "filtro es realista, no ideal.",
-    "start_ms": 34641,
-    "end_ms": 37114
+    "text": "Butterworth, valen raíz de dos y uno.",
+    "subtitle": "Butterworth, valen raíz de dos y uno.",
+    "start_ms": 30100,
+    "end_ms": 33110
   },
   {
     "scene": 4,
-    "text": "El pasa altos hace lo contrario: atenúa las frecuencias bajas. La señal de",
-    "subtitle": "El pasa altos hace lo contrario: atenúa\nlas frecuencias bajas. La señal de",
-    "start_ms": 37114,
-    "end_ms": 43142
+    "text": "El pasa altos se obtiene sustituyendo la variable normalizada por su",
+    "subtitle": "El pasa altos se obtiene sustituyendo la\nvariable normalizada por su",
+    "start_ms": 33110,
+    "end_ms": 37840
   },
   {
     "scene": 4,
-    "text": "quinientos hertz domina ahora la respuesta.",
-    "subtitle": "quinientos hertz domina ahora la\nrespuesta.",
-    "start_ms": 43142,
-    "end_ms": 46059
+    "text": "inversa. Con capacitores iguales y ganancia unitaria, podemos calcular",
+    "subtitle": "inversa. Con capacitores iguales y\nganancia unitaria, podemos calcular",
+    "start_ms": 37840,
+    "end_ms": 41710
+  },
+  {
+    "scene": 4,
+    "text": "resistencias a partir de los coeficientes.",
+    "subtitle": "resistencias a partir de los\ncoeficientes.",
+    "start_ms": 41710,
+    "end_ms": 44290
   },
   {
     "scene": 5,
-    "text": "Si conectamos un pasa altos y un pasa bajos en cascada, sus transferencias se",
-    "subtitle": "Si conectamos un pasa altos y un pasa\nbajos en cascada, sus transferencias se",
-    "start_ms": 46059,
-    "end_ms": 52532
+    "text": "Con un pasa altos de cincuenta hertz y un pasa bajos de doscientos en",
+    "subtitle": "Con un pasa altos de cincuenta hertz y\nun pasa bajos de doscientos en",
+    "start_ms": 44290,
+    "end_ms": 50310
   },
   {
     "scene": 5,
-    "text": "multiplican. Con los cortes elegidos, la componente de cien hertz pasa",
-    "subtitle": "multiplican. Con los cortes elegidos, la\ncomponente de cien hertz pasa",
-    "start_ms": 52532,
-    "end_ms": 57671
+    "text": "cascada, multiplicamos las transferencias. La señal de cien hertz pasa",
+    "subtitle": "cascada, multiplicamos las\ntransferencias. La señal de cien hertz\npasa",
+    "start_ms": 50310,
+    "end_ms": 54610
   },
   {
     "scene": 5,
     "text": "preferentemente.",
     "subtitle": "preferentemente.",
-    "start_ms": 57671,
-    "end_ms": 59171
+    "start_ms": 54610,
+    "end_ms": 56010
   },
   {
     "scene": 6,
-    "text": "En cambio, para rechazar una banda, combinamos ramas en paralelo mediante un",
-    "subtitle": "En cambio, para rechazar una banda,\ncombinamos ramas en paralelo mediante un",
-    "start_ms": 59171,
-    "end_ms": 64755
+    "text": "Para rechazar una banda, conectamos el pasa bajos y el pasa altos en",
+    "subtitle": "Para rechazar una banda, conectamos el\npasa bajos y el pasa altos en",
+    "start_ms": 56010,
+    "end_ms": 61600
   },
   {
     "scene": 6,
-    "text": "sumador. Se atenúa la región central. No se suman los módulos: cada rama tiene",
-    "subtitle": "sumador. Se atenúa la región central. No\nse suman los módulos: cada rama tiene",
-    "start_ms": 64755,
-    "end_ms": 71228
+    "text": "paralelo mediante un sumador. No sumamos módulos, porque cada rama tiene",
+    "subtitle": "paralelo mediante un sumador. No sumamos\nmódulos, porque cada rama tiene",
+    "start_ms": 61600,
+    "end_ms": 66330
   },
   {
     "scene": 6,
-    "text": "una fase.",
-    "subtitle": "una fase.",
-    "start_ms": 71228,
-    "end_ms": 72728
+    "text": "fase.",
+    "subtitle": "fase.",
+    "start_ms": 66330,
+    "end_ms": 67730
   },
   {
     "scene": 7,
-    "text": "El filtrado cambia forma de onda y espectro. Aumentar el orden puede",
-    "subtitle": "El filtrado cambia forma de onda y\nespectro. Aumentar el orden puede",
-    "start_ms": 72728,
-    "end_ms": 78312
+    "text": "Dos células de segundo orden forman una rama de cuarto orden. Cuatro",
+    "subtitle": "Dos células de segundo orden forman una\nrama de cuarto orden. Cuatro",
+    "start_ms": 67730,
+    "end_ms": 72890
   },
   {
     "scene": 7,
-    "text": "mejorar la selectividad, con mayor complejidad y desfase. El diseño exige",
-    "subtitle": "mejorar la selectividad, con mayor\ncomplejidad y desfase. El diseño exige",
-    "start_ms": 78312,
-    "end_ms": 83451
+    "text": "células en cascada permiten un pasa banda de octavo orden. Compará",
+    "subtitle": "células en cascada permiten un pasa\nbanda de octavo orden. Compará",
+    "start_ms": 72890,
+    "end_ms": 77620
   },
   {
     "scene": 7,
-    "text": "medir o calcular ambos efectos.",
-    "subtitle": "medir o calcular ambos efectos.",
-    "start_ms": 83451,
-    "end_ms": 85924
+    "text": "Butterworth, máximamente plano, con Chebyshev, de transición más abrupta y",
+    "subtitle": "Butterworth, máximamente plano, con\nChebyshev, de transición más abrupta y",
+    "start_ms": 77620,
+    "end_ms": 81920
+  },
+  {
+    "scene": 7,
+    "text": "rizado.",
+    "subtitle": "rizado.",
+    "start_ms": 81920,
+    "end_ms": 83320
   }
 ]

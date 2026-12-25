@@ -1,0 +1,406 @@
+{
+  "episode": "EP019",
+  "version": "v3.0",
+  "status": "candidato_no_aprobado",
+  "frames": [
+    {
+      "file": "EP019_v3.0_01.png",
+      "sha256": "0f7a80d81907378c101454811b047d00d876bcad9237723709080c6a56f56a2e",
+      "bytes": 165090,
+      "scene": 1,
+      "title": "IT y OT · Diferencias fundamentales",
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "content_pixel_change": true
+    },
+    {
+      "file": "EP019_v3.0_02.png",
+      "sha256": "cf27a57649f5d8bc53e0d54a32db4777af9b240e9eba26bee7667f61beaf5905",
+      "bytes": 167173,
+      "scene": 2,
+      "title": "IT · Tecnologías de la información",
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "content_pixel_change": true
+    },
+    {
+      "file": "EP019_v3.0_03.png",
+      "sha256": "d2974438507b7bd08e0d2f82f11c9dac53e8138b864511ede333a2190837bf8a",
+      "bytes": 182301,
+      "scene": 3,
+      "title": "OT · Tecnologías de operación",
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            486,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "content_pixel_change": true
+    },
+    {
+      "file": "EP019_v3.0_04.png",
+      "sha256": "d0773d310b66836d42cc099bf924e60380614f23253b8772ee3ad32d681b8f64",
+      "bytes": 182326,
+      "scene": 4,
+      "title": "Tríada CID · Seguridad de información",
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 3,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "content_pixel_change": true
+    },
+    {
+      "file": "EP019_v3.0_05.png",
+      "sha256": "280e9d928d348ac197e25d8e7aaa5112eaad531a0c86f2cb0ac8994b1469ac31",
+      "bytes": 162548,
+      "scene": 5,
+      "title": "IT y OT · Mantenimiento según riesgo",
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 2,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "content_pixel_change": true
+    },
+    {
+      "file": "EP019_v3.0_06.png",
+      "sha256": "e8e3f0e22ce4b64d90babbb85e93acbcfe44934ea435212045b1c87b3b0ee8a5",
+      "bytes": 183225,
+      "scene": 6,
+      "title": "IT/OT · Integración de procesos y datos",
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 3,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      },
+      "content_pixel_change": true
+    }
+  ],
+  "no_audio": true,
+  "no_publicacion": true
+}

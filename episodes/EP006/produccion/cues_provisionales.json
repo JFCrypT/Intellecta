@@ -78,15 +78,15 @@
   },
   {
     "scene": 6,
-    "text": "En el peor caso el número de comparaciones crece logarítmicamente:",
-    "subtitle": "En el peor caso el número de\ncomparaciones crece logarítmicamente:",
+    "text": "En el peor caso las inspecciones centrales crecen logarítmicamente:",
+    "subtitle": "En el peor caso las inspecciones\ncentrales crecen logarítmicamente:",
     "start_ms": 47983,
     "end_ms": 52238
   },
   {
     "scene": 6,
-    "text": "para un millón de elementos, como máximo veinte comparaciones de valores. Pero el",
-    "subtitle": "para un millón de elementos, como máximo\nveinte comparaciones de valores. Pero el",
+    "text": "para un millón de elementos, como máximo veinte inspecciones del centro. Pero el",
+    "subtitle": "para un millón de elementos, como máximo\nveinte inspecciones del centro. Pero el",
     "start_ms": 52238,
     "end_ms": 57770
   },

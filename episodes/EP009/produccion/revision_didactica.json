@@ -10,8 +10,8 @@
     {
       "title": "PWM · Frecuencia y ciclo de trabajo",
       "formula": "f=\\frac{1}{T},\\quad D_{\\%}=100\\frac{t_{ON}}{T}\\,\\%",
-      "definition": "T y tON se miden en s; D es fracción y D% su expresión porcentual.",
-      "application": "T=1 ms; tON=0,5 ms; f=1 kHz y duty=50 %."
+      "definition": "T y t_ON se miden en s; D es fracción y D% su expresión porcentual.",
+      "application": "T=1 ms; t_ON=0,5 ms; f=1 kHz y duty=50 %."
     },
     {
       "title": "PWM · Valor medio de los pulsos",

@@ -34,8 +34,8 @@
     {
       "title": "Criterio de parada y fallos",
       "formula": "|f(x_n)|\\leq\\varepsilon,\\quad f'(x_n)\\neq0",
-      "definition": "Residuo pequeño, derivada no nula y máximo de pasos son controles útiles.",
-      "application": "Si f′=0 no hacer el cociente; si no converge, revisar x₀ o el método."
+      "definition": "La derivada debe existir y no anularse en el intervalo donde se aplica.",
+      "application": "También exigir residuo pequeño y límite de pasos; estas hipótesis no garantizan convergencia."
     }
   ]
 }
