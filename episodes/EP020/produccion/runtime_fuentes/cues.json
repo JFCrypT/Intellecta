@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "Una fábrica necesita proteger sus datos sin perder el control de sus procesos.",
+    "spoken": "Una fábrica necesita proteger sus datos sin perder el control de sus procesos."
+  },
+  {
+    "scene": 1,
+    "text": "¿Por qué no alcanza con copiar las medidas de una oficina?",
+    "spoken": "¿Por qué no alcanza con copiar las medidas de una oficina?"
+  },
+  {
+    "scene": 2,
+    "text": "Un sistema disponible puede seguir funcionando y dar una orden incorrecta.",
+    "spoken": "Un sistema disponible puede seguir funcionando y dar una orden incorrecta."
+  },
+  {
+    "scene": 2,
+    "text": "También debemos evitar daños a personas, equipos y ambiente.",
+    "spoken": "También debemos evitar daños a personas, equipos y ambiente."
+  },
+  {
+    "scene": 3,
+    "text": "El tiempo de respuesta de un lazo tiene un límite.",
+    "spoken": "El tiempo de respuesta de un lazo tiene un límite."
+  },
+  {
+    "scene": 3,
+    "text": "En este ejemplo, medir toma veinte milisegundos, calcular diez y actuar cinco.",
+    "spoken": "En este ejemplo, medir toma veinte milisegundos, calcular diez y actuar cinco."
+  },
+  {
+    "scene": 3,
+    "text": "Son treinta y cinco milisegundos en total.",
+    "spoken": "Son treinta y cinco milisegundos en total."
+  },
+  {
+    "scene": 3,
+    "text": "Si el plazo es de cuarenta, quedan cinco milisegundos de margen.",
+    "spoken": "Si el plazo es de cuarenta, quedan cinco milisegundos de margen."
+  },
+  {
+    "scene": 4,
+    "text": "Además, conviven equipos y programas de distintas generaciones.",
+    "spoken": "Además, conviven equipos y programas de distintas generaciones."
+  },
+  {
+    "scene": 4,
+    "text": "Hay que comprobar la compatibilidad antes de instalar una actualización.",
+    "spoken": "Hay que comprobar la compatibilidad antes de instalar una actualización."
+  },
+  {
+    "scene": 5,
+    "text": "No se trata de evitar las actualizaciones, sino de gestionar los cambios.",
+    "spoken": "No se trata de evitar las actualizaciones, sino de gestionar los cambios."
+  },
+  {
+    "scene": 5,
+    "text": "Evaluamos riesgos, hacemos pruebas y acordamos una ventana con operación.",
+    "spoken": "Evaluamos riesgos, hacemos pruebas y acordamos una ventana con operación."
+  },
+  {
+    "scene": 6,
+    "text": "El inventario y los respaldos verificables son parte de la protección.",
+    "spoken": "El inventario y los respaldos verificables son parte de la protección."
+  },
+  {
+    "scene": 6,
+    "text": "Y debemos probar que podemos recuperar el sistema de manera segura.",
+    "spoken": "Y debemos probar que podemos recuperar el sistema de manera segura."
+  }
+]
