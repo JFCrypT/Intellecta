@@ -1,0 +1,533 @@
+{
+  "fecha_corte_ar": "2026-12-25T18:00:00-03:00",
+  "base_verificada": "76a4e5487a317c9e1e1a2975f7ee2d0db1cd669f",
+  "alcance": "10 fichas ya publicadas; inventario previo a regularización musical, no es autorización para borrado sin verificar alternativa equivalente en ambas redes.",
+  "pruebas": {
+    "piezas": 10,
+    "laminas": 61,
+    "enlaces_historicos_vigentes_20": 20,
+    "zip_no_requerido": true,
+    "nombres_tamanos_privacidad_drive": "61/61 coinciden en el listado de metadatos; no se recalcularon hashes de contenido en esta comprobación",
+    "sha256_manifest": "61/61 constan en los manifiestos de aprobación de sus versiones; cinco recibos también contienen las mismas listas",
+    "metricas": "Pendientes de captura nativa inmediata previa a cada retiro; no estimar ni sustituir por cero",
+    "publicaciones": "recibos previos, no nueva comprobación en perfiles",
+    "musica": "pendiente para las diez"
+  },
+  "piezas": [
+    {
+      "id": "CS001",
+      "version": "v3.0",
+      "cantidad": 10,
+      "ig": "https://www.instagram.com/p/DhRsvGfFBzX/",
+      "tt": "https://www.tiktok.com/@intellecta.knowledge/video/7722341746071358721",
+      "caption": "¿Por qué un pasa banda se forma con dos filtros en cascada y un rechaza banda en paralelo?\n\nMirá cómo se construyen filtros activos con etapas Sallen–Key de segundo orden, cómo se obtienen los órdenes 4 y 8 y cómo cambia la respuesta con Butterworth y Chebyshev.\n\nGuardá esta guía para tu próximo diseño.\n\n#Intellecta #Electrónica #FiltrosActivos #IngenieríaElectrónica #ProcesamientoDeSeñales",
+      "titulo_tiktok": null,
+      "fecha_envio": "2026-12-23T00:48:00-03:00",
+      "archivos": [
+        {
+          "nombre": "CS001_01.png",
+          "sha256": "cb0aaafdf5ffd1d4c5c817b2101b15466f36cc709f84e490812a8f6533dc880a",
+          "bytes": 84238
+        },
+        {
+          "nombre": "CS001_02.png",
+          "sha256": "001061b981ddb13983cdbb3cac95f274873c0be65e430c81be28f34448d1bcdc",
+          "bytes": 89555
+        },
+        {
+          "nombre": "CS001_03.png",
+          "sha256": "74aec96158a729fedaabaee51bf24f92528686e1ffe1e374e9b29282835c45f5",
+          "bytes": 97537
+        },
+        {
+          "nombre": "CS001_04.png",
+          "sha256": "32808cdae7ca5b7bb41c20775353756b098b23228766693f02b59a469f9df827",
+          "bytes": 95295
+        },
+        {
+          "nombre": "CS001_05.png",
+          "sha256": "b964d1a11f34444e46d8445307f289d51a21e6f8d4933af6827f6ddfd08dfcbe",
+          "bytes": 124115
+        },
+        {
+          "nombre": "CS001_06.png",
+          "sha256": "e382264696737976a5d582713c3135ebbba47f1ed9d6aaa99ee02b395e068db3",
+          "bytes": 95142
+        },
+        {
+          "nombre": "CS001_07.png",
+          "sha256": "3855a042c70e2813c16f57ae5effb4e23e0d7713287ee3d3d699eabd91898905",
+          "bytes": 85995
+        },
+        {
+          "nombre": "CS001_08.png",
+          "sha256": "721835e512073cccf07cfdc19b87f605144c05b012bbf1d56a688bf17d3b23fb",
+          "bytes": 116959
+        },
+        {
+          "nombre": "CS001_09.png",
+          "sha256": "6eb831ec4eaaa12f134fd7f7b5feedb1a7181d11b72479b7e1077ef6c460274b",
+          "bytes": 81001
+        },
+        {
+          "nombre": "CS001_10.png",
+          "sha256": "e9559c86f0babf3e1c8fd7213e5bba3ec7e54b4abe42406d1168af290da2efe2",
+          "bytes": 121220
+        }
+      ],
+      "recibo": "cheatsheets/CS001/PUBLICACION.json",
+      "manifiesto": "cheatsheets/APROBACION_VISUAL.json",
+      "cotejo_sha_documentado": "manifiesto y recibo coinciden",
+      "backup_metadatos": "nombre, bytes, mime, privado coinciden",
+      "metricas_pre_retiro": null,
+      "musica_nueva": null,
+      "ig_nuevo": null,
+      "tt_nuevo": null,
+      "estado": "pendiente; sin modificar originales"
+    },
+    {
+      "id": "CS002",
+      "version": "v3.1",
+      "cantidad": 7,
+      "ig": "https://www.instagram.com/p/DhRs1cRjXjK/",
+      "tt": "https://www.tiktok.com/@intellecta.knowledge/video/7722341747832982792",
+      "caption": "¿Cómo se calcula la salida de un amplificador operacional?\n\nRepasá inversores, no inversores, sumadores, comparadores, integradores, derivadores y amplificadores de instrumentación con sus circuitos y ecuaciones.\n\nGuardá esta guía: ¿qué configuración usás más?\n\n#Intellecta #Electrónica #AmplificadoresOperacionales #Circuitos #IngenieríaElectrónica",
+      "titulo_tiktok": null,
+      "fecha_envio": "2026-12-23T00:49:00-03:00",
+      "archivos": [
+        {
+          "nombre": "CS002_01.png",
+          "sha256": "005b76a11569134813a3eeea3140dab7712004cfb10f58177738988c8b239975",
+          "bytes": 95172
+        },
+        {
+          "nombre": "CS002_02.png",
+          "sha256": "bd30d7523e4faced70f304e3e0979000599e53b05a9c2696d4dc3285f2a05da8",
+          "bytes": 98941
+        },
+        {
+          "nombre": "CS002_03.png",
+          "sha256": "1197c0c371b40e3c388da841a7e4d1ea9c2714a9b81c068fade65ad8f37201d5",
+          "bytes": 81184
+        },
+        {
+          "nombre": "CS002_04.png",
+          "sha256": "215610f2ff514749a73acecff02f8ab399cfbbc48fb2179f8b8680485a726cf1",
+          "bytes": 96334
+        },
+        {
+          "nombre": "CS002_05.png",
+          "sha256": "f0ec1f749aca230173e4673653257dd576f853407b093fedf96bbd7a09132cd5",
+          "bytes": 115391
+        },
+        {
+          "nombre": "CS002_06.png",
+          "sha256": "6fbc973c97bc2fcbfe961ce7286ee0ff8de48fec2b583aeb55828fee6e48f960",
+          "bytes": 87374
+        },
+        {
+          "nombre": "CS002_07.png",
+          "sha256": "18e39b83a870bfc1b38bb5e92614507101608d4ce3aba28caf862c663eb0075d",
+          "bytes": 105148
+        }
+      ],
+      "recibo": "cheatsheets/CS002/PUBLICACION.json",
+      "manifiesto": "cheatsheets/APROBACION_VISUAL.json",
+      "cotejo_sha_documentado": "manifiesto y recibo coinciden",
+      "backup_metadatos": "nombre, bytes, mime, privado coinciden",
+      "metricas_pre_retiro": null,
+      "musica_nueva": null,
+      "ig_nuevo": null,
+      "tt_nuevo": null,
+      "estado": "pendiente; sin modificar originales"
+    },
+    {
+      "id": "CS003",
+      "version": "v2.0",
+      "cantidad": 4,
+      "ig": "https://www.instagram.com/p/DhRs36wDYAy/",
+      "tt": "https://www.tiktok.com/@intellecta.knowledge/video/7722341787234323713",
+      "caption": "¿Cómo convertir una ecuación diferencial en una ecuación algebraica?\n\nRepasá los pares elementales de la transformada de Laplace, sus propiedades y un ejemplo de resolución paso a paso.\n\nGuardá la tabla para tus ejercicios de circuitos y control.\n\n#Intellecta #TransformadaDeLaplace #Matemáticas #TeoríaDeControl #Ingeniería",
+      "titulo_tiktok": null,
+      "fecha_envio": "2026-12-23T00:49:00-03:00",
+      "archivos": [
+        {
+          "nombre": "CS003_01.png",
+          "sha256": "2c3ac889fbe22b89dd68077309558aab22677443be4ddfb2cf2960bbf6ed4c51",
+          "bytes": 91727
+        },
+        {
+          "nombre": "CS003_02.png",
+          "sha256": "f305ba31373c08b36b30d82a781b07c1391fddd56bb1e8cd879d090aa89c3dda",
+          "bytes": 103775
+        },
+        {
+          "nombre": "CS003_03.png",
+          "sha256": "963d408198fb39a7a10fc15dc046abb3434d80933504da5d107f5ca9b933c34e",
+          "bytes": 99120
+        },
+        {
+          "nombre": "CS003_04.png",
+          "sha256": "a362f23d96af27919022028133576a4190b7d4d3bf5baee510d29ff070753f3c",
+          "bytes": 82623
+        }
+      ],
+      "recibo": "cheatsheets/CS003/PUBLICACION.json",
+      "manifiesto": "cheatsheets/APROBACION_VISUAL.json",
+      "cotejo_sha_documentado": "manifiesto y recibo coinciden",
+      "backup_metadatos": "nombre, bytes, mime, privado coinciden",
+      "metricas_pre_retiro": null,
+      "musica_nueva": null,
+      "ig_nuevo": null,
+      "tt_nuevo": null,
+      "estado": "pendiente; sin modificar originales"
+    },
+    {
+      "id": "CS004",
+      "version": "v2.1",
+      "cantidad": 4,
+      "ig": "https://www.instagram.com/p/DhVkh9AljH9/",
+      "tt": "https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567",
+      "caption": "¿Cómo simplificar un sistema de control sin perder su comportamiento? 📐\n\nIdentificá qué señal entra y cuál querés medir: C(s)/R(s) es el cociente salida/entrada, no una etiqueta fija de cada bloque. Repasá las conexiones en serie y paralelo, la realimentación y cómo reducir un diagrama conservando las equivalencias.\n\nGuardá esta guía para tu próximo ejercicio de control.\n\n#Intellecta #TeoríaDeControl #ÁlgebraDeBloques #Ingeniería #SistemasDeControl",
+      "titulo_tiktok": "Álgebra de bloques: guía de control",
+      "fecha_envio": "2026-12-24T12:53:00-03:00",
+      "archivos": [
+        {
+          "nombre": "CS004_01.png",
+          "sha256": "3fed9c16adb9d16e1ba634dc5f7920823dd8d5ad564d1ea4141f9f0bb05a4fe0",
+          "bytes": 62162
+        },
+        {
+          "nombre": "CS004_02.png",
+          "sha256": "e5bbb6651d151e7f5354eebed7ccd3e76880a9994360908ca0e1e108aae8657d",
+          "bytes": 74901
+        },
+        {
+          "nombre": "CS004_03.png",
+          "sha256": "e86f6ef55dfacaf3a31277b333b069b04425747aab34809faa69c1f0e637a3ee",
+          "bytes": 69160
+        },
+        {
+          "nombre": "CS004_04.png",
+          "sha256": "4e6a75a7cb9276c48f560ad3374154d647778cf02d99586cea74c008a12d9ccd",
+          "bytes": 92402
+        }
+      ],
+      "recibo": "cheatsheets/CS004/PUBLICACION.json",
+      "manifiesto": "cheatsheets/APROBACION_VISUAL.json",
+      "cotejo_sha_documentado": "manifiesto verificado; recibo no contiene lista",
+      "backup_metadatos": "nombre, bytes, mime, privado coinciden",
+      "metricas_pre_retiro": null,
+      "musica_nueva": null,
+      "ig_nuevo": null,
+      "tt_nuevo": null,
+      "estado": "pendiente; sin modificar originales"
+    },
+    {
+      "id": "CS005",
+      "version": "v2.0",
+      "cantidad": 5,
+      "ig": "https://www.instagram.com/p/DhWP9aEm6Aw/",
+      "tt": "https://www.tiktok.com/@intellecta.knowledge/video/7722997065302723892",
+      "caption": "¿Cómo saber si un sistema es de primer o segundo orden? 📐\n\nRepasá las funciones de transferencia, los polos, la constante de tiempo, la frecuencia natural y el amortiguamiento. Compará las respuestas al escalón y calculá el sobreimpulso y los tiempos característicos del modelo de segundo orden.\n\nGuardá estas cinco láminas para tu próximo ejercicio de control. ¿Qué respuesta esperás si aumenta el amortiguamiento?\n\n#Intellecta #TeoríaDeControl #SistemasDeControl #Ingeniería #Matemáticas",
+      "titulo_tiktok": "Sistemas de primer y segundo orden",
+      "fecha_envio": "2026-12-24T19:13:00-03:00",
+      "archivos": [
+        {
+          "nombre": "CS005_01.png",
+          "sha256": "806b4116abe8657be8dbf2ae05f6436171ec7b37f7fd62f44f8a948dcdc75777",
+          "bytes": 86677
+        },
+        {
+          "nombre": "CS005_02.png",
+          "sha256": "91e9b3184cd339470bf64a005c8dd343ba5b06ae697b813ada99fd54e7c4a2f6",
+          "bytes": 92747
+        },
+        {
+          "nombre": "CS005_03.png",
+          "sha256": "05462d35029ed33a089e1945a996206bd08659abbafeb53035f7646c1f816802",
+          "bytes": 85556
+        },
+        {
+          "nombre": "CS005_04.png",
+          "sha256": "8185f8b4c34923d0f2d80627cc73c3a7f37f6021202c250b17c03f701290449a",
+          "bytes": 81668
+        },
+        {
+          "nombre": "CS005_05.png",
+          "sha256": "2b020b01179f60b803fad67a21345bd4d28927058c7dd7e05e81d794a2e18b70",
+          "bytes": 95829
+        }
+      ],
+      "recibo": "cheatsheets/CS005/PUBLICACION.json",
+      "manifiesto": "cheatsheets/APROBACION_VISUAL.json",
+      "cotejo_sha_documentado": "manifiesto verificado; recibo no contiene lista",
+      "backup_metadatos": "nombre, bytes, mime, privado coinciden",
+      "metricas_pre_retiro": null,
+      "musica_nueva": null,
+      "ig_nuevo": null,
+      "tt_nuevo": null,
+      "estado": "pendiente; sin modificar originales"
+    },
+    {
+      "id": "CS006",
+      "version": "v1.0",
+      "cantidad": 3,
+      "ig": "https://www.instagram.com/p/DhXJRNKkTh3/",
+      "tt": "https://www.tiktok.com/@intellecta.knowledge/video/7723126121843199284",
+      "caption": "¿Cómo elegir las ganancias de un PID a partir de la respuesta de un sistema? 📐\n\nTres fichas de consulta: formas paralela e ideal, unidades de Kp, Ki y Kd, y las tablas de los dos métodos clásicos de Ziegler–Nichols. Ejemplos de curva de reacción y oscilación sostenida en plantas simuladas.\n\nGuardalas para repasar. ¿Qué método de sintonización conocías?\n\n#Intellecta #ControlPID #ZieglerNichols #TeoríaDeControl #Ingeniería",
+      "titulo_tiktok": "PID y Ziegler–Nichols",
+      "fecha_envio": "2026-12-25T03:34:00-03:00",
+      "archivos": [
+        {
+          "nombre": "CS006_01.png",
+          "sha256": "99fd2854b301ce849f46733ed4a2c199174bd130d875076836ee97b23d7b583d",
+          "bytes": 102708
+        },
+        {
+          "nombre": "CS006_02.png",
+          "sha256": "0531f5c1f5b433de985d8c87f2bb577a41f9a8b64fa92f0be38b54ce82891062",
+          "bytes": 103310
+        },
+        {
+          "nombre": "CS006_03.png",
+          "sha256": "bef9df6679298f0b66ddb368c611b055fa619e911991eff07aff7e6976560dfb",
+          "bytes": 123292
+        }
+      ],
+      "recibo": "cheatsheets/CS006/PUBLICACION.json",
+      "manifiesto": "cheatsheets/APROBACION_VISUAL.json",
+      "cotejo_sha_documentado": "manifiesto verificado; recibo no contiene lista",
+      "backup_metadatos": "nombre, bytes, mime, privado coinciden",
+      "metricas_pre_retiro": null,
+      "musica_nueva": null,
+      "ig_nuevo": null,
+      "tt_nuevo": null,
+      "estado": "pendiente; sin modificar originales"
+    },
+    {
+      "id": "CS007",
+      "version": "v1.0",
+      "cantidad": 3,
+      "ig": "https://www.instagram.com/p/DhXf-bOoTNl/",
+      "tt": "https://www.tiktok.com/@intellecta.knowledge/video/7723177261125422354",
+      "caption": "¿Cómo se programa el mismo proceso industrial en Ladder y en Structured Text? ⚙️\n\nTres láminas para consultar: contactos NO y NC, bobinas, ciclo del PLC, dos redes Ladder y código ST equivalente, y tabla completa de transición de memoria para llenar un tanque automáticamente.\n\nGuardalas para repasar. ¿Qué lenguaje usás más?\n\n#Intellecta #PLC #Ladder #StructuredText #Automatización",
+      "titulo_tiktok": "",
+      "fecha_envio": "2026-12-25T06:52:00-03:00",
+      "archivos": [
+        {
+          "nombre": "CS007_01.png",
+          "sha256": "dcdd3a72db22a40e28cdc872bb11abf69ca7fbfd6530b19357ff76018c1d8929",
+          "bytes": 97317
+        },
+        {
+          "nombre": "CS007_02.png",
+          "sha256": "5fd1c000c08d69ac39a0ccc914960d9ad508bdb29c88175e479ea33ca8d82b91",
+          "bytes": 91501
+        },
+        {
+          "nombre": "CS007_03.png",
+          "sha256": "e0821929809c64c8cbea158a020e070aeaa22032d4c5fb50ace59717d4f33c96",
+          "bytes": 94906
+        }
+      ],
+      "recibo": "cheatsheets/CS007/PUBLICACION.json",
+      "manifiesto": "cheatsheets/APROBACION_VISUAL.json",
+      "cotejo_sha_documentado": "manifiesto verificado; recibo no contiene lista",
+      "backup_metadatos": "nombre, bytes, mime, privado coinciden",
+      "metricas_pre_retiro": null,
+      "musica_nueva": null,
+      "ig_nuevo": null,
+      "tt_nuevo": null,
+      "estado": "pendiente; sin modificar originales"
+    },
+    {
+      "id": "CS017",
+      "version": "v1.2",
+      "cantidad": 8,
+      "ig": "https://www.instagram.com/p/DhRu0pJEcnV/",
+      "tt": "https://www.tiktok.com/@intellecta.knowledge/video/7722346281561066773",
+      "caption": "¿Cómo usar GNU Octave para analizar circuitos y diseñar sistemas de control?\n\nRepasá modelos RC y RLC, respuestas al escalón, diagramas de Bode y lugar de las raíces. Con rlocus y las condiciones de fase y módulo podés estudiar cómo cambia la estabilidad al variar la ganancia K.\n\nGuardá la guía para tu próximo ejercicio.\n\n#Intellecta #GNUOctave #Circuitos #TeoríaDeControl #IngenieríaElectrónica",
+      "titulo_tiktok": null,
+      "fecha_envio": "2026-12-23T01:06:00-03:00",
+      "archivos": [
+        {
+          "nombre": "CS017_01.png",
+          "sha256": "c057c208f5455808c410081df06b744723c306a1e5ea99889fe8b9b0416458c4",
+          "bytes": 90664
+        },
+        {
+          "nombre": "CS017_02.png",
+          "sha256": "e1366cbd2a1623dab89cb0743ded806941901eb034b464a665867386cc67a69b",
+          "bytes": 74662
+        },
+        {
+          "nombre": "CS017_03.png",
+          "sha256": "8dd556072f953d3b09e9f0600b71bfbccfde399b38617bf9059620bbf1526d29",
+          "bytes": 84947
+        },
+        {
+          "nombre": "CS017_04.png",
+          "sha256": "9b15d59d78cf9d12b95a21a06093130bc7fac401204c5b79c157eb85732c4eb4",
+          "bytes": 91174
+        },
+        {
+          "nombre": "CS017_05.png",
+          "sha256": "692e61c7fb73e2212bc7e15917b7129c91b8edb46d0ec778b0f58fa48ed5ef95",
+          "bytes": 98878
+        },
+        {
+          "nombre": "CS017_06.png",
+          "sha256": "84f8fe55e78a184a1af35f29f3c80737e5e3ba13261bacd34eb7628d2e5d10a8",
+          "bytes": 99324
+        },
+        {
+          "nombre": "CS017_07.png",
+          "sha256": "f2cd609fb59470eeb9b3325cdebeab0256538ab4ff10e0a678c5f31eec5b97d0",
+          "bytes": 91326
+        },
+        {
+          "nombre": "CS017_08.png",
+          "sha256": "357afff9af738380e65f71671974afbaf6b2a9ecebb5dcdc492efa86d538f448",
+          "bytes": 116742
+        }
+      ],
+      "recibo": "cheatsheets/CS017/PUBLICACION.json",
+      "manifiesto": "cheatsheets/APROBACION_VISUAL.json",
+      "cotejo_sha_documentado": "manifiesto y recibo coinciden",
+      "backup_metadatos": "nombre, bytes, mime, privado coinciden",
+      "metricas_pre_retiro": null,
+      "musica_nueva": null,
+      "ig_nuevo": null,
+      "tt_nuevo": null,
+      "estado": "pendiente; sin modificar originales"
+    },
+    {
+      "id": "CS018",
+      "version": "v1.1",
+      "cantidad": 10,
+      "ig": "https://www.instagram.com/p/DhRu5HIjrph/",
+      "tt": "https://www.tiktok.com/@intellecta.knowledge/video/7722346274338671893",
+      "caption": "¿Cómo simular un sistema de control por bloques sin depender de Simulink?\n\nXcos, incluido en Scilab, permite construir diagramas de bloques, simular un lazo de control y analizar su respuesta. Mirá el ejemplo paso a paso y complementalo con código para RC, RLC, polos y diagramas de Bode.\n\nGuardá esta guía para tu próximo ejercicio.\n\n#Intellecta #Scilab #Xcos #SistemasDeControl #Circuitos",
+      "titulo_tiktok": null,
+      "fecha_envio": "2026-12-23T01:07:00-03:00",
+      "archivos": [
+        {
+          "nombre": "CS018_01.png",
+          "sha256": "6a0d358636180624ae02a3b5aefd7e094839957f02991f9b30b9b6240fd5e02c",
+          "bytes": 111780
+        },
+        {
+          "nombre": "CS018_02.png",
+          "sha256": "1bf84bea1528717374f43bef18d0ccae70e938f4db07df9f54b7b2853cc85c60",
+          "bytes": 96064
+        },
+        {
+          "nombre": "CS018_03.png",
+          "sha256": "4526a3130f45009a1e528d5ca80e14b3cdac6722a8ce2d8033723a27ffdd9802",
+          "bytes": 112440
+        },
+        {
+          "nombre": "CS018_04.png",
+          "sha256": "0244711dad5e96ede7b9019f09a279fe9e03e8cd8a887a9c0bb9d0810b33f09f",
+          "bytes": 95163
+        },
+        {
+          "nombre": "CS018_05.png",
+          "sha256": "0fe16f8f9930a454359e2efbcb8b541678ac31dd2652c2368b16c0b8b51d0937",
+          "bytes": 86815
+        },
+        {
+          "nombre": "CS018_06.png",
+          "sha256": "d7d091d320235eb9193a958d343e68267a59df11827b40784cd9872d1461408d",
+          "bytes": 85483
+        },
+        {
+          "nombre": "CS018_07.png",
+          "sha256": "2a5ed0dd488cf60380a0a374d4cfe5a517ea9f70b696786f143bf28287de906f",
+          "bytes": 77175
+        },
+        {
+          "nombre": "CS018_08.png",
+          "sha256": "a0fb1eb310ec3ad23faebb04368ec09935938f8e207247b6bd6d8b9e7a277124",
+          "bytes": 94616
+        },
+        {
+          "nombre": "CS018_09.png",
+          "sha256": "b810f514563ea970c983f2c87db922a28d5df3964ae1b8cefd929081e28ecefe",
+          "bytes": 92973
+        },
+        {
+          "nombre": "CS018_10.png",
+          "sha256": "4b151cfb2b918f7e88579136f193b85aa90be302cd0e2b1cc89e0ea8594938e3",
+          "bytes": 90550
+        }
+      ],
+      "recibo": "cheatsheets/CS018/PUBLICACION.json",
+      "manifiesto": "cheatsheets/APROBACION_VISUAL.json",
+      "cotejo_sha_documentado": "manifiesto y recibo coinciden",
+      "backup_metadatos": "nombre, bytes, mime, privado coinciden",
+      "metricas_pre_retiro": null,
+      "musica_nueva": null,
+      "ig_nuevo": null,
+      "tt_nuevo": null,
+      "estado": "pendiente; sin modificar originales"
+    },
+    {
+      "id": "CS019",
+      "version": "v1.0",
+      "cantidad": 7,
+      "ig": "https://www.instagram.com/p/DhTNZT6m5w3/",
+      "tt": "https://www.tiktok.com/@intellecta.knowledge/video/7722558892525325576",
+      "caption": "¿Cómo comprueba una computadora que una demostración matemática es válida? 🧠\n\nLean 4 combina programación funcional y demostración formal. En estas siete láminas vas a encontrar ejemplos ejecutados de funciones, teoremas, inducción y tácticas, además de cómo comprobar los axiomas y detectar pruebas incompletas.\n\n¿Conocías Lean? Guardá esta guía para probar tus primeros teoremas.\n\n#Intellecta #Lean4 #Matemáticas #Programación #DemostraciónFormal",
+      "titulo_tiktok": "Lean 4: demostrar con código",
+      "fecha_envio": "2026-12-23T14:52:00-03:00",
+      "archivos": [
+        {
+          "nombre": "CS019_01.png",
+          "sha256": "95a36bebfac796351132cbde610d104d93c137c5b5424171cc6102b93760ed9b",
+          "bytes": 116340
+        },
+        {
+          "nombre": "CS019_02.png",
+          "sha256": "c2cc8f237c6c8f61534e6629b4ea4e707b0345a5ab19a31cc6d5505f0d729e59",
+          "bytes": 89337
+        },
+        {
+          "nombre": "CS019_03.png",
+          "sha256": "93159fd209b2a9854a43a773cb1f9ff65a69aec5cce1765829ab28608f7b700d",
+          "bytes": 101073
+        },
+        {
+          "nombre": "CS019_04.png",
+          "sha256": "50017f252fb5e5f60b3ed7e7c803cc299790a8a9b2b48e87194777ce8e2c1404",
+          "bytes": 85378
+        },
+        {
+          "nombre": "CS019_05.png",
+          "sha256": "a8b5ce65288ca44c331e8b0ee1d6f3aaf236235099fa62ddf7540ab849332604",
+          "bytes": 95499
+        },
+        {
+          "nombre": "CS019_06.png",
+          "sha256": "5949307e36a8e0d2e5e99a289e2ee5aa7bf752fe1f17e5ba3aee37f21be59d6e",
+          "bytes": 105027
+        },
+        {
+          "nombre": "CS019_07.png",
+          "sha256": "3998ca59bc2003e00ffe5a102c0af61eb7d71a3317e3413a07dd4094a2a2f3dc",
+          "bytes": 107133
+        }
+      ],
+      "recibo": "cheatsheets/CS019/PUBLICACION.json",
+      "manifiesto": "cheatsheets/CS019/MANIFEST_REVISION.json",
+      "cotejo_sha_documentado": "manifiesto verificado; recibo no contiene lista",
+      "backup_metadatos": "nombre, bytes, mime, privado coinciden",
+      "metricas_pre_retiro": null,
+      "musica_nueva": null,
+      "ig_nuevo": null,
+      "tt_nuevo": null,
+      "estado": "pendiente; sin modificar originales"
+    }
+  ]
+}
