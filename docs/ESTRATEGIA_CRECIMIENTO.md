@@ -1,5 +1,7 @@
 # Crecimiento orgánico en Instagram y TikTok
 
+**25/12/2026 — ajuste de lectura de analítica nativa:** TikTok Studio ya devuelve un informe agregado no nulo, corroborado mediante exportación CSV oficial; el desglose por pieza sigue parcial e incoherente con el total y con determinados contadores individuales. No concluir penalización, no inventar un ranking ni deducir cero real cuando el panel aporta otros indicadores. Comparar separadamente cobertura temporal, formato y edad. La señal de Instagram sigue favoreciendo demostraciones gráficas y procedimientos aplicados que la audiencia puede guardar; sostener títulos explícitos, ejemplos verificables y hook/rehook con valor pedagógico, sin modificar el itinerario ni contenidos aprobados. Las cifras detalladas y exportaciones se preservan en el seguimiento privado. Consulta a soporte preparada, no enviada sin autorización.
+
 **Objetivo:** que personas interesadas en ciencia e ingeniería encuentren Intellecta y vuelvan por el valor de las explicaciones. Las etiquetas, el horario y el formato se prueban como hipótesis, no como promesas de alcance ni como reglas universales del algoritmo. No cambiar el texto ni los hashtags exactos ya autorizados para la pieza inaugural: estas pautas aplican a los próximos episodios.
 
 ## Antes de publicar
