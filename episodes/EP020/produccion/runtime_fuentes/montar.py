@@ -119,8 +119,8 @@ def picture(i,phase,caption_id):
   d.text((510,1747+41*k),line,fill='#f5f2e9',font=f,anchor='mt')
  # Licence credit visible below subtitles (not public caption label).
  if i==6 and phase>=28:
-  titles=' / '.join(dict.fromkeys(x['title'] for x in used))
-  d.text((510,1865),' / '.join(dict.fromkeys(x['title']+' · '+x['author'] for x in used))+' · CC BY 4.0',fill='#b5c7d0',font=font(14),anchor='mt')
+  d.text((510,1861),'Newer Wave / Voltaic · Kevin MacLeod · CC BY 4.0',fill='#b5c7d0',font=font(22),anchor='mt')
+  d.text((510,1886),'Neon · Scott Buckley · CC BY 4.0',fill='#b5c7d0',font=font(22),anchor='mt')
  return im.tobytes()
 starts=[c['first_frame'] for c in caps]
 cmd=['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-','-i',str(out/'mezcla.wav'),'-c:v','libx264','-preset','fast','-crf','22','-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-movflags','+faststart','-shortest',str(out/'EP020_candidato.mp4')]

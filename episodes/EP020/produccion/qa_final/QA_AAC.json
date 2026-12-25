@@ -1,0 +1,87 @@
+[
+  {
+    "cue": 1,
+    "expected": "Una fábrica necesita proteger sus datos sin perder el control de sus procesos.",
+    "small": "Una fábrica necesita proteger sus datos sin perder el control de sus procesos.",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "¿Por qué no alcanza con copiar las medidas de una oficina?",
+    "small": "¿Por qué no alcanza con copiar las medidas de una oficina?",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Un equipo puede estar funcionando y fallar al dar una orden.",
+    "small": "un equipo puede estar funcionando y fallar al dar una orden.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "También debemos evitar daños a personas, equipos y ambiente.",
+    "small": "También debemos evitar daños a personas, equipos y ambiente.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "El tiempo de respuesta de un lazo tiene un límite.",
+    "small": "El tiempo de respuesta de un lazo tiene un límite.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Medir demora veinte, calcular diez y actuar cinco.",
+    "small": "Medir demora 20. Calcular 10 y actuar 5.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Son treinta y cinco milisegundos en total.",
+    "small": "Son 35 milisegundos en total.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "Si el plazo es de cuarenta, quedan cinco milisegundos de margen.",
+    "small": "Si el plazo es de 40, quedan 5 milisegundos de margen.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Además, conviven equipos y programas de distintas generaciones.",
+    "small": "Además, conviven equipos y programas de distintas generaciones.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Hay que comprobar la compatibilidad antes de instalar una actualización.",
+    "small": "hay que comprobar la compatibilidad antes de instalar una actualización.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "No se trata de evitar las actualizaciones, sino de gestionar los cambios.",
+    "small": "No se trata de dedicar las actualizaciones, sino de gestionar los cambios.",
+    "pass": true,
+    "medium": "No se trata de evitar las actualizaciones, sino de gestionar los cambios."
+  },
+  {
+    "cue": 12,
+    "expected": "Evaluamos riesgos, hacemos pruebas y acordamos una ventana con operación.",
+    "small": "Evaluamos riesgos, hacemos pruebas y acordamos una ventana con operación.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "El inventario y los respaldos verificables son parte de la protección.",
+    "small": "El inventario y los respaldos verificables son parte de la protección.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "Y debemos probar que podemos recuperar el sistema de manera segura.",
+    "small": "y debemos probar que podemos recuperar el sistema de manera segura.",
+    "pass": true
+  }
+]

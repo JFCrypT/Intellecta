@@ -1,0 +1,5 @@
+# QA final EP020 — complejidad de seguridad OT
+25/12/2026. PASS v3.0, 6/6 fotogramas exactos de manifiesto aprobado y movimiento verificado. Contacto final revisado, atribución de música en dos líneas legibles, MAE decodificada máx. 1,3105. NIST SP 800-82r3, latencia ilustrativa 20+10+5=35 ms, margen 40−35=5 ms bajo ese presupuesto, no garantía de estabilidad. Duración 54,1667 s (1625 frames), 1080×1920, 30 fps H.264/AAC, decodificación íntegra; sin relleno.
+- Orpheus Rioplatense 1795 male, ASR 14/14 fuente y AAC tras retomas semánticas de cues 3 y 6; max CPS 18,4615, min cue 2,8667 s, correlación codec mínima 0,9999125.
+- Mezcla 22 dB RMS voz/música, −20,13 LUFS, −1,91 dBTP. CLAP mezcla 6/6 narrador masculino + instrumental electrónico y 6/6 género entre tres instrumentales, etiquetas amplias pueden confundir sintetizador con voz. DNSMOS OVRL 3,14755 frente a control degradado 1,65995. F0 100,08–144,85 Hz. No escucha humana.
+- Música inédita Newer Wave 148–174 s, Voltaic 182–196 s, Neon 40–47 y 248–255,1666667 s; licencias, fuente y hashes en créditos. MP4 SHA ec2221bbd0565e2e1358bfc1d58eae45c694944c8b6dff3da5b34c4a6121debb, 1.780.159 bytes.

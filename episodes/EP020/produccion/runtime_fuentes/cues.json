@@ -11,8 +11,8 @@
   },
   {
     "scene": 2,
-    "text": "Un sistema disponible puede seguir funcionando y dar una orden incorrecta.",
-    "spoken": "Un sistema disponible puede seguir funcionando y dar una orden incorrecta."
+    "text": "Un equipo puede estar funcionando y fallar al dar una orden.",
+    "spoken": "Un equipo puede estar funcionando y fallar al dar una orden."
   },
   {
     "scene": 2,
@@ -26,8 +26,8 @@
   },
   {
     "scene": 3,
-    "text": "En este ejemplo, medir toma veinte milisegundos, calcular diez y actuar cinco.",
-    "spoken": "En este ejemplo, medir toma veinte milisegundos, calcular diez y actuar cinco."
+    "text": "Medir demora veinte, calcular diez y actuar cinco.",
+    "spoken": "Medir demora veinte, calcular diez y actuar cinco."
   },
   {
     "scene": 3,

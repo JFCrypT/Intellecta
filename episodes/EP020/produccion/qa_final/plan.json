@@ -1,0 +1,305 @@
+{
+  "duration_s": 54.166666666666664,
+  "frame_count": 1625,
+  "music_source_sections": [
+    {
+      "title": "Newer Wave",
+      "author": "Kevin MacLeod",
+      "source_sha256": "ba5ae64c93e83b66c978db7f97952e996603175832c242d51ba8f5953e761e77",
+      "source_start_s": 148,
+      "source_end_s": 174.0
+    },
+    {
+      "title": "Voltaic",
+      "author": "Kevin MacLeod",
+      "source_sha256": "98d6a79a8577c17648ffa533ab213f709005c3a3a51c32e2ad8bd38eb361b5df",
+      "source_start_s": 182,
+      "source_end_s": 196.0
+    },
+    {
+      "title": "Neon",
+      "author": "Scott Buckley",
+      "source_sha256": "3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59",
+      "source_start_s": 40,
+      "source_end_s": 47.0
+    },
+    {
+      "title": "Neon",
+      "author": "Scott Buckley",
+      "source_sha256": "3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59",
+      "source_start_s": 248,
+      "source_end_s": 255.16666666666666
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 129,
+      "voice_start_s": 0.06,
+      "voice_end_s": 4.18,
+      "text": "Una fábrica necesita proteger sus datos sin perder el control de sus procesos.",
+      "sha256": "e18086b6061e057b96322695ce9dc0c130eef5b3777de94f300d8572cf398f69"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 129,
+      "last_frame_exclusive": 227,
+      "voice_start_s": 4.359999999999999,
+      "voice_end_s": 7.34,
+      "text": "¿Por qué no alcanza con copiar las medidas de una oficina?",
+      "sha256": "9fbd1474584998bd4b97112dcf528980eb1dcc01685a72a45d89857f6046281d"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 227,
+      "last_frame_exclusive": 335,
+      "voice_start_s": 7.626666666666666,
+      "voice_end_s": 11.066666666666666,
+      "text": "Un equipo puede estar funcionando y fallar al dar una orden.",
+      "sha256": "8109935e605eacd46c5df12c85182aabd473084a551ae729b01ecf715fb70ded"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 335,
+      "last_frame_exclusive": 468,
+      "voice_start_s": 11.226666666666667,
+      "voice_end_s": 15.366666666666667,
+      "text": "También debemos evitar daños a personas, equipos y ambiente.",
+      "sha256": "fc3eefdc6477c4f0edf3a300e21a402a7c7d36fa9861e92d0e87206adea1e06f"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 468,
+      "last_frame_exclusive": 566,
+      "voice_start_s": 15.66,
+      "voice_end_s": 18.74,
+      "text": "El tiempo de respuesta de un lazo tiene un límite.",
+      "sha256": "276953f2aa094b1ff569309846caf8747d79f0711384f0861ca6d8298f65ee4c"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 566,
+      "last_frame_exclusive": 677,
+      "voice_start_s": 18.926666666666666,
+      "voice_end_s": 22.46666666666667,
+      "text": "Medir demora veinte, calcular diez y actuar cinco.",
+      "sha256": "825fae06fa70f3868eacdb21130dfe93765e5f704bdaa27979a20d09b2e94131"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 677,
+      "last_frame_exclusive": 763,
+      "voice_start_s": 22.626666666666665,
+      "voice_end_s": 25.306666666666665,
+      "text": "Son treinta y cinco milisegundos en total.",
+      "sha256": "4846e2d6529cba84c002e1ba04d66b3b29c520129764451ce98991858bd19631"
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 763,
+      "last_frame_exclusive": 879,
+      "voice_start_s": 25.493333333333332,
+      "voice_end_s": 29.053333333333335,
+      "text": "Si el plazo es de cuarenta, quedan cinco milisegundos de margen.",
+      "sha256": "6fcd04197b436f059a4ab043c6cc4badcc0b54a2639ebd551e4299f62b934587"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 879,
+      "last_frame_exclusive": 993,
+      "voice_start_s": 29.36,
+      "voice_end_s": 33.0,
+      "text": "Además, conviven equipos y programas de distintas generaciones.",
+      "sha256": "ca6a81f88a1f8b8c825f0f5fc8326bc3e7f0ad7a7f6643c675592d1d536be2f9"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 993,
+      "last_frame_exclusive": 1110,
+      "voice_start_s": 33.160000000000004,
+      "voice_end_s": 36.760000000000005,
+      "text": "Hay que comprobar la compatibilidad antes de instalar una actualización.",
+      "sha256": "b9797718aa2f395483abb2dc0ccc2c4801b7775fe9ddd9d11356169a0bb490e9"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1110,
+      "last_frame_exclusive": 1249,
+      "voice_start_s": 37.06,
+      "voice_end_s": 41.519999999999996,
+      "text": "No se trata de evitar las actualizaciones, sino de gestionar los cambios.",
+      "sha256": "2579340428f72ff216eeb9a5ad72d7d0a86c7c7d4a238e8a2782716e87ac1876"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1249,
+      "last_frame_exclusive": 1387,
+      "voice_start_s": 41.693333333333335,
+      "voice_end_s": 45.99333333333333,
+      "text": "Evaluamos riesgos, hacemos pruebas y acordamos una ventana con operación.",
+      "sha256": "1158f1d346dfe9a0a59d25de9e0fb318b7391017486af5625bb5af79b2145a5e"
+    },
+    {
+      "cue": 13,
+      "scene": 6,
+      "first_frame": 1387,
+      "last_frame_exclusive": 1509,
+      "voice_start_s": 46.29333333333334,
+      "voice_end_s": 50.17333333333333,
+      "text": "El inventario y los respaldos verificables son parte de la protección.",
+      "sha256": "7643ae1c20b9b684ff38ff3914642c8631d2b47ecf1b864fb7924c3f3ed5c98e"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1509,
+      "last_frame_exclusive": 1625,
+      "voice_start_s": 50.36,
+      "voice_end_s": 53.919999999999995,
+      "text": "Y debemos probar que podemos recuperar el sistema de manera segura.",
+      "sha256": "505afbfd5f9ec4cde1f3be98f4909c5fe4388622067e6a3f8f596e995fda2fbc"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 129,
+      "lines": [
+        "Una fábrica necesita proteger sus datos",
+        "sin perder el control de sus procesos."
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 129,
+      "last_frame_exclusive": 227,
+      "lines": [
+        "¿Por qué no alcanza con copiar",
+        "las medidas de una oficina?"
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 227,
+      "last_frame_exclusive": 335,
+      "lines": [
+        "Un equipo puede estar funcionando",
+        "y fallar al dar una orden."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 335,
+      "last_frame_exclusive": 468,
+      "lines": [
+        "También debemos evitar daños a",
+        "personas, equipos y ambiente."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 468,
+      "last_frame_exclusive": 566,
+      "lines": [
+        "El tiempo de respuesta",
+        "de un lazo tiene un límite."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 566,
+      "last_frame_exclusive": 677,
+      "lines": [
+        "Medir demora veinte,",
+        "calcular diez y actuar cinco."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 677,
+      "last_frame_exclusive": 763,
+      "lines": [
+        "Son treinta y cinco milisegundos en total."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 763,
+      "last_frame_exclusive": 879,
+      "lines": [
+        "Si el plazo es de cuarenta,",
+        "quedan cinco milisegundos de margen."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 879,
+      "last_frame_exclusive": 993,
+      "lines": [
+        "Además, conviven equipos y programas",
+        "de distintas generaciones."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 993,
+      "last_frame_exclusive": 1110,
+      "lines": [
+        "Hay que comprobar la compatibilidad",
+        "antes de instalar una actualización."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1110,
+      "last_frame_exclusive": 1249,
+      "lines": [
+        "No se trata de evitar las actualizaciones,",
+        "sino de gestionar los cambios."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1249,
+      "last_frame_exclusive": 1387,
+      "lines": [
+        "Evaluamos riesgos, hacemos pruebas",
+        "y acordamos una ventana con operación."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1387,
+      "last_frame_exclusive": 1509,
+      "lines": [
+        "El inventario y los respaldos",
+        "verificables son parte de la protección."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1509,
+      "last_frame_exclusive": 1625,
+      "lines": [
+        "Y debemos probar que podemos",
+        "recuperar el sistema de manera segura."
+      ],
+      "cue": 14
+    }
+  ]
+}
