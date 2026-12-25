@@ -15,6 +15,7 @@ def normalize(s):
  s=re.sub(r"\b0[,.]5\b","cero coma cinco",s)
  s=' '.join(re.findall(r'[a-z0-9]+',s))
  for a,b in [('0','cero'),('1','uno'),('2','dos'),('4','cuatro'),('5','cinco'),('16','dieciseis'),('rungekutta','runge kutta')]:s=re.sub(r'\b'+a+r'\b',b,s)
+ s=re.sub(r'\brunge kuta\b','runge kutta',s) # homofonía ortográfica de apellido; no sustituye términos.
  return s
 
 probe=json.loads(cmd(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(vid)]))

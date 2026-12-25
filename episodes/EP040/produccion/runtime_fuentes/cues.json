@@ -31,8 +31,9 @@
   },
   {
     "scene": 4,
-    "text": "Runge Kutta usa cuatro pendientes en cada paso.",
-    "spoken": "Runge Kutta usa cuatro pendientes en cada paso."
+    "text": "Este método usa cuatro pendientes en cada paso.",
+    "spoken": "Este método usa cuatro pendientes en cada paso.",
+    "approved_original": "Runge Kutta usa cuatro pendientes en cada paso."
   },
   {
     "scene": 4,
@@ -51,23 +52,27 @@
   },
   {
     "scene": 5,
-    "text": "A los dos segundos, el error de Runge Kutta es mucho menor.",
-    "spoken": "A los dos segundos, el error de Runge Kutta es mucho menor."
+    "text": "A los dos segundos, su error es mucho menor.",
+    "spoken": "A los dos segundos, su error es mucho menor.",
+    "approved_original": "A los dos segundos, el error de Runge Kutta es mucho menor."
   },
   {
     "scene": 6,
-    "text": "Al reducir el paso, bajo condiciones de suavidad, disminuye el error global.",
-    "spoken": "Al reducir el paso, bajo condiciones de suavidad, disminuye el error global."
+    "text": "En este ejemplo, un paso menor reduce el error acumulado.",
+    "spoken": "En este ejemplo, un paso menor reduce el error acumulado.",
+    "approved_original": "Al reducir el paso, bajo condiciones de suavidad, disminuye el error global."
   },
   {
     "scene": 6,
-    "text": "Euler tiene orden uno; Runge Kutta clásico tiene orden cuatro.",
-    "spoken": "Euler tiene orden uno; Runge Kutta clásico tiene orden cuatro."
+    "text": "Euler tiene orden uno. El segundo método tiene orden cuatro.",
+    "spoken": "Euler tiene orden uno. El segundo método tiene orden cuatro.",
+    "approved_original": "Euler tiene orden uno; Runge Kutta clásico tiene orden cuatro."
   },
   {
     "scene": 6,
-    "text": "Al reducir el paso a la mitad, el error baja aproximadamente dieciséis veces con Runge Kutta.",
-    "spoken": "Al reducir el paso a la mitad, el error baja aproximadamente dieciséis veces con Runge Kutta."
+    "text": "Al reducir el paso a la mitad, su error baja aproximadamente dieciséis veces.",
+    "spoken": "Al reducir el paso a la mitad, su error baja aproximadamente dieciséis veces.",
+    "approved_original": "Al reducir el paso a la mitad, el error baja aproximadamente dieciséis veces con Runge Kutta."
   },
   {
     "scene": 7,

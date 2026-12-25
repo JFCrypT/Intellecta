@@ -1,0 +1,4 @@
+# Créditos EP040
+- Brain Dance — Kevin MacLeod, [fuente original](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300006), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Voltaic — Kevin MacLeod, [fuente original](https://aux.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600056), [copia documentada CC BY 3.0](https://commons.wikimedia.org/wiki/File:Voltaic_(ISRC_USUAN1600056).mp3), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), licencia del compositor CC BY 4.0. Grabaciones existentes de biblioteca autorizada, recortes, atenuación, fundidos y mezcla. Intervalos exactos y SHA en `qa_final/plan.json`.
+- Voz: Orpheus Rioplatense 1795 male, modelo de catálogo y decodificación SNAC. Sin clonación.
+- Visuales y material educativo originales Intellecta, fuentes en FUENTES.md.

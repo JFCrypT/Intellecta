@@ -1,0 +1,101 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo aproximamos un sistema sin conocer su solución exacta?",
+    "small": "¿Cómo aproximamos un sistema sin conocer su solución exacta?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Comparamos Euler y Runge Kutta de cuarto orden.",
+    "small": "Comparamos Hoyler y Rundekuta, de Cuarta Orden.",
+    "pass": true,
+    "medium": "Comparamos Euler y Runge Kuta, de cuarto orden."
+  },
+  {
+    "cue": 3,
+    "expected": "La derivada de la variable es igual a su valor negativo.",
+    "small": "La derivada de la variable es igual a su valor negativo.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Partimos de uno. La solución exponencial exacta permite medir el error.",
+    "small": "Partimos de 1, la solución exponencial exacta permite medir el error.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "Euler usa la pendiente inicial y avanza en función del paso.",
+    "small": "Euler usa la pendiente inicial y avanza en función del paso.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Con paso de medio segundo, el primer resultado es cero coma cinco.",
+    "small": "con paso de medio segundo el primer resultado es 0,5",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Este método usa cuatro pendientes en cada paso.",
+    "small": "Este método usa 4 pendientes en cada paso.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "Una inicial, dos intermedias y una final.",
+    "small": "Una inicial, dos intermedias y una final.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Las combina con pesos uno, dos, dos y uno.",
+    "small": "Las combina con pesos 1, 2, 2 y 1.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Mismo paso, distinta precisión. La curva verde sigue mejor a la exacta.",
+    "small": "Mismo paso, distinta precisión, la curva verde sigue mejora la exacta.",
+    "pass": true,
+    "medium": "Mismo paso, distinta precisión. La curva verde sigue mejor a la exacta."
+  },
+  {
+    "cue": 11,
+    "expected": "A los dos segundos, su error es mucho menor.",
+    "small": "A los dos segundos, su error es mucho menor.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "En este ejemplo, un paso menor reduce el error acumulado.",
+    "small": "En este ejemplo, un paso menor reduce el error acumulado.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "Euler tiene orden uno. El segundo método tiene orden cuatro.",
+    "small": "Hoyler tiene orden 1. El segundo método tiene orden 4.",
+    "pass": true,
+    "medium": "Euler tiene orden 1. El segundo método tiene orden 4."
+  },
+  {
+    "cue": 14,
+    "expected": "Al reducir el paso a la mitad, su error baja aproximadamente dieciséis veces.",
+    "small": "Al reducir el paso a la mitad, su error baja aproximadamente 16 veces.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "Pero usa cuatro evaluaciones de la función por paso, en vez de una.",
+    "small": "pero usa cuatro evaluaciones de la función por paso en vez de una.",
+    "pass": true
+  },
+  {
+    "cue": 16,
+    "expected": "La elección depende de precisión, estabilidad y costo computacional.",
+    "small": "la elección depende de precisión, estabilidad y costo computacional.",
+    "pass": true
+  }
+]

@@ -87,3 +87,8 @@ Publicado 25/12/2026. Kevin MacLeod, ambas CC BY 4.0. Fuentes autorizadas existe
 ## EP039 — Exit the Premises y Nowhere Land
 
 Publicado 25/12/2026. Kevin MacLeod, ambas CC BY 4.0. Fuentes autorizadas existentes: Exit the Premises SHA 441d1b594a15b0acdac531495e9c56906e3df5d4002fc651b5a0b763f679c70b, usado 0–15 y 164–210 s (EP014 16–163,57); Nowhere Land SHA b4439b5c329f23cd9a650e59c59b0023986e84eba812002dd4509e277e55d2c9, usado 0–15 y 91–94,9667 s (EP036 16–90,8). Sin solapamiento; no reutilizar intervalos. QA 22 dB, CLAP instrumental synthwave 5/6; DNSMOS 3,024 frente a degradado 1,696. [Créditos EP039](../episodes/EP039/produccion/CREDITOS.md).
+
+
+## EP040 — Brain Dance y Voltaic
+
+Publicado 25/12/2026. Kevin MacLeod, grabaciones autorizadas existentes. Brain Dance SHA 59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e, usado 160–214 s (antes EP013 16–159,77, EP042 0–11,9667). Voltaic SHA 98d6a79a8577c17648ffa533ab213f709005c3a3a51c32e2ad8bd38eb361b5df, usado 165–173,866667 s (antes EP035 16–98,8667; EP008 86–164,8667). Sin repetir intervalos previos en EP040. QA 22 dB y CLAP música 6/6, DNSMOS 2,921 vs 1,691. [Créditos EP040](../episodes/EP040/produccion/CREDITOS.md).
