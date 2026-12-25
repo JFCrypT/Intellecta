@@ -1,7 +1,7 @@
 {
   "version": "v3.0",
   "fecha": "24/12/2026",
-  "status": "presentado_pendiente_aprobacion_explicita",
+  "status": "aprobado_explicito_para_produccion_secuencial",
   "replaces": "v2.0, nuevas correcciones solicitadas 24/12/2026 22:32 AR",
   "video_frames": 224,
   "frames_with_equations": 175,
@@ -41,7 +41,7 @@
       "pdf_sha256": "fe3b9782cddcbb824ff11a3e9e080ba135e40c14c79e74a2ea131698d5ca1095",
       "pdf_bytes": 3573680,
       "pages": 22,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP042",
@@ -210,7 +210,7 @@
       "pdf_sha256": "60f004246ace56c274a28197391245ef76e195272c29382452934711294cb901",
       "pdf_bytes": 2673938,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP009",
@@ -351,7 +351,7 @@
       "pdf_sha256": "a7b9d072ac168037588ef1ba8c1a20a14253866520f1b2e89dd1c097e1d74529",
       "pdf_bytes": 2339769,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP022",
@@ -492,7 +492,7 @@
       "pdf_sha256": "db6b7047035d06a4259563015f868e2e67e3ad1ac4953e3abde3ff123e88dcf3",
       "pdf_bytes": 2681714,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP025",
@@ -634,7 +634,7 @@
       "pdf_sha256": "f3d3ec3027677c25e99e5beb40f8add89ccaac073ec264723434d0f8dac93d72",
       "pdf_bytes": 3179240,
       "pages": 20,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP028",
@@ -787,7 +787,7 @@
       "pdf_sha256": "0030304697d17b2bf219795560e892324342efa28e65274b6259eac24d8e1153",
       "pdf_bytes": 2665603,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP004",
@@ -928,7 +928,7 @@
       "pdf_sha256": "a05404851138d98a74ea3bae710d07714754e8bc1f3f6292ec64fa9fd9a03029",
       "pdf_bytes": 2116363,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP007",
@@ -1069,7 +1069,7 @@
       "pdf_sha256": "bf18482c54e267cc0f2a51471a9977cafb29b41c9f4a41a8284b41559ff3dab3",
       "pdf_bytes": 2238790,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP015",
@@ -1210,7 +1210,7 @@
       "pdf_sha256": "9d0560d4f892e6eaff2d5dbf5ee0fa7aa5778f7f30390c2008313408eca9bbf3",
       "pdf_bytes": 3070703,
       "pages": 19,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP018",
@@ -1358,7 +1358,7 @@
       "pdf_sha256": "90bb8c07e0ee2e9580d9c95e850e5352eb30a1a2717c49e41a22c3722b1a9102",
       "pdf_bytes": 2899504,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP033",
@@ -1499,7 +1499,7 @@
       "pdf_sha256": "886c1b82614b837fa27bb53cd360f1af492b63eeb2e5adbb3d2d658eefe47af6",
       "pdf_bytes": 3148235,
       "pages": 20,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP045",
@@ -1655,7 +1655,7 @@
       "pdf_sha256": "94654a5c4e6a7f0bdf80d93f97afb15237b68e4f22f52f039ddcee6c88e708ca",
       "pdf_bytes": 3229679,
       "pages": 24,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "aprobado_visual_para_produccion",
       "frames": [
         {
           "episode": "EP048",
@@ -2200,5 +2200,11 @@
       "readback_images_exact": 17
     }
   ],
-  "fecha_presentacion_ar": "2026-12-24T22:40:39-03:00"
+  "fecha_presentacion_ar": "2026-12-24T22:40:39-03:00",
+  "aprobacion": {
+    "fecha_ar": "2026-12-24T23:32:42-03:00",
+    "decision": "Aprobar v3.0 y continuar",
+    "manifest_presentado_sha256": "a718b0aadcb9e949b55abaff76a1b24d0126528b64c75f5a5ca1bda33565543f",
+    "alcance": "36 videos de los doce ciclos + CS010 v1.3 + CS020; las fichas restantes sin cambios conservan su aprobación anterior. Autonomía de producción secuencial, QA, publicación y archivo."
+  }
 }

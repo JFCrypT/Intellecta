@@ -690,12 +690,68 @@
     "reserva_sha256": "50d116379a71867156dc197ebdc995a0949232b76a8d7b9e49f9c01df43d3677",
     "decision": "Aprobación expresa de las dos versiones corregidas y autorización de publicación inmediata."
   },
-  "excepciones_pendientes": [
-    {
-      "id": "CS010",
-      "version": "v1.3",
-      "estado": "requiere nueva aprobación visual",
-      "motivo": "notación de subíndices pedida 24/12 22:32 AR; aprobación histórica de v1.2 no cubre v1.3"
-    }
-  ]
+  "excepciones_pendientes": [],
+  "revision_v3_20261224": {
+    "aprobacion": {
+      "fecha_ar": "2026-12-24T23:32:42-03:00",
+      "decision": "Aprobar v3.0 y continuar",
+      "manifest_presentado_sha256": "a718b0aadcb9e949b55abaff76a1b24d0126528b64c75f5a5ca1bda33565543f",
+      "alcance": "36 videos de los doce ciclos + CS010 v1.3 + CS020; las fichas restantes sin cambios conservan su aprobación anterior. Autonomía de producción secuencial, QA, publicación y archivo."
+    },
+    "piezas": [
+      {
+        "id": "CS010",
+        "version": "v1.3",
+        "archivos": [
+          {
+            "nombre": "CS010_01.png",
+            "sha256": "a05cd3c7210a1879b2e58f323a16df3ea28ff3f079f2c37400ffde1be856bc44",
+            "bytes": 82993
+          },
+          {
+            "nombre": "CS010_02.png",
+            "sha256": "0e710b0075d4ded40ddcffb4fddaacbefff97861821e49a058ee291d7fcae7e2",
+            "bytes": 93844
+          }
+        ],
+        "estado": "candidata para nueva aprobación visual; no publicar",
+        "formato": "1080x1350 RGB PNG",
+        "auditoria": "Ver QA.md; revisión de notación t_ON/t_OFF"
+      },
+      {
+        "id": "CS020",
+        "version": "v2.0",
+        "archivos": [
+          {
+            "nombre": "CS020_01.png",
+            "sha256": "5098e6cc7d109db04d6b4a679293fe5866fbc355bb0e5c7e906fe3e6e4db8bb7",
+            "bytes": 84826
+          },
+          {
+            "nombre": "CS020_02.png",
+            "sha256": "aaf47fd8aa910836bd5f7a59e618effb30306fc8c012a1d58cea5006acb1bc9a",
+            "bytes": 79320
+          },
+          {
+            "nombre": "CS020_03.png",
+            "sha256": "ec031d5499e1ebc173fc936d43c2aa9ff58febc1f83f13ba9a89f178e56eab2d",
+            "bytes": 103830
+          },
+          {
+            "nombre": "CS020_04.png",
+            "sha256": "219ba55290e84b0521bc6385626b40e3c5b22ea863706fed7864df30d053e16f",
+            "bytes": 110609
+          },
+          {
+            "nombre": "CS020_05.png",
+            "sha256": "09766ac70d3523eb8e31906036c115d3759f951c9d0def3846da623c99322582",
+            "bytes": 102853
+          }
+        ],
+        "estado": "pendiente_aprobacion_visual",
+        "formato": "1080x1350 RGB PNG",
+        "auditoria": "QA.md y verificar.py"
+      }
+    ]
+  }
 }
