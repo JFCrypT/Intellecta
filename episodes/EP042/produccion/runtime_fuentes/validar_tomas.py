@@ -5,7 +5,7 @@ import numpy as np
 from faster_whisper import WhisperModel
 ROOT=Path(__file__).resolve().parents[4];base=ROOT/'build/EP042/voice'
 cues=json.loads((Path(__file__).parent/'cues.json').read_text())
-model=WhisperModel(str(ROOT/'build/voz/modelos/whisper-medium'),device='cpu',compute_type='int8',cpu_threads=7)
+model=WhisperModel(str(ROOT/'build/voz/modelos/whisper-medium'),device='cpu',compute_type='int8',cpu_threads=2)
 mapping={'aes':'a e ese','ecb':'e ce be','cbc':'ce be ce','cfb':'ce efe be','ofb':'o efe be','ctr':'ce te erre','gcm':'ge ce eme','xor':'equis or'}
 def norm(s):
  s=''.join(c for c in unicodedata.normalize('NFD',s.lower()) if not unicodedata.combining(c))

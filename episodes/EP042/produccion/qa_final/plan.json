@@ -1,0 +1,512 @@
+{
+  "duration_s": 89.96666666666667,
+  "frame_count": 2699,
+  "music_source_sections": [
+    {
+      "title": "Eighties Action",
+      "author": "Kevin MacLeod",
+      "source_sha256": "ae418a7f7e1b4ed77b0b3edb9ae416b34936777fd262e4c30cfe7483a8da45dd",
+      "source_start_s": 0,
+      "source_end_s": 29.0
+    },
+    {
+      "title": "Eighties Action",
+      "author": "Kevin MacLeod",
+      "source_sha256": "ae418a7f7e1b4ed77b0b3edb9ae416b34936777fd262e4c30cfe7483a8da45dd",
+      "source_start_s": 79,
+      "source_end_s": 99.0
+    },
+    {
+      "title": "Eighties Action",
+      "author": "Kevin MacLeod",
+      "source_sha256": "ae418a7f7e1b4ed77b0b3edb9ae416b34936777fd262e4c30cfe7483a8da45dd",
+      "source_start_s": 141,
+      "source_end_s": 170.0
+    },
+    {
+      "title": "Brain Dance",
+      "author": "Kevin MacLeod",
+      "source_sha256": "59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e",
+      "source_start_s": 0,
+      "source_end_s": 11.966666666666667
+    }
+  ],
+  "active_ratio_dB": 22.000003814697266,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 106,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.42,
+      "text": "AES cifra bloques de ciento veintiocho bits.",
+      "sha256": "5324dcdc467577514b000ff227f28ef6553e1f279d698cad6161dc183ad7c992"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 106,
+      "last_frame_exclusive": 193,
+      "voice_start_s": 3.5933333333333333,
+      "voice_end_s": 6.253333333333334,
+      "text": "¿Qué sucede cuando un mensaje contiene varios bloques?",
+      "sha256": "2aa043ac2b1990fa6ecbb5883f2971e482058c4dfd9b8b9b994a00a60fc9ffb3"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 193,
+      "last_frame_exclusive": 290,
+      "voice_start_s": 6.493333333333333,
+      "voice_end_s": 9.433333333333334,
+      "text": "El modo de operación determina cómo se relacionan.",
+      "sha256": "8c11b27fc8da597a15a615f63112ea691fdbfec5fc73d77997337102212fd118"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 290,
+      "last_frame_exclusive": 418,
+      "voice_start_s": 9.726666666666667,
+      "voice_end_s": 13.826666666666666,
+      "text": "En el modo del libro de códigos electrónicos, cada bloque se cifra por separado.",
+      "sha256": "3a5fa46a3eb02848627eeaf1cf6b5b8906c94ff6794effa059bda9449a4db913"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 418,
+      "last_frame_exclusive": 550,
+      "voice_start_s": 13.993333333333334,
+      "voice_end_s": 18.213333333333335,
+      "text": "Dos bloques iguales, con la misma clave, producen el mismo criptograma.",
+      "sha256": "3947bddc9399eea60f9f9d89f783f841bf8445e2d9d7140bbc062f05c1c49f4b"
+    },
+    {
+      "cue": 6,
+      "scene": 2,
+      "first_frame": 550,
+      "last_frame_exclusive": 614,
+      "voice_start_s": 18.39333333333333,
+      "voice_end_s": 20.23333333333333,
+      "text": "Así se revelan patrones.",
+      "sha256": "a21478a05f37642a9e55856f2675c531906e487d13600dd2a06eec3e8e678b90"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 614,
+      "last_frame_exclusive": 815,
+      "voice_start_s": 20.526666666666664,
+      "voice_end_s": 27.066666666666663,
+      "text": "El encadenamiento de bloques combina cada bloque mediante o exclusiva con el criptograma anterior, antes de cifrar.",
+      "sha256": "8b8ded49f3b944812e4cf8228c997491314c483d6280bebd31990986be38dbc1"
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 815,
+      "last_frame_exclusive": 940,
+      "voice_start_s": 27.226666666666667,
+      "voice_end_s": 31.086666666666666,
+      "text": "El primero usa un vector de inicialización imprevisible.",
+      "sha256": "8ab70056f16e98e69b0132304b232efd9467661d69540359e85354e57090c2bf"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 940,
+      "last_frame_exclusive": 1026,
+      "voice_start_s": 31.39333333333333,
+      "voice_end_s": 34.093333333333334,
+      "text": "La realimentación del cifrado cambia el orden.",
+      "sha256": "314fcc2bcfb03e4e1c44f8f0692510378e80134b2c99c8b235a708b7ae04ba87"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1026,
+      "last_frame_exclusive": 1251,
+      "voice_start_s": 34.260000000000005,
+      "voice_end_s": 41.6,
+      "text": "Cifra el vector de inicialización, hace una o exclusiva con el mensaje, y realimenta el criptograma.",
+      "sha256": "3b203ddc44bec4528fe25edb955631e4d6acb59f0730a208c4853aa6e9a4b06c"
+    },
+    {
+      "cue": 11,
+      "scene": 4,
+      "first_frame": 1251,
+      "last_frame_exclusive": 1321,
+      "voice_start_s": 41.760000000000005,
+      "voice_end_s": 43.800000000000004,
+      "text": "Vemos la versión de bloque completo.",
+      "sha256": "36e1e72dcef3cfe7f840df7cfec9488134907deb3d9cd8383f8477b7ae21f031"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1321,
+      "last_frame_exclusive": 1479,
+      "voice_start_s": 44.093333333333334,
+      "voice_end_s": 49.17333333333333,
+      "text": "El modo de realimentación de salida realimenta la salida de AES, no el criptograma.",
+      "sha256": "0a151b3059d23a7f2c0ef4cc5bacdd84c54808ed29814f6f7469c42ad8cdc18e"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1479,
+      "last_frame_exclusive": 1626,
+      "voice_start_s": 49.36,
+      "voice_end_s": 53.98,
+      "text": "Genera una secuencia independiente del mensaje, con un vector de inicialización único.",
+      "sha256": "9cd40a0f76d760048415bd8c69f1a08436089c8d1978537a926f0e44dd53b687"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1626,
+      "last_frame_exclusive": 1806,
+      "voice_start_s": 54.260000000000005,
+      "voice_end_s": 60.080000000000005,
+      "text": "El modo contador cifra un contador diferente por bloque y combina las salidas mediante o exclusiva.",
+      "sha256": "686c7ecb0a1ec116d6f848f65f901469ef8ca3d302a9ccf4df7408a22350b5a0"
+    },
+    {
+      "cue": 15,
+      "scene": 6,
+      "first_frame": 1806,
+      "last_frame_exclusive": 1875,
+      "voice_start_s": 60.260000000000005,
+      "voice_end_s": 62.400000000000006,
+      "text": "Puede procesar bloques en paralelo.",
+      "sha256": "1363c7ff05fc096fd727a6e7f17db6cb374105e79ac8c53ead8b2f5cb934a7bc"
+    },
+    {
+      "cue": 16,
+      "scene": 6,
+      "first_frame": 1875,
+      "last_frame_exclusive": 1983,
+      "voice_start_s": 62.56,
+      "voice_end_s": 65.88,
+      "text": "Nunca debe repetirse un contador bajo la misma clave.",
+      "sha256": "c6a58b9e6d789c459003115573de59db4f27905fb7f08bbb811d4d4d1743146d"
+    },
+    {
+      "cue": 17,
+      "scene": 7,
+      "first_frame": 1983,
+      "last_frame_exclusive": 2057,
+      "voice_start_s": 66.16,
+      "voice_end_s": 68.46,
+      "text": "Pero ocultar los datos no basta.",
+      "sha256": "06cd1bd80a1b8313dbb2651c456c9cce44a4f0ee3b9d896cdb53e5d2a7910cf4"
+    },
+    {
+      "cue": 18,
+      "scene": 7,
+      "first_frame": 2057,
+      "last_frame_exclusive": 2209,
+      "voice_start_s": 68.62666666666667,
+      "voice_end_s": 73.50666666666666,
+      "text": "El modo Galois contador combina cifrado por contador con autenticación.",
+      "sha256": "461f2533550e5daa1f1ef4dd3ceedcb598d31c5db1133ac3de90cdb2802acd3e"
+    },
+    {
+      "cue": 19,
+      "scene": 7,
+      "first_frame": 2209,
+      "last_frame_exclusive": 2320,
+      "voice_start_s": 73.69333333333334,
+      "voice_end_s": 77.09333333333333,
+      "text": "El receptor comprueba una etiqueta antes de aceptar los datos.",
+      "sha256": "b90711c7b99542674234177965d761d8a4f0492ef4e1f513d06b6651479f8f2b"
+    },
+    {
+      "cue": 20,
+      "scene": 8,
+      "first_frame": 2320,
+      "last_frame_exclusive": 2500,
+      "voice_start_s": 77.39333333333333,
+      "voice_end_s": 83.21333333333332,
+      "text": "Los valores de inicialización tienen una función definida, no son perturbaciones del mensaje.",
+      "sha256": "caf6dabe4839a6f0cff94fb1f98b7654c5dd632acda84b2c64c6161371ec02c7"
+    },
+    {
+      "cue": 21,
+      "scene": 8,
+      "first_frame": 2500,
+      "last_frame_exclusive": 2559,
+      "voice_start_s": 83.39333333333333,
+      "voice_end_s": 84.93333333333332,
+      "text": "Respetá sus requisitos.",
+      "sha256": "ae49fb6b587dd3d7c8369266b422fb91ca884bde31d0cccf3e11f3abcaf8e676"
+    },
+    {
+      "cue": 22,
+      "scene": 8,
+      "first_frame": 2559,
+      "last_frame_exclusive": 2699,
+      "voice_start_s": 85.36,
+      "voice_end_s": 89.74,
+      "text": "En aplicaciones nuevas, preferí cifrado autenticado y bibliotecas verificadas.",
+      "sha256": "f1f0ccb7f1a49080dbdf20ecf6d31a0563fb2aee01a606e19775cb495cf2e046"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 106,
+      "lines": [
+        "AES cifra bloques",
+        "de ciento veintiocho bits."
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 106,
+      "last_frame_exclusive": 193,
+      "lines": [
+        "¿Qué sucede cuando un mensaje",
+        "contiene varios bloques?"
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 193,
+      "last_frame_exclusive": 290,
+      "lines": [
+        "El modo de operación",
+        "determina cómo se relacionan."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 290,
+      "last_frame_exclusive": 363,
+      "lines": [
+        "En el modo del libro",
+        "de códigos electrónicos,"
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 363,
+      "last_frame_exclusive": 418,
+      "lines": [
+        "cada bloque se cifra por separado."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 418,
+      "last_frame_exclusive": 550,
+      "lines": [
+        "Dos bloques iguales, con la misma clave,",
+        "producen el mismo criptograma."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 550,
+      "last_frame_exclusive": 614,
+      "lines": [
+        "Así se revelan patrones."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 614,
+      "last_frame_exclusive": 714,
+      "lines": [
+        "El encadenamiento de bloques",
+        "combina cada bloque mediante"
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 714,
+      "last_frame_exclusive": 815,
+      "lines": [
+        "o exclusiva con el criptograma",
+        "anterior, antes de cifrar."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 815,
+      "last_frame_exclusive": 940,
+      "lines": [
+        "El primero usa un vector",
+        "de inicialización imprevisible."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 940,
+      "last_frame_exclusive": 1026,
+      "lines": [
+        "La realimentación",
+        "del cifrado cambia el orden."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1026,
+      "last_frame_exclusive": 1103,
+      "lines": [
+        "Cifra el vector de inicialización,"
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1103,
+      "last_frame_exclusive": 1251,
+      "lines": [
+        "hace una o exclusiva con el mensaje,",
+        "y realimenta el criptograma."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1251,
+      "last_frame_exclusive": 1321,
+      "lines": [
+        "Vemos la versión de bloque completo."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1321,
+      "last_frame_exclusive": 1410,
+      "lines": [
+        "El modo de realimentación",
+        "de salida realimenta"
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1410,
+      "last_frame_exclusive": 1479,
+      "lines": [
+        "la salida de AES, no el criptograma."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1479,
+      "last_frame_exclusive": 1560,
+      "lines": [
+        "Genera una secuencia",
+        "independiente del mensaje,"
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1560,
+      "last_frame_exclusive": 1626,
+      "lines": [
+        "con un vector de inicialización único."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1626,
+      "last_frame_exclusive": 1707,
+      "lines": [
+        "El modo contador cifra",
+        "un contador diferente"
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1707,
+      "last_frame_exclusive": 1806,
+      "lines": [
+        "por bloque y combina las salidas",
+        "mediante o exclusiva."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1806,
+      "last_frame_exclusive": 1875,
+      "lines": [
+        "Puede procesar bloques en paralelo."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1875,
+      "last_frame_exclusive": 1983,
+      "lines": [
+        "Nunca debe repetirse",
+        "un contador bajo la misma clave."
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 1983,
+      "last_frame_exclusive": 2057,
+      "lines": [
+        "Pero ocultar los datos no basta."
+      ],
+      "cue": 17
+    },
+    {
+      "first_frame": 2057,
+      "last_frame_exclusive": 2209,
+      "lines": [
+        "El modo Galois contador combina",
+        "cifrado por contador con autenticación."
+      ],
+      "cue": 18
+    },
+    {
+      "first_frame": 2209,
+      "last_frame_exclusive": 2320,
+      "lines": [
+        "El receptor comprueba una etiqueta",
+        "antes de aceptar los datos."
+      ],
+      "cue": 19
+    },
+    {
+      "first_frame": 2320,
+      "last_frame_exclusive": 2414,
+      "lines": [
+        "Los valores de inicialización",
+        "tienen una función"
+      ],
+      "cue": 20
+    },
+    {
+      "first_frame": 2414,
+      "last_frame_exclusive": 2500,
+      "lines": [
+        "definida,",
+        "no son perturbaciones del mensaje."
+      ],
+      "cue": 20
+    },
+    {
+      "first_frame": 2500,
+      "last_frame_exclusive": 2559,
+      "lines": [
+        "Respetá sus requisitos."
+      ],
+      "cue": 21
+    },
+    {
+      "first_frame": 2559,
+      "last_frame_exclusive": 2699,
+      "lines": [
+        "En aplicaciones nuevas, preferí cifrado",
+        "autenticado y bibliotecas verificadas."
+      ],
+      "cue": 22
+    }
+  ]
+}

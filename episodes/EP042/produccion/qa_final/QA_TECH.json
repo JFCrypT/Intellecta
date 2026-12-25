@@ -1,0 +1,168 @@
+{
+  "duration_s": 89.96666666666667,
+  "frame_count": 2699,
+  "bytes": 3082982,
+  "sha256": "c64f5c866181d3e4de56a2644e9dba6e6622f5b91980974f8e52aad9665e1568",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22.000003814697266,
+  "loudness": {
+    "input_i": "-20.21",
+    "input_tp": "-1.95",
+    "input_lra": "2.90",
+    "input_thresh": "-30.60",
+    "output_i": "-16.90",
+    "output_tp": "-1.50",
+    "output_lra": "2.80",
+    "output_thresh": "-27.27",
+    "normalization_type": "dynamic",
+    "target_offset": "0.90"
+  },
+  "max_cps": 18.620689655172413,
+  "min_cue_sec": 1.8333333333333333,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999062478229171
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999400370110362
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999681401160865
+    },
+    {
+      "cue": 4,
+      "correlation": 0.999979778495762
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999520247220888
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999179458181215
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999572680588569
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999239613326637
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999375013550903
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999223272559606
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999522119906123
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999397588236589
+    },
+    {
+      "cue": 13,
+      "correlation": 0.999963462965749
+    },
+    {
+      "cue": 14,
+      "correlation": 0.9999431767722516
+    },
+    {
+      "cue": 15,
+      "correlation": 0.9999796234641957
+    },
+    {
+      "cue": 16,
+      "correlation": 0.9999443526027769
+    },
+    {
+      "cue": 17,
+      "correlation": 0.9999525144573539
+    },
+    {
+      "cue": 18,
+      "correlation": 0.9999401622953558
+    },
+    {
+      "cue": 19,
+      "correlation": 0.9999174035108904
+    },
+    {
+      "cue": 20,
+      "correlation": 0.9999394654181679
+    },
+    {
+      "cue": 21,
+      "correlation": 0.9999290796717768
+    },
+    {
+      "cue": 22,
+      "correlation": 0.9999612219136981
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "b07b4a8cbd7217e6fd31d729a1e4ec1b7a6ece5e96799bf23b7a4eb0ec570403",
+      "decoded_mae": 1.2830238342285156
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "377b8a7cfaaf7a5c9b22eda1aab5d81330a269be201ae2a8bd4309c842f56f40",
+      "decoded_mae": 1.1847012042999268
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "3c7867e838051a1c6ac4c4ed47e4d671a5b9f4933a2bc9415545359ccee169d6",
+      "decoded_mae": 1.2624369859695435
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "90b7d7dc1567471bf2043f80f2830b37c53189a541578ce8d8b63862f9a06916",
+      "decoded_mae": 1.2802499532699585
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "22542aae449e6d15ef1e7aaeb0f0d83e1ee6a68a62a44e5342aa54159c551418",
+      "decoded_mae": 1.2847342491149902
+    },
+    {
+      "scene": 6,
+      "approved_sha256": "088c48f4d1f1753e68373c706e1e4aeb86212c01550bcdf5c4ed75ba43946151",
+      "decoded_mae": 1.259268045425415
+    },
+    {
+      "scene": 7,
+      "approved_sha256": "65462f21bea6be6ad515f4ab1b4e51fe7696bd56a98be6b5bbbda30a265666ab",
+      "decoded_mae": 1.5462828874588013
+    },
+    {
+      "scene": 8,
+      "approved_sha256": "ea05b87846c38cc97020837f4818d592829e3d8783d1c7a8ff32491a4eae6a95",
+      "decoded_mae": 1.384554386138916
+    }
+  ],
+  "asr_verified": 22,
+  "asr_total": 22,
+  "status": "PASS",
+  "perceptual": {
+    "clap_mix_male_narrator_electronic": "6/6",
+    "clap_music_genre_comparison": "6/6 synthwave highest among three instrumental genres; 4/6 across all labels, two false speech-like classifications in known music-only stem; not human listening",
+    "dnsmos_mix_ovrl": 2.997333,
+    "dnsmos_degraded": 1.698231,
+    "f0_median_range_hz": [
+      96.21957,
+      134.11929
+    ],
+    "limitations": "Automated QA without human listening; no certification of accent."
+  }
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "cue": 1,
+    "expected": "AES cifra bloques de ciento veintiocho bits.",
+    "small": "AES Cifra Bloques de 128 bits.",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "¿Qué sucede cuando un mensaje contiene varios bloques?",
+    "small": "¿Qué sucede cuando un mensaje contiene varios bloques?",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "El modo de operación determina cómo se relacionan.",
+    "small": "el modo de operación determina cómo se relacionan.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "En el modo del libro de códigos electrónicos, cada bloque se cifra por separado.",
+    "small": "En el modo del libro de códigos electrónicos, cada bloque se cifra por separado.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "Dos bloques iguales, con la misma clave, producen el mismo criptograma.",
+    "small": "Dos bloques iguales, con la misma clave, producen el mismo criptograma.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Así se revelan patrones.",
+    "small": "Así se revelan patrones.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "El encadenamiento de bloques combina cada bloque mediante o exclusiva con el criptograma anterior, antes de cifrar.",
+    "small": "El encadenamiento de bloques combina cada bloque mediante o exclusiva con el criptograma anterior antes de cifrar.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "El primero usa un vector de inicialización imprevisible.",
+    "small": "El primero usa un vector de inicialización imprevisible.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "La realimentación del cifrado cambia el orden.",
+    "small": "La realimentación del cifrado cambia el orden.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Cifra el vector de inicialización, hace una o exclusiva con el mensaje, y realimenta el criptograma.",
+    "small": "cifra el vector de inicialización. Hace una o exclusiva con el mensaje y reanimenta el criptograma.",
+    "pass": true,
+    "medium": "Cifra el vector de inicialización, hace una o exclusiva con el mensaje y realimenta el criptograma."
+  },
+  {
+    "cue": 11,
+    "expected": "Vemos la versión de bloque completo.",
+    "small": "Vemos la versión de bloque completo.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "El modo de realimentación de salida realimenta la salida de AES, no el criptograma.",
+    "small": "El modo de realimentación de salida realimenta la salida de AES, no el tritograma.",
+    "pass": true,
+    "medium": "El modo de realimentación de salida realimenta la salida de AES, no el criptograma."
+  },
+  {
+    "cue": 13,
+    "expected": "Genera una secuencia independiente del mensaje, con un vector de inicialización único.",
+    "small": "genera una secuencia independiente del mensaje, con un vector de inicialización onico.",
+    "pass": true,
+    "medium": "genera una secuencia independiente del mensaje con un vector de inicialización único."
+  },
+  {
+    "cue": 14,
+    "expected": "El modo contador cifra un contador diferente por bloque y combina las salidas mediante o exclusiva.",
+    "small": "El modo contador cifra un contador diferente por bloque y combina las salidas mediante o exclusiva.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "Puede procesar bloques en paralelo.",
+    "small": "puede procesar bloques en paralelo.",
+    "pass": true
+  },
+  {
+    "cue": 16,
+    "expected": "Nunca debe repetirse un contador bajo la misma clave.",
+    "small": "Nunca debe repetirse un contador bajo la misma clave.",
+    "pass": true
+  },
+  {
+    "cue": 17,
+    "expected": "Pero ocultar los datos no basta.",
+    "small": "Pero ocultar los datos no basta.",
+    "pass": true
+  },
+  {
+    "cue": 18,
+    "expected": "El modo Galois contador combina cifrado por contador con autenticación.",
+    "small": "El modo Galois Contador combina cifrado por contador con autenticación.",
+    "pass": true
+  },
+  {
+    "cue": 19,
+    "expected": "El receptor comprueba una etiqueta antes de aceptar los datos.",
+    "small": "El receptor comprueba una etiqueta antes de aceptar los datos.",
+    "pass": true
+  },
+  {
+    "cue": 20,
+    "expected": "Los valores de inicialización tienen una función definida, no son perturbaciones del mensaje.",
+    "small": "Los valores de inicialización tienen una función definida. No son perturbaciones del mensaje.",
+    "pass": true
+  },
+  {
+    "cue": 21,
+    "expected": "Respetá sus requisitos.",
+    "small": "Respeta sus requisitos.",
+    "pass": true
+  },
+  {
+    "cue": 22,
+    "expected": "En aplicaciones nuevas, preferí cifrado autenticado y bibliotecas verificadas.",
+    "small": "En aplicaciones nuevas, preferí cifrado autenticado y bibliotecas verificadas.",
+    "pass": true
+  }
+]

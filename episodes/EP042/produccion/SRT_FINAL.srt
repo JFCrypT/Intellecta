@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:03,533
+AES cifra bloques
+de ciento veintiocho bits.
+
+2
+00:00:03,533 --> 00:00:06,433
+¿Qué sucede cuando un mensaje
+contiene varios bloques?
+
+3
+00:00:06,433 --> 00:00:09,667
+El modo de operación
+determina cómo se relacionan.
+
+4
+00:00:09,667 --> 00:00:12,100
+En el modo del libro
+de códigos electrónicos,
+
+5
+00:00:12,100 --> 00:00:13,933
+cada bloque se cifra por separado.
+
+6
+00:00:13,933 --> 00:00:18,333
+Dos bloques iguales, con la misma clave,
+producen el mismo criptograma.
+
+7
+00:00:18,333 --> 00:00:20,467
+Así se revelan patrones.
+
+8
+00:00:20,467 --> 00:00:23,800
+El encadenamiento de bloques
+combina cada bloque mediante
+
+9
+00:00:23,800 --> 00:00:27,167
+o exclusiva con el criptograma
+anterior, antes de cifrar.
+
+10
+00:00:27,167 --> 00:00:31,333
+El primero usa un vector
+de inicialización imprevisible.
+
+11
+00:00:31,333 --> 00:00:34,200
+La realimentación
+del cifrado cambia el orden.
+
+12
+00:00:34,200 --> 00:00:36,767
+Cifra el vector de inicialización,
+
+13
+00:00:36,767 --> 00:00:41,700
+hace una o exclusiva con el mensaje,
+y realimenta el criptograma.
+
+14
+00:00:41,700 --> 00:00:44,033
+Vemos la versión de bloque completo.
+
+15
+00:00:44,033 --> 00:00:47,000
+El modo de realimentación
+de salida realimenta
+
+16
+00:00:47,000 --> 00:00:49,300
+la salida de AES, no el criptograma.
+
+17
+00:00:49,300 --> 00:00:52,000
+Genera una secuencia
+independiente del mensaje,
+
+18
+00:00:52,000 --> 00:00:54,200
+con un vector de inicialización único.
+
+19
+00:00:54,200 --> 00:00:56,900
+El modo contador cifra
+un contador diferente
+
+20
+00:00:56,900 --> 00:01:00,200
+por bloque y combina las salidas
+mediante o exclusiva.
+
+21
+00:01:00,200 --> 00:01:02,500
+Puede procesar bloques en paralelo.
+
+22
+00:01:02,500 --> 00:01:06,100
+Nunca debe repetirse
+un contador bajo la misma clave.
+
+23
+00:01:06,100 --> 00:01:08,567
+Pero ocultar los datos no basta.
+
+24
+00:01:08,567 --> 00:01:13,633
+El modo Galois contador combina
+cifrado por contador con autenticación.
+
+25
+00:01:13,633 --> 00:01:17,333
+El receptor comprueba una etiqueta
+antes de aceptar los datos.
+
+26
+00:01:17,333 --> 00:01:20,467
+Los valores de inicialización
+tienen una función
+
+27
+00:01:20,467 --> 00:01:23,333
+definida,
+no son perturbaciones del mensaje.
+
+28
+00:01:23,333 --> 00:01:25,300
+Respetá sus requisitos.
+
+29
+00:01:25,300 --> 00:01:29,967
+En aplicaciones nuevas, preferí cifrado
+autenticado y bibliotecas verificadas.

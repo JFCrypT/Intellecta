@@ -69,12 +69,18 @@ for name,x in [('narracion',narr),('musica',music),('mezcla',mix)]:writewav(out/
 # Captions: exact approved words; safe lower text band, away from mathematical panel.
 f=font(33,True)
 def fits(t):return len(t)<=42 and f.getlength(t)<=875
+def break_penalty(a,b):
+ last=a[-1].lower().strip(".,;:¿?¡!");first=b[0].lower().strip(".,;:¿?¡!")
+ if last=="o" and first=="exclusiva":return 1000
+ if last in {"de","del","la","el","las","los","una","un","con","por","para","y","o","en","su","sus"}:return 45
+ if a[-1].endswith((".",",",";","?",":")):return -20
+ return 0
 def wrap(words):
  s=' '.join(words)
  if fits(s):return [s]
  opts=[[' '.join(words[:j]),' '.join(words[j:])] for j in range(1,len(words))]
  opts=[a for a in opts if all(fits(x) for x in a)]
- return min(opts,key=lambda a:abs(len(a[0])-len(a[1]))) if opts else None
+ return min(opts,key=lambda a:abs(len(a[0])-len(a[1]))+break_penalty(a[0].split(),a[1].split())) if opts else None
 caps=[]
 for s in segments:
  words=s['text'].split();ls=wrap(words);groups=[ls] if ls else []
@@ -82,7 +88,7 @@ for s in segments:
   choices=[]
   for j in range(1,len(words)):
    a,b=wrap(words[:j]),wrap(words[j:])
-   if a and b:choices.append((abs(len(' '.join(a))-len(' '.join(b))),[a,b]))
+   if a and b:choices.append((abs(len(' '.join(a))-len(' '.join(b)))+break_penalty(words[:j],words[j:]),[a,b]))
   assert choices,s
   groups=min(choices,key=lambda v:v[0])[1]
  start=s['first_frame'];duration=s['last_frame_exclusive']-start

@@ -71,9 +71,9 @@
   },
   {
     "scene": 6,
-    "text": "El modo contador cifra contadores distintos y combina sus salidas mediante o exclusiva.",
-    "spoken": "El modo contador cifra contadores distintos y combina sus salidas mediante o exclusiva.",
-    "approved_original": "CTR cifra contadores distintos y combina sus salidas mediante XOR."
+    "text": "El modo contador cifra un contador diferente por bloque y combina las salidas mediante o exclusiva.",
+    "spoken": "El modo contador cifra un contador diferente por bloque y combina las salidas mediante o exclusiva.",
+    "approved_original": "El modo contador cifra contadores distintos y combina sus salidas mediante o exclusiva."
   },
   {
     "scene": 6,
@@ -103,8 +103,9 @@
   },
   {
     "scene": 8,
-    "text": "Estos valores de inicialización no son ruido agregado al mensaje.",
-    "spoken": "Estos valores de inicialización no son ruido agregado al mensaje."
+    "text": "Los valores de inicialización tienen una función definida, no son perturbaciones del mensaje.",
+    "spoken": "Los valores de inicialización tienen una función definida, no son perturbaciones del mensaje.",
+    "approved_original": "Estos valores de inicialización no son ruido agregado al mensaje."
   },
   {
     "scene": 8,

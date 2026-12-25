@@ -1,0 +1,44 @@
+{
+  "episode": "EP042",
+  "version": "v3.0",
+  "status": "publicado_ambas_redes_y_archivado",
+  "sent_at_ar": "2026-12-25T00:22:00-03:00",
+  "video_sha256": "c64f5c866181d3e4de56a2644e9dba6e6622f5b91980974f8e52aad9665e1568",
+  "video_bytes": 3082982,
+  "caption": "¿Por qué dos bloques iguales pueden delatar un mensaje cifrado?\n\nAES cifra bloques de 128 bits. El modo de operación determina cómo se encadenan o procesan: ECB, CBC, CFB, OFB, CTR y GCM. Mirá las conexiones, el XOR y la función del IV o nonce. GCM además permite autenticar los datos.\n\n¿Qué modo usarías en una aplicación nueva?\n\nMúsica: Eighties Action y Brain Dance, Kevin MacLeod.\n\n#Intellecta #Criptografía #AES #Ciberseguridad #Ingeniería",
+  "destinations": {
+    "instagram": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.instagram.com/reel/DhWzWXGND2M/",
+      "native_verified": true,
+      "native_label": "AI content"
+    },
+    "tiktok": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723076862859103494",
+      "native_verified": true,
+      "visibility": "Everyone",
+      "displayed_duration": "01:29"
+    }
+  },
+  "buffer": {
+    "sent_before": 46,
+    "sent_after_submission": 48,
+    "queue": 0,
+    "drafts": 0,
+    "evidence": "Sent 48, two distinct posts matching caption now sent; native links verified; no duplicates"
+  },
+  "archive": {
+    "status": "verified_private_drive",
+    "sha256_verified": true,
+    "bytes_verified": true,
+    "owner_only": true,
+    "index_count": 69
+  }
+}
