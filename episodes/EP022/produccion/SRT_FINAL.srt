@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:03,167
+¿Cómo supervisar dos instalaciones
+desde un mismo lugar?
+
+2
+00:00:03,167 --> 00:00:07,100
+Un sistema SCADA adquiere
+datos y supervisa procesos.
+
+3
+00:00:07,100 --> 00:00:09,867
+El sensor mide una magnitud física.
+
+4
+00:00:09,867 --> 00:00:13,767
+Una unidad terminal remota
+también puede enviar datos.
+
+5
+00:00:13,767 --> 00:00:16,600
+El operador recibe
+los datos en una interfaz.
+
+6
+00:00:16,600 --> 00:00:19,633
+El PLC mantiene el nivel del tanque.
+
+7
+00:00:19,633 --> 00:00:22,500
+El error es la consigna
+menos el nivel medido.
+
+8
+00:00:22,500 --> 00:00:26,600
+El sistema central recibe datos
+y puede enviar consignas autorizadas.
+
+9
+00:00:26,600 --> 00:00:29,567
+La interfaz muestra valores y tendencias.
+
+10
+00:00:29,567 --> 00:00:34,000
+La consigna es sesenta por ciento
+y el nivel sesenta y cuatro.
+
+11
+00:00:34,000 --> 00:00:36,600
+El error es menos cuatro
+puntos porcentuales.
+
+12
+00:00:36,600 --> 00:00:39,067
+La alarma depende de sus propias reglas.
+
+13
+00:00:39,067 --> 00:00:41,233
+¿Puede el operador cambiar la consigna?
+
+14
+00:00:41,233 --> 00:00:44,400
+Sí, dentro de los permisos
+y límites del sistema.
+
+15
+00:00:44,400 --> 00:00:48,733
+El controlador local aplica su lógica
+y el operador verifica el nuevo estado.
+
+16
+00:00:48,733 --> 00:00:53,300
+No es solo una pantalla, sino un sistema
+de supervisión y adquisición de datos.
+
+17
+00:00:53,300 --> 00:00:57,567
+Su diseño depende de la instalación
+y las funciones de control necesarias.

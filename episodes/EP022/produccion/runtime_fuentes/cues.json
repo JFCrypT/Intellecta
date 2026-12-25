@@ -1,0 +1,87 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo supervisar dos instalaciones desde un mismo lugar?",
+    "spoken": "¿Cómo supervisar dos instalaciones desde un mismo lugar?"
+  },
+  {
+    "scene": 1,
+    "text": "Un sistema SCADA adquiere datos y supervisa procesos.",
+    "spoken": "Un sistema escada adquiere datos y supervisa procesos."
+  },
+  {
+    "scene": 2,
+    "text": "El sensor mide una magnitud física.",
+    "spoken": "El sensor mide una magnitud física."
+  },
+  {
+    "scene": 2,
+    "text": "Una unidad terminal remota también puede enviar datos.",
+    "spoken": "Una unidad terminal remota también puede enviar datos."
+  },
+  {
+    "scene": 2,
+    "text": "El operador recibe los datos en una interfaz.",
+    "spoken": "El operador recibe los datos en una interfaz."
+  },
+  {
+    "scene": 3,
+    "text": "El PLC mantiene el nivel del tanque.",
+    "spoken": "El PLC mantiene el nivel del tanque."
+  },
+  {
+    "scene": 3,
+    "text": "El error es la consigna menos el nivel medido.",
+    "spoken": "El error es la consigna menos el nivel medido."
+  },
+  {
+    "scene": 3,
+    "text": "El sistema central recibe datos y puede enviar consignas autorizadas.",
+    "spoken": "El sistema central recibe datos y puede enviar consignas autorizadas."
+  },
+  {
+    "scene": 4,
+    "text": "La interfaz muestra valores y tendencias.",
+    "spoken": "La interfaz muestra valores y tendencias."
+  },
+  {
+    "scene": 4,
+    "text": "La consigna es sesenta por ciento y el nivel sesenta y cuatro.",
+    "spoken": "La consigna es sesenta por ciento y el nivel sesenta y cuatro."
+  },
+  {
+    "scene": 4,
+    "text": "El error es menos cuatro puntos porcentuales.",
+    "spoken": "El error es menos cuatro puntos porcentuales."
+  },
+  {
+    "scene": 4,
+    "text": "La alarma depende de sus propias reglas.",
+    "spoken": "La alarma depende de sus propias reglas."
+  },
+  {
+    "scene": 5,
+    "text": "¿Puede el operador cambiar la consigna?",
+    "spoken": "¿Puede el operador cambiar la consigna?"
+  },
+  {
+    "scene": 5,
+    "text": "Sí, dentro de los permisos y límites del sistema.",
+    "spoken": "Sí, dentro de los permisos y límites del sistema."
+  },
+  {
+    "scene": 5,
+    "text": "El controlador local aplica su lógica y el operador verifica el nuevo estado.",
+    "spoken": "El controlador local aplica su lógica y el operador verifica el nuevo estado."
+  },
+  {
+    "scene": 6,
+    "text": "No es solo una pantalla, sino un sistema de supervisión y adquisición de datos.",
+    "spoken": "No es solo una pantalla, sino un sistema de supervisión y adquisición de datos."
+  },
+  {
+    "scene": 6,
+    "text": "Su diseño depende de la instalación y las funciones de control necesarias.",
+    "spoken": "Su diseño depende de la instalación y las funciones de control necesarias."
+  }
+]

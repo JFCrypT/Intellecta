@@ -1,0 +1,44 @@
+{
+  "episode": "EP022",
+  "version": "v3.0",
+  "status": "publicado_ambas_redes_y_archivado",
+  "sent_at_ar": "2026-12-25T09:32:00-03:00",
+  "video_sha256": "c4d8cf6cae7e6d5e377532f9b82dfc7f763de3ab92dadf8da50b353fc21a936e",
+  "video_bytes": 1964054,
+  "caption": "¿Cómo supervisás dos instalaciones industriales desde un mismo lugar? ⚙️\n\nSCADA permite adquirir datos, visualizar tendencias y alarmas, y enviar consignas autorizadas. Mirá cómo se diferencia la supervisión del control local de un tanque.\n\n¿Qué variable de tu proceso te gustaría supervisar?\n\nMúsica: Electric Dreams — Scott Buckley.\n\n#Intellecta #SCADA #PLC #Automatización #ControlIndustrial",
+  "destinations": {
+    "instagram": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.instagram.com/reel/DhXyZWvzU-_/",
+      "native_verified": true,
+      "native_label": "AI content"
+    },
+    "tiktok": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723218627960311060",
+      "native_verified": true,
+      "visibility": "Everyone",
+      "displayed_duration": "00:57"
+    }
+  },
+  "buffer": {
+    "sent_before": 62,
+    "sent_after_submission": 64,
+    "queue": 0,
+    "drafts": 0,
+    "evidence": "Two distinct posts with caption and native links verified; no duplicates"
+  },
+  "archive": {
+    "status": "verified_private_drive",
+    "sha256_verified": true,
+    "bytes_verified": true,
+    "owner_only": true,
+    "index_count": 81
+  }
+}

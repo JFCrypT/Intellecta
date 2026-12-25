@@ -107,3 +107,8 @@ Publicado 25/12/2026. Cloud Dancer, Kevin MacLeod, SHA d329666f15f516b8742532d9d
 ## EP020 — Newer Wave, Voltaic y Neon
 
 Publicado 25/12/2026. Newer Wave, Kevin MacLeod, SHA ba5ae64c93e83b66c978db7f97952e996603175832c242d51ba8f5953e761e77, 148–174 s; Voltaic, Kevin MacLeod SHA 98d6a79a8577c17648ffa533ab213f709005c3a3a51c32e2ad8bd38eb361b5df, 182–196 s; Neon, Scott Buckley, SHA 3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59, 40–47 y 248–255,1666667 s. Fuentes autorizadas CC BY 4.0 sin solapamiento con intervalos publicados. QA 22 dB, CLAP mezcla y género 6/6, DNSMOS 3,148 vs 1,660. [Créditos EP020](../episodes/EP020/produccion/CREDITOS.md).
+
+
+## EP022 — Electric Dreams
+
+Publicado 25/12/2026. Scott Buckley, grabación original autorizada SHA 7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4. Recorte inédito 210–267,5666667 s; EP030 35–144,97 s. QA 22 dB; CLAP mezcla y género 6/6, DNSMOS OVRL 2,90145 vs 1,66475. [Créditos EP022](../episodes/EP022/produccion/CREDITOS.md). Primer candidato 146–203,7 no publicado; no se registra como intervalo publicado.

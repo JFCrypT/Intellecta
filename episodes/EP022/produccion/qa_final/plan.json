@@ -1,0 +1,337 @@
+{
+  "duration_s": 57.56666666666667,
+  "frame_count": 1727,
+  "music_source_sections": [
+    {
+      "title": "Electric Dreams",
+      "author": "Scott Buckley",
+      "source_sha256": "7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4",
+      "source_start_s": 210,
+      "source_end_s": 267.56666666666666
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 95,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.06,
+      "text": "¿Cómo supervisar dos instalaciones desde un mismo lugar?",
+      "sha256": "b0f62624d6031853ebeab430a0563e9c4425cbe56d4df07107ea136313abcba7"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 95,
+      "last_frame_exclusive": 213,
+      "voice_start_s": 3.2266666666666666,
+      "voice_end_s": 6.866666666666667,
+      "text": "Un sistema SCADA adquiere datos y supervisa procesos.",
+      "sha256": "2c9b3c7326a0fdb6d924f5b386d7a772695e6b43f9dd4a4acf261b12a772380e"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 213,
+      "last_frame_exclusive": 296,
+      "voice_start_s": 7.159999999999999,
+      "voice_end_s": 9.74,
+      "text": "El sensor mide una magnitud física.",
+      "sha256": "bdeed5f2ec13949771bd075b51aa877478533cd7a5404bef2ca60e06a31b14ba"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 296,
+      "last_frame_exclusive": 413,
+      "voice_start_s": 9.926666666666668,
+      "voice_end_s": 13.666666666666668,
+      "text": "Una unidad terminal remota también puede enviar datos.",
+      "sha256": "5372aee2fface4f966a7ca14b824e7e2424c99cedc6cf473c2755510f8ec5a19"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 413,
+      "last_frame_exclusive": 498,
+      "voice_start_s": 13.826666666666668,
+      "voice_end_s": 16.366666666666667,
+      "text": "El operador recibe los datos en una interfaz.",
+      "sha256": "53946c28ee708cd421d2e9ded871d19d5eb02e7c1f3537ff8a146a8694442047"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 498,
+      "last_frame_exclusive": 589,
+      "voice_start_s": 16.66,
+      "voice_end_s": 19.520000000000003,
+      "text": "El PLC mantiene el nivel del tanque.",
+      "sha256": "4e21011eb789c04fc50e449633412a9919623dddc35ee6422a48cbe5effb7dcf"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 589,
+      "last_frame_exclusive": 675,
+      "voice_start_s": 19.69333333333333,
+      "voice_end_s": 22.373333333333335,
+      "text": "El error es la consigna menos el nivel medido.",
+      "sha256": "421127f8945692920a25d34ab48b04c482c4494cd907941f0a2a7b2a4021d09f"
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 675,
+      "last_frame_exclusive": 798,
+      "voice_start_s": 22.56,
+      "voice_end_s": 26.36,
+      "text": "El sistema central recibe datos y puede enviar consignas autorizadas.",
+      "sha256": "69636765ac79e5136adeb785a3cdda7d534e4d3efcc252cea1c1b7249c7c3f37"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 798,
+      "last_frame_exclusive": 887,
+      "voice_start_s": 26.66,
+      "voice_end_s": 29.46,
+      "text": "La interfaz muestra valores y tendencias.",
+      "sha256": "8366177b3cba503c286a93799e569a429710d5bc044a7747b804939e45c2ad1f"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 887,
+      "last_frame_exclusive": 1020,
+      "voice_start_s": 29.626666666666665,
+      "voice_end_s": 33.88666666666667,
+      "text": "La consigna es sesenta por ciento y el nivel sesenta y cuatro.",
+      "sha256": "4e05975592906aa0c9ddba38c0a6318c0d39b4877c39f88e7690e61143d0388e"
+    },
+    {
+      "cue": 11,
+      "scene": 4,
+      "first_frame": 1020,
+      "last_frame_exclusive": 1098,
+      "voice_start_s": 34.06,
+      "voice_end_s": 36.5,
+      "text": "El error es menos cuatro puntos porcentuales.",
+      "sha256": "3edcc53e78378e236e4cfa6578ba9a32b951fab2dbf219edf33e6fa6cf7f7d4f"
+    },
+    {
+      "cue": 12,
+      "scene": 4,
+      "first_frame": 1098,
+      "last_frame_exclusive": 1172,
+      "voice_start_s": 36.660000000000004,
+      "voice_end_s": 38.84,
+      "text": "La alarma depende de sus propias reglas.",
+      "sha256": "d8e834e87bddf694d9807a4a4991de91c5f0669c0dd3e80a55b659456a8837d5"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1172,
+      "last_frame_exclusive": 1237,
+      "voice_start_s": 39.12666666666667,
+      "voice_end_s": 41.10666666666667,
+      "text": "¿Puede el operador cambiar la consigna?",
+      "sha256": "52582bc7379ce6f3bc88520c1ed789e24dd56d351c8d9a7202a4b7c2ccd2cb70"
+    },
+    {
+      "cue": 14,
+      "scene": 5,
+      "first_frame": 1237,
+      "last_frame_exclusive": 1332,
+      "voice_start_s": 41.29333333333334,
+      "voice_end_s": 44.29333333333334,
+      "text": "Sí, dentro de los permisos y límites del sistema.",
+      "sha256": "aede19bc49391cf467b1910b09b9c6a1018b3b36a63e873f5309a6db47c33637"
+    },
+    {
+      "cue": 15,
+      "scene": 5,
+      "first_frame": 1332,
+      "last_frame_exclusive": 1462,
+      "voice_start_s": 44.46,
+      "voice_end_s": 48.5,
+      "text": "El controlador local aplica su lógica y el operador verifica el nuevo estado.",
+      "sha256": "8a5e4449a191e1ce97a8d4d37f78d8dd1c278523b636b572ba9385e359d53b07"
+    },
+    {
+      "cue": 16,
+      "scene": 6,
+      "first_frame": 1462,
+      "last_frame_exclusive": 1599,
+      "voice_start_s": 48.79333333333334,
+      "voice_end_s": 53.17333333333333,
+      "text": "No es solo una pantalla, sino un sistema de supervisión y adquisición de datos.",
+      "sha256": "7403035c3ae68737c8e133b908579bb25da00d58c19b147256ecd8eebe95c2f0"
+    },
+    {
+      "cue": 17,
+      "scene": 6,
+      "first_frame": 1599,
+      "last_frame_exclusive": 1727,
+      "voice_start_s": 53.36,
+      "voice_end_s": 57.339999999999996,
+      "text": "Su diseño depende de la instalación y las funciones de control necesarias.",
+      "sha256": "c24e3694cb59d0d4587638d4e2910069ac70e2db64bcba91f2e3ec5dccff5687"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 95,
+      "lines": [
+        "¿Cómo supervisar dos instalaciones",
+        "desde un mismo lugar?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 95,
+      "last_frame_exclusive": 213,
+      "lines": [
+        "Un sistema SCADA adquiere",
+        "datos y supervisa procesos."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 213,
+      "last_frame_exclusive": 296,
+      "lines": [
+        "El sensor mide una magnitud física."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 296,
+      "last_frame_exclusive": 413,
+      "lines": [
+        "Una unidad terminal remota",
+        "también puede enviar datos."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 413,
+      "last_frame_exclusive": 498,
+      "lines": [
+        "El operador recibe",
+        "los datos en una interfaz."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 498,
+      "last_frame_exclusive": 589,
+      "lines": [
+        "El PLC mantiene el nivel del tanque."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 589,
+      "last_frame_exclusive": 675,
+      "lines": [
+        "El error es la consigna",
+        "menos el nivel medido."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 675,
+      "last_frame_exclusive": 798,
+      "lines": [
+        "El sistema central recibe datos",
+        "y puede enviar consignas autorizadas."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 798,
+      "last_frame_exclusive": 887,
+      "lines": [
+        "La interfaz muestra valores y tendencias."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 887,
+      "last_frame_exclusive": 1020,
+      "lines": [
+        "La consigna es sesenta por ciento",
+        "y el nivel sesenta y cuatro."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1020,
+      "last_frame_exclusive": 1098,
+      "lines": [
+        "El error es menos cuatro",
+        "puntos porcentuales."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1098,
+      "last_frame_exclusive": 1172,
+      "lines": [
+        "La alarma depende de sus propias reglas."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1172,
+      "last_frame_exclusive": 1237,
+      "lines": [
+        "¿Puede el operador cambiar la consigna?"
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1237,
+      "last_frame_exclusive": 1332,
+      "lines": [
+        "Sí, dentro de los permisos",
+        "y límites del sistema."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1332,
+      "last_frame_exclusive": 1462,
+      "lines": [
+        "El controlador local aplica su lógica",
+        "y el operador verifica el nuevo estado."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1462,
+      "last_frame_exclusive": 1599,
+      "lines": [
+        "No es solo una pantalla, sino un sistema",
+        "de supervisión y adquisición de datos."
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 1599,
+      "last_frame_exclusive": 1727,
+      "lines": [
+        "Su diseño depende de la instalación",
+        "y las funciones de control necesarias."
+      ],
+      "cue": 17
+    }
+  ]
+}
