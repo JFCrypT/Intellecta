@@ -1,0 +1,82 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo aproximamos un sistema sin conocer su solución exacta?",
+    "spoken": "¿Cómo aproximamos un sistema sin conocer su solución exacta?"
+  },
+  {
+    "scene": 1,
+    "text": "Comparamos Euler y Runge Kutta de cuarto orden.",
+    "spoken": "Comparamos Euler y Runge Kutta de cuarto orden."
+  },
+  {
+    "scene": 2,
+    "text": "La derivada de la variable es igual a su valor negativo.",
+    "spoken": "La derivada de la variable es igual a su valor negativo."
+  },
+  {
+    "scene": 2,
+    "text": "Partimos de uno. La solución exponencial exacta permite medir el error.",
+    "spoken": "Partimos de uno. La solución exponencial exacta permite medir el error."
+  },
+  {
+    "scene": 3,
+    "text": "Euler usa la pendiente inicial y avanza en función del paso.",
+    "spoken": "Euler usa la pendiente inicial y avanza en función del paso."
+  },
+  {
+    "scene": 3,
+    "text": "Con paso de medio segundo, el primer resultado es cero coma cinco.",
+    "spoken": "Con paso de medio segundo, el primer resultado es cero coma cinco."
+  },
+  {
+    "scene": 4,
+    "text": "Runge Kutta usa cuatro pendientes en cada paso.",
+    "spoken": "Runge Kutta usa cuatro pendientes en cada paso."
+  },
+  {
+    "scene": 4,
+    "text": "Una inicial, dos intermedias y una final.",
+    "spoken": "Una inicial, dos intermedias y una final."
+  },
+  {
+    "scene": 4,
+    "text": "Las combina con pesos uno, dos, dos y uno.",
+    "spoken": "Las combina con pesos uno, dos, dos y uno."
+  },
+  {
+    "scene": 5,
+    "text": "Mismo paso, distinta precisión. La curva verde sigue mejor a la exacta.",
+    "spoken": "Mismo paso, distinta precisión. La curva verde sigue mejor a la exacta."
+  },
+  {
+    "scene": 5,
+    "text": "A los dos segundos, el error de Runge Kutta es mucho menor.",
+    "spoken": "A los dos segundos, el error de Runge Kutta es mucho menor."
+  },
+  {
+    "scene": 6,
+    "text": "Al reducir el paso, bajo condiciones de suavidad, disminuye el error global.",
+    "spoken": "Al reducir el paso, bajo condiciones de suavidad, disminuye el error global."
+  },
+  {
+    "scene": 6,
+    "text": "Euler tiene orden uno; Runge Kutta clásico tiene orden cuatro.",
+    "spoken": "Euler tiene orden uno; Runge Kutta clásico tiene orden cuatro."
+  },
+  {
+    "scene": 6,
+    "text": "Al reducir el paso a la mitad, el error baja aproximadamente dieciséis veces con Runge Kutta.",
+    "spoken": "Al reducir el paso a la mitad, el error baja aproximadamente dieciséis veces con Runge Kutta."
+  },
+  {
+    "scene": 7,
+    "text": "Pero usa cuatro evaluaciones de la función por paso, en vez de una.",
+    "spoken": "Pero usa cuatro evaluaciones de la función por paso, en vez de una."
+  },
+  {
+    "scene": 7,
+    "text": "La elección depende de precisión, estabilidad y costo computacional.",
+    "spoken": "La elección depende de precisión, estabilidad y costo computacional."
+  }
+]
