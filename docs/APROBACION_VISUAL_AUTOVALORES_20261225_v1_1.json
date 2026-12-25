@@ -1,6 +1,6 @@
 {
   "version": "v1.1",
-  "state": "pendiente_aprobacion",
+  "state": "aprobado_visual_para_produccion_secuencial",
   "supersedes": "v1.0",
   "revision": "Separar explícitamente los factores P^T · A · P y P^T · Q · P; definir T como transpuesta.",
   "frames": [
@@ -57,7 +57,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             207,
             62
@@ -128,7 +128,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             507,
             58
@@ -199,7 +199,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             518,
             66
@@ -270,7 +270,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             415,
             58
@@ -341,7 +341,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             673,
             59
@@ -412,7 +412,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             715,
             60
@@ -483,7 +483,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             453,
             59
@@ -554,7 +554,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             474,
             68
@@ -625,7 +625,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             421,
             60
@@ -696,7 +696,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             421,
             60
@@ -767,7 +767,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             378,
             58
@@ -838,7 +838,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             560,
             63
@@ -909,7 +909,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             262,
             47
@@ -980,7 +980,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             617,
             73
@@ -1051,7 +1051,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             281,
             67
@@ -1122,7 +1122,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             679,
             67
@@ -1193,7 +1193,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             423,
             60
@@ -1264,7 +1264,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             314,
             95
@@ -1335,7 +1335,7 @@
           "scale": 0.855
         },
         "formula": {
-          "scale": 1.0,
+          "scale": 1,
           "size": [
             341,
             60
@@ -1462,10 +1462,10 @@
   ],
   "numerical_QA": {
     "eigenvalues": [
-      2.0,
-      4.0
+      2,
+      4
     ],
-    "eig_residual": 0.0,
+    "eig_residual": 0,
     "P_orthogonality_error": 2.220446049250313e-16,
     "conic_points": {
       "ellipse": 2001,
@@ -1513,5 +1513,13 @@
     "sha256": "0e5c0fa0046915e28282bbf9ad68bf2cd4de20a46601d28907b0193e8f05942f",
     "bytes": 3102969,
     "pixel_exact_pages": 25
+  },
+  "aprobacion": {
+    "fecha_ar": "25/12/2026 14:37",
+    "alcance": "EP054, EP055, EP056, CS022 v1.1 y las 25 imágenes de este manifiesto; sin cambios",
+    "estado": "aprobado_por_condicion_de_QA_teorica_satisfecha",
+    "qa": "PASS",
+    "fuentes": "MIT, UCSB, OpenStax, NumPy, Octave",
+    "orden": "Después de CS020, último ciclo"
   }
 }
