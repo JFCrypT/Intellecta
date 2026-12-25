@@ -1,0 +1,44 @@
+{
+  "episode": "EP019",
+  "version": "v3.0",
+  "status": "publicado_ambas_redes_y_archivado",
+  "sent_at_ar": "2026-12-25T06:21:00-03:00",
+  "video_sha256": "e69cf6a434e8a23e29db774ff883aadcf17663c7242dd709c5e620d8480b052c",
+  "video_bytes": 1993691,
+  "caption": "¿Por qué una computadora de oficina y un controlador industrial no se protegen de la misma manera? ⚙️\n\nIT gestiona información; OT monitoriza o controla procesos físicos. Compará una orden de compra con un lazo de nivel de tanque y descubrí por qué el riesgo cambia cuando una decisión digital tiene consecuencias físicas.\n\n¿Trabajás con IT, OT o ambos?\n\nMúsica: Cloud Dancer — Kevin MacLeod; Neon — Scott Buckley.\n\n#Intellecta #Automatización #Ciberseguridad #PLC #Industria",
+  "destinations": {
+    "instagram": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.instagram.com/reel/DhXcauINhXr/",
+      "native_verified": true,
+      "native_label": "AI content"
+    },
+    "tiktok": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723169338831801621",
+      "native_verified": true,
+      "visibility": "Everyone",
+      "displayed_duration": "00:57"
+    }
+  },
+  "buffer": {
+    "sent_before": 56,
+    "sent_after_submission": 58,
+    "queue": 0,
+    "drafts": 0,
+    "evidence": "Sent 58, two distinct posts with caption and native links verified; no duplicates"
+  },
+  "archive": {
+    "status": "verified_private_drive",
+    "sha256_verified": true,
+    "bytes_verified": true,
+    "owner_only": true,
+    "index_count": 76
+  }
+}

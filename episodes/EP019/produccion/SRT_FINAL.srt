@@ -1,0 +1,73 @@
+1
+00:00:00,000 --> 00:00:04,467
+Una computadora registra compras.
+Otra controla una válvula.
+
+2
+00:00:04,467 --> 00:00:07,533
+¿Por qué no conviene
+protegerlas de la misma manera?
+
+3
+00:00:07,533 --> 00:00:11,467
+Las tecnologías de la información
+procesan y almacenan datos.
+
+4
+00:00:11,467 --> 00:00:15,533
+Una persona solicita una compra
+y una aplicación registra la orden.
+
+5
+00:00:15,533 --> 00:00:20,233
+Las tecnologías de operación monitorizan
+o controlan procesos físicos.
+
+6
+00:00:20,233 --> 00:00:24,167
+Un sensor mide el nivel y el controlador
+decide sobre la válvula.
+
+7
+00:00:24,167 --> 00:00:28,500
+La referencia es setenta por ciento y la
+medida es cincuenta y cinco por ciento.
+
+8
+00:00:28,500 --> 00:00:31,933
+La diferencia es de quince
+puntos porcentuales.
+
+9
+00:00:31,933 --> 00:00:34,800
+En ambos casos importan
+la confidencialidad,
+
+10
+00:00:34,800 --> 00:00:37,033
+la integridad y la disponibilidad.
+
+11
+00:00:37,033 --> 00:00:41,933
+Pero una lectura incorrecta puede
+provocar una acción física equivocada.
+
+12
+00:00:41,933 --> 00:00:45,100
+Reiniciar un equipo en planta
+puede interrumpir un proceso.
+
+13
+00:00:45,100 --> 00:00:50,033
+Antes de actualizar, evaluamos el riesgo
+y acordamos una ventana de mantenimiento.
+
+14
+00:00:50,033 --> 00:00:53,167
+Los datos de producción también
+ayudan a tomar decisiones.
+
+15
+00:00:53,167 --> 00:00:57,733
+La clave es conectar ambos mundos sin
+comprometer la seguridad del proceso.

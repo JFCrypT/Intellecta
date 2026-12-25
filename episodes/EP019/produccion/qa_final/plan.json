@@ -1,0 +1,300 @@
+{
+  "duration_s": 57.733333333333334,
+  "frame_count": 1732,
+  "music_source_sections": [
+    {
+      "title": "Cloud Dancer",
+      "author": "Kevin MacLeod",
+      "source_sha256": "d329666f15f516b8742532d9dc45309e2019cc1505d4636fdadb7bf6000a8d5c",
+      "source_start_s": 181,
+      "source_end_s": 219.0
+    },
+    {
+      "title": "Neon",
+      "author": "Scott Buckley",
+      "source_sha256": "3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59",
+      "source_start_s": 20,
+      "source_end_s": 39.733333333333334
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 134,
+      "voice_start_s": 0.06,
+      "voice_end_s": 4.36,
+      "text": "Una computadora registra compras. Otra controla una válvula.",
+      "sha256": "ec48163627273e1046b251c70ef9da4d29b821bbf69ee45fc0cc5d1d74772ba2"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 134,
+      "last_frame_exclusive": 226,
+      "voice_start_s": 4.526666666666666,
+      "voice_end_s": 7.306666666666667,
+      "text": "¿Por qué no conviene protegerlas de la misma manera?",
+      "sha256": "e30b78a817e0e7b60e2ecc31e9bd44fd77c15a3ebcabaa3f404661ab03536f7c"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 226,
+      "last_frame_exclusive": 344,
+      "voice_start_s": 7.593333333333333,
+      "voice_end_s": 11.353333333333333,
+      "text": "Las tecnologías de la información procesan y almacenan datos.",
+      "sha256": "258f1bcb812c92b2d45cdec4f02c70e2af6c2a26176a07382fb8e1fdef275cf4"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 344,
+      "last_frame_exclusive": 466,
+      "voice_start_s": 11.526666666666667,
+      "voice_end_s": 15.306666666666667,
+      "text": "Una persona solicita una compra y una aplicación registra la orden.",
+      "sha256": "c85a5c52fbbe77ca2ca0bb3390937dc1b7a350a61c20deb676bc41e2b3bf507a"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 466,
+      "last_frame_exclusive": 607,
+      "voice_start_s": 15.593333333333334,
+      "voice_end_s": 20.133333333333333,
+      "text": "Las tecnologías de operación monitorizan o controlan procesos físicos.",
+      "sha256": "8effc01e766290f256d1e3c86f22f08294d3101503b79085263d5eb7ecf58e64"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 607,
+      "last_frame_exclusive": 725,
+      "voice_start_s": 20.293333333333333,
+      "voice_end_s": 24.053333333333335,
+      "text": "Un sensor mide el nivel y el controlador decide sobre la válvula.",
+      "sha256": "d03b9e7ac9ba0e7d6c3a44224a80c2f05a62ab818bb26890733aa96c2584e563"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 725,
+      "last_frame_exclusive": 855,
+      "voice_start_s": 24.226666666666667,
+      "voice_end_s": 28.386666666666667,
+      "text": "La referencia es setenta por ciento y la medida es cincuenta y cinco por ciento.",
+      "sha256": "b0842c6ed533eb3f87b658e4048d7ca486792b81062ce40d0cac5340cc8903af"
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 855,
+      "last_frame_exclusive": 958,
+      "voice_start_s": 28.56,
+      "voice_end_s": 31.7,
+      "text": "La diferencia es de quince puntos porcentuales.",
+      "sha256": "16d424e64efd7743177b2d7defc87ab47bf54b85093e4e44c969be2a378f0e68"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 958,
+      "last_frame_exclusive": 1111,
+      "voice_start_s": 31.993333333333332,
+      "voice_end_s": 36.93333333333334,
+      "text": "En ambos casos importan la confidencialidad, la integridad y la disponibilidad.",
+      "sha256": "40440c11c13f424ebc0f167a4db7139fb1c89c893b2ad3df853f5299abf341f5"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1111,
+      "last_frame_exclusive": 1258,
+      "voice_start_s": 37.093333333333334,
+      "voice_end_s": 41.69333333333333,
+      "text": "Pero una lectura incorrecta puede provocar una acción física equivocada.",
+      "sha256": "f71843852a98abefddabdad7fe1fd53ae58ced464dfc8ecb422e4dc26c98a553"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1258,
+      "last_frame_exclusive": 1353,
+      "voice_start_s": 41.99333333333333,
+      "voice_end_s": 44.83333333333333,
+      "text": "Reiniciar un equipo en planta puede interrumpir un proceso.",
+      "sha256": "afdb8be87b37f3e8d5281f712adb0cee1b13500c4238a0e7407c0f6db89012f7"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1353,
+      "last_frame_exclusive": 1501,
+      "voice_start_s": 45.160000000000004,
+      "voice_end_s": 49.800000000000004,
+      "text": "Antes de actualizar, evaluamos el riesgo y acordamos una ventana de mantenimiento.",
+      "sha256": "3bbafd9cfab8eda8d61d6ae3678b37ee1a0489db156d2475cf1205fe5f8b4205"
+    },
+    {
+      "cue": 13,
+      "scene": 6,
+      "first_frame": 1501,
+      "last_frame_exclusive": 1595,
+      "voice_start_s": 50.093333333333334,
+      "voice_end_s": 53.053333333333335,
+      "text": "Los datos de producción también ayudan a tomar decisiones.",
+      "sha256": "f191ecb9e4a62c921ad9cc707ffe7d9272ddd8be54893627dbfec4241f1540a2"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1595,
+      "last_frame_exclusive": 1732,
+      "voice_start_s": 53.22666666666667,
+      "voice_end_s": 57.486666666666665,
+      "text": "La clave es conectar ambos mundos sin comprometer la seguridad del proceso.",
+      "sha256": "30f5cf2786b51ce8b59392f89cacac0addf19ac099c7fafe1a2fc4ec917240ed"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 134,
+      "lines": [
+        "Una computadora registra compras.",
+        "Otra controla una válvula."
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 134,
+      "last_frame_exclusive": 226,
+      "lines": [
+        "¿Por qué no conviene",
+        "protegerlas de la misma manera?"
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 226,
+      "last_frame_exclusive": 344,
+      "lines": [
+        "Las tecnologías de la información",
+        "procesan y almacenan datos."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 344,
+      "last_frame_exclusive": 466,
+      "lines": [
+        "Una persona solicita una compra",
+        "y una aplicación registra la orden."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 466,
+      "last_frame_exclusive": 607,
+      "lines": [
+        "Las tecnologías de operación monitorizan",
+        "o controlan procesos físicos."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 607,
+      "last_frame_exclusive": 725,
+      "lines": [
+        "Un sensor mide el nivel y el controlador",
+        "decide sobre la válvula."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 725,
+      "last_frame_exclusive": 855,
+      "lines": [
+        "La referencia es setenta por ciento y la",
+        "medida es cincuenta y cinco por ciento."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 855,
+      "last_frame_exclusive": 958,
+      "lines": [
+        "La diferencia es de quince",
+        "puntos porcentuales."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 958,
+      "last_frame_exclusive": 1044,
+      "lines": [
+        "En ambos casos importan",
+        "la confidencialidad,"
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1044,
+      "last_frame_exclusive": 1111,
+      "lines": [
+        "la integridad y la disponibilidad."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1111,
+      "last_frame_exclusive": 1258,
+      "lines": [
+        "Pero una lectura incorrecta puede",
+        "provocar una acción física equivocada."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1258,
+      "last_frame_exclusive": 1353,
+      "lines": [
+        "Reiniciar un equipo en planta",
+        "puede interrumpir un proceso."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1353,
+      "last_frame_exclusive": 1501,
+      "lines": [
+        "Antes de actualizar, evaluamos el riesgo",
+        "y acordamos una ventana de mantenimiento."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1501,
+      "last_frame_exclusive": 1595,
+      "lines": [
+        "Los datos de producción también",
+        "ayudan a tomar decisiones."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1595,
+      "last_frame_exclusive": 1732,
+      "lines": [
+        "La clave es conectar ambos mundos sin",
+        "comprometer la seguridad del proceso."
+      ],
+      "cue": 14
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "cue": 1,
+    "expected": "Una computadora registra compras. Otra controla una válvula.",
+    "small": "Una computadora registra compras, otra controla una válvula.",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "¿Por qué no conviene protegerlas de la misma manera?",
+    "small": "¿Por qué no conviene protegerlas de la misma manera?",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Las tecnologías de la información procesan y almacenan datos.",
+    "small": "Las tecnologías en la información procesan y almacenan datos.",
+    "pass": true,
+    "medium": "Las tecnologías de la información procesan y almacenan datos."
+  },
+  {
+    "cue": 4,
+    "expected": "Una persona solicita una compra y una aplicación registra la orden.",
+    "small": "Una persona solicitadora compra y una aplicación registra la orden.",
+    "pass": true,
+    "medium": "Una persona solicita una compra y una aplicación registra la orden."
+  },
+  {
+    "cue": 5,
+    "expected": "Las tecnologías de operación monitorizan o controlan procesos físicos.",
+    "small": "Las tecnologías de operación monitorizan o controlan procesos físicos.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Un sensor mide el nivel y el controlador decide sobre la válvula.",
+    "small": "Un sensor mide el nivel y el controlador decide sobre la valvula.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "La referencia es setenta por ciento y la medida es cincuenta y cinco por ciento.",
+    "small": "la referencia es 70% y la medida es 55%",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "La diferencia es de quince puntos porcentuales.",
+    "small": "la diferencia es de 15 puntos porcentuales.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "En ambos casos importan la confidencialidad, la integridad y la disponibilidad.",
+    "small": "En ambos casos, importan la confidencialidad, la integridad y la disponibilidad.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Pero una lectura incorrecta puede provocar una acción física equivocada.",
+    "small": "Pero, una lectura incorrecta puede provocar una acción física equivocada.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "Reiniciar un equipo en planta puede interrumpir un proceso.",
+    "small": "Cuando iniciaron equipo en planta, pueden interrumpir un proceso.",
+    "pass": true,
+    "medium": "reiniciar un equipo en planta puede interrumpir un proceso."
+  },
+  {
+    "cue": 12,
+    "expected": "Antes de actualizar, evaluamos el riesgo y acordamos una ventana de mantenimiento.",
+    "small": "Antes de actualizar, evaluamos el riesgo y acordamos una ventana de mantenimiento.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "Los datos de producción también ayudan a tomar decisiones.",
+    "small": "Los datos de producción también ayudan a tomar decisiones.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "La clave es conectar ambos mundos sin comprometer la seguridad del proceso.",
+    "small": "La clave es conectar ambos mundos sin comprometer la seguridad del proceso.",
+    "pass": true
+  }
+]
