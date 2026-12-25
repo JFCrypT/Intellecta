@@ -118,3 +118,31 @@ def compose(original,topic,scene,i,total,ep,u=1,return_report=False):
     d.rounded_rectangle((70,1802,950,1810),radius=4,fill=GRID)
     d.rounded_rectangle((70,1802,70+int(880*(i-1+float(u))/total),1810),radius=4,fill=CYAN)
     return (im,report) if return_report else im
+
+
+# Medición en coordenadas originales: evita que la decoración de progreso
+# se interprete como movimiento del fenómeno. No modifica ningún fotograma.
+SOURCE_VISUAL_BOX = (55, 465, 970, 1495)
+LEGACY_PROGRESS_DOT = frozenset({"EP009", "EP039", "EP040", "EP042", "EP046"})
+
+def content_pixel_change(before, after, episode):
+    """Detecta cambios de píxeles en el panel, no calidad didáctica.
+
+    El punto decorativo de los cinco renderers históricos está en y=1460–1476.
+    Se excluye en la imagen original, antes del remuestreo; no se enmascara
+    ningún gráfico de los demás episodios. La revisión semántica sigue siendo
+    obligatoria (un cambio de píxeles no demuestra una explicación animada).
+    """
+    if before.size != (W, H) or after.size != (W, H):
+        raise ValueError("Tamaño inesperado de imagen original")
+    left, top, right, bottom = SOURCE_VISUAL_BOX
+    delta = ImageChops.difference(before.convert("RGB"), after.convert("RGB"))
+    if episode in LEGACY_PROGRESS_DOT:
+        delta.paste((0, 0, 0), (left, 1460, right, 1477))
+    return delta.crop((left, top, right, bottom)).getbbox() is not None
+
+
+def scene_content_pixel_change(source_frame, i, episode):
+    final = source_frame(i, 1)
+    return any(content_pixel_change(final, source_frame(i, u), episode)
+               for u in (.4, .75))

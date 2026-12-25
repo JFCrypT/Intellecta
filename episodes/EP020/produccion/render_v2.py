@@ -6,7 +6,7 @@ ROOT=HERE.parents[2]
 sys.path.insert(0,str(ROOT))
 sys.path.insert(0,str(HERE))
 import render as original
-from src.produccion.revision_didactica import compose
+from src.produccion.revision_didactica import compose, scene_content_pixel_change
 
 DATA=json.loads((HERE/'revision_didactica.json').read_text())
 SCENES=DATA['scenes']
@@ -23,11 +23,9 @@ def main():
     for i in range(1,len(SCENES)+1):
         im,qa=frame(i,1,True)
         p=out/f'{EPID}_v2.0_{i:02}.png'; im.save(p)
-        # Confirmar movimiento del gráfico, no solo de la barra.
-        a=im.crop((65,489,958,1370))
-        from PIL import ImageChops
-        motion=any(ImageChops.difference(a,frame(i,u).crop((65,489,958,1370))).getbbox() is not None for u in (.4,.75))
-        records.append({'file':p.name,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size,'scene':i,'title':SCENES[i-1]['title'],'layout':qa,'visual_motion':motion})
+        # Cambio de píxeles del contenido, sin decoración de progreso.
+        motion=scene_content_pixel_change(original.frame,i,EPID)
+        records.append({'file':p.name,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size,'scene':i,'title':SCENES[i-1]['title'],'layout':qa,'content_pixel_change':motion})
     report={'episode':EPID,'version':'v2.0','status':'candidato_no_aprobado','frames':records,'no_audio':True,'no_publicacion':True}
     (out/'QA_RENDER_v2.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':main()
