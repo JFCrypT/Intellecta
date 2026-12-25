@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Una inteligencia artificial puede escribir una prueba que parezca correcta?",
+    "spoken": "¿Una inteligencia artificial puede escribir una prueba que parezca correcta?"
+  },
+  {
+    "scene": 1,
+    "text": "La apariencia no garantiza que sea una demostración válida.",
+    "spoken": "La apariencia no garantiza que sea una demostración válida."
+  },
+  {
+    "scene": 2,
+    "text": "La inteligencia artificial puede proponer una prueba.",
+    "spoken": "La inteligencia artificial puede proponer una prueba."
+  },
+  {
+    "scene": 2,
+    "text": "Lean permite formalizar el enunciado y comprobar la prueba.",
+    "spoken": "lin permite formalizar el enunciado y comprobar la prueba."
+  },
+  {
+    "scene": 3,
+    "text": "Por ejemplo, sumar cero a cualquier número natural no cambia su valor.",
+    "spoken": "Por ejemplo, sumar cero a cualquier número natural no cambia su valor."
+  },
+  {
+    "scene": 3,
+    "text": "La táctica de simplificación construye una prueba de esa igualdad.",
+    "spoken": "La táctica de simplificación construye una prueba de esa igualdad."
+  },
+  {
+    "scene": 4,
+    "text": "Una táctica ayuda a construir un término de prueba.",
+    "spoken": "Una táctica ayuda a construir un término de prueba."
+  },
+  {
+    "scene": 4,
+    "text": "El núcleo de Lean verifica que ese término tiene el tipo correcto.",
+    "spoken": "El núcleo de lin verifica que ese término tiene el tipo correcto."
+  },
+  {
+    "scene": 5,
+    "text": "Dos más dos no es igual a cinco.",
+    "spoken": "Dos más dos no es igual a cinco."
+  },
+  {
+    "scene": 5,
+    "text": "La táctica decide rechaza esa proposición falsa.",
+    "spoken": "La táctica decide rechaza esa proposición falsa."
+  },
+  {
+    "scene": 5,
+    "text": "Usar sorry deja la prueba sin justificar.",
+    "spoken": "Usar sori deja la prueba sin justificar."
+  },
+  {
+    "scene": 6,
+    "text": "También hay que revisar las hipótesis y los axiomas.",
+    "spoken": "También hay que revisar las hipótesis y los axiomas."
+  },
+  {
+    "scene": 6,
+    "text": "La máquina comprueba el enunciado que formalizamos.",
+    "spoken": "La máquina comprueba el enunciado que formalizamos."
+  },
+  {
+    "scene": 6,
+    "text": "No garantiza que sea la pregunta que queríamos resolver.",
+    "spoken": "No garantiza que sea la pregunta que queríamos resolver."
+  }
+]

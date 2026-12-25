@@ -1,0 +1,43 @@
+{
+  "episode": "EP024",
+  "version": "v3.0",
+  "status": "publicado_ambas_redes_y_archivado",
+  "method": "native_cloud_browser",
+  "video_sha256": "f037aeaea180b730088999eaccf528ffebe22d20d82122da7a72f84750419a02",
+  "video_bytes": 1563242,
+  "caption": "¿Cómo comprobar una demostración matemática propuesta por inteligencia artificial? 📐\n\nLean permite formalizar el enunciado y verifica el término de prueba. Mirá la diferencia entre táctica y kernel, un ejemplo correcto, otro falso y por qué sorry no completa una demostración. La validez formal no reemplaza la revisión del enunciado.\n\n¿Qué teorema te gustaría formalizar?\n\nMúsica: Neon y Electric Dreams — Scott Buckley; Cloud Dancer y Brain Dance — Kevin MacLeod.\n\n#Intellecta #Lean #Matemáticas #InteligenciaArtificial #VerificaciónFormal",
+  "destinations": {
+    "instagram": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.instagram.com/reel/DhYcmJlvUqf/",
+      "native_verified": true,
+      "native_label": "AI content",
+      "verified_at_ar": "2026-12-25T15:44:00-03:00",
+      "audio": "Original audio",
+      "crop": "9:16"
+    },
+    "tiktok": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723316698115312914",
+      "native_verified": true,
+      "visibility": "Everyone",
+      "displayed_duration": "00:47",
+      "verified_at_ar": "2026-12-25T15:53:00-03:00",
+      "music_copyright_check": "No issues found",
+      "content_check_lite": "No issues found"
+    }
+  },
+  "archive": {
+    "status": "verified_private_drive",
+    "sha256_verified": true,
+    "bytes_verified": true,
+    "owner_only": true,
+    "index_count": 83
+  }
+}

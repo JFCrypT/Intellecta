@@ -1,0 +1,318 @@
+{
+  "duration_s": 47.56666666666667,
+  "frame_count": 1427,
+  "music_source_sections": [
+    {
+      "title": "Neon",
+      "author": "Scott Buckley",
+      "source_sha256": "3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59",
+      "source_start_s": 9,
+      "source_end_s": 19.0
+    },
+    {
+      "title": "Electric Dreams",
+      "author": "Scott Buckley",
+      "source_sha256": "7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4",
+      "source_start_s": 171,
+      "source_end_s": 178.66666666666666
+    },
+    {
+      "title": "Cloud Dancer",
+      "author": "Kevin MacLeod",
+      "source_sha256": "d329666f15f516b8742532d9dc45309e2019cc1505d4636fdadb7bf6000a8d5c",
+      "source_start_s": 0,
+      "source_end_s": 7.0
+    },
+    {
+      "title": "Neon",
+      "author": "Scott Buckley",
+      "source_sha256": "3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59",
+      "source_start_s": 0,
+      "source_end_s": 9.0
+    },
+    {
+      "title": "Electric Dreams",
+      "author": "Scott Buckley",
+      "source_sha256": "7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4",
+      "source_start_s": 268,
+      "source_end_s": 278.0
+    },
+    {
+      "title": "Brain Dance",
+      "author": "Kevin MacLeod",
+      "source_sha256": "59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e",
+      "source_start_s": 12,
+      "source_end_s": 15.9
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 122,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.82,
+      "text": "¿Una inteligencia artificial puede escribir una prueba que parezca correcta?",
+      "sha256": "7c5b90cff0b9f98f7f8c2a98715dc26f59c96d0651db12e78bc33bae73f7dc38"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 122,
+      "last_frame_exclusive": 238,
+      "voice_start_s": 4.126666666666666,
+      "voice_end_s": 7.6866666666666665,
+      "text": "La apariencia no garantiza que sea una demostración válida.",
+      "sha256": "b2647cd129862d5869f1a43eecc73b6453ad2b9a5c43ff9e2992a12e552e049b"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 238,
+      "last_frame_exclusive": 329,
+      "voice_start_s": 7.993333333333333,
+      "voice_end_s": 10.853333333333333,
+      "text": "La inteligencia artificial puede proponer una prueba.",
+      "sha256": "1117c400ca0e860bcafba9417bc43724fa1e9bacab4b0846aa241d35e300ea70"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 329,
+      "last_frame_exclusive": 441,
+      "voice_start_s": 11.026666666666667,
+      "voice_end_s": 14.466666666666667,
+      "text": "Lean permite formalizar el enunciado y comprobar la prueba.",
+      "sha256": "d78cf5481f173fc051cbc5bf7fa079cde5b546dca76d0d245377384dae5c2011"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 441,
+      "last_frame_exclusive": 559,
+      "voice_start_s": 14.76,
+      "voice_end_s": 18.52,
+      "text": "Por ejemplo, sumar cero a cualquier número natural no cambia su valor.",
+      "sha256": "2ab87dbc1554949f985a83482032c2ef17978deeaccb001663e52ff64dbcf2f9"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 559,
+      "last_frame_exclusive": 676,
+      "voice_start_s": 18.69333333333333,
+      "voice_end_s": 22.293333333333333,
+      "text": "La táctica de simplificación construye una prueba de esa igualdad.",
+      "sha256": "9278b16c513a011304be148cdee24af34e06aed662fa96f4ad4a7bfaf2d3c6c8"
+    },
+    {
+      "cue": 7,
+      "scene": 4,
+      "first_frame": 676,
+      "last_frame_exclusive": 758,
+      "voice_start_s": 22.593333333333334,
+      "voice_end_s": 25.153333333333336,
+      "text": "Una táctica ayuda a construir un término de prueba.",
+      "sha256": "f30bf7bb0c792f7e0922c5c2a64da84bf8cefaf3d702d58b930f96f41cd43dcf"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 758,
+      "last_frame_exclusive": 871,
+      "voice_start_s": 25.326666666666664,
+      "voice_end_s": 28.786666666666665,
+      "text": "El núcleo de Lean verifica que ese término tiene el tipo correcto.",
+      "sha256": "16249af2f5e84b4a9a53040b38c03604b2e4fffec919cac61b7dcdcdd3b67b0a"
+    },
+    {
+      "cue": 9,
+      "scene": 5,
+      "first_frame": 871,
+      "last_frame_exclusive": 939,
+      "voice_start_s": 29.093333333333334,
+      "voice_end_s": 31.173333333333336,
+      "text": "Dos más dos no es igual a cinco.",
+      "sha256": "3d53a9056e7651e43e9218f340009467399e58b4690ca116e43bce639bd29c3a"
+    },
+    {
+      "cue": 10,
+      "scene": 5,
+      "first_frame": 939,
+      "last_frame_exclusive": 1049,
+      "voice_start_s": 31.36,
+      "voice_end_s": 34.84,
+      "text": "La táctica decide rechaza esa proposición falsa.",
+      "sha256": "212d707072a30598e428171de16dd00c67ec81f9d86b0f5186b4210e13b0505f"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1049,
+      "last_frame_exclusive": 1142,
+      "voice_start_s": 35.02666666666667,
+      "voice_end_s": 37.82666666666667,
+      "text": "Usar sorry deja la prueba sin justificar.",
+      "sha256": "4bf2383ac835d55a2ed8c4383e79bc2f1003a00c2ccc893884f73e6837f0973d"
+    },
+    {
+      "cue": 12,
+      "scene": 6,
+      "first_frame": 1142,
+      "last_frame_exclusive": 1240,
+      "voice_start_s": 38.12666666666667,
+      "voice_end_s": 41.20666666666667,
+      "text": "También hay que revisar las hipótesis y los axiomas.",
+      "sha256": "668288994929671e47e71aaade9096c85e64103da0a865bfc5b37c3c9d963e02"
+    },
+    {
+      "cue": 13,
+      "scene": 6,
+      "first_frame": 1240,
+      "last_frame_exclusive": 1332,
+      "voice_start_s": 41.39333333333334,
+      "voice_end_s": 44.27333333333333,
+      "text": "La máquina comprueba el enunciado que formalizamos.",
+      "sha256": "23ebecca87993e55ea0d0e60529b56035f6f39fcf0e334de7780d3b64b83cb3f"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1332,
+      "last_frame_exclusive": 1427,
+      "voice_start_s": 44.46,
+      "voice_end_s": 47.32,
+      "text": "No garantiza que sea la pregunta que queríamos resolver.",
+      "sha256": "1cb3b6e46c58f38451fd79dbb146a7e34f410caec6b6b90646d3f01c894dbda0"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 122,
+      "lines": [
+        "¿Una inteligencia artificial puede",
+        "escribir una prueba que parezca correcta?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 122,
+      "last_frame_exclusive": 238,
+      "lines": [
+        "La apariencia no garantiza que",
+        "sea una demostración válida."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 238,
+      "last_frame_exclusive": 329,
+      "lines": [
+        "La inteligencia artificial",
+        "puede proponer una prueba."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 329,
+      "last_frame_exclusive": 441,
+      "lines": [
+        "Lean permite formalizar",
+        "el enunciado y comprobar la prueba."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 441,
+      "last_frame_exclusive": 559,
+      "lines": [
+        "Por ejemplo, sumar cero a cualquier",
+        "número natural no cambia su valor."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 559,
+      "last_frame_exclusive": 676,
+      "lines": [
+        "La táctica de simplificación",
+        "construye una prueba de esa igualdad."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 676,
+      "last_frame_exclusive": 758,
+      "lines": [
+        "Una táctica ayuda a construir",
+        "un término de prueba."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 758,
+      "last_frame_exclusive": 871,
+      "lines": [
+        "El núcleo de Lean verifica que ese",
+        "término tiene el tipo correcto."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 871,
+      "last_frame_exclusive": 939,
+      "lines": [
+        "Dos más dos no es igual a cinco."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 939,
+      "last_frame_exclusive": 1049,
+      "lines": [
+        "La táctica decide rechaza",
+        "esa proposición falsa."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1049,
+      "last_frame_exclusive": 1142,
+      "lines": [
+        "Usar sorry deja la prueba sin justificar."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1142,
+      "last_frame_exclusive": 1240,
+      "lines": [
+        "También hay que revisar",
+        "las hipótesis y los axiomas."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1240,
+      "last_frame_exclusive": 1332,
+      "lines": [
+        "La máquina comprueba",
+        "el enunciado que formalizamos."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1332,
+      "last_frame_exclusive": 1427,
+      "lines": [
+        "No garantiza que sea la pregunta",
+        "que queríamos resolver."
+      ],
+      "cue": 14
+    }
+  ]
+}

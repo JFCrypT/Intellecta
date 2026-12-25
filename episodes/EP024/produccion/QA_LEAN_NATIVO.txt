@@ -1,0 +1,9 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+PASS: Ejemplo.lean
+Error.lean:3:2: error: Tactic `decide` proved that the proposition
+  2 + 2 = 5
+is false
+PASS: Error.lean rechazado
+Incompleta.lean:2:8: warning: declaration uses `sorry`
+'incompleta' depends on axioms: [sorryAx]
+PASS: dependencia de sorryAx detectada
