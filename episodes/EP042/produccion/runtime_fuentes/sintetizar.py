@@ -38,13 +38,16 @@ for i,c in enumerate(cues,1):
         old=json.loads(j.read_text())
         if old['sha256']==hashlib.sha256(p.read_bytes()).hexdigest() and old['expected']==txt and old['exact']:
             print('RECOVER',i,flush=True);continue
-    for seed in [42,123,917,2026]:
+    for attempt,(seed,variant) in enumerate([(42,txt),(123,txt),(917,spoken),(2026,txt)],1):
         try:
-            result=o.sintetizar(spoken,p,max_tokens=1050,semilla=seed,voz='male')
+            result=o.sintetizar(variant,p,max_tokens=1050,semilla=seed,voz='male')
             transcript,words=asr_text(p)
             exact=normalize(txt)==normalize(transcript)
-            result.update(expected=txt,spoken=spoken,transcription=transcript,words=words,exact=exact,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+            result.update(expected=txt,spoken=variant,transcription=transcript,words=words,exact=exact,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
             j.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+            trials=out/'trials';trials.mkdir(exist_ok=True)
+            import shutil
+            shutil.copyfile(p,trials/f'voz_{i:02}_a{attempt}.wav');shutil.copyfile(j,trials/f'voz_{i:02}_a{attempt}.json')
             print('CUE',i,'PASS' if exact else 'REVIEW',txt,'=>',transcript,flush=True)
             if exact:break
         except Exception as e:
