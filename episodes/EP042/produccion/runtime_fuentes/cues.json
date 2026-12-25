@@ -1,0 +1,112 @@
+[
+  {
+    "scene": 1,
+    "text": "AES cifra bloques de ciento veintiocho bits.",
+    "spoken": "a e ese cifra bloques de ciento veintiocho bits."
+  },
+  {
+    "scene": 1,
+    "text": "¿Qué sucede cuando un mensaje contiene varios bloques?",
+    "spoken": "¿Qué sucede cuando un mensaje contiene varios bloques?"
+  },
+  {
+    "scene": 1,
+    "text": "El modo de operación determina cómo se relacionan.",
+    "spoken": "El modo de operación determina cómo se relacionan."
+  },
+  {
+    "scene": 2,
+    "text": "En ECB cada bloque se cifra por separado.",
+    "spoken": "En e ce be cada bloque se cifra por separado."
+  },
+  {
+    "scene": 2,
+    "text": "Dos bloques iguales, con la misma clave, producen el mismo criptograma.",
+    "spoken": "Dos bloques iguales, con la misma clave, producen el mismo criptograma."
+  },
+  {
+    "scene": 2,
+    "text": "Así se revelan patrones.",
+    "spoken": "Así se revelan patrones."
+  },
+  {
+    "scene": 3,
+    "text": "CBC combina cada bloque mediante XOR con el criptograma anterior, antes de cifrar.",
+    "spoken": "ce be ce combina cada bloque mediante equis or con el criptograma anterior, antes de cifrar."
+  },
+  {
+    "scene": 3,
+    "text": "El primero usa un vector de inicialización imprevisible.",
+    "spoken": "El primero usa un vector de inicialización imprevisible."
+  },
+  {
+    "scene": 4,
+    "text": "CFB cambia el orden.",
+    "spoken": "ce efe be cambia el orden."
+  },
+  {
+    "scene": 4,
+    "text": "Cifra el vector de inicialización, hace XOR con el mensaje, y realimenta el criptograma.",
+    "spoken": "Cifra el vector de inicialización, hace equis or con el mensaje, y realimenta el criptograma."
+  },
+  {
+    "scene": 4,
+    "text": "Vemos la versión de bloque completo.",
+    "spoken": "Vemos la versión de bloque completo."
+  },
+  {
+    "scene": 5,
+    "text": "OFB realimenta la salida de AES, no el criptograma.",
+    "spoken": "o efe be realimenta la salida de a e ese, no el criptograma."
+  },
+  {
+    "scene": 5,
+    "text": "Genera una secuencia independiente del mensaje, con un vector de inicialización único.",
+    "spoken": "Genera una secuencia independiente del mensaje, con un vector de inicialización único."
+  },
+  {
+    "scene": 6,
+    "text": "CTR cifra contadores distintos y combina sus salidas mediante XOR.",
+    "spoken": "ce te erre cifra contadores distintos y combina sus salidas mediante equis or."
+  },
+  {
+    "scene": 6,
+    "text": "Puede procesar bloques en paralelo.",
+    "spoken": "Puede procesar bloques en paralelo."
+  },
+  {
+    "scene": 6,
+    "text": "Nunca debe repetirse un contador bajo la misma clave.",
+    "spoken": "Nunca debe repetirse un contador bajo la misma clave."
+  },
+  {
+    "scene": 7,
+    "text": "Pero ocultar los datos no basta.",
+    "spoken": "Pero ocultar los datos no basta."
+  },
+  {
+    "scene": 7,
+    "text": "GCM combina cifrado por contador con autenticación.",
+    "spoken": "ge ce eme combina cifrado por contador con autenticación."
+  },
+  {
+    "scene": 7,
+    "text": "El receptor comprueba una etiqueta antes de aceptar los datos.",
+    "spoken": "El receptor comprueba una etiqueta antes de aceptar los datos."
+  },
+  {
+    "scene": 8,
+    "text": "Estos valores de inicialización no son ruido agregado al mensaje.",
+    "spoken": "Estos valores de inicialización no son ruido agregado al mensaje."
+  },
+  {
+    "scene": 8,
+    "text": "Respetá sus requisitos.",
+    "spoken": "Respetá sus requisitos."
+  },
+  {
+    "scene": 8,
+    "text": "En aplicaciones nuevas, preferí cifrado autenticado y bibliotecas verificadas.",
+    "spoken": "En aplicaciones nuevas, preferí cifrado autenticado y bibliotecas verificadas."
+  }
+]
