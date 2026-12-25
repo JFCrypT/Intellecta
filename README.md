@@ -104,7 +104,7 @@ El piloto es una simulación: no realiza publicaciones reales. Consultar [operac
 | [Arquitectura](docs/ARQUITECTURA.md) · [Infraestructura](docs/INFRAESTRUCTURA.md) · [Operación](docs/OPERACION.md) | Diseño técnico y procedimientos reproducibles. |
 | [Catálogo de videos](docs/CATALOGO.md) · [Catálogo de cheat sheets](docs/CATALOGO_CHEATSHEETS.md) | Itinerario, prioridades y fichas. |
 | [Estado](docs/ESTADO.md) | Situación vigente, pieza activa y próximos hitos. |
-| [Bitácora](docs/BITACORA.md) | Historia de ejecución, avances, incidencias y QA. |
+| [Bitácora](docs/BITACORA.md) · [Historial documental](docs/HISTORIAL_DOCUMENTAL.md) | Historia de ejecución y versiones anteriores; no contiene reglas activas. |
 | [Decisiones](docs/DECISIONES.md) · [Changelog](docs/CHANGELOG.md) | Decisiones del propietario y evolución del software. |
 | [Publicaciones](docs/PUBLICACIONES.md) · [Estrategia de crecimiento](docs/ESTRATEGIA_CRECIMIENTO.md) | Recibos verificados, estrategia y medición. |
 | [Identidad audiovisual](docs/IDENTIDAD_AUDIOVISUAL.md) · [Voz](docs/VOZ_MASCULINA.md) · [Orpheus](docs/VOZ_ORPHEUS.md) · [Música](docs/MUSICA_SYNTHWAVE.md) · [Créditos](CREDITOS.md) | Criterios audiovisuales, fuentes, licencias y atribuciones. |
