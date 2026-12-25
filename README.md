@@ -59,7 +59,7 @@ El control de calidad verifica bibliografía, cálculos, material de estudio cua
 | Narración y validación de voz | Orpheus Rioplatense 1795 GGUF, llama.cpp, SNAC y faster-whisper. |
 | Audio y video | FFmpeg; mezcla, ducking, exportación MP4 y verificación reproducible. |
 | Versionado y pruebas | GitHub y GitHub Actions para validar código y documentación, no para producción continua. |
-| Distribución | Buffer Free y navegador cloud autorizado; Instagram y TikTok. |
+| Distribución | Publicación autónoma mediante interfaces nativas de Instagram y TikTok Studio en navegador cloud autorizado; sin dependencia de Buffer. |
 | Archivo audiovisual | Google Drive privado de Intellecta, por pieza e ID, una vez verificada la publicación en ambas redes. |
 | Dashboard | Prototipo FastAPI/SQLite reservado para la futura migración local; sin servicio desplegado. |
 
