@@ -25,7 +25,9 @@ def normalize(s):
     for k,v in mapping.items():
         for form in [v,v.replace(' ',''),k.lower()]:
             s=re.sub(r'\b'+re.escape(form)+r'\b',k.lower(),s)
-    s=s.replace('128','ciento veintiocho').replace('ciento veinte y ocho','ciento veintiocho').replace('256','doscientas cincuenta y seis').replace('24','veinticuatro').replace('8','ocho').replace('1 hz','un hercio')
+    s=s.replace('128','ciento veintiocho').replace('ciento veinte y ocho','ciento veintiocho').replace('256','doscientas cincuenta y seis').replace('24','veinticuatro').replace('8','ocho').replace('1 hz','un hercio').replace(' hz',' hercios').replace(' hertz',' hercios').replace(' hertzs',' hercios').replace(' herzio',' hercio').replace(' hercios',' hercios')
+    s=re.sub(r'\b0\b','cero',s);s=re.sub(r'\b2\b','dos',s)
+    s=re.sub(r'\bene\b','n',s)
     return ' '.join(s.split())
 medium=None
 def asr_text(p, engine=None):

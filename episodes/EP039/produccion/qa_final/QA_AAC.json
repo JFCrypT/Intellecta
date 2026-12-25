@@ -1,0 +1,123 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Qué frecuencias contiene una señal?",
+    "small": "¿Qué frecuencias contiene una semeal?",
+    "pass": true,
+    "medium": "¿Qué frecuencias contiene una señal?"
+  },
+  {
+    "cue": 2,
+    "expected": "La transformada de Fourier continua integra la señal multiplicada por una exponencial compleja.",
+    "small": "La transformada de Fourier continua integra la señal multiplicada por una exponencial compleja.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "A partir de las muestras aplicamos la transformada discreta.",
+    "small": "A partir de las muestras aplicamos la transformada discreta.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Una onda tiene ocho hercios. La otra tiene veinticuatro, con la mitad de amplitud.",
+    "small": "Una onda tiene 8 hercios, la otra tiene 24 con la mitad de amplitud.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "En el tiempo aparecen mezcladas.",
+    "small": "en el tiempo aparecen mezcladas.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Tomamos doscientas cincuenta y seis muestras en un segundo.",
+    "small": "Tomamos 256 muestras en un segundo.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Los puntos de frecuencia están separados por un hercio. El límite de Nyquist es ciento veintiocho.",
+    "small": "Los puntos de frecuencia están separados por un hercio, el límite de nitkist es 128.",
+    "pass": true,
+    "medium": "Los puntos de frecuencia están separados por un hercio. El límite de Nyquist es 128."
+  },
+  {
+    "cue": 8,
+    "expected": "Multiplicamos cada muestra por una exponencial compleja y sumamos todos los términos.",
+    "small": "Multiplicamos cada muestra por una exponencial compleja y sumamos todos los términos.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Dividimos la frecuencia de muestreo por el número de muestras y multiplicamos por el índice.",
+    "small": "dividimos la frecuencia de mostreo por el número de muestras y multiplicamos por el índice.",
+    "pass": true,
+    "medium": "Dividimos la frecuencia de muestreo por el número de muestras y multiplicamos por el índice."
+  },
+  {
+    "cue": 10,
+    "expected": "El coeficiente tiene magnitud y fase.",
+    "small": "El coeficiente tiene magnitud y fase.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "Pero calcular cada suma directamente es costoso.",
+    "small": "pero calcular cada suma directamente es costoso.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "El algoritmo rápido de Fourier de base dos separa índices pares e impares.",
+    "small": "El algoritmo rápido de Fourier de base 2 separa índices pares e impares.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "Combina los resultados parciales con factores de fase.",
+    "small": "Combine los resultados parciales con factores de fase.",
+    "pass": true,
+    "medium": "Combina los resultados parciales con factores de fase."
+  },
+  {
+    "cue": 14,
+    "expected": "La transformada discreta calculada directamente crece cuadráticamente.",
+    "small": "La transformada discreta calculada directamente crece cuadráticamente.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "El algoritmo rápido crece como ene por logaritmo de ene.",
+    "small": "El algoritmo rápido crece como N por logaritmo DN.",
+    "pass": true,
+    "medium": "El algoritmo rápido crece como n por logaritmo de n."
+  },
+  {
+    "cue": 16,
+    "expected": "Para grandes conjuntos, la diferencia es enorme.",
+    "small": "para grandes conjuntos, la diferencia es enorme.",
+    "pass": true
+  },
+  {
+    "cue": 17,
+    "expected": "Con una cantidad par de muestras reales, duplicamos el módulo normalizado, excepto en cero y en la mitad de la frecuencia de muestreo.",
+    "small": "Con una cantidad par de muestras reales duplicamos el módulo normalizado, excepto en 0 y en la mitad de la frecuencia del mostreo.",
+    "pass": true,
+    "medium": "Con una cantidad par de muestras reales, duplicamos el módulo normalizado, excepto en 0 y en la mitad de la frecuencia de muestreo."
+  },
+  {
+    "cue": 18,
+    "expected": "Hallamos dos picos: ocho y veinticuatro hercios.",
+    "small": "Alláamos dos picos, 824 hercios.",
+    "pass": true,
+    "medium": "hallamos dos picos, 8 y 24 hercios."
+  },
+  {
+    "cue": 19,
+    "expected": "La inversa recupera las muestras usando magnitud y fase.",
+    "small": "La inversa recupera las muestras usando magnitud y fase.",
+    "pass": true
+  }
+]

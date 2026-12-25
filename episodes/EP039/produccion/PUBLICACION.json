@@ -1,0 +1,44 @@
+{
+  "episode": "EP039",
+  "version": "v3.0",
+  "status": "publicado_ambas_redes_y_archivado",
+  "sent_at_ar": "2026-12-25T01:03:00-03:00",
+  "video_sha256": "c7a70f8666acc1e491fd01df6cf607d47f5ab434be45fe0089d0df189501f58a",
+  "video_bytes": 2768188,
+  "caption": "¿Qué frecuencias se esconden en una señal? 📐\n\nLa transformada de Fourier pasa del dominio temporal al frecuencial. En este ejemplo, una señal combina dos ondas de 8 y 24 Hz. La DFT obtiene su espectro y la FFT calcula la misma transformada de forma mucho más eficiente.\n\n¿En qué aplicación usarías Fourier: audio, comunicaciones o control?\n\nMúsica: Exit the Premises y Nowhere Land — Kevin MacLeod.\n\n#Intellecta #Fourier #FFT #Matemáticas #ProcesamientoDeSeñales",
+  "destinations": {
+    "instagram": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.instagram.com/reel/DhW4EVutc3k/",
+      "native_verified": true,
+      "native_label": "AI content"
+    },
+    "tiktok": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723087485235989812",
+      "native_verified": true,
+      "visibility": "Everyone",
+      "displayed_duration": "01:20"
+    }
+  },
+  "buffer": {
+    "sent_before": 48,
+    "sent_after_submission": 50,
+    "queue": 0,
+    "drafts": 0,
+    "evidence": "Sent 50, two distinct posts with caption and native links verified; no duplicates"
+  },
+  "archive": {
+    "status": "verified_private_drive",
+    "sha256_verified": true,
+    "bytes_verified": true,
+    "owner_only": true,
+    "index_count": 70
+  }
+}
