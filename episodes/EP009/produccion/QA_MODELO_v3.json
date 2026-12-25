@@ -1,0 +1,29 @@
+[
+  {
+    "duty": 0.25,
+    "mean": 1.25,
+    "rms": 2.5,
+    "RC_mean": 1.250000000000002,
+    "RC_ripple_Vpp": 0.09373410452809239,
+    "RC_max_error_vs_solve_ivp": 3.2500668822876833e-12,
+    "R100_average_power_W": 0.0625
+  },
+  {
+    "duty": 0.5,
+    "mean": 2.5,
+    "rms": 3.5355339059327378,
+    "RC_mean": 2.5000000000000013,
+    "RC_ripple_Vpp": 0.12497152732847638,
+    "RC_max_error_vs_solve_ivp": 6.330935775622493e-12,
+    "R100_average_power_W": 0.125
+  },
+  {
+    "duty": 0.75,
+    "mean": 3.75,
+    "rms": 4.330127018922194,
+    "RC_mean": 3.7499999999999996,
+    "RC_ripple_Vpp": 0.09373410452809239,
+    "RC_max_error_vs_solve_ivp": 1.2253309478182928e-11,
+    "R100_average_power_W": 0.1875
+  }
+]

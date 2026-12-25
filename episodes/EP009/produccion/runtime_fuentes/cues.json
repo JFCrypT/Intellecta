@@ -1,0 +1,82 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo regula una salida digital la energía que entrega a una carga?",
+    "spoken": "¿Cómo regula una salida digital la energía que entrega a una carga?"
+  },
+  {
+    "scene": 1,
+    "text": "Con la modulación por ancho de pulso.",
+    "spoken": "Con la modulación por ancho de pulso."
+  },
+  {
+    "scene": 1,
+    "text": "Cambia la duración del nivel alto, sin cambiar la amplitud.",
+    "spoken": "Cambia la duración del nivel alto, sin cambiar la amplitud."
+  },
+  {
+    "scene": 2,
+    "text": "El período es el tiempo de una repetición.",
+    "spoken": "El período es el tiempo de una repetición."
+  },
+  {
+    "scene": 2,
+    "text": "El ciclo de trabajo es la fracción de ese tiempo en nivel alto.",
+    "spoken": "El ciclo de trabajo es la fracción de ese tiempo en nivel alto."
+  },
+  {
+    "scene": 3,
+    "text": "Con cinco voltios y frecuencia fija, cambiamos el ciclo de trabajo.",
+    "spoken": "Con cinco voltios y frecuencia fija, cambiamos el ciclo de trabajo."
+  },
+  {
+    "scene": 3,
+    "text": "Veinticinco, cincuenta y setenta y cinco por ciento.",
+    "spoken": "Veinticinco, cincuenta y setenta y cinco por ciento."
+  },
+  {
+    "scene": 3,
+    "text": "La amplitud no cambia. El valor medio, sí.",
+    "spoken": "La amplitud no cambia. El valor medio, sí."
+  },
+  {
+    "scene": 4,
+    "text": "Un temporizador produce los pulsos según un valor de comparación.",
+    "spoken": "Un temporizador produce los pulsos según un valor de comparación."
+  },
+  {
+    "scene": 4,
+    "text": "En Arduino, esta función modifica el ciclo en un pin compatible.",
+    "spoken": "En Arduino, esta función modifica el ciclo en un pin compatible."
+  },
+  {
+    "scene": 4,
+    "text": "Para cargas de potencia usamos una etapa de manejo adecuada.",
+    "spoken": "Para cargas de potencia usamos una etapa de manejo adecuada."
+  },
+  {
+    "scene": 5,
+    "text": "Un filtro pasa bajos suaviza los pulsos cuando su constante de tiempo es mucho mayor que el período.",
+    "spoken": "Un filtro pasa bajos suaviza los pulsos cuando su constante de tiempo es mucho mayor que el período."
+  },
+  {
+    "scene": 5,
+    "text": "La salida conserva el valor medio, con un pequeño rizado.",
+    "spoken": "La salida conserva el valor medio, con un pequeño rizado."
+  },
+  {
+    "scene": 6,
+    "text": "Cuidado: el valor medio y el valor eficaz no son lo mismo.",
+    "spoken": "Cuidado: el valor medio y el valor eficaz no son lo mismo."
+  },
+  {
+    "scene": 6,
+    "text": "En una resistencia, la potencia depende del cuadrado del valor eficaz.",
+    "spoken": "En una resistencia, la potencia depende del cuadrado del valor eficaz."
+  },
+  {
+    "scene": 6,
+    "text": "Para otras cargas, necesitamos conocer su comportamiento.",
+    "spoken": "Para otras cargas, necesitamos conocer su comportamiento."
+  }
+]
