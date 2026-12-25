@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "Una computadora registra compras. Otra controla una válvula.",
+    "spoken": "Una computadora registra compras. Otra controla una válvula."
+  },
+  {
+    "scene": 1,
+    "text": "¿Por qué no conviene protegerlas de la misma manera?",
+    "spoken": "¿Por qué no conviene protegerlas de la misma manera?"
+  },
+  {
+    "scene": 2,
+    "text": "Las tecnologías de la información procesan y almacenan datos.",
+    "spoken": "Las tecnologías de la información procesan y almacenan datos."
+  },
+  {
+    "scene": 2,
+    "text": "Una persona solicita una compra y una aplicación registra la orden.",
+    "spoken": "Una persona solicita una compra y una aplicación registra la orden."
+  },
+  {
+    "scene": 3,
+    "text": "Las tecnologías de operación monitorizan o controlan procesos físicos.",
+    "spoken": "Las tecnologías de operación monitorizan o controlan procesos físicos."
+  },
+  {
+    "scene": 3,
+    "text": "Un sensor mide el nivel y el controlador decide sobre la válvula.",
+    "spoken": "Un sensor mide el nivel y el controlador decide sobre la válvula."
+  },
+  {
+    "scene": 3,
+    "text": "Si queremos setenta por ciento y medimos cincuenta y cinco,",
+    "spoken": "Si queremos setenta por ciento y medimos cincuenta y cinco,"
+  },
+  {
+    "scene": 3,
+    "text": "el error es de quince puntos porcentuales.",
+    "spoken": "el error es de quince puntos porcentuales."
+  },
+  {
+    "scene": 4,
+    "text": "En ambos casos importan la confidencialidad, la integridad y la disponibilidad.",
+    "spoken": "En ambos casos importan la confidencialidad, la integridad y la disponibilidad."
+  },
+  {
+    "scene": 4,
+    "text": "Pero una lectura incorrecta puede provocar una acción física equivocada.",
+    "spoken": "Pero una lectura incorrecta puede provocar una acción física equivocada."
+  },
+  {
+    "scene": 5,
+    "text": "Reiniciar un equipo en planta puede interrumpir un proceso.",
+    "spoken": "Reiniciar un equipo en planta puede interrumpir un proceso."
+  },
+  {
+    "scene": 5,
+    "text": "Antes de actualizar, evaluamos el riesgo y acordamos una ventana de mantenimiento.",
+    "spoken": "Antes de actualizar, evaluamos el riesgo y acordamos una ventana de mantenimiento."
+  },
+  {
+    "scene": 6,
+    "text": "Los datos de producción también ayudan a tomar decisiones.",
+    "spoken": "Los datos de producción también ayudan a tomar decisiones."
+  },
+  {
+    "scene": 6,
+    "text": "La clave es conectar ambos mundos sin comprometer la seguridad del proceso.",
+    "spoken": "La clave es conectar ambos mundos sin comprometer la seguridad del proceso."
+  }
+]
