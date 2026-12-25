@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 25/12/2026 — consistencia documental y flujo nativo
+
+- README como presentación, AGENTS/Prompt/Decisiones como reglas activas, Estado como corte actual, Catálogos como itinerario, Bitácora como historia y Publicaciones como recibos.
+- Carruseles sin música y videos con synthwave; sin Buffer. Archivo individual privado en Drive. Se conservan antecedentes completos en Git y el índice de [historial documental](HISTORIAL_DOCUMENTAL.md).
+- Se cancela regularización musical de fichas ya publicadas y se reanuda CS008.
+
 ## v0.1 — reorganización del repositorio
 
 - Se preservaron los 13 archivos del paquete inicial, con rutas reorganizadas y README/render.py adaptados.
