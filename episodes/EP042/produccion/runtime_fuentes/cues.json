@@ -16,8 +16,9 @@
   },
   {
     "scene": 2,
-    "text": "En ECB cada bloque se cifra por separado.",
-    "spoken": "En e ce be cada bloque se cifra por separado."
+    "text": "En el modo del libro de códigos electrónicos, cada bloque se cifra por separado.",
+    "spoken": "En el modo de libro de códigos electrónico, cada bloque se cifra por separado.",
+    "approved_original": "En ECB cada bloque se cifra por separado."
   },
   {
     "scene": 2,
@@ -31,8 +32,9 @@
   },
   {
     "scene": 3,
-    "text": "CBC combina cada bloque mediante XOR con el criptograma anterior, antes de cifrar.",
-    "spoken": "ce be ce combina cada bloque mediante equis or con el criptograma anterior, antes de cifrar."
+    "text": "El encadenamiento de bloques combina cada bloque mediante o exclusiva con el criptograma anterior, antes de cifrar.",
+    "spoken": "El encadenamiento de bloques combina cada bloque mediante o exclusiva con el criptograma anterior, antes de cifrar.",
+    "approved_original": "CBC combina cada bloque mediante XOR con el criptograma anterior, antes de cifrar."
   },
   {
     "scene": 3,
@@ -41,13 +43,15 @@
   },
   {
     "scene": 4,
-    "text": "CFB cambia el orden.",
-    "spoken": "ce efe be cambia el orden."
+    "text": "La realimentación del cifrado cambia el orden.",
+    "spoken": "La realimentación del cifrado cambia el orden.",
+    "approved_original": "CFB cambia el orden."
   },
   {
     "scene": 4,
-    "text": "Cifra el vector de inicialización, hace XOR con el mensaje, y realimenta el criptograma.",
-    "spoken": "Cifra el vector de inicialización, hace equis or con el mensaje, y realimenta el criptograma."
+    "text": "Cifra el vector de inicialización, hace una o exclusiva con el mensaje, y realimenta el criptograma.",
+    "spoken": "Cifra el vector de inicialización, hace una o exclusiva con el mensaje, y realimenta el criptograma.",
+    "approved_original": "Cifra el vector de inicialización, hace XOR con el mensaje, y realimenta el criptograma."
   },
   {
     "scene": 4,
@@ -56,8 +60,9 @@
   },
   {
     "scene": 5,
-    "text": "OFB realimenta la salida de AES, no el criptograma.",
-    "spoken": "o efe be realimenta la salida de a e ese, no el criptograma."
+    "text": "El modo de realimentación de salida realimenta la salida de AES, no el criptograma.",
+    "spoken": "El modo de realimentación de salida realimenta la salida de AES, no el criptograma.",
+    "approved_original": "OFB realimenta la salida de AES, no el criptograma."
   },
   {
     "scene": 5,
@@ -66,8 +71,9 @@
   },
   {
     "scene": 6,
-    "text": "CTR cifra contadores distintos y combina sus salidas mediante XOR.",
-    "spoken": "ce te erre cifra contadores distintos y combina sus salidas mediante equis or."
+    "text": "El modo contador cifra contadores distintos y combina sus salidas mediante o exclusiva.",
+    "spoken": "El modo contador cifra contadores distintos y combina sus salidas mediante o exclusiva.",
+    "approved_original": "CTR cifra contadores distintos y combina sus salidas mediante XOR."
   },
   {
     "scene": 6,
@@ -86,8 +92,9 @@
   },
   {
     "scene": 7,
-    "text": "GCM combina cifrado por contador con autenticación.",
-    "spoken": "ge ce eme combina cifrado por contador con autenticación."
+    "text": "El modo Galois contador combina cifrado por contador con autenticación.",
+    "spoken": "El modo Galois contador combina cifrado por contador con autenticación.",
+    "approved_original": "GCM combina cifrado por contador con autenticación."
   },
   {
     "scene": 7,
