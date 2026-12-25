@@ -1,5 +1,7 @@
 # Publicaciones verificadas de Intellecta
 
+**Vigente 25/12/2026, 00:25 AR:** EP042 modos de operación AES v3.0, 89,9667 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhWzWXGND2M/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723076862859103494) publicados y verificados nativamente. Un envío por destino; etiquetas IA activadas. Drive privado MP4 individual y SHA/tamaño/propietario verificados, índice 69/69 (14 MP4 + 55 PNG de 8 fichas). Total 14 videos y 8 fichas publicados; 35 videos + 12 fichas pendientes. Próximo EP039 Fourier/FFT, v3 aprobado, producción secuencial. EP029 descartado temporalmente por decisión del propietario. Auditoría de solapamiento editorial documentada.
+
 **Vigente 24/12/2026, 19:16 AR:** CS005 Sistemas de primer y segundo orden v2.0, cinco láminas aprobadas reproducidas exactamente, QA final PASS; [Instagram](https://www.instagram.com/p/DhWP9aEm6Aw/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722997065302723892) verificados nativamente. Carrusel sin música por decisión vigente. Drive privado 5/5 PNG verificados, índice 68/68 (13 MP4, 55 PNG de 8 fichas). Ciclo EP041 → EP008 → EP038 → CS005 cerrado. Quedan 36 videos y 12 fichas de los 12 ciclos; siguiente EP042 tras aprobación explícita de fotogramas del lote. No reenviar CS005.
 
 **Vigente 24/12/2026, 19:09 AR:** EP038 AES v1.2 QA final PASS (112,13 s), publicado y verificado nativamente en [Instagram](https://www.instagram.com/reel/DhWPQHetRfm/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722995463951191317). MP4 archivado en Drive individualmente, hash, bytes y propietario privado comprobados; índice 63/63. Total 13 videos y 7 fichas publicados. Siguiente CS005 (aprobado anteriormente), luego EP042 únicamente tras aprobación explícita de su tanda visual. Las 36 piezas de video pendientes y CS020 esperan aprobación de sus fotogramas.
@@ -14,6 +16,8 @@
 
 | Episodio | Plataforma | Fecha (Argentina) | Estado | Recibo |
 |---|---|---|---|---|
+| EP042 | Instagram | 25/12/2026, 00:22 (envío) | Publicado; Reel nativo, AI content, 00:23 | [Reel](https://www.instagram.com/reel/DhWzWXGND2M/) |
+| EP042 | TikTok | 25/12/2026, 00:22 (envío) | Publicado; Studio Everyone, 01:29, 00:23 | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7723076862859103494) |
 | EP038 | Instagram | 24/12/2026, 19:06 (envío) | Publicado; reel nativo, AI content | [Reel](https://www.instagram.com/reel/DhWPQHetRfm/) |
 | EP038 | TikTok | 24/12/2026, 19:06 (envío) | Publicado; Studio Everyone, 01:52 | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7722995463951191317) |
 | EP008 | Instagram | 24/12/2026, 15:52 | Publicado; reel nativo, AI content | [Reel DhV4389PIyF](https://www.instagram.com/reel/DhV4389PIyF/) |

@@ -60,3 +60,5 @@ Música: *Brain Dance*, Kevin MacLeod (incompetech.com), ISRC USUAN2300006, [fue
 
 - **Música:** *Eighties Action* (ISRC USUAN1100243), Kevin MacLeod (incompetech.com), [fuente oficial](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100243), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Archivo existente autorizado, recortes 30–78 y 100–140 s con crossfade 0,45 s y adaptación de duración, nivel y mezcla. Atribución en cierre. No usada en episodios anteriores.
 - [Fuentes científicas](episodes/EP012/produccion/FUENTES.md), [QA final](episodes/EP012/produccion/pipeline/QA_FINAL_EP012.md). Voz Orpheus Rioplatense 1795 male, cuantización Q4_K_M, misma configuración documentada en EP001.
+
+- EP042: Eighties Action y Brain Dance, Kevin MacLeod, CC BY 4.0; recortes, niveles y fundidos. [Atribución y fuentes](episodes/EP042/produccion/CREDITOS.md).

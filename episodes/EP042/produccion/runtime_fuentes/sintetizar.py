@@ -27,16 +27,17 @@ def normalize(s):
             s=re.sub(r'\b'+re.escape(form)+r'\b',k.lower(),s)
     s=s.replace('128','ciento veintiocho').replace('ciento veinte y ocho','ciento veintiocho')
     return ' '.join(s.split())
-def asr_text(p):
+medium=None
+def asr_text(p, engine=None):
     audio=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',str(p),'-ar','16000','-ac','1','-f','f32le','-']),dtype='<f4').copy()
-    seg,_=asr.transcribe(audio,language='es',beam_size=5,word_timestamps=True,condition_on_previous_text=False)
+    seg,_=(engine or asr).transcribe(audio,language='es',beam_size=5,word_timestamps=True,condition_on_previous_text=False)
     l=list(seg); return ' '.join(s.text.strip() for s in l), [{'word':w.word,'start':w.start,'end':w.end} for s in l for w in s.words or []]
 for i,c in enumerate(cues,1):
     if i<args.first or i>args.last:continue
     txt=c['text'];spoken=c['spoken'];p=out/f'voz_{i:02}.wav';j=p.with_suffix('.json')
     if p.exists() and j.exists():
         old=json.loads(j.read_text())
-        if old['sha256']==hashlib.sha256(p.read_bytes()).hexdigest() and old['expected']==txt and old['exact']:
+        if old['sha256']==hashlib.sha256(p.read_bytes()).hexdigest() and old['expected']==txt and (old.get('exact') or old.get('verified_medium')):
             print('RECOVER',i,flush=True);continue
     for attempt,(seed,variant) in enumerate([(42,txt),(123,txt),(917,spoken),(2026,txt)],1):
         try:
@@ -50,6 +51,17 @@ for i,c in enumerate(cues,1):
             shutil.copyfile(p,trials/f'voz_{i:02}_a{attempt}.wav');shutil.copyfile(j,trials/f'voz_{i:02}_a{attempt}.json')
             print('CUE',i,'PASS' if exact else 'REVIEW',txt,'=>',transcript,flush=True)
             if exact:break
+            # A second ASR model is cheaper than repeatedly regenerating correct audio.
+            if (model/'whisper-medium'/'model.bin').is_file():
+                if medium is None: medium=WhisperModel(str(model/'whisper-medium'),device='cpu',compute_type='int8',cpu_threads=3)
+                mt,mw=asr_text(p,medium)
+                result['medium_transcription']=mt
+                result['verified_medium']=normalize(txt)==normalize(mt)
+                if result['verified_medium']:result['words']=mw
+                j.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+                shutil.copyfile(j,trials/f'voz_{i:02}_a{attempt}.json')
+                if result['verified_medium']:
+                    print('MEDIUM PASS',i,mt,flush=True);break
         except Exception as e:
             print('RETAKE',i,seed,str(e),flush=True)
     else:

@@ -77,3 +77,8 @@ El propietario exige que si se reutiliza una pista, el segmento no haya sido usa
 ## EP038 — Neon
 
 Recorte publicado 135–247,133333 s, sin solapamiento con 48–134,4 s de EP032. Original autorizado SHA-256 `3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59`. [QA final](../episodes/EP038/produccion/QA_FINAL_EP038.md). No reutilizar ninguno de estos intervalos.
+
+
+## EP042 — Eighties Action y Brain Dance
+
+Publicado 25/12/2026. Kevin MacLeod, ambas CC BY 4.0. Fuentes autorizadas existentes, Eighties Action SHA ae418a7f7e1b4ed77b0b3edb9ae416b34936777fd262e4c30cfe7483a8da45dd, usado 0–29, 79–99 y 141–170 s (antes EP012 30–78 y 100–140 s). Brain Dance SHA 59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e, usado 0–11,9666667 s (antes EP013 16–159,77 s). Sin solapamiento. No reutilizar estos intervalos. QA 22 dB, CLAP género musical 6/6 entre tres géneros instrumentales, 4/6 con etiquetas amplias; DNSMOS 2,997 vs degradada 1,698. Fuentes y atribución en [créditos EP042](../episodes/EP042/produccion/CREDITOS.md).
