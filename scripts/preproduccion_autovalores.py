@@ -27,14 +27,14 @@ DATA={
 ('Resolver los autovalores','Sustituimos la matriz del ejemplo y desarrollamos el determinante.',r'(3-\lambda)^2-1=0','λ²−6λ+8=(λ−4)(λ−2); por lo tanto λ₁=4 y λ₂=2.','roots'),
 ('Hallar el autovector de λ₁=4','Reemplazamos λ por 4 y resolvemos el sistema homogéneo.',r'(A-4I)\mathbf{v}_1=0','−v_x+v_y=0: una solución no nula es (1,1).','v4'),
 ('Hallar el autovector de λ₂=2','Repetimos el procedimiento con λ=2; el autoespacio es otra recta.',r'(A-2I)\mathbf{v}_2=0','v_x+v_y=0: elegimos (−1,1).','v2'),
-('Diagonalización de una matriz','Si hay n autovectores linealmente independientes, forman las columnas de P.',r'P^{-1}AP=D','En A simétrica real se puede elegir P ortogonal; entonces P⁻¹=P^T.','diag'),
+('Diagonalización de una matriz','Si hay n autovectores linealmente independientes, forman las columnas de P.',r'D=P^{T}\cdot A\cdot P','P^T es la transpuesta de P. Si P es ortogonal, P⁻¹ = P^T.','diag'),
 ('¿Siempre se puede diagonalizar?','Un autovalor repetido no garantiza suficientes autovectores independientes.',r'\dim\ker(J-2I)=1','J tiene λ=2 dos veces, pero solo una dirección propia; no es diagonalizable.','defect'),
 ('Verificación con software','Calculamos los autovalores y autovectores y verificamos la igualdad matricial.',r'AV=VD','Python: valores y columnas de V. Octave: D diagonal y V con autovectores.','code')
 ]),
 'EP056':('ROTACIÓN DE CÓNICAS CON AUTOVECTORES',[
 ('Una elipse con término cruzado','La forma cuadrática de una cónica puede tener un término xy.',r'3x^2+2xy+3y^2=8','La elipse está centrada en el origen pero sus ejes principales están inclinados.','ellipse_xy'),
 ('Representación matricial','El término cruzado se reparte entre las dos entradas fuera de la diagonal.',r'\mathbf{x}^TQ\mathbf{x}=8','Para ax²+bxy+cy², Q simétrica tiene entradas fuera de diagonal b/2.','form'),
-('Rotar mediante autovectores','Las columnas unitarias de P son los dos autovectores ortogonales de Q.',r'\mathbf{x}=P\mathbf{z},\quad P^TQP=D','P es una rotación de 45° si sus columnas son (1,1)/√2 y (−1,1)/√2.','axes'),
+('Rotar mediante autovectores','Las columnas unitarias de P son los dos autovectores ortogonales de Q.',r'\mathbf{x}=P\mathbf{z},\quad D=P^T\cdot Q\cdot P','P^T: transpuesta de P. P tiene columnas (1,1)/√2 y (−1,1)/√2.','axes'),
 ('Eliminar el producto xy','Sustituimos x=(u−v)/√2 e y=(u+v)/√2.',r'4u^2+2v^2=8','Desaparece el término cruzado. La misma elipse queda expresada en los ejes u,v.','replace'),
 ('Leer los semiejes','Dividimos por 8 para obtener la ecuación canónica de la elipse.',r'\frac{u^2}{2}+\frac{v^2}{4}=1','Semieje u=√2 y semieje v=2. Solo cambian las coordenadas, no el lugar geométrico.','ellipse_uv'),
 ('Ejemplo: hipérbola rotada','En 2xy=4, la forma cuadrática tiene autovalores de signos opuestos.',r'u^2-v^2=4','Misma rotación de 45°. En ejes principales aparecen las dos ramas y sus asíntotas.','hyperbola'),
@@ -139,11 +139,24 @@ def art(key):
         path(d,tr,[[-2.5*v[0],-2.5*v[1]],[2.5*v[0],2.5*v[1]]],GRID,4)
         vec(d,tr,v,CYAN,'v₁' if q==4 else 'v₂')
     elif key=='diag':
-        mid(d,540,'P: columnas unitarias',36,AMBER,True)
-        mid(d,615,'1/√2 ×',38,WHITE,True);matrix(d,370,690,[[1,-1],[1,1]],140)
-        arrow(d,(510,1000),(510,1070),CYAN)
-        mid(d,1090,'D = P^TAP',40,CYAN,True)
-        matrix(d,370,1160,[[4,0],[0,2]],140)
+        mid(d,535,'Producto de tres matrices',39,AMBER,True)
+        txt(d,(221,625),'P^T',35,CYAN,True,'mt')
+        txt(d,(510,625),'A',35,AMBER,True,'mt')
+        txt(d,(799,625),'P',35,CYAN,True,'mt')
+        txt(d,(221,675),'Transpuesta',28,WHITE,False,'mt')
+        txt(d,(510,675),'Original',28,WHITE,False,'mt')
+        txt(d,(799,675),'Autovectores',28,WHITE,False,'mt')
+        matrix(d,129,750,[[1,1],[-1,1]],92,34)
+        matrix(d,418,750,[[3,1],[1,3]],92,34,AMBER)
+        matrix(d,707,750,[[1,-1],[1,1]],92,34)
+        txt(d,(221,720),'1/√2 ×',26,MUTED,True,'mt')
+        txt(d,(799,720),'1/√2 ×',26,MUTED,True,'mt')
+        txt(d,(365,839),'·',58,WHITE,True,'mm')
+        txt(d,(654,839),'·',58,WHITE,True,'mm')
+        arrow(d,(510,965),(510,1030),CYAN)
+        mid(d,1040,'D: matriz diagonal',37,CYAN,True)
+        matrix(d,370,1125,[[4,0],[0,2]],140)
+        mid(d,1430,'P^T · A · P = D',32,WHITE,True)
     elif key=='defect':
         mid(d,540,'Matriz J',38,AMBER,True)
         matrix(d,372,620,[[2,1],[0,2]],140)
@@ -238,7 +251,8 @@ def frames():
     for ep,(title,scenes) in DATA.items():
         for i,(head,definition,formula,application,key) in enumerate(scenes,1):
             im,report=compose(art(key),title,dict(title=head,definition=definition,formula=formula,application=application),i,len(scenes),ep,1,True)
-            p=OUT/f'{ep}_v1.0_{i:02}.png';im.save(p,optimize=True)
+            version='v1.1' if (ep,i) in {('EP055',5),('EP056',3)} else 'v1.0'
+            p=OUT/f'{ep}_{version}_{i:02}.png';im.save(p,optimize=True)
             rec.append({'id':ep,'file':p.name,'title':head,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size,'layout':report})
     return rec
 def panel_cs(im,d,y,title,formula,body):
@@ -256,11 +270,11 @@ def cheats():
  ('Calcular y diagonalizar','02 · Ejercicio matricial 2×2',[
  ('A = [[3,1],[1,3]]',r'(3-\lambda)^2-1=(\lambda-4)(\lambda-2)','Raíces λ₁=4, λ₂=2. Resolver (A−λI)v=0 en cada una.'),
  ('AUTOVECTORES',r'\mathbf{v}_1=(1,1)^T,\quad\mathbf{v}_2=(-1,1)^T','Normalizar dividiendo por √2. Son ortogonales.'),
- ('DIAGONALIZACIÓN',r'P^{-1}AP=D','P tiene autovectores independientes por columnas; D tiene sus λ en el mismo orden.')],
- 'Matriz simétrica real: P ortogonal, P⁻¹=P^T. Si faltan autovectores, no diagonaliza.'),
+ ('DIAGONALIZACIÓN',r'D=P^{-1}\cdot A\cdot P','P tiene autovectores independientes por columnas; D tiene sus λ en el mismo orden.')],
+ 'A simétrica real: P ortogonal, P⁻¹ = P^T. La T indica transpuesta. Si faltan autovectores, no diagonaliza.'),
  ('Rotación de cónicas','03 · Del término cruzado a la forma canónica',[
  ('MATRIZ DE LA FORMA',r'q=ax^2+bxy+cy^2=\mathbf{x}^TQ\mathbf{x}','Q=[[a,b/2],[b/2,c]]. El término cruzado se reparte.'),
- ('ROTACIÓN DE EJES',r'\mathbf{x}=P\mathbf{z},\quad P^TQP=D','P ortogonal con determinante +1; columnas autovectores unitarios. z=(u,v)^T.'),
+ ('ROTACIÓN DE EJES',r'\mathbf{x}=P\mathbf{z},\quad D=P^T\cdot Q\cdot P','P ortogonal con det +1; P^T es la transpuesta de P. z=(u,v)^T.'),
  ('EJEMPLO ELIPSE',r'3x^2+2xy+3y^2=8\Rightarrow4u^2+2v^2=8','P=(1/√2)[[1,−1],[1,1]]; θ=45°; cot(2θ)=(a−c)/b si b≠0.')],
  'Si hay términos lineales se rotan también. Puede ser necesaria una traslación.'),
  ('Cónicas en ejes principales','04 · Clasificación y ejemplos',[
@@ -294,5 +308,5 @@ def cheats():
     return r
 if __name__=='__main__':
     qa=numeric_qa();f=frames()+cheats()
-    (OUT/'manifest.json').write_text(json.dumps({'version':'v1.0','state':'pendiente_aprobacion','frames':f,'numerical_QA':qa},indent=2,ensure_ascii=False)+'\n')
+    (OUT/'manifest.json').write_text(json.dumps({'version':'v1.1','state':'pendiente_aprobacion','supersedes':'v1.0','revision':'Separar explícitamente los factores P^T · A · P y P^T · Q · P; definir T como transpuesta.','frames':f,'numerical_QA':qa},indent=2,ensure_ascii=False)+'\n')
     print(len(f),'frames and plates; QA',qa)
