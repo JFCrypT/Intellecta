@@ -92,3 +92,8 @@ Publicado 25/12/2026. Kevin MacLeod, ambas CC BY 4.0. Fuentes autorizadas existe
 ## EP040 — Brain Dance y Voltaic
 
 Publicado 25/12/2026. Kevin MacLeod, grabaciones autorizadas existentes. Brain Dance SHA 59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e, usado 160–214 s (antes EP013 16–159,77, EP042 0–11,9667). Voltaic SHA 98d6a79a8577c17648ffa533ab213f709005c3a3a51c32e2ad8bd38eb361b5df, usado 165–173,866667 s (antes EP035 16–98,8667; EP008 86–164,8667). Sin repetir intervalos previos en EP040. QA 22 dB y CLAP música 6/6, DNSMOS 2,921 vs 1,691. [Créditos EP040](../episodes/EP040/produccion/CREDITOS.md).
+
+
+## EP009 — Nowhere Land y Voltaic
+
+Publicado 25/12/2026. Kevin MacLeod, grabaciones autorizadas existentes. Nowhere Land SHA b4439b5c329f23cd9a650e59c59b0023986e84eba812002dd4509e277e55d2c9, usado 95–132 s; Voltaic SHA 98d6a79a8577c17648ffa533ab213f709005c3a3a51c32e2ad8bd38eb361b5df, usado 0–15 y 174–182 s. Sin solapamiento con intervalos previos de sus fuentes. QA 22 dB, CLAP música 6/6, DNSMOS 3,049 vs 1,685. [Créditos EP009](../episodes/EP009/produccion/CREDITOS.md).

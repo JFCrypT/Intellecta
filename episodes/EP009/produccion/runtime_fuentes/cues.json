@@ -1,8 +1,9 @@
 [
   {
     "scene": 1,
-    "text": "¿Cómo regula una salida digital la energía que entrega a una carga?",
-    "spoken": "¿Cómo regula una salida digital la energía que entrega a una carga?"
+    "text": "¿Cómo controlamos la potencia con una salida digital?",
+    "spoken": "¿Cómo controlamos la potencia con una salida digital?",
+    "approved_original": "¿Cómo regula una salida digital la energía que entrega a una carga?"
   },
   {
     "scene": 1,
@@ -56,8 +57,9 @@
   },
   {
     "scene": 5,
-    "text": "Un filtro pasa bajos suaviza los pulsos cuando su constante de tiempo es mucho mayor que el período.",
-    "spoken": "Un filtro pasa bajos suaviza los pulsos cuando su constante de tiempo es mucho mayor que el período."
+    "text": "El filtro suaviza los pulsos si el período es mucho menor que la constante de tiempo.",
+    "spoken": "El filtro suaviza los pulsos si el período es mucho menor que la constante de tiempo.",
+    "approved_original": "Un filtro pasa bajos suaviza los pulsos cuando su constante de tiempo es mucho mayor que el período."
   },
   {
     "scene": 5,

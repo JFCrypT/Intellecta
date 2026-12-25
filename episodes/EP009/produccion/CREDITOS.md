@@ -1,0 +1,4 @@
+# Créditos EP009
+- Nowhere Land — Kevin MacLeod, [fuente del autor](https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600051), [copia CC BY 3.0](https://commons.wikimedia.org/wiki/File:Nowhere_Land_(ISRC_USUAN1600051).mp3); Voltaic — Kevin MacLeod, [fuente del autor](https://aux.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600056), [copia CC BY 3.0](https://commons.wikimedia.org/wiki/File:Voltaic_(ISRC_USUAN1600056).mp3). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (copias) y [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (autor). Fuentes autorizadas existentes, recortes, atenuación, fundidos y mezcla; intervalos y hashes en `qa_final/plan.json`.
+- Voz: Orpheus Rioplatense 1795 male, modelo de catálogo, decodificación SNAC. Sin clonación.
+- Visuales y material originales Intellecta. Fuentes en FUENTES.md.

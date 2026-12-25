@@ -1,0 +1,44 @@
+{
+  "episode": "EP009",
+  "version": "v3.0",
+  "status": "publicado_ambas_redes_y_archivado",
+  "sent_at_ar": "2026-12-25T03:57:00-03:00",
+  "video_sha256": "89efcc20ad778d79475e0ee97c2377d4a4a402f5f9771b7c49547ea4088f562a",
+  "video_bytes": 2041768,
+  "caption": "¿Cómo controlás la potencia con una salida que solo tiene dos niveles? ⚡\n\nLa modulación por ancho de pulso (PWM) cambia el ciclo de trabajo sin cambiar la amplitud. Mirá cómo varía el valor medio, cómo lo suaviza un filtro RC y por qué el valor eficaz importa para calcular potencia.\n\n¿Dónde usás PWM: motores, iluminación o control de temperatura?\n\nMúsica: Nowhere Land y Voltaic — Kevin MacLeod.\n\n#Intellecta #PWM #Electrónica #Arduino #Ingeniería",
+  "destinations": {
+    "instagram": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.instagram.com/reel/DhXL-DPhT2N/",
+      "native_verified": true,
+      "native_label": "AI content"
+    },
+    "tiktok": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723132328968539400",
+      "native_verified": true,
+      "visibility": "Everyone",
+      "displayed_duration": "01:00"
+    }
+  },
+  "buffer": {
+    "sent_before": 54,
+    "sent_after_submission": 56,
+    "queue": 0,
+    "drafts": 0,
+    "evidence": "Sent 56, two distinct posts with caption and native links verified; no duplicates"
+  },
+  "archive": {
+    "status": "verified_private_drive",
+    "sha256_verified": true,
+    "bytes_verified": true,
+    "owner_only": true,
+    "index_count": 75
+  }
+}
