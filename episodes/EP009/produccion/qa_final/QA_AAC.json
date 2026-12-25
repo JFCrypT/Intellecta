@@ -1,0 +1,102 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo controlamos la potencia con una salida digital?",
+    "small": "¿Cómo controlamos la potencia con una salida digital?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Con la modulación por ancho de pulso.",
+    "small": "con la modulación por ancho de pulso.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Cambia la duración del nivel alto, sin cambiar la amplitud.",
+    "small": "Cambia la duración del nivel anto, sin cambiar la amplitud.",
+    "pass": true,
+    "medium": "cambia la duración del nivel alto sin cambiar la amplitud."
+  },
+  {
+    "cue": 4,
+    "expected": "El período es el tiempo de una repetición.",
+    "small": "El periodo es el tiempo de una repetición.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "El ciclo de trabajo es la fracción de ese tiempo en nivel alto.",
+    "small": "El ciclo de trabajo es la fracción de ese tiempo a nivel alto.",
+    "pass": true,
+    "medium": "El ciclo de trabajo es la fracción de ese tiempo en nivel alto."
+  },
+  {
+    "cue": 6,
+    "expected": "Con cinco voltios y frecuencia fija, cambiamos el ciclo de trabajo.",
+    "small": "Con 5 voltios y frecuencia fija, cambiamos el ciclo de trabajo.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Veinticinco, cincuenta y setenta y cinco por ciento.",
+    "small": "25, 50 y 75%",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "La amplitud no cambia. El valor medio, sí.",
+    "small": "La amplitud no cambia. El valor medio, sí.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Un temporizador produce los pulsos según un valor de comparación.",
+    "small": "Un temporizador produce los pulsos según un valor de comparación.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "En Arduino, esta función modifica el ciclo en un pin compatible.",
+    "small": "En Arduino, esta función modifica el ciclo en un pin compatible.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "Para cargas de potencia usamos una etapa de manejo adecuada.",
+    "small": "Para cargas de potencia usamos una etapa de manejo adecuada.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "El filtro suaviza los pulsos si el período es mucho menor que la constante de tiempo.",
+    "small": "El filtro suaviza los pulsos si el período es mucho menor que la constante de tiempo.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "La salida conserva el valor medio, con un pequeño rizado.",
+    "small": "La salida conserva el valor medio con un pequeño risado.",
+    "pass": true,
+    "medium": "La salida conserva el valor medio, con un pequeño rizado."
+  },
+  {
+    "cue": 14,
+    "expected": "Cuidado: el valor medio y el valor eficaz no son lo mismo.",
+    "small": "Cuidado, el valor medio y el valor eficaz no son lo mismo.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "En una resistencia, la potencia depende del cuadrado del valor eficaz.",
+    "small": "En una resistencia, la potencia depende del cuadrado del manor eficaz.",
+    "pass": true,
+    "medium": "En una resistencia, la potencia depende del cuadrado del valor eficaz."
+  },
+  {
+    "cue": 16,
+    "expected": "Para otras cargas, necesitamos conocer su comportamiento.",
+    "small": "Para otras cargas necesitamos conocer su comportamiento.",
+    "pass": true
+  }
+]

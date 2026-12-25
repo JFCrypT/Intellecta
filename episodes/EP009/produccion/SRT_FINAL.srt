@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:02,900
+¿Cómo controlamos la potencia
+con una salida digital?
+
+2
+00:00:02,900 --> 00:00:05,333
+Con la modulación por ancho de pulso.
+
+3
+00:00:05,333 --> 00:00:08,667
+Cambia la duración del nivel alto,
+sin cambiar la amplitud.
+
+4
+00:00:08,667 --> 00:00:11,267
+El período es el tiempo de una repetición.
+
+5
+00:00:11,267 --> 00:00:15,033
+El ciclo de trabajo es la fracción
+de ese tiempo en nivel alto.
+
+6
+00:00:15,033 --> 00:00:19,667
+Con cinco voltios y frecuencia fija,
+cambiamos el ciclo de trabajo.
+
+7
+00:00:19,667 --> 00:00:23,233
+Veinticinco,
+cincuenta y setenta y cinco por ciento.
+
+8
+00:00:23,233 --> 00:00:26,733
+La amplitud no cambia. El valor medio, sí.
+
+9
+00:00:26,733 --> 00:00:30,967
+Un temporizador produce los pulsos
+según un valor de comparación.
+
+10
+00:00:30,967 --> 00:00:35,033
+En Arduino, esta función modifica
+el ciclo en un pin compatible.
+
+11
+00:00:35,033 --> 00:00:38,733
+Para cargas de potencia usamos
+una etapa de manejo adecuada.
+
+12
+00:00:38,733 --> 00:00:43,967
+El filtro suaviza los pulsos si el período
+es mucho menor que la constante de tiempo.
+
+13
+00:00:43,967 --> 00:00:47,333
+La salida conserva el valor medio,
+con un pequeño rizado.
+
+14
+00:00:47,333 --> 00:00:51,500
+Cuidado: el valor medio
+y el valor eficaz no son lo mismo.
+
+15
+00:00:51,500 --> 00:00:56,200
+En una resistencia, la potencia
+depende del cuadrado del valor eficaz.
+
+16
+00:00:56,200 --> 00:01:00,000
+Para otras cargas,
+necesitamos conocer su comportamiento.
