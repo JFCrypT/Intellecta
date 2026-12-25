@@ -1,0 +1,40 @@
+{
+  "id": "CS007",
+  "version": "v1.0",
+  "formato": "carrusel de fotos",
+  "cantidad": 3,
+  "aprobacion_visual_ar": "2026-12-23T00:44:52-03:00",
+  "qa_final": "PASS 3/3 PNG exactos; 8/8 LD/ST/tabla, secuencia 6 lecturas, máximo prioridad 2/2 incoherencias",
+  "publisher": "Buffer Free",
+  "submitted_at_ar": "2026-12-25T06:52:00-03:00",
+  "musica": false,
+  "ai_generated": {
+    "instagram": true,
+    "tiktok": true
+  },
+  "title_tiktok": "",
+  "caption": "¿Cómo se programa el mismo proceso industrial en Ladder y en Structured Text? ⚙️\n\nTres láminas para consultar: contactos NO y NC, bobinas, ciclo del PLC, dos redes Ladder y código ST equivalente, y tabla completa de transición de memoria para llenar un tanque automáticamente.\n\nGuardalas para repasar. ¿Qué lenguaje usás más?\n\n#Intellecta #PLC #Ladder #StructuredText #Automatización",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.instagram.com/p/DhXf-bOoTNl/",
+    "verification": "Post nativo, AI content, caption exacto, 3 páginas navegadas y comprobadas visualmente."
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723177261125422354",
+    "verification": "Studio Everyone, caption exacto, nuevo post 06:52; tres imágenes enviadas en Buffer, AI disclosure activada."
+  },
+  "drive": {
+    "estado": "archivado",
+    "verificacion": "3/3 SHA-256, bytes, carpeta, propietario único privado; índice 80/80 verificado."
+  },
+  "buffer": {
+    "envios_por_destino": 1,
+    "sent_antes": 60,
+    "sent_despues": 62,
+    "queue": 0,
+    "drafts": 0
+  }
+}

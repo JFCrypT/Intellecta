@@ -1,6 +1,6 @@
 # CS007 — PLC Ladder y ST · revisión privada v1
 
-**Estado:** candidato técnicamente comprobado, pendiente de aprobación visual; 3 PNG 1080 × 1350 RGB (4:5), sin publicación.
+**Estado actual (25/12/2026, 06:54 AR):** aprobada, publicada y archivada; 3 PNG 1080 × 1350 RGB (4:5), reproducción exacta por SHA-256 y verificación final de 8/8 transiciones, secuencia de seis lecturas y prioridad del máximo 2/2. IEC 61131-3:2025 ficha oficial cotejada. IG 3/3 láminas comprobadas visualmente y TikTok Studio Everyone con caption exacto. Carrusel sin música por automatización. [Recibo](PUBLICACION.json).
 
 ## Verificación
 - Lámina 1: diagrama didáctico de tanque con agua entre dos umbrales, válvula de entrada, dos señales de condición B/A desde sensores al PLC y orden DO0 de retorno a válvula. B=NivelBajo indica bajo mínimo, A=NivelAlto indica máximo alcanzado; entre sensores B=A=0. Las líneas son flujos lógicos, no un cableado. Símbolos de NO, NC, bobina normal; distinción lógica/física; ciclo de ejemplo de lectura, evaluación de redes y actualización de salida.
