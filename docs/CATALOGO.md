@@ -11,8 +11,8 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 1 | EP041 Tensores: vectores, matrices y aplicaciones → EP008 Intercambio Diffie-Hellman → EP038 Algoritmo AES | CS005 | Cerrado |
 | 2 | EP042 Modos de operación de cifrado por bloques → EP039 Transformada de Fourier y FFT → EP040 Euler vs. Runge–Kutta de cuarto orden | CS006 | Cerrado |
 | 3 | EP009 PWM → EP019 IT vs. OT → EP020 Complejidad de OT | CS007 | Cerrado |
-| 4 | EP022 SCADA → EP023 Infraestructuras críticas → EP024 IA y verificación formal | CS008 | Videos cerrados; CS008 activo |
-| 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | En espera de turno |
+| 4 | EP022 SCADA → EP023 Infraestructuras críticas → EP024 IA y verificación formal | CS008 | Cerrado |
+| 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | Siguiente ciclo |
 | 6 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | En espera de turno |
 | 7 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
 | 8 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |

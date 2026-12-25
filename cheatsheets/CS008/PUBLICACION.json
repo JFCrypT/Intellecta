@@ -1,0 +1,49 @@
+{
+  "id": "CS008",
+  "version": "v2.0",
+  "formato": "carrusel de fotos",
+  "cantidad": 3,
+  "qa_final": "PASS 24/24 tablas de verdad, universalidad NAND/NOR; 3/3 SHA-256 y tamaños exactos",
+  "publisher": "Meta Business Suite / TikTok Studio",
+  "fecha_ar": "2026-12-25",
+  "musica": false,
+  "ai_generated": {
+    "instagram": null,
+    "tiktok": true
+  },
+  "title_tiktok": "Compuertas lógicas: guía de electrónica digital",
+  "caption": "¿Cómo se construye la lógica de un circuito digital? 💡\n\nRepasá las compuertas AND, OR, XOR, NOT, NAND, NOR y XNOR: símbolos, expresiones booleanas y tablas de verdad. Mirá cómo NAND y NOR permiten construir otras compuertas.\n\nGuardá esta guía para tus ejercicios. ¿Cuál usás más?\n\n#Intellecta #ElectrónicaDigital #CompuertasLógicas #Ingeniería #Informática",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.instagram.com/p/DhY05FHhuX5/",
+    "verification": "Confirmación Meta; perfil 34 posts; caption exacto, navegación por las tres páginas. La etiqueta IA no estaba expuesta en el compositor de fotos de Meta y no se comprobó en la publicación."
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723368470884125973",
+    "verification": "Studio Everyone tras revisión inicial, caption exacto, tres fotos cargadas, etiqueta IA activada; un envío."
+  },
+  "drive": {
+    "estado": "archivado",
+    "verificacion": "3/3 SHA-256, bytes, carpeta privada y propietario único verificados; índice 86/86."
+  },
+  "archivos": [
+    {
+      "file": "CS008_01.png",
+      "sha256": "268e501b4cb285c7296b86d6396f579a244216e7387a6f9f989672f304eabb15",
+      "bytes": 89187
+    },
+    {
+      "file": "CS008_02.png",
+      "sha256": "438484c1fd13ba7162aabf38a426abeb403eaedf0831ca3458e405e2a8f0fb36",
+      "bytes": 86596
+    },
+    {
+      "file": "CS008_03.png",
+      "sha256": "e98a34e01340985e395d3bc6ca5d3424511458af150418fe579787474e29bfd2",
+      "bytes": 81504
+    }
+  ]
+}
