@@ -1,0 +1,3 @@
+# EP022 — atribuciones y fuentes
+- Electric Dreams — Scott Buckley, [ficha original](https://www.scottbuckley.com.au/library/electric-dreams/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Grabación original previamente disponible en biblioteca autorizada, 11.667.530 B, SHA-256 7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4. Recorte y mezcla 210–267,5666667 s; créditos en cierre, caption solo título/autor. EP030 publicó 35–144,97 s: no hay solapamiento.
+- NIST SP 800-82 Rev. 3 final, [DOI 10.6028/NIST.SP.800-82r3](https://doi.org/10.6028/NIST.SP.800-82r3), §2.3.1 y 2.3.2, pp.10–13. Diagramas y narración originales.

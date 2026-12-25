@@ -1,0 +1,105 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo supervisar dos instalaciones desde un mismo lugar?",
+    "small": "¿Cómo supervisar dos instalaciones desde un mismo lugar?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Un sistema SCADA adquiere datos y supervisa procesos.",
+    "small": "un sistema escada adquiere datos y supervisa procesos.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "El sensor mide una magnitud física.",
+    "small": "El sensor mide una magnitud física.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Una unidad terminal remota también puede enviar datos.",
+    "small": "Una unidad terminal remota también puede enviar datos.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "El operador recibe los datos en una interfaz.",
+    "small": "El operador recibe los datos en una interfaz.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "El PLC mantiene el nivel del tanque.",
+    "small": "el PLC mantiene el nivel del tanque.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "El error es la consigna menos el nivel medido.",
+    "small": "El error es la consigna menos el nivel medido.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "El sistema central recibe datos y puede enviar consignas autorizadas.",
+    "small": "El sistema central recibe datos y puede enviar consignas autorizadas.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "La interfaz muestra valores y tendencias.",
+    "small": "La interfaz muestra valores y tendencias.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "La consigna es sesenta por ciento y el nivel sesenta y cuatro.",
+    "small": "La consigna es 60% y el nivel 64.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "El error es menos cuatro puntos porcentuales.",
+    "small": "en errores menos 4 puntos porcentuales.",
+    "pass": true,
+    "medium": "El error es menos 4 puntos porcentuales."
+  },
+  {
+    "cue": 12,
+    "expected": "La alarma depende de sus propias reglas.",
+    "small": "La alarma depende de sus propias reglas.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "¿Puede el operador cambiar la consigna?",
+    "small": "¿Puede el operador cambiar la consigna?",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "Sí, dentro de los permisos y límites del sistema.",
+    "small": "Sí, dentro de los permisos y límites del sistema.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "El controlador local aplica su lógica y el operador verifica el nuevo estado.",
+    "small": "El controlador local aplica su lógica y el operador verifica el nuevo estado.",
+    "pass": true
+  },
+  {
+    "cue": 16,
+    "expected": "No es solo una pantalla, sino un sistema de supervisión y adquisición de datos.",
+    "small": "No es solo una pantalla, sino un sistema de supervisión y adquisición de datos.",
+    "pass": true
+  },
+  {
+    "cue": 17,
+    "expected": "Su diseño depende de la instalación y las funciones de control necesarias.",
+    "small": "Su diseño depende de la instalación y las funciones de control necesarias.",
+    "pass": true
+  }
+]
