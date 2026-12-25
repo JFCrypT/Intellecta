@@ -11,7 +11,7 @@
     "sha256_manifest": "61/61 constan en los manifiestos de aprobación de sus versiones; cinco recibos también contienen las mismas listas",
     "metricas": "Pendientes de captura nativa inmediata previa a cada retiro; no estimar ni sustituir por cero",
     "publicaciones": "recibos previos, no nueva comprobación en perfiles",
-    "musica": "pendiente para las diez"
+    "musica": "sin audio por decisión vigente; no se requiere regularización"
   },
   "piezas": [
     {
@@ -83,7 +83,7 @@
       "musica_nueva": null,
       "ig_nuevo": null,
       "tt_nuevo": null,
-      "estado": "pendiente; sin modificar originales"
+      "estado": "conservar publicación original; no modificar música ni retirar"
     },
     {
       "id": "CS002",
@@ -139,7 +139,7 @@
       "musica_nueva": null,
       "ig_nuevo": null,
       "tt_nuevo": null,
-      "estado": "pendiente; sin modificar originales"
+      "estado": "conservar publicación original; no modificar música ni retirar"
     },
     {
       "id": "CS003",
@@ -180,7 +180,7 @@
       "musica_nueva": null,
       "ig_nuevo": null,
       "tt_nuevo": null,
-      "estado": "pendiente; sin modificar originales"
+      "estado": "conservar publicación original; no modificar música ni retirar"
     },
     {
       "id": "CS004",
@@ -221,7 +221,7 @@
       "musica_nueva": null,
       "ig_nuevo": null,
       "tt_nuevo": null,
-      "estado": "pendiente; sin modificar originales"
+      "estado": "conservar publicación original; no modificar música ni retirar"
     },
     {
       "id": "CS005",
@@ -267,7 +267,7 @@
       "musica_nueva": null,
       "ig_nuevo": null,
       "tt_nuevo": null,
-      "estado": "pendiente; sin modificar originales"
+      "estado": "conservar publicación original; no modificar música ni retirar"
     },
     {
       "id": "CS006",
@@ -303,7 +303,7 @@
       "musica_nueva": null,
       "ig_nuevo": null,
       "tt_nuevo": null,
-      "estado": "pendiente; sin modificar originales"
+      "estado": "conservar publicación original; no modificar música ni retirar"
     },
     {
       "id": "CS007",
@@ -339,7 +339,7 @@
       "musica_nueva": null,
       "ig_nuevo": null,
       "tt_nuevo": null,
-      "estado": "pendiente; sin modificar originales"
+      "estado": "conservar publicación original; no modificar música ni retirar"
     },
     {
       "id": "CS017",
@@ -400,7 +400,7 @@
       "musica_nueva": null,
       "ig_nuevo": null,
       "tt_nuevo": null,
-      "estado": "pendiente; sin modificar originales"
+      "estado": "conservar publicación original; no modificar música ni retirar"
     },
     {
       "id": "CS018",
@@ -471,7 +471,7 @@
       "musica_nueva": null,
       "ig_nuevo": null,
       "tt_nuevo": null,
-      "estado": "pendiente; sin modificar originales"
+      "estado": "conservar publicación original; no modificar música ni retirar"
     },
     {
       "id": "CS019",
@@ -527,7 +527,8 @@
       "musica_nueva": null,
       "ig_nuevo": null,
       "tt_nuevo": null,
-      "estado": "pendiente; sin modificar originales"
+      "estado": "conservar publicación original; no modificar música ni retirar"
     }
-  ]
+  ],
+  "estado_actual": "regularización musical cancelada por decisión del propietario 2026-12-25T18:40:03-03:00; conservar intactos los posts; inventario histórico"
 }
