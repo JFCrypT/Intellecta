@@ -1,6 +1,6 @@
 # CS006 — PID y Ziegler–Nichols · revisión privada v1
 
-**Estado:** candidato técnicamente comprobado, pendiente de aprobación visual de José. 3 láminas PNG, 1080 × 1350 RGB (4:5). No publicación ni medios en Git.
+**Estado vigente:** publicado en ambas redes y archivado en Drive privado, 25/12/2026. Aprobación visual previa y 3/3 láminas PNG 1080 × 1350 RGB (4:5) reproducidas exactamente. Sin medios en Git. La revisión privada original se conserva abajo.
 
 ## Contenido y verificación
 1. Diagrama de realimentación unitaria negativa; error e = r − y; forma paralela e ideal. Equivalencias Ki = Kp/Ti, Kd = Kp·Td y unidades coherentes al expresar el tiempo en segundos. Límites prácticos de saturación, anti-windup, derivada filtrada.
@@ -16,3 +16,7 @@
 
 ## Reproducibilidad
 Desde la raíz del lote (cheat-sheets-reserva), `python CS006/generar.py` y `python CS006/test_cs006.py`. Requiere Python, Pillow, NumPy (render), SciPy (test); usa style.py y recursos visuales locales del proyecto. MANIFEST.json identifica cada producto y fuente. Los PNG quedan en reserva privada.
+
+## QA final de reproducción — 25/12/2026
+
+Aprobación del propietario 23/12/2026 00:44:52 AR; CS006 se mantuvo v1.0 tras revisión de concordancia. Se regeneraron tres láminas, exactitud de bytes y SHA-256 3/3 contra MANIFEST_REVISION.json, RGB 1080×1350, decodificación íntegra. Test `test_cs006.py` PASS; cotejo numérico de reacción al escalón, tangencia, ganancias, raíces y período, con métricas en `QA.json`. Se contrastaron hoy los dos métodos contra Ziegler y Nichols (1942, p.765) y Ogata, 5.ª ed., tablas 8-1/8-2. Las tres páginas fueron inspeccionadas completas. Las tablas de consulta incluyen P/PI/PID, equivalencias entre ideal y paralelo y límites, para complementar el episodio dinámico EP030 sin repetir formato. No cambió contenido visual; no se provocan oscilaciones en una planta real. Publicación carrusel sin música por prioridad de automatización autorizada.

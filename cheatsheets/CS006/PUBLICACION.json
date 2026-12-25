@@ -1,0 +1,40 @@
+{
+  "id": "CS006",
+  "version": "v1.0",
+  "formato": "carrusel de fotos",
+  "cantidad": 3,
+  "aprobacion_visual_ar": "2026-12-23T00:44:52-03:00",
+  "qa_final": "PASS 3/3 PNG exactos; curvas SciPy, tangencia, ganancias, polos Routh y picos",
+  "publisher": "Buffer Free",
+  "submitted_at_ar": "2026-12-25T03:34:00-03:00",
+  "musica": false,
+  "ai_generated": {
+    "instagram": true,
+    "tiktok": true
+  },
+  "title_tiktok": "PID y Ziegler–Nichols",
+  "caption": "¿Cómo elegir las ganancias de un PID a partir de la respuesta de un sistema? 📐\n\nTres fichas de consulta: formas paralela e ideal, unidades de Kp, Ki y Kd, y las tablas de los dos métodos clásicos de Ziegler–Nichols. Ejemplos de curva de reacción y oscilación sostenida en plantas simuladas.\n\nGuardalas para repasar. ¿Qué método de sintonización conocías?\n\n#Intellecta #ControlPID #ZieglerNichols #TeoríaDeControl #Ingeniería",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.instagram.com/p/DhXJRNKkTh3/",
+    "verification": "Post nativo, AI content, caption exacto, 3 páginas navegadas y comprobadas visualmente."
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723126121843199284",
+    "verification": "Studio Everyone, caption exacto, nuevo post 03:34; tres imágenes enviadas en Buffer, AI disclosure activada."
+  },
+  "drive": {
+    "estado": "archivado",
+    "verificacion": "3/3 SHA-256, bytes, carpeta, propietario único privado; índice 74/74 verificado."
+  },
+  "buffer": {
+    "envios_por_destino": 1,
+    "sent_antes": 52,
+    "sent_despues": 54,
+    "queue": 0,
+    "drafts": 0
+  }
+}
