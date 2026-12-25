@@ -1,0 +1,44 @@
+{
+  "episode": "EP040",
+  "version": "v3.0",
+  "status": "publicado_ambas_redes_y_archivado",
+  "sent_at_ar": "2026-12-25T03:26:00-03:00",
+  "video_sha256": "4bb40c1e1ff0eaee67e8ba3aaaec4b9daf50c3e5d6c2ce83452d9cad454bd8b6",
+  "video_bytes": 2171488,
+  "caption": "¿Por qué dos métodos para resolver la misma ecuación diferencial dan resultados tan distintos? 📐\n\nComparamos Euler explícito y Runge–Kutta de cuarto orden con el mismo paso y una solución exacta conocida. Mirá cómo se calculan las pendientes, el error global y el costo de cada método.\n\n¿En qué caso elegirías Euler en vez de RK4?\n\nMúsica: Brain Dance y Voltaic — Kevin MacLeod.\n\n#Intellecta #CálculoNumérico #EcuacionesDiferenciales #RungeKutta #Ingeniería",
+  "destinations": {
+    "instagram": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.instagram.com/reel/DhXIVgnhTmh/",
+      "native_verified": true,
+      "native_label": "AI content"
+    },
+    "tiktok": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723124140621729030",
+      "native_verified": true,
+      "visibility": "Everyone",
+      "displayed_duration": "01:02"
+    }
+  },
+  "buffer": {
+    "sent_before": 50,
+    "sent_after_submission": 52,
+    "queue": 0,
+    "drafts": 0,
+    "evidence": "Sent 52, two distinct posts with caption and native links verified; no duplicates"
+  },
+  "archive": {
+    "status": "verified_private_drive",
+    "sha256_verified": true,
+    "bytes_verified": true,
+    "owner_only": true,
+    "index_count": 71
+  }
+}

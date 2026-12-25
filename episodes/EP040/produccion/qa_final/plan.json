@@ -1,0 +1,328 @@
+{
+  "duration_s": 62.86666666666667,
+  "frame_count": 1886,
+  "music_source_sections": [
+    {
+      "title": "Brain Dance",
+      "author": "Kevin MacLeod",
+      "source_sha256": "59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e",
+      "source_start_s": 160,
+      "source_end_s": 214.0
+    },
+    {
+      "title": "Voltaic",
+      "author": "Kevin MacLeod",
+      "source_sha256": "98d6a79a8577c17648ffa533ab213f709005c3a3a51c32e2ad8bd38eb361b5df",
+      "source_start_s": 165,
+      "source_end_s": 173.86666666666667
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 104,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.36,
+      "text": "¿Cómo aproximamos un sistema sin conocer su solución exacta?",
+      "sha256": "296aa799a41f2d130d60af08f634dd34aaeac79fc9abbc337510f5d23d6391d0"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 104,
+      "last_frame_exclusive": 212,
+      "voice_start_s": 3.526666666666667,
+      "voice_end_s": 6.846666666666667,
+      "text": "Comparamos Euler y Runge Kutta de cuarto orden.",
+      "sha256": "866cb1bb1e363c9ce7c9485c197ff0ee36ff80b09147712844f3cda6eeae675b"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 212,
+      "last_frame_exclusive": 306,
+      "voice_start_s": 7.126666666666666,
+      "voice_end_s": 10.086666666666666,
+      "text": "La derivada de la variable es igual a su valor negativo.",
+      "sha256": "4a4195c268f45e28bc971205c56ebbb423e6e2b99b5616f987667feef532e8a0"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 306,
+      "last_frame_exclusive": 454,
+      "voice_start_s": 10.26,
+      "voice_end_s": 14.899999999999999,
+      "text": "Partimos de uno. La solución exponencial exacta permite medir el error.",
+      "sha256": "d56d4b54a79a07827a6f15727ce67922e4fbcd2e5253ccf14aa81defdc2b6272"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 454,
+      "last_frame_exclusive": 568,
+      "voice_start_s": 15.193333333333333,
+      "voice_end_s": 18.833333333333332,
+      "text": "Euler usa la pendiente inicial y avanza en función del paso.",
+      "sha256": "5971ef9b7d8614478e018e9da4aec14f7d1f30fd03dfc3f0fe7932de63fa7651"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 568,
+      "last_frame_exclusive": 710,
+      "voice_start_s": 18.993333333333332,
+      "voice_end_s": 23.433333333333334,
+      "text": "Con paso de medio segundo, el primer resultado es cero coma cinco.",
+      "sha256": "2a1341730e571613772f7252adcc40e2dcf345063b76177348dacdb96e021d7d"
+    },
+    {
+      "cue": 7,
+      "scene": 4,
+      "first_frame": 710,
+      "last_frame_exclusive": 813,
+      "voice_start_s": 23.726666666666667,
+      "voice_end_s": 26.986666666666668,
+      "text": "Este método usa cuatro pendientes en cada paso.",
+      "sha256": "cf17796d271a7845b529aefbfbecc52cc1e73801d1d5831ca5400c2c3cb3fdbc"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 813,
+      "last_frame_exclusive": 902,
+      "voice_start_s": 27.16,
+      "voice_end_s": 29.94,
+      "text": "Una inicial, dos intermedias y una final.",
+      "sha256": "7ae2d5d1908540c2088153896aad2fad249148b482f32470e581e0137d08be56"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 902,
+      "last_frame_exclusive": 1005,
+      "voice_start_s": 30.126666666666665,
+      "voice_end_s": 33.266666666666666,
+      "text": "Las combina con pesos uno, dos, dos y uno.",
+      "sha256": "6134cd2159de6b705b362c67a6b0731273f32ab372050fdf145a33fe9bc4f43a"
+    },
+    {
+      "cue": 10,
+      "scene": 5,
+      "first_frame": 1005,
+      "last_frame_exclusive": 1157,
+      "voice_start_s": 33.56,
+      "voice_end_s": 38.44,
+      "text": "Mismo paso, distinta precisión. La curva verde sigue mejor a la exacta.",
+      "sha256": "f3cd59f84738e5ff70826e09f29895cc8ed5f9fcc1b10f3d2121cdfb12e6ca22"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1157,
+      "last_frame_exclusive": 1235,
+      "voice_start_s": 38.62666666666667,
+      "voice_end_s": 40.94666666666667,
+      "text": "A los dos segundos, su error es mucho menor.",
+      "sha256": "edfaf06d5b85897f112fd85ab9ad550b835e00c8812cc1596ef1fe6dc35e2e47"
+    },
+    {
+      "cue": 12,
+      "scene": 6,
+      "first_frame": 1235,
+      "last_frame_exclusive": 1356,
+      "voice_start_s": 41.22666666666667,
+      "voice_end_s": 45.086666666666666,
+      "text": "En este ejemplo, un paso menor reduce el error acumulado.",
+      "sha256": "f899a92802b304cc9cc2722f84ba26b729fa5d538f3c8e52a613fe9975775c99"
+    },
+    {
+      "cue": 13,
+      "scene": 6,
+      "first_frame": 1356,
+      "last_frame_exclusive": 1488,
+      "voice_start_s": 45.260000000000005,
+      "voice_end_s": 49.5,
+      "text": "Euler tiene orden uno. El segundo método tiene orden cuatro.",
+      "sha256": "9b6d0ea71be7bdec843cddb30ec819114d0e06276f442470f41138f670cb2b99"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1488,
+      "last_frame_exclusive": 1632,
+      "voice_start_s": 49.660000000000004,
+      "voice_end_s": 54.160000000000004,
+      "text": "Al reducir el paso a la mitad, su error baja aproximadamente dieciséis veces.",
+      "sha256": "5cf8455907cf56cfa84f855d41fded0b5b96d36ebcd432a7d69241d2dc37cff0"
+    },
+    {
+      "cue": 15,
+      "scene": 7,
+      "first_frame": 1632,
+      "last_frame_exclusive": 1754,
+      "voice_start_s": 54.46,
+      "voice_end_s": 58.36,
+      "text": "Pero usa cuatro evaluaciones de la función por paso, en vez de una.",
+      "sha256": "a24dcb2757eb6bd5992b59aa155b79c1dbc012f1a81d0ed46d3ea94ba9cbb1d4"
+    },
+    {
+      "cue": 16,
+      "scene": 7,
+      "first_frame": 1754,
+      "last_frame_exclusive": 1886,
+      "voice_start_s": 58.52666666666667,
+      "voice_end_s": 62.64666666666667,
+      "text": "La elección depende de precisión, estabilidad y costo computacional.",
+      "sha256": "d61296f8901d1e70da70d0b8a07d00d398981f9f4fae31237658d55c7d110b60"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 104,
+      "lines": [
+        "¿Cómo aproximamos un sistema",
+        "sin conocer su solución exacta?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 104,
+      "last_frame_exclusive": 212,
+      "lines": [
+        "Comparamos Euler y Runge",
+        "Kutta de cuarto orden."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 212,
+      "last_frame_exclusive": 306,
+      "lines": [
+        "La derivada de la variable",
+        "es igual a su valor negativo."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 306,
+      "last_frame_exclusive": 454,
+      "lines": [
+        "Partimos de uno. La solución exponencial",
+        "exacta permite medir el error."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 454,
+      "last_frame_exclusive": 568,
+      "lines": [
+        "Euler usa la pendiente inicial",
+        "y avanza en función del paso."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 568,
+      "last_frame_exclusive": 710,
+      "lines": [
+        "Con paso de medio segundo,",
+        "el primer resultado es cero coma cinco."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 710,
+      "last_frame_exclusive": 813,
+      "lines": [
+        "Este método usa cuatro",
+        "pendientes en cada paso."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 813,
+      "last_frame_exclusive": 902,
+      "lines": [
+        "Una inicial, dos intermedias y una final."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 902,
+      "last_frame_exclusive": 1005,
+      "lines": [
+        "Las combina con pesos uno, dos, dos y uno."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1005,
+      "last_frame_exclusive": 1157,
+      "lines": [
+        "Mismo paso, distinta precisión.",
+        "La curva verde sigue mejor a la exacta."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1157,
+      "last_frame_exclusive": 1235,
+      "lines": [
+        "A los dos segundos,",
+        "su error es mucho menor."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1235,
+      "last_frame_exclusive": 1356,
+      "lines": [
+        "En este ejemplo,",
+        "un paso menor reduce el error acumulado."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1356,
+      "last_frame_exclusive": 1488,
+      "lines": [
+        "Euler tiene orden uno.",
+        "El segundo método tiene orden cuatro."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1488,
+      "last_frame_exclusive": 1632,
+      "lines": [
+        "Al reducir el paso a la mitad, su error",
+        "baja aproximadamente dieciséis veces."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1632,
+      "last_frame_exclusive": 1754,
+      "lines": [
+        "Pero usa cuatro evaluaciones",
+        "de la función por paso, en vez de una."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1754,
+      "last_frame_exclusive": 1886,
+      "lines": [
+        "La elección depende de precisión,",
+        "estabilidad y costo computacional."
+      ],
+      "cue": 16
+    }
+  ]
+}

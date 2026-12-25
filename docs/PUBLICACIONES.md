@@ -1,6 +1,8 @@
 # Publicaciones verificadas de Intellecta
 
-**Vigente 25/12/2026, 01:06 AR:** EP039 Transformada de Fourier y FFT v3.0, 79,9667 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhW4EVutc3k/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723087485235989812) publicados y verificados nativamente. Un envío por destino; etiquetas IA activadas. Drive privado MP4 individual y SHA/tamaño/propietario verificados, índice 70/70 (15 MP4 + 55 PNG de 8 fichas). Total 15 videos y 8 fichas publicados; 34 videos + 12 fichas pendientes. Próximo EP040 Euler/RK4, luego CS006. EP029 descartado temporalmente; mantener auditoría editorial y producción secuencial.
+**Vigente 25/12/2026, 03:29 AR:** EP040 Euler vs. Runge–Kutta 4 v3.0, 62,8667 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhXIVgnhTmh/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723124140621729030) publicados y verificados nativamente. Un envío por destino; etiquetas IA activadas. Drive privado MP4 individual y SHA/tamaño/propietario verificados, índice 71/71 (16 MP4 + 55 PNG de 8 fichas). Total 16 videos y 8 fichas publicados; 33 videos + 12 fichas pendientes. Próximo CS006 PID/Ziegler–Nichols, cierra ciclo EP042 → EP039 → EP040 → CS006. EP029 descartado temporalmente; mantener auditoría editorial y producción secuencial.
+
+**Histórico 25/12/2026, 01:06 AR:** EP039 Transformada de Fourier y FFT v3.0, 79,9667 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhW4EVutc3k/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723087485235989812) publicados y verificados nativamente. Un envío por destino; etiquetas IA activadas. Drive privado MP4 individual y SHA/tamaño/propietario verificados, índice 70/70 (15 MP4 + 55 PNG de 8 fichas). Total 15 videos y 8 fichas publicados; 34 videos + 12 fichas pendientes. Próximo EP040 Euler/RK4, luego CS006. EP029 descartado temporalmente; mantener auditoría editorial y producción secuencial.
 
 **Histórico 25/12/2026, 00:25 AR:** EP042 modos de operación AES v3.0, 89,9667 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhWzWXGND2M/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723076862859103494) publicados y verificados nativamente. Un envío por destino; etiquetas IA activadas. Drive privado MP4 individual y SHA/tamaño/propietario verificados, índice 69/69 (14 MP4 + 55 PNG de 8 fichas). Total 14 videos y 8 fichas publicados; 35 videos + 12 fichas pendientes. Próximo EP039 Fourier/FFT, v3 aprobado, producción secuencial. EP029 descartado temporalmente por decisión del propietario. Auditoría de solapamiento editorial documentada.
 
@@ -18,6 +20,8 @@
 
 | Episodio | Plataforma | Fecha (Argentina) | Estado | Recibo |
 |---|---|---|---|---|
+| EP040 | Instagram | 25/12/2026, 03:26 (envío) | Publicado; Reel nativo, AI content, 03:27 | [Reel](https://www.instagram.com/reel/DhXIVgnhTmh/) |
+| EP040 | TikTok | 25/12/2026, 03:26 (envío) | Publicado; Studio Everyone, 01:02 | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7723124140621729030) |
 | EP039 | Instagram | 25/12/2026, 01:03 (envío) | Publicado; Reel nativo, AI content, 01:04 | [Reel](https://www.instagram.com/reel/DhW4EVutc3k/) |
 | EP039 | TikTok | 25/12/2026, 01:03 (envío) | Publicado; Studio Everyone, 01:20 | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7723087485235989812) |
 | EP042 | Instagram | 25/12/2026, 00:22 (envío) | Publicado; Reel nativo, AI content, 00:23 | [Reel](https://www.instagram.com/reel/DhWzWXGND2M/) |

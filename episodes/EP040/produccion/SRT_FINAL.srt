@@ -1,0 +1,77 @@
+1
+00:00:00,000 --> 00:00:03,467
+¿Cómo aproximamos un sistema
+sin conocer su solución exacta?
+
+2
+00:00:03,467 --> 00:00:07,067
+Comparamos Euler y Runge
+Kutta de cuarto orden.
+
+3
+00:00:07,067 --> 00:00:10,200
+La derivada de la variable
+es igual a su valor negativo.
+
+4
+00:00:10,200 --> 00:00:15,133
+Partimos de uno. La solución exponencial
+exacta permite medir el error.
+
+5
+00:00:15,133 --> 00:00:18,933
+Euler usa la pendiente inicial
+y avanza en función del paso.
+
+6
+00:00:18,933 --> 00:00:23,667
+Con paso de medio segundo,
+el primer resultado es cero coma cinco.
+
+7
+00:00:23,667 --> 00:00:27,100
+Este método usa cuatro
+pendientes en cada paso.
+
+8
+00:00:27,100 --> 00:00:30,067
+Una inicial, dos intermedias y una final.
+
+9
+00:00:30,067 --> 00:00:33,500
+Las combina con pesos uno, dos, dos y uno.
+
+10
+00:00:33,500 --> 00:00:38,567
+Mismo paso, distinta precisión.
+La curva verde sigue mejor a la exacta.
+
+11
+00:00:38,567 --> 00:00:41,167
+A los dos segundos,
+su error es mucho menor.
+
+12
+00:00:41,167 --> 00:00:45,200
+En este ejemplo,
+un paso menor reduce el error acumulado.
+
+13
+00:00:45,200 --> 00:00:49,600
+Euler tiene orden uno.
+El segundo método tiene orden cuatro.
+
+14
+00:00:49,600 --> 00:00:54,400
+Al reducir el paso a la mitad, su error
+baja aproximadamente dieciséis veces.
+
+15
+00:00:54,400 --> 00:00:58,467
+Pero usa cuatro evaluaciones
+de la función por paso, en vez de una.
+
+16
+00:00:58,467 --> 00:01:02,867
+La elección depende de precisión,
+estabilidad y costo computacional.
