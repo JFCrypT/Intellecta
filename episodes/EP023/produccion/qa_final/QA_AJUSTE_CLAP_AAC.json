@@ -1,0 +1,687 @@
+{
+  "labels": [
+    "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+    "instrumental acoustic classical orchestral music",
+    "sad slow acoustic piano music",
+    "a man speaking alone without music",
+    "a woman speaking alone without music",
+    "a male narrator speaking over electronic instrumental background music",
+    "a female narrator speaking over electronic instrumental background music",
+    "no speech or music, environmental noise"
+  ],
+  "results": {
+    "mix": [
+      {
+        "window_start_s": 2,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.9249348640441895
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.07343985885381699
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.0010528690181672573
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.0002429147280054167
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.00015173609426710755
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.00010695461969589815
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 4.2237297748215497e-05
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 2.8580412617884576e-05
+          }
+        ]
+      },
+      {
+        "window_start_s": 10,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.9682633876800537
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.03027244657278061
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.001036127912811935
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.00017901089449878782
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 9.461356239626184e-05
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 7.749703945592046e-05
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 4.804133277502842e-05
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 2.8902466510771774e-05
+          }
+        ]
+      },
+      {
+        "window_start_s": 19,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.9671570062637329
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.03163525089621544
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.0008315953309647739
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.00021432054927572608
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 6.0877409850945696e-05
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 5.011996108805761e-05
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 3.4511886042309925e-05
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 1.6420832253061235e-05
+          }
+        ]
+      },
+      {
+        "window_start_s": 27,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.970442533493042
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.027962859719991684
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.0009342542616650462
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.00045592529932036996
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 8.27965050120838e-05
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 5.968968980596401e-05
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 4.577553772833198e-05
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 1.6244513972196728e-05
+          }
+        ]
+      },
+      {
+        "window_start_s": 36,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.9535935521125793
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.04515857249498367
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.0008764207595959306
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.00017778979963622987
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 8.140073623508215e-05
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 5.320885611581616e-05
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 4.121857637073845e-05
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 1.7811978977988474e-05
+          }
+        ]
+      },
+      {
+        "window_start_s": 45,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.9388676881790161
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.060135480016469955
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.0005560890422202647
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.00022900837939232588
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 9.571166447130963e-05
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 6.607144314330071e-05
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 3.5236422263551503e-05
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 1.4822635421296582e-05
+          }
+        ]
+      }
+    ],
+    "music": [
+      {
+        "window_start_s": 2,
+        "ranking": [
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.5896146297454834
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.2997285723686218
+          },
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.08889654278755188
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.016594674438238144
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.0024106523487716913
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.001243468141183257
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.0010480951750651002
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.0004633482312783599
+          }
+        ]
+      },
+      {
+        "window_start_s": 10,
+        "ranking": [
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.5020974278450012
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.3919706344604492
+          },
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.09801383316516876
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.00513586588203907
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.0012851657811552286
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.0006311357137747109
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.0005689009558409452
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.0002970669593196362
+          }
+        ]
+      },
+      {
+        "window_start_s": 19,
+        "ranking": [
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.555290699005127
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.3292863965034485
+          },
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.10354510694742203
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.0067770774476230145
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.0037263762205839157
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.0009355070069432259
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.00026657103444449604
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.00017225682677235454
+          }
+        ]
+      },
+      {
+        "window_start_s": 27,
+        "ranking": [
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.6732523441314697
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.21262569725513458
+          },
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.10512427985668182
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.004836650099605322
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.002292696386575699
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.0014143540756776929
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.00025598445790819824
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.00019781738228630275
+          }
+        ]
+      },
+      {
+        "window_start_s": 36,
+        "ranking": [
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.7017583847045898
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.20895512402057648
+          },
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.08244018256664276
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.0031210235320031643
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.0024895218666642904
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.0009187367977574468
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.00019036985759157687
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.00012663358938880265
+          }
+        ]
+      },
+      {
+        "window_start_s": 45,
+        "ranking": [
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.6310903429985046
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.1605241298675537
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.09860119223594666
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.05584470555186272
+          },
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.05186405032873154
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.001432015560567379
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.00047720494330860674
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.00016635673819109797
+          }
+        ]
+      }
+    ],
+    "voice": [
+      {
+        "window_start_s": 2,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.96308833360672
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.024388253688812256
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.005634295754134655
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.002290841657668352
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.0019809517543762922
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.001917000743560493
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.00042137515265494585
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.0002789987192954868
+          }
+        ]
+      },
+      {
+        "window_start_s": 10,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.9715778231620789
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.018272070214152336
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.005120711866766214
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.001830245484597981
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.001426083268597722
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.00124243157915771
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.00033880004775710404
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.00019177506328560412
+          }
+        ]
+      },
+      {
+        "window_start_s": 19,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.9572016596794128
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.03231161832809448
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.004328752867877483
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.002365178894251585
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.0016265443991869688
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.0014627616619691253
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.0003758565871976316
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.0003275916678830981
+          }
+        ]
+      },
+      {
+        "window_start_s": 27,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.9708335995674133
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.017753131687641144
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.004157632123678923
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.0024811537005007267
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.002164063509553671
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.002119131851941347
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.00027545838383957744
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.0002158412098651752
+          }
+        ]
+      },
+      {
+        "window_start_s": 36,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.8979009985923767
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.07341696321964264
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.010308685712516308
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.00974060595035553
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.003921363037079573
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.0018588375532999635
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.001532634487375617
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.001319918897934258
+          }
+        ]
+      },
+      {
+        "window_start_s": 45,
+        "ranking": [
+          {
+            "label": "a male narrator speaking over electronic instrumental background music",
+            "score": 0.9408454298973083
+          },
+          {
+            "label": "a female narrator speaking over electronic instrumental background music",
+            "score": 0.05143476277589798
+          },
+          {
+            "label": "a man speaking alone without music",
+            "score": 0.0038746637292206287
+          },
+          {
+            "label": "instrumental retro electronic synthwave music with energetic drums and synthesizers",
+            "score": 0.0013871396658942103
+          },
+          {
+            "label": "sad slow acoustic piano music",
+            "score": 0.001017416245304048
+          },
+          {
+            "label": "instrumental acoustic classical orchestral music",
+            "score": 0.0007094944012351334
+          },
+          {
+            "label": "a woman speaking alone without music",
+            "score": 0.0004395709256641567
+          },
+          {
+            "label": "no speech or music, environmental noise",
+            "score": 0.0002914993674494326
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": "Clasificador de similitud texto-audio, resultados dependen de etiquetas. Solo el stem musical se escala para análisis; mezcla AAC sin alterar. No certifica acento, voz natural ni licencia; sin escucha humana."
+}

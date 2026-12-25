@@ -1,0 +1,87 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Qué hace crítica a una infraestructura?",
+    "spoken": "¿Qué hace crítica a una infraestructura?"
+  },
+  {
+    "scene": 1,
+    "text": "Su importancia depende del impacto de perder el servicio.",
+    "spoken": "Su importancia depende del impacto de perder el servicio."
+  },
+  {
+    "scene": 1,
+    "text": "No solo del tamaño de la instalación.",
+    "spoken": "No solo del tamaño de la instalación."
+  },
+  {
+    "scene": 2,
+    "text": "Una planta necesita equipos, personas, datos y suministros.",
+    "spoken": "Una planta necesita equipos, personas, datos y suministros."
+  },
+  {
+    "scene": 2,
+    "text": "Proteger las computadoras no alcanza para proteger todo el servicio.",
+    "spoken": "Proteger las computadoras no alcanza para proteger todo el servicio."
+  },
+  {
+    "scene": 3,
+    "text": "Los servicios pueden depender unos de otros.",
+    "spoken": "Los servicios pueden depender unos de otros."
+  },
+  {
+    "scene": 3,
+    "text": "Un hospital necesita agua y energía para mantener sus funciones.",
+    "spoken": "Un hospital necesita agua y energía para mantener sus funciones."
+  },
+  {
+    "scene": 4,
+    "text": "¿Todos los equipos tienen la misma importancia?",
+    "spoken": "¿Todos los equipos tienen la misma importancia?"
+  },
+  {
+    "scene": 4,
+    "text": "Primero identificamos las funciones esenciales.",
+    "spoken": "Primero identificamos las funciones esenciales."
+  },
+  {
+    "scene": 4,
+    "text": "Luego analizamos el impacto de una interrupción y el riesgo.",
+    "spoken": "Luego analizamos el impacto de una interrupción y el riesgo."
+  },
+  {
+    "scene": 5,
+    "text": "La resiliencia incluye preparar, responder y recuperar funciones.",
+    "spoken": "La resiliencia incluye preparar, responder y recuperar funciones."
+  },
+  {
+    "scene": 5,
+    "text": "La disponibilidad mide la fracción del tiempo con servicio.",
+    "spoken": "La disponibilidad mide la fracción del tiempo con servicio."
+  },
+  {
+    "scene": 5,
+    "text": "Veintitrés horas de servicio en un día completo.",
+    "spoken": "Veintitrés horas de servicio en un día completo."
+  },
+  {
+    "scene": 5,
+    "text": "Eso equivale al noventa y cinco coma ochenta y tres por ciento.",
+    "spoken": "Eso equivale al noventa y cinco coma ochenta y tres por ciento."
+  },
+  {
+    "scene": 5,
+    "text": "La disponibilidad no mide por sí sola la resiliencia.",
+    "spoken": "La disponibilidad no mide por sí sola la resiliencia."
+  },
+  {
+    "scene": 6,
+    "text": "La clasificación legal depende de cada país.",
+    "spoken": "La clasificación legal depende de cada país."
+  },
+  {
+    "scene": 6,
+    "text": "El objetivo es mantener los servicios ante riesgos físicos y digitales.",
+    "spoken": "El objetivo es mantener los servicios ante riesgos físicos y digitales."
+  }
+]

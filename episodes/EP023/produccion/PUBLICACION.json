@@ -1,0 +1,44 @@
+{
+  "episode": "EP023",
+  "version": "v3.0",
+  "status": "publicado_ambas_redes_y_archivado",
+  "sent_at_ar": "2026-12-25T12:17:00-03:00",
+  "video_sha256": "ad49e3e5bff9806a55569de52b3fcf85f569a4c3f9cfdaea946078d0c80ad2c3",
+  "video_bytes": 1932266,
+  "caption": "¿Qué hace crítica a una infraestructura? ⚙️\n\nNo es su tamaño, sino el impacto de perder un servicio esencial. Entendé las dependencias entre servicios, la evaluación del riesgo y por qué disponibilidad no es lo mismo que resiliencia.\n\n¿Qué servicio considerás indispensable para tu comunidad?\n\nMúsica: Electric Dreams — Scott Buckley.\n\n#Intellecta #InfraestructurasCríticas #Ciberseguridad #Resiliencia #Ingeniería",
+  "destinations": {
+    "instagram": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.instagram.com/reel/DhYFLEghyOX/",
+      "native_verified": true,
+      "native_label": "AI content"
+    },
+    "tiktok": {
+      "account": "@intellecta.knowledge",
+      "AI_generated": true,
+      "status": "published",
+      "attempts": 1,
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723261085192703250",
+      "native_verified": true,
+      "visibility": "Everyone",
+      "displayed_duration": "00:57"
+    }
+  },
+  "buffer": {
+    "sent_before": 64,
+    "sent_after_submission": 66,
+    "queue": 0,
+    "drafts": 0,
+    "evidence": "Two distinct posts with caption and native links verified; no duplicates"
+  },
+  "archive": {
+    "status": "verified_private_drive",
+    "sha256_verified": true,
+    "bytes_verified": true,
+    "owner_only": true,
+    "index_count": 82
+  }
+}
