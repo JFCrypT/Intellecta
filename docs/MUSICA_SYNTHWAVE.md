@@ -97,3 +97,8 @@ Publicado 25/12/2026. Kevin MacLeod, grabaciones autorizadas existentes. Brain D
 ## EP009 — Nowhere Land y Voltaic
 
 Publicado 25/12/2026. Kevin MacLeod, grabaciones autorizadas existentes. Nowhere Land SHA b4439b5c329f23cd9a650e59c59b0023986e84eba812002dd4509e277e55d2c9, usado 95–132 s; Voltaic SHA 98d6a79a8577c17648ffa533ab213f709005c3a3a51c32e2ad8bd38eb361b5df, usado 0–15 y 174–182 s. Sin solapamiento con intervalos previos de sus fuentes. QA 22 dB, CLAP música 6/6, DNSMOS 3,049 vs 1,685. [Créditos EP009](../episodes/EP009/produccion/CREDITOS.md).
+
+
+## EP019 — Cloud Dancer y Neon
+
+Publicado 25/12/2026. Cloud Dancer, Kevin MacLeod, SHA d329666f15f516b8742532d9dc45309e2019cc1505d4636fdadb7bf6000a8d5c, 181–219 s (EP037 usado 8–180,367). Neon, Scott Buckley, SHA 3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59, 20–39,7333333 s (EP032 48–134,4 y EP038 135–247,1333). Fuentes existentes autorizadas CC BY 4.0, sin repetir intervalos. QA 22 dB, CLAP mezcla 6/6, género entre instrumentales 5/6 y DNSMOS 2,892 vs 1,704. [Créditos EP019](../episodes/EP019/produccion/CREDITOS.md).

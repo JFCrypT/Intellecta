@@ -31,13 +31,13 @@
   },
   {
     "scene": 3,
-    "text": "Si queremos setenta por ciento y medimos cincuenta y cinco,",
-    "spoken": "Si queremos setenta por ciento y medimos cincuenta y cinco,"
+    "text": "La referencia es setenta por ciento y la medida es cincuenta y cinco por ciento.",
+    "spoken": "La referencia es setenta por ciento y la medida es cincuenta y cinco por ciento."
   },
   {
     "scene": 3,
-    "text": "el error es de quince puntos porcentuales.",
-    "spoken": "el error es de quince puntos porcentuales."
+    "text": "La diferencia es de quince puntos porcentuales.",
+    "spoken": "La diferencia es de quince puntos porcentuales."
   },
   {
     "scene": 4,

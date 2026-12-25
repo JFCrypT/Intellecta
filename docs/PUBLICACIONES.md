@@ -1,6 +1,8 @@
 # Publicaciones verificadas de Intellecta
 
-**Vigente 25/12/2026, 04:01 AR:** EP009 PWM v3.0, 60 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhXL-DPhT2N/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723132328968539400) publicados y verificados nativamente, un envío por destino, etiquetas IA activadas. Drive privado MP4 individual con SHA/tamaño/propietario verificados; índice 75/75 (17 MP4 + 58 PNG de 9 fichas). Total 17 videos y 9 fichas publicados; 32 videos + 11 fichas pendientes. Próximo EP019 IT vs OT → EP020 Complejidad de OT → CS007. EP029 descartado temporalmente, seguir producción secuencial sin repetición.
+**Vigente 25/12/2026, 06:24 AR:** EP019 IT vs. OT v3.0, 57,7333 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhXcauINhXr/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723169338831801621) publicados y verificados nativamente, un envío por destino, etiquetas IA activadas. Drive privado MP4 individual con SHA/tamaño/propietario verificados; índice 76/76 (18 MP4 + 58 PNG de 9 fichas). Total 18 videos y 9 fichas publicados; 31 videos + 11 fichas pendientes. Próximo EP020 Complejidad de OT → CS007. EP029 descartado temporalmente; producción secuencial sin repetición.
+
+**Histórico 25/12/2026, 04:01 AR:** EP009 PWM v3.0, 60 s, QA final PASS, [Instagram](https://www.instagram.com/reel/DhXL-DPhT2N/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723132328968539400) publicados y verificados nativamente, un envío por destino, etiquetas IA activadas. Drive privado MP4 individual con SHA/tamaño/propietario verificados; índice 75/75 (17 MP4 + 58 PNG de 9 fichas). Total 17 videos y 9 fichas publicados; 32 videos + 11 fichas pendientes. Próximo EP019 IT vs OT → EP020 Complejidad de OT → CS007. EP029 descartado temporalmente, seguir producción secuencial sin repetición.
 
 **Histórico 25/12/2026, 03:37 AR:** CS006 PID y Ziegler–Nichols v1.0, tres láminas aprobadas reproducidas exactamente y QA final PASS, [Instagram](https://www.instagram.com/p/DhXJRNKkTh3/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723126121843199284) publicados y verificados nativamente, sin música por automatización. Drive privado 3/3 PNG con SHA/tamaño/propietario verificados; índice 74/74 (16 MP4 + 58 PNG de 9 fichas). Ciclo EP042 → EP039 → EP040 → CS006 cerrado. Total 16 videos y 9 fichas publicados; 33 videos + 11 fichas pendientes. Próximo EP009 PWM; EP029 descartado temporalmente, mantener producción secuencial sin repetición.
 
@@ -24,6 +26,8 @@
 
 | Episodio | Plataforma | Fecha (Argentina) | Estado | Recibo |
 |---|---|---|---|---|
+| EP019 | Instagram | 25/12/2026, 06:21 (envío) | Publicado; Reel nativo, AI content | [Reel](https://www.instagram.com/reel/DhXcauINhXr/) |
+| EP019 | TikTok | 25/12/2026, 06:21 (envío) | Publicado; Studio Everyone, 00:57 | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7723169338831801621) |
 | EP009 | Instagram | 25/12/2026, 03:57 (envío) | Publicado; Reel nativo, AI content | [Reel](https://www.instagram.com/reel/DhXL-DPhT2N/) |
 | EP009 | TikTok | 25/12/2026, 03:57 (envío) | Publicado; Studio Everyone, 01:00 | [Video](https://www.tiktok.com/@intellecta.knowledge/video/7723132328968539400) |
 | EP040 | Instagram | 25/12/2026, 03:26 (envío) | Publicado; Reel nativo, AI content, 03:27 | [Reel](https://www.instagram.com/reel/DhXIVgnhTmh/) |

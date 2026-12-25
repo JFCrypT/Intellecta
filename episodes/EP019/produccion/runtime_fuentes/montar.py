@@ -39,8 +39,8 @@ narr=np.concatenate(parts);total=len(narr)/SR
 assert 50<=total<=120,total
 # Use only existing authorized recordings and unused source intervals; never reconstruct.
 tracks=[
- ('Neon','Scott Buckley','Neon_Scott_Buckley.mp3','3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59',[(0,47)]),
  ('Cloud Dancer','Kevin MacLeod','Cloud_Dancer.mp3','d329666f15f516b8742532d9dc45309e2019cc1505d4636fdadb7bf6000a8d5c',[(181,219)]),
+ ('Neon','Scott Buckley','Neon_Scott_Buckley.mp3','3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59',[(20,47)]),
 ]
 music=np.zeros(len(narr),np.float32);mcur=0;used=[]
 for title,author,name,sha,intervals in tracks:
