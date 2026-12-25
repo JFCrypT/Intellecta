@@ -1,0 +1,32 @@
+[
+  {
+    "scene": 1,
+    "approved_sha256": "0f7a80d81907378c101454811b047d00d876bcad9237723709080c6a56f56a2e",
+    "content_motion": true
+  },
+  {
+    "scene": 2,
+    "approved_sha256": "cf27a57649f5d8bc53e0d54a32db4777af9b240e9eba26bee7667f61beaf5905",
+    "content_motion": true
+  },
+  {
+    "scene": 3,
+    "approved_sha256": "d2974438507b7bd08e0d2f82f11c9dac53e8138b864511ede333a2190837bf8a",
+    "content_motion": true
+  },
+  {
+    "scene": 4,
+    "approved_sha256": "d0773d310b66836d42cc099bf924e60380614f23253b8772ee3ad32d681b8f64",
+    "content_motion": true
+  },
+  {
+    "scene": 5,
+    "approved_sha256": "280e9d928d348ac197e25d8e7aaa5112eaad531a0c86f2cb0ac8994b1469ac31",
+    "content_motion": true
+  },
+  {
+    "scene": 6,
+    "approved_sha256": "e8e3f0e22ce4b64d90babbb85e93acbcfe44934ea435212045b1c87b3b0ee8a5",
+    "content_motion": true
+  }
+]
