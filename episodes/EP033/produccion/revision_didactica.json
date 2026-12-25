@@ -22,8 +22,8 @@
     {
       "title": "Polos y regímenes de amortiguamiento",
       "formula": "p_{1,2}=-\\xi\\omega_n\\pm\\omega_n\\sqrt{\\xi^2-1}",
-      "definition": "0<ξ<1 subamortiguado; ξ=1 crítico; ξ>1 sobreamortiguado.",
-      "application": "Con ωn=4, cambiar ξ a 0,25; 1; 2 transforma la respuesta."
+      "definition": "ξ=0 sin amortiguar; 0<ξ<1 subamortiguado; ξ=1 crítico; ξ>1 sobreamortiguado.",
+      "application": "Ecuación característica: s²+2ξωₙs+ωₙ²=0; los polos fijan el régimen."
     },
     {
       "title": "Calcular sobreimpulso y primer pico",

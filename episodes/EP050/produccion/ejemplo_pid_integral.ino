@@ -1,26 +1,22 @@
-// Ejemplo independiente: error angular lineal simulado; no mueve actuadores.
-#include "Integradores.h"
-const unsigned long periodoUs = 250000UL;
-const float Ki = 2.0f; // V/(rad*s)
-Integradores I(0.25f, 1.0f);
-unsigned long anterior;
-unsigned int k = 0;
+// Señal de prueba, sin actuadores.
+const float Ki = 2.0f;
+const unsigned long Ts_us = 250000UL;
+float integral = 0.0f;
+float ePrev = 1.0f, t = 0.0f;
+unsigned long tPrev;
 
 void setup() {
   Serial.begin(115200);
-  anterior = micros();
+  tPrev = micros();
 }
 void loop() {
-  unsigned long ahora = micros();
-  if (k < 4 && ahora - anterior >= periodoUs) {
-    anterior += periodoUs;
-    ++k;
-    float error = 1.0f + k * I.Ts;
-    I.actualizar(error);
-    Serial.print(I.integralRect, 4);
-    Serial.print(',');
-    Serial.print(I.integralTrap, 4);
-    Serial.print(',');
-    Serial.println(Ki * I.integralTrap, 4);
-  }
+  unsigned long now = micros();
+  unsigned long du = now - tPrev;
+  if (du < Ts_us || t >= 1) return;
+  float dt = du * 1e-6f;
+  tPrev = now; t += dt;
+  float e = 1.0f + t;
+  integral += 0.5f*dt*(e+ePrev);
+  ePrev = e;
+  Serial.println(Ki*integral, 4);
 }

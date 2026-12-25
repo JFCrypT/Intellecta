@@ -1,4 +1,16 @@
+"""Verificación de punto Q y amplificadores MOSFET de banda media."""
 import numpy as np
 if __name__=="__main__":
- V,R,Ron=12,6,.05;I=V/(R+Ron);P=I*I*Ron;assert abs(I-1.983471)<1e-6 and abs(P-.196707)<1e-5;assert abs(P/2-.0983535)<1e-5
- t=np.linspace(0,1,10001);i=I*t;v=V-R*i;assert abs(np.trapezoid(v*i,t)-(V*I/2-R*I**2/3))<1e-6;print("PASS",I,P,P/2)
+    k=.008;VG=1.2;Vt=.7;RD=5000.;VDD=10.
+    ov=VG-Vt;ID=.5*k*ov**2;VDS=VDD-ID*RD;gm=k*ov
+    assert np.allclose([ID,VDS,gm],[.001,5.,.004]) and VDS>=ov>0
+    for RL in np.geomspace(100,1e6,31):
+        rd_eq=1/(1/RD+1/RL)
+        cs=np.linalg.solve([[1/RD+1/RL]],[-gm])[0]
+        cg=np.linalg.solve([[1/RD+1/RL]],[gm])[0]
+        RS=1000;rs_eq=1/(1/RS+1/RL)
+        cd=np.linalg.solve([[1/rs_eq+gm]],[gm])[0]
+        assert np.allclose([cs,cg,cd],[-gm*rd_eq,gm*rd_eq,gm*rs_eq/(1+gm*rs_eq)])
+        rd=50e3;mu=gm*rd;Rth=rd/(1+mu);Vth=mu/(1+mu)
+        assert np.isclose(cd:=Vth*rs_eq/(Rth+rs_eq),gm/(gm+1/rd+1/rs_eq))
+    print("PASS 31 cargas × 3 topologías más Thévenin; Q, gm")

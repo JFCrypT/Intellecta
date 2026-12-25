@@ -83,7 +83,15 @@ def frame(i,u=1):
  for j,line in enumerate(wrap(d,title,880,54,True)):center(d,330+65*j,line,54,WHITE,True)
  for j,line in enumerate(wrap(d,desc,870,32)):center(d,470+42*j,line,32,MUTED)
  cols=[CYAN,AMBER,GREEN,BLUE]
- if kind=='loop':
+ if kind=='purdue':
+  rows=[('5','Empresa / red IT',BLUE),('4','Logística y planificación · ERP',BLUE),('3.5','DMZ industrial · frontera IT/OT',PINK),('3','Operaciones de planta · MES',AMBER),('2','Supervisión local · HMI / SCADA',CYAN),('1','Control local · PLC / RTU',CYAN),('0','Proceso físico · sensores / actuadores',GREEN)]
+  for j,(level,desc,c) in enumerate(rows):
+   y=515+j*123
+   panel(d,(83,y,937,y+100),c if j==min(6,int(7*u)) else GRID)
+   tx(d,(140,y+50),level,38,c,True,'mm')
+   tx(d,(515,y+50),desc,fit(d,desc,690,37,True),WHITE,True,'mm')
+  center(d,1400,'Nivel 5: extensión · 3.5: DMZ opcional',29,MUTED,True)
+ elif kind=='loop':
   coords=[(80,670),(580,670),(580,1100),(80,1100)]
   for j,node in enumerate(nodes):box(d,*coords[j],365,205,node,cols[j],j==int(u*4)%4)
   arrow(d,(450,775),(570,775),CYAN,u=u);arrow(d,(765,885),(765,1090),AMBER,u=u)

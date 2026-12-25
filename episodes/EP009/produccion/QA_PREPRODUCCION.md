@@ -4,3 +4,6 @@
 ## Revisión didáctica (pendiente nueva aprobación)
 - Definición PWM completa, período, frecuencia, duty fracción y porcentaje diferenciados, media por integral, 3 ejemplos, temporizador/analogWrite aproximado, EDO del RC y rizado, RMS y potencia media en resistencia ideal. Ejemplo adicional calculado sobre R=100 Ω, V_H=5 V y D=0,5: V_RMS=3,5355 V y P=0,125 W. Modelo previo reejecutado PASS; rizado RC 0,1249715 V.
 - MathText analizó 5/5 fórmulas. Diagramas y modelo originales conservados.
+
+## Revisión v3
+Toda aparición visible de ancho de pulso lleva t_ON o subíndice matemático. La llave de t_ON se trasladó dentro del recorte efectivo del compositor. Visual comprobado a 1080×1920. Model.py verifica media y RMS de pulsos 25/50/75 % y media del RC; rizado 0,1249715 Vpp para D=0,5 y τ=10 ms. Cotejo con material de comunicaciones ya registrado en CS010 y conversación de apuntes de modulación (PWM/PDM: duración variable, amplitud/posición fijas; uso digital a período fijo). Arduino: ejemplo 8 bits sólo en pin PWM compatible; no confundir 1 kHz del modelo ideal con frecuencia de placa.

@@ -1,1 +1,4 @@
 MIT OCW 6.006, principios de diseño y búsqueda logarítmica: https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/27b552f0a585b81c9a3913549d3365b7_MIT6_006F11_rec11.pdf
+
+## Verificación bibliográfica v3 (24/12/2026)
+MIT OCW 6.006 Recitation 11, p. 5: búsqueda binaria y runtime O(log n), verificación de precondición orden en Recitation 5 https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/e84514204c189e45134a69289da6a40a_MIT6_006F11_rec05.pdf . Se distingue inspección del elemento central de comparaciones booleanas: la implementación efectúa == y <, de modo que 20 inspecciones no significa necesariamente 20 comparaciones individuales. Se corrigieron guion, subtítulos y diagrama. Modelo verificado sobre tamaños 1 a 129 y todos los objetivos incluidos/ausentes de cada arreglo de prueba. No se recuperó material de cátedra específico.

@@ -106,23 +106,37 @@
   },
   {
     "scene": 6,
-    "text": "ICS pertenece al ámbito más amplio de OT. Comprender estas funciones permite",
-    "subtitle": "ICS pertenece al ámbito más amplio de\nOT. Comprender estas funciones permite",
+    "text": "ICS forma parte de OT. El modelo Purdue",
+    "subtitle": "ICS forma parte de OT. El modelo\nPurdue",
     "start_ms": 53784,
-    "end_ms": 58255
+    "end_ms": 56124
   },
   {
     "scene": 6,
-    "text": "diseñar sistemas que respondan a necesidades reales de operación y de",
-    "subtitle": "diseñar sistemas que respondan a\nnecesidades reales de operación y de",
-    "start_ms": 58255,
-    "end_ms": 62314
+    "text": "organiza funciones desde el proceso físico, control y supervisión",
+    "subtitle": "organiza funciones desde el proceso\nfísico, control y supervisión",
+    "start_ms": 56124,
+    "end_ms": 60024
   },
   {
     "scene": 6,
-    "text": "seguridad.",
-    "subtitle": "seguridad.",
-    "start_ms": 62314,
-    "end_ms": 64114
+    "text": "hasta operaciones, logística y empresa.",
+    "subtitle": "hasta operaciones, logística y\nempresa.",
+    "start_ms": 60024,
+    "end_ms": 62364
+  },
+  {
+    "scene": 6,
+    "text": "Una DMZ industrial puede separar operaciones y gestión;",
+    "subtitle": "Una DMZ industrial puede separar\noperaciones y gestión;",
+    "start_ms": 62364,
+    "end_ms": 65664
+  },
+  {
+    "scene": 6,
+    "text": "los niveles no sustituyen el análisis de riesgo ni las zonas y conductos.",
+    "subtitle": "los niveles no sustituyen el análisis\nde riesgo ni las zonas y conductos.",
+    "start_ms": 65664,
+    "end_ms": 70044
   }
 ]

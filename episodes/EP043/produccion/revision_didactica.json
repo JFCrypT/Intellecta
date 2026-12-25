@@ -10,14 +10,14 @@
     {
       "title": "Bode: magnitud en decibeles",
       "formula": "A(\\omega)=20\\log_{10}|L(j\\omega)|",
-      "definition": "L es la transferencia de lazo abierto; graficar A en eje ω logarítmico.",
-      "application": "L(s)=4/(s+1)³: a ω=1 rad/s, A=3,01 dB."
+      "definition": "Normalizar: L(s)=4/(1+s/ωₚ)³ con ωₚ=1 rad/s. Cada polo resta 20 dB/década.",
+      "application": "A(1)=3,01 dB exactos; la pendiente asintótica final es −60 dB/década."
     },
     {
       "title": "Bode: fase y polos",
-      "formula": "\\phi(\\omega)=-3\\arctan(\\omega)",
+      "formula": "\\phi(\\omega)=-3\\arctan(\\omega/\\omega_p)",
       "definition": "Cada polo real en −1 aporta fase desde 0° hasta −90° en este lazo.",
-      "application": "Tres polos: fase total −135° a ω=1 rad/s y asíntota −270°."
+      "application": "ωₚ=1 rad/s: fase −135° en el quiebre y asíntota −270°."
     },
     {
       "title": "Margen de fase: cruce de 0 dB",

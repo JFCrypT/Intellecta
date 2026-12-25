@@ -1,85 +1,91 @@
 1
-00:00:00,000 --> 00:00:04,684
-¿Cómo logra un transistor amplificar
-unos pocos milivoltios? En emisor común
+00:00:00,000 --> 00:00:04,000
+Para analizar transistores en pequeña
+señal empezamos siempre por la
 
 2
-00:00:04,684 --> 00:00:10,201
-una pequeña variación de tensión de base
-modifica la corriente de colector. La
+00:00:04,000 --> 00:00:08,400
+polarización. Identificamos la entrada y
+salida, hallamos el punto Q y
 
 3
-00:00:10,201 --> 00:00:12,801
-energía adicional viene de la
-alimentación.
+00:00:08,400 --> 00:00:10,400
+recién entonces pasamos a alterna.
 
 4
-00:00:12,801 --> 00:00:17,901
-Este circuito ilustrativo tiene el
-emisor conectado a masa. Una fuente de
+00:00:10,400 --> 00:00:14,000
+Con polarización fija, diez voltios y
+novecientos treinta kiloohmios
 
 5
-00:00:17,901 --> 00:00:23,001
-polarización ideal ajusta la corriente
-de reposo en un miliamperio. Tomamos la
+00:00:14,000 --> 00:00:18,400
+producen diez microamperios de base. Con
+beta cien, la corriente de
 
 6
-00:00:23,001 --> 00:00:24,501
-salida del colector.
+00:00:18,400 --> 00:00:22,800
+colector es un miliamperio y la tensión
+colector emisor, cinco voltios.
 
 7
-00:00:24,501 --> 00:00:29,601
-Con diez voltios de alimentación y cinco
-kiloohmios de resistencia, el colector
+00:00:22,800 --> 00:00:27,600
+En banda media, la alimentación ideal se
+cortocircuita y los capacitores de
 
 8
-00:00:29,601 --> 00:00:35,118
-queda en cinco voltios en reposo. Así
-hay margen para variar en ambas
+00:00:27,600 --> 00:00:32,000
+acople se aproximan a cortos.
+Sustituimos el transistor por su modelo
 
 9
-00:00:35,118 --> 00:00:36,618
-direcciones.
+00:00:32,000 --> 00:00:36,800
+híbrido pi, T o parámetros h. La
+ganancia se obtiene del circuito
 
 10
-00:00:36,618 --> 00:00:42,135
-Cuando aumenta la tensión base emisor,
-aumenta la corriente. La caída en la
+00:00:36,800 --> 00:00:38,300
+equivalente.
 
 11
-00:00:42,135 --> 00:00:47,235
-resistencia crece y la tensión del
-colector baja. La salida amplifica e
+00:00:38,300 --> 00:00:43,500
+En emisor común la salida de colector
+invierte la señal. Las impedancias se
 
 12
-00:00:47,235 --> 00:00:48,735
-invierte la señal.
+00:00:43,500 --> 00:00:47,900
+calculan mirando los puertos. Sin carga
+externa y despreciando Early, la
 
 13
-00:00:48,735 --> 00:00:53,002
-Alrededor del punto Q, la
-transconductancia es corriente de reposo
+00:00:47,900 --> 00:00:50,700
+ganancia es menos ciento noventa y dos.
 
 14
-00:00:53,002 --> 00:00:58,102
-dividida por la tensión térmica. Sin
-carga externa ni efecto Early la
+00:00:50,700 --> 00:00:57,100
+En base común la entrada está en el
+emisor. La señal no se invierte y la
 
 15
-00:00:58,102 --> 00:01:01,536
-ganancia es aproximadamente menos ciento
-noventa y tres.
+00:00:57,100 --> 00:01:00,700
+impedancia de entrada es baja, alrededor
+de veintiséis ohmios.
 
 16
-00:01:01,536 --> 00:01:07,053
-La gráfica usa el modelo exponencial en
-región activa. El modelo lineal solo
+00:01:00,700 --> 00:01:06,300
+En colector común la salida sale del
+emisor, sigue la tensión de base y
 
 17
-00:01:07,053 --> 00:01:10,487
-aproxima variaciones pequeñas. Si
-forzamos la entrada, aparecen
+00:01:06,300 --> 00:01:10,300
+tiene baja impedancia. Para obtener
+ganancia de corriente dividimos la
 
 18
-00:01:10,487 --> 00:01:12,254
-distorsión, corte o saturación.
+00:01:10,300 --> 00:01:15,100
+corriente de carga por la de entrada.
+Para la impedancia de salida
+
+19
+00:01:15,100 --> 00:01:18,700
+retiramos la carga y aplicamos una
+fuente de prueba.

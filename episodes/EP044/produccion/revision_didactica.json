@@ -1,41 +1,41 @@
 {
-  "episode_title": "Amplificador BJT en emisor común",
+  "episode_title": "BJT · Modelos de pequeña señal",
   "scenes": [
     {
-      "title": "Amplificación de tensión con BJT",
-      "formula": "A_v=\\frac{\\Delta v_C}{\\Delta v_{BE}}",
-      "definition": "Una señal pequeña de base controla corriente; la alimentación entrega energía.",
-      "application": "Ejemplo NPN: 2 mV de entrada producen unos 0,387 V pico en salida."
+      "title": "BJT · Configuraciones de pequeña señal",
+      "definition": "La polarización fija el punto Q; la alterna se superpone a la continua.",
+      "formula": "i_C(t)=I_{CQ}+i_c(t)",
+      "application": "Entrada B / E; salida C / E. Primero continua, después alterna."
     },
     {
-      "title": "Circuito en emisor común",
-      "formula": "v_C=V_{CC}-i_CR_C",
-      "definition": "Emisor a masa; entrada en base y salida en colector; carga externa ausente.",
-      "application": "VCC=10 V, RC=5 kΩ y polarización ideal que fija ICQ=1 mA."
+      "title": "BJT · Polarización fija y punto Q",
+      "definition": "Anular entrada de CA; abrir capacitores de acople en continua.",
+      "formula": "I_{BQ}=\\frac{V_{CC}-V_{BE}}{R_B},\\quad I_{CQ}=\\beta I_{BQ}",
+      "application": "10 V; RB=930 kΩ; RC=5 kΩ; β=100; VBE=0,7 V. Q: 1 mA, 5 V."
     },
     {
-      "title": "Polarización y punto Q",
-      "formula": "V_{CQ}=V_{CC}-I_{CQ}R_C=10-5=5\\,\\mathrm{V}",
-      "definition": "El punto Q fija corrientes y tensiones de continua en región activa.",
-      "application": "ICQ=1 mA y VCQ=5 V, entre corte y saturación aproximada de 0,2 V."
+      "title": "BJT · Equivalente incremental",
+      "definition": "VCC a masa de CA; acoples y bypass en corto en banda media.",
+      "formula": "g_m=I_{CQ}/V_T,\\quad r_\\pi=\\beta/g_m,\\quad r_e=V_T/I_{EQ}",
+      "application": "VT=26 mV: gm=38,46 mS; rπ=2,6 kΩ; re≈25,74 Ω."
     },
     {
-      "title": "Modelo incremental y signo de salida",
-      "formula": "\\Delta i_C\\approx g_m\\Delta v_{BE},\\quad\\Delta v_C\\approx-R_C\\Delta i_C",
-      "definition": "Una subida de vBE aumenta iC, por lo que baja la tensión de colector.",
-      "application": "El modelo funciona alrededor de Q para amplitudes pequeñas."
+      "title": "Emisor común (EC) · Invierte",
+      "definition": "Entrada base, salida colector, emisor a masa de CA.",
+      "formula": "A_v=-g_mR'_C,\\quad Z_i=R_B\\parallel r_\\pi,\\quad Z_o=R_C",
+      "application": "Early omitido; R'C=RC||RL. Sin RL: Av≈−192,3; Zi≈2,59 kΩ."
     },
     {
-      "title": "Calcular transconductancia y ganancia",
-      "formula": "g_m=\\frac{I_{CQ}}{V_T},\\quad A_v\\approx-g_mR_C",
-      "definition": "Tensión térmica VT≈25,85 mV a 300 K; sin carga ni efecto Early.",
-      "application": "gm≈38,7 mS; Av≈−193,4 V/V; rπ=β/gm si se conoce β."
+      "title": "Base común (BC) · No invierte",
+      "definition": "Entrada emisor, salida colector; base a masa de CA.",
+      "formula": "A_v=+g_mR'_C,\\quad Z_i\\approx r_e,\\quad Z_o\\approx R_C",
+      "application": "Mismo Q, RC=5 kΩ, sin RL: Av≈+192,3; entrada ≈25,74 Ω."
     },
     {
-      "title": "Validez local: corte y saturación",
-      "formula": "i_C=I_{CQ}e^{\\Delta v_{BE}/V_T}",
-      "definition": "Modelo exponencial en activa; linealización válida si |ΔvBE|≪VT.",
-      "application": "2 mV ≈ 0,077 VT; amplitud mayor distorsiona y puede causar recorte."
+      "title": "Colector común (CC) · Seguidor",
+      "definition": "Entrada base, salida emisor; colector a masa de CA.",
+      "formula": "A_v=\\frac{R'_E}{R'_E+r_e},\\quad Z_i=R_B\\parallel(\\beta+1)(R'_E+r_e)",
+      "application": "R'E=RE||RL. Si R'E=1 kΩ: Av≈0,975; Zo≈RE||re con fuente ideal."
     }
   ]
 }

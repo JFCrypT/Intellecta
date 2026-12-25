@@ -9,4 +9,4 @@ Versión visual revisada para nueva aprobación. Diagramas conceptuales ficticio
 | 3 | Un PLC suele ejecutar lógica de control. Una RTU suele adquirir o transmitir datos de instalaciones remotas y puede ejercer control. Sus capacidades dependen del diseño y pueden solaparse. |
 | 4 | Un sistema de control distribuido coordina varios controladores en una instalación. En cambio, SCADA enfatiza la supervisión y adquisición de datos, a menudo en instalaciones geográficamente distribuidas. |
 | 5 | La HMI permite que una persona observe variables, alarmas y estados, y realice acciones autorizadas. No es necesariamente quien ejecuta el control que mantiene la variable física. |
-| 6 | ICS pertenece al ámbito más amplio de OT. Comprender estas funciones permite diseñar sistemas que respondan a necesidades reales de operación y de seguridad. |
+| 6 | ICS forma parte de OT. El modelo Purdue organiza funciones desde el proceso físico, control y supervisión hasta operaciones, logística y empresa. Una DMZ industrial puede separar operaciones y gestión; los niveles no sustituyen el análisis de riesgo ni las zonas y conductos. |

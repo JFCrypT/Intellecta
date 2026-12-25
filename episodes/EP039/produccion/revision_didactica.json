@@ -5,7 +5,7 @@
       "title": "Transformada de Fourier continua",
       "formula": "X(f)=\\int_{-\\infty}^{\\infty}x(t)e^{-j2\\pi ft}\\,dt",
       "definition": "Pasa del tiempo a frecuencia; integral usual para x absolutamente integrable.",
-      "application": "Analizamos una ventana de 1 s de una mezcla sinusoidal mediante DFT."
+      "application": "Frecuencia f en Hz; si se usa ω en rad/s, ω=2πf. Aplicamos DFT a 1 s."
     },
     {
       "title": "Ejemplo: señal de dos frecuencias",
@@ -27,9 +27,9 @@
     },
     {
       "title": "FFT · Algoritmo rápido radix-2",
-      "formula": "X[k]=E[k]+e^{-j2\\pi k/N}O[k]",
+      "formula": "X[k+N/2]=E[k]-e^{-j2\\pi k/N}O[k]",
       "definition": "E y O son las DFT de índices pares e impares; k=0,…,N/2−1.",
-      "application": "Dividir N=8 en dos DFT de 4; combinar con suma y resta de mariposa."
+      "application": "La suma da X[k]; la resta da X[k+N/2]. N=8 se divide en dos DFT de 4."
     },
     {
       "title": "DFT y FFT · Complejidad",
@@ -40,7 +40,7 @@
     {
       "title": "Magnitud e inversa de Fourier",
       "formula": "x[n]=\\frac{1}{N}\\sum_{k=0}^{N-1}X[k]e^{j2\\pi kn/N}",
-      "definition": "Amplitud unilateral: 2|X[k]|/N, salvo DC y Nyquist (sin factor 2).",
+      "definition": "Señal real y N par: 2|X[k]|/N salvo DC y Nyquist (sin duplicar).",
       "application": "A[8]=1; A[24]=0,5. IFFT usa X complejo, no solo su magnitud."
     }
   ]

@@ -1,4 +1,4 @@
-# CS010 – PWM · guía técnica (versión candidata 1.2)
+# CS010 – PWM · guía técnica (versión candidata 1.3)
 
 **Estado:** original generada por código, QA técnico y visual de preentrega; pendiente de aprobación visual del propietario. No publicada. Dos PNG 1080 × 1350 (4:5), orden 01–02, paleta y logo oficiales mediante plantilla compartida.
 
@@ -23,3 +23,6 @@ Desde `cheat-sheets-reserva/`: `python CS010/generar.py`. Los gráficos son esqu
 
 ## Revisión v1.2
 Cotejo directo: apuntes de comunicaciones, § 4.4.1 (página impresa 19), clasifican PAM, PWM/PDM, PPM como modulación analógica por pulsos. Se usa la denominación PWM/PDM y se distingue el empleo en control digital con período fijo. Se conservan el cálculo y las hipótesis de la media de la señal ideal. Dos láminas verificadas mediante generación y control visual.
+
+## Revisión v1.3
+Notación inequívoca mediante guion bajo: t_ON, t_OFF, V_H, V_L, V_med, f_PWM y f_c. Las expresiones y valores anteriores no cambian. Nueva aprobación visual obligatoria.

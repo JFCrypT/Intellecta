@@ -40,8 +40,15 @@ def visual(d,i,u,g):
     if i==4:flow(d,g,['Variedad X','Divisor D ⊂ X','Clase [D] ∈ H²(X, ℚ)','Tipo (1,1)'],u);return
     flow(d,g,['Ecuaciones algebraicas','Variedad compleja','Cohomología','Clases de ciclos'],u);return
  if i==3:
-    for p,q in [(0,2),(1,1),(2,0)]:
-        xx=95+p*279;box(d,g,xx,800,258,260,f'H^({p},{q})',A if p==q else C,34)
+    for j,(p,q) in enumerate([(2,0),(1,1),(0,2)]):
+        xx=95+j*279;box(d,g,xx,800,258,260,f'H^({p},{q})',A if p==q else C,34)
     g['center'](d,1150,'H² = H^(2,0) ⊕ H^(1,1) ⊕ H^(0,2)',30,g['WHITE']);return
- flow(d,g,['Clases racionales tipo (p,p)','¿Combinación racional de','clases de ciclos algebraicos?','General: abierto'],u)
+ # Mapa bien definido: combinación racional de ciclos -> clase de Hodge.
+ # La pregunta de sobreyectividad es UNA proposición, no dos nodos conectados.
+ box(d,g,95,515,825,220,'Combinaciones racionales|de ciclos de codimensión p',C,35)
+ g['arrow'](d,(510,735),(510,880),A,7)
+ g['tx'](d,(535,807),'mapa de clase',30,A,True,'lm')
+ box(d,g,95,880,825,200,'Clases racionales de Hodge|de tipo (p,p)',G,37)
+ box(d,g,95,1160,825,220,'¿Toda clase de Hodge|se obtiene mediante este mapa?',A,35)
+ g['center'](d,1410,'Sobreyectividad: problema abierto',30,g['WHITE'],True)
 if __name__=='__main__':print(verify())

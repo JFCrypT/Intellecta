@@ -40,7 +40,7 @@ def boxtext(d,y,head,sub,col=CYAN):
 from model import pwm,rc_periodic,VIN,FSW,T,TAU
 SCENES=[
 ('01 / PWM','Regular sin cambiar la amplitud',['El interruptor entrega pulsos.','La duración del nivel alto cambia.']),
-('02 / PERÍODO Y DUTY','La fracción de encendido',['T = 1 ms; f = 1 kHz.','D = tON / T.']),
+('02 / PERÍODO Y DUTY','La fracción de encendido',['T = 1 ms; f = 1 kHz.','D = t_ON / T.']),
 ('03 / TRES CASOS','Mismo voltaje, distinta media',['5 V en alto, 0 V en bajo.','25 %, 50 % y 75 % de duty.']),
 ('04 / DIGITAL','El microcontrolador conmuta',['Ejemplo: un temporizador genera PWM.','No es una salida analógica continua.']),
 ('05 / FILTRO RC','Suavizar los pulsos',['Ejemplo RC: τ = 10 ms, T = 1 ms.','En régimen permanente queda ripple.']),
@@ -65,10 +65,10 @@ def frame(i,u=1):
  for j,l in enumerate(subs):center(d,1545+j*53,l,34,WHITE)
  center(d,1760,'CONOCIMIENTO EN MOVIMIENTO',24,MUTED,True)
  if i==1:
-  graph(d,535,590,.5,u=max(.05,u));box(d,85,1190,850,125,'D = tON / T = 0,5',AMBER,44);center(d,1380,'V̄ = 5 V · D = 2,5 V',41,GREEN,True)
+  graph(d,535,590,.5,u=max(.05,u));box(d,85,1190,850,125,'D = t_ON / T = 0,5',AMBER,44);center(d,1380,'V̄ = 5 V · D = 2,5 V',41,GREEN,True)
  elif i==2:
-  graph(d,535,590,.5,u=max(.05,u))
-  d.line((150,488,273,488),fill=AMBER,width=4);d.line((150,477,150,500),fill=AMBER,width=4);d.line((273,477,273,500),fill=AMBER,width=4);tx(d,(212,453),'tON',31,AMBER,True,'mt')
+  graph(d,570,555,.5,u=max(.05,u))
+  d.line((150,530,273,530),fill=AMBER,width=4);d.line((150,519,150,541),fill=AMBER,width=4);d.line((273,519,273,541),fill=AMBER,width=4);tx(d,(212,491),'t_ON',31,AMBER,True,'mt')
   d.line((150,1150,397,1150),fill=GREEN,width=4);d.line((150,1140,150,1160),fill=GREEN,width=4);d.line((397,1140,397,1160),fill=GREEN,width=4);tx(d,(274,1168),'T = 1 ms',31,GREEN,True,'mt')
   box(d,85,1260,850,125,'D = 0,5 ms / 1 ms = 50 %',AMBER,40)
  elif i==3:

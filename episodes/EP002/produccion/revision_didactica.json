@@ -4,8 +4,8 @@
     {
       "title": "Ley de mallas y transitorio",
       "formula": "v_i=v_R+v_L+v_C",
-      "definition": "El transitorio es la evolución de tensión o corriente tras una excitación.",
-      "application": "Aplicar 1 V con condiciones iniciales nulas; omitir elementos ausentes."
+      "definition": "En conmutación, iL y vC son continuas si no hay impulsos ideales.",
+      "application": "Resolver 0−, 0+ y ∞; aquí escalón 1 V, condiciones iniciales nulas."
     },
     {
       "title": "RC serie: tensión del capacitor",
@@ -21,15 +21,15 @@
     },
     {
       "title": "RLC serie: ecuación diferencial",
-      "formula": "LC\\ddot v_C+RC\\dot v_C+v_C=v_i",
-      "definition": "L y C almacenan energía; R la disipa. Salida: tensión del capacitor.",
-      "application": "Dividir por LC para obtener el modelo estándar de segundo orden."
+      "formula": "H(s)=\\frac{V_C(s)}{V_i(s)}=\\frac{1}{LCs^2+RCs+1}",
+      "definition": "De LVK: LC·vC″ + RC·vC′ + vC = vi. Salida: capacitor.",
+      "application": "Con condiciones iniciales nulas; α=R/(2L), ω₀=1/√LC."
     },
     {
       "title": "RLC: frecuencia natural y amortiguamiento",
-      "formula": "\\omega_0=\\frac{1}{\\sqrt{LC}},\\quad\\xi=\\frac{R}{2L\\omega_0}",
-      "definition": "ξ < 1: subamortiguado; ξ = 1: crítico; ξ > 1: sobreamortiguado.",
-      "application": "L=0,1 H, C=100 μF: ω₀=316,23 rad/s; R crítica=63,25 Ω."
+      "formula": "\\alpha=\\frac{R}{2L},\\quad\\omega_0=\\frac{1}{\\sqrt{LC}},\\quad\\xi=\\frac{\\alpha}{\\omega_0}",
+      "definition": "0 < ξ < 1: subamortiguado; ξ = 1: crítico; ξ > 1: sobreamortiguado.",
+      "application": "ξ=0: sin amortiguar. L=0,1 H, C=100 μF; R crítica=63,25 Ω."
     },
     {
       "title": "RC y RL: respuesta normalizada",

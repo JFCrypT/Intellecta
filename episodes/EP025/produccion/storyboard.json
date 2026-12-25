@@ -60,15 +60,14 @@
       "flow"
     ],
     [
-      "ICS dentro de OT",
-      "Los términos describen funciones, no productos exclusivos.",
+      "Modelo Purdue",
+      "Niveles funcionales; ejemplo extendido.",
       [
-        "OT|tecnología operacional",
-        "ICS|control industrial",
-        "PLC · DCS · SCADA|funciones y arquitecturas"
+        "Purdue|niveles",
+        "DMZ|separación"
       ],
-      "ICS pertenece al ámbito más amplio de OT. Comprender estas funciones permite diseñar sistemas que respondan a necesidades reales de operación y de seguridad.",
-      "flow"
+      "ICS forma parte de OT. El modelo Purdue organiza funciones desde el proceso físico, control y supervisión hasta operaciones, logística y empresa. Una DMZ industrial puede separar operaciones y gestión; los niveles no sustituyen el análisis de riesgo ni las zonas y conductos.",
+      "purdue"
     ]
   ]
 }

@@ -80,9 +80,52 @@ def frame(i,u=1):
     tx(d,(955,147),f'{i:02}/{len(SCENES):02}',28,CYAN,True,'rm');d.line((70,230,960,230),fill=GRID,width=3)
     fit(d,510,270,kick,850,31,CYAN);fit(d,510,333,title,860,55)
     info=scene_data(i)
-    if info[0]=='plot':
+    if i == 7:
+        panel(d,(75,480,955,1455),GRID)
+        fit(d,510,510,'CHEBYSHEV · 3 dB · ORDEN 8',830,37,CYAN)
+        for y,head,col in [(585,'PA · 3 kHz · orden 4',AMBER),(925,'PB · 10 kHz · orden 4',CYAN)]:
+            fit(d,510,y,head,820,36,col)
+            for j,(x,a,b) in enumerate([(110,'2,1853','5,5339'),(548,'0,1964','1,2009')]):
+                panel(d,(x,y+58,x+345,y+226),col)
+                fit(d,x+172,y+72,f'Célula {j+1} · orden 2',330,29,col)
+                fit(d,x+172,y+122,f'aᵢ = {a}',330,29,WHITE)
+                fit(d,x+172,y+164,f'bᵢ = {b}',330,29,WHITE)
+            arrow(d,(455,y+142),(548,y+142),col,6)
+        arrow(d,(890,811),(890,863),AMBER,5)
+        d.line([(890,863),(110,863),(110,918)],fill=AMBER,width=5)
+        arrow(d,(110,918),(110,970),AMBER,5)
+        fit(d,510,1200,'Butterworth: banda máximamente plana',830,32,WHITE)
+        fit(d,510,1260,'Chebyshev I: rizado y transición más rápida',830,30,WHITE)
+        fit(d,510,1330,'Coeficientes y cortes nominales por rama',830,30,MUTED)
+    elif i in (5,6):
+        panel(d,(75,470,955,1450),GRID)
+        if i == 5:
+            for x,label in [(155,'PA · 50 Hz'),(565,'PB · 200 Hz')]:
+                panel(d,(x,510,x+300,600),CYAN)
+                fit(d,x+150,535,label,280,29,CYAN)
+            arrow(d,(90,555),(155,555),WHITE,5);arrow(d,(455,555),(565,555),WHITE,5);arrow(d,(865,555),(935,555),WHITE,5)
+        else:
+            for y,label in [(490,'PB · 50 Hz'),(600,'PA · 200 Hz')]:
+                panel(d,(290,y,650,y+85),CYAN);fit(d,470,y+24,label,350,29,CYAN)
+            d.line([(100,587),(175,587),(175,532)],fill=WHITE,width=5);arrow(d,(175,532),(290,532),WHITE,5)
+            arrow(d,(175,642),(290,642),WHITE,5);d.line([(175,587),(175,642)],fill=WHITE,width=5)
+            d.line([(650,532),(780,532),(780,570)],fill=WHITE,width=5)
+            d.line([(650,642),(780,642),(780,604)],fill=WHITE,width=5)
+            d.ellipse((750,557,810,617),outline=AMBER,width=5);tx(d,(780,587),'Σ',30,AMBER,True,'mm')
+            arrow(d,(810,587),(935,587),WHITE,5)
+        _,ser,xlab,ylab,extra,lg=info
+        plot(d,ser,(183,780,890,1060),u,xlab,ylab,lg)
+        fit(d,510,1400,extra,840,31,AMBER)
+    elif info[0]=='plot':
         _,ser,xlab,ylab,extra,lg=info
         panel(d,(75,470,955,1350),GRID);plot(d,ser,(183,580,890,1010),u,xlab,ylab,lg)
+        if i == 3:
+            fit(d,510,1240,'H(s) = 1/[1+(R₁+R₂)C₁s+R₁R₂C₁C₂s²]',830,31,CYAN)
+            fit(d,510,1290,'A = 1 · Butterworth · corte 50 Hz',830,30,WHITE)
+        elif i == 4:
+            fit(d,510,1210,'H(s) = R₁R₂C₁C₂s² / D(s)',830,31,CYAN)
+            fit(d,510,1265,'D(s) = 1+(C₁+C₂)R₂s+R₁R₂C₁C₂s²',830,29,CYAN)
+            fit(d,510,1315,'A = 1 · Butterworth · corte 200 Hz',830,30,WHITE)
         fit(d,510,1390,extra,840,31,AMBER)
     else:
         _,boxes,extra=info

@@ -1,128 +1,135 @@
 [
   {
     "scene": 1,
-    "text": "¿Cómo logra un transistor amplificar unos pocos milivoltios? En emisor común",
-    "subtitle": "¿Cómo logra un transistor amplificar\nunos pocos milivoltios? En emisor común",
+    "text": "Para analizar transistores en pequeña señal empezamos siempre por la",
+    "subtitle": "Para analizar transistores en pequeña\nseñal empezamos siempre por la",
     "start_ms": 0,
-    "end_ms": 4684
+    "end_ms": 4000
   },
   {
     "scene": 1,
-    "text": "una pequeña variación de tensión de base modifica la corriente de colector. La",
-    "subtitle": "una pequeña variación de tensión de base\nmodifica la corriente de colector. La",
-    "start_ms": 4684,
-    "end_ms": 10201
+    "text": "polarización. Identificamos la entrada y salida, hallamos el punto Q y",
+    "subtitle": "polarización. Identificamos la entrada y\nsalida, hallamos el punto Q y",
+    "start_ms": 4000,
+    "end_ms": 8400
   },
   {
     "scene": 1,
-    "text": "energía adicional viene de la alimentación.",
-    "subtitle": "energía adicional viene de la\nalimentación.",
-    "start_ms": 10201,
-    "end_ms": 12801
+    "text": "recién entonces pasamos a alterna.",
+    "subtitle": "recién entonces pasamos a alterna.",
+    "start_ms": 8400,
+    "end_ms": 10400
   },
   {
     "scene": 2,
-    "text": "Este circuito ilustrativo tiene el emisor conectado a masa. Una fuente de",
-    "subtitle": "Este circuito ilustrativo tiene el\nemisor conectado a masa. Una fuente de",
-    "start_ms": 12801,
-    "end_ms": 17901
+    "text": "Con polarización fija, diez voltios y novecientos treinta kiloohmios",
+    "subtitle": "Con polarización fija, diez voltios y\nnovecientos treinta kiloohmios",
+    "start_ms": 10400,
+    "end_ms": 14000
   },
   {
     "scene": 2,
-    "text": "polarización ideal ajusta la corriente de reposo en un miliamperio. Tomamos la",
-    "subtitle": "polarización ideal ajusta la corriente\nde reposo en un miliamperio. Tomamos la",
-    "start_ms": 17901,
-    "end_ms": 23001
+    "text": "producen diez microamperios de base. Con beta cien, la corriente de",
+    "subtitle": "producen diez microamperios de base. Con\nbeta cien, la corriente de",
+    "start_ms": 14000,
+    "end_ms": 18400
   },
   {
     "scene": 2,
-    "text": "salida del colector.",
-    "subtitle": "salida del colector.",
-    "start_ms": 23001,
-    "end_ms": 24501
+    "text": "colector es un miliamperio y la tensión colector emisor, cinco voltios.",
+    "subtitle": "colector es un miliamperio y la tensión\ncolector emisor, cinco voltios.",
+    "start_ms": 18400,
+    "end_ms": 22800
   },
   {
     "scene": 3,
-    "text": "Con diez voltios de alimentación y cinco kiloohmios de resistencia, el colector",
-    "subtitle": "Con diez voltios de alimentación y cinco\nkiloohmios de resistencia, el colector",
-    "start_ms": 24501,
-    "end_ms": 29601
+    "text": "En banda media, la alimentación ideal se cortocircuita y los capacitores de",
+    "subtitle": "En banda media, la alimentación ideal se\ncortocircuita y los capacitores de",
+    "start_ms": 22800,
+    "end_ms": 27600
   },
   {
     "scene": 3,
-    "text": "queda en cinco voltios en reposo. Así hay margen para variar en ambas",
-    "subtitle": "queda en cinco voltios en reposo. Así\nhay margen para variar en ambas",
-    "start_ms": 29601,
-    "end_ms": 35118
+    "text": "acople se aproximan a cortos. Sustituimos el transistor por su modelo",
+    "subtitle": "acople se aproximan a cortos.\nSustituimos el transistor por su modelo",
+    "start_ms": 27600,
+    "end_ms": 32000
   },
   {
     "scene": 3,
-    "text": "direcciones.",
-    "subtitle": "direcciones.",
-    "start_ms": 35118,
-    "end_ms": 36618
+    "text": "híbrido pi, T o parámetros h. La ganancia se obtiene del circuito",
+    "subtitle": "híbrido pi, T o parámetros h. La\nganancia se obtiene del circuito",
+    "start_ms": 32000,
+    "end_ms": 36800
+  },
+  {
+    "scene": 3,
+    "text": "equivalente.",
+    "subtitle": "equivalente.",
+    "start_ms": 36800,
+    "end_ms": 38300
   },
   {
     "scene": 4,
-    "text": "Cuando aumenta la tensión base emisor, aumenta la corriente. La caída en la",
-    "subtitle": "Cuando aumenta la tensión base emisor,\naumenta la corriente. La caída en la",
-    "start_ms": 36618,
-    "end_ms": 42135
+    "text": "En emisor común la salida de colector invierte la señal. Las impedancias se",
+    "subtitle": "En emisor común la salida de colector\ninvierte la señal. Las impedancias se",
+    "start_ms": 38300,
+    "end_ms": 43500
   },
   {
     "scene": 4,
-    "text": "resistencia crece y la tensión del colector baja. La salida amplifica e",
-    "subtitle": "resistencia crece y la tensión del\ncolector baja. La salida amplifica e",
-    "start_ms": 42135,
-    "end_ms": 47235
+    "text": "calculan mirando los puertos. Sin carga externa y despreciando Early, la",
+    "subtitle": "calculan mirando los puertos. Sin carga\nexterna y despreciando Early, la",
+    "start_ms": 43500,
+    "end_ms": 47900
   },
   {
     "scene": 4,
-    "text": "invierte la señal.",
-    "subtitle": "invierte la señal.",
-    "start_ms": 47235,
-    "end_ms": 48735
+    "text": "ganancia es menos ciento noventa y dos.",
+    "subtitle": "ganancia es menos ciento noventa y dos.",
+    "start_ms": 47900,
+    "end_ms": 50700
   },
   {
     "scene": 5,
-    "text": "Alrededor del punto Q, la transconductancia es corriente de reposo",
-    "subtitle": "Alrededor del punto Q, la\ntransconductancia es corriente de reposo",
-    "start_ms": 48735,
-    "end_ms": 53002
+    "text": "En base común la entrada está en el emisor. La señal no se invierte y la",
+    "subtitle": "En base común la entrada está en el\nemisor. La señal no se invierte y la",
+    "start_ms": 50700,
+    "end_ms": 57100
   },
   {
     "scene": 5,
-    "text": "dividida por la tensión térmica. Sin carga externa ni efecto Early la",
-    "subtitle": "dividida por la tensión térmica. Sin\ncarga externa ni efecto Early la",
-    "start_ms": 53002,
-    "end_ms": 58102
-  },
-  {
-    "scene": 5,
-    "text": "ganancia es aproximadamente menos ciento noventa y tres.",
-    "subtitle": "ganancia es aproximadamente menos ciento\nnoventa y tres.",
-    "start_ms": 58102,
-    "end_ms": 61536
+    "text": "impedancia de entrada es baja, alrededor de veintiséis ohmios.",
+    "subtitle": "impedancia de entrada es baja, alrededor\nde veintiséis ohmios.",
+    "start_ms": 57100,
+    "end_ms": 60700
   },
   {
     "scene": 6,
-    "text": "La gráfica usa el modelo exponencial en región activa. El modelo lineal solo",
-    "subtitle": "La gráfica usa el modelo exponencial en\nregión activa. El modelo lineal solo",
-    "start_ms": 61536,
-    "end_ms": 67053
+    "text": "En colector común la salida sale del emisor, sigue la tensión de base y",
+    "subtitle": "En colector común la salida sale del\nemisor, sigue la tensión de base y",
+    "start_ms": 60700,
+    "end_ms": 66300
   },
   {
     "scene": 6,
-    "text": "aproxima variaciones pequeñas. Si forzamos la entrada, aparecen",
-    "subtitle": "aproxima variaciones pequeñas. Si\nforzamos la entrada, aparecen",
-    "start_ms": 67053,
-    "end_ms": 70487
+    "text": "tiene baja impedancia. Para obtener ganancia de corriente dividimos la",
+    "subtitle": "tiene baja impedancia. Para obtener\nganancia de corriente dividimos la",
+    "start_ms": 66300,
+    "end_ms": 70300
   },
   {
     "scene": 6,
-    "text": "distorsión, corte o saturación.",
-    "subtitle": "distorsión, corte o saturación.",
-    "start_ms": 70487,
-    "end_ms": 72254
+    "text": "corriente de carga por la de entrada. Para la impedancia de salida",
+    "subtitle": "corriente de carga por la de entrada.\nPara la impedancia de salida",
+    "start_ms": 70300,
+    "end_ms": 75100
+  },
+  {
+    "scene": 6,
+    "text": "retiramos la carga y aplicamos una fuente de prueba.",
+    "subtitle": "retiramos la carga y aplicamos una\nfuente de prueba.",
+    "start_ms": 75100,
+    "end_ms": 78700
   }
 ]

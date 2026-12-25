@@ -1,7 +1,7 @@
 {
   "version": "v2.0",
   "fecha": "24/12/2026",
-  "status": "presentado_pendiente_aprobacion_explicita",
+  "status": "sustituida_pendiente_nueva_revision_propietario",
   "replaces": "v1.0 rechazada por el propietario el 24/12/2026 19:42 AR",
   "notes": "36 videos + CS020, sin narración final ni publicación. Las fichas preaprobadas sin cambios no requieren nueva aprobación. Cada PDF contiene las imágenes originales exactas, verificación al reabrir 228/228. Verificación por readback de los PDF entregables: 228/228 RGB iguales; Library puede modificar metadatos del PDF. No aprobación implícita por presentación; esperar respuesta expresa.",
   "video_frames": 223,
@@ -24,7 +24,7 @@
       "pdf_sha256": "6e7728aa50e76c8628590ba07b849ca22c00f3beea5825ad16da1026b8656fa0",
       "pdf_bytes": 3549547,
       "pages": 22,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP042",
@@ -200,7 +200,7 @@
       "pdf_sha256": "aafb6b66b908be0b85d46b51eeb796843b8b6f85436d53b5bc77713ab4b824f3",
       "pdf_bytes": 2673212,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP009",
@@ -348,7 +348,7 @@
       "pdf_sha256": "bf26dfa189e42eb71c63ee9ad3531179cad1d6893ba6c11ef4e3a0882b144766",
       "pdf_bytes": 2339771,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP022",
@@ -496,7 +496,7 @@
       "pdf_sha256": "f369d6b24b059f64d802b0e391cea3e54f9b803790d41a4bcd9b367e1b8597f6",
       "pdf_bytes": 2612381,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP025",
@@ -644,7 +644,7 @@
       "pdf_sha256": "034a4ea1ce790f4c6be762a19cb2520158893b26f8d1feb74000abfa041fa5c9",
       "pdf_bytes": 3021458,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP028",
@@ -792,7 +792,7 @@
       "pdf_sha256": "dfcb97f4e57d7ee6365ea846221f1d60bd541e1dcf4af0f4e78c4a54e917fc54",
       "pdf_bytes": 2663220,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP004",
@@ -940,7 +940,7 @@
       "pdf_sha256": "c2df45ef2bc5e138588acb8f439d2f5f26e6ab96e7fad81aad2fe3b93bff7c03",
       "pdf_bytes": 2115336,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP007",
@@ -1088,7 +1088,7 @@
       "pdf_sha256": "10297b30c1405c96e9383b2a1f30c45d0311b4d09a4c04e1ffc7a48555fa07e7",
       "pdf_bytes": 2191267,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP015",
@@ -1236,7 +1236,7 @@
       "pdf_sha256": "98975fb55a663def7f042541ee479116c28cf9744d42fa332902872479a14609",
       "pdf_bytes": 2908146,
       "pages": 19,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP018",
@@ -1391,7 +1391,7 @@
       "pdf_sha256": "f7540bad98d51aa798fcf319e838622309a67201f35ab713765e6c7574785d25",
       "pdf_bytes": 2867906,
       "pages": 18,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP033",
@@ -1539,7 +1539,7 @@
       "pdf_sha256": "c0839f901e1804ea204ea9d16a337b314153b92b23fd1b56c3df77090f8fa1bf",
       "pdf_bytes": 3031501,
       "pages": 20,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP045",
@@ -1703,7 +1703,7 @@
       "pdf_sha256": "9ee1366773e59b057b64ebb91ed7f0998f6dbac7f01d4d86ad9879b8fea7f2eb",
       "pdf_bytes": 2988659,
       "pages": 23,
-      "status": "presentado_pendiente_aprobacion",
+      "status": "v2_sustituida_no_aprobada",
       "frames": [
         {
           "episode": "EP048",
@@ -1867,5 +1867,6 @@
       "readback_images_exact": 23
     }
   },
-  "fecha_presentacion_ar": "2026-12-24T19:51:00-03:00"
+  "fecha_presentacion_ar": "2026-12-24T19:51:00-03:00",
+  "motivo_sustitucion": "Correcciones solicitadas por el propietario 24/12/2026 22:32 AR. No autoriza producción."
 }

@@ -35,7 +35,7 @@
       "title": "Enunciado general de Hodge",
       "formula": "\\alpha=\\sum_i q_i[Z_i],\\quad q_i\\in\\mathbb{Q}",
       "definition": "Toda clase racional de tipo (p,p) ¿es combinación de clases de ciclos?",
-      "application": "Zi tienen codimensión p. Clay mantiene abierta la cuestión general."
+      "application": "Zᵢ tienen codimensión p. ¿El mapa de clases es sobreyectivo?"
     }
   ]
 }

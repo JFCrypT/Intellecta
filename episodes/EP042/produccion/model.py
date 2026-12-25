@@ -44,8 +44,16 @@ def verify():
     try:a.decrypt(bytes(12),bytes([c[0]^1])+c[1:],None)
     except Exception:pass
     else:raise AssertionError('modified ciphertext accepted')
+    from cryptography.exceptions import InvalidTag
+    # Prueba didáctica independiente de autenticación de datos asociados.
+    b=AESGCM(bytes([1])*16); n=bytes(12); aad=b'metadata'
+    authenticated=b.encrypt(n,b'payload',aad)
+    assert b.decrypt(n,authenticated,aad)==b'payload'
+    try:b.decrypt(n,authenticated,b'metadata altered')
+    except InvalidTag:pass
+    else:raise AssertionError('modified AAD accepted')
     for name in V:
         r=mode(name,P[:16]*2)
         assert (r[:16]==r[16:])==(name=='ECB')
-    return '5 official NIST two-block vectors, 5 independent OpenSSL-backed comparisons, GCM vector and tamper rejection, 5 repeated block checks'
+    return '5 official NIST two-block vectors, 5 independent OpenSSL-backed comparisons, GCM vector, ciphertext and AAD tamper rejection, 5 repeated block checks'
 if __name__=='__main__':print(verify())

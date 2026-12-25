@@ -10,8 +10,8 @@
     {
       "title": "Modelo escalar de estado y medida",
       "formula": "x_k=x_{k-1}+w_k,\\quad z_k=x_k+v_k",
-      "definition": "Q y R: varianzas del ruido de proceso y de medición, respectivamente.",
-      "application": "Modelo ilustrativo: Q=0,01 m², R=0,36 m²."
+      "definition": "Q y R son varianzas. Se supone ruido blanco de media cero, independiente.",
+      "application": "Q=0,01 m²; R=0,36 m². Ejemplo escalar con F=H=1."
     },
     {
       "title": "Predicción a priori",

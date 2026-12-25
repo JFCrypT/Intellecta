@@ -22,19 +22,19 @@ def dim(d,x1,x2,y,label,color=FG):
 im,d=page("CS010","PWM: ancho de pulso","PWM / PDM: modulación por duración del pulso",1,2,"ELECTRÓNICA")
 box(d,(60,256,1020,637),"Tren de pulsos: ejemplo digital")
 x=177;y=390;ww=750;hh=115;period=wave(d,x,y,ww,hh,.4)
-text(d,(151,y),"VH",23,MUTED,False,"rm");text(d,(151,y+hh),"VL",23,MUTED,False,"rm")
+text(d,(151,y),"V_H",23,MUTED,False,"rm");text(d,(151,y+hh),"V_L",23,MUTED,False,"rm")
 dash(d,(x,y-9),(x,y+hh+100),MUTED);dash(d,(x+period,y-9),(x+period,y+hh+100),MUTED)
-dim(d,x,x+period*.4,y-31,"",TEAL);text(d,(x+period*.2,y-65),"Ton",24,TEAL,True,"ma")
-dim(d,x,x+period,y+hh+53,"T = Ton + Toff")
+dim(d,x,x+period*.4,y-31,"",TEAL);text(d,(x+period*.2,y-65),"t_ON",24,TEAL,True,"ma")
+dim(d,x,x+period,y+hh+53,"T = t_ON + t_OFF")
 text(d,(931,y+hh+16),"t",24,MUTED)
 box(d,(60,659,1020,1013),"Tres magnitudes")
-for k,(a,b) in enumerate([("T = Ton + Toff","Período [s]"),("f = 1/T","Frecuencia [Hz]"),("D = Ton/T","Ciclo de trabajo [0 a 1]")]):
+for k,(a,b) in enumerate([("T = t_ON + t_OFF","Período [s]"),("f = 1/T","Frecuencia [Hz]"),("D = t_ON/T","Ciclo de trabajo [0 a 1]")]):
     yy=725+90*k
     text(d,(90,yy),a,38,FG,True)
     text(d,(685,yy+8),b,27,MUTED)
 box(d,(60,1032,1020,1245),"Qué se modula")
 wrapped(d,(85,1092),"Modulación analógica por pulsos: la información varía su duración (PWM/PDM), no su amplitud (PAM) ni su posición (PPM). En control digital, con T fijo se ajusta D.",900,28,FG,spacing=7)
-export(im,"CS010",1)
+export(im,"CS010",1,folder=sys.argv[1] if len(sys.argv)>1 else None)
 # 02
 im,d=page("CS010","PWM: valor medio","Ejemplo: señal ideal de 0 a 5 V, a 1 kHz",2,2,"ELECTRÓNICA")
 box(d,(60,255,1020,780),"Mismo período; cambia el duty")
@@ -44,13 +44,13 @@ for k,du in enumerate([.25,.5,.75]):
     wave(d,235,yy,435,67,du,2)
     text(d,(720,yy+12),f"{5*du:.2f}".replace(".",",")+" V",32,TEAL,True)
     text(d,(720,yy+50),"valor medio",22,MUTED)
-text(d,(235,713),"T = 1 ms;    VH = 5 V;    VL = 0 V",25,MUTED)
+text(d,(235,713),"T = 1 ms;    V_H = 5 V;    V_L = 0 V",25,MUTED)
 box(d,(60,799,1020,1009),"Cálculo ideal de la media")
-text(d,(85,859),"Vmed = D·VH + (1 – D)·VL",38,TEAL,True)
-text(d,(85,923),"Si VL = 0:   Vmed = D·VH",34,FG)
+text(d,(85,859),"V_med = D·V_H + (1 – D)·V_L",38,TEAL,True)
+text(d,(85,923),"Si V_L = 0:   V_med = D·V_H",34,FG)
 box(d,(60,1027,1020,1244),"¿Es una tensión analógica?")
-wrapped(d,(85,1085),"La salida sigue siendo pulsante. Un filtro pasa bajos puede aproximar la media si fPWM es mucho mayor que fc; hay rizado y retardo. En motores y LEDs la respuesta real depende del circuito.",900,27,FG,spacing=7)
-export(im,"CS010",2)
+wrapped(d,(85,1085),"La salida sigue siendo pulsante. Un filtro pasa bajos puede aproximar la media si f_PWM es mucho mayor que f_c; hay rizado y retardo. En motores y LEDs la respuesta real depende del circuito.",900,27,FG,spacing=7)
+export(im,"CS010",2,folder=sys.argv[1] if len(sys.argv)>1 else None)
 for du in [.25,.5,.75]:
     assert math.isclose(5*du, du*5 +(1-du)*0)
 assert 1/1000==.001

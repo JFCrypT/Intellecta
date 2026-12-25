@@ -16,7 +16,7 @@
     {
       "title": "LWE: ecuaciones modulares con error",
       "formula": "b\\equiv As+e\\ (\\mathrm{mod}\\ q)",
-      "definition": "Recuperar s con A,b conocidos y error e pequeño sustenta la idea de LWE.",
+      "definition": "LWE: hallar s con A,b conocidos y error e pequeño. Ejemplo sobre enteros.",
       "application": "As=(18,22), e=(1,−1); b=(19,21) mod 17=(2,4)."
     },
     {
@@ -35,7 +35,7 @@
       "title": "Decapsulación y rechazo implícito",
       "formula": "K'=\\mathrm{Decaps}(dk,c)",
       "definition": "Decaps recifra internamente; si no coincide, devuelve un secreto sustituto.",
-      "application": "Si es válido, K'=K; si se altera c, obtener K* en lugar de un error explícito."
+      "application": "Si el recifrado coincide, K′=K en el caso legítimo; si no, rechazo implícito."
     },
     {
       "title": "Niveles de seguridad y tamaños",

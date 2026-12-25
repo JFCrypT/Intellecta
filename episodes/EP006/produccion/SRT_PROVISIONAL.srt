@@ -54,13 +54,13 @@ que el elemento no aparece.
 
 12
 00:00:47,983 --> 00:00:52,238
-En el peor caso el número de
-comparaciones crece logarítmicamente:
+En el peor caso las inspecciones
+centrales crecen logarítmicamente:
 
 13
 00:00:52,238 --> 00:00:57,770
 para un millón de elementos, como máximo
-veinte comparaciones de valores. Pero el
+veinte inspecciones del centro. Pero el
 
 14
 00:00:57,770 --> 00:01:00,323

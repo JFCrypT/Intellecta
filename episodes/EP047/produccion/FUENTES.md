@@ -1,4 +1,5 @@
-# Fuentes
-- Texas Instruments, MOSFET power losses and how they affect power-supply efficiency: https://www.ti.com/lit/an/slyt664/slyt664.pdf (pérdidas conducción/conmutación, carga puerta).
-- Texas Instruments, MOSFET gate drive and RDS(on) trade-offs: https://www.ti.com/document-viewer/lit/html/SSZTCI5 .
-- Cotejo indirecto CS016 QA v2.1, material FET pp.122–132: región triodo, cuerpo unido a fuente. Este episodio muestra conmutación, no modelos pequeña señal. Carga puramente resistiva y rampa de corriente ilustrativa; no representa un modelo SPICE ni garantiza diseño físico.
+# Fuentes y concordancia v3
+- Material original de Electrónica: «Todos los Slides(1).pdf», pp.122–124 (equivalente de pequeña señal, puerta común, drenador común), pp.128–132 (modelo cuadrático y zonas de NMOS); contenido recuperado directamente. Complementa CS016 ya cotejado.
+- Examen resuelto original pp.1–2, modelo de Thévenin para seguidor JFET y modelo h para BJT, con Ro por fuente de prueba. El examen es de JFET–BJT, no de MOSFET; no se atribuye a MOSFET un ejercicio de examen no confirmado. El curso sí incluye modelos NMOS y el repaso incluyó FET FC/PC/DC. Boylestad y Nashelsky, caps. 6–8.
+- MIT OCW 6.012 Lecture 18 y 24: https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/resources/mit6_012f09_lec18/ ; https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-spring-2009/ae8671dac065308b639051497096a84a_MIT6_012S09_lec24.pdf
+- Ejemplo NMOS original de amplificación de banda media, cuerpo unido a fuente, modelo cuadrático ideal para DC y aproximación rd→∞ en las tres configuraciones. Modelo incremental con rd finito y parámetro μ explícito como complemento. No se reproduce circuito privado ni se promete medición física.
