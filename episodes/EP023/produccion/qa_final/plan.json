@@ -1,0 +1,354 @@
+{
+  "duration_s": 57.0,
+  "frame_count": 1710,
+  "music_source_sections": [
+    {
+      "title": "Electric Dreams",
+      "author": "Scott Buckley",
+      "source_sha256": "7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4",
+      "source_start_s": 8,
+      "source_end_s": 34.0
+    },
+    {
+      "title": "Electric Dreams",
+      "author": "Scott Buckley",
+      "source_sha256": "7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4",
+      "source_start_s": 146,
+      "source_end_s": 170.0
+    },
+    {
+      "title": "Electric Dreams",
+      "author": "Scott Buckley",
+      "source_sha256": "7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4",
+      "source_start_s": 202,
+      "source_end_s": 209.0
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 72,
+      "voice_start_s": 0.06,
+      "voice_end_s": 2.3,
+      "text": "¿Qué hace crítica a una infraestructura?",
+      "sha256": "65d93500d6aa3281111369fdb60247cc640bd89c8d93fa4e6543ed5210a0a32a"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 72,
+      "last_frame_exclusive": 163,
+      "voice_start_s": 2.46,
+      "voice_end_s": 5.279999999999999,
+      "text": "Su importancia depende del impacto de perder el servicio.",
+      "sha256": "b0620c5bcee7f1a7144721a0d061225c68170b5a3c8e3cd93ebc72298852cd62"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 163,
+      "last_frame_exclusive": 232,
+      "voice_start_s": 5.493333333333333,
+      "voice_end_s": 7.513333333333334,
+      "text": "No solo del tamaño de la instalación.",
+      "sha256": "fd2f1406f617a5c52603fbc48d45bf4bd4f61696995e0c6c80f5292a25ab8f72"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 232,
+      "last_frame_exclusive": 363,
+      "voice_start_s": 7.793333333333333,
+      "voice_end_s": 11.993333333333332,
+      "text": "Una planta necesita equipos, personas, datos y suministros.",
+      "sha256": "bed7758f98c7be93e4114a35c3eebd8c00002d4934a92bef4d938802dc9004ff"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 363,
+      "last_frame_exclusive": 486,
+      "voice_start_s": 12.16,
+      "voice_end_s": 15.959999999999999,
+      "text": "Proteger las computadoras no alcanza para proteger todo el servicio.",
+      "sha256": "d82714063b0db14b09b9c8974f093f853df0a80bcc0b9e7fddbff23a7311af68"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 486,
+      "last_frame_exclusive": 574,
+      "voice_start_s": 16.259999999999998,
+      "voice_end_s": 19.02,
+      "text": "Los servicios pueden depender unos de otros.",
+      "sha256": "6894ab4a9fc12201c90554423bb52e49f3d926c7217819e56d882df420fe69eb"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 574,
+      "last_frame_exclusive": 682,
+      "voice_start_s": 19.19333333333333,
+      "voice_end_s": 22.493333333333332,
+      "text": "Un hospital necesita agua y energía para mantener sus funciones.",
+      "sha256": "51f42603d771d35e92f0d1519f94fe6a6100f172108b68c75a2ad4c4c93ac2e5"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 682,
+      "last_frame_exclusive": 758,
+      "voice_start_s": 22.793333333333333,
+      "voice_end_s": 25.153333333333336,
+      "text": "¿Todos los equipos tienen la misma importancia?",
+      "sha256": "4705696e1678d1f6299ef0733299b79a284da078a184ff3a95fb1e77b9b612dd"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 758,
+      "last_frame_exclusive": 836,
+      "voice_start_s": 25.326666666666664,
+      "voice_end_s": 27.746666666666666,
+      "text": "Primero identificamos las funciones esenciales.",
+      "sha256": "e61a50cba6e4ff3689b5bdd25f80e0fde28c624ab9c9e32f789fc1e99d64ac93"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 836,
+      "last_frame_exclusive": 944,
+      "voice_start_s": 27.926666666666666,
+      "voice_end_s": 31.246666666666666,
+      "text": "Luego analizamos el impacto de una interrupción y el riesgo.",
+      "sha256": "f9f4a6b0135eed2ab01abcf0d6d6f3440b8fa0befa83a39db29c7760c2653223"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 944,
+      "last_frame_exclusive": 1082,
+      "voice_start_s": 31.526666666666664,
+      "voice_end_s": 35.96666666666667,
+      "text": "La resiliencia incluye preparar, responder y recuperar funciones.",
+      "sha256": "78ddc571fca8e6a737cba486ba0e55b1310060e1a716982dbc362655b6634f7f"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1082,
+      "last_frame_exclusive": 1181,
+      "voice_start_s": 36.12666666666667,
+      "voice_end_s": 39.26666666666667,
+      "text": "La disponibilidad mide la fracción del tiempo con servicio.",
+      "sha256": "f77ce00ebd290cee66ce45a1b5789c0bef6ac0d40f532f926cb9ea53e3b8cae5"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1181,
+      "last_frame_exclusive": 1267,
+      "voice_start_s": 39.42666666666667,
+      "voice_end_s": 42.10666666666667,
+      "text": "Veintitrés horas de servicio en un día completo.",
+      "sha256": "81811a61d1ed6e07a21e918ac8addb3b22e4bec789b6cbe706fbf78c83ef8a86"
+    },
+    {
+      "cue": 14,
+      "scene": 5,
+      "first_frame": 1267,
+      "last_frame_exclusive": 1381,
+      "voice_start_s": 42.29333333333334,
+      "voice_end_s": 45.913333333333334,
+      "text": "Eso equivale al noventa y cinco coma ochenta y tres por ciento.",
+      "sha256": "62103ab0a7db3e48664f6ec78bd5ac14356a8ae38cb03e91892a21e9da715d8a"
+    },
+    {
+      "cue": 15,
+      "scene": 5,
+      "first_frame": 1381,
+      "last_frame_exclusive": 1485,
+      "voice_start_s": 46.093333333333334,
+      "voice_end_s": 49.27333333333333,
+      "text": "La disponibilidad no mide por sí sola la resiliencia.",
+      "sha256": "a8f787e1dd247acd93accf275dcf0e14605995402ae0ca4e03b40832db8c8377"
+    },
+    {
+      "cue": 16,
+      "scene": 6,
+      "first_frame": 1485,
+      "last_frame_exclusive": 1576,
+      "voice_start_s": 49.56,
+      "voice_end_s": 52.42,
+      "text": "La clasificación legal depende de cada país.",
+      "sha256": "98f6d19c40ceab365fd41d87536577f43ab0b1866d7db130c5ea3eb6048cfdde"
+    },
+    {
+      "cue": 17,
+      "scene": 6,
+      "first_frame": 1576,
+      "last_frame_exclusive": 1710,
+      "voice_start_s": 52.593333333333334,
+      "voice_end_s": 56.77333333333333,
+      "text": "El objetivo es mantener los servicios ante riesgos físicos y digitales.",
+      "sha256": "ce68f711488282d1f7c34e6de9f2afa66e5d8f54f6a42b9cf839c558110675eb"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 72,
+      "lines": [
+        "¿Qué hace crítica a una infraestructura?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 72,
+      "last_frame_exclusive": 163,
+      "lines": [
+        "Su importancia depende",
+        "del impacto de perder el servicio."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 163,
+      "last_frame_exclusive": 232,
+      "lines": [
+        "No solo del tamaño de la instalación."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 232,
+      "last_frame_exclusive": 363,
+      "lines": [
+        "Una planta necesita equipos,",
+        "personas, datos y suministros."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 363,
+      "last_frame_exclusive": 486,
+      "lines": [
+        "Proteger las computadoras no alcanza",
+        "para proteger todo el servicio."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 486,
+      "last_frame_exclusive": 574,
+      "lines": [
+        "Los servicios pueden",
+        "depender unos de otros."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 574,
+      "last_frame_exclusive": 682,
+      "lines": [
+        "Un hospital necesita agua y energía",
+        "para mantener sus funciones."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 682,
+      "last_frame_exclusive": 758,
+      "lines": [
+        "¿Todos los equipos tienen",
+        "la misma importancia?"
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 758,
+      "last_frame_exclusive": 836,
+      "lines": [
+        "Primero identificamos",
+        "las funciones esenciales."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 836,
+      "last_frame_exclusive": 944,
+      "lines": [
+        "Luego analizamos el impacto",
+        "de una interrupción y el riesgo."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 944,
+      "last_frame_exclusive": 1082,
+      "lines": [
+        "La resiliencia incluye preparar,",
+        "responder y recuperar funciones."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1082,
+      "last_frame_exclusive": 1181,
+      "lines": [
+        "La disponibilidad mide la fracción",
+        "del tiempo con servicio."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1181,
+      "last_frame_exclusive": 1267,
+      "lines": [
+        "Veintitrés horas de servicio",
+        "en un día completo."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1267,
+      "last_frame_exclusive": 1381,
+      "lines": [
+        "Eso equivale al noventa y cinco",
+        "coma ochenta y tres por ciento."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1381,
+      "last_frame_exclusive": 1485,
+      "lines": [
+        "La disponibilidad no mide",
+        "por sí sola la resiliencia."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1485,
+      "last_frame_exclusive": 1576,
+      "lines": [
+        "La clasificación legal",
+        "depende de cada país."
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 1576,
+      "last_frame_exclusive": 1710,
+      "lines": [
+        "El objetivo es mantener los servicios",
+        "ante riesgos físicos y digitales."
+      ],
+      "cue": 17
+    }
+  ]
+}

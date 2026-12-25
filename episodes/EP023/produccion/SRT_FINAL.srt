@@ -1,0 +1,82 @@
+1
+00:00:00,000 --> 00:00:02,400
+¿Qué hace crítica a una infraestructura?
+
+2
+00:00:02,400 --> 00:00:05,433
+Su importancia depende
+del impacto de perder el servicio.
+
+3
+00:00:05,433 --> 00:00:07,733
+No solo del tamaño de la instalación.
+
+4
+00:00:07,733 --> 00:00:12,100
+Una planta necesita equipos,
+personas, datos y suministros.
+
+5
+00:00:12,100 --> 00:00:16,200
+Proteger las computadoras no alcanza
+para proteger todo el servicio.
+
+6
+00:00:16,200 --> 00:00:19,133
+Los servicios pueden
+depender unos de otros.
+
+7
+00:00:19,133 --> 00:00:22,733
+Un hospital necesita agua y energía
+para mantener sus funciones.
+
+8
+00:00:22,733 --> 00:00:25,267
+¿Todos los equipos tienen
+la misma importancia?
+
+9
+00:00:25,267 --> 00:00:27,867
+Primero identificamos
+las funciones esenciales.
+
+10
+00:00:27,867 --> 00:00:31,467
+Luego analizamos el impacto
+de una interrupción y el riesgo.
+
+11
+00:00:31,467 --> 00:00:36,067
+La resiliencia incluye preparar,
+responder y recuperar funciones.
+
+12
+00:00:36,067 --> 00:00:39,367
+La disponibilidad mide la fracción
+del tiempo con servicio.
+
+13
+00:00:39,367 --> 00:00:42,233
+Veintitrés horas de servicio
+en un día completo.
+
+14
+00:00:42,233 --> 00:00:46,033
+Eso equivale al noventa y cinco
+coma ochenta y tres por ciento.
+
+15
+00:00:46,033 --> 00:00:49,500
+La disponibilidad no mide
+por sí sola la resiliencia.
+
+16
+00:00:49,500 --> 00:00:52,533
+La clasificación legal
+depende de cada país.
+
+17
+00:00:52,533 --> 00:00:57,000
+El objetivo es mantener los servicios
+ante riesgos físicos y digitales.

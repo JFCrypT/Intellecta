@@ -112,3 +112,8 @@ Publicado 25/12/2026. Newer Wave, Kevin MacLeod, SHA ba5ae64c93e83b66c978db7f979
 ## EP022 — Electric Dreams
 
 Publicado 25/12/2026. Scott Buckley, grabación original autorizada SHA 7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4. Recorte inédito 210–267,5666667 s; EP030 35–144,97 s. QA 22 dB; CLAP mezcla y género 6/6, DNSMOS OVRL 2,90145 vs 1,66475. [Créditos EP022](../episodes/EP022/produccion/CREDITOS.md). Primer candidato 146–203,7 no publicado; no se registra como intervalo publicado.
+
+
+## EP023 — Electric Dreams
+
+Publicado 25/12/2026. Scott Buckley, grabación original autorizada SHA 7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4. Recortes inéditos 8–34, 146–170 y 202–209 s; EP030 35–144,97 y EP022 210–267,5666667 s. QA 22 dB; CLAP mezcla y género instrumental 6/6 (etiquetas amplias 4/6), DNSMOS 2,93963 vs 1,66418. [Créditos EP023](../episodes/EP023/produccion/CREDITOS.md).

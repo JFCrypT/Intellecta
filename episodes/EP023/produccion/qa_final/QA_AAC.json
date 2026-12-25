@@ -1,0 +1,104 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Qué hace crítica a una infraestructura?",
+    "small": "¿Qué hace crítica a una infraestructura?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Su importancia depende del impacto de perder el servicio.",
+    "small": "Su importancia depende del impacto de perder el servicio.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "No solo del tamaño de la instalación.",
+    "small": "no sólo del tamaño de la instalación.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Una planta necesita equipos, personas, datos y suministros.",
+    "small": "Una planta necesita equipos, personas, datos y suministros.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "Proteger las computadoras no alcanza para proteger todo el servicio.",
+    "small": "Proteger las computadoras no alcanza para proteger todo el servicio.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Los servicios pueden depender unos de otros.",
+    "small": "Los servicios pueden depender unos de otros.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Un hospital necesita agua y energía para mantener sus funciones.",
+    "small": "un hospital necesita agua y energía para mantener sus funciones.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "¿Todos los equipos tienen la misma importancia?",
+    "small": "Todos los equipos tienen la misma importancia.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Primero identificamos las funciones esenciales.",
+    "small": "Primero, identificamos las funciones esenciales.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Luego analizamos el impacto de una interrupción y el riesgo.",
+    "small": "Luego analizamos el impacto de una interrupción y el riesgo.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "La resiliencia incluye preparar, responder y recuperar funciones.",
+    "small": "La resiliencia incluye preparar, responder y recuperar funciones.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "La disponibilidad mide la fracción del tiempo con servicio.",
+    "small": "la disponibilidad mide la fracción del tiempo con servicio.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "Veintitrés horas de servicio en un día completo.",
+    "small": "23 horas de servicio en un día completo.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "Eso equivale al noventa y cinco coma ochenta y tres por ciento.",
+    "small": "eso equivale al 95,83%",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "La disponibilidad no mide por sí sola la resiliencia.",
+    "small": "la disponibilidad no mide por sí sola la resiliencia.",
+    "pass": true
+  },
+  {
+    "cue": 16,
+    "expected": "La clasificación legal depende de cada país.",
+    "small": "La clasificación legal depende de cada país.",
+    "pass": true
+  },
+  {
+    "cue": 17,
+    "expected": "El objetivo es mantener los servicios ante riesgos físicos y digitales.",
+    "small": "el objetivo es mantener los servicios ante riesgos físicos y digitales.",
+    "pass": true
+  }
+]
