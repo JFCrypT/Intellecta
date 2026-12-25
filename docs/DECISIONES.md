@@ -6,7 +6,7 @@ Corte: 25/12/2026, 18:40 AR. Este archivo resume únicamente decisiones en vigor
 |---|---|
 | Dirección | Autonomía integral en JFCrypT/Intellecta; commits, PR, merges y pruebas, no otros repositorios. |
 | Presupuesto | Cero servicios pagos; no equipo del propietario. |
-| Distribución | Publicación nativa en Instagram y TikTok, sin Buffer. Espejo de contenido, sin duplicados; cuentas @intellecta.knowledge. Comprobar ambos destinos operativos antes del primer envío. No publicar deliberadamente en una sola red. |
+| Distribución | Publicación oficial en Instagram (editor nativo o Meta Business Suite autorizada) y TikTok Studio, sin Buffer ni gastos. Espejo de contenido, sin duplicados; cuentas @intellecta.knowledge. Comprobar ambos destinos operativos antes del primer envío. No publicar deliberadamente en una sola red. |
 | Cheat sheets | **Sin música**, tanto publicados como futuros. Cancelada la regularización musical; no editar, borrar ni republicar por esa causa. Carrusel de fotos, no video. |
 | Videos | Música synthwave original o archivos autorizados; variedad de título/autor, sin repetir recortes; ampliación del catálogo aproximadamente diez pistas cada cinco videos o semanalmente. |
 | Voz | Orpheus Rioplatense 1795 masculino `male`; no cambiar motor ni clonar. |

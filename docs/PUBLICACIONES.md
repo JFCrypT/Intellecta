@@ -32,7 +32,7 @@
 
 **Vigente 24/12/2026, 14:25 AR:** CS004 Álgebra de bloques v2.1 reemplazó la v2.0 en ambas redes, sin duplicados; se mantuvieron tres placas y el caption, cuarta placa con regla NG·DH/(DG·DH±NG·NH), signo positivo en negativa y negativo en positiva. [Instagram](https://www.instagram.com/p/DhVkh9AljH9/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722899302246370567) verificados nativamente. 11 videos publicados (5/29 originales), 7 fichas publicadas y 12 en reserva. EP041 Tensores QA final PASS, publicado y archivado en Drive individualmente; próximo EP008 Diffie–Hellman, presentar fotogramas antes de producir. Lotes 01 y 02 entregados (históricos), Drive privado operativo y verificado.
 
-**Destinos exclusivos:** Instagram Reels y TikTok, ambos `@intellecta.knowledge`. Publicación de episodios aprobados mediante Buffer Free; una pieza por destino, con clave episodio/plataforma y comprobación previa a reintentos. La bienvenida inaugural es un recurso de marca independiente, no un episodio del catálogo.
+**Destinos exclusivos:** Instagram Reels y TikTok, ambos `@intellecta.knowledge`. Publicación de episodios aprobados mediante interfaces oficiales de Instagram (incluido Meta Business Suite autorizado) y TikTok Studio, sin Buffer; una pieza por destino, con clave episodio/plataforma y comprobación previa a reintentos. La bienvenida inaugural es un recurso de marca independiente, no un episodio del catálogo.
 
 ## Registro de episodios
 
