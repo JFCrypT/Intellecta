@@ -1,0 +1,1525 @@
+{
+  "version": "v1.1",
+  "state": "aprobado_visual_para_produccion_secuencial",
+  "supersedes": "v1.0",
+  "revision": "Separar explícitamente los factores P^T · A · P y P^T · Q · P; definir T como transpuesta.",
+  "frames": [
+    {
+      "id": "EP054",
+      "file": "EP054_v1.0_01.png",
+      "title": "¿Qué hace una matriz a un vector?",
+      "sha256": "9e9cd4111fb5930b15f9b59fa59fc4463a3b080b7096a06ae562247eff1dd6da",
+      "bytes": 173827,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            207,
+            62
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP054",
+      "file": "EP054_v1.0_02.png",
+      "title": "Definición de autovector",
+      "sha256": "53687060d0e41ae12704cca7c6e3d6a0d4ef7c4d5cec1004e0250db673988a8a",
+      "bytes": 142054,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            507,
+            58
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP054",
+      "file": "EP054_v1.0_03.png",
+      "title": "No todo vector es propio",
+      "sha256": "b17fcf990316287b0021e394a5002b371b6c6cb158342f3814f30e678426a886",
+      "bytes": 124082,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            518,
+            66
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP054",
+      "file": "EP054_v1.0_04.png",
+      "title": "El signo del autovalor",
+      "sha256": "bc5843ede7415f54b3825ffbb8b62931b9f19f29c886aa2cf73668dd02e9f7e0",
+      "bytes": 114259,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            415,
+            58
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP054",
+      "file": "EP054_v1.0_05.png",
+      "title": "Escalar y normalizar",
+      "sha256": "114346883e9c4340ee51448f4b3471b86bfc4a10275ddd041118eab7a7a4441d",
+      "bytes": 135590,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            673,
+            59
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP054",
+      "file": "EP054_v1.0_06.png",
+      "title": "¿Siempre existen direcciones reales?",
+      "sha256": "4c1c8b049188e5ab079718504dddd1a95a0deac6f6b6cdb2abcd5e98827132db",
+      "bytes": 126748,
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 53,
+          "lines": 2,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            715,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP055",
+      "file": "EP055_v1.0_01.png",
+      "title": "Ecuación característica",
+      "sha256": "a7ea4eae3ca19f0e554d718882628e3bf9e2f5f421860025d67a6a86ee7a1e58",
+      "bytes": 101945,
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            453,
+            59
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP055",
+      "file": "EP055_v1.0_02.png",
+      "title": "Resolver los autovalores",
+      "sha256": "702f4fc36292f74c0d0826a957b898719559666b869121eaba47c186e54c74a5",
+      "bytes": 133677,
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            474,
+            68
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP055",
+      "file": "EP055_v1.0_03.png",
+      "title": "Hallar el autovector de λ₁=4",
+      "sha256": "c7db90d404f21aa6c8b844c9028d88d4ef60b1c1f494b3ffb49c822a4c620691",
+      "bytes": 101812,
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            421,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP055",
+      "file": "EP055_v1.0_04.png",
+      "title": "Hallar el autovector de λ₂=2",
+      "sha256": "ecec633350ef82853a614995df7e25a71607da1cf0048f03fe2eece9d3e1f9ff",
+      "bytes": 104124,
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            421,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP055",
+      "file": "EP055_v1.1_05.png",
+      "title": "Diagonalización de una matriz",
+      "sha256": "4ea4b68df02d95bbf9ee146967e69a5e27f1a4b2d4220f99309e86e871b1284a",
+      "bytes": 152018,
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            378,
+            58
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP055",
+      "file": "EP055_v1.0_06.png",
+      "title": "¿Siempre se puede diagonalizar?",
+      "sha256": "d6d7faa30a44099fa494c008664abe1a4847f688c48ce837422dc20732c292c9",
+      "bytes": 147951,
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 54,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            560,
+            63
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP055",
+      "file": "EP055_v1.0_07.png",
+      "title": "Verificación con software",
+      "sha256": "2b357c6908fa3eb11043cbaba6fb07f308b1b32cf843ce7503b4ed5a07798819",
+      "bytes": 178394,
+      "layout": {
+        "topic": {
+          "font_px": 37,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            262,
+            47
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP056",
+      "file": "EP056_v1.0_01.png",
+      "title": "Una elipse con término cruzado",
+      "sha256": "227f2751c94a0c31451bc81f0ab6e678061094a8f2c3ba9d8208abb2875def58",
+      "bytes": 137992,
+      "layout": {
+        "topic": {
+          "font_px": 38,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            617,
+            73
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP056",
+      "file": "EP056_v1.0_02.png",
+      "title": "Representación matricial",
+      "sha256": "8288a201bbc3175b39b230af67a3de8b4a2c0af8f5aed28b374a65d81bfedd3e",
+      "bytes": 135175,
+      "layout": {
+        "topic": {
+          "font_px": 38,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            281,
+            67
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP056",
+      "file": "EP056_v1.1_03.png",
+      "title": "Rotar mediante autovectores",
+      "sha256": "6ae4e8e71a03452e16a68ab2193e81f998665c26449b994582087d488600a2ee",
+      "bytes": 188116,
+      "layout": {
+        "topic": {
+          "font_px": 38,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            679,
+            67
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP056",
+      "file": "EP056_v1.0_04.png",
+      "title": "Eliminar el producto xy",
+      "sha256": "41e9fb056311f853adcd25e9615c588777abf6ecd150a956c95bf56752a9d7c2",
+      "bytes": 151100,
+      "layout": {
+        "topic": {
+          "font_px": 38,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            423,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP056",
+      "file": "EP056_v1.0_05.png",
+      "title": "Leer los semiejes",
+      "sha256": "2b939c5b32bd8362c35cf12a9a3835d5d0c92925fd39c78bc3402ac24c55d86d",
+      "bytes": 136888,
+      "layout": {
+        "topic": {
+          "font_px": 38,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            314,
+            95
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP056",
+      "file": "EP056_v1.0_06.png",
+      "title": "Ejemplo: hipérbola rotada",
+      "sha256": "8eafa5cacf4d2aa796468cc238487906a5b84d8a1b55cb4d7dc032bcfbcbaebf",
+      "bytes": 171833,
+      "layout": {
+        "topic": {
+          "font_px": 38,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            341,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP056",
+      "file": "EP056_v1.0_07.png",
+      "title": "Ejemplo: parábola rotada",
+      "sha256": "19236330f3a40d691ddb03632ca979d7b4fbf17ed93da3805d56554ff2c58a52",
+      "bytes": 175321,
+      "layout": {
+        "topic": {
+          "font_px": 38,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.79,
+          "size": [
+            853,
+            66
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS022",
+      "file": "CS022_01.png",
+      "title": "Autovalores y autovectores",
+      "sha256": "f163e82ea20bd933ddfb83e29233342276e1765f2b9d68d8e7e9d788119eedb9",
+      "bytes": 98834
+    },
+    {
+      "id": "CS022",
+      "file": "CS022_02.png",
+      "title": "Calcular y diagonalizar",
+      "sha256": "454e301da96e24e22eda3a30c370a40d73b3a3126a6d1402cd46874fa59bde02",
+      "bytes": 94040
+    },
+    {
+      "id": "CS022",
+      "file": "CS022_03.png",
+      "title": "Rotación de cónicas",
+      "sha256": "caec626c2be681cf7e2be2ef93c3d9f3a03a89a00cc35c70346edf16082642bb",
+      "bytes": 120542
+    },
+    {
+      "id": "CS022",
+      "file": "CS022_04.png",
+      "title": "Cónicas en ejes principales",
+      "sha256": "2049b00623ae84d520b6d86b7bb950ff4f39b6e2d500151aa29373f8832a54c1",
+      "bytes": 123573
+    },
+    {
+      "id": "CS022",
+      "file": "CS022_05.png",
+      "title": "Cónicas: antes y después",
+      "sha256": "389a20e5690e9dcd09ad46be5018472d4685b3bfbd8960c6d4fa2f0a607a7258",
+      "bytes": 58806
+    }
+  ],
+  "numerical_QA": {
+    "eigenvalues": [
+      2,
+      4
+    ],
+    "eig_residual": 0,
+    "P_orthogonality_error": 2.220446049250313e-16,
+    "conic_points": {
+      "ellipse": 2001,
+      "hyperbola": 4002,
+      "parabola": 2001
+    },
+    "max_residuals": {
+      "ellipse": 4.440892098500626e-15,
+      "hyperbola": 4.884981308350689e-15,
+      "parabola": 5.329070518200751e-15
+    },
+    "octave": "Syntax checked against official manual; not run in this environment.",
+    "status": "PASS"
+  },
+  "changes": [
+    {
+      "id": "EP055",
+      "title": "Diagonalización de una matriz",
+      "old": "5440d0a899f5060c97a8c19bff23f7a1559b1dc80081dbb7349fa35c0cfe0f6e",
+      "new": "4ea4b68df02d95bbf9ee146967e69a5e27f1a4b2d4220f99309e86e871b1284a"
+    },
+    {
+      "id": "EP056",
+      "title": "Rotar mediante autovectores",
+      "old": "ab3c2643ffacc84c2b3c6143295257685694aca7a4dbd14bef849a9638523c59",
+      "new": "6ae4e8e71a03452e16a68ab2193e81f998665c26449b994582087d488600a2ee"
+    },
+    {
+      "id": "CS022",
+      "title": "Calcular y diagonalizar",
+      "old": "fca827ce4d58d542d098a3d4249b1eba1e30aacad8673fb0e4e49b9cd535a758",
+      "new": "454e301da96e24e22eda3a30c370a40d73b3a3126a6d1402cd46874fa59bde02"
+    },
+    {
+      "id": "CS022",
+      "title": "Rotación de cónicas",
+      "old": "b01607af443f5a13c9cf2c4f09c7fbb15ad1f457f8383ff5189f77e719cff72f",
+      "new": "caec626c2be681cf7e2be2ef93c3d9f3a03a89a00cc35c70346edf16082642bb"
+    }
+  ],
+  "unchanged_frame_count": 21,
+  "pdf": {
+    "filename": "Intellecta_Ciclo_Autovalores_Conicas_v1.1.pdf",
+    "pages": 25,
+    "sha256": "0e5c0fa0046915e28282bbf9ad68bf2cd4de20a46601d28907b0193e8f05942f",
+    "bytes": 3102969,
+    "pixel_exact_pages": 25
+  },
+  "aprobacion": {
+    "fecha_ar": "25/12/2026 14:37",
+    "alcance": "EP054, EP055, EP056, CS022 v1.1 y las 25 imágenes de este manifiesto; sin cambios",
+    "estado": "aprobado_por_condicion_de_QA_teorica_satisfecha",
+    "qa": "PASS",
+    "fuentes": "MIT, UCSB, OpenStax, NumPy, Octave",
+    "orden": "Después de CS020, último ciclo"
+  }
+}
