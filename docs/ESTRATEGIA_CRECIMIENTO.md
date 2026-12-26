@@ -33,6 +33,19 @@ Referencia editorial aportada por el propietario el 22/12/2026: [Reel de Viewcci
 - Probar desde el siguiente episodio elegible (el EP030 aprobado no se modifica). Ejemplo editorial para Navier–Stokes: preguntar si un flujo inicialmente en reposo puede desarrollar una singularidad en tiempo finito; rehook: ¿cómo conciliarlo con la viscosidad disipativa? Mostrar términos, flujo y vórtices; cerrar con el alcance del resultado anunciado, no con una supuesta solución nueva de Intellecta ni con la afirmación desactualizada de que nadie presentó una solución.
 - Registrar en el storyboard segundo previsto de gancho, pistas/payoffs intermedios, resolución y último fotograma. Comparar a las 24 h, 72 h y 7 días, si las métricas nativas existen, tiempo medio dividido por duración, porcentaje de finalización y caídas alrededor de la resolución, más guardados y compartidos por denominador comparable. No atribuir mejoras al mecanismo sin episodios comparables ni repetir publicaciones. Ajustar según datos propios y revisar en resumen semanal.
 
+### Estructura breve adaptable · 26/12/2026
+
+Referencia editorial aportada por José y aceptada para próximas producciones: [Perfil Edición, estructura de 30 segundos](https://www.tiktok.com/@perfil_edicion/video/7701115272668646663). Propone introducción inmediata, planteo del problema, resolución y cierre. Intellecta adopta el principio, no una plantilla rígida ni una garantía de alcance.
+
+| Momento orientativo (pieza de 30 s) | Adaptación didáctica |
+|---|---|
+| 0–3 s | Hook: pregunta concreta, contraste o demostración visible; título identificable. |
+| 3–14 s | Problema y definición mínima, condiciones y notación; rehook cuando aporta. |
+| 14–24 s | Solución, fórmula o procedimiento y ejemplo gráfico verificable. |
+| 24–30 s | Resultado e invitación pertinente a guardar o seguir explorando; sin relleno. |
+
+En piezas de 60–90 s, ampliar el desarrollo y los ejemplos según necesidad, sin esperar artificialmente para aportar valor. Probar 30–45 s solo para conceptos autocontenidos y cuando mantengan definición, rigor, ecuaciones legibles, ejemplo y tiempo de lectura. Hasta 120 s únicamente con justificación vigente. No alterar piezas terminadas, fotogramas ni guiones aprobados: aplicar a las próximas producciones en lo compatible con tales aprobaciones; cambios materiales requieren aprobación visual según el flujo vigente. No cambiar el itinerario ni los horarios por esta referencia. Registrar estructura/duración en storyboard y contrastar retención, finalización, guardados y compartidos por plataforma, edad y formato frente a piezas comparables de 60–90 s. Evaluar evidencia antes de generalizar.
+
 ### Verificación científica del hook y rehook
 
 Por precisión del propietario (22/12, 14:57 AR), aplicar la nueva estrategia a partir del próximo episodio, EP014; revisar la vigencia de cada gancho y reenganche al guionar y antes del QA/publicación, especialmente problemas abiertos. Contrastar fuente original, formulación oficial, alcance, preprint/formalización, revisión independiente y reconocimiento formal. El 8/9/2026 [OpenAI anunció una prueba analítica y formalización Lean](https://openai.com/index/navier-stokes-solution/) de singularidad en tiempo finito con fuerza externa suave para alternativas C y D; [Clay, 4/12/2026](https://www.claymath.org/news/millennium-prize-problems-update/) mantiene evaluación, y [su listado](https://www.claymath.org/millennium-problems/) lo clasifica como activo (consulta 22/12), no como resuelto oficialmente ni simplemente sin ninguna propuesta. Una formalización no equivale automáticamente al otorgamiento del premio. Verificar también las afirmaciones recientes sobre Riemann y Birch–Swinnerton-Dyer cuando corresponda; no extrapolar. Mantener estas fuentes como punto de partida; EP014 y EP030 pertenecen a ciclos ya cerrados. Consultar el itinerario vigente.
