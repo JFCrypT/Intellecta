@@ -1,0 +1,117 @@
+{
+  "duration_s": 61.63333333333333,
+  "frame_count": 1849,
+  "bytes": 2217985,
+  "sha256": "46623dc358d7894346566fb6b670fe5b8c72aec7d87f94eac8339ad8ab46d42c",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22,
+  "loudness": {
+    "input_i": "-20.31",
+    "input_tp": "-1.84",
+    "input_lra": "3.30",
+    "input_thresh": "-30.63",
+    "output_i": "-16.70",
+    "output_tp": "-1.50",
+    "output_lra": "2.90",
+    "output_thresh": "-26.99",
+    "normalization_type": "dynamic",
+    "target_offset": "0.70"
+  },
+  "max_cps": 17.903225806451612,
+  "min_cue_sec": 2.066666666666667,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999462655185303
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999638456315687
+    },
+    {
+      "cue": 3,
+      "correlation": 0.99993958001803
+    },
+    {
+      "cue": 4,
+      "correlation": 0.9999532344841341
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999590332164636
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999680709903405
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999553580806723
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999752562246393
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999486229219597
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999845521036145
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999221967804227
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999390688168992
+    },
+    {
+      "cue": 13,
+      "correlation": 0.9999404819453005
+    },
+    {
+      "cue": 14,
+      "correlation": 0.9999581872341835
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "ab90792f8f3bcfdb9211255a3b4c8bee4bb82b5ecf133f9336a79e0f03b2cfb1",
+      "decoded_mae": 1.2871967554092407
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "967adaeb0b9a14d851485a7e69048ad74296bc27c9faf22c2a722ed7076411ba",
+      "decoded_mae": 1.0237516164779663
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "bae7fdae40af38916a2b166ea959708227313bd2d34a08a86f849c2dc8690249",
+      "decoded_mae": 1.1711010932922363
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "4925b976ebf1159b89ae36900a78f87303f19a388080275107108569f7969522",
+      "decoded_mae": 0.9867253303527832
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "8647dd9ee767f57f4423ee096e1a85b2b530539c13046c7b7173409aabe8a68f",
+      "decoded_mae": 1.0539369583129883
+    },
+    {
+      "scene": 6,
+      "approved_sha256": "6f178e6d1f7be968db2dcc90593c2d112e0534aeca5ebf90477562f12ce1dcf2",
+      "decoded_mae": 1.0767775774002075
+    }
+  ],
+  "asr_verified": 14,
+  "asr_total": 14,
+  "status": "PASS_final_visual_acoustic_ASR",
+  "stage_status": "pending_perceptual_review",
+  "final_review_scope": "Visual contact sheet inspected; acoustic measures and pitch verified; no human listening, CLAP or DNSMOS."
+}

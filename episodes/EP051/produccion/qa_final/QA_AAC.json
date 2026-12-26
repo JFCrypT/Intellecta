@@ -1,0 +1,87 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo resolvés una ecuación diferencial en una geometría complicada?",
+    "small": "¿Cómo resolves una ecuación diferencial en una geometría complicada?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "El método de elementos finitos divide el dominio en elementos conectados por nodos.",
+    "small": "El método de elementos finitos divide el dominio en elementos conectados por nodos.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Aproximamos el campo con funciones de forma y valores nodales.",
+    "small": "Aproximamos el campo con funciones de forma y valores nodales.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Tomemos la ecuación de Poisson en un intervalo, con ambos extremos fijos en cero.",
+    "small": "Tomemos la ecuación de Poisson en un intervalo con ambos extremos fijos en cero.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "Si la fuente es ocho, la solución exacta es una parábola.",
+    "small": "Si la fuente es 8, la solución exacta es una parabola.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "¿Por qué podemos usar funciones lineales en una ecuación de segundo orden?",
+    "small": "¿Por qué podemos usar funciones lineales en una ecuación de segundo orden?",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Multiplicamos por una función de prueba e integramos por partes.",
+    "small": "Multiplicamos por una función de prueba e integramos por partes.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "Como la función de prueba vale cero en los bordes, queda una integral de derivadas primeras.",
+    "small": "Como la función de prueba vale 0 en los bordes queda una integral de derivadas primeras.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "En cada elemento usamos dos funciones lineales de forma.",
+    "small": "En cada elemento usamos dos funciones lineales de forma.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Cada una vale uno en su nodo y cero en el otro.",
+    "small": "cada una vale una en su nodo y cero en el otro",
+    "pass": true,
+    "medium": "Cada una vale uno en su nodo y cero en el otro."
+  },
+  {
+    "cue": 11,
+    "expected": "Integramos el producto de sus derivadas para obtener la matriz elemental.",
+    "small": "Integramos el producto de sus derivadas para obtener la matriz elemental.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "Luego sumamos los aportes de cada elemento en los nodos compartidos.",
+    "small": "Luego sumamos los aportes de cada elemento en los nodos compartidos.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "Aplicamos las condiciones de contorno y resolvemos el sistema para los nodos libres.",
+    "small": "Aplicamos las condiciones de contorno y resolvemos el sistema para los nodos libres.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "Al refinar la malla, verificamos cuánto mejora la aproximación y cuánto cuesta.",
+    "small": "Al refinar la malla, verificamos cuánto mejora la aproximación y cuánto cuesta.",
+    "pass": true
+  }
+]
