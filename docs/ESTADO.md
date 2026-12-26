@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **26/12/2026, 09:31 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **26/12/2026, 09:44 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -10,7 +10,7 @@ Corte de verificación: **26/12/2026, 09:31 AR**. El lanzamiento inaugural ya es
 
 ## Producción y distribución
 - 26/12 09:13 AR: excepción de calendario por indicación del propietario, FEM escalonado hasta 15:00 y ciclo adicional de linealización con objetivo 20:00 condicionado a aprobación y QA. Reserva: **3/8** (EP053, CS021, EP025 QA PASS), EP052 cerrado. EP057–059 y CS023: 19 fotogramas/fichas v1.0, QA teórico y visual interno PASS, aprobación visual otorgada 09:24 AR; producción EP057 iniciada. Próximos envíos: EP053 12:30, CS021 14:15; luego linealización, antes de EP025, según disponibilidad.
-- 27/12: cierre ICS hasta 15:00, computación cuántica hasta 20:00 condicionado a aprobación/QA, autorizado por José el 26/12 09:25. EP060–062 y CS024: 19 fotogramas/fichas v1.0 con bibliografía y QA teórica/visual interno PASS, pendiente aprobación visual. No producir hasta OK. El 28/12 se reanuda la tabla original sin repetir CS009 si fue cerrado.
+- 27/12: cierre ICS hasta 15:00, computación cuántica hasta 20:00 condicionado a aprobación/QA, autorizado por José el 26/12 09:25. EP060–062 y CS024: 19 fotogramas/fichas v1.1 aprobados; se corrigió solo el título y gancho de EP060 escena 1, otras 18 imágenes idénticas. QA teórico/visual PASS; producción final en su turno tras cierre de la producción anterior. El 28/12 se reanuda la tabla original sin repetir CS009 si fue cerrado.
 
 ## Pieza activa y siguiente ciclo
 - **26/12/2026, 09:21 AR — EP052 FEM estructural CERRADO:** v1.0, 66,2667 s, 6/6 fotogramas aprobados exactos, 14/14 ASR AAC, QA final PASS. [Instagram](https://www.instagram.com/reel/DhaVg56PJT6/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723585857583615253) publicados una vez; 36 posts por perfil incl. bienvenida, descripción espejo, IA activada, TikTok Everyone. Música original Órbita de Acero, Intellecta. Drive privado individual SHA y bytes exactos, índice 88/88. TikTok hora de creación 09:17 AR, publicidad verificada aprox. 09:19; Instagram pública verificada aprox. 09:19 AR. Próximo EP053.

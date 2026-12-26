@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**26/12/2026, 09:43 AR — cuántica v1.1 aprobada:** José pidió cambiar el gancho inicial de EP060 y aceptó «¿Qué diferencia a un qubit de un bit clásico?». Aplicado al título y voz prevista, único fotograma diferente, otras 18 imágenes idénticas; 19/19 verificados, respaldo privado. Habilitado ciclo v1.1 para producción final en orden después de ICS, no publicarlo sin QA. [Manifiesto aprobado](APROBACION_VISUAL_CUANTICA_20261226_v1_1.json).
+
 **26/12/2026, 09:31 AR — cuántica v1.0 y horario excepcional 27/12:** José pidió cerrar el ciclo ICS hasta 15:00 y nuevo ciclo de computación cuántica hasta 20:00, retomar tabla ordinaria el 28 (sin repetir CS009). 19 placas v1.0 de EP060/061/062 y CS024, fuentes IBM/MIT, matrices unitarias, Bell en NumPy y QA de fotogramas PASS. Entregadas para aprobación visual tras comprobación teórica. Pendiente aprobación y producción final; objetivo condicionado, sin publicar prematuramente. Plan 61 videos +24 fichas, 85 piezas, 35 cerradas y 50 pendientes.
 
 **26/12/2026, 09:24 AR — linealización v1.0 aprobada visualmente:** José confirmó «de acuerdo» tras recibir 19 placas y el cotejo teórico adicional. Habilitada producción final secuencial EP057 → EP058 → EP059 → CS023; conservar fotogramas exactos, no publicar anticipadamente a la finalización de FEM. [Manifiesto aprobado](APROBACION_VISUAL_LINEALIZACION_20261226_v1.json).
