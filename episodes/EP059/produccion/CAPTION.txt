@@ -1,0 +1,9 @@
+¿Por qué un modelo lineal puede representar un péndulo invertido?
+
+Comparamos las ecuaciones lineal y no lineal cerca de la vertical superior, simulamos distintos ángulos iniciales y analizamos la estabilidad local. Modelo ideal de pivote fijo, sin controlador.
+
+Guardalo para repasar teoría de control.
+
+Música: Umbral Vertical, Intellecta
+
+#Intellecta #TeoriaDeControl #Linealizacion #PenduloInvertido #Ingenieria

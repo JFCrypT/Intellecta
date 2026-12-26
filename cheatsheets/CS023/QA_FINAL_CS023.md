@@ -1,0 +1,5 @@
+# CS023 — Linealización v1.0: QA PASS
+26/12/2026. Aprobación explícita 09:24 AR; cuatro láminas de 1080×1350, orden Taylor, espacio de estados, ejemplo de dos estados, estabilidad local. 4/4 SHA-256 y tamaños exactos conforme al manifiesto aprobado en main y ZIP original; PNG decodificados y contacto inspeccionado. Sin música y sin video.
+- Fuentes: MIT 18.01SC/18.014 (Taylor), UC Berkeley EE221A §5 (Jacobianos), Ogata 5.ª ed. §2-7 (linealización local), Liberzon ECE528 §10.1 (método indirecto de Lyapunov), MIT Tedrake (péndulo).
+- Verificaciones independientes: f=x² alrededor de x₀=2, error exacto Δx²; A=[[0,1],[-2,-2]], B=(0,1)ᵀ, C=(1,0), D=0 y λ=-1±j. Criterio de estabilidad local bajo hipótesis C¹, entrada fija; si algún autovalor tiene parte real positiva, inestabilidad; casos marginales no concluyentes. Péndulo superior ideal sin torque: λ=±√(g/l).
+- Publicar después de EP059, misma secuencia de cuatro imágenes y descripción en ambas redes. No publicado ni archivado en Drive definitivo.

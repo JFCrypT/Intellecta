@@ -26,7 +26,7 @@
 | [CS020](../cheatsheets/CS020/) | Integración numérica | Rectángulos (izquierdo/derecho), trapecio y Simpson 1/3; reglas simples y compuestas, hipótesis, error y costo; integración digital con muestras. | Aprobado visualmente; QA final y publicación en su turno |
 | [CS021](../cheatsheets/CS021/QA_FINAL_CS021.md) | Método de elementos finitos (FEM) | Forma débil, base P1, matriz y carga, ensamblaje, barra axial, conducción y convergencia; 4 láminas v1.0 aprobadas; QA final PASS; cierre del ciclo EP051→EP052→EP053. | 4 PNG exactos en reserva; publicación pendiente |
 | [CS022](AUTOVALORES_CICLO_20261225.md) | Autovalores, autovectores y rotación de cónicas | 5 láminas: definiciones, ecuación característica, cálculo y diagonalización, transformación de ejes, ejemplos y comparación gráfica de elipse, hipérbola y parábola. | Aprobado visualmente; QA final y publicación en su turno |
-| [CS023](../cheatsheets/CS023/) | Linealización de sistemas | Taylor, Jacobianos A/B/C/D, ejemplo, estabilidad local y límites | Cuatro láminas v1.0 aprobadas, QA teórica PASS, QA final pendiente |
+| [CS023](../cheatsheets/CS023/) | Linealización de sistemas | Taylor, Jacobianos A/B/C/D, ejemplo, estabilidad local y límites | Cuatro láminas v1.0 aprobadas exactas, QA final PASS, en reserva sin música |
 | [CS024](../cheatsheets/CS024/) | Computación cuántica | Dirac, Born, X/H/CNOT y Bell | Cuatro láminas v1.1 aprobadas (idénticas a v1.0); QA teórica PASS, QA final pendiente |
 
 ## Orden pendiente

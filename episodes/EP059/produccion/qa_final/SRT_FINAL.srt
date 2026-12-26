@@ -1,0 +1,100 @@
+1
+00:00:00,000 --> 00:00:04,200
+¿Por qué una ecuación lineal puede
+ayudarnos a estudiar un péndulo invertido?
+
+2
+00:00:04,200 --> 00:00:09,167
+El modelo tiene una masa puntual,
+un brazo ideal y un pivote fijo.
+
+3
+00:00:09,167 --> 00:00:12,067
+Medimos el ángulo desde
+la vertical superior.
+
+4
+00:00:12,067 --> 00:00:14,433
+No es el modelo completo de un carro.
+
+5
+00:00:14,433 --> 00:00:17,467
+En ausencia de rozamiento,
+la aceleración angular
+
+6
+00:00:17,467 --> 00:00:20,567
+depende del seno del ángulo
+y del torque aplicado.
+
+7
+00:00:20,567 --> 00:00:25,167
+Con ángulo, velocidad y torque nulos,
+tenemos una posición de equilibrio.
+
+8
+00:00:25,167 --> 00:00:30,300
+Si el péndulo se desvía de la vertical,
+la gravedad lo aleja del equilibrio.
+
+9
+00:00:30,300 --> 00:00:32,867
+Para ángulos pequeños
+expresados en radianes,
+
+10
+00:00:32,867 --> 00:00:35,767
+el seno del ángulo se
+aproxima por el ángulo mismo.
+
+11
+00:00:35,767 --> 00:00:40,633
+Así reemplazamos el seno por el ángulo y
+obtenemos una ecuación diferencial lineal.
+
+12
+00:00:40,633 --> 00:00:45,633
+Comparemos ambos modelos sin torque,
+desde el reposo, con un brazo de un metro.
+
+13
+00:00:45,633 --> 00:00:50,000
+Para cinco grados iniciales,
+las curvas permanecen muy cercanas.
+
+14
+00:00:50,000 --> 00:00:53,533
+Con treinta grados iniciales,
+la diferencia aumenta rápidamente.
+
+15
+00:00:53,533 --> 00:00:56,933
+La comparación termina a
+los seis décimos de segundo.
+
+16
+00:00:56,933 --> 00:00:59,267
+No estamos aplicando un controlador.
+
+17
+00:00:59,267 --> 00:01:02,133
+El modelo lineal tiene
+dos autovalores reales,
+
+18
+00:01:02,133 --> 00:01:04,367
+de igual magnitud y signos opuestos.
+
+19
+00:01:04,367 --> 00:01:08,500
+El positivo indica que el equilibrio
+superior es inestable en lazo abierto.
+
+20
+00:01:08,500 --> 00:01:11,600
+La linealización ayuda
+a diseñar control local,
+
+21
+00:01:11,600 --> 00:01:14,067
+pero no garantiza estabilidad global.

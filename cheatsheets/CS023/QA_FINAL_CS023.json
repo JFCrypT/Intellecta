@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "approved_version": "v1.0",
+  "format": "PNG carousel 1080x1350, sin música",
+  "frames": [
+    {
+      "id": "CS023",
+      "title": "Taylor de primer orden",
+      "file": "CS023_01.png",
+      "sha256": "d1a2d719f26e62837b7edb79bc227ea65d5f3657d5b61541a0d1da208f87a60d",
+      "bytes": 106730
+    },
+    {
+      "id": "CS023",
+      "title": "Espacio de estados",
+      "file": "CS023_02.png",
+      "sha256": "e423bf82d7d31b5a9e35c0c78bb37045d9a7c34e653af5b8dda3737077d85663",
+      "bytes": 110140
+    },
+    {
+      "id": "CS023",
+      "title": "Ejemplo de dos estados",
+      "file": "CS023_03.png",
+      "sha256": "b0f1058d300868f118e47218a9de7555859b7d167d7bb45df0629a101e86adad",
+      "bytes": 117617
+    },
+    {
+      "id": "CS023",
+      "title": "Estabilidad y límites",
+      "file": "CS023_04.png",
+      "sha256": "c750cd5342a1623792c8762330c55e8efcee8705c13c2a7c49c3567d2fc12fd7",
+      "bytes": 119425
+    }
+  ],
+  "numerical_QA": {
+    "Taylor": "PASS exact residual dx^2",
+    "Jacobian_finite_diff": "PASS",
+    "pendulum": [
+      {
+        "initial_deg": 5,
+        "nonlinear_deg_at_0_6": 16.71199067716629,
+        "linear_deg_at_0_6": 16.75332311150906,
+        "max_error_deg": 0.04133243434277034
+      },
+      {
+        "initial_deg": 30,
+        "nonlinear_deg_at_0_6": 92.58759595086794,
+        "linear_deg_at_0_6": 100.51993866905435,
+        "max_error_deg": 7.932342718186419
+      }
+    ],
+    "eigenvalues": [
+      -3.132091952673165,
+      3.132091952673165
+    ]
+  }
+}

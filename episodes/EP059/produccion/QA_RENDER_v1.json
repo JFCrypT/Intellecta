@@ -1,0 +1,46 @@
+{
+  "episode": "EP059",
+  "version": "v1.0",
+  "frames": [
+    {
+      "id": "EP059",
+      "scene": 1,
+      "title": "Péndulo vertical superior",
+      "file": "EP059_v1.0_01.png",
+      "sha256": "5adc94f97008cfe8c5ca667b7ac3338f89a70770b48ede489806c1d8f6026c6d",
+      "bytes": 137626
+    },
+    {
+      "id": "EP059",
+      "scene": 2,
+      "title": "Modelo no lineal",
+      "file": "EP059_v1.0_02.png",
+      "sha256": "99a09988f64db3d51d0fbea194f21d377f02e4c534d56a8f53819bad844cadc1",
+      "bytes": 107253
+    },
+    {
+      "id": "EP059",
+      "scene": 3,
+      "title": "Aproximar el seno",
+      "file": "EP059_v1.0_03.png",
+      "sha256": "640db1744afe36d5a1a5f64d845c5871a7f665d3d6cdf6d14f4beb5269c90d71",
+      "bytes": 131675
+    },
+    {
+      "id": "EP059",
+      "scene": 4,
+      "title": "Comparación de trayectorias",
+      "file": "EP059_v1.0_04.png",
+      "sha256": "268bbb5b6f1b404305a43a7f2ed3796b101b4207307bd556437eee436b4d162a",
+      "bytes": 156828
+    },
+    {
+      "id": "EP059",
+      "scene": 5,
+      "title": "Estabilidad local",
+      "file": "EP059_v1.0_05.png",
+      "sha256": "899ce66a7af6bd75fbd79d1890f99d4a18cd7328b7ae254c9ebbe7c8ae3ade82",
+      "bytes": 116801
+    }
+  ]
+}

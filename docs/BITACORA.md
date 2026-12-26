@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**26/12/2026, 10:57 AR — ciclo linealización completo en reserva:** EP059 QA PASS, 74,0667 s, 5/5 fotogramas exactos, 15/15 ASR WAV/AAC. Simulación independiente: error a 0,6 s 0,041332° desde 5° y 7,932343° desde 30°. Música propia Umbral Vertical, 22 dB; SHA MP4 ca64bfc0934551f6bd11af860cb88090adb60a0c117b3a6e587af0403666312c, 2383869 bytes. CS023 4/4 placas v1.0 sin música, PNG exactos. Ambos respaldos privados recuperados byte a byte. 35/85 cerradas, reserva 7/8, no publicar fuera de orden.
+
 **26/12/2026, 10:34 AR — EP057 Taylor v1.1 ampliado en reserva:** 67,4667 s, 5/5 fotogramas aprobados intactos, 15/15 ASR WAV/AAC, seis explicaciones nuevas, ejemplo de tolerancia 0,01 ⇒ |Δx|≤0,1 propio de la parábola f=x². Curva de Luz original, 22 dB. SHA MP4 1fcdb465992687e6201bece184b3d49d8fc0e88c11d06f0efdd683d9f8c8d1f2, 2130937 bytes; respaldo privado recuperado byte a byte. Versión breve anterior retirada definitivamente, no publicar. 35/85 cerradas, reserva 5/8. EP059 sigue, después CS023.
 
 **26/12/2026, 10:27 AR — EP058 Jacobianos en reserva:** narración completa de 76,3333 s, 5/5 fotogramas aprobados intactos, 17/17 ASR WAV/AAC, música original Vector Nocturno, 22 dB. SHA MP4 7321b6bcf16fc4c919f8166c238302c8e108eb3321427730c320d09383dfd28b, 2267406 bytes; respaldo privado recuperado byte a byte. 35/85 cerradas, reserva 4/8. EP057 candidato breve sigue retirado, ampliación en curso; no iniciar EP059 antes de su QA.

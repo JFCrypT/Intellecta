@@ -1,21 +1,21 @@
-# LINEALIZACIÓN DEL PÉNDULO INVERTIDO
+# Linealización del péndulo invertido — narración final
 
-1. Péndulo vertical superior
+## Escena 1
 
-¿Por qué una aproximación lineal puede servir para estudiar un péndulo invertido? Consideremos el modelo ideal de pivote fijo y ángulo medido desde arriba.
+¿Por qué una ecuación lineal puede ayudarnos a estudiar un péndulo invertido? El modelo tiene una masa puntual, un brazo ideal y un pivote fijo. Medimos el ángulo desde la vertical superior. No es el modelo completo de un carro.
 
-2. Modelo no lineal
+## Escena 2
 
-La ecuación contiene el seno del ángulo. Con torque nulo y ángulo cero, la posición vertical superior es un equilibrio, pero la gravedad tiende a alejarlo de allí.
+En ausencia de rozamiento, la aceleración angular depende del seno del ángulo y del torque aplicado. Con ángulo, velocidad y torque nulos, tenemos una posición de equilibrio. Si el péndulo se desvía de la vertical, la gravedad lo aleja del equilibrio.
 
-3. Aproximar el seno
+## Escena 3
 
-Cerca de cero, el seno del ángulo en radianes se aproxima por el ángulo mismo. Así obtenemos una ecuación diferencial lineal para pequeñas perturbaciones.
+Para ángulos pequeños expresados en radianes, el seno del ángulo se aproxima por el ángulo mismo. Así reemplazamos el seno por el ángulo y obtenemos una ecuación diferencial lineal.
 
-4. Comparación de trayectorias
+## Escena 4
 
-Comparamos la evolución de ambos modelos con velocidades iniciales nulas. Para cinco grados iniciales las curvas son cercanas; con treinta grados comienzan a separarse.
+Comparemos ambos modelos sin torque, desde el reposo, con un brazo de un metro. Para cinco grados iniciales, las curvas permanecen muy cercanas. Con treinta grados iniciales, la diferencia aumenta rápidamente. La comparación termina a los seis décimos de segundo. No estamos aplicando un controlador.
 
-5. Estabilidad local
+## Escena 5
 
-El modelo lineal tiene un autovalor positivo: la posición superior es inestable en lazo abierto. La linealización ayuda a estudiar y diseñar control local, pero no garantiza estabilidad global.
+El modelo lineal tiene dos autovalores reales, de igual magnitud y signos opuestos. El positivo indica que el equilibrio superior es inestable en lazo abierto. La linealización ayuda a diseñar control local, pero no garantiza estabilidad global.
