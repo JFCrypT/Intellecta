@@ -1,0 +1,9 @@
+¿Por qué una barra más delgada se deforma más bajo la misma fuerza?
+
+Con el método de elementos finitos modelamos una barra escalonada bajo tracción: calculamos la rigidez de cada elemento, ensamblamos la matriz global e imponemos las condiciones de contorno. En este ejemplo, ambos tramos transmiten 1 kN, pero sus tensiones son 10 y 20 MPa. Modelo axial elástico lineal, sin concentraciones de tensión.
+
+¿Dónde esperás mayor deformación?
+
+Música: «Órbita de Acero», Intellecta.
+
+#Intellecta #ElementosFinitos #FEM #Ingeniería #Mecánica

@@ -1,0 +1,77 @@
+1
+00:00:00,000 --> 00:00:02,633
+¿Qué cambia cuando una barra
+se hace más delgada?
+
+2
+00:00:02,633 --> 00:00:08,200
+Modelamos dos tramos de acero elástico, de
+medio metro cada uno, bajo tracción axial.
+
+3
+00:00:08,200 --> 00:00:12,700
+Fijamos un extremo y aplicamos
+una fuerza de mil newtons en el otro.
+
+4
+00:00:12,700 --> 00:00:18,767
+La rigidez elemental es el módulo elástico
+por el área, dividido por la longitud.
+
+5
+00:00:18,767 --> 00:00:23,867
+El segundo tramo tiene la mitad del área
+y también la mitad de la rigidez.
+
+6
+00:00:23,867 --> 00:00:26,433
+Cada matriz local aporta a dos nodos.
+
+7
+00:00:26,433 --> 00:00:29,867
+Sumamos las contribuciones
+en el nodo compartido.
+
+8
+00:00:29,867 --> 00:00:34,667
+Obtenemos la matriz global de rigidez,
+que relaciona desplazamientos con fuerzas.
+
+9
+00:00:34,667 --> 00:00:36,800
+El primer nodo está fijo. Resolvemos
+
+10
+00:00:36,800 --> 00:00:39,500
+el sistema reducido
+para los dos nodos libres.
+
+11
+00:00:39,500 --> 00:00:43,600
+Sus desplazamientos son veinticinco
+y setenta y cinco micrómetros.
+
+12
+00:00:43,600 --> 00:00:46,967
+Si la fuerza es la misma,
+¿por qué cambia la tensión?
+
+13
+00:00:46,967 --> 00:00:51,467
+La deformación es el cambio de
+desplazamiento dividido por la longitud.
+
+14
+00:00:51,467 --> 00:00:56,333
+La ley de Hooke nos da diez y veinte
+megapascales, respectivamente.
+
+15
+00:00:56,333 --> 00:01:01,667
+La reacción del apoyo es igual y opuesta
+a la carga. Así comprobamos el equilibrio.
+
+16
+00:01:01,667 --> 00:01:06,267
+El modelo axial no describe
+concentraciones de tensión en el escalón.

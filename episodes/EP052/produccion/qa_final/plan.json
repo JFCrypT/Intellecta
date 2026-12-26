@@ -1,0 +1,302 @@
+{
+  "duration_s": 66.26666666666667,
+  "frame_count": 1988,
+  "music_source_sections": [
+    {
+      "title": "Órbita de Acero",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 5207,
+      "source_start_s": 0,
+      "source_end_s": 66.26666666666667
+    }
+  ],
+  "active_ratio_dB": 22.000003814697266,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 79,
+      "voice_start_s": 0.06,
+      "voice_end_s": 2.3,
+      "text": "¿Qué cambia cuando una barra se hace más delgada?",
+      "sha256": "bbe2ffe4388dafad1af3881a5a5848d75d64cf7e4011740170bb575a935e4e73"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 79,
+      "last_frame_exclusive": 246,
+      "voice_start_s": 2.6933333333333334,
+      "voice_end_s": 8.093333333333334,
+      "text": "Modelamos dos tramos de acero elástico, de medio metro cada uno, bajo tracción axial.",
+      "sha256": "fd3a896350bb7520778de0aa9c94045d0ede66353d4134569ec26980489d1d7e"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 246,
+      "last_frame_exclusive": 381,
+      "voice_start_s": 8.26,
+      "voice_end_s": 12.459999999999999,
+      "text": "Fijamos un extremo y aplicamos una fuerza de mil newtons en el otro.",
+      "sha256": "b8558f3e90f1ce396061139e3c5c505e1f295585c2de89b0c3f7189beacb3727"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 381,
+      "last_frame_exclusive": 563,
+      "voice_start_s": 12.76,
+      "voice_end_s": 18.66,
+      "text": "La rigidez elemental es el módulo elástico por el área, dividido por la longitud.",
+      "sha256": "a7e4c28f2133b681b2941dd1022c4bcfb1d46432d2b915cdbcf3eb7bf0ca69c3"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 563,
+      "last_frame_exclusive": 716,
+      "voice_start_s": 18.826666666666664,
+      "voice_end_s": 23.626666666666665,
+      "text": "El segundo tramo tiene la mitad del área y también la mitad de la rigidez.",
+      "sha256": "c7b5bd73043f963d9c5fafaaf688a2fec2f18ef1b3fe79b2807a0b4d8ecedc2c"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 716,
+      "last_frame_exclusive": 896,
+      "voice_start_s": 23.926666666666666,
+      "voice_end_s": 29.766666666666666,
+      "text": "Cada matriz local aporta a dos nodos. Sumamos las contribuciones en el nodo compartido.",
+      "sha256": "fd4e1ca60f9ede4852fb5c5c5ad887314d6f9ad4939874c10f45ce8a70b12f65"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 896,
+      "last_frame_exclusive": 1040,
+      "voice_start_s": 29.926666666666666,
+      "voice_end_s": 34.42666666666667,
+      "text": "Obtenemos la matriz global de rigidez, que relaciona desplazamientos con fuerzas.",
+      "sha256": "2d1cb81391991152c54ee6deb3a61bbcd43b8cc4d8467b4193a34bcbc28e580d"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 1040,
+      "last_frame_exclusive": 1185,
+      "voice_start_s": 34.72666666666667,
+      "voice_end_s": 39.38666666666666,
+      "text": "El primer nodo está fijo. Resolvemos el sistema reducido para los dos nodos libres.",
+      "sha256": "91f55a43287ec629f7438eb7114f1ce36425ac4b324822522d19c09dd3d242dd"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 1185,
+      "last_frame_exclusive": 1308,
+      "voice_start_s": 39.56,
+      "voice_end_s": 43.36,
+      "text": "Sus desplazamientos son veinticinco y setenta y cinco micrómetros.",
+      "sha256": "17f7219fca61eb5e6c5e297eebc59463da70da35b4a8d00e33ea9bd7143e4967"
+    },
+    {
+      "cue": 10,
+      "scene": 5,
+      "first_frame": 1308,
+      "last_frame_exclusive": 1409,
+      "voice_start_s": 43.660000000000004,
+      "voice_end_s": 46.86,
+      "text": "Si la fuerza es la misma, ¿por qué cambia la tensión?",
+      "sha256": "3642be9525e07b30d1434a55433125aea9a2339af4ee241bd0f13701dbe4a46a"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1409,
+      "last_frame_exclusive": 1544,
+      "voice_start_s": 47.02666666666667,
+      "voice_end_s": 51.34666666666667,
+      "text": "La deformación es el cambio de desplazamiento dividido por la longitud.",
+      "sha256": "700968495c841d344d9dc97cda851f1c1e6853924275d8b41d3c56c2f61ce136"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1544,
+      "last_frame_exclusive": 1690,
+      "voice_start_s": 51.52666666666667,
+      "voice_end_s": 56.10666666666667,
+      "text": "La ley de Hooke nos da diez y veinte megapascales, respectivamente.",
+      "sha256": "e2298c3c844647f093d6f09ff0934fdbbca19f48dbef2b585d4f18f3122c1897"
+    },
+    {
+      "cue": 13,
+      "scene": 6,
+      "first_frame": 1690,
+      "last_frame_exclusive": 1850,
+      "voice_start_s": 56.39333333333334,
+      "voice_end_s": 61.553333333333335,
+      "text": "La reacción del apoyo es igual y opuesta a la carga. Así comprobamos el equilibrio.",
+      "sha256": "585ab19b586087e2bba0f89ae72c92df2515d5ad79f5c14b78d38a6750b6a359"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1850,
+      "last_frame_exclusive": 1988,
+      "voice_start_s": 61.72666666666667,
+      "voice_end_s": 66.02666666666667,
+      "text": "El modelo axial no describe concentraciones de tensión en el escalón.",
+      "sha256": "fa0349d027665a9a3b72af58345d51e0339838cac5a69d77c2c82448522980af"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 79,
+      "lines": [
+        "¿Qué cambia cuando una barra",
+        "se hace más delgada?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 79,
+      "last_frame_exclusive": 246,
+      "lines": [
+        "Modelamos dos tramos de acero elástico, de",
+        "medio metro cada uno, bajo tracción axial."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 246,
+      "last_frame_exclusive": 381,
+      "lines": [
+        "Fijamos un extremo y aplicamos",
+        "una fuerza de mil newtons en el otro."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 381,
+      "last_frame_exclusive": 563,
+      "lines": [
+        "La rigidez elemental es el módulo elástico",
+        "por el área, dividido por la longitud."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 563,
+      "last_frame_exclusive": 716,
+      "lines": [
+        "El segundo tramo tiene la mitad del área",
+        "y también la mitad de la rigidez."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 716,
+      "last_frame_exclusive": 793,
+      "lines": [
+        "Cada matriz local aporta a dos nodos."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 793,
+      "last_frame_exclusive": 896,
+      "lines": [
+        "Sumamos las contribuciones",
+        "en el nodo compartido."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 896,
+      "last_frame_exclusive": 1040,
+      "lines": [
+        "Obtenemos la matriz global de rigidez,",
+        "que relaciona desplazamientos con fuerzas."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 1040,
+      "last_frame_exclusive": 1104,
+      "lines": [
+        "El primer nodo está fijo. Resolvemos"
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1104,
+      "last_frame_exclusive": 1185,
+      "lines": [
+        "el sistema reducido",
+        "para los dos nodos libres."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1185,
+      "last_frame_exclusive": 1308,
+      "lines": [
+        "Sus desplazamientos son veinticinco",
+        "y setenta y cinco micrómetros."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1308,
+      "last_frame_exclusive": 1409,
+      "lines": [
+        "Si la fuerza es la misma,",
+        "¿por qué cambia la tensión?"
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1409,
+      "last_frame_exclusive": 1544,
+      "lines": [
+        "La deformación es el cambio de",
+        "desplazamiento dividido por la longitud."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1544,
+      "last_frame_exclusive": 1690,
+      "lines": [
+        "La ley de Hooke nos da diez y veinte",
+        "megapascales, respectivamente."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1690,
+      "last_frame_exclusive": 1850,
+      "lines": [
+        "La reacción del apoyo es igual y opuesta",
+        "a la carga. Así comprobamos el equilibrio."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1850,
+      "last_frame_exclusive": 1988,
+      "lines": [
+        "El modelo axial no describe",
+        "concentraciones de tensión en el escalón."
+      ],
+      "cue": 14
+    }
+  ]
+}

@@ -14,7 +14,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 2 | EP042 Modos de operación de cifrado por bloques → EP039 Transformada de Fourier y FFT → EP040 Euler vs. Runge–Kutta de cuarto orden | CS006 | Cerrado |
 | 3 | EP009 PWM → EP019 IT vs. OT → EP020 Complejidad de OT | CS007 | Cerrado |
 | 4 | EP022 SCADA → EP023 Infraestructuras críticas → EP024 IA y verificación formal | CS008 | Cerrado |
-| 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | EP051 cerrado; EP052 siguiente |
+| 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | EP051 cerrado; EP052 listo en reserva; EP053 siguiente en producción |
 | 6 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | En espera de turno |
 | 7 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
 | 8 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
@@ -81,7 +81,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP049](../episodes/EP049/) | Cálculo numérico | Regla de Simpson 1/3 | Interpolación cuadrática, pesos 1-4-1, n par/equidistante, comparación de precisión | Fotogramas aprobados; producción final y QA pendientes |
 | [EP050](../episodes/EP050/) | Control / embebidos | Integración digital en Arduino | Implementar rectángulo y trapecio sobre muestras del término integral PID; valor previo, paso, error, costo y unidades, material de cátedra | Fotogramas aprobados; producción final y QA pendientes |
 | [EP051](FEM_CICLO_20261225.md) | Cálculo numérico | Método de elementos finitos (FEM) | Poisson 1D, forma débil, interpolación P1, ensamblaje y condiciones de contorno | Publicado en ambas redes |
-| [EP052](FEM_CICLO_20261225.md) | Ingeniería / mecánica | FEM estructural | Barra escalonada de dos elementos, rigidez, desplazamiento, tensión y reacción | Fotogramas aprobados; producción final y QA pendientes |
+| [EP052](../episodes/EP052/produccion/QA_FINAL_EP052.md) | Ingeniería / mecánica | FEM estructural | Barra escalonada de dos elementos, rigidez, desplazamiento, tensión y reacción | QA PASS, MP4 en reserva; publicación pendiente |
 | [EP053](FEM_CICLO_20261225.md) | Ingeniería / cálculo numérico | FEM térmico en Python | Poisson térmico estacionario, implementación NumPy, refinamiento y error | Fotogramas aprobados; producción final y QA pendientes |
 | [EP054](AUTOVALORES_CICLO_20261225.md) | Álgebra lineal | Autovalores y autovectores: interpretación geométrica | Imagen del círculo por A, direcciones propias, signos y normalización, rotación 90° | Fotogramas aprobados; producción final y QA pendientes |
 | [EP055](AUTOVALORES_CICLO_20261225.md) | Álgebra lineal | Cálculo de autovalores y autovectores | Ecuación característica, sistemas homogéneos, diagonalización, ejemplo repetido, NumPy y Octave | Fotogramas aprobados; producción final y QA pendientes |

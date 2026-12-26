@@ -1,0 +1,16 @@
+[
+ {"scene":1,"text":"¿Qué cambia cuando una barra se hace más delgada?","spoken":"¿Qué cambia cuando una barra se hace más delgada?"},
+ {"scene":1,"text":"Modelamos dos tramos de acero elástico, de medio metro cada uno, bajo tracción axial.","spoken":"Modelamos dos tramos de acero elástico, de medio metro cada uno, bajo tracción axial."},
+ {"scene":1,"text":"Fijamos un extremo y aplicamos una fuerza de mil newtons en el otro.","spoken":"Fijamos un extremo y aplicamos una fuerza de mil niútons en el otro."},
+ {"scene":2,"text":"La rigidez elemental es el módulo elástico por el área, dividido por la longitud.","spoken":"La rigidez elemental es el módulo elástico por el área, dividido por la longitud."},
+ {"scene":2,"text":"El segundo tramo tiene la mitad del área y también la mitad de la rigidez.","spoken":"El segundo tramo tiene la mitad del área y también la mitad de la rigidez."},
+ {"scene":3,"text":"Cada matriz local aporta a dos nodos. Sumamos las contribuciones en el nodo compartido.","spoken":"Cada matriz local aporta a dos nodos. Sumamos las contribuciones en el nodo compartido."},
+ {"scene":3,"text":"Obtenemos la matriz global de rigidez, que relaciona desplazamientos con fuerzas.","spoken":"Obtenemos la matriz global de rigidez, que relaciona desplazamientos con fuerzas."},
+ {"scene":4,"text":"El primer nodo está fijo. Resolvemos el sistema reducido para los dos nodos libres.","spoken":"El primer nodo está fijo. Resolvemos el sistema reducido para los dos nodos libres."},
+ {"scene":4,"text":"Sus desplazamientos son veinticinco y setenta y cinco micrómetros.","spoken":"Sus desplazamientos son veinticinco y setenta y cinco micrómetros."},
+ {"scene":5,"text":"Si la fuerza es la misma, ¿por qué cambia la tensión?","spoken":"Si la fuerza es la misma, ¿por qué cambia la tensión?"},
+ {"scene":5,"text":"La deformación es el cambio de desplazamiento dividido por la longitud.","spoken":"La deformación es el cambio de desplazamiento dividido por la longitud."},
+ {"scene":5,"text":"La ley de Hooke nos da diez y veinte megapascales, respectivamente.","spoken":"La ley de Juk nos da diez y veinte megapascales, respectivamente."},
+ {"scene":6,"text":"La reacción del apoyo es igual y opuesta a la carga. Así comprobamos el equilibrio.","spoken":"La reacción del apoyo es igual y opuesta a la carga. Así comprobamos el equilibrio."},
+ {"scene":6,"text":"El modelo axial no describe concentraciones de tensión en el escalón.","spoken":"El modelo axial no describe concentraciones de tensión en el escalón."}
+]
