@@ -1,16 +1,16 @@
 {
   "episode": "EP060",
-  "version": "v1.0",
+  "version": "v1.1",
   "status": "PENDING_APPROVAL",
   "target_seconds": 60,
   "scenes": [
     {
       "scene": 1,
-      "title": "¿Un bit puede ser cuántico?",
+      "title": "¿Qué diferencia a un qubit de un bit clásico?",
       "definition": "Un bit clásico toma valores 0 o 1. Un qubit puro se describe por un vector complejo.",
       "formula": "|\\psi\\rangle=\\alpha|0\\rangle+\\beta|1\\rangle",
       "application": "No significa leer dos bits a la vez: una medición da un resultado clásico.",
-      "voiceover": "Un bit clásico vale cero o uno. Un qubit puro, en cambio, se describe por un vector de amplitudes complejas."
+      "voiceover": "¿Qué diferencia a un qubit de un bit clásico? Un bit clásico vale cero o uno. Un qubit puro, en cambio, se describe por un vector de amplitudes complejas."
     },
     {
       "scene": 2,

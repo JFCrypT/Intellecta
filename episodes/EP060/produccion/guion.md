@@ -1,8 +1,8 @@
 # BIT Y QUBIT
 
-## Escena 1: ¿Un bit puede ser cuántico?
+## Escena 1: ¿Qué diferencia a un qubit de un bit clásico?
 
-Un bit clásico vale cero o uno. Un qubit puro, en cambio, se describe por un vector de amplitudes complejas.
+¿Qué diferencia a un qubit de un bit clásico? Un bit clásico vale cero o uno. Un qubit puro, en cambio, se describe por un vector de amplitudes complejas.
 
 ## Escena 2: Base computacional
 

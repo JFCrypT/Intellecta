@@ -17,7 +17,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | EP051 y EP052 cerrados; EP053/CS021 listos en reserva |
 | 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Fotogramas v1.0 aprobados y QA teórica PASS; producción final pendiente |
 | 7 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | En espera de turno |
-| 8 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy | CS024 | Fotogramas v1.0 listos, QA teórica PASS, pendiente aprobación visual |
+| 8 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy | CS024 | Fotogramas v1.1 aprobados, QA teórica PASS, producción final pendiente |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
 | 10 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
 | 11 | EP007 Descenso por gradiente → EP010 Método de Newton → EP011 Transformada de Laplace | CS012 | En espera de turno |
@@ -91,8 +91,8 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP057](../episodes/EP057/) | Control | Linealización mediante Taylor | Punto de operación, recta tangente y error | Fotogramas v1.0 aprobados; QA final pendiente |
 | [EP058](../episodes/EP058/) | Control | Jacobianos y espacio de estados | A, B, C, D, ejemplo de dos estados | Fotogramas v1.0 aprobados; QA final pendiente |
 | [EP059](../episodes/EP059/) | Control | Péndulo invertido: modelo local | Pivote fijo, seno, comparación de modelos y estabilidad | Fotogramas v1.0 aprobados; QA final pendiente |
-| [EP060](../episodes/EP060/) | Computación cuántica | Bit vs qubit | Amplitudes complejas, superposición y Born | Fotogramas v1.0; pendiente aprobación visual |
-| [EP061](../episodes/EP061/) | Computación cuántica | Compuertas X, H y CNOT | Matrices unitarias y orden temporal | Fotogramas v1.0; pendiente aprobación visual |
-| [EP062](../episodes/EP062/) | Computación cuántica | Circuito de Bell y NumPy | H⊗I, CNOT, no separabilidad y medición | Fotogramas v1.0; pendiente aprobación visual |
+| [EP060](../episodes/EP060/) | Computación cuántica | Bit vs qubit | Amplitudes complejas, superposición y Born | Fotogramas v1.1 aprobados; QA final pendiente |
+| [EP061](../episodes/EP061/) | Computación cuántica | Compuertas X, H y CNOT | Matrices unitarias y orden temporal | Fotogramas v1.1 aprobados; QA final pendiente |
+| [EP062](../episodes/EP062/) | Computación cuántica | Circuito de Bell y NumPy | H⊗I, CNOT, no separabilidad y medición | Fotogramas v1.1 aprobados; QA final pendiente |
 
 Los ciclos v3.0, FEM v1.0, autovalores/cónicas v1.1 y linealización v1.0 se producen en su turno con QA final. Para modificaciones materiales de la versión aprobada, volver a presentar fotogramas. [Catálogo gráfico](CATALOGO_CHEATSHEETS.md), [publicaciones](PUBLICACIONES.md), [estado](ESTADO.md). No usar secuencias antiguas de la bitácora como cola.

@@ -9,7 +9,7 @@ from cheatsheets import style as cs
 # titulo, definición, fórmula, aplicación, gráfico, voz
 D={
 'EP060':('BIT Y QUBIT',[
-('¿Un bit puede ser cuántico?','Un bit clásico toma valores 0 o 1. Un qubit puro se describe por un vector complejo.',r'|\psi\rangle=\alpha|0\rangle+\beta|1\rangle','No significa leer dos bits a la vez: una medición da un resultado clásico.','bit','Un bit clásico vale cero o uno. Un qubit puro, en cambio, se describe por un vector de amplitudes complejas.'),
+('¿Qué diferencia a un qubit de un bit clásico?','Un bit clásico toma valores 0 o 1. Un qubit puro se describe por un vector complejo.',r'|\psi\rangle=\alpha|0\rangle+\beta|1\rangle','No significa leer dos bits a la vez: una medición da un resultado clásico.','bit','¿Qué diferencia a un qubit de un bit clásico? Un bit clásico vale cero o uno. Un qubit puro, en cambio, se describe por un vector de amplitudes complejas.'),
 ('Base computacional','Los estados de la base Z son dos vectores ortonormales que permiten expresar un qubit.',r'|\psi\rangle=\alpha|0\rangle+\beta|1\rangle','α y β pueden ser complejos. El ket representa un vector columna.','base','Escribimos ket cero y ket uno como los vectores de la base computacional. Las amplitudes alfa y beta pueden ser números complejos.'),
 ('Superposición normalizada','Un estado puro tiene norma uno; las amplitudes no son probabilidades.',r'|\alpha|^2+|\beta|^2=1','Ejemplo: amplitudes √3/2 e i/2. La suma de módulos al cuadrado es uno.','amp','La norma del vector debe ser uno. Por ejemplo, raíz de tres sobre dos e i sobre dos son amplitudes válidas.'),
 ('Regla de Born','Al medir en la base Z, el módulo cuadrado de cada amplitud determina su probabilidad.',r'P(0)=|\alpha|^2,\quad P(1)=|\beta|^2','En el ejemplo, 75% y 25%. Cada preparación medida produce un solo bit.','born','Al medir en la base computacional, la probabilidad es el módulo al cuadrado. En el ejemplo obtenemos cero con setenta y cinco por ciento de probabilidad y uno con veinticinco.'),
@@ -127,7 +127,7 @@ def main(out):
  out.mkdir(parents=True,exist_ok=True);records=[]
  for ep,(topic,rows) in D.items():
   for i,row in enumerate(rows,1):
-   p=out/f'{ep}_v1.0_{i:02}.png';frame(ep,i,1).save(p,optimize=True)
+   p=out/f'{ep}_v1.1_{i:02}.png';frame(ep,i,1).save(p,optimize=True)
    assert content_pixel_change(art(row[4],.4),art(row[4],1),ep),(ep,i)
    records.append({'id':ep,'scene':i,'title':row[0],'file':p.name,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size})
  for i,(title,sub,panels,end) in enumerate(CS,1):
@@ -137,6 +137,6 @@ def main(out):
    assert cs.wrapped(d,(90,y+157),b,900,26,cs.MUTED)<y+238
   assert cs.wrapped(d,(77,1070),end,935,32,cs.TEAL,True)<1260
   p=cs.export(im,'CS024',i,out);records.append({'id':'CS024','title':title,'file':p.name,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size})
- (out/'manifest.json').write_text(json.dumps({'version':'v1.0','state':'pendiente_aprobacion','frames':records,'numerical_QA':checks()},ensure_ascii=False,indent=2)+'\n')
+ (out/'manifest.json').write_text(json.dumps({'version':'v1.1','state':'pendiente_aprobacion','frames':records,'numerical_QA':checks()},ensure_ascii=False,indent=2)+'\n')
  print('PASS',len(records),checks())
 if __name__=='__main__':main(Path(sys.argv[1]))

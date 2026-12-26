@@ -1,12 +1,12 @@
 # Calendario de publicación y reserva
 
-Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente y visualmente a las 09:24 AR (v1.0). A las 09:25 AR, José añadió computación cuántica (EP060–062, CS024) para el 27/12. Plan total ampliado a 85 piezas (61 videos, 24 fichas). Se conserva el objetivo del 09/01 si cierran los ciclos especiales en sus días; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
+Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente y visualmente a las 09:24 AR (v1.0). A las 09:25 AR, José añadió computación cuántica (EP060–062, CS024) para el 27/12, v1.1 aprobada a las 09:43 AR. Plan total ampliado a 85 piezas (61 videos, 24 fichas). Se conserva el objetivo del 09/01 si cierran los ciclos especiales en sus días; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
 
 **Excepciones 26 y 27/12, exclusivamente:**
 
 **26/12:** completar FEM escalonado hasta 15:00 AR: EP052 09:17–09:19 publicado y verificado, EP053 12:30, CS021 14:15. Después, EP057 → EP058 → EP059 → CS023 con objetivo de cierre 20:00, v1.0 ya aprobado, sujeto a QA final autónomo y disponibilidad real de ambos destinos/Drive. No publicar en bloque ni saltar el orden. Si el ciclo no llega a cerrar, EP025 y las siguientes piezas quedan en reserva y se reajusta el calendario, sin superar los límites ordinarios a partir del 28/12.
 
-**27/12:** cerrar ICS hasta 15:00 (EP025 08:30, EP026 10:15, EP027 12:30, CS009 14:15, horarios planificados). Después publicar EP060→EP061→EP062→CS024 en 15:15/16:15/17:15/19:15, cierre objetivo 20:00, condicionado a aprobación visual específica y QA final. Comprobar bibliografía y cálculos antes del envío de fotogramas. No saltar ni duplicar piezas si se retrasa. Reanudar el 28/12 la tabla original sin republicar CS009 si quedó cerrado.
+**27/12:** cerrar ICS hasta 15:00 (EP025 08:30, EP026 10:15, EP027 12:30, CS009 14:15, horarios planificados). Después publicar EP060→EP061→EP062→CS024 en 15:15/16:15/17:15/19:15, cierre objetivo 20:00, v1.1 aprobada, condicionado a QA final. Comprobación bibliográfica y cálculos previos a la aprobación cumplidos. No saltar ni duplicar piezas si se retrasa. Reanudar el 28/12 la tabla original sin republicar CS009 si quedó cerrado.
 
 | Fecha AR | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|
