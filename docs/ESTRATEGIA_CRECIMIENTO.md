@@ -4,6 +4,9 @@
 
 **Objetivo:** que personas interesadas en ciencia e ingeniería encuentren Intellecta y vuelvan por el valor de las explicaciones. Las etiquetas, el horario y el formato se prueban como hipótesis, no como promesas de alcance ni como reglas universales del algoritmo. No cambiar el texto ni los hashtags exactos ya autorizados para la pieza inaugural: estas pautas aplican a los próximos episodios.
 
+## Cadencia experimental
+Desde el 26/12/2026, [calendario de 15 días](CALENDARIO_PUBLICACION.md): 2–3 publicaciones diarias por plataforma, con reserva móvil y horario de prueba común en Argentina. Revisar cada tres días; comparar métricas por edad (24 y 72 horas), formato y plataforma. Los horarios no son una afirmación universal ni se garantiza aumento de alcance. Sin promociones pagas. Fuentes: [TikTok para creadores](https://newsroom.tiktok.com/5-tips-for-tiktok-creators?lang=en), [Meta Best Practices](https://about.fb.com/news/2024/10/best-practices-education-hub-creators-instagram/).
+
 ## Antes de publicar
 
 **Duración editorial vigente (23/12/2026, 23:46 AR):** por indicación del propietario, EP037 (172,37 s) se conserva publicado tal como está; no recortarlo, borrarlo ni republicarlo. Desde EP012 y para los próximos videos, apuntar a 60–90 s; una pieza más corta es válida cuando explica toda la idea sin relleno. Reservar hasta 120 s únicamente para temas especialmente complejos y justificados. Planificar la duración en guion y storyboard, incluyendo pausas y tiempo de lectura, y comprobarla en el MP4 final antes de aprobar/publicar. Si excede 120 s, simplificar el alcance o dividir en partes, volver a mostrar fotogramas si cambia el contenido o el diseño; no acelerar artificialmente la voz ni sacrificar rigor. Esta decisión prevalece sobre las pautas históricas de duración. Mantener cadencia 3+1 y controles vigentes.

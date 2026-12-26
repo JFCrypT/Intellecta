@@ -51,7 +51,7 @@ flowchart TD
     J --> B
 ```
 
-El control de calidad verifica bibliografía, cálculos, material de estudio cuando corresponda, consistencia de guion y fotogramas, audio, subtítulos, calidad técnica, derechos y atribuciones. No se declara una prueba o publicación completada sin evidencia. La aprobación visual previa es obligatoria; una vez obtenida, el agente corrige, valida y publica autónomamente, sin iniciar la siguiente pieza hasta cerrar la activa.
+El control de calidad verifica bibliografía, cálculos, material de estudio cuando corresponda, consistencia de guion y fotogramas, audio, subtítulos, calidad técnica, derechos y atribuciones. No se declara una prueba o publicación completada sin evidencia. La aprobación visual previa es obligatoria; una vez obtenida, el agente corrige, valida y publica autónomamente, con reserva de piezas aprobadas en QA y publicación escalonada según el [calendario](docs/CALENDARIO_PUBLICACION.md).
 
 | Componente | Tecnología y alcance |
 |---|---|

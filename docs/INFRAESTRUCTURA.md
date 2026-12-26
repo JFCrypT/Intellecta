@@ -5,7 +5,7 @@ Operar con los recursos ya autorizados, sin nuevas suscripciones, anuncios o ser
 | Componente | Uso verificado | Límite operativo |
 |---|---|---|
 | Dot Cloud | CPU remota, Python y FFmpeg para síntesis, animación, montaje y QA de EP001. | Ejecución por trabajo; no asumir disco persistente, GPU, disponibilidad continua ni API ilimitada. Guardar puntos de recuperación autorizados. |
-| Ciclos programados | Ocho ventanas flexibles diarias (Argentina), con avance y recuperación del único episodio activo. | No son garantía de horario ni de producción desatendida de punta a punta. Evitar superposición de trabajos. |
+| Ciclos programados | Cinco ventanas flexibles diarias (Argentina): 00:30/08:30/12:30/18:30/21:30, producción/recuperación con reserva y publicación escalonada. | No son garantía de horario ni de producción desatendida de punta a punta. Evitar superposición de trabajos. |
 | GitHub público | Fuente de verdad de código, documentación, evidencias textuales e instrucciones. | No subir pesos, MP4, audios, imágenes de evidencia privada, secretos o diagnósticos con datos de terceros. Los recursos de marca oficiales explícitamente autorizados son distintos de medios de producción. |
 | GitHub Actions | Pruebas del software y recibos simulados. | Usar solo tras verificar gasto adicional cero. No alojar producción ni distribuir contenido. El workflow audiovisual histórico exportaba MP4/WAV/SRT; la corrección separada limita los artefactos a JSON/TXT explícitos. No se ejecutó por esta revisión; no despachar automáticamente. |
 | Google Drive privado | Archivo individual de MP4 y PNG, por ID tras verificar publicación en las dos redes. | Separado de Git; verificar SHA-256, bytes, permisos y no duplicación. No ZIP rutinario. |
