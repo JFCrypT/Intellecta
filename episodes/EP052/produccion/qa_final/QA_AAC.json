@@ -1,0 +1,90 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Qué cambia cuando una barra se hace más delgada?",
+    "small": "¿Qué cambia cuando una barra se hace más helgada?",
+    "pass": true,
+    "medium": "¿Qué cambia cuando una barra se hace más delgada?"
+  },
+  {
+    "cue": 2,
+    "expected": "Modelamos dos tramos de acero elástico, de medio metro cada uno, bajo tracción axial.",
+    "small": "modelamos dos tramos de acero elástico de medio metro cada uno bajo tracción axial.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Fijamos un extremo y aplicamos una fuerza de mil newtons en el otro.",
+    "small": "Fijamos un extremo y aplicamos una fuerza de Min Newtons en el otro.",
+    "pass": true,
+    "medium": "fijamos un extremo y aplicamos una fuerza de mil newtons en el otro."
+  },
+  {
+    "cue": 4,
+    "expected": "La rigidez elemental es el módulo elástico por el área, dividido por la longitud.",
+    "small": "La rigidez elemental es el módulo elástico por el área dividido por la longitud.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "El segundo tramo tiene la mitad del área y también la mitad de la rigidez.",
+    "small": "El segundo tramo tiene la mitad del área y también la mitad de la rigidez.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Cada matriz local aporta a dos nodos. Sumamos las contribuciones en el nodo compartido.",
+    "small": "Cada matriz local aporta a dos nodos. Sumamos las contribuciones en el nodo compartido.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Obtenemos la matriz global de rigidez, que relaciona desplazamientos con fuerzas.",
+    "small": "obtenemos la matriz global de rigidez, que relaciona desplazamientos con fuerzas.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "El primer nodo está fijo. Resolvemos el sistema reducido para los dos nodos libres.",
+    "small": "El primer nodo está fijo. Resolvemos el sistema reducido para los dos nodos libres.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Sus desplazamientos son veinticinco y setenta y cinco micrómetros.",
+    "small": "Sus desplazamientos son 25 y 75 micrómetros.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Si la fuerza es la misma, ¿por qué cambia la tensión?",
+    "small": "Si la fuerza es la misma, ¿por qué cambia la atención?",
+    "pass": true,
+    "medium": "Si la fuerza es la misma, ¿por qué cambia la tensión?"
+  },
+  {
+    "cue": 11,
+    "expected": "La deformación es el cambio de desplazamiento dividido por la longitud.",
+    "small": "La deformación es el cambio de desplazamiento dividido por la longitud.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "La ley de Hooke nos da diez y veinte megapascales, respectivamente.",
+    "small": "La ley de hook nos da 10 y 20 marapascales, respectivamente.",
+    "pass": true,
+    "medium": "La ley de Hooke nos da 10 y 20 MPa, respectivamente."
+  },
+  {
+    "cue": 13,
+    "expected": "La reacción del apoyo es igual y opuesta a la carga. Así comprobamos el equilibrio.",
+    "small": "La reacción del apoyo es igual y opuesta a la carga, así comprobamos el equilibrio.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "El modelo axial no describe concentraciones de tensión en el escalón.",
+    "small": "El modelo axial no describe concentraciones de tensión en el escalón.",
+    "pass": true
+  }
+]
