@@ -1,0 +1,9 @@
+¿Cómo se controla un proceso industrial sin intervención constante?
+
+Un ICS mide, controla y supervisa procesos físicos. Del sensor al PLC, la válvula y el tanque: mirá cómo se cierra el lazo, qué distingue PLC, RTU, DCS, SCADA y HMI, y cómo el modelo Purdue organiza las funciones desde campo hasta empresa.
+
+¿Cuál de estas capas conocés mejor? Guardalo para repasar automatización industrial.
+
+Música: Señal de Horizonte, Intellecta
+
+#Intellecta #AutomatizaciónIndustrial #ICS #PLC #SistemasDeControl

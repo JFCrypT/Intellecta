@@ -1,0 +1,90 @@
+1
+00:00:00,000 --> 00:00:03,267
+¿Cómo se controla una planta
+industrial de manera automática?
+
+2
+00:00:03,267 --> 00:00:08,333
+Un ICS es un sistema que mide,
+controla y supervisa procesos físicos.
+
+3
+00:00:08,333 --> 00:00:13,700
+En este tanque, el error de control es
+la referencia menos el nivel medido.
+
+4
+00:00:13,700 --> 00:00:18,767
+La válvula modifica el nivel, que volvemos
+a medir. Así cerramos el lazo de control.
+
+5
+00:00:18,767 --> 00:00:22,000
+El PLC suele ejecutar
+la lógica de control.
+
+6
+00:00:22,000 --> 00:00:25,200
+Una unidad terminal remota
+obtiene y transmite datos,
+
+7
+00:00:25,200 --> 00:00:27,567
+y también puede realizar control local.
+
+8
+00:00:27,567 --> 00:00:31,967
+Un sistema de control distribuido coordina
+múltiples controladores de una planta.
+
+9
+00:00:31,967 --> 00:00:34,933
+SCADA prioriza
+la supervisión y adquisición
+
+10
+00:00:34,933 --> 00:00:37,800
+de datos, muchas veces en sitios alejados.
+
+11
+00:00:37,800 --> 00:00:41,600
+La interfaz humano máquina muestra
+variables y alarmas al operador.
+
+12
+00:00:41,600 --> 00:00:46,300
+Permite acciones autorizadas, pero no
+reemplaza necesariamente el control local.
+
+13
+00:00:46,300 --> 00:00:51,567
+¿Cómo se organizan todas estas funciones?
+El modelo Purdue las agrupa por niveles.
+
+14
+00:00:51,567 --> 00:00:53,633
+Desde el proceso físico y el control,
+
+15
+00:00:53,633 --> 00:00:56,300
+hasta la planificación
+y la gestión empresarial.
+
+16
+00:00:56,300 --> 00:00:58,567
+Una zona desmilitarizada industrial puede
+
+17
+00:00:58,567 --> 00:01:01,100
+separar operaciones
+y gestión según el riesgo.
+
+18
+00:01:01,100 --> 00:01:04,167
+Los sistemas de control
+industrial forman parte
+
+19
+00:01:04,167 --> 00:01:08,067
+de la tecnología operacional.
+Este modelo no es obligatorio.

@@ -54,7 +54,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP022](../episodes/EP022/) | Ciberseguridad industrial | SCADA | Supervisión, alarmas, tendencias y consignas | Publicado en ambas redes |
 | [EP023](../episodes/EP023/) | Ciberseguridad industrial | Infraestructuras críticas | Servicios esenciales y dependencias | Publicado en ambas redes |
 | [EP024](../episodes/EP024/) | IA / matemáticas | IA y verificación formal | Enunciado, prueba, kernel y revisión | Publicado en ambas redes |
-| [EP025](../episodes/EP025/) | Ciberseguridad industrial | ICS | PLC, RTU, DCS, HMI, SCADA y proceso | Fotogramas aprobados; producción final y QA pendientes |
+| [EP025](../episodes/EP025/) | Ciberseguridad industrial | ICS | PLC, RTU, DCS, HMI, SCADA y proceso | QA final PASS; reserva, publicación 27/12 12:30 AR |
 | [EP026](../episodes/EP026/) | Ciberseguridad industrial | Segmentación industrial | Zonas, conductos y DMZ | Fotogramas aprobados; producción final y QA pendientes |
 | [EP027](../episodes/EP027/) | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | Fotogramas aprobados; producción final y QA pendientes |
 | [EP028](../episodes/EP028/) | Ciberseguridad industrial | Safety vs. Security | Riesgos accidentales y deliberados | Fotogramas aprobados; producción final y QA pendientes |

@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**26/12/2026, 08:57 AR — EP025 ICS/Purdue en reserva:** 68,0667 s, 6/6 SHA aprobados, 14/14 WAV y AAC ASR, 19 subtítulos; Señal de Horizonte, synthwave original. MP4 2335582 bytes SHA 19c8539f628d3121d7057c61f20bf53229ebe7847ef48bd62fd675fed11d1a15 y respaldo privado completos, ambos recuperados byte a byte. QA final PASS. 4/8 reserva, 34/77 cerradas; 43 pendientes de publicar, 39 de producir. Cuarta producción del día; no publicar EP025 antes de 27/12 12:30 AR ni alterar el calendario. Próxima producción EP026 mañana. No se cargaron medios en Git o Drive definitivo.
+
 **26/12/2026, 01:13 AR — referencia editorial breve:** José solicitó adaptar a Intellecta la estructura gancho, problema, solución y cierre del TikTok compartido. Se mantiene rigor, duración habitual y orden aprobado; experimentar con 30–45 s donde sea suficiente y comparar métricas por antigüedad y plataforma. No modificar piezas ya terminadas ni aprobaciones vigentes. Ver [estrategia de crecimiento](ESTRATEGIA_CRECIMIENTO.md).
 
 **26/12/2026, 00:47 AR — estrategia editorial:** José confirmó que las propuestas de nuevos contenidos deben surgir del análisis de vistas, likes, comentarios y demás métricas. Revisión diaria 18:00 AR, comparaciones a 24 h/72 h/7 días, horarios revisados cada tres días y balance semanal con 3–5 propuestas justificadas, antes si hay oportunidad clara. Mantener el plan aprobado, sin repetir temas. Ver [estrategia de crecimiento](ESTRATEGIA_CRECIMIENTO.md).
