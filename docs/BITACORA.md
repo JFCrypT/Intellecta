@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**26/12/2026, 01:13 AR — referencia editorial breve:** José solicitó adaptar a Intellecta la estructura gancho, problema, solución y cierre del TikTok compartido. Se mantiene rigor, duración habitual y orden aprobado; experimentar con 30–45 s donde sea suficiente y comparar métricas por antigüedad y plataforma. No modificar piezas ya terminadas ni aprobaciones vigentes. Ver [estrategia de crecimiento](ESTRATEGIA_CRECIMIENTO.md).
+
 **26/12/2026, 00:47 AR — estrategia editorial:** José confirmó que las propuestas de nuevos contenidos deben surgir del análisis de vistas, likes, comentarios y demás métricas. Revisión diaria 18:00 AR, comparaciones a 24 h/72 h/7 días, horarios revisados cada tres días y balance semanal con 3–5 propuestas justificadas, antes si hay oportunidad clara. Mantener el plan aprobado, sin repetir temas. Ver [estrategia de crecimiento](ESTRATEGIA_CRECIMIENTO.md).
 
 **26/12/2026, 00:41 AR — EP053 y CS021 en reserva:** EP053 66,5667 s, 7/7 fotogramas exactos, AAC ASR 14/14 y 5 mallas de conducción verificadas; Calor de Neón, composición original. CS021 4/4 PNG exactos y QA final PASS. Los dos MP4 y los cuatro PNG del ciclo se recuperaron byte a byte en reserva privada. No se publicaron anticipadamente; próximas ventanas hoy 12:30, 18:30 y 21:30. 34/77 cierres, 3 piezas listas en reserva. Próxima producción EP025.
