@@ -1,26 +1,27 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **26/12/2026, 08:57 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **26/12/2026, 09:21 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
-| Videos | 23 | 55 | 32 |
-| Cheat sheets | 11 | 22 | 11 |
-| Total | 34 (44 %) | 77 | 43 |
+| Videos | 24 | 58 | 34 |
+| Cheat sheets | 11 | 23 | 12 |
+| Total | 35 (43 %) | 81 | 46 |
 
 ## Producción y distribución
-- 26/12 00:03 AR: calendario de 15 días aprobado; [plan de publicación](CALENDARIO_PUBLICACION.md). Reserva: **4/8** (objetivo 4–8). EP052, EP053, CS021 y EP025 QA final PASS, tres MP4 y cuatro PNG privados recuperados byte a byte, no publicados ni archivados definitivamente en Drive. Los contadores de cierre no cambian. EP025 68,0667 s, 6/6 fotogramas y 14/14 ASR AAC. 4 producciones hoy, siguiente EP026 el 27/12; publicaciones previstas hoy EP052 12:30, EP053 18:30, CS021 21:30 AR.
+- 26/12 09:13 AR: excepción de calendario por indicación del propietario, FEM escalonado hasta 15:00 y ciclo adicional de linealización con objetivo 20:00 condicionado a aprobación y QA. Reserva: **3/8** (EP053, CS021, EP025 QA PASS), EP052 cerrado. EP057–059 y CS023: 19 fotogramas/fichas v1.0, QA teórico y visual interno PASS, pendiente aprobación visual. Próximos envíos: EP053 12:30, CS021 14:15; luego linealización, antes de EP025, según disponibilidad.
 
 ## Pieza activa y siguiente ciclo
+- **26/12/2026, 09:21 AR — EP052 FEM estructural CERRADO:** v1.0, 66,2667 s, 6/6 fotogramas aprobados exactos, 14/14 ASR AAC, QA final PASS. [Instagram](https://www.instagram.com/reel/DhaVg56PJT6/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723585857583615253) publicados una vez; 36 posts por perfil incl. bienvenida, descripción espejo, IA activada, TikTok Everyone. Música original Órbita de Acero, Intellecta. Drive privado individual SHA y bytes exactos, índice 88/88. TikTok hora de creación 09:17 AR, publicidad verificada aprox. 09:19; Instagram pública verificada aprox. 09:19 AR. Próximo EP053.
 - EP024 (Lean y verificación formal) cerrado: [Instagram](https://www.instagram.com/reel/DhYcmJlvUqf/) · [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723316698115312914). QA final y archivo individual verificados.
 - CS008 (Compuertas lógicas v2.0) cerrado: [Instagram](https://www.instagram.com/p/DhY05FHhuX5/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723368470884125973) (Everyone tras revisión) verificados. Tres láminas sin música, archivos Drive 3/3 verificados; QA 24/24 y universalidad NAND/NOR PASS.
 - **25/12/2026, 21:23 AR — EP051 Método de elementos finitos CERRADO:** v1.0, 61,6333 s, QA teórica y final PASS, 6/6 fotogramas exactos, 14/14 frases AAC comprobadas, 17 subtítulos, 22 dB voz:música. [Instagram](https://www.instagram.com/reel/DhZDaq3vhKh/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723400501131300103) públicos y verificados nativamente: 35 publicaciones en cada perfil incluyendo bienvenida, descripción espejo, etiquetas IA activadas, sin Buffer ni duplicados. Música original Circuito Reticular (Intellecta), sin muestras externas. Drive privado MP4 individual SHA-256/tamaño/propietario comprobados; índice 87/87 (23 MP4 + 64 PNG). **23/55 videos y 11/22 fichas; 34/77 piezas (44 %); restan 32 videos y 11 fichas.** Próximo EP052 FEM estructural.
-- Ciclo activo: EP051 cerrado → EP052, EP053 y CS021 listos en reserva (FEM) y [secuencia restante](CATALOGO.md). Los ciclos pendientes cuentan con aprobación previa de sus fotogramas vigentes; QA final pendiente excepto EP052, EP053, CS021 y EP025.
+- Ciclo activo: EP051 y EP052 cerrados → EP053 y CS021 listos en reserva (FEM) y [secuencia restante](CATALOGO.md). Los ciclos pendientes cuentan con aprobación previa de sus fotogramas vigentes; QA final pendiente excepto EP053, CS021 y EP025. El nuevo ciclo de linealización espera aprobación visual.
 - Once CS permanecen sin música; regularización cancelada. Inventario de 64 láminas verificado por nombre, tamaño y privacidad. No eliminar ni republicar por audio.
 ## Infraestructura verificada y pendientes
 - Dot Cloud: ejecución remota de Python, FFmpeg, Orpheus y QA. Publicación nativa por navegador ha funcionado para videos; Meta Business Suite oficial habilitada para carrusel Instagram, con carga individual de las tres láminas; TikTok Studio publica carruseles sin música; ambos comprobados en CS008.
-- Drive privado: último índice verificado 87/87 (23 MP4 + 64 PNG), archivo individual. No ZIP rutinario.
-- Música: once títulos publicados y tres originales adicionales en reserva (Órbita de Acero, EP052; Calor de Neón, EP053; Señal de Horizonte, EP025); incluido Circuito Reticular entre los publicados y 21 candidatas sin disponibilidad de audio verificada. Ampliación periódica de reserva pendiente; afecta videos, no CS.
+- Drive privado: último índice verificado 88/88 (24 MP4 + 64 PNG), archivo individual. No ZIP rutinario.
+- Música: doce títulos publicados y dos originales adicionales en reserva (Calor de Neón, EP053; Señal de Horizonte, EP025); incluido Circuito Reticular entre los publicados y 21 candidatas sin disponibilidad de audio verificada. Ampliación periódica de reserva pendiente; afecta videos, no CS.
 - Métricas: comprobaciones periódicas nativas, sin inventar datos ausentes. Ticket de discrepancia en analítica de TikTok abierto y confirmado en progreso; respuesta pendiente, no bloquea producción. Dashboard reservado, migración local futura, no desplegado.
 - Repositorio: PR #154 incorporó la decisión de mantener CS sin música; PR #155 reorganizó 19 documentos, verificados en main. 
 [Recibos](PUBLICACIONES.md) · [Catálogo](CATALOGO.md) · [Operación](OPERACION.md) · [Bitácora](BITACORA.md).

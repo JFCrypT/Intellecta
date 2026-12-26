@@ -1,0 +1,56 @@
+{
+  "episode": "EP052",
+  "version": "v1.0",
+  "status": "closed",
+  "published_date_ar": "2026-12-26",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/DhaVg56PJT6/",
+    "id": "DhaVg56PJT6",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-26T09:19:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723585857583615253",
+    "id": "7723585857583615253",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "under review at submission; Everyone verified after review",
+    "created_at_ar": "2026-12-26T09:17:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-26T09:19:00-03:00 (aprox.)"
+  },
+  "post_count_each_including_welcome": 36,
+  "media": {
+    "filename": "EP052_FEM_Estructural_v1.0.mp4",
+    "sha256": "5291fd9f619c7bb065021d3949bec2b20c890755d27c3e83bbbe01ebf3ca58c3",
+    "bytes": 2184852,
+    "duration_s": 66.26666666666667,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 88
+  },
+  "buffer": false,
+  "music": {
+    "title": "Órbita de Acero",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 66.26666666666667,
+    "sha256_mixed_bed": "6c97c0e7e9a73bc74a92bdc21adc365c8c61e8e0e0fa20a4c3dc81b942ff8551"
+  }
+}

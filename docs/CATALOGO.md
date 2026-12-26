@@ -1,10 +1,10 @@
 # Catálogo de videos e itinerario de producción
 
-**Plan:** 55 videos activos (23 publicados, 32 pendientes al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
+**Plan:** 58 videos activos (24 publicados, 34 pendientes al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
 ## Orden vigente (3 videos + 1 ficha)
 
-[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. El orden de los ciclos no cambia.
+[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. Orden actualizado expresamente por José: ciclo de linealización después de FEM y antes de ICS; el resto no cambia.
 
 Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013, EP037, EP012 y los CS ya archivados. Los ciclos posteriores son:
 
@@ -14,17 +14,18 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 2 | EP042 Modos de operación de cifrado por bloques → EP039 Transformada de Fourier y FFT → EP040 Euler vs. Runge–Kutta de cuarto orden | CS006 | Cerrado |
 | 3 | EP009 PWM → EP019 IT vs. OT → EP020 Complejidad de OT | CS007 | Cerrado |
 | 4 | EP022 SCADA → EP023 Infraestructuras críticas → EP024 IA y verificación formal | CS008 | Cerrado |
-| 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | EP051 cerrado; EP052/EP053/CS021 listos en reserva |
-| 6 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | En espera de turno |
-| 7 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
-| 8 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
-| 9 | EP007 Descenso por gradiente → EP010 Método de Newton → EP011 Transformada de Laplace | CS012 | En espera de turno |
-| 10 | EP015 P vs. NP → EP016 Conjetura de Hodge → EP017 Yang–Mills y salto de masa | CS013 | En espera de turno |
-| 11 | EP018 Conjetura de Poincaré → EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda → EP034 Álgebra de bloques y reducción de diagramas | CS014 | En espera de turno |
-| 12 | EP033 Modelos de sistemas de primer y segundo orden → EP043 Bode y márgenes de estabilidad → EP044 BJT: modelos de pequeña señal | CS015 | En espera de turno |
-| 13 | EP045 Transformada Z y control digital → EP046 ML-KEM → EP047 MOSFET: modelos de pequeña señal | CS016 | En espera de turno |
-| 14 | EP048 Rectángulos vs trapecios → EP049 Regla de Simpson 1/3 → EP050 Integración digital en Arduino | CS020 | En espera de turno |
-| 15 | EP054 Autovalores y autovectores: interpretación geométrica → EP055 Cálculo de autovalores y autovectores → EP056 Rotación de cónicas por autovectores | CS022 | En espera de turno |
+| 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | EP051 y EP052 cerrados; EP053/CS021 listos en reserva |
+| 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Fotogramas v1.0 listos y QA teórica PASS; aprobación visual pendiente |
+| 7 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | En espera de turno |
+| 8 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
+| 9 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
+| 10 | EP007 Descenso por gradiente → EP010 Método de Newton → EP011 Transformada de Laplace | CS012 | En espera de turno |
+| 11 | EP015 P vs. NP → EP016 Conjetura de Hodge → EP017 Yang–Mills y salto de masa | CS013 | En espera de turno |
+| 12 | EP018 Conjetura de Poincaré → EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda → EP034 Álgebra de bloques y reducción de diagramas | CS014 | En espera de turno |
+| 13 | EP033 Modelos de sistemas de primer y segundo orden → EP043 Bode y márgenes de estabilidad → EP044 BJT: modelos de pequeña señal | CS015 | En espera de turno |
+| 14 | EP045 Transformada Z y control digital → EP046 ML-KEM → EP047 MOSFET: modelos de pequeña señal | CS016 | En espera de turno |
+| 15 | EP048 Rectángulos vs trapecios → EP049 Regla de Simpson 1/3 → EP050 Integración digital en Arduino | CS020 | En espera de turno |
+| 16 | EP054 Autovalores y autovectores: interpretación geométrica → EP055 Cálculo de autovalores y autovectores → EP056 Rotación de cónicas por autovectores | CS022 | En espera de turno |
 
 ## Temas de video
 
@@ -81,10 +82,13 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP049](../episodes/EP049/) | Cálculo numérico | Regla de Simpson 1/3 | Interpolación cuadrática, pesos 1-4-1, n par/equidistante, comparación de precisión | Fotogramas aprobados; producción final y QA pendientes |
 | [EP050](../episodes/EP050/) | Control / embebidos | Integración digital en Arduino | Implementar rectángulo y trapecio sobre muestras del término integral PID; valor previo, paso, error, costo y unidades, material de cátedra | Fotogramas aprobados; producción final y QA pendientes |
 | [EP051](FEM_CICLO_20261225.md) | Cálculo numérico | Método de elementos finitos (FEM) | Poisson 1D, forma débil, interpolación P1, ensamblaje y condiciones de contorno | Publicado en ambas redes |
-| [EP052](../episodes/EP052/produccion/QA_FINAL_EP052.md) | Ingeniería / mecánica | FEM estructural | Barra escalonada de dos elementos, rigidez, desplazamiento, tensión y reacción | QA PASS, MP4 en reserva; publicación pendiente |
+| [EP052](../episodes/EP052/produccion/QA_FINAL_EP052.md) | Ingeniería / mecánica | FEM estructural | Barra escalonada de dos elementos, rigidez, desplazamiento, tensión y reacción | Publicado en ambas redes |
 | [EP053](../episodes/EP053/produccion/QA_FINAL_EP053.md) | Ingeniería / cálculo numérico | FEM térmico en Python | Poisson térmico estacionario, implementación NumPy, refinamiento y error | QA PASS, MP4 en reserva; publicación pendiente |
 | [EP054](AUTOVALORES_CICLO_20261225.md) | Álgebra lineal | Autovalores y autovectores: interpretación geométrica | Imagen del círculo por A, direcciones propias, signos y normalización, rotación 90° | Fotogramas aprobados; producción final y QA pendientes |
 | [EP055](AUTOVALORES_CICLO_20261225.md) | Álgebra lineal | Cálculo de autovalores y autovectores | Ecuación característica, sistemas homogéneos, diagonalización, ejemplo repetido, NumPy y Octave | Fotogramas aprobados; producción final y QA pendientes |
 | [EP056](AUTOVALORES_CICLO_20261225.md) | Geometría analítica | Rotación de cónicas por autovectores | Formas cuadráticas, eliminación de xy, elipse, hipérbola y parábola; gráficos comparados | Fotogramas aprobados; producción final y QA pendientes |
+| [EP057](../episodes/EP057/) | Control | Linealización mediante Taylor | Punto de operación, recta tangente y error | Fotogramas v1.0; pendiente aprobación |
+| [EP058](../episodes/EP058/) | Control | Jacobianos y espacio de estados | A, B, C, D, ejemplo de dos estados | Fotogramas v1.0; pendiente aprobación |
+| [EP059](../episodes/EP059/) | Control | Péndulo invertido: modelo local | Pivote fijo, seno, comparación de modelos y estabilidad | Fotogramas v1.0; pendiente aprobación |
 
 Los ciclos v3.0, FEM v1.0 y autovalores/cónicas v1.1 se producen en su turno con QA final. Para modificaciones materiales de la versión aprobada, volver a presentar fotogramas. [Catálogo gráfico](CATALOGO_CHEATSHEETS.md), [publicaciones](PUBLICACIONES.md), [estado](ESTADO.md). No usar secuencias antiguas de la bitácora como cola.

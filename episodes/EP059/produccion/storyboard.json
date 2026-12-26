@@ -1,0 +1,46 @@
+{
+  "id": "EP059",
+  "title": "LINEALIZACIÓN DEL PÉNDULO INVERTIDO",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Péndulo vertical superior",
+      "definition": "Modelo ideal de masa puntual m, brazo sin masa de largo l, pivote fijo y torque τ.",
+      "formula": "\\theta=0\\;\\mathrm{en\\ la\\ vertical\\ superior}",
+      "application": "θ se mide desde la vertical hacia arriba; no es el modelo completo de carro.",
+      "narration": "¿Por qué una aproximación lineal puede servir para estudiar un péndulo invertido? Consideremos el modelo ideal de pivote fijo y ángulo medido desde arriba."
+    },
+    {
+      "scene": 2,
+      "title": "Modelo no lineal",
+      "definition": "Sin rozamiento, la gravedad tiende a alejar el péndulo de la vertical superior.",
+      "formula": "\\ddot{\\theta}=\\frac{g}{l}\\sin\\theta+\\frac{\\tau}{ml^2}",
+      "application": "Equilibrio θ₀=0, velocidad cero y torque cero.",
+      "narration": "La ecuación contiene el seno del ángulo. Con torque nulo y ángulo cero, la posición vertical superior es un equilibrio, pero la gravedad tiende a alejarlo de allí."
+    },
+    {
+      "scene": 3,
+      "title": "Aproximar el seno",
+      "definition": "Para ángulos pequeños en radianes, sin θ≈θ. Retenemos el término de primer orden.",
+      "formula": "\\ddot{\\theta}\\approx\\frac{g}{l}\\theta+\\frac{\\tau}{ml^2}",
+      "application": "Alrededor de θ=0 las pendientes coinciden; el error crece al aumentar el ángulo.",
+      "narration": "Cerca de cero, el seno del ángulo en radianes se aproxima por el ángulo mismo. Así obtenemos una ecuación diferencial lineal para pequeñas perturbaciones."
+    },
+    {
+      "scene": 4,
+      "title": "Comparación de trayectorias",
+      "definition": "Simulación sin torque, g=9,81 m/s², l=1 m y velocidad inicial cero.",
+      "formula": "\\theta_{\\rm lin}(t)=\\theta_i\\cosh(\\sqrt{g/l}\\,t)",
+      "application": "Entre 0 y 0,6 s: comparar 5° y 30° iniciales. No hay controlador.",
+      "narration": "Comparamos la evolución de ambos modelos con velocidades iniciales nulas. Para cinco grados iniciales las curvas son cercanas; con treinta grados comienzan a separarse."
+    },
+    {
+      "scene": 5,
+      "title": "Estabilidad local",
+      "definition": "En lazo abierto, el modelo superior tiene un autovalor real positivo y otro negativo.",
+      "formula": "\\lambda_{1,2}=\\pm\\sqrt{g/l}",
+      "application": "El equilibrio es inestable. Un modelo local no prueba estabilidad global ni captura todo el movimiento.",
+      "narration": "El modelo lineal tiene un autovalor positivo: la posición superior es inestable en lazo abierto. La linealización ayuda a estudiar y diseñar control local, pero no garantiza estabilidad global."
+    }
+  ]
+}

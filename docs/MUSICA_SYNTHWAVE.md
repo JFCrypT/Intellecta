@@ -1,6 +1,6 @@
 # Catálogo musical synthwave
 
-**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Once títulos publicados (diez externos históricos y una composición original de Intellecta), tres originales adicionales mezclados y reservados para EP052/EP053/EP025, y 21 candidatas sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
+**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Doce títulos publicados (diez externos históricos y dos composiciones originales de Intellecta), dos originales adicionales mezclados y reservados para EP053/EP025, y 21 candidatas sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
 
 **Histórico 25/12/2026, 18:00 AR:** se verificó el inventario de 10 fichas, 20 enlaces y 61 PNG privados y se documentó la limitación de Meta. Esta investigación se cerró a las 18:40 sin cambios en los originales; no bloquea CS008. Ver `docs/REGULARIZACION_MUSICAL_CS.md`.
 
@@ -130,9 +130,9 @@ Publicado 25/12/2026. Neon (9–19 y 0–9), Electric Dreams (171–178,6667 y 2
 
 Publicado el 25/12/2026. Composición synthwave original por síntesis procedural, sin muestras externas ni reconstrucción de ninguna obra; código [musica_original.py](../episodes/EP051/produccion/runtime_fuentes/musica_original.py). Semilla 5101, 108 BPM. Intervalo usado 0–61,633333 s; SHA-256 de pista mezclada con ganancia y fade `eec483396862817bee5172eef301f18b669f04879cdc6b6d872ecfcfd555b0f3`. No repetir este intervalo ni reutilizar este diseño/sus motivos como una pista diferente. 22 dB voz:música, mínimo por cue 18,68 dB; mezcla sin clipping, ASR AAC 14/14. QA acústica cuantitativa, no escucha humana, CLAP ni DNSMOS ejecutados en esta pieza. Mantener variación y ampliación periódica mediante nuevas composiciones originales o recursos autorizados.
 
-## EP052 · Órbita de Acero (reserva, no publicado)
+## EP052 · Órbita de Acero (publicado 26/12/2026)
 
-Composición original instrumental Intellecta por síntesis procedural, 116 BPM, semilla 5207, sin grabaciones externas ni muestras. Intervalo reservado 0–66,2667 s; SHA-256 pista mezclada `6c97c0e7e9a73bc74a92bdc21adc365c8c61e8e0e0fa20a4c3dc81b942ff8551`. Nivel voz:música 22 dB, mínimo por cue 20,06 dB; no clipping. QA objetivo, sin escucha humana ni CLAP/DNSMOS. No reutilizar segmento o composición. [QA](../episodes/EP052/produccion/QA_FINAL_EP052.md).
+Composición original instrumental Intellecta por síntesis procedural, 116 BPM, semilla 5207, sin grabaciones externas ni muestras. Intervalo utilizado 0–66,2667 s; SHA-256 pista mezclada `6c97c0e7e9a73bc74a92bdc21adc365c8c61e8e0e0fa20a4c3dc81b942ff8551`. Nivel voz:música 22 dB, mínimo por cue 20,06 dB; no clipping. QA objetivo, sin escucha humana ni CLAP/DNSMOS. No reutilizar segmento o composición. [QA](../episodes/EP052/produccion/QA_FINAL_EP052.md).
 
 ## EP053 · Calor de Neón (reserva, no publicado)
 
