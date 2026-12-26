@@ -14,7 +14,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 2 | EP042 Modos de operación de cifrado por bloques → EP039 Transformada de Fourier y FFT → EP040 Euler vs. Runge–Kutta de cuarto orden | CS006 | Cerrado |
 | 3 | EP009 PWM → EP019 IT vs. OT → EP020 Complejidad de OT | CS007 | Cerrado |
 | 4 | EP022 SCADA → EP023 Infraestructuras críticas → EP024 IA y verificación formal | CS008 | Cerrado |
-| 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | EP051, EP052 y EP053 cerrados; CS021 lista en reserva |
+| 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | Ciclo FEM cerrado en ambas redes y Drive |
 | 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo completo QA final PASS; cuatro piezas en reserva |
 | 7 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | En espera de turno |
 | 8 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy | CS024 | Fotogramas v1.1 aprobados, QA teórica PASS, producción final pendiente |
