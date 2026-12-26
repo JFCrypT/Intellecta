@@ -1,0 +1,2 @@
+¿Cómo aproximar un sistema no lineal para estudiar su comportamiento? Taylor, equilibrio, matrices jacobianas y estabilidad local: cuatro láminas de consulta con ejemplos calculados. Guardalas para repasar.
+#Intellecta #TeoriaDeControl #Linealizacion #Ingenieria

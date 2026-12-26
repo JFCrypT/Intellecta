@@ -1,0 +1,46 @@
+{
+  "id": "EP058",
+  "title": "LINEALIZACIÓN EN ESPACIO DE ESTADOS",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Modelo no lineal",
+      "definition": "La dinámica y la salida pueden depender no linealmente de estados y entradas.",
+      "formula": "\\dot{x}=f(x,u),\\quad y=h(x,u)",
+      "application": "x: vector de estados; u: entrada; y: salida.",
+      "narration": "En espacio de estados, la derivada del vector de estados depende de los estados y de la entrada. Esa dependencia puede ser no lineal."
+    },
+    {
+      "scene": 2,
+      "title": "Equilibrio y perturbaciones",
+      "definition": "Con entrada constante u₀, un equilibrio x₀ satisface que su derivada sea cero.",
+      "formula": "f(x_0,u_0)=0",
+      "application": "Usamos δx=x−x₀, δu=u−u₀ y δy=y−h(x₀,u₀).",
+      "narration": "Primero encontramos un equilibrio para una entrada constante. Después expresamos las variables como perturbaciones respecto de sus valores nominales."
+    },
+    {
+      "scene": 3,
+      "title": "Matrices jacobianas A y B",
+      "definition": "Derivamos cada componente de f respecto de cada estado y entrada, evaluando en el equilibrio.",
+      "formula": "A=\\left.\\frac{\\partial f}{\\partial x}\\right|_0,\\quad B=\\left.\\frac{\\partial f}{\\partial u}\\right|_0",
+      "application": "El subíndice 0 significa evaluación en (x₀,u₀).",
+      "narration": "La matriz A agrupa las derivadas parciales respecto de los estados. La matriz B agrupa las derivadas respecto de las entradas. Ambas se evalúan en el equilibrio."
+    },
+    {
+      "scene": 4,
+      "title": "Ejemplo de dos estados",
+      "definition": "Sistema ilustrativo normalizado: x₀=(1,0), u₀=1. Verificamos f(x₀,u₀)=0.",
+      "formula": "\\dot{x}_1=x_2,\\quad\\dot{x}_2=-x_1^2-2x_2+u",
+      "application": "Las derivadas parciales producen A y B con los valores mostrados.",
+      "narration": "En este sistema de dos estados, el equilibrio es uno, cero, con entrada uno. La derivada del término menos equis uno al cuadrado vale menos dos en el equilibrio."
+    },
+    {
+      "scene": 5,
+      "title": "Modelo lineal local",
+      "definition": "La salida también se aproxima con derivadas parciales respecto de estados y entradas.",
+      "formula": "\\delta\\dot{x}=A\\delta x+B\\delta u",
+      "application": "Si y=x₁, C=[1,0] y D=0. El modelo describe perturbaciones pequeñas.",
+      "narration": "Ya tenemos un modelo lineal en variables de perturbación. Para una salida igual al primer estado, C es uno, cero y D vale cero. Su validez se limita al entorno del equilibrio."
+    }
+  ]
+}

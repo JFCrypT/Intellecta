@@ -1,0 +1,46 @@
+{
+  "id": "EP057",
+  "title": "LINEALIZACIÓN MEDIANTE TAYLOR",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Por qué linealizar?",
+      "definition": "Una relación no lineal no cumple superposición. Una recta puede aproximarla localmente.",
+      "formula": "f(x)=x^2",
+      "application": "No se cambia el sistema físico: se aproxima su comportamiento cerca de un punto.",
+      "narration": "¿Podemos estudiar una curva usando una recta? En un sistema no lineal no se cumple, en general, el principio de superposición."
+    },
+    {
+      "scene": 2,
+      "title": "Punto de operación",
+      "definition": "Elegimos un valor nominal x₀ alrededor del cual queremos estudiar perturbaciones.",
+      "formula": "\\Delta x=x-x_0",
+      "application": "Ejemplo: x₀=2, f(x₀)=4. Una variación pequeña de x modifica la salida.",
+      "narration": "Elegimos como punto de operación equis igual a dos. La salida nominal vale cuatro."
+    },
+    {
+      "scene": 3,
+      "title": "Taylor de primer orden",
+      "definition": "Retenemos el valor nominal y el término proporcional a la perturbación.",
+      "formula": "f(x)\\approx f(x_0)+f^\\prime(x_0)(x-x_0)",
+      "application": "La derivada en el punto es la pendiente de la recta tangente.",
+      "narration": "La serie de Taylor nos permite reemplazar localmente la curva por su tangente. Conservamos el valor nominal y la derivada de primer orden."
+    },
+    {
+      "scene": 4,
+      "title": "Ejemplo calculado",
+      "definition": "Para la parábola, la derivada vale 2x. En x₀=2 se obtiene pendiente 4.",
+      "formula": "f(2+\\Delta x)\\approx 4+4\\Delta x",
+      "application": "En x=2,1: valor exacto 4,41; lineal 4,40. Error absoluto 0,01.",
+      "narration": "Para equis al cuadrado, la pendiente en dos vale cuatro. Si equis vale dos coma uno, la aproximación da cuatro coma cuatro y la curva cuatro coma cuarenta y uno."
+    },
+    {
+      "scene": 5,
+      "title": "Alcance de la aproximación",
+      "definition": "El término omitido es cuadrático en este ejemplo; al alejarse aumenta el error.",
+      "formula": "f(2+\\Delta x)-(4+4\\Delta x)=(\\Delta x)^2",
+      "application": "Con Δx=1 el error es 1. La validez es local y depende de la tolerancia.",
+      "narration": "Pero si nos alejamos un entero del punto nominal, el error vale uno. La aproximación depende de la distancia al punto y de la tolerancia que necesitamos."
+    }
+  ]
+}
