@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**26/12/2026, 10:00 AR — corrección editorial:** José confirmó que la estrategia externa debe adaptarse a Intellecta; aplicar estructura gancho/problema/desarrollo/solución/cierre, no objetivo de 30–45 s. Candidato EP057 de 37,6667 s retirado de reserva (no publicado). Ampliar narración y ejemplos sobre los mismos fotogramas, verificar QA nuevo y conservar trabajo EP058 ya en curso. Reservas vigentes 3/8, publicaciones FEM no cambian.
+
 **26/12/2026, 09:52 AR — EP057 Taylor en reserva:** 37,6667 s, primer ensayo de video breve (30–45 s) con definición, fórmula, ejemplo y límite; 5/5 SHA aprobados, 9/9 WAV/AAC ASR, 9 subtítulos, 22 dB. Curva de Luz, synthwave original. SHA MP4 19ed5b17b99364742903bf0892c538856066e27a63d7f8272563735fc6697d37, 1240786 bytes. MP4 y QA privado recuperados byte a byte; no publicado hasta cierre FEM. Reserva 4/8, 35/85 cierres. Siguiente producción EP058. Tras reinicio de entorno se adoptó respaldo incremental de voz; no perder ni recomputar cues ya verificados.
 
 **26/12/2026, 09:43 AR — cuántica v1.1 aprobada:** José pidió cambiar el gancho inicial de EP060 y aceptó «¿Qué diferencia a un qubit de un bit clásico?». Aplicado al título y voz prevista, único fotograma diferente, otras 18 imágenes idénticas; 19/19 verificados, respaldo privado. Habilitado ciclo v1.1 para producción final en orden después de ICS, no publicarlo sin QA. [Manifiesto aprobado](APROBACION_VISUAL_CUANTICA_20261226_v1_1.json).

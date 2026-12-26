@@ -1,6 +1,6 @@
 # Decisiones vigentes del propietario
 
-Corte: 26/12/2026, 09:44 AR. Este archivo resume únicamente decisiones en vigor. [Bitácora](BITACORA.md) contiene acontecimientos e investigación histórica.
+Corte: 26/12/2026, 10:00 AR. Este archivo resume únicamente decisiones en vigor. [Bitácora](BITACORA.md) contiene acontecimientos e investigación histórica.
 
 | Ámbito | Decisión actual |
 |---|---|
@@ -11,7 +11,7 @@ Corte: 26/12/2026, 09:44 AR. Este archivo resume únicamente decisiones en vigor
 | Videos | Música synthwave original o archivos autorizados; variedad de título/autor, sin repetir recortes; ampliación del catálogo aproximadamente diez pistas cada cinco videos o semanalmente. |
 | Voz | Orpheus Rioplatense 1795 masculino `male`; no cambiar motor ni clonar. |
 | Marca | Isotipo doble L; recursos oficiales incluidos en Git. |
-| Duración | Normal 60–90 s (probar 30–45 s solo si completo), máximo preferido 120 s cuando justificado. EP037 largo se conserva. |
+| Duración | Normal 60–90 s según necesidad, máximo 120 s si justificado; menor solo naturalmente completo. No perseguir 30–45 s ni forzar formato breve; estrategia narrativa adaptada al rigor. EP037 largo se conserva. |
 | QA | Aprobación visual previa por versión; QA final autónomo con fuentes fiables, material estudiado cuando aplica, pruebas teóricas/prácticas y audiovisuales. No pedir aprobación rutinaria después de la visual. |
 | Diseño didáctico | Títulos, definiciones, fórmulas, ejemplos y código central donde corresponde; diferencias precisas, esquemas legibles, hook/rehook sin engaño y estructura adaptable gancho → problema/definición → solución/ejemplo → cierre útil; respetar piezas y aprobaciones previas; no mencionar cátedra o institución. |
 | Cadencia y orden | Tres videos + una ficha; linealización después de FEM y computación cuántica después de ICS por indicación del propietario; resto en orden. Producción final secuencial hasta QA y respaldo privado; distribución desacoplada con reserva móvil de 4–8 piezas. Plan 61 videos/24 CS; EP029 descartado temporalmente. |

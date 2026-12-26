@@ -35,7 +35,7 @@ Referencia editorial aportada por el propietario el 22/12/2026: [Reel de Viewcci
 
 ### Estructura breve adaptable · 26/12/2026
 
-Referencia editorial aportada por José y aceptada para próximas producciones: [Perfil Edición, estructura de 30 segundos](https://www.tiktok.com/@perfil_edicion/video/7701115272668646663). Propone introducción inmediata, planteo del problema, resolución y cierre. Intellecta adopta el principio, no una plantilla rígida ni una garantía de alcance.
+Referencia editorial aportada por José y aceptada para próximas producciones: [Perfil Edición, estructura de 30 segundos](https://www.tiktok.com/@perfil_edicion/video/7701115272668646663). Propone introducción inmediata, planteo del problema, resolución y cierre. Intellecta adopta el principio, no una plantilla rígida ni una garantía de alcance. A las 10:00 AR José aclaró que debe adaptarse a las necesidades educativas: no adoptar 30–45 s como objetivo ni recortar contenido para cumplirlo.
 
 | Momento orientativo (pieza de 30 s) | Adaptación didáctica |
 |---|---|
@@ -44,7 +44,7 @@ Referencia editorial aportada por José y aceptada para próximas producciones: 
 | 14–24 s | Solución, fórmula o procedimiento y ejemplo gráfico verificable. |
 | 24–30 s | Resultado e invitación pertinente a guardar o seguir explorando; sin relleno. |
 
-En piezas de 60–90 s, ampliar el desarrollo y los ejemplos según necesidad, sin esperar artificialmente para aportar valor. Probar 30–45 s solo para conceptos autocontenidos y cuando mantengan definición, rigor, ecuaciones legibles, ejemplo y tiempo de lectura. Hasta 120 s únicamente con justificación vigente. No alterar piezas terminadas, fotogramas ni guiones aprobados: aplicar a las próximas producciones en lo compatible con tales aprobaciones; cambios materiales requieren aprobación visual según el flujo vigente. No cambiar el itinerario ni los horarios por esta referencia. Registrar estructura/duración en storyboard y contrastar retención, finalización, guardados y compartidos por plataforma, edad y formato frente a piezas comparables de 60–90 s. Evaluar evidencia antes de generalizar.
+En piezas de 60–90 s, ampliar el desarrollo y los ejemplos según necesidad, sin esperar artificialmente para aportar valor. La duración nace del contenido y su comprensión: habitual 60–90 s, más corto solo si realmente aporta todo lo necesario; no forzar 30–45 s ni simplificar el desarrollo o los ejemplos por una plantilla externa. Hasta 120 s únicamente con justificación vigente. No alterar piezas terminadas, fotogramas ni guiones aprobados: aplicar a las próximas producciones en lo compatible con tales aprobaciones; cambios materiales requieren aprobación visual según el flujo vigente. No cambiar el itinerario ni los horarios por esta referencia. Registrar estructura/duración en storyboard y contrastar retención, finalización, guardados y compartidos por plataforma, edad y formato entre piezas comparables de duración natural. Evaluar evidencia antes de generalizar.
 
 ### Verificación científica del hook y rehook
 

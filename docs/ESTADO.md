@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **26/12/2026, 09:52 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **26/12/2026, 10:00 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -9,7 +9,7 @@ Corte de verificación: **26/12/2026, 09:52 AR**. El lanzamiento inaugural ya es
 | Total | 35 (41 %) | 85 | 50 |
 
 ## Producción y distribución
-- 26/12 09:13 AR: excepción de calendario por indicación del propietario, FEM escalonado hasta 15:00 y ciclo adicional de linealización con objetivo 20:00 condicionado a aprobación y QA. Reserva: **4/8** (EP053, CS021, EP025, EP057 QA PASS), EP052 cerrado. EP057–059 y CS023: 19 fotogramas/fichas v1.0, QA teórico y visual interno PASS, aprobación visual otorgada 09:24 AR; EP057 QA final PASS en 37,6667 s, 5/5 fotogramas y 9/9 ASR AAC; EP058 producción iniciada. Próximos envíos: EP053 12:30, CS021 14:15; luego linealización, antes de EP025, según disponibilidad.
+- 26/12 09:13 AR: excepción de calendario por indicación del propietario, FEM escalonado hasta 15:00 y ciclo adicional de linealización con objetivo 20:00 condicionado a aprobación y QA. Reserva: **3/8** (EP053, CS021, EP025 QA PASS), EP052 cerrado. EP057–059 y CS023: 19 fotogramas/fichas v1.0, QA teórico y visual interno PASS, aprobación visual otorgada 09:24 AR; EP057 candidato de 37,6667 s retirado por corrección de criterio a las 10:00 AR: ampliar explicación sin modificar fotogramas, no publicar el breve. EP058 en producción, conservar checkpoint; cerrar ambos QA antes de EP059. Próximos envíos: EP053 12:30, CS021 14:15; luego linealización, antes de EP025, según disponibilidad.
 - 27/12: cierre ICS hasta 15:00, computación cuántica hasta 20:00 condicionado a aprobación/QA, autorizado por José el 26/12 09:25. EP060–062 y CS024: 19 fotogramas/fichas v1.1 aprobados; se corrigió solo el título y gancho de EP060 escena 1, otras 18 imágenes idénticas. QA teórico/visual PASS; producción final en su turno tras cierre de la producción anterior. El 28/12 se reanuda la tabla original sin repetir CS009 si fue cerrado.
 
 ## Pieza activa y siguiente ciclo
@@ -22,7 +22,7 @@ Corte de verificación: **26/12/2026, 09:52 AR**. El lanzamiento inaugural ya es
 ## Infraestructura verificada y pendientes
 - Dot Cloud: ejecución remota de Python, FFmpeg, Orpheus y QA. Publicación nativa por navegador ha funcionado para videos; Meta Business Suite oficial habilitada para carrusel Instagram, con carga individual de las tres láminas; TikTok Studio publica carruseles sin música; ambos comprobados en CS008.
 - Drive privado: último índice verificado 88/88 (24 MP4 + 64 PNG), archivo individual. No ZIP rutinario.
-- Música: doce títulos publicados y tres originales adicionales en reserva (Calor de Neón, EP053; Señal de Horizonte, EP025; Curva de Luz, EP057); incluido Circuito Reticular entre los publicados y 21 candidatas sin disponibilidad de audio verificada. Ampliación periódica de reserva pendiente; afecta videos, no CS.
+- Música: doce títulos publicados y dos originales adicionales en reserva (Calor de Neón, EP053; Señal de Horizonte, EP025) y Curva de Luz en revisión para EP057; incluido Circuito Reticular entre los publicados y 21 candidatas sin disponibilidad de audio verificada. Ampliación periódica de reserva pendiente; afecta videos, no CS.
 - Métricas: comprobaciones periódicas nativas, sin inventar datos ausentes. Ticket de discrepancia en analítica de TikTok abierto y confirmado en progreso; respuesta pendiente, no bloquea producción. Dashboard reservado, migración local futura, no desplegado.
 - Repositorio: PR #154 incorporó la decisión de mantener CS sin música; PR #155 reorganizó 19 documentos, verificados en main. 
 [Recibos](PUBLICACIONES.md) · [Catálogo](CATALOGO.md) · [Operación](OPERACION.md) · [Bitácora](BITACORA.md).
