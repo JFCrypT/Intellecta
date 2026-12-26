@@ -1,90 +1,115 @@
 {
-  "duration_s": 37.666666666666664,
-  "frame_count": 1130,
-  "bytes": 1240786,
-  "sha256": "19ed5b17b99364742903bf0892c538856066e27a63d7f8272563735fc6697d37",
+  "duration_s": 67.46666666666667,
+  "frame_count": 2024,
+  "bytes": 2130937,
+  "sha256": "1fcdb465992687e6201bece184b3d49d8fc0e88c11d06f0efdd683d9f8c8d1f2",
   "decoded_full": true,
-  "voice_music_ratio_dB": 22.0,
+  "voice_music_ratio_dB": 22.000003814697266,
   "loudness": {
-    "input_i": "-20.26",
-    "input_tp": "-1.93",
-    "input_lra": "2.50",
-    "input_thresh": "-30.69",
-    "output_i": "-16.83",
+    "input_i": "-20.23",
+    "input_tp": "-1.94",
+    "input_lra": "2.90",
+    "input_thresh": "-30.65",
+    "output_i": "-16.74",
     "output_tp": "-1.50",
-    "output_lra": "2.40",
-    "output_thresh": "-27.24",
+    "output_lra": "2.50",
+    "output_thresh": "-27.12",
     "normalization_type": "dynamic",
-    "target_offset": "0.83"
+    "target_offset": "0.74"
   },
-  "max_cps": 18.243243243243242,
-  "min_cue_sec": 2.466666666666667,
+  "max_cps": 18.591549295774648,
+  "min_cue_sec": 2.1666666666666665,
   "codec": [
     {
       "cue": 1,
-      "correlation": 0.9999338319704821
+      "correlation": 0.9999361594199776
     },
     {
       "cue": 2,
-      "correlation": 0.9999048440709888
+      "correlation": 0.9999128492531978
     },
     {
       "cue": 3,
-      "correlation": 0.9999350808887609
+      "correlation": 0.9998413612541671
     },
     {
       "cue": 4,
-      "correlation": 0.9999409701014719
+      "correlation": 0.9999177467823104
     },
     {
       "cue": 5,
-      "correlation": 0.9999523960559472
+      "correlation": 0.9999579294558785
     },
     {
       "cue": 6,
-      "correlation": 0.9999709251731298
+      "correlation": 0.999924286058854
     },
     {
       "cue": 7,
-      "correlation": 0.9999605631456095
+      "correlation": 0.9999443651915795
     },
     {
       "cue": 8,
-      "correlation": 0.999974909812774
+      "correlation": 0.9996450572850929
     },
     {
       "cue": 9,
-      "correlation": 0.999926454493496
+      "correlation": 0.9999559105154441
+    },
+    {
+      "cue": 10,
+      "correlation": 0.999943342309726
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999303362952929
+    },
+    {
+      "cue": 12,
+      "correlation": 0.999970965069395
+    },
+    {
+      "cue": 13,
+      "correlation": 0.9999258860642314
+    },
+    {
+      "cue": 14,
+      "correlation": 0.9999421594064569
+    },
+    {
+      "cue": 15,
+      "correlation": 0.9999283339663653
     }
   ],
   "visual": [
     {
       "scene": 1,
       "approved_sha256": "42f9cdcc6a1d5ac5ee840199c3a6ed8a688ff7ccf4be3d04b6b16c295e355820",
-      "decoded_mae": 0.9867178201675415
+      "decoded_mae": 0.9323182106018066
     },
     {
       "scene": 2,
       "approved_sha256": "fc3822b9a0369707e6b339914ecf0f557b656edc28762fadcfe303f62e434946",
-      "decoded_mae": 0.9307287335395813
+      "decoded_mae": 0.9258742332458496
     },
     {
       "scene": 3,
       "approved_sha256": "81de26b2332ac1efa0ed309616f195fb68ecb24d4f3016cb22b30e56d4eb0a67",
-      "decoded_mae": 0.9876656532287598
+      "decoded_mae": 0.9927663207054138
     },
     {
       "scene": 4,
       "approved_sha256": "a6a227945f5e280327c3de9621f1691a5dbc7501479fecace4d53b6bd38795fc",
-      "decoded_mae": 0.969058096408844
+      "decoded_mae": 0.9678193926811218
     },
     {
       "scene": 5,
       "approved_sha256": "c67848b62a4a5efbfc749676c0d326bb9579ff5a7777b4989a07b53be02c89dc",
-      "decoded_mae": 0.9696312546730042
+      "decoded_mae": 0.976437509059906
     }
   ],
-  "asr_verified": 9,
-  "asr_total": 9,
-  "status": "pending_perceptual_review"
+  "asr_verified": 15,
+  "asr_total": 15,
+  "status": "PASS",
+  "review_scope": "Contacto decodificado inspeccionado; revisión perceptiva automatizada ASR/mezcla/F0; sin escucha humana, CLAP ni DNSMOS."
 }

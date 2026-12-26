@@ -4,41 +4,87 @@
 una curva usando una recta?
 
 2
-00:00:02,467 --> 00:00:07,633
+00:00:02,467 --> 00:00:07,533
 Una función no lineal no cumple,
 en general, el principio de superposición.
 
 3
-00:00:07,633 --> 00:00:12,600
+00:00:07,533 --> 00:00:10,367
+En control,
+un modelo lineal nos facilita analizar
+
+4
+00:00:10,367 --> 00:00:12,767
+la respuesta cerca del punto de operación.
+
+5
+00:00:12,767 --> 00:00:17,633
 Elegimos un punto nominal: equis
 igual a dos, cuya salida vale cuatro.
 
-4
-00:00:12,600 --> 00:00:16,300
+6
+00:00:17,633 --> 00:00:21,567
+La perturbación es el valor
+de la entrada menos su valor nominal.
+
+7
+00:00:21,567 --> 00:00:25,267
 La recta tangente usa el valor
 de la función y su pendiente.
 
-5
-00:00:16,300 --> 00:00:20,633
+8
+00:00:25,267 --> 00:00:29,467
 La derivada de equis al cuadrado
 es dos equis; en dos vale cuatro.
 
-6
-00:00:20,633 --> 00:00:23,900
+9
+00:00:29,467 --> 00:00:31,633
+La aproximación suma el valor nominal al
+
+10
+00:00:31,633 --> 00:00:34,000
+producto de la derivada
+por la perturbación.
+
+11
+00:00:34,000 --> 00:00:37,267
 En dos coma uno,
 la aproximación da cuatro coma cuatro.
 
-7
-00:00:23,900 --> 00:00:29,033
+12
+00:00:37,267 --> 00:00:42,267
 La curva vale cuatro coma cuarenta y uno.
 El error es cero coma cero uno.
 
-8
-00:00:29,033 --> 00:00:31,900
+13
+00:00:42,267 --> 00:00:47,033
+La diferencia entre la curva
+y la recta es el error de aproximación.
+
+14
+00:00:47,033 --> 00:00:49,900
 El error crece con el cuadrado
 de la perturbación.
 
-9
-00:00:31,900 --> 00:00:37,667
+15
+00:00:49,900 --> 00:00:52,767
+Para esta función,
+si la perturbación aumenta
+
+16
+00:00:52,767 --> 00:00:55,333
+diez veces, el error aumenta cien veces.
+
+17
+00:00:55,333 --> 00:00:57,900
+Si admitimos un error de una centésima,
+
+18
+00:00:57,900 --> 00:01:01,700
+la magnitud de la perturbación
+no debe superar una décima.
+
+19
+00:01:01,700 --> 00:01:07,467
 La aproximación es local: su validez
 depende de la tolerancia que necesitamos.

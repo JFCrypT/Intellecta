@@ -1,6 +1,6 @@
 {
-  "duration_s": 37.666666666666664,
-  "frame_count": 1130,
+  "duration_s": 67.46666666666667,
+  "frame_count": 2024,
   "music_source_sections": [
     {
       "title": "Curva de Luz",
@@ -8,10 +8,10 @@
       "source": "composición original procedural",
       "seed": 5709,
       "source_start_s": 0,
-      "source_end_s": 37.666666666666664
+      "source_end_s": 67.46666666666667
     }
   ],
-  "active_ratio_dB": 22.0,
+  "active_ratio_dB": 22.000003814697266,
   "peak": 0.800000011920929,
   "segments": [
     {
@@ -28,7 +28,7 @@
       "cue": 2,
       "scene": 1,
       "first_frame": 74,
-      "last_frame_exclusive": 229,
+      "last_frame_exclusive": 226,
       "voice_start_s": 2.526666666666667,
       "voice_end_s": 7.406666666666667,
       "text": "Una función no lineal no cumple, en general, el principio de superposición.",
@@ -36,71 +36,131 @@
     },
     {
       "cue": 3,
+      "scene": 1,
+      "first_frame": 226,
+      "last_frame_exclusive": 383,
+      "voice_start_s": 7.593333333333333,
+      "voice_end_s": 12.533333333333333,
+      "text": "En control, un modelo lineal nos facilita analizar la respuesta cerca del punto de operación.",
+      "sha256": "142b9c61e58e85d29908a69988f07f5019862286d51b6724f19105fe6749ff05"
+    },
+    {
+      "cue": 4,
       "scene": 2,
-      "first_frame": 229,
-      "last_frame_exclusive": 378,
-      "voice_start_s": 7.693333333333333,
-      "voice_end_s": 12.373333333333335,
+      "first_frame": 383,
+      "last_frame_exclusive": 529,
+      "voice_start_s": 12.826666666666668,
+      "voice_end_s": 17.506666666666668,
       "text": "Elegimos un punto nominal: equis igual a dos, cuya salida vale cuatro.",
       "sha256": "f4e56ce1235359b5f62196d5b49651850768a7db352304f6f680bd9081154148"
     },
     {
-      "cue": 4,
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 529,
+      "last_frame_exclusive": 647,
+      "voice_start_s": 17.69333333333333,
+      "voice_end_s": 21.333333333333332,
+      "text": "La perturbación es el valor de la entrada menos su valor nominal.",
+      "sha256": "664df8b07936bfa7eb46b7005e0496cb92f37ff646a8c91c5840cd0c1ee2e1fb"
+    },
+    {
+      "cue": 6,
       "scene": 3,
-      "first_frame": 378,
-      "last_frame_exclusive": 489,
-      "voice_start_s": 12.66,
-      "voice_end_s": 16.18,
+      "first_frame": 647,
+      "last_frame_exclusive": 758,
+      "voice_start_s": 21.626666666666665,
+      "voice_end_s": 25.14666666666667,
       "text": "La recta tangente usa el valor de la función y su pendiente.",
       "sha256": "4976d02c879592617a393a25a8e5ec43d0230da8d989353d7afebd5df60dc617"
     },
     {
-      "cue": 5,
+      "cue": 7,
       "scene": 3,
-      "first_frame": 489,
-      "last_frame_exclusive": 619,
-      "voice_start_s": 16.36,
-      "voice_end_s": 20.4,
+      "first_frame": 758,
+      "last_frame_exclusive": 884,
+      "voice_start_s": 25.326666666666664,
+      "voice_end_s": 29.366666666666667,
       "text": "La derivada de equis al cuadrado es dos equis; en dos vale cuatro.",
       "sha256": "b468f3092addd0bfeb20caa76faf72886a631e582ae50224bb38d834e8ecfc3c"
     },
     {
-      "cue": 6,
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 884,
+      "last_frame_exclusive": 1020,
+      "voice_start_s": 29.526666666666664,
+      "voice_end_s": 33.70666666666666,
+      "text": "La aproximación suma el valor nominal al producto de la derivada por la perturbación.",
+      "sha256": "b4ab8f1d7f66a2094511033559b014238007aba2823b17e64e9f170772416ae1"
+    },
+    {
+      "cue": 9,
       "scene": 4,
-      "first_frame": 619,
-      "last_frame_exclusive": 717,
-      "voice_start_s": 20.69333333333333,
-      "voice_end_s": 23.793333333333333,
+      "first_frame": 1020,
+      "last_frame_exclusive": 1118,
+      "voice_start_s": 34.06,
+      "voice_end_s": 37.16,
       "text": "En dos coma uno, la aproximación da cuatro coma cuatro.",
       "sha256": "f2496a21575d37f7832889e52bd63d3bef132d9f116c98aea70336310efe75e4"
     },
     {
-      "cue": 7,
+      "cue": 10,
       "scene": 4,
-      "first_frame": 717,
-      "last_frame_exclusive": 871,
-      "voice_start_s": 23.959999999999997,
-      "voice_end_s": 28.799999999999997,
+      "first_frame": 1118,
+      "last_frame_exclusive": 1268,
+      "voice_start_s": 37.32666666666667,
+      "voice_end_s": 42.166666666666664,
       "text": "La curva vale cuatro coma cuarenta y uno. El error es cero coma cero uno.",
       "sha256": "e20ec2bfed3e63dd1cc8800a5c89ef76969304e5bba89da615eff7535e435a1f"
     },
     {
-      "cue": 8,
+      "cue": 11,
+      "scene": 4,
+      "first_frame": 1268,
+      "last_frame_exclusive": 1411,
+      "voice_start_s": 42.32666666666667,
+      "voice_end_s": 46.806666666666665,
+      "text": "La diferencia entre la curva y la recta es el error de aproximación.",
+      "sha256": "d03b3632693626df7144678a41ebe5c820e4cfadfa36f2e2aa077ce00851d316"
+    },
+    {
+      "cue": 12,
       "scene": 5,
-      "first_frame": 871,
-      "last_frame_exclusive": 957,
-      "voice_start_s": 29.093333333333334,
-      "voice_end_s": 31.793333333333337,
+      "first_frame": 1411,
+      "last_frame_exclusive": 1497,
+      "voice_start_s": 47.093333333333334,
+      "voice_end_s": 49.79333333333333,
       "text": "El error crece con el cuadrado de la perturbación.",
       "sha256": "0bda3cf3037fca8c19682767a1e23c156be05b18d4ef345546330a8dc20a1425"
     },
     {
-      "cue": 9,
+      "cue": 13,
       "scene": 5,
-      "first_frame": 957,
-      "last_frame_exclusive": 1130,
-      "voice_start_s": 31.959999999999997,
-      "voice_end_s": 37.44,
+      "first_frame": 1497,
+      "last_frame_exclusive": 1660,
+      "voice_start_s": 49.96,
+      "voice_end_s": 55.22,
+      "text": "Para esta función, si la perturbación aumenta diez veces, el error aumenta cien veces.",
+      "sha256": "ddcb57eddb1d3a0be1a06530636728f7c241d147f695b32bb36f6cdc25af472a"
+    },
+    {
+      "cue": 14,
+      "scene": 5,
+      "first_frame": 1660,
+      "last_frame_exclusive": 1851,
+      "voice_start_s": 55.39333333333334,
+      "voice_end_s": 61.57333333333334,
+      "text": "Si admitimos un error de una centésima, la magnitud de la perturbación no debe superar una décima.",
+      "sha256": "cc9e00c87236c18f2a4701547e586baf4ee5d8e656e47b542cba73896ab1fd35"
+    },
+    {
+      "cue": 15,
+      "scene": 5,
+      "first_frame": 1851,
+      "last_frame_exclusive": 2024,
+      "voice_start_s": 61.760000000000005,
+      "voice_end_s": 67.24000000000001,
       "text": "La aproximación es local: su validez depende de la tolerancia que necesitamos.",
       "sha256": "2f86328b6cd628bfd5f5f7d1329862d414f918b0c54ca74ba8e623efe3a746c6"
     }
@@ -117,7 +177,7 @@
     },
     {
       "first_frame": 74,
-      "last_frame_exclusive": 229,
+      "last_frame_exclusive": 226,
       "lines": [
         "Una función no lineal no cumple,",
         "en general, el principio de superposición."
@@ -125,67 +185,153 @@
       "cue": 2
     },
     {
-      "first_frame": 229,
-      "last_frame_exclusive": 378,
+      "first_frame": 226,
+      "last_frame_exclusive": 311,
       "lines": [
-        "Elegimos un punto nominal: equis",
-        "igual a dos, cuya salida vale cuatro."
+        "En control,",
+        "un modelo lineal nos facilita analizar"
       ],
       "cue": 3
     },
     {
-      "first_frame": 378,
-      "last_frame_exclusive": 489,
+      "first_frame": 311,
+      "last_frame_exclusive": 383,
       "lines": [
-        "La recta tangente usa el valor",
-        "de la función y su pendiente."
+        "la respuesta cerca del punto de operación."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 383,
+      "last_frame_exclusive": 529,
+      "lines": [
+        "Elegimos un punto nominal: equis",
+        "igual a dos, cuya salida vale cuatro."
       ],
       "cue": 4
     },
     {
-      "first_frame": 489,
-      "last_frame_exclusive": 619,
+      "first_frame": 529,
+      "last_frame_exclusive": 647,
       "lines": [
-        "La derivada de equis al cuadrado",
-        "es dos equis; en dos vale cuatro."
+        "La perturbación es el valor",
+        "de la entrada menos su valor nominal."
       ],
       "cue": 5
     },
     {
-      "first_frame": 619,
-      "last_frame_exclusive": 717,
+      "first_frame": 647,
+      "last_frame_exclusive": 758,
       "lines": [
-        "En dos coma uno,",
-        "la aproximación da cuatro coma cuatro."
+        "La recta tangente usa el valor",
+        "de la función y su pendiente."
       ],
       "cue": 6
     },
     {
-      "first_frame": 717,
-      "last_frame_exclusive": 871,
+      "first_frame": 758,
+      "last_frame_exclusive": 884,
       "lines": [
-        "La curva vale cuatro coma cuarenta y uno.",
-        "El error es cero coma cero uno."
+        "La derivada de equis al cuadrado",
+        "es dos equis; en dos vale cuatro."
       ],
       "cue": 7
     },
     {
-      "first_frame": 871,
-      "last_frame_exclusive": 957,
+      "first_frame": 884,
+      "last_frame_exclusive": 949,
       "lines": [
-        "El error crece con el cuadrado",
-        "de la perturbación."
+        "La aproximación suma el valor nominal al"
       ],
       "cue": 8
     },
     {
-      "first_frame": 957,
-      "last_frame_exclusive": 1130,
+      "first_frame": 949,
+      "last_frame_exclusive": 1020,
+      "lines": [
+        "producto de la derivada",
+        "por la perturbación."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1020,
+      "last_frame_exclusive": 1118,
+      "lines": [
+        "En dos coma uno,",
+        "la aproximación da cuatro coma cuatro."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1118,
+      "last_frame_exclusive": 1268,
+      "lines": [
+        "La curva vale cuatro coma cuarenta y uno.",
+        "El error es cero coma cero uno."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1268,
+      "last_frame_exclusive": 1411,
+      "lines": [
+        "La diferencia entre la curva",
+        "y la recta es el error de aproximación."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1411,
+      "last_frame_exclusive": 1497,
+      "lines": [
+        "El error crece con el cuadrado",
+        "de la perturbación."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1497,
+      "last_frame_exclusive": 1583,
+      "lines": [
+        "Para esta función,",
+        "si la perturbación aumenta"
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1583,
+      "last_frame_exclusive": 1660,
+      "lines": [
+        "diez veces, el error aumenta cien veces."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1660,
+      "last_frame_exclusive": 1737,
+      "lines": [
+        "Si admitimos un error de una centésima,"
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1737,
+      "last_frame_exclusive": 1851,
+      "lines": [
+        "la magnitud de la perturbación",
+        "no debe superar una décima."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1851,
+      "last_frame_exclusive": 2024,
       "lines": [
         "La aproximación es local: su validez",
         "depende de la tolerancia que necesitamos."
       ],
-      "cue": 9
+      "cue": 15
     }
   ]
 }

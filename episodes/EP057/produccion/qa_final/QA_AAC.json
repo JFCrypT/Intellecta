@@ -8,49 +8,86 @@
   {
     "cue": 2,
     "expected": "Una función no lineal no cumple, en general, el principio de superposición.",
-    "small": "Una función no lineal no cumple, en general el principio de superposición.",
+    "small": "Una función no lineal no cumple. En general, el principio de superposición.",
     "pass": true
   },
   {
     "cue": 3,
-    "expected": "Elegimos un punto nominal: equis igual a dos, cuya salida vale cuatro.",
-    "small": "Elegimos un punto nominal, x igual a 2 cuya salida vale 4.",
-    "pass": true
+    "expected": "En control, un modelo lineal nos facilita analizar la respuesta cerca del punto de operación.",
+    "small": "En control, un modelo lineal lo facilita analizar la respuesta cerca del punto de operación.",
+    "pass": true,
+    "medium": "En Control, un modelo lineal nos facilita analizar la respuesta cerca del punto de operación."
   },
   {
     "cue": 4,
+    "expected": "Elegimos un punto nominal: equis igual a dos, cuya salida vale cuatro.",
+    "small": "Elegimos un punto nominal x igual a 2 cuya salida vale 4.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "La perturbación es el valor de la entrada menos su valor nominal.",
+    "small": "La perturbación es el valor de la entrada menos su valor nominal.",
+    "pass": true
+  },
+  {
+    "cue": 6,
     "expected": "La recta tangente usa el valor de la función y su pendiente.",
     "small": "La recta tangente usa el valor de la función y su pendiente.",
     "pass": true
   },
   {
-    "cue": 5,
+    "cue": 7,
     "expected": "La derivada de equis al cuadrado es dos equis; en dos vale cuatro.",
     "small": "La derivada de x al cuadrado es 2x, en 2 vale 4.",
     "pass": true
   },
   {
-    "cue": 6,
+    "cue": 8,
+    "expected": "La aproximación suma el valor nominal al producto de la derivada por la perturbación.",
+    "small": "La aproximación suma el valor nominal al producto de la derivada por la perturbación.",
+    "pass": true
+  },
+  {
+    "cue": 9,
     "expected": "En dos coma uno, la aproximación da cuatro coma cuatro.",
     "small": "En 2,1 la aproximación da 4,4.",
     "pass": true
   },
   {
-    "cue": 7,
+    "cue": 10,
     "expected": "La curva vale cuatro coma cuarenta y uno. El error es cero coma cero uno.",
-    "small": "La curva vale 4,41. El error es 0,01.",
+    "small": "La curva vale 4,41, el error es 0,01.",
     "pass": true
   },
   {
-    "cue": 8,
+    "cue": 11,
+    "expected": "La diferencia entre la curva y la recta es el error de aproximación.",
+    "small": "La diferencia entre la curva y la recta es el error de aproximación.",
+    "pass": true
+  },
+  {
+    "cue": 12,
     "expected": "El error crece con el cuadrado de la perturbación.",
     "small": "El error crece con el cuadrado de la perturbación.",
     "pass": true
   },
   {
-    "cue": 9,
+    "cue": 13,
+    "expected": "Para esta función, si la perturbación aumenta diez veces, el error aumenta cien veces.",
+    "small": "Para esta función, si la perturbación aumenta 10 veces, el error aumenta 100 veces.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "Si admitimos un error de una centésima, la magnitud de la perturbación no debe superar una décima.",
+    "small": "Si admitimos un error de una centésima, la magnitud de la perturbación no debe superar una décima.",
+    "pass": true
+  },
+  {
+    "cue": 15,
     "expected": "La aproximación es local: su validez depende de la tolerancia que necesitamos.",
-    "small": "La aproximación es local. Su validez depende de la tolerancia que necesitamos.",
+    "small": "La aproximación es local, su validez depende de la tolerancia que necesitamos.",
     "pass": true
   }
 ]
