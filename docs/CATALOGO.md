@@ -4,6 +4,8 @@
 
 ## Orden vigente (3 videos + 1 ficha)
 
+[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. El orden de los ciclos no cambia.
+
 Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013, EP037, EP012 y los CS ya archivados. Los ciclos posteriores son:
 
 | Ciclo | Videos en orden | Cheat sheet | Estado |

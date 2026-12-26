@@ -1,6 +1,6 @@
 # Decisiones vigentes del propietario
 
-Corte: 25/12/2026, 18:40 AR. Este archivo resume únicamente decisiones en vigor. [Bitácora](BITACORA.md) contiene acontecimientos e investigación histórica.
+Corte: 26/12/2026, 00:03 AR. Este archivo resume únicamente decisiones en vigor. [Bitácora](BITACORA.md) contiene acontecimientos e investigación histórica.
 
 | Ámbito | Decisión actual |
 |---|---|
@@ -14,7 +14,8 @@ Corte: 25/12/2026, 18:40 AR. Este archivo resume únicamente decisiones en vigor
 | Duración | Normal 60–90 s (menor si completo), máximo preferido 120 s cuando justificado. EP037 largo se conserva. |
 | QA | Aprobación visual previa por versión; QA final autónomo con fuentes fiables, material estudiado cuando aplica, pruebas teóricas/prácticas y audiovisuales. No pedir aprobación rutinaria después de la visual. |
 | Diseño didáctico | Títulos, definiciones, fórmulas, ejemplos y código central donde corresponde; diferencias precisas, esquemas legibles, hook/rehook sin engaño; no mencionar cátedra o institución. |
-| Cadencia y orden | Tres videos + una ficha. Producción final secuencial, fotogramas en tandas permitidos. Plan 55 videos/22 CS; EP029 descartado temporalmente. |
+| Cadencia y orden | Tres videos + una ficha, orden inalterado. Producción final secuencial hasta QA y respaldo privado; distribución desacoplada con reserva móvil de 4–8 piezas. Plan 55 videos/22 CS; EP029 descartado temporalmente. |
+| Calendario | 15 días, 26/12 a 09/01; 43 piezas, 2–3 posts por día por red, horarios iniciales 12:30/18:30/21:30 AR. Revisión cada tres días según métricas; [calendario](CALENDARIO_PUBLICACION.md). |
 | Aprobaciones pendientes | V3.0, FEM v1.0 y autovalores/cónicas v1.1 aprobados para su turno; no reinterpretar versiones descartadas como vigentes. |
 | Captions | Gancho, explicación, pregunta y hashtags; en videos línea Música: título y autor. No texto Créditos/voz sintética/CC BY por rutina; respetar requisitos de licencia y etiqueta IA. |
 | Drive | Archivo privado individual por ID al verificar las dos publicaciones; ZIP históricos no se repiten. Git solo código, documentos y marca. |

@@ -8,7 +8,7 @@
 - Ninguna credencial en Git; secretos en almacenes autorizados.
 - Costo incremental cero durante el piloto, con bloqueo efectivo de cargos.
 - Ante un filtro crítico pendiente, cuarentena; no se reduce el umbral de calidad.
-- Un episodio activo por vez; aprobación y conciliación por destino antes de elegir el siguiente. Entregas privadas por lote de cinco, separadas de publicación.
+- Un episodio en producción final por vez; QA PASS y checkpoint privado antes del siguiente. Reserva móvil de 4–8 piezas para distribución secuencial en ambos destinos; conciliar y archivar antes de publicar la siguiente. Archivo privado individual en Drive, sin ZIP rutinario.
 
 ## Componentes y contratos
 

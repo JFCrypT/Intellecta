@@ -8,6 +8,9 @@ Corte de verificación: **25/12/2026, 21:23 AR**. El lanzamiento inaugural ya es
 | Cheat sheets | 11 | 22 | 11 |
 | Total | 34 (44 %) | 77 | 43 |
 
+## Producción y distribución
+- 26/12 00:03 AR: calendario de 15 días aprobado; [plan de publicación](CALENDARIO_PUBLICACION.md). Reserva todavía sin piezas finales verificadas en este corte. EP052 en producción, no publicado. Los contadores de cierre no cambian.
+
 ## Pieza activa y siguiente ciclo
 - EP024 (Lean y verificación formal) cerrado: [Instagram](https://www.instagram.com/reel/DhYcmJlvUqf/) · [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723316698115312914). QA final y archivo individual verificados.
 - CS008 (Compuertas lógicas v2.0) cerrado: [Instagram](https://www.instagram.com/p/DhY05FHhuX5/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723368470884125973) (Everyone tras revisión) verificados. Tres láminas sin música, archivos Drive 3/3 verificados; QA 24/24 y universalidad NAND/NOR PASS.
