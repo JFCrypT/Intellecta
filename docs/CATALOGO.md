@@ -1,6 +1,6 @@
 # Catálogo de videos e itinerario de producción
 
-**Plan:** 61 videos activos (24 publicados, 37 pendientes al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
+**Plan:** 61 videos activos (26 publicados, 35 pendientes al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
 ## Orden vigente (3 videos + 1 ficha)
 
@@ -15,7 +15,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 3 | EP009 PWM → EP019 IT vs. OT → EP020 Complejidad de OT | CS007 | Cerrado |
 | 4 | EP022 SCADA → EP023 Infraestructuras críticas → EP024 IA y verificación formal | CS008 | Cerrado |
 | 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | Ciclo FEM cerrado en ambas redes y Drive |
-| 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo completo QA final PASS; cuatro piezas en reserva |
+| 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo completo QA final PASS; EP057 publicado y tres piezas en reserva |
 | 7 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | En espera de turno |
 | 8 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy | CS024 | Fotogramas v1.1 aprobados, QA teórica PASS, producción final pendiente |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
@@ -88,7 +88,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP054](AUTOVALORES_CICLO_20261225.md) | Álgebra lineal | Autovalores y autovectores: interpretación geométrica | Imagen del círculo por A, direcciones propias, signos y normalización, rotación 90° | Fotogramas aprobados; producción final y QA pendientes |
 | [EP055](AUTOVALORES_CICLO_20261225.md) | Álgebra lineal | Cálculo de autovalores y autovectores | Ecuación característica, sistemas homogéneos, diagonalización, ejemplo repetido, NumPy y Octave | Fotogramas aprobados; producción final y QA pendientes |
 | [EP056](AUTOVALORES_CICLO_20261225.md) | Geometría analítica | Rotación de cónicas por autovectores | Formas cuadráticas, eliminación de xy, elipse, hipérbola y parábola; gráficos comparados | Fotogramas aprobados; producción final y QA pendientes |
-| [EP057](../episodes/EP057/) | Control | Linealización mediante Taylor | Punto de operación, recta tangente y error | v1.1 ampliada, 67,47 s, QA final PASS, reserva; breve retirado |
+| [EP057](../episodes/EP057/) | Control | Linealización mediante Taylor | Punto de operación, recta tangente y error | v1.1 ampliada, 67,47 s, QA final PASS, publicado en ambas redes; breve retirado |
 | [EP058](../episodes/EP058/) | Control | Jacobianos y espacio de estados | A, B, C, D, ejemplo de dos estados | QA final PASS, 76,33 s, en reserva |
 | [EP059](../episodes/EP059/) | Control | Péndulo invertido: modelo local | Pivote fijo, seno, comparación de modelos y estabilidad | QA final PASS, 74,07 s en reserva |
 | [EP060](../episodes/EP060/) | Computación cuántica | Bit vs qubit | Amplitudes complejas, superposición y Born | Fotogramas v1.1 aprobados; QA final pendiente |
