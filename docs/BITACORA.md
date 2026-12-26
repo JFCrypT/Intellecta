@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**26/12/2026, 10:34 AR — EP057 Taylor v1.1 ampliado en reserva:** 67,4667 s, 5/5 fotogramas aprobados intactos, 15/15 ASR WAV/AAC, seis explicaciones nuevas, ejemplo de tolerancia 0,01 ⇒ |Δx|≤0,1 propio de la parábola f=x². Curva de Luz original, 22 dB. SHA MP4 1fcdb465992687e6201bece184b3d49d8fc0e88c11d06f0efdd683d9f8c8d1f2, 2130937 bytes; respaldo privado recuperado byte a byte. Versión breve anterior retirada definitivamente, no publicar. 35/85 cerradas, reserva 5/8. EP059 sigue, después CS023.
+
 **26/12/2026, 10:27 AR — EP058 Jacobianos en reserva:** narración completa de 76,3333 s, 5/5 fotogramas aprobados intactos, 17/17 ASR WAV/AAC, música original Vector Nocturno, 22 dB. SHA MP4 7321b6bcf16fc4c919f8166c238302c8e108eb3321427730c320d09383dfd28b, 2267406 bytes; respaldo privado recuperado byte a byte. 35/85 cerradas, reserva 4/8. EP057 candidato breve sigue retirado, ampliación en curso; no iniciar EP059 antes de su QA.
 
 **26/12/2026, 10:00 AR — corrección editorial:** José confirmó que la estrategia externa debe adaptarse a Intellecta; aplicar estructura gancho/problema/desarrollo/solución/cierre, no objetivo de 30–45 s. Candidato EP057 de 37,6667 s retirado de reserva (no publicado). Ampliar narración y ejemplos sobre los mismos fotogramas, verificar QA nuevo y conservar trabajo EP058 ya en curso. Reservas vigentes 3/8, publicaciones FEM no cambian.

@@ -41,7 +41,7 @@ def normalize(s):
  s=re.sub(r"\b(?:poason|poison|poisson|poasonn)\b","poisson",s)
  s=re.sub(r"\b(?:niutons|niu tons|niutones|newton)\b","newtons",s)
  s=re.sub(r"\b(?:juk|huk|hook)\b","hooke",s)
- s=re.sub(r"\b1000\b","mil",s)
+ s=re.sub(r"\b1000\b","mil",s);s=re.sub(r"\b100\b","cien",s)
  s=re.sub(r"\b(?:mpa)\b","megapascales",s)
  s=re.sub(r"\b30\b","treinta",s)
  s=re.sub(r"\b(?:paiton|payton|piton)\b","python",s)

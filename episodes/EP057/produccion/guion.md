@@ -1,21 +1,21 @@
-# LINEALIZACIÓN MEDIANTE TAYLOR
+# Linealización mediante Taylor — narración final ampliada
 
-1. ¿Por qué linealizar?
+## Escena 1
 
-¿Podemos estudiar una curva usando una recta? En un sistema no lineal no se cumple, en general, el principio de superposición.
+¿Podemos estudiar una curva usando una recta? Una función no lineal no cumple, en general, el principio de superposición. En control, un modelo lineal nos facilita analizar la respuesta cerca del punto de operación.
 
-2. Punto de operación
+## Escena 2
 
-Elegimos como punto de operación equis igual a dos. La salida nominal vale cuatro.
+Elegimos un punto nominal: equis igual a dos, cuya salida vale cuatro. La perturbación es el valor de la entrada menos su valor nominal.
 
-3. Taylor de primer orden
+## Escena 3
 
-La serie de Taylor nos permite reemplazar localmente la curva por su tangente. Conservamos el valor nominal y la derivada de primer orden.
+La recta tangente usa el valor de la función y su pendiente. La derivada de equis al cuadrado es dos equis; en dos vale cuatro. La aproximación suma el valor nominal al producto de la derivada por la perturbación.
 
-4. Ejemplo calculado
+## Escena 4
 
-Para equis al cuadrado, la pendiente en dos vale cuatro. Si equis vale dos coma uno, la aproximación da cuatro coma cuatro y la curva cuatro coma cuarenta y uno.
+En dos coma uno, la aproximación da cuatro coma cuatro. La curva vale cuatro coma cuarenta y uno. El error es cero coma cero uno. La diferencia entre la curva y la recta es el error de aproximación.
 
-5. Alcance de la aproximación
+## Escena 5
 
-Pero si nos alejamos un entero del punto nominal, el error vale uno. La aproximación depende de la distancia al punto y de la tolerancia que necesitamos.
+El error crece con el cuadrado de la perturbación. Para esta función, si la perturbación aumenta diez veces, el error aumenta cien veces. Si admitimos un error de una centésima, la magnitud de la perturbación no debe superar una décima. La aproximación es local: su validez depende de la tolerancia que necesitamos.

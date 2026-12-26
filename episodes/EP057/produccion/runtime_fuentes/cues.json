@@ -10,9 +10,19 @@
     "spoken": "Una función no lineal no cumple, en general, el principio de superposición."
   },
   {
+    "scene": 1,
+    "text": "En control, un modelo lineal nos facilita analizar la respuesta cerca del punto de operación.",
+    "spoken": "En control, un modelo lineal nos facilita analizar la respuesta cerca del punto de operación."
+  },
+  {
     "scene": 2,
     "text": "Elegimos un punto nominal: equis igual a dos, cuya salida vale cuatro.",
     "spoken": "Elegimos un punto nominal: equis igual a dos, cuya salida vale cuatro."
+  },
+  {
+    "scene": 2,
+    "text": "La perturbación es el valor de la entrada menos su valor nominal.",
+    "spoken": "La perturbación es el valor de la entrada menos su valor nominal."
   },
   {
     "scene": 3,
@@ -25,6 +35,11 @@
     "spoken": "La derivada de equis al cuadrado es dos equis; en dos vale cuatro."
   },
   {
+    "scene": 3,
+    "text": "La aproximación suma el valor nominal al producto de la derivada por la perturbación.",
+    "spoken": "La aproximación suma el valor nominal al producto de la derivada por la perturbación."
+  },
+  {
     "scene": 4,
     "text": "En dos coma uno, la aproximación da cuatro coma cuatro.",
     "spoken": "En dos coma uno, la aproximación da cuatro coma cuatro."
@@ -35,9 +50,24 @@
     "spoken": "La curva vale cuatro coma cuarenta y uno. El error es cero coma cero uno."
   },
   {
+    "scene": 4,
+    "text": "La diferencia entre la curva y la recta es el error de aproximación.",
+    "spoken": "La diferencia entre la curva y la recta es el error de aproximación."
+  },
+  {
     "scene": 5,
     "text": "El error crece con el cuadrado de la perturbación.",
     "spoken": "El error crece con el cuadrado de la perturbación."
+  },
+  {
+    "scene": 5,
+    "text": "Para esta función, si la perturbación aumenta diez veces, el error aumenta cien veces.",
+    "spoken": "Para esta función, si la perturbación aumenta diez veces, el error aumenta cien veces."
+  },
+  {
+    "scene": 5,
+    "text": "Si admitimos un error de una centésima, la magnitud de la perturbación no debe superar una décima.",
+    "spoken": "Si admitimos un error de una centésima, la magnitud de la perturbación no debe superar una décima."
   },
   {
     "scene": 5,

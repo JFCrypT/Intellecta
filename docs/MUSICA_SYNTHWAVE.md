@@ -1,6 +1,6 @@
 # Catálogo musical synthwave
 
-**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Doce títulos publicados (diez externos históricos y dos composiciones originales de Intellecta), tres originales adicionales mezclados y reservados para EP053/EP025/EP058 y Curva de Luz en revisión para EP057, y 21 candidatas sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
+**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Doce títulos publicados (diez externos históricos y dos composiciones originales de Intellecta), cuatro originales adicionales mezclados y reservados para EP053/EP025/EP057/EP058, y 21 candidatas sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
 
 **Histórico 25/12/2026, 18:00 AR:** se verificó el inventario de 10 fichas, 20 enlaces y 61 PNG privados y se documentó la limitación de Meta. Esta investigación se cerró a las 18:40 sin cambios en los originales; no bloquea CS008. Ver `docs/REGULARIZACION_MUSICAL_CS.md`.
 
@@ -149,3 +149,7 @@ Composición original instrumental Intellecta, 104 BPM semilla5709, sin muestras
 ## EP058 · Vector Nocturno (reserva)
 
 Composición original instrumental Intellecta, 118 BPM, semilla 5817, sin muestras externas. Intervalo 0–76,3333 s; SHA-256 pista mezclada `1a31e47543ab82cfe8bfef04e04e41be418c7c7edd223294875ba9a9973acb3f`, voz:música 22 dB, mínimo por cue 19,94 dB, −1,94 dBTP. QA objetivo y ASR, no escucha humana; no repetir. [QA final](../episodes/EP058/produccion/QA_FINAL_EP058.md).
+
+## EP057 v1.1 · Curva de Luz (reserva vigente)
+
+Composición original instrumental Intellecta, 104 BPM, semilla 5709, sin muestras externas. Sustituye mezcla breve histórica nunca publicada: intervalo 0–67,4667 s; SHA-256 pista mezclada `6475690dea9450561bcd806cb96414ba80b904f49beb67486c1c233e26654675`, voz:música 22 dB, mínimo por cue 21,20 dB, −1,94 dBTP. QA objetivo y ASR, no escucha humana; no repetir. [QA final](../episodes/EP057/produccion/QA_FINAL_EP057.md).
