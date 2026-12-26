@@ -1,0 +1,7 @@
+# QA final CS021 — Método de elementos finitos
+
+**PASS, 26/12/2026 AR:** cuatro láminas v1.0 aprobadas, PNG 1080×1350, orden 01–04. Regeneradas con los requisitos fijados y fuentes Inter; 4/4 SHA-256 exactos frente a docs/APROBACION_VISUAL_FEM_20261225_v1.json y cotejo de píxeles al PDF aprobado (páginas 20–23). Revisión visual: títulos, fórmulas, subíndices, unidades, ejemplos, márgenes, marca y numeración. Sin música, sin video.
+
+Teoría según [QA FEM](../../docs/QA_TEORICA_FEM_20261225.md): forma débil Poisson con términos de borde nulos (pruebas H¹₀), base lineal de partición unitaria, matriz y carga, reducción de grados de libertad, barra axial elástica y conducción estacionaria. Independientemente contrastado en [EP052](../../episodes/EP052/produccion/QA_FINAL_EP052.md) y [EP053](../../episodes/EP053/produccion/QA_FINAL_EP053.md): desplazamientos, tensiones y reacción; convergencia de cinco mallas, valores nodales y error entre nodos. Los resultados térmicos son del caso particular mostrado. Fuentes: [MIT OCW Bathe](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-3/), [DOLFINx Poisson](https://jsdokken.com/dolfinx-tutorial/chapter1/fundamentals.html).
+
+Reserva privada de cuatro PNG recuperada byte a byte; publicar en ambas redes en el turno del calendario (26/12 21:30 AR) tras cierre de EP053; archivo Drive definitivo pendiente de recepción pública. No subir PNG a Git.

@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**26/12/2026, 00:41 AR — EP053 y CS021 en reserva:** EP053 66,5667 s, 7/7 fotogramas exactos, AAC ASR 14/14 y 5 mallas de conducción verificadas; Calor de Neón, composición original. CS021 4/4 PNG exactos y QA final PASS. Los dos MP4 y los cuatro PNG del ciclo se recuperaron byte a byte en reserva privada. No se publicaron anticipadamente; próximas ventanas hoy 12:30, 18:30 y 21:30. 34/77 cierres, 3 piezas listas en reserva. Próxima producción EP025.
+
 **26/12/2026, 00:18 AR — EP052 en reserva:** QA final PASS, 66,2667 s, 6/6 fotogramas exactos, AAC 14/14, 16 subtítulos, 22 dB voz:música. Pista original Órbita de Acero. MP4 2184852 bytes SHA 5291fd9f619c7bb065021d3949bec2b20c890755d27c3e83bbbe01ebf3ca58c3 recuperado byte a byte desde reserva privada. No publicado ni archivado en Drive aún. Próxima producción EP053; publicación EP052 12:30 AR, sin modificar contadores.
 
 **26/12/2026, 00:03 AR — plan de distribución aprobado:** José autorizó 15 días, 26/12–09/01, 2–3 publicaciones diarias por red y producción distribuida con reserva móvil de 1–2 ciclos. 43 piezas pendientes, sin renumerar ni duplicar. Automatización ajustada a cinco ventanas flexibles; evitar uso innecesario, no comprar créditos. Cuenta de piezas cerradas sin cambio. Ver [calendario](CALENDARIO_PUBLICACION.md).

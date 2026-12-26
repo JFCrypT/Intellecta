@@ -24,7 +24,7 @@
 | [CS018](../cheatsheets/CS018/) | Scilab y Xcos | Diagramas por bloques, simulación de un lazo y equivalencia práctica como alternativa a Simulink. | Publicado |
 | [CS019](../cheatsheets/CS019/) | Lean 4 | Programación funcional, teoremas, tácticas, inducción y comprobación formal incluidas pruebas incompletas. | Publicado |
 | [CS020](../cheatsheets/CS020/) | Integración numérica | Rectángulos (izquierdo/derecho), trapecio y Simpson 1/3; reglas simples y compuestas, hipótesis, error y costo; integración digital con muestras. | Aprobado visualmente; QA final y publicación en su turno |
-| [CS021](FEM_CICLO_20261225.md) | Método de elementos finitos (FEM) | Forma débil, base P1, matriz y carga, ensamblaje, barra axial, conducción y convergencia; 4 láminas v1.0 aprobadas; QA teórica PASS; cierre del ciclo EP051→EP052→EP053. | Aprobado visualmente; QA final y publicación en su turno |
+| [CS021](../cheatsheets/CS021/QA_FINAL_CS021.md) | Método de elementos finitos (FEM) | Forma débil, base P1, matriz y carga, ensamblaje, barra axial, conducción y convergencia; 4 láminas v1.0 aprobadas; QA final PASS; cierre del ciclo EP051→EP052→EP053. | 4 PNG exactos en reserva; publicación pendiente |
 | [CS022](AUTOVALORES_CICLO_20261225.md) | Autovalores, autovectores y rotación de cónicas | 5 láminas: definiciones, ecuación característica, cálculo y diagonalización, transformación de ejes, ejemplos y comparación gráfica de elipse, hipérbola y parábola. | Aprobado visualmente; QA final y publicación en su turno |
 
 ## Orden pendiente

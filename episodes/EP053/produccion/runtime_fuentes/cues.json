@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo calculás la temperatura de una barra que genera calor por dentro?",
+    "spoken": "¿Cómo calculás la temperatura de una barra que genera calor por dentro?"
+  },
+  {
+    "scene": 1,
+    "text": "Ambos extremos están a veinte grados y la conducción está en régimen estacionario.",
+    "spoken": "Ambos extremos están a veinte grados y la conducción está en régimen estacionario."
+  },
+  {
+    "scene": 2,
+    "text": "Dividimos la barra en elementos lineales. La matriz local depende de la conductividad y la longitud.",
+    "spoken": "Dividimos la barra en elementos lineales. La matriz local depende de la conductividad y la longitud."
+  },
+  {
+    "scene": 2,
+    "text": "La fuente uniforme de calor aporta la misma carga a cada nodo del elemento.",
+    "spoken": "La fuente uniforme de calor aporta la misma carga a cada nodo del elemento."
+  },
+  {
+    "scene": 3,
+    "text": "En Python, creamos la matriz global y el vector de cargas con NumPy.",
+    "spoken": "En Paiton, creamos la matriz global y el vector de cargas con Nam Pai."
+  },
+  {
+    "scene": 3,
+    "text": "Recorremos los elementos y acumulamos sus contribuciones en los índices correspondientes.",
+    "spoken": "Recorremos los elementos y acumulamos sus contribuciones en los índices correspondientes."
+  },
+  {
+    "scene": 4,
+    "text": "Imponemos las temperaturas de borde y separamos los nodos libres de los conocidos.",
+    "spoken": "Imponemos las temperaturas de borde y separamos los nodos libres de los conocidos."
+  },
+  {
+    "scene": 4,
+    "text": "Resolvemos el sistema lineal reducido y calculamos la temperatura de cada nodo.",
+    "spoken": "Resolvemos el sistema lineal reducido y calculamos la temperatura de cada nodo."
+  },
+  {
+    "scene": 5,
+    "text": "En este ejemplo, la solución exacta es una parábola con máximo de treinta grados.",
+    "spoken": "En este ejemplo, la solución exacta es una parábola con máximo de treinta grados."
+  },
+  {
+    "scene": 5,
+    "text": "En cada nodo obtenemos el valor exacto, y entre nodos una aproximación lineal.",
+    "spoken": "En cada nodo obtenemos el valor exacto, y entre nodos una aproximación lineal."
+  },
+  {
+    "scene": 6,
+    "text": "¿Cuánto disminuye el error al duplicar el número de elementos?",
+    "spoken": "¿Cuánto disminuye el error al duplicar el número de elementos?"
+  },
+  {
+    "scene": 6,
+    "text": "Con la mitad del paso, obtenemos la cuarta parte del error máximo.",
+    "spoken": "Con la mitad del paso, obtenemos la cuarta parte del error máximo."
+  },
+  {
+    "scene": 7,
+    "text": "En dos dimensiones usamos una malla, por ejemplo de triángulos, para una placa o disipador.",
+    "spoken": "En dos dimensiones usamos una malla, por ejemplo de triángulos, para una placa o disipador."
+  },
+  {
+    "scene": 7,
+    "text": "La idea es la misma: material, fuente, condiciones de borde y control del error.",
+    "spoken": "La idea es la misma: material, fuente, condiciones de borde y control del error."
+  }
+]
