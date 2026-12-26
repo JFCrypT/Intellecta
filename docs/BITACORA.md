@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**26/12/2026, 09:24 AR — linealización v1.0 aprobada visualmente:** José confirmó «de acuerdo» tras recibir 19 placas y el cotejo teórico adicional. Habilitada producción final secuencial EP057 → EP058 → EP059 → CS023; conservar fotogramas exactos, no publicar anticipadamente a la finalización de FEM. [Manifiesto aprobado](APROBACION_VISUAL_LINEALIZACION_20261226_v1.json).
+
 **26/12/2026, 09:21 AR — EP052 FEM estructural CERRADO:** v1.0, 66,2667 s, 6/6 fotogramas aprobados exactos, 14/14 ASR AAC, QA final PASS. [Instagram](https://www.instagram.com/reel/DhaVg56PJT6/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723585857583615253) publicados una vez; 36 posts por perfil incl. bienvenida, descripción espejo, IA activada, TikTok Everyone. Música original Órbita de Acero, Intellecta. Drive privado individual SHA y bytes exactos, índice 88/88. TikTok hora de creación 09:17 AR, publicidad verificada aprox. 09:19; Instagram pública verificada aprox. 09:19 AR. Próximo EP053.
 
 **26/12/2026, 09:13 AR — linealización y excepción de calendario:** José aprueba temática e inserción de EP057–059 y CS023 tras FEM. Objetivo de cierre FEM hasta las 15 y linealización hasta 20, condicionado a aprobación visual, QA, espejo y archivo. 19 placas v1.0 producidas y respaldadas, cotejo bibliográfico y cálculo independiente PASS; se entregaron para aprobación visual, no se sintetizó voz ni se publicó. Total ampliado 58 videos + 23 fichas, 81 piezas.
