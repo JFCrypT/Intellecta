@@ -1,8 +1,8 @@
 # Calendario de publicación y reserva
 
-Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente, con fotogramas v1.0 pendientes de aprobación. Plan total ampliado a 81 piezas (58 videos, 23 fichas). Se conserva el objetivo del 09/01 si cierra el ciclo adicional hoy; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
+Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente y visualmente a las 09:24 AR (v1.0). Plan total ampliado a 81 piezas (58 videos, 23 fichas). Se conserva el objetivo del 09/01 si cierra el ciclo adicional hoy; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
 
-**Excepción 26/12 (solo hoy):** completar FEM escalonado hasta 15:00 AR: EP052 09:17–09:19 publicado y verificado, EP053 12:30, CS021 14:15. Después, EP057 → EP058 → EP059 → CS023 con objetivo de cierre 20:00, sujeto a aprobación visual de su versión, QA final autónomo y disponibilidad real de ambos destinos/Drive. No publicar en bloque ni saltar el orden. Si el ciclo no llega a cerrar, EP025 y las siguientes piezas quedan en reserva y se reajusta el calendario, sin superar los límites ordinarios luego de hoy.
+**Excepción 26/12 (solo hoy):** completar FEM escalonado hasta 15:00 AR: EP052 09:17–09:19 publicado y verificado, EP053 12:30, CS021 14:15. Después, EP057 → EP058 → EP059 → CS023 con objetivo de cierre 20:00, v1.0 ya aprobado, sujeto a QA final autónomo y disponibilidad real de ambos destinos/Drive. No publicar en bloque ni saltar el orden. Si el ciclo no llega a cerrar, EP025 y las siguientes piezas quedan en reserva y se reajusta el calendario, sin superar los límites ordinarios luego de hoy.
 
 | Fecha AR | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|

@@ -1,0 +1,187 @@
+{
+  "version": "v1.0",
+  "state": "aprobado_visual_propietario",
+  "frames": [
+    {
+      "id": "EP057",
+      "scene": 1,
+      "title": "¿Por qué linealizar?",
+      "file": "EP057_v1.0_01.png",
+      "sha256": "42f9cdcc6a1d5ac5ee840199c3a6ed8a688ff7ccf4be3d04b6b16c295e355820",
+      "bytes": 115475
+    },
+    {
+      "id": "EP057",
+      "scene": 2,
+      "title": "Punto de operación",
+      "file": "EP057_v1.0_02.png",
+      "sha256": "fc3822b9a0369707e6b339914ecf0f557b656edc28762fadcfe303f62e434946",
+      "bytes": 122581
+    },
+    {
+      "id": "EP057",
+      "scene": 3,
+      "title": "Taylor de primer orden",
+      "file": "EP057_v1.0_03.png",
+      "sha256": "81de26b2332ac1efa0ed309616f195fb68ecb24d4f3016cb22b30e56d4eb0a67",
+      "bytes": 136270
+    },
+    {
+      "id": "EP057",
+      "scene": 4,
+      "title": "Ejemplo calculado",
+      "file": "EP057_v1.0_04.png",
+      "sha256": "a6a227945f5e280327c3de9621f1691a5dbc7501479fecace4d53b6bd38795fc",
+      "bytes": 141244
+    },
+    {
+      "id": "EP057",
+      "scene": 5,
+      "title": "Alcance de la aproximación",
+      "file": "EP057_v1.0_05.png",
+      "sha256": "c67848b62a4a5efbfc749676c0d326bb9579ff5a7777b4989a07b53be02c89dc",
+      "bytes": 150431
+    },
+    {
+      "id": "EP058",
+      "scene": 1,
+      "title": "Modelo no lineal",
+      "file": "EP058_v1.0_01.png",
+      "sha256": "faf6828dc7bfd1f9b34836e2d4fefdf50fb20039452193cd91366979f9c38588",
+      "bytes": 122455
+    },
+    {
+      "id": "EP058",
+      "scene": 2,
+      "title": "Equilibrio y perturbaciones",
+      "file": "EP058_v1.0_02.png",
+      "sha256": "cb6d1ac31026e6f6e38b310b730ce759027295f8f32cf8c00800d6ad9b2d81a6",
+      "bytes": 162689
+    },
+    {
+      "id": "EP058",
+      "scene": 3,
+      "title": "Matrices jacobianas A y B",
+      "file": "EP058_v1.0_03.png",
+      "sha256": "a31955846a57ac9ac4c158dd1de10c89e095ba7c3728379ef67a0b6c2995a581",
+      "bytes": 123578
+    },
+    {
+      "id": "EP058",
+      "scene": 4,
+      "title": "Ejemplo de dos estados",
+      "file": "EP058_v1.0_04.png",
+      "sha256": "f7d7bdebbffb63e865896472a305354bbeda7f98aa520694e1997903329fd125",
+      "bytes": 125097
+    },
+    {
+      "id": "EP058",
+      "scene": 5,
+      "title": "Modelo lineal local",
+      "file": "EP058_v1.0_05.png",
+      "sha256": "4c6d1298c2afc585ee0c474c39b1344605cc706c8da1b2c53f9d03a09e76d463",
+      "bytes": 133289
+    },
+    {
+      "id": "EP059",
+      "scene": 1,
+      "title": "Péndulo vertical superior",
+      "file": "EP059_v1.0_01.png",
+      "sha256": "5adc94f97008cfe8c5ca667b7ac3338f89a70770b48ede489806c1d8f6026c6d",
+      "bytes": 137626
+    },
+    {
+      "id": "EP059",
+      "scene": 2,
+      "title": "Modelo no lineal",
+      "file": "EP059_v1.0_02.png",
+      "sha256": "99a09988f64db3d51d0fbea194f21d377f02e4c534d56a8f53819bad844cadc1",
+      "bytes": 107253
+    },
+    {
+      "id": "EP059",
+      "scene": 3,
+      "title": "Aproximar el seno",
+      "file": "EP059_v1.0_03.png",
+      "sha256": "640db1744afe36d5a1a5f64d845c5871a7f665d3d6cdf6d14f4beb5269c90d71",
+      "bytes": 131675
+    },
+    {
+      "id": "EP059",
+      "scene": 4,
+      "title": "Comparación de trayectorias",
+      "file": "EP059_v1.0_04.png",
+      "sha256": "268bbb5b6f1b404305a43a7f2ed3796b101b4207307bd556437eee436b4d162a",
+      "bytes": 156828
+    },
+    {
+      "id": "EP059",
+      "scene": 5,
+      "title": "Estabilidad local",
+      "file": "EP059_v1.0_05.png",
+      "sha256": "899ce66a7af6bd75fbd79d1890f99d4a18cd7328b7ae254c9ebbe7c8ae3ade82",
+      "bytes": 116801
+    },
+    {
+      "id": "CS023",
+      "title": "Taylor de primer orden",
+      "file": "CS023_01.png",
+      "sha256": "d1a2d719f26e62837b7edb79bc227ea65d5f3657d5b61541a0d1da208f87a60d",
+      "bytes": 106730
+    },
+    {
+      "id": "CS023",
+      "title": "Espacio de estados",
+      "file": "CS023_02.png",
+      "sha256": "e423bf82d7d31b5a9e35c0c78bb37045d9a7c34e653af5b8dda3737077d85663",
+      "bytes": 110140
+    },
+    {
+      "id": "CS023",
+      "title": "Ejemplo de dos estados",
+      "file": "CS023_03.png",
+      "sha256": "b0f1058d300868f118e47218a9de7555859b7d167d7bb45df0629a101e86adad",
+      "bytes": 117617
+    },
+    {
+      "id": "CS023",
+      "title": "Estabilidad y límites",
+      "file": "CS023_04.png",
+      "sha256": "c750cd5342a1623792c8762330c55e8efcee8705c13c2a7c49c3567d2fc12fd7",
+      "bytes": 119425
+    }
+  ],
+  "numerical_QA": {
+    "Taylor": "PASS exact residual dx^2",
+    "Jacobian_finite_diff": "PASS",
+    "pendulum": [
+      {
+        "initial_deg": 5,
+        "nonlinear_deg_at_0_6": 16.71199067716629,
+        "linear_deg_at_0_6": 16.75332311150906,
+        "max_error_deg": 0.04133243434277034
+      },
+      {
+        "initial_deg": 30,
+        "nonlinear_deg_at_0_6": 92.58759595086794,
+        "linear_deg_at_0_6": 100.51993866905435,
+        "max_error_deg": 7.932342718186419
+      }
+    ],
+    "eigenvalues": [
+      -3.132091952673165,
+      3.132091952673165
+    ]
+  },
+  "approval": {
+    "date_ar": "2026-12-26 09:24",
+    "version": "v1.0",
+    "scope": [
+      "EP057",
+      "EP058",
+      "EP059",
+      "CS023"
+    ],
+    "comment": "Aprobación posterior a entrega de 19 placas y cotejo teórico independiente; habilita producción y QA secuenciales, publicación escalonada según calendario."
+  }
+}
