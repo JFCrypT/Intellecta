@@ -1,0 +1,501 @@
+{
+  "frames": [
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_01.png",
+      "title": "Difusión térmica estacionaria",
+      "sha256": "85ae1e38d75f9177925c4182a3906c73ccda4b4a0a75938fd83d5f5ae0d32e69",
+      "bytes": 155282,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            276,
+            65
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_02.png",
+      "title": "Ecuaciones por elemento",
+      "sha256": "679eaa3aa5f2f19215f1918a3b793f968fc4abb0e8eb8eba602675e580105047",
+      "bytes": 116790,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            483,
+            105
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_03.png",
+      "title": "Ensamblar con NumPy",
+      "sha256": "86b872fac6e9c9da2116acf72c73431dbed47d9d8bb7d4ce397a6c084181914d",
+      "bytes": 174996,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.935,
+          "size": [
+            370,
+            115
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_04.png",
+      "title": "Imponer temperaturas y resolver",
+      "sha256": "56ca8404704d6df1c4ddc3e868fb2ddcc8fe27d3032520bceea1fbf936517726",
+      "bytes": 168279,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 55,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            497,
+            59
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_05.png",
+      "title": "Solución numérica y exacta",
+      "sha256": "5b3f928b63e25736ab951ac3bbbbe5497b7ae03766ca6d1d04fc44eb70ec3cbd",
+      "bytes": 169026,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            761,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_06.png",
+      "title": "Refinar: ¿cuánto mejora?",
+      "sha256": "2a51f9249e3420c0dde5a23f1a14659875adff8cab8cfe084e61a0ddc84c7da2",
+      "bytes": 124076,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            603,
+            75
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP053",
+      "file": "EP053_v1.0_07.png",
+      "title": "Extensión a dos dimensiones",
+      "sha256": "a400ba71e4d0eec3de713fe199f33620624b2efe40112afe6f1cf467fb0780f9",
+      "bytes": 204801,
+      "layout": {
+        "topic": {
+          "font_px": 39,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1,
+          "size": [
+            428,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    }
+  ]
+}

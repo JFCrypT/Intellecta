@@ -1,0 +1,7 @@
+Una guía de consulta para entender el método de elementos finitos.
+
+Cuatro láminas: forma débil, interpolación y ensamblaje, barra elástica axial y conducción térmica. Incluye rigidez local, condiciones de contorno, desplazamiento, tensión y refinamiento de malla.
+
+Guardala para repasar y aplicar el método.
+
+#Intellecta #ElementosFinitos #FEM #CálculoNumérico #Ingeniería

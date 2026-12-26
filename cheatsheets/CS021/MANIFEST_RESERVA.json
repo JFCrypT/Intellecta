@@ -1,0 +1,35 @@
+{
+  "id": "CS021",
+  "version": "v1.0",
+  "status": "QA PASS listo reserva, no publicado",
+  "frames": [
+    {
+      "id": "CS021",
+      "file": "CS021_01.png",
+      "title": "FEM: formulación débil",
+      "sha256": "9c590df056ab3b253454f6617c9585d01f63675dd0c02502b7c2d9685379ecb6",
+      "bytes": 105781
+    },
+    {
+      "id": "CS021",
+      "file": "CS021_02.png",
+      "title": "FEM: elemento lineal 1D",
+      "sha256": "9ffe0e59872e19b83dbb4567336a685a98baa675cdeeedd6c420b89d0650f37b",
+      "bytes": 99190
+    },
+    {
+      "id": "CS021",
+      "file": "CS021_03.png",
+      "title": "FEM: barra elástica axial",
+      "sha256": "2872f78a7a3d3a8f58314e3312d89e1c760a50b548fb9630b0da688c7a64748a",
+      "bytes": 113908
+    },
+    {
+      "id": "CS021",
+      "file": "CS021_04.png",
+      "title": "FEM: conducción y error",
+      "sha256": "93702430228d05d030089a68f0fa6a0f1620c959b5b30be54e68432493bd73b4",
+      "bytes": 119267
+    }
+  ]
+}

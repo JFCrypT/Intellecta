@@ -1,0 +1,318 @@
+{
+  "duration_s": 66.56666666666666,
+  "frame_count": 1997,
+  "music_source_sections": [
+    {
+      "title": "Calor de Neón",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 5319,
+      "source_start_s": 0,
+      "source_end_s": 66.56666666666666
+    }
+  ],
+  "active_ratio_dB": 22.000003814697266,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 125,
+      "voice_start_s": 0.06,
+      "voice_end_s": 4.04,
+      "text": "¿Cómo calculás la temperatura de una barra que genera calor por dentro?",
+      "sha256": "7399f0e3c4d37810c4795069d8cc9a4551b825c8eef2341219ff946dc392e5a1"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 125,
+      "last_frame_exclusive": 261,
+      "voice_start_s": 4.226666666666667,
+      "voice_end_s": 8.466666666666667,
+      "text": "Ambos extremos están a veinte grados y la conducción está en régimen estacionario.",
+      "sha256": "bdaa51ea37f74c1029d36275896826a8ec7d61729d138bc8179072aa03496a60"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 261,
+      "last_frame_exclusive": 459,
+      "voice_start_s": 8.76,
+      "voice_end_s": 15.18,
+      "text": "Dividimos la barra en elementos lineales. La matriz local depende de la conductividad y la longitud.",
+      "sha256": "8680f5035ecbb7354ac7161401698e82c1e4bf5ae6414cd3ecd0c6a1d88597ec"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 459,
+      "last_frame_exclusive": 609,
+      "voice_start_s": 15.360000000000001,
+      "voice_end_s": 20.080000000000002,
+      "text": "La fuente uniforme de calor aporta la misma carga a cada nodo del elemento.",
+      "sha256": "4eb4cdc3267c4fb69d4960e8afa665a62f1300942f8647479e87364076f906aa"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 609,
+      "last_frame_exclusive": 747,
+      "voice_start_s": 20.36,
+      "voice_end_s": 24.8,
+      "text": "En Python, creamos la matriz global y el vector de cargas con NumPy.",
+      "sha256": "31a18fef96d457a0093d398b48f9e8af054772d99e57f83ded8fa8d62faddb62"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 747,
+      "last_frame_exclusive": 890,
+      "voice_start_s": 24.959999999999997,
+      "voice_end_s": 29.36,
+      "text": "Recorremos los elementos y acumulamos sus contribuciones en los índices correspondientes.",
+      "sha256": "86d625923c42c3f72e44a39ba828c62c41ca964f3b92324d9c02dd0a556bb01b"
+    },
+    {
+      "cue": 7,
+      "scene": 4,
+      "first_frame": 890,
+      "last_frame_exclusive": 1025,
+      "voice_start_s": 29.726666666666667,
+      "voice_end_s": 34.06666666666667,
+      "text": "Imponemos las temperaturas de borde y separamos los nodos libres de los conocidos.",
+      "sha256": "1e4353642ed368a0ca1fdb197727608bc48221ee90e3e97e61748d5e6f0a6329"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 1025,
+      "last_frame_exclusive": 1159,
+      "voice_start_s": 34.22666666666667,
+      "voice_end_s": 38.38666666666666,
+      "text": "Resolvemos el sistema lineal reducido y calculamos la temperatura de cada nodo.",
+      "sha256": "dac28de37f82f49726abc2e69fb4e112fbe8cf0cf19269138f6b5cb2b4488a51"
+    },
+    {
+      "cue": 9,
+      "scene": 5,
+      "first_frame": 1159,
+      "last_frame_exclusive": 1298,
+      "voice_start_s": 38.693333333333335,
+      "voice_end_s": 43.153333333333336,
+      "text": "En este ejemplo, la solución exacta es una parábola con máximo de treinta grados.",
+      "sha256": "d76cd96c0bd2b5dd8ade5eb3be163ef53daeb6e7fbf9181c56b41a1b064baafa"
+    },
+    {
+      "cue": 10,
+      "scene": 5,
+      "first_frame": 1298,
+      "last_frame_exclusive": 1453,
+      "voice_start_s": 43.32666666666667,
+      "voice_end_s": 48.20666666666666,
+      "text": "En cada nodo obtenemos el valor exacto, y entre nodos una aproximación lineal.",
+      "sha256": "e72e113d91f3bed73732e89fc9d7f6e3b34b0f92a2e8faf78eb7a3dedf92e648"
+    },
+    {
+      "cue": 11,
+      "scene": 6,
+      "first_frame": 1453,
+      "last_frame_exclusive": 1555,
+      "voice_start_s": 48.49333333333333,
+      "voice_end_s": 51.73333333333333,
+      "text": "¿Cuánto disminuye el error al duplicar el número de elementos?",
+      "sha256": "093366aa5b954d2269b548ee5f33cd95af3fea3ca32574cdb1590e62e8f203b8"
+    },
+    {
+      "cue": 12,
+      "scene": 6,
+      "first_frame": 1555,
+      "last_frame_exclusive": 1669,
+      "voice_start_s": 51.89333333333334,
+      "voice_end_s": 55.413333333333334,
+      "text": "Con la mitad del paso, obtenemos la cuarta parte del error máximo.",
+      "sha256": "13463a1a6049030fc36202b168c47e6d3a91e7321df8525a07bf46db30adac99"
+    },
+    {
+      "cue": 13,
+      "scene": 7,
+      "first_frame": 1669,
+      "last_frame_exclusive": 1833,
+      "voice_start_s": 55.693333333333335,
+      "voice_end_s": 60.97333333333333,
+      "text": "En dos dimensiones usamos una malla, por ejemplo de triángulos, para una placa o disipador.",
+      "sha256": "770175b41a54a30473a592ef7dfb56bbfc7ef34eb56c7727964d982e21f517b1"
+    },
+    {
+      "cue": 14,
+      "scene": 7,
+      "first_frame": 1833,
+      "last_frame_exclusive": 1997,
+      "voice_start_s": 61.160000000000004,
+      "voice_end_s": 66.32000000000001,
+      "text": "La idea es la misma: material, fuente, condiciones de borde y control del error.",
+      "sha256": "6b24e0cbe65ec74aca492fc2fe39c4724b4e24d07023a8ec64bc277543b5260b"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 125,
+      "lines": [
+        "¿Cómo calculás la temperatura",
+        "de una barra que genera calor por dentro?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 125,
+      "last_frame_exclusive": 261,
+      "lines": [
+        "Ambos extremos están a veinte grados y la",
+        "conducción está en régimen estacionario."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 261,
+      "last_frame_exclusive": 343,
+      "lines": [
+        "Dividimos la barra en elementos lineales."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 343,
+      "last_frame_exclusive": 459,
+      "lines": [
+        "La matriz local depende",
+        "de la conductividad y la longitud."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 459,
+      "last_frame_exclusive": 609,
+      "lines": [
+        "La fuente uniforme de calor aporta",
+        "la misma carga a cada nodo del elemento."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 609,
+      "last_frame_exclusive": 747,
+      "lines": [
+        "En Python, creamos la matriz global",
+        "y el vector de cargas con NumPy."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 747,
+      "last_frame_exclusive": 807,
+      "lines": [
+        "Recorremos los elementos y acumulamos"
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 807,
+      "last_frame_exclusive": 890,
+      "lines": [
+        "sus contribuciones",
+        "en los índices correspondientes."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 890,
+      "last_frame_exclusive": 948,
+      "lines": [
+        "Imponemos las temperaturas de borde"
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 948,
+      "last_frame_exclusive": 1025,
+      "lines": [
+        "y separamos los nodos",
+        "libres de los conocidos."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 1025,
+      "last_frame_exclusive": 1159,
+      "lines": [
+        "Resolvemos el sistema lineal reducido",
+        "y calculamos la temperatura de cada nodo."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1159,
+      "last_frame_exclusive": 1298,
+      "lines": [
+        "En este ejemplo, la solución exacta es",
+        "una parábola con máximo de treinta grados."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1298,
+      "last_frame_exclusive": 1453,
+      "lines": [
+        "En cada nodo obtenemos el valor exacto,",
+        "y entre nodos una aproximación lineal."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1453,
+      "last_frame_exclusive": 1555,
+      "lines": [
+        "¿Cuánto disminuye el error al",
+        "duplicar el número de elementos?"
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1555,
+      "last_frame_exclusive": 1669,
+      "lines": [
+        "Con la mitad del paso, obtenemos",
+        "la cuarta parte del error máximo."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1669,
+      "last_frame_exclusive": 1735,
+      "lines": [
+        "En dos dimensiones usamos una malla,"
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1735,
+      "last_frame_exclusive": 1833,
+      "lines": [
+        "por ejemplo de triángulos,",
+        "para una placa o disipador."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1833,
+      "last_frame_exclusive": 1997,
+      "lines": [
+        "La idea es la misma: material, fuente,",
+        "condiciones de borde y control del error."
+      ],
+      "cue": 14
+    }
+  ]
+}

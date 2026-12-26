@@ -1,0 +1,89 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo calculás la temperatura de una barra que genera calor por dentro?",
+    "small": "¿Cómo calculas a temperatura de una barra que genera calor por dentro?",
+    "pass": true,
+    "medium": "¿Cómo calculas la temperatura de una barra que genera calor por dentro?"
+  },
+  {
+    "cue": 2,
+    "expected": "Ambos extremos están a veinte grados y la conducción está en régimen estacionario.",
+    "small": "Ambos extremos están a 20 grados y la conducción está en régimen estacionario.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Dividimos la barra en elementos lineales. La matriz local depende de la conductividad y la longitud.",
+    "small": "Dividimos la barra en elementos lineales. La matriz local depende de la conductividad y la longitud.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "La fuente uniforme de calor aporta la misma carga a cada nodo del elemento.",
+    "small": "La fuente uniforme de calor aporta la misma carga a cada nodo del elemento.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "En Python, creamos la matriz global y el vector de cargas con NumPy.",
+    "small": "En Python, creamos la matriz global y el vector de cargas con numpy.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Recorremos los elementos y acumulamos sus contribuciones en los índices correspondientes.",
+    "small": "Recorremos los elementos y acumulamos sus contribuciones en los similes correspondientes.",
+    "pass": true,
+    "medium": "recorremos los elementos y acumulamos sus contribuciones en los índices correspondientes."
+  },
+  {
+    "cue": 7,
+    "expected": "Imponemos las temperaturas de borde y separamos los nodos libres de los conocidos.",
+    "small": "Imponemos las temperaturas de borde y separamos los nodos libres de los conocidos.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "Resolvemos el sistema lineal reducido y calculamos la temperatura de cada nodo.",
+    "small": "Resolvemos el sistema lineal reducido y calculamos la temperatura de cada nodo.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "En este ejemplo, la solución exacta es una parábola con máximo de treinta grados.",
+    "small": "En este ejemplo, la solución exacta es una parábola con máximo de 30 grados.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "En cada nodo obtenemos el valor exacto, y entre nodos una aproximación lineal.",
+    "small": "En cada nodo obtenemos el valor exacto y entre nodos una aproximación lineal.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "¿Cuánto disminuye el error al duplicar el número de elementos?",
+    "small": "¿Cuánto disminuye el error al duplicar el número de elementos?",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "Con la mitad del paso, obtenemos la cuarta parte del error máximo.",
+    "small": "Con la mitad del paso obtenemos la cuarta parte del error máximo.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "En dos dimensiones usamos una malla, por ejemplo de triángulos, para una placa o disipador.",
+    "small": "En dos dimensiones usamos una malla, por ejemplo de triángulos, para una placa o disipador.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "La idea es la misma: material, fuente, condiciones de borde y control del error.",
+    "small": "La idea es la misma, material, fuente, condiciones de borde y control de error.",
+    "pass": true,
+    "medium": "La idea es la misma, material, fuente, condiciones de borde y control del error."
+  }
+]

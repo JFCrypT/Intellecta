@@ -1,0 +1,9 @@
+¿Cómo calculás la temperatura dentro de una barra que genera calor?
+
+El método de elementos finitos permite aproximar la conducción estacionaria en Python: matriz elemental, ensamblaje, condiciones de contorno y solución con NumPy. Con 4 elementos, los nodos coinciden con la solución exacta en este caso, pero el error máximo entre nodos es 0,625 °C.
+
+¿Qué pasa con el error cuando refinás la malla?
+
+Música: «Calor de Neón», Intellecta.
+
+#Intellecta #ElementosFinitos #Python #TransferenciaDeCalor #Ingeniería
