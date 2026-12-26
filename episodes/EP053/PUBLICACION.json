@@ -1,0 +1,57 @@
+{
+  "episode": "EP053",
+  "version": "v1.0",
+  "status": "closed",
+  "published_date_ar": "2026-12-26",
+  "scheduled_at_ar": "2026-12-26T12:30:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/DhasXxHvadr/",
+    "id": "DhasXxHvadr",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-26T12:40:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723637526551940359",
+    "id": "7723637526551940359",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found after one retry; Everyone verified after review",
+    "created_at_ar": "2026-12-26T12:38:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-26T12:40:00-03:00 (aprox.)"
+  },
+  "post_count_each_including_welcome": 37,
+  "media": {
+    "filename": "EP053_FEM_Termico_v1.0.mp4",
+    "sha256": "11e245f353bca8399b605b2fee5dba5601f042fe031b0c0c49cfa4c3382265e7",
+    "bytes": 2458808,
+    "duration_s": 66.56666666666668,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 89
+  },
+  "buffer": false,
+  "music": {
+    "title": "Calor de Neón",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 66.56666666666668,
+    "sha256_mixed_bed": "5e7b8aff8eb0aac3ac8dd077cd000101e0d7e56a3c4dbede49283eb6d4df97cf"
+  }
+}
