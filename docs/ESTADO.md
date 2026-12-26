@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **25/12/2026, 21:03 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **25/12/2026, 21:10 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -11,7 +11,7 @@ Corte de verificación: **25/12/2026, 21:03 AR**. El lanzamiento inaugural ya es
 ## Pieza activa y siguiente ciclo
 - EP024 (Lean y verificación formal) cerrado: [Instagram](https://www.instagram.com/reel/DhYcmJlvUqf/) · [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723316698115312914). QA final y archivo individual verificados.
 - CS008 (Compuertas lógicas v2.0) cerrado: [Instagram](https://www.instagram.com/p/DhY05FHhuX5/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723368470884125973) (Everyone tras revisión) verificados. Tres láminas sin música, archivos Drive 3/3 verificados; QA 24/24 y universalidad NAND/NOR PASS.
-- EP051 (Método de elementos finitos, v1.0) activo: 6/6 fotogramas aprobados reproducidos byte a byte y comprobados píxel a píxel contra el PDF aprobado; movimiento gráfico comprobado, Poisson 1D P1 validado en cinco mallas, errores nodal máximo 3,11×10⁻¹⁵ y de punto medio h². Candidato musical original Circuito Reticular preparado, no aprobado en mezcla. Orpheus recuperado (pesos exactos y dependencias con PyTorch 2.5.1+cpu); síntesis y QA audiovisual en curso. No publicado.
+- EP051 (Método de elementos finitos, v1.0) activo: 6/6 fotogramas aprobados reproducidos byte a byte y comprobados píxel a píxel contra el PDF aprobado; movimiento gráfico comprobado, Poisson 1D P1 validado en cinco mallas, errores nodal máximo 3,11×10⁻¹⁵ y de punto medio h². Candidato musical original Circuito Reticular preparado, no aprobado en mezcla. Orpheus recuperado (pesos exactos y dependencias con PyTorch 2.5.1+cpu); 7/14 fragmentos de narración verificados por ASR, retoma de cue 8 en curso. Pruebas del repositorio 145 PASS, 3 omitidas (148 totales) en main 8a44c19. QA audiovisual en curso. No publicado.
 - Ciclo activo: EP051→EP052→EP053→CS021 (FEM) y [secuencia restante](CATALOGO.md). Los ciclos pendientes cuentan con aprobación previa de sus fotogramas vigentes; QA final aún pendiente.
 - Once CS permanecen sin música; regularización cancelada. Inventario de 64 láminas verificado por nombre, tamaño y privacidad. No eliminar ni republicar por audio.
 ## Infraestructura verificada y pendientes

@@ -17,7 +17,7 @@ def normalize(s):
  s=re.sub(r"\b95[,.]83\b","noventa y cinco coma ochenta y tres",s)
  s=re.sub(r"\b23\b","veintitres",s)
  s=' '.join(re.findall(r'[a-z0-9]+',s))
- for a,b in [('0','cero'),('1','uno'),('2','dos'),('4','cuatro'),('5','cinco'),('16','dieciseis'),('rungekutta','runge kutta')]:s=re.sub(r'\b'+a+r'\b',b,s)
+ for a,b in [('0','cero'),('1','uno'),('2','dos'),('4','cuatro'),('5','cinco'),('8','ocho'),('16','dieciseis'),('rungekutta','runge kutta')]:s=re.sub(r'\b'+a+r'\b',b,s)
  for a,b in [('25','veinticinco'),('50','cincuenta'),('75','setenta y cinco')]:s=re.sub(r'\b'+a+r'\b',b,s)
  s=re.sub(r'\b(iti|i te|ai ti)\b','it',s);s=re.sub(r'\b(o te|ou ti)\b','ot',s);s=re.sub(r'\b(pe ele ce|p l c)\b','plc',s);s=re.sub(r'\b70\b','setenta',s);s=re.sub(r'\b55\b','cincuenta y cinco',s);s=re.sub(r'\b15\b','quince',s)
  s=re.sub(r'\b20\b','veinte',s);s=re.sub(r'\b10\b','diez',s);s=re.sub(r'\b35\b','treinta y cinco',s);s=re.sub(r'\b40\b','cuarenta',s);s=re.sub(r'\bms\b','milisegundos',s)
