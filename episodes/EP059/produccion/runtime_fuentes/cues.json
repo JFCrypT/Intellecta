@@ -1,0 +1,77 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Por qué una ecuación lineal puede ayudarnos a estudiar un péndulo invertido?",
+    "spoken": "¿Por qué una ecuación lineal puede ayudarnos a estudiar un péndulo invertido?"
+  },
+  {
+    "scene": 1,
+    "text": "El modelo tiene una masa puntual, un brazo ideal y un pivote fijo.",
+    "spoken": "El modelo tiene una masa puntual, un brazo ideal y un pivote fijo."
+  },
+  {
+    "scene": 1,
+    "text": "Medimos el ángulo desde la vertical superior. No es el modelo completo de un carro.",
+    "spoken": "Medimos el ángulo desde la vertical superior. No es el modelo completo de un carro."
+  },
+  {
+    "scene": 2,
+    "text": "En ausencia de rozamiento, la aceleración angular depende del seno del ángulo y del torque aplicado.",
+    "spoken": "En ausencia de rozamiento, la aceleración angular depende del seno del ángulo y del torque aplicado."
+  },
+  {
+    "scene": 2,
+    "text": "Con ángulo, velocidad y torque nulos, tenemos una posición de equilibrio.",
+    "spoken": "Con ángulo, velocidad y torque nulos, tenemos una posición de equilibrio."
+  },
+  {
+    "scene": 2,
+    "text": "Si el péndulo se desvía de la vertical, la gravedad lo aleja del equilibrio.",
+    "spoken": "Si el péndulo se desvía de la vertical, la gravedad lo aleja del equilibrio."
+  },
+  {
+    "scene": 3,
+    "text": "Para ángulos pequeños expresados en radianes, el seno del ángulo se aproxima por el ángulo mismo.",
+    "spoken": "Para ángulos pequeños expresados en radianes, el seno del ángulo se aproxima por el ángulo mismo."
+  },
+  {
+    "scene": 3,
+    "text": "Así reemplazamos el seno por el ángulo y obtenemos una ecuación diferencial lineal.",
+    "spoken": "Así reemplazamos el seno por el ángulo y obtenemos una ecuación diferencial lineal."
+  },
+  {
+    "scene": 4,
+    "text": "Comparemos ambos modelos sin torque, desde el reposo, con un brazo de un metro.",
+    "spoken": "Comparemos ambos modelos sin torque, desde el reposo, con un brazo de un metro."
+  },
+  {
+    "scene": 4,
+    "text": "Para cinco grados iniciales, las curvas permanecen muy cercanas.",
+    "spoken": "Para cinco grados iniciales, las curvas permanecen muy cercanas."
+  },
+  {
+    "scene": 4,
+    "text": "Con treinta grados iniciales, la diferencia aumenta rápidamente.",
+    "spoken": "Con treinta grados iniciales, la diferencia aumenta rápidamente."
+  },
+  {
+    "scene": 4,
+    "text": "La comparación termina a los seis décimos de segundo. No estamos aplicando un controlador.",
+    "spoken": "La comparación termina a los seis décimos de segundo. No estamos aplicando un controlador."
+  },
+  {
+    "scene": 5,
+    "text": "El modelo lineal tiene dos autovalores reales, de igual magnitud y signos opuestos.",
+    "spoken": "El modelo lineal tiene dos autovalores reales, de igual magnitud y signos opuestos."
+  },
+  {
+    "scene": 5,
+    "text": "El positivo indica que el equilibrio superior es inestable en lazo abierto.",
+    "spoken": "El positivo indica que el equilibrio superior es inestable en lazo abierto."
+  },
+  {
+    "scene": 5,
+    "text": "La linealización ayuda a diseñar control local, pero no garantiza estabilidad global.",
+    "spoken": "La linealización ayuda a diseñar control local, pero no garantiza estabilidad global."
+  }
+]

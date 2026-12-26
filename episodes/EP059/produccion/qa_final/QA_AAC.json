@@ -1,0 +1,96 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Por qué una ecuación lineal puede ayudarnos a estudiar un péndulo invertido?",
+    "small": "¿Por qué una ecuación lineal puede ayudarnos a estudiar un péndulo invertido?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "El modelo tiene una masa puntual, un brazo ideal y un pivote fijo.",
+    "small": "El modelo tiene una masa puntual, un brazo ideal y un pivote fijo.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Medimos el ángulo desde la vertical superior. No es el modelo completo de un carro.",
+    "small": "Medimos el ángulo desde la vertical superior, no es el modelo completo de un carro.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "En ausencia de rozamiento, la aceleración angular depende del seno del ángulo y del torque aplicado.",
+    "small": "En ausencia de rozamiento, la aceleración angular depende del seno del ángulo y del torque aplicado.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "Con ángulo, velocidad y torque nulos, tenemos una posición de equilibrio.",
+    "small": "Con ángulo, velocidad y torque nullos tenemos una posición de equilibrio.",
+    "pass": true,
+    "medium": "Con ángulo, velocidad y torque nulos, tenemos una posición de equilibrio."
+  },
+  {
+    "cue": 6,
+    "expected": "Si el péndulo se desvía de la vertical, la gravedad lo aleja del equilibrio.",
+    "small": "Si el péndulo se desvía de la vertical, la gravedad lo aleja del equilibrio.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Para ángulos pequeños expresados en radianes, el seno del ángulo se aproxima por el ángulo mismo.",
+    "small": "Para ángulos pequeños expresados en radianes, el seno del ángulo se aproxima por el ángulo mismo.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "Así reemplazamos el seno por el ángulo y obtenemos una ecuación diferencial lineal.",
+    "small": "Así, reemplazamos el seno por el ángulo y obtenemos una ecuación diferencial lingüel.",
+    "pass": true,
+    "medium": "Así reemplazamos el seno por el ángulo y obtenemos una ecuación diferencial lineal."
+  },
+  {
+    "cue": 9,
+    "expected": "Comparemos ambos modelos sin torque, desde el reposo, con un brazo de un metro.",
+    "small": "Comparemos ambos modelos sin torque desde el reposo con un brazo de un metro.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Para cinco grados iniciales, las curvas permanecen muy cercanas.",
+    "small": "Para 5 grados iniciales, las curvas permanecen muy cercanas.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "Con treinta grados iniciales, la diferencia aumenta rápidamente.",
+    "small": "Con 30 grados iniciales, la diferencia aumenta rápidamente.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "La comparación termina a los seis décimos de segundo. No estamos aplicando un controlador.",
+    "small": "La comparación termina a los 6 decimos de segundo. No estamos aplicando un controlador.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "El modelo lineal tiene dos autovalores reales, de igual magnitud y signos opuestos.",
+    "small": "El modelo lineal tiene dos autovalores reales, de igual magnitud y sin los opuestos.",
+    "pass": true,
+    "medium": "El modelo lineal tiene dos autovalores reales, de igual magnitud y signos opuestos."
+  },
+  {
+    "cue": 14,
+    "expected": "El positivo indica que el equilibrio superior es inestable en lazo abierto.",
+    "small": "El positivo indica que el equilibrio superior es inestable en las abiertas.",
+    "pass": true,
+    "medium": "El positivo indica que el equilibrio superior es inestable en lazo abierto."
+  },
+  {
+    "cue": 15,
+    "expected": "La linealización ayuda a diseñar control local, pero no garantiza estabilidad global.",
+    "small": "La linealización ayuda a diseñar control local, pero no garantiza estabilidad global.",
+    "pass": true
+  }
+]

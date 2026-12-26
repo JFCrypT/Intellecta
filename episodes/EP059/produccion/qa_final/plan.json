@@ -1,0 +1,355 @@
+{
+  "duration_s": 74.06666666666666,
+  "frame_count": 2222,
+  "music_source_sections": [
+    {
+      "title": "Umbral Vertical",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 5919,
+      "source_start_s": 0,
+      "source_end_s": 74.06666666666666
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 126,
+      "voice_start_s": 0.06,
+      "voice_end_s": 4.08,
+      "text": "¿Por qué una ecuación lineal puede ayudarnos a estudiar un péndulo invertido?",
+      "sha256": "d0c91e86447b46442d58e7945c822336209c051e6b4b367e9d29c6826a9505de"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 126,
+      "last_frame_exclusive": 275,
+      "voice_start_s": 4.26,
+      "voice_end_s": 9.04,
+      "text": "El modelo tiene una masa puntual, un brazo ideal y un pivote fijo.",
+      "sha256": "7edc435facdeb9122a651952b94e7b515f17730a66b6505651b1091edd80c5fd"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 275,
+      "last_frame_exclusive": 433,
+      "voice_start_s": 9.226666666666667,
+      "voice_end_s": 14.186666666666666,
+      "text": "Medimos el ángulo desde la vertical superior. No es el modelo completo de un carro.",
+      "sha256": "5b114e02f2f31be175c66d125e3e3adf041a30f31d74b50be218f4e9bf462f23"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 433,
+      "last_frame_exclusive": 617,
+      "voice_start_s": 14.493333333333334,
+      "voice_end_s": 20.453333333333333,
+      "text": "En ausencia de rozamiento, la aceleración angular depende del seno del ángulo y del torque aplicado.",
+      "sha256": "ee1f424e4b1c669ae65cd5815c69d50e9f6b6aeb941d868867bcb98fbc9bbf6a"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 617,
+      "last_frame_exclusive": 755,
+      "voice_start_s": 20.626666666666665,
+      "voice_end_s": 25.046666666666667,
+      "text": "Con ángulo, velocidad y torque nulos, tenemos una posición de equilibrio.",
+      "sha256": "354285434ed50a1fc7b6a2326d4e92e2778063e291ef34a474368dabcad2ea03"
+    },
+    {
+      "cue": 6,
+      "scene": 2,
+      "first_frame": 755,
+      "last_frame_exclusive": 909,
+      "voice_start_s": 25.226666666666667,
+      "voice_end_s": 30.06666666666667,
+      "text": "Si el péndulo se desvía de la vertical, la gravedad lo aleja del equilibrio.",
+      "sha256": "40861d753fc96a41d4d6a7e6b4ede96c31c0172aa6003532c5426d580b578a67"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 909,
+      "last_frame_exclusive": 1073,
+      "voice_start_s": 30.36,
+      "voice_end_s": 35.660000000000004,
+      "text": "Para ángulos pequeños expresados en radianes, el seno del ángulo se aproxima por el ángulo mismo.",
+      "sha256": "93e0864967254f5ee39fc95fd79ec7a1ecd6263c82201e113d564522e928a301"
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 1073,
+      "last_frame_exclusive": 1219,
+      "voice_start_s": 35.82666666666667,
+      "voice_end_s": 40.38666666666666,
+      "text": "Así reemplazamos el seno por el ángulo y obtenemos una ecuación diferencial lineal.",
+      "sha256": "f288187f6f59ff77105452d60cdf1bfa661514c8df79059ab56db38223bc35ce"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 1219,
+      "last_frame_exclusive": 1369,
+      "voice_start_s": 40.693333333333335,
+      "voice_end_s": 45.53333333333333,
+      "text": "Comparemos ambos modelos sin torque, desde el reposo, con un brazo de un metro.",
+      "sha256": "36439b2173c5bf0445e8adba7b3159222c6fd446b8f615d4330b936c7ce34702"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1369,
+      "last_frame_exclusive": 1500,
+      "voice_start_s": 45.693333333333335,
+      "voice_end_s": 49.89333333333333,
+      "text": "Para cinco grados iniciales, las curvas permanecen muy cercanas.",
+      "sha256": "0f5eac979861e1bce678ae86ab458dcd77daf782317bfc7bfa632abf3b8051ab"
+    },
+    {
+      "cue": 11,
+      "scene": 4,
+      "first_frame": 1500,
+      "last_frame_exclusive": 1606,
+      "voice_start_s": 50.06,
+      "voice_end_s": 53.42,
+      "text": "Con treinta grados iniciales, la diferencia aumenta rápidamente.",
+      "sha256": "7a1b2308b8f9bbb398dacc56b93bda603109146645bfb2752b975938dc3de29c"
+    },
+    {
+      "cue": 12,
+      "scene": 4,
+      "first_frame": 1606,
+      "last_frame_exclusive": 1778,
+      "voice_start_s": 53.593333333333334,
+      "voice_end_s": 59.03333333333333,
+      "text": "La comparación termina a los seis décimos de segundo. No estamos aplicando un controlador.",
+      "sha256": "7fe312b42861c554e597ce57beffa62010dfe6bb56e12f0f149229053047d6d2"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1778,
+      "last_frame_exclusive": 1931,
+      "voice_start_s": 59.32666666666667,
+      "voice_end_s": 64.24666666666667,
+      "text": "El modelo lineal tiene dos autovalores reales, de igual magnitud y signos opuestos.",
+      "sha256": "be29fe836da5ea06b22f33862f0fe621f93cade78eaf8ae0b1d99f59c1a3abee"
+    },
+    {
+      "cue": 14,
+      "scene": 5,
+      "first_frame": 1931,
+      "last_frame_exclusive": 2055,
+      "voice_start_s": 64.42666666666666,
+      "voice_end_s": 68.38666666666666,
+      "text": "El positivo indica que el equilibrio superior es inestable en lazo abierto.",
+      "sha256": "2b3090567c3d45e04d57f12a0fe41e1881558748cae8fab90a9f922914598a41"
+    },
+    {
+      "cue": 15,
+      "scene": 5,
+      "first_frame": 2055,
+      "last_frame_exclusive": 2222,
+      "voice_start_s": 68.56,
+      "voice_end_s": 73.82,
+      "text": "La linealización ayuda a diseñar control local, pero no garantiza estabilidad global.",
+      "sha256": "8fe3530e7d53a4268e53b6fbaee26fc2971f95b02ca6717a0c4985548234890b"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 126,
+      "lines": [
+        "¿Por qué una ecuación lineal puede",
+        "ayudarnos a estudiar un péndulo invertido?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 126,
+      "last_frame_exclusive": 275,
+      "lines": [
+        "El modelo tiene una masa puntual,",
+        "un brazo ideal y un pivote fijo."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 275,
+      "last_frame_exclusive": 362,
+      "lines": [
+        "Medimos el ángulo desde",
+        "la vertical superior."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 362,
+      "last_frame_exclusive": 433,
+      "lines": [
+        "No es el modelo completo de un carro."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 433,
+      "last_frame_exclusive": 524,
+      "lines": [
+        "En ausencia de rozamiento,",
+        "la aceleración angular"
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 524,
+      "last_frame_exclusive": 617,
+      "lines": [
+        "depende del seno del ángulo",
+        "y del torque aplicado."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 617,
+      "last_frame_exclusive": 755,
+      "lines": [
+        "Con ángulo, velocidad y torque nulos,",
+        "tenemos una posición de equilibrio."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 755,
+      "last_frame_exclusive": 909,
+      "lines": [
+        "Si el péndulo se desvía de la vertical,",
+        "la gravedad lo aleja del equilibrio."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 909,
+      "last_frame_exclusive": 986,
+      "lines": [
+        "Para ángulos pequeños",
+        "expresados en radianes,"
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 986,
+      "last_frame_exclusive": 1073,
+      "lines": [
+        "el seno del ángulo se",
+        "aproxima por el ángulo mismo."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 1073,
+      "last_frame_exclusive": 1219,
+      "lines": [
+        "Así reemplazamos el seno por el ángulo y",
+        "obtenemos una ecuación diferencial lineal."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1219,
+      "last_frame_exclusive": 1369,
+      "lines": [
+        "Comparemos ambos modelos sin torque,",
+        "desde el reposo, con un brazo de un metro."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1369,
+      "last_frame_exclusive": 1500,
+      "lines": [
+        "Para cinco grados iniciales,",
+        "las curvas permanecen muy cercanas."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1500,
+      "last_frame_exclusive": 1606,
+      "lines": [
+        "Con treinta grados iniciales,",
+        "la diferencia aumenta rápidamente."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1606,
+      "last_frame_exclusive": 1708,
+      "lines": [
+        "La comparación termina a",
+        "los seis décimos de segundo."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1708,
+      "last_frame_exclusive": 1778,
+      "lines": [
+        "No estamos aplicando un controlador."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1778,
+      "last_frame_exclusive": 1864,
+      "lines": [
+        "El modelo lineal tiene",
+        "dos autovalores reales,"
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1864,
+      "last_frame_exclusive": 1931,
+      "lines": [
+        "de igual magnitud y signos opuestos."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1931,
+      "last_frame_exclusive": 2055,
+      "lines": [
+        "El positivo indica que el equilibrio",
+        "superior es inestable en lazo abierto."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 2055,
+      "last_frame_exclusive": 2148,
+      "lines": [
+        "La linealización ayuda",
+        "a diseñar control local,"
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 2148,
+      "last_frame_exclusive": 2222,
+      "lines": [
+        "pero no garantiza estabilidad global."
+      ],
+      "cue": 15
+    }
+  ]
+}
