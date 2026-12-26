@@ -1,6 +1,6 @@
 # Catálogo musical synthwave
 
-**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Dieciséis títulos publicados (diez externos históricos y seis composiciones originales de Intellecta), un original adicional mezclado y reservado para EP025, y 21 candidatas sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
+**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Dieciséis títulos publicados (diez externos históricos y seis composiciones originales de Intellecta), un original adicional mezclado y reservado para EP025, y 26 candidatas de metadatos sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
 
 **Histórico 25/12/2026, 18:00 AR:** se verificó el inventario de 10 fichas, 20 enlaces y 61 PNG privados y se documentó la limitación de Meta. Esta investigación se cerró a las 18:40 sin cambios en los originales; no bloquea CS008. Ver `docs/REGULARIZACION_MUSICAL_CS.md`.
 
@@ -157,3 +157,18 @@ Composición original instrumental Intellecta, 104 BPM, semilla 5709, sin muestr
 ## EP059 · Umbral Vertical (publicada 26/12/2026)
 
 Composición original instrumental Intellecta, 112 BPM, semilla 5919, sin muestras externas. Intervalo 0–74,0667 s; SHA-256 pista mezclada `d6bb0fa65a7f567a08f55534b54a2d6a1d132947dc1e0db4ba4009ac5a00be1e`, voz:música 22 dB, mínimo por cue 20,56 dB, −1,89 dBTP. QA objetivo y ASR, no escucha humana; no repetir. [QA final](../episodes/EP059/produccion/QA_FINAL_EP059.md).
+
+
+## Revisión de metadatos · 26/12/2026
+
+Cinco candidatas adicionales de electrónica próxima al synthwave, no cinco pistas disponibles. Fuentes de autor consultadas solo por metadatos y licencia declarada CC BY 4.0; ni se descargó ni reprodujo audio externo. Confirmar fit, cadena de derechos, archivo autorizado, atribución compatible y QA antes de incorporar.
+
+| Título | Autor | Estilo aproximado declarado | Fuente |
+|---|---|---|---|
+| Nightfall | Scott Buckley | Electrónica híbrida, pulso oscuro | [Autor](https://www.scottbuckley.com.au/library/nightfall/) |
+| Machina | Scott Buckley | Electrónica ambiental retro-futurista | [Autor](https://www.scottbuckley.com.au/library/machina/) |
+| Supernova | Scott Buckley | Pop electrónico con sintetizadores | [Autor](https://www.scottbuckley.com.au/library/supernova/) |
+| Chip Rising | Mikael Hellman | Chiptune cinematográfico retro | [Autor](https://mikaelhellman.com/tracks/powers-rising-chip/) |
+| Heart of Grace Waves | Mikael Hellman | Electrónica melódica ambiental | [Autor](https://mikaelhellman.com/tracks/hart-of-grace-electronica/) |
+
+Las dos últimas tienen asistencia de IA declarada por el autor; verificar cadena de derechos y requisitos de atribución. No se amplió la reserva de audio real en esta revisión: la herramienta Sound no estaba disponible y no se descargan grabaciones externas. Se mantienen intervalos inéditos del material autorizado y la pista original ya reservada para EP025. Continuar búsqueda de otras candidatas y disponibilidad autorizada; no utilizar pistas con condiciones de licencia incompatibles ni confundir metadatos con QA.
