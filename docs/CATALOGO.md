@@ -15,7 +15,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 3 | EP009 PWM → EP019 IT vs. OT → EP020 Complejidad de OT | CS007 | Cerrado |
 | 4 | EP022 SCADA → EP023 Infraestructuras críticas → EP024 IA y verificación formal | CS008 | Cerrado |
 | 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | Ciclo FEM cerrado en ambas redes y Drive |
-| 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo completo QA final PASS; EP057, EP058 y EP059 publicados; CS023 en reserva |
+| 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo cerrado en ambas redes y Drive; cuatro piezas publicadas |
 | 7 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | En espera de turno |
 | 8 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy | CS024 | Fotogramas v1.1 aprobados, QA teórica PASS, producción final pendiente |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
