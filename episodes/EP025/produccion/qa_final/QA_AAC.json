@@ -1,0 +1,88 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo se controla una planta industrial de manera automática?",
+    "small": "¿Cómo se controla una planta industrial de manera automática?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Un ICS es un sistema que mide, controla y supervisa procesos físicos.",
+    "small": "Un ICS es un sistema que mide, controla y supervisa procesos físicos.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "En este tanque, el error de control es la referencia menos el nivel medido.",
+    "small": "En este tanque, el error de control es la referencia menos el nivel medido.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "La válvula modifica el nivel, que volvemos a medir. Así cerramos el lazo de control.",
+    "small": "La válvula modifica el nivel que volvemos a medir, así cerramos el lazo de control.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "El PLC suele ejecutar la lógica de control.",
+    "small": "El PLC suele ejecutar la lógica de control.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Una unidad terminal remota obtiene y transmite datos, y también puede realizar control local.",
+    "small": "Una unidad terminal remota obtiene y transmite datos y también puede realizar control local.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Un sistema de control distribuido coordina múltiples controladores de una planta.",
+    "small": "Con un sistema de control distribuido coordina múltiples controladores de una planta.",
+    "pass": true,
+    "medium": "Un sistema de control distribuido coordina múltiples controladores de una planta."
+  },
+  {
+    "cue": 8,
+    "expected": "SCADA prioriza la supervisión y adquisición de datos, muchas veces en sitios alejados.",
+    "small": "escada prioriza la supervisión y adquisición de datos, muchas veces en sitios alejados.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "La interfaz humano máquina muestra variables y alarmas al operador.",
+    "small": "La interfaz humana o máquina muestra variables y alarmas al operador.",
+    "pass": true,
+    "medium": "La interfaz humano-máquina muestra variables y alarmas al operador."
+  },
+  {
+    "cue": 10,
+    "expected": "Permite acciones autorizadas, pero no reemplaza necesariamente el control local.",
+    "small": "Permite acciones autorizadas, pero no reemplaza necesariamente el control local.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "¿Cómo se organizan todas estas funciones? El modelo Purdue las agrupa por niveles.",
+    "small": "¿Cómo se organizan todas estas funciones? El modelo PURDU las agrupa por niveles.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "Desde el proceso físico y el control, hasta la planificación y la gestión empresarial.",
+    "small": "desde el proceso físico y el control hasta la planificación y la gestión empresarial.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "Una zona desmilitarizada industrial puede separar operaciones y gestión según el riesgo.",
+    "small": "Una zona desmilitarizada industrial puede separar operaciones y gestión según el riesgo.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "Los sistemas de control industrial forman parte de la tecnología operacional. Este modelo no es obligatorio.",
+    "small": "Los sistemas de control industrial forman parte de la tecnología operacional. Este modelo no es obligatorio.",
+    "pass": true
+  }
+]

@@ -1,6 +1,6 @@
 # Catálogo musical synthwave
 
-**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Once títulos publicados (diez externos históricos y una composición original de Intellecta), dos originales adicionales mezclados y reservados para EP052/EP053, y 21 candidatas sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
+**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Once títulos publicados (diez externos históricos y una composición original de Intellecta), tres originales adicionales mezclados y reservados para EP052/EP053/EP025, y 21 candidatas sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
 
 **Histórico 25/12/2026, 18:00 AR:** se verificó el inventario de 10 fichas, 20 enlaces y 61 PNG privados y se documentó la limitación de Meta. Esta investigación se cerró a las 18:40 sin cambios en los originales; no bloquea CS008. Ver `docs/REGULARIZACION_MUSICAL_CS.md`.
 
@@ -137,3 +137,7 @@ Composición original instrumental Intellecta por síntesis procedural, 116 BPM,
 ## EP053 · Calor de Neón (reserva, no publicado)
 
 Composición original instrumental Intellecta, síntesis procedural 99 BPM, semilla 5319, sin grabaciones externas ni muestras. Intervalo 0–66,5667 s reservado, SHA-256 pista mezclada `5e7b8aff8eb0aac3ac8dd077cd000101e0d7e56a3c4dbede49283eb6d4df97cf`. Nivel voz:música 22 dB, mínimo por cue 19,39 dB; sin clipping. QA objetivo, no escucha humana ni CLAP/DNSMOS. No reutilizar. [QA](../episodes/EP053/produccion/QA_FINAL_EP053.md).
+
+## EP025 · Señal de Horizonte (reserva, no publicado)
+
+Composición original instrumental Intellecta, síntesis procedural 111 BPM, semilla 2526, sin muestras ni grabaciones externas. Intervalo reservado 0–68,0667 s, SHA-256 pista mezclada `778292043bf9127a907b700e5fde24f43d02dc7aa3bdc2c22c5a3d36ec90fe10`. Voz:música 22 dB; mínimo por cue 20,74 dB, −1,99 dBTP. QA objetivo, sin escucha humana ni CLAP/DNSMOS; no reutilizar. [QA](../episodes/EP025/produccion/QA_FINAL_EP025.md).

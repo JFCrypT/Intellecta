@@ -1,0 +1,327 @@
+{
+  "duration_s": 68.06666666666666,
+  "frame_count": 2042,
+  "music_source_sections": [
+    {
+      "title": "Señal de Horizonte",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 2526,
+      "source_start_s": 0,
+      "source_end_s": 68.06666666666666
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 98,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.12,
+      "text": "¿Cómo se controla una planta industrial de manera automática?",
+      "sha256": "e70d576df3e49e1679153f7daf6016506cdef5fd30b1882cf1a29a5f72d6ea88"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 98,
+      "last_frame_exclusive": 250,
+      "voice_start_s": 3.3266666666666667,
+      "voice_end_s": 8.106666666666666,
+      "text": "Un ICS es un sistema que mide, controla y supervisa procesos físicos.",
+      "sha256": "09b08eefb0f8ec3f85ada3f55b7e210c5c9871b8d2300d9714caeefc7c427b96"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 250,
+      "last_frame_exclusive": 411,
+      "voice_start_s": 8.393333333333334,
+      "voice_end_s": 13.573333333333334,
+      "text": "En este tanque, el error de control es la referencia menos el nivel medido.",
+      "sha256": "77b4708bc0019cf7b9c9e55ea290178fa4c72abac08e134e3586a39069c7406e"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 411,
+      "last_frame_exclusive": 563,
+      "voice_start_s": 13.76,
+      "voice_end_s": 18.54,
+      "text": "La válvula modifica el nivel, que volvemos a medir. Así cerramos el lazo de control.",
+      "sha256": "72795da77660116dabbc38c192ab67322d49bd3486e219e497d3da99c56b6e5b"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 563,
+      "last_frame_exclusive": 660,
+      "voice_start_s": 18.826666666666664,
+      "voice_end_s": 21.886666666666667,
+      "text": "El PLC suele ejecutar la lógica de control.",
+      "sha256": "739acbde2e95851065475fbadbbc38e6feca8c8eebbfccc39822fb9246e7a277"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 660,
+      "last_frame_exclusive": 827,
+      "voice_start_s": 22.06,
+      "voice_end_s": 27.34,
+      "text": "Una unidad terminal remota obtiene y transmite datos, y también puede realizar control local.",
+      "sha256": "27bc1b1f5bbcaaf1faa014c47168693c67223b89d4d14d73962309b17c92bcc4"
+    },
+    {
+      "cue": 7,
+      "scene": 4,
+      "first_frame": 827,
+      "last_frame_exclusive": 959,
+      "voice_start_s": 27.626666666666665,
+      "voice_end_s": 31.866666666666667,
+      "text": "Un sistema de control distribuido coordina múltiples controladores de una planta.",
+      "sha256": "3925c2920e045a410c7a475a7d1debe4c1380a957afca89f8ba03d7f877fe94a"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 959,
+      "last_frame_exclusive": 1134,
+      "voice_start_s": 32.026666666666664,
+      "voice_end_s": 37.56666666666666,
+      "text": "SCADA prioriza la supervisión y adquisición de datos, muchas veces en sitios alejados.",
+      "sha256": "e74f35545cde5225a68daf869eb046f00c078ebff24734da58412b330c1c04ce"
+    },
+    {
+      "cue": 9,
+      "scene": 5,
+      "first_frame": 1134,
+      "last_frame_exclusive": 1248,
+      "voice_start_s": 37.86,
+      "voice_end_s": 41.5,
+      "text": "La interfaz humano máquina muestra variables y alarmas al operador.",
+      "sha256": "87547f23d07bf1a0e52920052d85275b2f7815ec822c4b90dab2e3b782dd49aa"
+    },
+    {
+      "cue": 10,
+      "scene": 5,
+      "first_frame": 1248,
+      "last_frame_exclusive": 1389,
+      "voice_start_s": 41.660000000000004,
+      "voice_end_s": 46.08,
+      "text": "Permite acciones autorizadas, pero no reemplaza necesariamente el control local.",
+      "sha256": "09057f877d0e25a287aa199640da61a4ae38db7ab6230c400e16a37a85acba9e"
+    },
+    {
+      "cue": 11,
+      "scene": 6,
+      "first_frame": 1389,
+      "last_frame_exclusive": 1547,
+      "voice_start_s": 46.36,
+      "voice_end_s": 51.459999999999994,
+      "text": "¿Cómo se organizan todas estas funciones? El modelo Purdue las agrupa por niveles.",
+      "sha256": "5eb4f83acd7df6776d751deb49fa7c96acc1abd93eda420d7ee5d8a1e0d31db9"
+    },
+    {
+      "cue": 12,
+      "scene": 6,
+      "first_frame": 1547,
+      "last_frame_exclusive": 1689,
+      "voice_start_s": 51.62666666666667,
+      "voice_end_s": 56.18666666666667,
+      "text": "Desde el proceso físico y el control, hasta la planificación y la gestión empresarial.",
+      "sha256": "a22cf245798f506471df99f41cd0c354837e3b8d4a90040c70b63fdac45afde1"
+    },
+    {
+      "cue": 13,
+      "scene": 6,
+      "first_frame": 1689,
+      "last_frame_exclusive": 1833,
+      "voice_start_s": 56.36,
+      "voice_end_s": 60.98,
+      "text": "Una zona desmilitarizada industrial puede separar operaciones y gestión según el riesgo.",
+      "sha256": "6b45ce0fc00b8220a4a31091dc8489cbaf3e645a9ff6a8956eab49976fc48857"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1833,
+      "last_frame_exclusive": 2042,
+      "voice_start_s": 61.160000000000004,
+      "voice_end_s": 67.82000000000001,
+      "text": "Los sistemas de control industrial forman parte de la tecnología operacional. Este modelo no es obligatorio.",
+      "sha256": "e172aa8f7631f5591b29c4ab06bbca168f58b455e96ddf34722b639ef660db95"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 98,
+      "lines": [
+        "¿Cómo se controla una planta",
+        "industrial de manera automática?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 98,
+      "last_frame_exclusive": 250,
+      "lines": [
+        "Un ICS es un sistema que mide,",
+        "controla y supervisa procesos físicos."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 250,
+      "last_frame_exclusive": 411,
+      "lines": [
+        "En este tanque, el error de control es",
+        "la referencia menos el nivel medido."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 411,
+      "last_frame_exclusive": 563,
+      "lines": [
+        "La válvula modifica el nivel, que volvemos",
+        "a medir. Así cerramos el lazo de control."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 563,
+      "last_frame_exclusive": 660,
+      "lines": [
+        "El PLC suele ejecutar",
+        "la lógica de control."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 660,
+      "last_frame_exclusive": 756,
+      "lines": [
+        "Una unidad terminal remota",
+        "obtiene y transmite datos,"
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 756,
+      "last_frame_exclusive": 827,
+      "lines": [
+        "y también puede realizar control local."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 827,
+      "last_frame_exclusive": 959,
+      "lines": [
+        "Un sistema de control distribuido coordina",
+        "múltiples controladores de una planta."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 959,
+      "last_frame_exclusive": 1048,
+      "lines": [
+        "SCADA prioriza",
+        "la supervisión y adquisición"
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1048,
+      "last_frame_exclusive": 1134,
+      "lines": [
+        "de datos, muchas veces en sitios alejados."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1134,
+      "last_frame_exclusive": 1248,
+      "lines": [
+        "La interfaz humano máquina muestra",
+        "variables y alarmas al operador."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1248,
+      "last_frame_exclusive": 1389,
+      "lines": [
+        "Permite acciones autorizadas, pero no",
+        "reemplaza necesariamente el control local."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1389,
+      "last_frame_exclusive": 1547,
+      "lines": [
+        "¿Cómo se organizan todas estas funciones?",
+        "El modelo Purdue las agrupa por niveles."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1547,
+      "last_frame_exclusive": 1609,
+      "lines": [
+        "Desde el proceso físico y el control,"
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1609,
+      "last_frame_exclusive": 1689,
+      "lines": [
+        "hasta la planificación",
+        "y la gestión empresarial."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1689,
+      "last_frame_exclusive": 1757,
+      "lines": [
+        "Una zona desmilitarizada industrial puede"
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1757,
+      "last_frame_exclusive": 1833,
+      "lines": [
+        "separar operaciones",
+        "y gestión según el riesgo."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1833,
+      "last_frame_exclusive": 1925,
+      "lines": [
+        "Los sistemas de control",
+        "industrial forman parte"
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1925,
+      "last_frame_exclusive": 2042,
+      "lines": [
+        "de la tecnología operacional.",
+        "Este modelo no es obligatorio."
+      ],
+      "cue": 14
+    }
+  ]
+}

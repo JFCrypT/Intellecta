@@ -1,0 +1,115 @@
+{
+  "duration_s": 68.06666666666666,
+  "frame_count": 2042,
+  "bytes": 2335582,
+  "sha256": "19c8539f628d3121d7057c61f20bf53229ebe7847ef48bd62fd675fed11d1a15",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22.0,
+  "loudness": {
+    "input_i": "-20.32",
+    "input_tp": "-1.99",
+    "input_lra": "2.90",
+    "input_thresh": "-30.74",
+    "output_i": "-16.75",
+    "output_tp": "-1.50",
+    "output_lra": "2.10",
+    "output_thresh": "-27.10",
+    "normalization_type": "dynamic",
+    "target_offset": "0.75"
+  },
+  "max_cps": 18.6734693877551,
+  "min_cue_sec": 2.066666666666667,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999294612381336
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999043098582058
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999431284609942
+    },
+    {
+      "cue": 4,
+      "correlation": 0.9999411661819931
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999579242867022
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999221339234291
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999392460573631
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999248153826356
+    },
+    {
+      "cue": 9,
+      "correlation": 0.999934167790562
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999229168894134
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999553388625011
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999326065744258
+    },
+    {
+      "cue": 13,
+      "correlation": 0.9999521120408232
+    },
+    {
+      "cue": 14,
+      "correlation": 0.9999419219854132
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "555c01485fb6eb56eb0af795953b5ace84ac2d2e2d1276b065f53a18cc61089d",
+      "decoded_mae": 1.286420464515686
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "b384d42519e1a47a6c6243f3c99f7884803ea19c163a0ba5909ec79dee515685",
+      "decoded_mae": 1.1805449724197388
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "b05b40213f31d12691bedeff5e03a8a54c0e11e2ac5e26e50b5cae9980c2f54d",
+      "decoded_mae": 1.216313123703003
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "b8f1cf2f81a5fe028df6e6b6771ab1cddd533569a1af803f0a5f2b40ce4d92a0",
+      "decoded_mae": 1.2387744188308716
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "16b864c33208481b721d0a7889afd824a40a847dddc7483dcc07ab287877b167",
+      "decoded_mae": 1.2403643131256104
+    },
+    {
+      "scene": 6,
+      "approved_sha256": "ea4f716072edeb1a01f84e65a4033a455e0852e8ab708b2749ba7b7a4695ecae",
+      "decoded_mae": 1.4037256240844727
+    }
+  ],
+  "asr_verified": 14,
+  "asr_total": 14,
+  "status": "pending_perceptual_review"
+}

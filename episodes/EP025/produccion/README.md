@@ -1,0 +1,2 @@
+# Producción EP025
+ICS y Purdue v3.0, diagramas conceptuales ficticios. Fotogramas de la revisión aprobada: docs/APROBACION_VISUAL_LOTES_20261224_v3.json y FOTOGRAMAS_SHA256_v3.0.txt. Reproducir render_v3.py con requirements.txt fijado e Inter. animar_v3.py usa los diagramas originales animados. qa_ics.py verifica convenciones del lazo, no simula una instalación industrial. Voz Orpheus Rioplatense 1795 male y runtime_fuentes/; música original procedural sin muestras. Medios y pesos excluidos de Git. No publicar antes del calendario y verificar espejo antes de archivar.

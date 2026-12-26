@@ -1,0 +1,32 @@
+[
+  {
+    "scene": 1,
+    "motion_in_panel": true,
+    "final_matches": true
+  },
+  {
+    "scene": 2,
+    "motion_in_panel": true,
+    "final_matches": true
+  },
+  {
+    "scene": 3,
+    "motion_in_panel": true,
+    "final_matches": true
+  },
+  {
+    "scene": 4,
+    "motion_in_panel": true,
+    "final_matches": true
+  },
+  {
+    "scene": 5,
+    "motion_in_panel": true,
+    "final_matches": true
+  },
+  {
+    "scene": 6,
+    "motion_in_panel": true,
+    "final_matches": true
+  }
+]
