@@ -76,4 +76,4 @@ Los cuatro paneles concuerdan con las derivaciones anteriores. La matriz y fuent
   "status": "PASS"
 }
 
-**Conclusión:** no se detectaron errores teóricos o prácticos materiales. Los 23 fotogramas/láminas v1.0 permanecen sin cambios. Pendiente aprobación visual expresa del propietario, montaje, movimiento, voz, subtítulos, música, QA audiovisual final, publicación y archivo privado.
+**Conclusión:** no se detectaron errores teóricos o prácticos materiales. Los 23 fotogramas/láminas v1.0 permanecen sin cambios. En ese corte estaba pendiente la aprobación visual, posteriormente otorgada a las 14:20 AR; consultar [ESTADO.md](ESTADO.md) para el estado del montaje, QA audiovisual, publicación y archivo privado.
