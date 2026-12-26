@@ -1,0 +1,60 @@
+{
+  "id": "CS021",
+  "version": "v1.0",
+  "formato": "carrusel de fotos",
+  "cantidad": 4,
+  "qa_final": "PASS; 4/4 SHA-256 y tamaños exactos, QA teórico y visual",
+  "publisher": "Meta Business Suite / TikTok Studio",
+  "fecha_ar": "2026-12-26",
+  "scheduled_at_ar": "2026-12-26T14:15:00-03:00",
+  "musica": false,
+  "ai_generated": {
+    "instagram": null,
+    "tiktok": true
+  },
+  "title_tiktok": "Método de elementos finitos (FEM)",
+  "caption": "Una guía de consulta para entender el método de elementos finitos.\n\nCuatro láminas: forma débil, interpolación y ensamblaje, barra elástica axial y conducción térmica. Incluye rigidez local, condiciones de contorno, desplazamiento, tensión y refinamiento de malla.\n\nGuardala para repasar y aplicar el método.\n\n#Intellecta #ElementosFinitos #FEM #CálculoNumérico #Ingeniería",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.instagram.com/p/Dha4UyeBiw1/",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-26T14:23:00-03:00 (aprox.)",
+    "verification": "Perfil 38 posts, caption exacto, navegación por las cuatro páginas. La etiqueta IA no estaba expuesta en el compositor Meta y no se comprobó en la publicación."
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723664459301932296",
+    "submissions": 1,
+    "created_at_ar": "2026-12-26T14:22:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-26T14:24:00-03:00 (aprox.)",
+    "verification": "Studio Everyone tras revisión, 38 posts, caption espejo, cuatro fotos cargadas en orden, etiqueta IA activada, sin selección de sonido."
+  },
+  "drive": {
+    "estado": "archivado",
+    "verificacion": "4/4 SHA-256, bytes, carpeta privada y propietario único verificados; índice 93/93."
+  },
+  "archivos": [
+    {
+      "file": "CS021_01.png",
+      "sha256": "9c590df056ab3b253454f6617c9585d01f63675dd0c02502b7c2d9685379ecb6",
+      "bytes": 105781
+    },
+    {
+      "file": "CS021_02.png",
+      "sha256": "9ffe0e59872e19b83dbb4567336a685a98baa675cdeeedd6c420b89d0650f37b",
+      "bytes": 99190
+    },
+    {
+      "file": "CS021_03.png",
+      "sha256": "2872f78a7a3d3a8f58314e3312d89e1c760a50b548fb9630b0da688c7a64748a",
+      "bytes": 113908
+    },
+    {
+      "file": "CS021_04.png",
+      "sha256": "93702430228d05d030089a68f0fa6a0f1620c959b5b30be54e68432493bd73b4",
+      "bytes": 119267
+    }
+  ]
+}
