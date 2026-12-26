@@ -1,0 +1,46 @@
+{
+  "episode": "EP058",
+  "version": "v1.0",
+  "frames": [
+    {
+      "id": "EP058",
+      "scene": 1,
+      "title": "Modelo no lineal",
+      "file": "EP058_v1.0_01.png",
+      "sha256": "faf6828dc7bfd1f9b34836e2d4fefdf50fb20039452193cd91366979f9c38588",
+      "bytes": 122455
+    },
+    {
+      "id": "EP058",
+      "scene": 2,
+      "title": "Equilibrio y perturbaciones",
+      "file": "EP058_v1.0_02.png",
+      "sha256": "cb6d1ac31026e6f6e38b310b730ce759027295f8f32cf8c00800d6ad9b2d81a6",
+      "bytes": 162689
+    },
+    {
+      "id": "EP058",
+      "scene": 3,
+      "title": "Matrices jacobianas A y B",
+      "file": "EP058_v1.0_03.png",
+      "sha256": "a31955846a57ac9ac4c158dd1de10c89e095ba7c3728379ef67a0b6c2995a581",
+      "bytes": 123578
+    },
+    {
+      "id": "EP058",
+      "scene": 4,
+      "title": "Ejemplo de dos estados",
+      "file": "EP058_v1.0_04.png",
+      "sha256": "f7d7bdebbffb63e865896472a305354bbeda7f98aa520694e1997903329fd125",
+      "bytes": 125097
+    },
+    {
+      "id": "EP058",
+      "scene": 5,
+      "title": "Modelo lineal local",
+      "file": "EP058_v1.0_05.png",
+      "sha256": "4c6d1298c2afc585ee0c474c39b1344605cc706c8da1b2c53f9d03a09e76d463",
+      "bytes": 133289
+    }
+  ]
+}

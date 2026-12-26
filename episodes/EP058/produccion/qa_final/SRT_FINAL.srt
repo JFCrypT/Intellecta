@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:03,267
+¿Cómo obtenemos un modelo
+lineal de un sistema no lineal?
+
+2
+00:00:03,267 --> 00:00:06,867
+La dinámica depende
+de los estados y de la entrada.
+
+3
+00:00:06,867 --> 00:00:12,133
+Buscamos un equilibrio para una entrada
+constante, donde las derivadas valen cero.
+
+4
+00:00:12,133 --> 00:00:15,100
+Usamos perturbaciones
+respecto de ese punto.
+
+5
+00:00:15,100 --> 00:00:19,067
+La matriz A contiene las derivadas
+parciales respecto de los estados.
+
+6
+00:00:19,067 --> 00:00:23,067
+La matriz B contiene las derivadas
+respecto de las entradas.
+
+7
+00:00:23,067 --> 00:00:27,133
+La primera derivada de estado
+es igual al segundo estado.
+
+8
+00:00:27,133 --> 00:00:29,833
+La segunda es menos
+el cuadrado del primero,
+
+9
+00:00:29,833 --> 00:00:32,500
+menos dos veces el segundo,
+más la entrada.
+
+10
+00:00:32,500 --> 00:00:36,733
+En este ejemplo, el equilibrio es uno,
+cero, con entrada uno.
+
+11
+00:00:36,733 --> 00:00:41,233
+La derivada del término cuadrático
+negativo vale menos dos en ese punto.
+
+12
+00:00:41,233 --> 00:00:46,100
+La primera fila de A es cero, uno.
+La segunda es menos dos, menos dos.
+
+13
+00:00:46,100 --> 00:00:49,033
+La matriz B es una columna con cero y uno.
+
+14
+00:00:49,033 --> 00:00:51,933
+Para la salida también
+calculamos derivadas parciales.
+
+15
+00:00:51,933 --> 00:00:54,933
+Si la salida es el primer estado,
+la derivada
+
+16
+00:00:54,933 --> 00:00:57,967
+respecto de él vale uno.
+Las demás valen cero.
+
+17
+00:00:57,967 --> 00:01:01,600
+La matriz de estados multiplica
+la perturbación de estado.
+
+18
+00:01:01,600 --> 00:01:04,567
+La matriz de entradas
+multiplica la de entrada.
+
+19
+00:01:04,567 --> 00:01:08,033
+La suma da la derivada
+de la perturbación de estado.
+
+20
+00:01:08,033 --> 00:01:12,067
+La perturbación de salida
+coincide con la del primer estado.
+
+21
+00:01:12,067 --> 00:01:16,333
+El modelo describe perturbaciones
+pequeñas alrededor del equilibrio.

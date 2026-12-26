@@ -1,0 +1,123 @@
+{
+  "duration_s": 76.33333333333333,
+  "frame_count": 2290,
+  "bytes": 2267406,
+  "sha256": "7321b6bcf16fc4c919f8166c238302c8e108eb3321427730c320d09383dfd28b",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22.000003814697266,
+  "loudness": {
+    "input_i": "-19.98",
+    "input_tp": "-1.94",
+    "input_lra": "3.60",
+    "input_thresh": "-30.39",
+    "output_i": "-16.88",
+    "output_tp": "-1.50",
+    "output_lra": "3.50",
+    "output_thresh": "-27.28",
+    "normalization_type": "dynamic",
+    "target_offset": "0.88"
+  },
+  "max_cps": 18.620689655172413,
+  "min_cue_sec": 2.6666666666666665,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999557167563461
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999395945708421
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999530139127588
+    },
+    {
+      "cue": 4,
+      "correlation": 0.9999754074073659
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999183704064354
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999417907393255
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999799614323973
+    },
+    {
+      "cue": 8,
+      "correlation": 0.999935758628528
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999551490545996
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999623698032845
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9998050813176981
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999396281133826
+    },
+    {
+      "cue": 13,
+      "correlation": 0.9999662798097385
+    },
+    {
+      "cue": 14,
+      "correlation": 0.9999176347036433
+    },
+    {
+      "cue": 15,
+      "correlation": 0.9999256471919322
+    },
+    {
+      "cue": 16,
+      "correlation": 0.9999492054550426
+    },
+    {
+      "cue": 17,
+      "correlation": 0.9999603274860169
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "faf6828dc7bfd1f9b34836e2d4fefdf50fb20039452193cd91366979f9c38588",
+      "decoded_mae": 1.1991833448410034
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "cb6d1ac31026e6f6e38b310b730ce759027295f8f32cf8c00800d6ad9b2d81a6",
+      "decoded_mae": 1.224131464958191
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "a31955846a57ac9ac4c158dd1de10c89e095ba7c3728379ef67a0b6c2995a581",
+      "decoded_mae": 1.1964924335479736
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "f7d7bdebbffb63e865896472a305354bbeda7f98aa520694e1997903329fd125",
+      "decoded_mae": 0.941658616065979
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "4c6d1298c2afc585ee0c474c39b1344605cc706c8da1b2c53f9d03a09e76d463",
+      "decoded_mae": 1.1741769313812256
+    }
+  ],
+  "asr_verified": 17,
+  "asr_total": 17,
+  "status": "PASS",
+  "review_scope": "Contacto decodificado inspeccionado; revisión perceptiva automatizada ASR/mezcla/F0; sin escucha humana, CLAP ni DNSMOS."
+}

@@ -1,0 +1,7 @@
+# EP058 — Jacobianos y espacio de estados v1.0: QA PASS
+26/12/2026. Fotogramas aprobados explícitamente 09:24 AR. Reserva para publicar; no publicado.
+- Cotejo con UC Berkeley EE221A §5, Ogata 5.ª ed. §2-7, Caltech Biomolecular Feedback Systems. Ejemplo original: f=(x₂,−x₁²−2x₂+u), equilibrio (1,0;1), A=[[0,1],[-2,-2]], B=[0,1]ᵀ, C=[1,0], D=0; diferencias centrales verificadas, autovalores −1±j. Se explican perturbaciones, derivadas y alcance local.
+- Duración 76.3333 s, 2290 cuadros, 1080×1920 30 fps H.264/AAC, decodificación completa. 5/5 placas aprobadas exactas, contacto decodificado inspeccionado al inicio y final de cada escena; máximo MAE 1.224 fuera de subtítulos; 21 subtítulos, máximo 18.62 caracteres/s.
+- Narración masculina Orpheus Rioplatense 1795; 17/17 WAV y 17/17 AAC comprobados con ASR small/medium, mediana F0 98.36–136.76 Hz. Cues con interpretación ortográfica de números/letras, sin aceptar cambios semánticos.
+- Pista Vector Nocturno, Intellecta, composición original procedural sin muestras externas, 118 BPM semilla 5817, intervalo 0–76.3333 s. SHA música mezclada 1a31e47543ab82cfe8bfef04e04e41be418c7c7edd223294875ba9a9973acb3f; voz:música 22.00 dB; mínimo por cue 19.94 dB, -19.98 LUFS, -1.94 dBTP. No se declara escucha humana ni CLAP/DNSMOS.
+- MP4 2267406 bytes, SHA-256 7321b6bcf16fc4c919f8166c238302c8e108eb3321427730c320d09383dfd28b. No reemplazar ni publicar fuera de orden.

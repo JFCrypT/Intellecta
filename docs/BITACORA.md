@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**26/12/2026, 10:27 AR — EP058 Jacobianos en reserva:** narración completa de 76,3333 s, 5/5 fotogramas aprobados intactos, 17/17 ASR WAV/AAC, música original Vector Nocturno, 22 dB. SHA MP4 7321b6bcf16fc4c919f8166c238302c8e108eb3321427730c320d09383dfd28b, 2267406 bytes; respaldo privado recuperado byte a byte. 35/85 cerradas, reserva 4/8. EP057 candidato breve sigue retirado, ampliación en curso; no iniciar EP059 antes de su QA.
+
 **26/12/2026, 10:00 AR — corrección editorial:** José confirmó que la estrategia externa debe adaptarse a Intellecta; aplicar estructura gancho/problema/desarrollo/solución/cierre, no objetivo de 30–45 s. Candidato EP057 de 37,6667 s retirado de reserva (no publicado). Ampliar narración y ejemplos sobre los mismos fotogramas, verificar QA nuevo y conservar trabajo EP058 ya en curso. Reservas vigentes 3/8, publicaciones FEM no cambian.
 
 **26/12/2026, 09:52 AR — EP057 Taylor en reserva:** 37,6667 s, primer ensayo de video breve (30–45 s) con definición, fórmula, ejemplo y límite; 5/5 SHA aprobados, 9/9 WAV/AAC ASR, 9 subtítulos, 22 dB. Curva de Luz, synthwave original. SHA MP4 19ed5b17b99364742903bf0892c538856066e27a63d7f8272563735fc6697d37, 1240786 bytes. MP4 y QA privado recuperados byte a byte; no publicado hasta cierre FEM. Reserva 4/8, 35/85 cierres. Siguiente producción EP058. Tras reinicio de entorno se adoptó respaldo incremental de voz; no perder ni recomputar cues ya verificados.
