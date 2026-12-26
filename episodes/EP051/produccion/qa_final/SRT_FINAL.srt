@@ -1,0 +1,81 @@
+1
+00:00:00,000 --> 00:00:03,800
+¿Cómo resolvés una ecuación diferencial
+en una geometría complicada?
+
+2
+00:00:03,800 --> 00:00:08,967
+El método de elementos finitos divide el
+dominio en elementos conectados por nodos.
+
+3
+00:00:08,967 --> 00:00:13,367
+Aproximamos el campo con funciones
+de forma y valores nodales.
+
+4
+00:00:13,367 --> 00:00:16,600
+Tomemos la ecuación
+de Poisson en un intervalo,
+
+5
+00:00:16,600 --> 00:00:18,867
+con ambos extremos fijos en cero.
+
+6
+00:00:18,867 --> 00:00:22,833
+Si la fuente es ocho,
+la solución exacta es una parábola.
+
+7
+00:00:22,833 --> 00:00:27,433
+¿Por qué podemos usar funciones lineales
+en una ecuación de segundo orden?
+
+8
+00:00:27,433 --> 00:00:31,200
+Multiplicamos por una función
+de prueba e integramos por partes.
+
+9
+00:00:31,200 --> 00:00:34,100
+Como la función de prueba
+vale cero en los bordes,
+
+10
+00:00:34,100 --> 00:00:36,467
+queda una integral de derivadas primeras.
+
+11
+00:00:36,467 --> 00:00:39,967
+En cada elemento usamos dos
+funciones lineales de forma.
+
+12
+00:00:39,967 --> 00:00:43,033
+Cada una vale uno en su nodo
+y cero en el otro.
+
+13
+00:00:43,033 --> 00:00:47,467
+Integramos el producto de sus derivadas
+para obtener la matriz elemental.
+
+14
+00:00:47,467 --> 00:00:52,033
+Luego sumamos los aportes de cada
+elemento en los nodos compartidos.
+
+15
+00:00:52,033 --> 00:00:54,100
+Aplicamos las condiciones de contorno
+
+16
+00:00:54,100 --> 00:00:56,700
+y resolvemos el sistema
+para los nodos libres.
+
+17
+00:00:56,700 --> 00:01:01,633
+Al refinar la malla, verificamos cuánto
+mejora la aproximación y cuánto cuesta.

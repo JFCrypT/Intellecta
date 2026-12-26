@@ -1,0 +1,53 @@
+{
+  "episode": "EP051",
+  "version": "v1.0",
+  "status": "closed",
+  "published_date_ar": "2026-12-25",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/DhZDaq3vhKh/",
+    "id": "DhZDaq3vhKh",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723400501131300103",
+    "id": "7723400501131300103",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "under review at submission; public Everyone verified after review"
+  },
+  "post_count_each_including_welcome": 35,
+  "media": {
+    "filename": "Intellecta_EP051_FEM_FINAL.mp4",
+    "sha256": "46623dc358d7894346566fb6b670fe5b8c72aec7d87f94eac8339ad8ab46d42c",
+    "bytes": 2217985,
+    "duration_s": 61.63333333333333,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 87
+  },
+  "buffer": false,
+  "music": {
+    "title": "Circuito Reticular",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 61.63333333333333,
+    "sha256_mixed_bed": "eec483396862817bee5172eef301f18b669f04879cdc6b6d872ecfcfd555b0f3"
+  }
+}

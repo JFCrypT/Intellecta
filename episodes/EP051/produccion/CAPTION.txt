@@ -1,0 +1,9 @@
+¿Cómo resolvemos ecuaciones diferenciales en geometrías complejas?
+
+El método de elementos finitos transforma un problema continuo en un sistema algebraico. Con un ejemplo de Poisson 1D, recorremos la formulación débil, las funciones de forma, el ensamblaje y el refinamiento de malla.
+
+¿Por qué la solución lineal por tramos puede aproximar una ecuación de segundo orden?
+
+Música: Circuito Reticular, Intellecta.
+
+#Intellecta #ElementosFinitos #FEM #Ingeniería #Matemáticas

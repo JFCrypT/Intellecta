@@ -1,0 +1,310 @@
+{
+  "duration_s": 61.63333333333333,
+  "frame_count": 1849,
+  "music_source_sections": [
+    {
+      "title": "Circuito Reticular",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 5101,
+      "source_start_s": 0,
+      "source_end_s": 61.63333333333333
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 114,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.68,
+      "text": "¿Cómo resolvés una ecuación diferencial en una geometría complicada?",
+      "sha256": "e67784ad586e0f4d50c3fcaf3c9ee1ef1cd65fe7bb9724e5e226ec12f816dadc"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 114,
+      "last_frame_exclusive": 269,
+      "voice_start_s": 3.86,
+      "voice_end_s": 8.86,
+      "text": "El método de elementos finitos divide el dominio en elementos conectados por nodos.",
+      "sha256": "c909fb3073570493c336e6614e924efb67083a77377fce337d9afcbd19c8bf41"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 269,
+      "last_frame_exclusive": 401,
+      "voice_start_s": 9.026666666666667,
+      "voice_end_s": 13.146666666666667,
+      "text": "Aproximamos el campo con funciones de forma y valores nodales.",
+      "sha256": "32ff5d673b070d6df56313efc4a02e0940734a44f626eeb482ae93749ca3ad69"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 401,
+      "last_frame_exclusive": 566,
+      "voice_start_s": 13.426666666666668,
+      "voice_end_s": 18.746666666666666,
+      "text": "Tomemos la ecuación de Poisson en un intervalo, con ambos extremos fijos en cero.",
+      "sha256": "9e2759f5a5d40e9d36edf0f379d151bb6df5bbe9300ffd218d411a3a4afa9233"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 566,
+      "last_frame_exclusive": 685,
+      "voice_start_s": 18.926666666666666,
+      "voice_end_s": 22.60666666666667,
+      "text": "Si la fuente es ocho, la solución exacta es una parábola.",
+      "sha256": "bfd3199329b94bd3fc5da292efa6724bacf89c3cbfcba7b834f90e606be670f6"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 685,
+      "last_frame_exclusive": 823,
+      "voice_start_s": 22.89333333333333,
+      "voice_end_s": 27.313333333333333,
+      "text": "¿Por qué podemos usar funciones lineales en una ecuación de segundo orden?",
+      "sha256": "f11f3df15defe35ebd9616fbcd7b486d433a8b7bc7489dfe22a5207633b2fe53"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 823,
+      "last_frame_exclusive": 936,
+      "voice_start_s": 27.493333333333332,
+      "voice_end_s": 31.073333333333334,
+      "text": "Multiplicamos por una función de prueba e integramos por partes.",
+      "sha256": "70dbdd9b7936ff90b1968e388a357bc32b2fcd20e6a092e6382e60a10d59b434"
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 936,
+      "last_frame_exclusive": 1094,
+      "voice_start_s": 31.259999999999998,
+      "voice_end_s": 36.22,
+      "text": "Como la función de prueba vale cero en los bordes, queda una integral de derivadas primeras.",
+      "sha256": "7976a9a9a3c943c58ed855b0b59acdb2fd93743eb7d112d3c3e5768b1a4dc843"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 1094,
+      "last_frame_exclusive": 1199,
+      "voice_start_s": 36.52666666666667,
+      "voice_end_s": 39.84666666666667,
+      "text": "En cada elemento usamos dos funciones lineales de forma.",
+      "sha256": "74a3b2f5673a6e6fee90218a79bdbae6a16c0364152657dfa5af06b7453af1f7"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1199,
+      "last_frame_exclusive": 1291,
+      "voice_start_s": 40.02666666666667,
+      "voice_end_s": 42.78666666666667,
+      "text": "Cada una vale uno en su nodo y cero en el otro.",
+      "sha256": "7e32fda343596adac5f3a43b13d1efc161d04c13f86ebebb3d1cce1c70d36d8e"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1291,
+      "last_frame_exclusive": 1424,
+      "voice_start_s": 43.093333333333334,
+      "voice_end_s": 47.35333333333333,
+      "text": "Integramos el producto de sus derivadas para obtener la matriz elemental.",
+      "sha256": "9c619b39b7e72c4c319cf9e5862985298f2fb0aae249adacd0ae89f9a9900c57"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1424,
+      "last_frame_exclusive": 1561,
+      "voice_start_s": 47.52666666666667,
+      "voice_end_s": 51.78666666666667,
+      "text": "Luego sumamos los aportes de cada elemento en los nodos compartidos.",
+      "sha256": "46328cd6d3458bb22358bf081bdc42c8c2545a051b78ca53f3ce3f4aca93c041"
+    },
+    {
+      "cue": 13,
+      "scene": 6,
+      "first_frame": 1561,
+      "last_frame_exclusive": 1701,
+      "voice_start_s": 52.093333333333334,
+      "voice_end_s": 56.593333333333334,
+      "text": "Aplicamos las condiciones de contorno y resolvemos el sistema para los nodos libres.",
+      "sha256": "2c7b64822fcd34200345a96d29e08db0dbdaef0e6523ddaa4f7debd23ea006c8"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1701,
+      "last_frame_exclusive": 1849,
+      "voice_start_s": 56.760000000000005,
+      "voice_end_s": 61.400000000000006,
+      "text": "Al refinar la malla, verificamos cuánto mejora la aproximación y cuánto cuesta.",
+      "sha256": "fc0e6921fb5995c4cc1df745c8f53d0cc77b4822da7b5810ef423d8e5b27b403"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 114,
+      "lines": [
+        "¿Cómo resolvés una ecuación diferencial",
+        "en una geometría complicada?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 114,
+      "last_frame_exclusive": 269,
+      "lines": [
+        "El método de elementos finitos divide el",
+        "dominio en elementos conectados por nodos."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 269,
+      "last_frame_exclusive": 401,
+      "lines": [
+        "Aproximamos el campo con funciones",
+        "de forma y valores nodales."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 401,
+      "last_frame_exclusive": 498,
+      "lines": [
+        "Tomemos la ecuación",
+        "de Poisson en un intervalo,"
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 498,
+      "last_frame_exclusive": 566,
+      "lines": [
+        "con ambos extremos fijos en cero."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 566,
+      "last_frame_exclusive": 685,
+      "lines": [
+        "Si la fuente es ocho,",
+        "la solución exacta es una parábola."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 685,
+      "last_frame_exclusive": 823,
+      "lines": [
+        "¿Por qué podemos usar funciones lineales",
+        "en una ecuación de segundo orden?"
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 823,
+      "last_frame_exclusive": 936,
+      "lines": [
+        "Multiplicamos por una función",
+        "de prueba e integramos por partes."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 936,
+      "last_frame_exclusive": 1023,
+      "lines": [
+        "Como la función de prueba",
+        "vale cero en los bordes,"
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1023,
+      "last_frame_exclusive": 1094,
+      "lines": [
+        "queda una integral de derivadas primeras."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1094,
+      "last_frame_exclusive": 1199,
+      "lines": [
+        "En cada elemento usamos dos",
+        "funciones lineales de forma."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1199,
+      "last_frame_exclusive": 1291,
+      "lines": [
+        "Cada una vale uno en su nodo",
+        "y cero en el otro."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1291,
+      "last_frame_exclusive": 1424,
+      "lines": [
+        "Integramos el producto de sus derivadas",
+        "para obtener la matriz elemental."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1424,
+      "last_frame_exclusive": 1561,
+      "lines": [
+        "Luego sumamos los aportes de cada",
+        "elemento en los nodos compartidos."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1561,
+      "last_frame_exclusive": 1623,
+      "lines": [
+        "Aplicamos las condiciones de contorno"
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1623,
+      "last_frame_exclusive": 1701,
+      "lines": [
+        "y resolvemos el sistema",
+        "para los nodos libres."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1701,
+      "last_frame_exclusive": 1849,
+      "lines": [
+        "Al refinar la malla, verificamos cuánto",
+        "mejora la aproximación y cuánto cuesta."
+      ],
+      "cue": 14
+    }
+  ]
+}
