@@ -1,0 +1,56 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Podemos estudiar una curva usando una recta?",
+    "small": "Podemos estudiar una curva usando una recta.",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Una función no lineal no cumple, en general, el principio de superposición.",
+    "small": "Una función no lineal no cumple, en general el principio de superposición.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Elegimos un punto nominal: equis igual a dos, cuya salida vale cuatro.",
+    "small": "Elegimos un punto nominal, x igual a 2 cuya salida vale 4.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "La recta tangente usa el valor de la función y su pendiente.",
+    "small": "La recta tangente usa el valor de la función y su pendiente.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "La derivada de equis al cuadrado es dos equis; en dos vale cuatro.",
+    "small": "La derivada de x al cuadrado es 2x, en 2 vale 4.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "En dos coma uno, la aproximación da cuatro coma cuatro.",
+    "small": "En 2,1 la aproximación da 4,4.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "La curva vale cuatro coma cuarenta y uno. El error es cero coma cero uno.",
+    "small": "La curva vale 4,41. El error es 0,01.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "El error crece con el cuadrado de la perturbación.",
+    "small": "El error crece con el cuadrado de la perturbación.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "La aproximación es local: su validez depende de la tolerancia que necesitamos.",
+    "small": "La aproximación es local. Su validez depende de la tolerancia que necesitamos.",
+    "pass": true
+  }
+]

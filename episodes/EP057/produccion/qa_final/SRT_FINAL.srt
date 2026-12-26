@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:02,467
+¿Podemos estudiar
+una curva usando una recta?
+
+2
+00:00:02,467 --> 00:00:07,633
+Una función no lineal no cumple,
+en general, el principio de superposición.
+
+3
+00:00:07,633 --> 00:00:12,600
+Elegimos un punto nominal: equis
+igual a dos, cuya salida vale cuatro.
+
+4
+00:00:12,600 --> 00:00:16,300
+La recta tangente usa el valor
+de la función y su pendiente.
+
+5
+00:00:16,300 --> 00:00:20,633
+La derivada de equis al cuadrado
+es dos equis; en dos vale cuatro.
+
+6
+00:00:20,633 --> 00:00:23,900
+En dos coma uno,
+la aproximación da cuatro coma cuatro.
+
+7
+00:00:23,900 --> 00:00:29,033
+La curva vale cuatro coma cuarenta y uno.
+El error es cero coma cero uno.
+
+8
+00:00:29,033 --> 00:00:31,900
+El error crece con el cuadrado
+de la perturbación.
+
+9
+00:00:31,900 --> 00:00:37,667
+La aproximación es local: su validez
+depende de la tolerancia que necesitamos.

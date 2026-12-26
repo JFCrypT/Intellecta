@@ -1,0 +1,47 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Podemos estudiar una curva usando una recta?",
+    "spoken": "¿Podemos estudiar una curva usando una recta?"
+  },
+  {
+    "scene": 1,
+    "text": "Una función no lineal no cumple, en general, el principio de superposición.",
+    "spoken": "Una función no lineal no cumple, en general, el principio de superposición."
+  },
+  {
+    "scene": 2,
+    "text": "Elegimos un punto nominal: equis igual a dos, cuya salida vale cuatro.",
+    "spoken": "Elegimos un punto nominal: equis igual a dos, cuya salida vale cuatro."
+  },
+  {
+    "scene": 3,
+    "text": "La recta tangente usa el valor de la función y su pendiente.",
+    "spoken": "La recta tangente usa el valor de la función y su pendiente."
+  },
+  {
+    "scene": 3,
+    "text": "La derivada de equis al cuadrado es dos equis; en dos vale cuatro.",
+    "spoken": "La derivada de equis al cuadrado es dos equis; en dos vale cuatro."
+  },
+  {
+    "scene": 4,
+    "text": "En dos coma uno, la aproximación da cuatro coma cuatro.",
+    "spoken": "En dos coma uno, la aproximación da cuatro coma cuatro."
+  },
+  {
+    "scene": 4,
+    "text": "La curva vale cuatro coma cuarenta y uno. El error es cero coma cero uno.",
+    "spoken": "La curva vale cuatro coma cuarenta y uno. El error es cero coma cero uno."
+  },
+  {
+    "scene": 5,
+    "text": "El error crece con el cuadrado de la perturbación.",
+    "spoken": "El error crece con el cuadrado de la perturbación."
+  },
+  {
+    "scene": 5,
+    "text": "La aproximación es local: su validez depende de la tolerancia que necesitamos.",
+    "spoken": "La aproximación es local: su validez depende de la tolerancia que necesitamos."
+  }
+]

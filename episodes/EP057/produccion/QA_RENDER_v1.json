@@ -1,0 +1,46 @@
+{
+  "episode": "EP057",
+  "version": "v1.0",
+  "frames": [
+    {
+      "id": "EP057",
+      "scene": 1,
+      "title": "¿Por qué linealizar?",
+      "file": "EP057_v1.0_01.png",
+      "sha256": "42f9cdcc6a1d5ac5ee840199c3a6ed8a688ff7ccf4be3d04b6b16c295e355820",
+      "bytes": 115475
+    },
+    {
+      "id": "EP057",
+      "scene": 2,
+      "title": "Punto de operación",
+      "file": "EP057_v1.0_02.png",
+      "sha256": "fc3822b9a0369707e6b339914ecf0f557b656edc28762fadcfe303f62e434946",
+      "bytes": 122581
+    },
+    {
+      "id": "EP057",
+      "scene": 3,
+      "title": "Taylor de primer orden",
+      "file": "EP057_v1.0_03.png",
+      "sha256": "81de26b2332ac1efa0ed309616f195fb68ecb24d4f3016cb22b30e56d4eb0a67",
+      "bytes": 136270
+    },
+    {
+      "id": "EP057",
+      "scene": 4,
+      "title": "Ejemplo calculado",
+      "file": "EP057_v1.0_04.png",
+      "sha256": "a6a227945f5e280327c3de9621f1691a5dbc7501479fecace4d53b6bd38795fc",
+      "bytes": 141244
+    },
+    {
+      "id": "EP057",
+      "scene": 5,
+      "title": "Alcance de la aproximación",
+      "file": "EP057_v1.0_05.png",
+      "sha256": "c67848b62a4a5efbfc749676c0d326bb9579ff5a7777b4989a07b53be02c89dc",
+      "bytes": 150431
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "duration_s": 37.666666666666664,
+  "frame_count": 1130,
+  "music_source_sections": [
+    {
+      "title": "Curva de Luz",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 5709,
+      "source_start_s": 0,
+      "source_end_s": 37.666666666666664
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 74,
+      "voice_start_s": 0.06,
+      "voice_end_s": 2.36,
+      "text": "¿Podemos estudiar una curva usando una recta?",
+      "sha256": "9702c91036056c969ef4430971f2c48e7326a06d069fb0ff4d8ed5a045829be7"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 74,
+      "last_frame_exclusive": 229,
+      "voice_start_s": 2.526666666666667,
+      "voice_end_s": 7.406666666666667,
+      "text": "Una función no lineal no cumple, en general, el principio de superposición.",
+      "sha256": "e4d12ec3bf25b8cf414e2cb5f67bd6e72def66e4afd89b62d0cb5576e3c824b5"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 229,
+      "last_frame_exclusive": 378,
+      "voice_start_s": 7.693333333333333,
+      "voice_end_s": 12.373333333333335,
+      "text": "Elegimos un punto nominal: equis igual a dos, cuya salida vale cuatro.",
+      "sha256": "f4e56ce1235359b5f62196d5b49651850768a7db352304f6f680bd9081154148"
+    },
+    {
+      "cue": 4,
+      "scene": 3,
+      "first_frame": 378,
+      "last_frame_exclusive": 489,
+      "voice_start_s": 12.66,
+      "voice_end_s": 16.18,
+      "text": "La recta tangente usa el valor de la función y su pendiente.",
+      "sha256": "4976d02c879592617a393a25a8e5ec43d0230da8d989353d7afebd5df60dc617"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 489,
+      "last_frame_exclusive": 619,
+      "voice_start_s": 16.36,
+      "voice_end_s": 20.4,
+      "text": "La derivada de equis al cuadrado es dos equis; en dos vale cuatro.",
+      "sha256": "b468f3092addd0bfeb20caa76faf72886a631e582ae50224bb38d834e8ecfc3c"
+    },
+    {
+      "cue": 6,
+      "scene": 4,
+      "first_frame": 619,
+      "last_frame_exclusive": 717,
+      "voice_start_s": 20.69333333333333,
+      "voice_end_s": 23.793333333333333,
+      "text": "En dos coma uno, la aproximación da cuatro coma cuatro.",
+      "sha256": "f2496a21575d37f7832889e52bd63d3bef132d9f116c98aea70336310efe75e4"
+    },
+    {
+      "cue": 7,
+      "scene": 4,
+      "first_frame": 717,
+      "last_frame_exclusive": 871,
+      "voice_start_s": 23.959999999999997,
+      "voice_end_s": 28.799999999999997,
+      "text": "La curva vale cuatro coma cuarenta y uno. El error es cero coma cero uno.",
+      "sha256": "e20ec2bfed3e63dd1cc8800a5c89ef76969304e5bba89da615eff7535e435a1f"
+    },
+    {
+      "cue": 8,
+      "scene": 5,
+      "first_frame": 871,
+      "last_frame_exclusive": 957,
+      "voice_start_s": 29.093333333333334,
+      "voice_end_s": 31.793333333333337,
+      "text": "El error crece con el cuadrado de la perturbación.",
+      "sha256": "0bda3cf3037fca8c19682767a1e23c156be05b18d4ef345546330a8dc20a1425"
+    },
+    {
+      "cue": 9,
+      "scene": 5,
+      "first_frame": 957,
+      "last_frame_exclusive": 1130,
+      "voice_start_s": 31.959999999999997,
+      "voice_end_s": 37.44,
+      "text": "La aproximación es local: su validez depende de la tolerancia que necesitamos.",
+      "sha256": "2f86328b6cd628bfd5f5f7d1329862d414f918b0c54ca74ba8e623efe3a746c6"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 74,
+      "lines": [
+        "¿Podemos estudiar",
+        "una curva usando una recta?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 74,
+      "last_frame_exclusive": 229,
+      "lines": [
+        "Una función no lineal no cumple,",
+        "en general, el principio de superposición."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 229,
+      "last_frame_exclusive": 378,
+      "lines": [
+        "Elegimos un punto nominal: equis",
+        "igual a dos, cuya salida vale cuatro."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 378,
+      "last_frame_exclusive": 489,
+      "lines": [
+        "La recta tangente usa el valor",
+        "de la función y su pendiente."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 489,
+      "last_frame_exclusive": 619,
+      "lines": [
+        "La derivada de equis al cuadrado",
+        "es dos equis; en dos vale cuatro."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 619,
+      "last_frame_exclusive": 717,
+      "lines": [
+        "En dos coma uno,",
+        "la aproximación da cuatro coma cuatro."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 717,
+      "last_frame_exclusive": 871,
+      "lines": [
+        "La curva vale cuatro coma cuarenta y uno.",
+        "El error es cero coma cero uno."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 871,
+      "last_frame_exclusive": 957,
+      "lines": [
+        "El error crece con el cuadrado",
+        "de la perturbación."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 957,
+      "last_frame_exclusive": 1130,
+      "lines": [
+        "La aproximación es local: su validez",
+        "depende de la tolerancia que necesitamos."
+      ],
+      "cue": 9
+    }
+  ]
+}

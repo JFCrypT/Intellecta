@@ -1,0 +1,9 @@
+¿Podemos estudiar una curva usando una recta?
+
+Con Taylor de primer orden aproximamos una función no lineal alrededor de un punto de operación. Mirá cómo se calcula la recta tangente y por qué el error crece al alejarnos del punto nominal.
+
+Guardalo para repasar cálculo y teoría de control.
+
+Música: Curva de Luz, Intellecta
+
+#Intellecta #Linealizacion #TeoriaDeControl #Taylor #Matematicas
