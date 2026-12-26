@@ -1,0 +1,48 @@
+{
+  "episode": "EP061",
+  "version": "v1.0",
+  "status": "PENDING_APPROVAL",
+  "target_seconds": 60,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Operaciones sobre estados",
+      "definition": "Una compuerta ideal aplica una matriz unitaria al vector de estado.",
+      "formula": "|\\psi^\\prime\\rangle=U|\\psi\\rangle",
+      "application": "La matriz preserva la norma y admite una inversa.",
+      "voiceover": "Una compuerta ideal actúa mediante una matriz unitaria. Conserva la norma y permite invertir la transformación."
+    },
+    {
+      "scene": 2,
+      "title": "Compuerta Pauli X",
+      "definition": "Intercambia las amplitudes de los estados cero y uno; es la versión cuántica de NOT.",
+      "formula": "X|0\\rangle=|1\\rangle,\\quad X|1\\rangle=|0\\rangle",
+      "application": "Aplicarla dos veces recupera el estado inicial: X²=I.",
+      "voiceover": "La compuerta equis intercambia cero y uno, o las dos amplitudes de cualquier qubit. Dos aplicaciones recuperan el estado inicial."
+    },
+    {
+      "scene": 3,
+      "title": "Compuerta Hadamard H",
+      "definition": "Cambia entre las bases Z y X; crea superposición a partir de un estado de Z.",
+      "formula": "H|0\\rangle=|+\\rangle,\\quad H|1\\rangle=|-\\rangle",
+      "application": "La fase negativa en H|1⟩ es esencial. Dos H consecutivas equivalen a I.",
+      "voiceover": "Hadamard lleva cero al estado más, y uno al estado menos. Las amplitudes tienen el mismo módulo, pero distinto signo relativo."
+    },
+    {
+      "scene": 4,
+      "title": "Compuerta controlada CNOT",
+      "definition": "Dos qubits: c controla y t es el objetivo. Cambia t si, y solo si, c=1.",
+      "formula": "|c,t\\rangle\\longmapsto|c,t\\oplus c\\rangle",
+      "application": "La base ordenada es |00⟩, |01⟩, |10⟩, |11⟩; c es el bit izquierdo.",
+      "voiceover": "C NOT aplica equis al objetivo cuando el control vale uno. Fijamos el orden: control a la izquierda, objetivo a la derecha."
+    },
+    {
+      "scene": 5,
+      "title": "Matrices y orden temporal",
+      "definition": "En un circuito ideal las operaciones se aplican de izquierda a derecha.",
+      "formula": "|\\psi_f\\rangle=U_2U_1|\\psi_0\\rangle",
+      "application": "En producto matricial, la primera compuerta es la que queda más a la derecha.",
+      "voiceover": "En el dibujo, leemos las compuertas de izquierda a derecha. En el producto de matrices, la primera operación queda a la derecha."
+    }
+  ]
+}
