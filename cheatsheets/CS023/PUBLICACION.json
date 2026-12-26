@@ -1,0 +1,60 @@
+{
+  "id": "CS023",
+  "version": "v1.0",
+  "formato": "carrusel de fotos",
+  "cantidad": 4,
+  "qa_final": "PASS; 4/4 SHA-256 y tamaños exactos, QA teórico y visual",
+  "publisher": "Meta Business Suite / TikTok Studio",
+  "fecha_ar": "2026-12-26",
+  "scheduled_at_ar": "2026-12-26T19:15:00-03:00",
+  "musica": false,
+  "ai_generated": {
+    "instagram": null,
+    "tiktok": true
+  },
+  "title_tiktok": "Linealización de sistemas: guía de teoría de control",
+  "caption": "¿Cómo aproximar un sistema no lineal para estudiar su comportamiento? Taylor, equilibrio, matrices jacobianas y estabilidad local: cuatro láminas de consulta con ejemplos calculados. Guardalas para repasar.\n#Intellecta #TeoriaDeControl #Linealizacion #Ingenieria",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.instagram.com/p/DhbZ7rzRctj/",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-26T19:17:00-03:00 (aprox.)",
+    "verification": "Meta Business Suite reportó error luego de un envío; publicación nativa confirmada, 42 posts, caption exacto, navegación por las cuatro páginas; no se reenvió. Etiqueta IA no expuesta."
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723740062776626453",
+    "submissions": 1,
+    "created_at_ar": "2026-12-26T19:16:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-26T19:17:00-03:00 (aprox.)",
+    "verification": "Studio Everyone tras revisión, 42 posts, caption espejo, cuatro fotos cargadas en orden, etiqueta IA activada, sin selección de sonido. Borrador previo de CS008 preservado privado; no republicado."
+  },
+  "drive": {
+    "estado": "archivado",
+    "verificacion": "4/4 SHA-256, bytes, carpeta privada y propietario único verificados; índice 100/100."
+  },
+  "archivos": [
+    {
+      "file": "CS023_01.png",
+      "sha256": "d1a2d719f26e62837b7edb79bc227ea65d5f3657d5b61541a0d1da208f87a60d",
+      "bytes": 106730
+    },
+    {
+      "file": "CS023_02.png",
+      "sha256": "e423bf82d7d31b5a9e35c0c78bb37045d9a7c34e653af5b8dda3737077d85663",
+      "bytes": 110140
+    },
+    {
+      "file": "CS023_03.png",
+      "sha256": "b0f1058d300868f118e47218a9de7555859b7d167d7bb45df0629a101e86adad",
+      "bytes": 117617
+    },
+    {
+      "file": "CS023_04.png",
+      "sha256": "c750cd5342a1623792c8762330c55e8efcee8705c13c2a7c49c3567d2fc12fd7",
+      "bytes": 119425
+    }
+  ]
+}
