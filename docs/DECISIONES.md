@@ -1,6 +1,6 @@
 # Decisiones vigentes del propietario
 
-Corte: 26/12/2026, 00:03 AR. Este archivo resume únicamente decisiones en vigor. [Bitácora](BITACORA.md) contiene acontecimientos e investigación histórica.
+Corte: 26/12/2026, 00:47 AR. Este archivo resume únicamente decisiones en vigor. [Bitácora](BITACORA.md) contiene acontecimientos e investigación histórica.
 
 | Ámbito | Decisión actual |
 |---|---|
@@ -19,7 +19,7 @@ Corte: 26/12/2026, 00:03 AR. Este archivo resume únicamente decisiones en vigor
 | Aprobaciones pendientes | V3.0, FEM v1.0 y autovalores/cónicas v1.1 aprobados para su turno; no reinterpretar versiones descartadas como vigentes. |
 | Captions | Gancho, explicación, pregunta y hashtags; en videos línea Música: título y autor. No texto Créditos/voz sintética/CC BY por rutina; respetar requisitos de licencia y etiqueta IA. |
 | Drive | Archivo privado individual por ID al verificar las dos publicaciones; ZIP históricos no se repiten. Git solo código, documentos y marca. |
-| Métricas | Seguimiento diario y balance semanal, por edad, formato y red. Follow-back manual. |
+| Métricas | Consulta diaria 18:00 AR; comparación a 24 h, 72 h y 7 días, separada por edad, formato y red. Revisar horarios cada 3 días. Balance semanal y 3–5 nuevos temas fundamentados en vistas, likes, comentarios, retención, guardados, compartidos y seguidores; si hay oportunidad clara, proponer antes. No alterar ciclos aprobados ni duplicar temas. Follow-back manual. |
 | Dashboard | Reservado para futura migración local; no desplegar ahora. |
 | Documentación | README presentación, reglas en AGENTS/Prompt, decisiones aquí, catálogo e itinerario separados, estado actual separado de Bitácora, recibos por pieza. |
 
