@@ -1,0 +1,16 @@
+[
+ {"scene":1,"text":"¿Cómo resolvés una ecuación diferencial en una geometría complicada?","spoken":"¿Cómo resolvés una ecuación diferencial en una geometría complicada?"},
+ {"scene":1,"text":"El método de elementos finitos divide el dominio en elementos conectados por nodos.","spoken":"El método de elementos finitos divide el dominio en elementos conectados por nodos."},
+ {"scene":1,"text":"Aproximamos el campo con funciones de forma y valores nodales.","spoken":"Aproximamos el campo con funciones de forma y valores nodales."},
+ {"scene":2,"text":"Tomemos la ecuación de Poisson en un intervalo, con ambos extremos fijos en cero.","spoken":"Tomemos la ecuación de Poasón en un intervalo, con ambos extremos fijos en cero."},
+ {"scene":2,"text":"Si la fuente es ocho, la solución exacta es una parábola.","spoken":"Si la fuente es ocho, la solución exacta es una parábola."},
+ {"scene":3,"text":"¿Por qué podemos usar funciones lineales en una ecuación de segundo orden?","spoken":"¿Por qué podemos usar funciones lineales en una ecuación de segundo orden?"},
+ {"scene":3,"text":"Multiplicamos por una función de prueba e integramos por partes.","spoken":"Multiplicamos por una función de prueba e integramos por partes."},
+ {"scene":3,"text":"Como la función de prueba vale cero en los bordes, queda una integral de derivadas primeras.","spoken":"Como la función de prueba vale cero en los bordes, queda una integral de derivadas primeras."},
+ {"scene":4,"text":"En cada elemento usamos dos funciones lineales de forma.","spoken":"En cada elemento usamos dos funciones lineales de forma."},
+ {"scene":4,"text":"Cada una vale uno en su nodo y cero en el otro.","spoken":"Cada una vale uno en su nodo y cero en el otro."},
+ {"scene":5,"text":"Integramos el producto de sus derivadas para obtener la matriz elemental.","spoken":"Integramos el producto de sus derivadas para obtener la matriz elemental."},
+ {"scene":5,"text":"Luego sumamos los aportes de cada elemento en los nodos compartidos.","spoken":"Luego sumamos los aportes de cada elemento en los nodos compartidos."},
+ {"scene":6,"text":"Aplicamos las condiciones de contorno y resolvemos el sistema para los nodos libres.","spoken":"Aplicamos las condiciones de contorno y resolvemos el sistema para los nodos libres."},
+ {"scene":6,"text":"Al refinar la malla, verificamos cuánto mejora la aproximación y cuánto cuesta.","spoken":"Al refinar la malla, verificamos cuánto mejora la aproximación y cuánto cuesta."}
+]
