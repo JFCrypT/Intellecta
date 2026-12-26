@@ -1,0 +1,87 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo obtenemos un modelo lineal de un sistema no lineal?",
+    "spoken": "¿Cómo obtenemos un modelo lineal de un sistema no lineal?"
+  },
+  {
+    "scene": 1,
+    "text": "La dinámica depende de los estados y de la entrada.",
+    "spoken": "La dinámica depende de los estados y de la entrada."
+  },
+  {
+    "scene": 2,
+    "text": "Buscamos un equilibrio para una entrada constante, donde las derivadas valen cero.",
+    "spoken": "Buscamos un equilibrio para una entrada constante, donde las derivadas valen cero."
+  },
+  {
+    "scene": 2,
+    "text": "Usamos perturbaciones respecto de ese punto.",
+    "spoken": "Usamos perturbaciones respecto de ese punto."
+  },
+  {
+    "scene": 3,
+    "text": "La matriz A contiene las derivadas parciales respecto de los estados.",
+    "spoken": "La matriz a contiene las derivadas parciales respecto de los estados."
+  },
+  {
+    "scene": 3,
+    "text": "La matriz B contiene las derivadas respecto de las entradas.",
+    "spoken": "La matriz be contiene las derivadas respecto de las entradas."
+  },
+  {
+    "scene": 4,
+    "text": "La primera derivada de estado es igual al segundo estado.",
+    "spoken": "La primera derivada de estado es igual al segundo estado."
+  },
+  {
+    "scene": 4,
+    "text": "La segunda es menos el cuadrado del primero, menos dos veces el segundo, más la entrada.",
+    "spoken": "La segunda es menos el cuadrado del primero, menos dos veces el segundo, más la entrada."
+  },
+  {
+    "scene": 4,
+    "text": "En este ejemplo, el equilibrio es uno, cero, con entrada uno.",
+    "spoken": "En este ejemplo, el equilibrio es uno, cero, con entrada uno."
+  },
+  {
+    "scene": 4,
+    "text": "La derivada del término cuadrático negativo vale menos dos en ese punto.",
+    "spoken": "La derivada del término cuadrático negativo vale menos dos en ese punto."
+  },
+  {
+    "scene": 4,
+    "text": "La primera fila de A es cero, uno. La segunda es menos dos, menos dos.",
+    "spoken": "La primera fila de a es cero, uno. La segunda es menos dos, menos dos."
+  },
+  {
+    "scene": 4,
+    "text": "La matriz B es una columna con cero y uno.",
+    "spoken": "La matriz be es una columna con cero y uno."
+  },
+  {
+    "scene": 5,
+    "text": "Para la salida también calculamos derivadas parciales.",
+    "spoken": "Para la salida también calculamos derivadas parciales."
+  },
+  {
+    "scene": 5,
+    "text": "Si la salida es el primer estado, la derivada respecto de él vale uno. Las demás valen cero.",
+    "spoken": "Si la salida es el primer estado, la derivada respecto de él vale uno. Las demás valen cero."
+  },
+  {
+    "scene": 5,
+    "text": "La matriz de estados multiplica la perturbación de estado. La matriz de entradas multiplica la de entrada.",
+    "spoken": "La matriz de estados multiplica la perturbación de estado. La matriz de entradas multiplica la de entrada."
+  },
+  {
+    "scene": 5,
+    "text": "La suma da la derivada de la perturbación de estado. La perturbación de salida coincide con la del primer estado.",
+    "spoken": "La suma da la derivada de la perturbación de estado. La perturbación de salida coincide con la del primer estado."
+  },
+  {
+    "scene": 5,
+    "text": "El modelo describe perturbaciones pequeñas alrededor del equilibrio.",
+    "spoken": "El modelo describe perturbaciones pequeñas alrededor del equilibrio."
+  }
+]

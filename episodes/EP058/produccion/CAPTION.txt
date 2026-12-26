@@ -1,0 +1,9 @@
+¿Cómo pasamos de un modelo no lineal a uno lineal en espacio de estados?
+
+Encontramos un equilibrio, definimos perturbaciones y evaluamos las matrices jacobianas A, B, C y D. Un ejemplo de dos estados muestra el procedimiento y la validez local.
+
+Guardalo para repasar teoría de control.
+
+Música: Vector Nocturno, Intellecta
+
+#Intellecta #TeoriaDeControl #Linealizacion #Jacobiano #Ingenieria

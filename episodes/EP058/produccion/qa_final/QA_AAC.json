@@ -1,0 +1,106 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo obtenemos un modelo lineal de un sistema no lineal?",
+    "small": "¿Cómo obtenemos un modelo lineal de un sistema no lineal?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "La dinámica depende de los estados y de la entrada.",
+    "small": "La dinámica depende de los estados y de la entrada.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Buscamos un equilibrio para una entrada constante, donde las derivadas valen cero.",
+    "small": "buscamos un equilibrio para una entrada constante donde las derivadas valen cero",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Usamos perturbaciones respecto de ese punto.",
+    "small": "Usamos perturbaciones respecto a ese punto.",
+    "pass": true,
+    "medium": "Usamos perturbaciones respecto de ese punto."
+  },
+  {
+    "cue": 5,
+    "expected": "La matriz A contiene las derivadas parciales respecto de los estados.",
+    "small": "La matriz A contiene las derivadas parciales respecto de los estados.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "La matriz B contiene las derivadas respecto de las entradas.",
+    "small": "La matriz B contiene las derivadas respecto de las entradas.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "La primera derivada de estado es igual al segundo estado.",
+    "small": "La primera derivada de estado es igual al segundo estado.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "La segunda es menos el cuadrado del primero, menos dos veces el segundo, más la entrada.",
+    "small": "La segunda es menos el cuadrado del primero, menos dos veces el segundo, más la entrada.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "En este ejemplo, el equilibrio es uno, cero, con entrada uno.",
+    "small": "En este ejemplo, el equilibrio es 1, 0, con entrada 1.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "La derivada del término cuadrático negativo vale menos dos en ese punto.",
+    "small": "La derivada del término cuadrático negativo vale menos 2 en ese punto.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "La primera fila de A es cero, uno. La segunda es menos dos, menos dos.",
+    "small": "La primera fila de A es 0, 1. La segunda es menos 2, menos 2.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "La matriz B es una columna con cero y uno.",
+    "small": "La matriz B es una columna con 0 y 1.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "Para la salida también calculamos derivadas parciales.",
+    "small": "Para la salida también calculamos derivadas parciales.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "Si la salida es el primer estado, la derivada respecto de él vale uno. Las demás valen cero.",
+    "small": "Si la salida es el primer estado, la derivada respecto de él vale 1, las demás valen 0.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "La matriz de estados multiplica la perturbación de estado. La matriz de entradas multiplica la de entrada.",
+    "small": "La matriz de estados multiplica la perturbación de estado. La matriz de entradas multiplica la de entrada.",
+    "pass": true
+  },
+  {
+    "cue": 16,
+    "expected": "La suma da la derivada de la perturbación de estado. La perturbación de salida coincide con la del primer estado.",
+    "small": "La suma de la derivada de la perturbación de estado. La perturbación de salidas coincide con la del primer estado.",
+    "pass": true,
+    "medium": "La suma da la derivada de la perturbación de estado. La perturbación de salida coincide con la del primer estado."
+  },
+  {
+    "cue": 17,
+    "expected": "El modelo describe perturbaciones pequeñas alrededor del equilibrio.",
+    "small": "El modelo describe perturbaciones pequeñas alrededor del equilibrio.",
+    "pass": true
+  }
+]

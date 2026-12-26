@@ -1,21 +1,21 @@
-# LINEALIZACIÓN EN ESPACIO DE ESTADOS
+# Linealización en espacio de estados — narración final
 
-1. Modelo no lineal
+## Escena 1
 
-En espacio de estados, la derivada del vector de estados depende de los estados y de la entrada. Esa dependencia puede ser no lineal.
+¿Cómo obtenemos un modelo lineal de un sistema no lineal? La dinámica depende de los estados y de la entrada.
 
-2. Equilibrio y perturbaciones
+## Escena 2
 
-Primero encontramos un equilibrio para una entrada constante. Después expresamos las variables como perturbaciones respecto de sus valores nominales.
+Buscamos un equilibrio para una entrada constante, donde las derivadas valen cero. Usamos perturbaciones respecto de ese punto.
 
-3. Matrices jacobianas A y B
+## Escena 3
 
-La matriz A agrupa las derivadas parciales respecto de los estados. La matriz B agrupa las derivadas respecto de las entradas. Ambas se evalúan en el equilibrio.
+La matriz A contiene las derivadas parciales respecto de los estados. La matriz B contiene las derivadas respecto de las entradas.
 
-4. Ejemplo de dos estados
+## Escena 4
 
-En este sistema de dos estados, el equilibrio es uno, cero, con entrada uno. La derivada del término menos equis uno al cuadrado vale menos dos en el equilibrio.
+La primera derivada de estado es igual al segundo estado. La segunda es menos el cuadrado del primero, menos dos veces el segundo, más la entrada. En este ejemplo, el equilibrio es uno, cero, con entrada uno. La derivada del término cuadrático negativo vale menos dos en ese punto. La primera fila de A es cero, uno. La segunda es menos dos, menos dos. La matriz B es una columna con cero y uno.
 
-5. Modelo lineal local
+## Escena 5
 
-Ya tenemos un modelo lineal en variables de perturbación. Para una salida igual al primer estado, C es uno, cero y D vale cero. Su validez se limita al entorno del equilibrio.
+Para la salida también calculamos derivadas parciales. Si la salida es el primer estado, la derivada respecto de él vale uno. Las demás valen cero. La matriz de estados multiplica la perturbación de estado. La matriz de entradas multiplica la de entrada. La suma da la derivada de la perturbación de estado. La perturbación de salida coincide con la del primer estado. El modelo describe perturbaciones pequeñas alrededor del equilibrio.

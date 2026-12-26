@@ -1,0 +1,378 @@
+{
+  "duration_s": 76.33333333333333,
+  "frame_count": 2290,
+  "music_source_sections": [
+    {
+      "title": "Vector Nocturno",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 5817,
+      "source_start_s": 0,
+      "source_end_s": 76.33333333333333
+    }
+  ],
+  "active_ratio_dB": 22.000003814697266,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 98,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.16,
+      "text": "¿Cómo obtenemos un modelo lineal de un sistema no lineal?",
+      "sha256": "fc7cf8c5fc7e5a25eba9772808e4efe0c3e06b13abf8859626c06b2c0ade5a22"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 98,
+      "last_frame_exclusive": 206,
+      "voice_start_s": 3.3266666666666667,
+      "voice_end_s": 6.6466666666666665,
+      "text": "La dinámica depende de los estados y de la entrada.",
+      "sha256": "a2c141e8de6f5a69213e6db2b6c9cbd0ff498b4e5abc703e1c7c28340eed41c2"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 206,
+      "last_frame_exclusive": 364,
+      "voice_start_s": 6.926666666666666,
+      "voice_end_s": 12.026666666666667,
+      "text": "Buscamos un equilibrio para una entrada constante, donde las derivadas valen cero.",
+      "sha256": "4f55dc327887e84db73fc4179c040f97ef7184af96ac8078e14ad34ac13a6022"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 364,
+      "last_frame_exclusive": 453,
+      "voice_start_s": 12.193333333333333,
+      "voice_end_s": 14.873333333333333,
+      "text": "Usamos perturbaciones respecto de ese punto.",
+      "sha256": "e4a3748253aad2b669f0479ff1164f592714297710c37dc259e4366f3f21ccc3"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 453,
+      "last_frame_exclusive": 572,
+      "voice_start_s": 15.16,
+      "voice_end_s": 18.96,
+      "text": "La matriz A contiene las derivadas parciales respecto de los estados.",
+      "sha256": "9b20a7be0845f10838f4c28f7c72a3cdb4fc86d3b874dec5c86ec0dc0810fe48"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 572,
+      "last_frame_exclusive": 692,
+      "voice_start_s": 19.126666666666665,
+      "voice_end_s": 22.846666666666668,
+      "text": "La matriz B contiene las derivadas respecto de las entradas.",
+      "sha256": "82e265540e2765b47608e047714b27f21348b3c701b16025ffcb0feec121dc83"
+    },
+    {
+      "cue": 7,
+      "scene": 4,
+      "first_frame": 692,
+      "last_frame_exclusive": 814,
+      "voice_start_s": 23.126666666666665,
+      "voice_end_s": 27.026666666666667,
+      "text": "La primera derivada de estado es igual al segundo estado.",
+      "sha256": "505262ea51e2cc8426d9ba70995891ea28a8569fe0c637620c84f4e028857775"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 814,
+      "last_frame_exclusive": 975,
+      "voice_start_s": 27.19333333333333,
+      "voice_end_s": 32.39333333333333,
+      "text": "La segunda es menos el cuadrado del primero, menos dos veces el segundo, más la entrada.",
+      "sha256": "626c4f3782182604427d20f2386cc86adab41455c17eb42b6d6e6bb34d3a5805"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 975,
+      "last_frame_exclusive": 1102,
+      "voice_start_s": 32.56,
+      "voice_end_s": 36.62,
+      "text": "En este ejemplo, el equilibrio es uno, cero, con entrada uno.",
+      "sha256": "b36983fdbfdcd0c7af7612014424564d4d917c59b93a82a5ae323f26e47c5617"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1102,
+      "last_frame_exclusive": 1237,
+      "voice_start_s": 36.79333333333334,
+      "voice_end_s": 41.11333333333334,
+      "text": "La derivada del término cuadrático negativo vale menos dos en ese punto.",
+      "sha256": "93ede873f8e6bf9e116d6613891c004f4c714791cd4b193aed1a145c2ef55f62"
+    },
+    {
+      "cue": 11,
+      "scene": 4,
+      "first_frame": 1237,
+      "last_frame_exclusive": 1383,
+      "voice_start_s": 41.29333333333334,
+      "voice_end_s": 45.99333333333333,
+      "text": "La primera fila de A es cero, uno. La segunda es menos dos, menos dos.",
+      "sha256": "a80a3a3d306862baa7bfbda862558da935f8a27307714e6828a9f5f371b7fbd9"
+    },
+    {
+      "cue": 12,
+      "scene": 4,
+      "first_frame": 1383,
+      "last_frame_exclusive": 1471,
+      "voice_start_s": 46.160000000000004,
+      "voice_end_s": 48.800000000000004,
+      "text": "La matriz B es una columna con cero y uno.",
+      "sha256": "9703ef0881adc3e72dc692933e71b74c27cbe02c973bc5efd04a0aff3287e126"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1471,
+      "last_frame_exclusive": 1558,
+      "voice_start_s": 49.093333333333334,
+      "voice_end_s": 51.733333333333334,
+      "text": "Para la salida también calculamos derivadas parciales.",
+      "sha256": "87a81e901796732482f7da8d010c90b0c3ff04740d04e1c284e5ba43e0d8d133"
+    },
+    {
+      "cue": 14,
+      "scene": 5,
+      "first_frame": 1558,
+      "last_frame_exclusive": 1739,
+      "voice_start_s": 51.99333333333333,
+      "voice_end_s": 57.85333333333333,
+      "text": "Si la salida es el primer estado, la derivada respecto de él vale uno. Las demás valen cero.",
+      "sha256": "6874b9803ef759408853a8b8aa298f0dba7f42b08191e085c0c3f2bca33cb168"
+    },
+    {
+      "cue": 15,
+      "scene": 5,
+      "first_frame": 1739,
+      "last_frame_exclusive": 1937,
+      "voice_start_s": 58.02666666666667,
+      "voice_end_s": 64.46666666666667,
+      "text": "La matriz de estados multiplica la perturbación de estado. La matriz de entradas multiplica la de entrada.",
+      "sha256": "8b07679881a35749bea6a422b43c7cc793e2e9b075f7cdc01489e429c6e2e24d"
+    },
+    {
+      "cue": 16,
+      "scene": 5,
+      "first_frame": 1937,
+      "last_frame_exclusive": 2162,
+      "voice_start_s": 64.62666666666667,
+      "voice_end_s": 71.96666666666667,
+      "text": "La suma da la derivada de la perturbación de estado. La perturbación de salida coincide con la del primer estado.",
+      "sha256": "cc65e2a63dab5a087f74da4a156a21e42e113f72699b3eb38c92e124fb5d1678"
+    },
+    {
+      "cue": 17,
+      "scene": 5,
+      "first_frame": 2162,
+      "last_frame_exclusive": 2290,
+      "voice_start_s": 72.12666666666667,
+      "voice_end_s": 76.08666666666666,
+      "text": "El modelo describe perturbaciones pequeñas alrededor del equilibrio.",
+      "sha256": "1a420c1b5de7a9e6a6ae49e112d8b391d78c0303ca3d85387af63080c8a3c14c"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 98,
+      "lines": [
+        "¿Cómo obtenemos un modelo",
+        "lineal de un sistema no lineal?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 98,
+      "last_frame_exclusive": 206,
+      "lines": [
+        "La dinámica depende",
+        "de los estados y de la entrada."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 206,
+      "last_frame_exclusive": 364,
+      "lines": [
+        "Buscamos un equilibrio para una entrada",
+        "constante, donde las derivadas valen cero."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 364,
+      "last_frame_exclusive": 453,
+      "lines": [
+        "Usamos perturbaciones",
+        "respecto de ese punto."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 453,
+      "last_frame_exclusive": 572,
+      "lines": [
+        "La matriz A contiene las derivadas",
+        "parciales respecto de los estados."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 572,
+      "last_frame_exclusive": 692,
+      "lines": [
+        "La matriz B contiene las derivadas",
+        "respecto de las entradas."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 692,
+      "last_frame_exclusive": 814,
+      "lines": [
+        "La primera derivada de estado",
+        "es igual al segundo estado."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 814,
+      "last_frame_exclusive": 895,
+      "lines": [
+        "La segunda es menos",
+        "el cuadrado del primero,"
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 895,
+      "last_frame_exclusive": 975,
+      "lines": [
+        "menos dos veces el segundo,",
+        "más la entrada."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 975,
+      "last_frame_exclusive": 1102,
+      "lines": [
+        "En este ejemplo, el equilibrio es uno,",
+        "cero, con entrada uno."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1102,
+      "last_frame_exclusive": 1237,
+      "lines": [
+        "La derivada del término cuadrático",
+        "negativo vale menos dos en ese punto."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1237,
+      "last_frame_exclusive": 1383,
+      "lines": [
+        "La primera fila de A es cero, uno.",
+        "La segunda es menos dos, menos dos."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1383,
+      "last_frame_exclusive": 1471,
+      "lines": [
+        "La matriz B es una columna con cero y uno."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1471,
+      "last_frame_exclusive": 1558,
+      "lines": [
+        "Para la salida también",
+        "calculamos derivadas parciales."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1558,
+      "last_frame_exclusive": 1648,
+      "lines": [
+        "Si la salida es el primer estado,",
+        "la derivada"
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1648,
+      "last_frame_exclusive": 1739,
+      "lines": [
+        "respecto de él vale uno.",
+        "Las demás valen cero."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1739,
+      "last_frame_exclusive": 1848,
+      "lines": [
+        "La matriz de estados multiplica",
+        "la perturbación de estado."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1848,
+      "last_frame_exclusive": 1937,
+      "lines": [
+        "La matriz de entradas",
+        "multiplica la de entrada."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1937,
+      "last_frame_exclusive": 2041,
+      "lines": [
+        "La suma da la derivada",
+        "de la perturbación de estado."
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 2041,
+      "last_frame_exclusive": 2162,
+      "lines": [
+        "La perturbación de salida",
+        "coincide con la del primer estado."
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 2162,
+      "last_frame_exclusive": 2290,
+      "lines": [
+        "El modelo describe perturbaciones",
+        "pequeñas alrededor del equilibrio."
+      ],
+      "cue": 17
+    }
+  ]
+}
