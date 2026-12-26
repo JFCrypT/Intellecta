@@ -1,0 +1,48 @@
+{
+  "episode": "EP060",
+  "version": "v1.0",
+  "status": "PENDING_APPROVAL",
+  "target_seconds": 60,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Un bit puede ser cuántico?",
+      "definition": "Un bit clásico toma valores 0 o 1. Un qubit puro se describe por un vector complejo.",
+      "formula": "|\\psi\\rangle=\\alpha|0\\rangle+\\beta|1\\rangle",
+      "application": "No significa leer dos bits a la vez: una medición da un resultado clásico.",
+      "voiceover": "Un bit clásico vale cero o uno. Un qubit puro, en cambio, se describe por un vector de amplitudes complejas."
+    },
+    {
+      "scene": 2,
+      "title": "Base computacional",
+      "definition": "Los estados de la base Z son dos vectores ortonormales que permiten expresar un qubit.",
+      "formula": "|\\psi\\rangle=\\alpha|0\\rangle+\\beta|1\\rangle",
+      "application": "α y β pueden ser complejos. El ket representa un vector columna.",
+      "voiceover": "Escribimos ket cero y ket uno como los vectores de la base computacional. Las amplitudes alfa y beta pueden ser números complejos."
+    },
+    {
+      "scene": 3,
+      "title": "Superposición normalizada",
+      "definition": "Un estado puro tiene norma uno; las amplitudes no son probabilidades.",
+      "formula": "|\\alpha|^2+|\\beta|^2=1",
+      "application": "Ejemplo: amplitudes √3/2 e i/2. La suma de módulos al cuadrado es uno.",
+      "voiceover": "La norma del vector debe ser uno. Por ejemplo, raíz de tres sobre dos e i sobre dos son amplitudes válidas."
+    },
+    {
+      "scene": 4,
+      "title": "Regla de Born",
+      "definition": "Al medir en la base Z, el módulo cuadrado de cada amplitud determina su probabilidad.",
+      "formula": "P(0)=|\\alpha|^2,\\quad P(1)=|\\beta|^2",
+      "application": "En el ejemplo, 75% y 25%. Cada preparación medida produce un solo bit.",
+      "voiceover": "Al medir en la base computacional, la probabilidad es el módulo al cuadrado. En el ejemplo obtenemos cero con setenta y cinco por ciento de probabilidad y uno con veinticinco."
+    },
+    {
+      "scene": 5,
+      "title": "Misma probabilidad, distinta fase",
+      "definition": "Dos estados con igual probabilidad en Z pueden responder distinto a otra operación.",
+      "formula": "|\\pm\\rangle=(|0\\rangle\\pm|1\\rangle)/\\sqrt{2}",
+      "application": "H transforma |+⟩ en |0⟩ y |−⟩ en |1⟩. La fase relativa es observable por interferencia.",
+      "voiceover": "Pero las probabilidades no describen por completo el estado. El signo relativo distingue más y menos: ambos dan mitad y mitad en Z, pero Hadamard permite diferenciarlos."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "version": "v1.0",
+  "state": "pendiente_aprobacion",
+  "frames": [
+    {
+      "id": "EP060",
+      "scene": 1,
+      "title": "¿Un bit puede ser cuántico?",
+      "file": "EP060_v1.0_01.png",
+      "sha256": "fcc29f79e8553e11f8ac0b36ccf7d4f7485d60442f953cfd92333df6eefa40c4",
+      "bytes": 144897
+    },
+    {
+      "id": "EP060",
+      "scene": 2,
+      "title": "Base computacional",
+      "file": "EP060_v1.0_02.png",
+      "sha256": "14e2bddc164782502abd4d67275414926fb588235ac18e063c7a35fdbd5f96ee",
+      "bytes": 116395
+    },
+    {
+      "id": "EP060",
+      "scene": 3,
+      "title": "Superposición normalizada",
+      "file": "EP060_v1.0_03.png",
+      "sha256": "acf6fb7202e5dc45554d1f340aec9e5c3bab544fbfc742b1b83f5998b17688f7",
+      "bytes": 126221
+    },
+    {
+      "id": "EP060",
+      "scene": 4,
+      "title": "Regla de Born",
+      "file": "EP060_v1.0_04.png",
+      "sha256": "ef1ebfae67881bd4a53cf8d7d57e604ee89983d3409ced67e2dbb1e1293edb20",
+      "bytes": 118606
+    },
+    {
+      "id": "EP060",
+      "scene": 5,
+      "title": "Misma probabilidad, distinta fase",
+      "file": "EP060_v1.0_05.png",
+      "sha256": "4f51ec8105b7ca5a88fe29a129c8700e88c84757d88ca25c3d8ff4c15adf95b7",
+      "bytes": 150967
+    },
+    {
+      "id": "EP061",
+      "scene": 1,
+      "title": "Operaciones sobre estados",
+      "file": "EP061_v1.0_01.png",
+      "sha256": "6e577cd3cf1d7c92955dc3a1c708b91c90c188c96473f87f4487bb6c1057e369",
+      "bytes": 115507
+    },
+    {
+      "id": "EP061",
+      "scene": 2,
+      "title": "Compuerta Pauli X",
+      "file": "EP061_v1.0_02.png",
+      "sha256": "476db646cde3b55442202f3fdb9775e62589f8803658b72bb8e90ff2120bcf67",
+      "bytes": 95441
+    },
+    {
+      "id": "EP061",
+      "scene": 3,
+      "title": "Compuerta Hadamard H",
+      "file": "EP061_v1.0_03.png",
+      "sha256": "771f6e7beb9c3449d1158942fbd7991f30b446f7a6c6ce3ad58579098b8de36b",
+      "bytes": 109718
+    },
+    {
+      "id": "EP061",
+      "scene": 4,
+      "title": "Compuerta controlada CNOT",
+      "file": "EP061_v1.0_04.png",
+      "sha256": "2a7bf3569278f1ace9cbd0b30223591df30a47ce8bacc807bb53d2c426ab3db9",
+      "bytes": 157139
+    },
+    {
+      "id": "EP061",
+      "scene": 5,
+      "title": "Matrices y orden temporal",
+      "file": "EP061_v1.0_05.png",
+      "sha256": "99935780277b13ee87b440d80812262217c4c93c25cd21daf5a6972380f3d5db",
+      "bytes": 105294
+    },
+    {
+      "id": "EP062",
+      "scene": 1,
+      "title": "Dos qubits, cuatro amplitudes",
+      "file": "EP062_v1.0_01.png",
+      "sha256": "38e24b94d288cf5c68cbd578a25ffc803a07ce783efe7ffcbe001f6626139679",
+      "bytes": 139927
+    },
+    {
+      "id": "EP062",
+      "scene": 2,
+      "title": "Primero Hadamard",
+      "file": "EP062_v1.0_02.png",
+      "sha256": "d900ae09e6d6376f0737aca739b30c03f06ae796830498b0df6d9de45b2a1f16",
+      "bytes": 129450
+    },
+    {
+      "id": "EP062",
+      "scene": 3,
+      "title": "Luego CNOT",
+      "file": "EP062_v1.0_03.png",
+      "sha256": "973da85cadff4cdf8a844b177f4ab2cc3168d35acee1dce6ebbe1e3ecba884cb",
+      "bytes": 110466
+    },
+    {
+      "id": "EP062",
+      "scene": 4,
+      "title": "Medición conjunta",
+      "file": "EP062_v1.0_04.png",
+      "sha256": "1b06703faf523c46c759f3f20fa1904fe63edad3d0612322e23a255e1e64a10f",
+      "bytes": 130647
+    },
+    {
+      "id": "EP062",
+      "scene": 5,
+      "title": "Simulación en Python",
+      "file": "EP062_v1.0_05.png",
+      "sha256": "024a30112489f037968772f3569c073c66687cf3549b706444db547f063dd69d",
+      "bytes": 170965
+    },
+    {
+      "id": "CS024",
+      "title": "Notación de Dirac",
+      "file": "CS024_01.png",
+      "sha256": "be1dca10ee14bf48589a27132fa651e56b541b9cbe0d9ff90c5bc22342ef36ee",
+      "bytes": 82704
+    },
+    {
+      "id": "CS024",
+      "title": "Medición en base Z",
+      "file": "CS024_02.png",
+      "sha256": "66d740de71c7c1f1e642cf06db3afa4c55168c11431ee7c540f30e01f00583b7",
+      "bytes": 108857
+    },
+    {
+      "id": "CS024",
+      "title": "Compuertas cuánticas",
+      "file": "CS024_03.png",
+      "sha256": "3ea4ede0aa8947df9b256e33e354e16df1654db3ead0523a19676dbdbe5876bf",
+      "bytes": 72545
+    },
+    {
+      "id": "CS024",
+      "title": "Circuito de Bell",
+      "file": "CS024_04.png",
+      "sha256": "44421353278c7d29b23760443d9ee82e493e9d6f04925a24507064584f788032",
+      "bytes": 102454
+    }
+  ],
+  "numerical_QA": {
+    "unitarity": "X, H, CNOT PASS",
+    "normalization": 0.9999999999999999,
+    "born": [
+      0.7499999999999999,
+      0.25
+    ],
+    "bell_real": [
+      0.7071067811865475,
+      0.0,
+      0.0,
+      0.7071067811865475
+    ],
+    "bell_imag": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "probabilities": [
+      0.4999999999999999,
+      0.0,
+      0.0,
+      0.4999999999999999
+    ],
+    "schmidt_rank": 2,
+    "reduced_density": "I/2 both"
+  }
+}

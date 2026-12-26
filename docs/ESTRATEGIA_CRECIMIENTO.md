@@ -5,7 +5,7 @@
 **Objetivo:** que personas interesadas en ciencia e ingeniería encuentren Intellecta y vuelvan por el valor de las explicaciones. Las etiquetas, el horario y el formato se prueban como hipótesis, no como promesas de alcance ni como reglas universales del algoritmo. No cambiar el texto ni los hashtags exactos ya autorizados para la pieza inaugural: estas pautas aplican a los próximos episodios.
 
 ## Cadencia experimental
-Desde el 26/12/2026, [calendario de 15 días](CALENDARIO_PUBLICACION.md): 2–3 publicaciones diarias ordinarias por plataforma (excepción explícita del 26/12 para ambos ciclos), con reserva móvil y horario de prueba común en Argentina. Revisar cada tres días; comparar métricas por edad (24 y 72 horas), formato y plataforma. Los horarios no son una afirmación universal ni se garantiza aumento de alcance. Sin promociones pagas. Fuentes: [TikTok para creadores](https://newsroom.tiktok.com/5-tips-for-tiktok-creators?lang=en), [Meta Best Practices](https://about.fb.com/news/2024/10/best-practices-education-hub-creators-instagram/).
+Desde el 26/12/2026, [calendario de 15 días](CALENDARIO_PUBLICACION.md): 2–3 publicaciones diarias ordinarias por plataforma (excepción explícita del 26 y 27/12 para ambos ciclos de cada día), con reserva móvil y horario de prueba común en Argentina. Revisar cada tres días; comparar métricas por edad (24 y 72 horas), formato y plataforma. Los horarios no son una afirmación universal ni se garantiza aumento de alcance. Sin promociones pagas. Fuentes: [TikTok para creadores](https://newsroom.tiktok.com/5-tips-for-tiktok-creators?lang=en), [Meta Best Practices](https://about.fb.com/news/2024/10/best-practices-education-hub-creators-instagram/).
 
 ## Antes de publicar
 
