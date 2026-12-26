@@ -1,6 +1,6 @@
 # Catálogo musical synthwave
 
-**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Quince títulos publicados (diez externos históricos y cinco composiciones originales de Intellecta), dos originales adicionales mezclados y reservados para EP025/EP059, y 21 candidatas sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
+**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Dieciséis títulos publicados (diez externos históricos y seis composiciones originales de Intellecta), un original adicional mezclado y reservado para EP025, y 21 candidatas sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
 
 **Histórico 25/12/2026, 18:00 AR:** se verificó el inventario de 10 fichas, 20 enlaces y 61 PNG privados y se documentó la limitación de Meta. Esta investigación se cerró a las 18:40 sin cambios en los originales; no bloquea CS008. Ver `docs/REGULARIZACION_MUSICAL_CS.md`.
 
@@ -154,6 +154,6 @@ Composición original instrumental Intellecta, 118 BPM, semilla 5817, sin muestr
 
 Composición original instrumental Intellecta, 104 BPM, semilla 5709, sin muestras externas. Sustituye mezcla breve histórica nunca publicada: intervalo 0–67,4667 s; SHA-256 pista mezclada `6475690dea9450561bcd806cb96414ba80b904f49beb67486c1c233e26654675`, voz:música 22 dB, mínimo por cue 21,20 dB, −1,94 dBTP. QA objetivo y ASR, no escucha humana; no repetir. [QA final](../episodes/EP057/produccion/QA_FINAL_EP057.md).
 
-## EP059 · Umbral Vertical (reserva)
+## EP059 · Umbral Vertical (publicada 26/12/2026)
 
 Composición original instrumental Intellecta, 112 BPM, semilla 5919, sin muestras externas. Intervalo 0–74,0667 s; SHA-256 pista mezclada `d6bb0fa65a7f567a08f55534b54a2d6a1d132947dc1e0db4ba4009ac5a00be1e`, voz:música 22 dB, mínimo por cue 20,56 dB, −1,89 dBTP. QA objetivo y ASR, no escucha humana; no repetir. [QA final](../episodes/EP059/produccion/QA_FINAL_EP059.md).

@@ -1,0 +1,58 @@
+{
+  "episode": "EP059",
+  "version": "v1.0",
+  "status": "closed",
+  "published_date_ar": "2026-12-26",
+  "scheduled_at_ar": "2026-12-26T17:15:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/DhbM6VEvBAz/",
+    "id": "DhbM6VEvBAz",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-26T17:23:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723710713495129351",
+    "id": "7723710713495129351",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found; Everyone verified after review",
+    "created_at_ar": "2026-12-26T17:22:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-26T17:23:00-03:00 (aprox.)"
+  },
+  "post_count_each_including_welcome": 41,
+  "media": {
+    "filename": "EP059_Pendulo_FINAL.mp4",
+    "sha256": "ca64bfc0934551f6bd11af860cb88090adb60a0c117b3a6e587af0403666312c",
+    "bytes": 2383869,
+    "duration_s": 74.06666666666668,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 2222
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 96
+  },
+  "buffer": false,
+  "music": {
+    "title": "Umbral Vertical",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 74.06666666666668,
+    "sha256_mixed_bed": "d6bb0fa65a7f567a08f55534b54a2d6a1d132947dc1e0db4ba4009ac5a00be1e"
+  }
+}
