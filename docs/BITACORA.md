@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**27/12 13:17 AR — EP066 v1.1 SLH-DSA y CS025 v1.1 RESERVA:** EP066 70,0333 s, 18/18 WAV/AAC y 5/5 escenas, FIPS205 teoría posterior PASS; tamaños 7856/17088/32 B exactos; Raíz Luminosa original, copias 2/2 exactas. CS025 cuatro PNG RGB 1080×1350 exactos, teoría posterior y QA final PASS, sin música, copias 4/4 recuperadas. Turnos 16:30 y 17:30 tras cierre previo. 45/90 cerradas, reserva 7/8. Próximo envío CS024 13:30.
+
 **27/12 12:48 AR — EP065 v1.1 ML-DSA RESERVA:** 70,6667 s, 17/17 WAV/AAC y 5/5 escenas; cotejo FIPS204/ePrint, teoría posterior PASS; tamaños ML-DSA-44 1312 y 2420 B exactos. Pista Firma de Neón original; copia privada 2/2 exacta. Turno 15:30 después EP064 cerrado. 45/90 cerradas, reserva 5/8. Próxima producción EP066.
 
 **27/12/2026, 12:39 AR — EP063 Cuántica y criptografía CERRADO:** v1.0, 93,9333 s, 23/23 WAV/AAC, 7/7 fotogramas exactos, revisión teórica posterior PASS. [Instagram](https://www.instagram.com/reel/DhdQ82IvWsB/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724008137241447700) públicos verificados, envío único por red, etiquetas IA y descripción espejo. TT creación 12:36 AR, Everyone tras revisión; IG Shared reel y perfil verificado 12:38 AR. Copyright y Content Check Lite PASS tras Retry único. Música original Umbral Cuántico. Drive privado, MP4 individual SHA/bytes exactos, índice 104/104 (32 MP4 +72 PNG de 13 fichas). 45/90 cerradas; próximo CS024 13:30 AR. [Recibo](../episodes/EP063/PUBLICACION.json).

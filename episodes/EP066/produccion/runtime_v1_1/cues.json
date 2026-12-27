@@ -1,0 +1,92 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Firmar solamente con funciones hash?",
+    "spoken": "¿Firmar solamente con funciones jash?"
+  },
+  {
+    "scene": 1,
+    "text": "Este esquema de firmas poscuánticas deriva de SPHINCS más.",
+    "spoken": "Este esquema de firmas poscuánticas deriva de sfincs más."
+  },
+  {
+    "scene": 1,
+    "text": "No requiere mantener un contador persistente de índices entre firmas.",
+    "spoken": "No requiere mantener un contador persistente de índices entre firmas."
+  },
+  {
+    "scene": 1,
+    "text": "Sigue necesitando una clave privada.",
+    "spoken": "Sigue necesitando una clave privada."
+  },
+  {
+    "scene": 2,
+    "text": "Un árbol de Merkle combina pares de nodos mediante una función hash.",
+    "spoken": "Un árbol de Mérkle combina pares de nodos mediante una función jash."
+  },
+  {
+    "scene": 2,
+    "text": "Cuatro hojas producen dos nodos internos y finalmente una raíz.",
+    "spoken": "Cuatro hojas producen dos nodos internos y finalmente una raíz."
+  },
+  {
+    "scene": 2,
+    "text": "La raíz compromete el conjunto de hojas.",
+    "spoken": "La raíz compromete el conjunto de hojas."
+  },
+  {
+    "scene": 3,
+    "text": "Para comprobar la hoja cero no necesitamos todo el árbol.",
+    "spoken": "Para comprobar la hoja cero no necesitamos todo el árbol."
+  },
+  {
+    "scene": 3,
+    "text": "Conocemos su hermano, la hoja uno, y el nodo del otro subárbol.",
+    "spoken": "Conocemos su hermano, la hoja uno, y el nodo del otro subárbol."
+  },
+  {
+    "scene": 3,
+    "text": "Aplicando los hashes en orden reconstruimos la raíz.",
+    "spoken": "Aplicando los jashes en orden reconstruimos la raíz."
+  },
+  {
+    "scene": 4,
+    "text": "La primera etapa genera una firma sobre el resumen del mensaje usando un conjunto de árboles.",
+    "spoken": "La primera etapa genera una firma sobre el resumen del mensaje usando un conjunto de árboles."
+  },
+  {
+    "scene": 4,
+    "text": "Un hiperárbol autentica la clave reconstruida de esa primera etapa.",
+    "spoken": "Un hiperárbol autentica la clave reconstruida de esa primera etapa."
+  },
+  {
+    "scene": 4,
+    "text": "Cada capa utiliza firmas de un solo uso.",
+    "spoken": "Cada capa utiliza firmas de un solo uso."
+  },
+  {
+    "scene": 4,
+    "text": "El verificador reconstruye la raíz y la compara con la clave pública.",
+    "spoken": "El verificador reconstruye la raíz y la compara con la clave pública."
+  },
+  {
+    "scene": 5,
+    "text": "En la variante de menor tamaño, cada firma ocupa siete mil ochocientos cincuenta y seis bytes.",
+    "spoken": "En la variante de menor tamaño, cada firma ocupa siete mil ochocientos cincuenta y seis bytes."
+  },
+  {
+    "scene": 5,
+    "text": "En la variante rápida, la firma ocupa diecisiete mil ochenta y ocho bytes.",
+    "spoken": "En la variante rápida, la firma ocupa diecisiete mil ochenta y ocho báits."
+  },
+  {
+    "scene": 5,
+    "text": "En ambos casos las claves públicas tienen treinta y dos bytes.",
+    "spoken": "En ambos casos las claves públicas tienen treinta y dos bytes."
+  },
+  {
+    "scene": 5,
+    "text": "La elección depende del ancho de banda y del tiempo de firma.",
+    "spoken": "La elección depende del ancho de banda y del tiempo de firma."
+  }
+]

@@ -17,7 +17,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | Ciclo FEM cerrado en ambas redes y Drive |
 | 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo cerrado en ambas redes y Drive; cuatro piezas publicadas |
 | 7 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy → EP063 Cuántica y criptografía | CS024 | Cuántica v1.3/v1.2/v1.2/cierre v1.0 aprobada y QA final/post-teoría PASS; EP060/061/062/063 cerrados, CS024 reserva |
-| 7b | EP064 ML-KEM → EP065 ML-DSA → EP066 SLH-DSA | CS025 | Fotogramas v1.1 aprobados; teoría posterior PASS; EP064/065 reserva, EP066/CS025 pendientes |
+| 7b | EP064 ML-KEM → EP065 ML-DSA → EP066 SLH-DSA | CS025 | Fotogramas v1.1 aprobados; QA final y teoría posterior PASS; EP064/065/066/CS025 reserva |
 | 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025 y EP027 v3.1 aprobados y auditoría teórica PASS; remontaje pendiente. EP026 y CS009 reserva QA final y revisión teórica PASS. |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
 | 10 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
@@ -98,6 +98,6 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP063](../episodes/EP063/) | Computación cuántica / criptografía | Impacto de computación cuántica | Shor, Grover, RSA/DH/ECC, recursos, transición PQC | v1.0 cerrado, [publicación](../episodes/EP063/PUBLICACION.json) |
 | [EP064](../episodes/EP064/) | Criptografía poscuántica | ML-KEM | Module-LWE, KeyGen/Encaps/Decaps, KDF/AEAD | v1.1, teoría posterior y QA final PASS, reserva |
 | [EP065](../episodes/EP065/) | Criptografía poscuántica | ML-DSA | Module-LWE/Module-SIS, firma y verificación | v1.1, teoría posterior y QA final PASS, reserva |
-| [EP066](../episodes/EP066/) | Criptografía poscuántica | SLH-DSA | Merkle, FORS, WOTS+, XMSS e hipertree | v1.1, aprobación visual 27/12 08:45; revisión teórica posterior PASS, QA audiovisual pendiente |
+| [EP066](../episodes/EP066/) | Criptografía poscuántica | SLH-DSA | Merkle, FORS, WOTS+, XMSS e hipertree | v1.1, teoría posterior y QA final PASS, reserva |
 
 Los ciclos v3.0, FEM v1.0, autovalores/cónicas v1.1 y linealización v1.0 se producen en su turno con QA final. Para modificaciones materiales de la versión aprobada, volver a presentar fotogramas. [Catálogo gráfico](CATALOGO_CHEATSHEETS.md), [publicaciones](PUBLICACIONES.md), [estado](ESTADO.md). No usar secuencias antiguas de la bitácora como cola.

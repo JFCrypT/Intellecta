@@ -208,3 +208,7 @@ Original procedural Intellecta, 116 BPM semilla6481, sin muestras, intervalo 0�
 ## EP065 · Firma de Neón (reserva)
 
 Original procedural Intellecta, 119 BPM semilla6579, sin muestras, intervalo 0–70,6667 s, voz:música 22 dB, mínimo cue 21,92 dB, −1,88 dBTP. SHA pista mezclada `91e53b5c05c35616ceb7a53c9a0eb44e76bddd33a4827efc8f19c70e0d490d78`. No reutilizar.
+
+## EP066 · Raíz Luminosa (reserva)
+
+Original procedural Intellecta, 111 BPM semilla6687, sin muestras, intervalo 0–70,0333 s, voz:música 22 dB, mínimo cue 22,30 dB, −1,88 dBTP. SHA pista mezclada `0ebb9f305b92add60d131b3c02d77d6df45ae39ba2917f93fa9ae5a4db0f7822`. No reutilizar.
