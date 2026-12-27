@@ -486,3 +486,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 18:36 AR: EP025 v3.1 Purdue triangular publicado espejo, Drive 117/117 exactos, teoría posterior y QA final PASS. 51/94 cerradas, reserva3/8; siguiente EP026 19:30 AR.
 
 - 27/12 19:38 AR: EP026 v3.0 segmentación industrial publicado espejo, Drive 118/118 exactos, teoría posterior y QA final PASS. 52/94 cerradas, reserva2/8; siguiente EP027 v3.1 20:30 AR.
+
+- 27/12 20:39 AR: EP027 v3.1 Modbus y OPC UA publicado espejo, Drive 119/119 exactos, teoría posterior y QA final PASS. 53/94 cerradas, reserva1/8; siguiente CS009 v3.1 21:30 AR.

@@ -1,0 +1,61 @@
+{
+  "episode": "EP027",
+  "version": "v3.1",
+  "status": "closed",
+  "published_date_ar": "2026-12-27",
+  "scheduled_at_ar": "2026-12-27T20:30:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/DheH03OvP94/",
+    "id": "DheH03OvP94",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-27T20:38:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724131648077303058",
+    "id": "7724131648077303058",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found after one Retry; Everyone verified after review",
+    "created_at_ar": "2026-12-27T20:36:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-27T20:38:00-03:00 (aprox.)"
+  },
+  "media": {
+    "filename": "EP027_FINAL_v3.1.mp4",
+    "sha256": "91a05b07c00698b99cc308370b891d531fa838ca8db4200431019213e5d6e9ea",
+    "bytes": 2393113,
+    "duration_s": 71.56666666666666,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 2147
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 119,
+    "url": "https://drive.google.com/file/d/10TsMGQVY864xwNqfju7gQiZJWnLXciRC/view",
+    "folder_id": "1uHk29dKlOAGXQXCn_ptJCQa3PSdcHh-t"
+  },
+  "buffer": false,
+  "music": {
+    "title": "Frecuencia de Cristal",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 71.56666666666666,
+    "sha256_mixed_bed": "cd0dbca63a05f49f38b5133ce1b0d5ab0f683606d1b46b4837dfb0aa81c88062"
+  },
+  "theoretical_post_approval": "PASS",
+  "caption": "¿Qué diferencia a Modbus de OPC UA? Modbus intercambia datos mediante solicitudes y respuestas; OPC UA también permite representar su estructura y significado. Un registro de 640 con una escala de 0,1 puntos porcentuales representa un nivel del 64 %. Ambos requieren evaluar interoperabilidad y seguridad. ¿Cuál utilizás?\n\nMúsica: Frecuencia de Cristal, Intellecta.\n\n#Intellecta #Modbus #OPCUA #Automatización #RedesIndustriales"
+}
