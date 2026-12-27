@@ -1,6 +1,6 @@
 # Catálogo de cheat sheets
 
-**Propuesta CS026 — Programación GPU, cinco láminas v1.0:** entregadas; pendiente aprobación visual. No se contabiliza como plan confirmado.
+**Propuesta CS026 — Programación GPU, cinco láminas v1.1:** entregadas (4/5 intactas, lámina 4 precisa fases sin solapamiento); pendiente aprobación visual. No se contabiliza como plan confirmado.
 
 25 fichas de consulta (14 publicadas, 11 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
 

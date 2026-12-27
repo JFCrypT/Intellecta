@@ -25,7 +25,7 @@ Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añ
 
 No saltar ni duplicar si hay demora; excepción de 13 piezas exclusivamente el 27/12. EP046 ML-KEM posterior se retiene por duplicación potencial; reemplazo futuro a definir. Reanudar según la excepción del 28/12, sin repetir CS009 si cerrado.
 
-**28/12:** José pidió el ciclo extraordinario de GPU y mantener los tiempos escalonados del 27. Objetivo 8 piezas, conservar el orden original, completar primero el ciclo 9 (EP028, EP002, EP003 y CS010), luego GPU. La propuesta GPU v1.0 queda pendiente de aprobación visual; únicamente publicar tras auditoría teórica posterior y QA final PASS. Las ventanas de mañana se programaron a las 09:00, 10:15, 11:30, 13:30, 15:30, 16:30, 18:30 y 21:30 AR.
+**28/12:** José pidió el ciclo extraordinario de GPU y mantener los tiempos escalonados del 27. Objetivo 8 piezas, conservar el orden original, completar primero el ciclo 9 (EP028, EP002, EP003 y CS010), luego GPU. La propuesta GPU (EP067 v1.0 intacta; EP068/EP069/CS026 v1.1 tras auditoría previa) queda pendiente de aprobación visual; únicamente publicar tras auditoría teórica posterior y QA final PASS. Las ventanas de mañana se programaron a las 09:00, 10:15, 11:30, 13:30, 15:30, 16:30, 18:30 y 21:30 AR.
 
 | Hora AR | Pieza del 28/12 |
 |---|---|

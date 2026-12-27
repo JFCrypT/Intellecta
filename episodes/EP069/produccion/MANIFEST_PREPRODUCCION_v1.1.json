@@ -1,0 +1,62 @@
+{
+  "version": "v1.1",
+  "status": "PENDING_APPROVAL",
+  "frames": [
+    {
+      "id": "EP069",
+      "scene": 1,
+      "title": "Multiplicación de matrices",
+      "file": "EP069_v1.1_01.png",
+      "sha256": "cabad76147124363aab57160a5efe32b035964b709eaec2c0b35ae1eeac12c0a",
+      "bytes": 177458
+    },
+    {
+      "id": "EP069",
+      "scene": 2,
+      "title": "Mismo cálculo; dos bibliotecas",
+      "file": "EP069_v1.1_02.png",
+      "sha256": "02e5d166afe5f5f88ddf0e5f1005ec7df45f22a9e07712091e97118cee403d3a",
+      "bytes": 252577
+    },
+    {
+      "id": "EP069",
+      "scene": 3,
+      "title": "Medí el tiempo correctamente",
+      "file": "EP069_v1.1_03.png",
+      "sha256": "8d6253724212e6944fe596d20ef694d6f5e6c950656b4056f46b9d2ec07fd42c",
+      "bytes": 258385
+    },
+    {
+      "id": "EP069",
+      "scene": 4,
+      "title": "Mediciones publicadas: 465 × 465",
+      "file": "EP069_v1.1_04.png",
+      "sha256": "afc66ceeaf408df80733ffd009ba46f3f92efa426c9c91957999597f73710a83",
+      "bytes": 163663
+    },
+    {
+      "id": "EP069",
+      "scene": 5,
+      "title": "Una matriz pequeña puede perder",
+      "file": "EP069_v1.1_05.png",
+      "sha256": "b5c272ea1ee072e97533343291c2f2da003e7b074b542c37997bd55fb5121c5f",
+      "bytes": 159846
+    },
+    {
+      "id": "EP069",
+      "scene": 6,
+      "title": "Cómputo frente a tiempo total",
+      "file": "EP069_v1.1_06.png",
+      "sha256": "b4c97e6e9d233b116bd8515805c0760f4a17efba61826c17c7e2748a717733a9",
+      "bytes": 148909
+    },
+    {
+      "id": "EP069",
+      "scene": 7,
+      "title": "Repetí el benchmark vos mismo",
+      "file": "EP069_v1.1_07.png",
+      "sha256": "800866f72570a11bbf7a74613b5a3d615ba69e5ce2ab4e50eae37cd646083727",
+      "bytes": 262584
+    }
+  ]
+}

@@ -10,11 +10,11 @@ Generamos las matrices una sola vez, con los mismos datos y el mismo tipo. NumPy
 
 ## Escena 3: Medí el tiempo correctamente
 
-El reloj de CPU no sabe cuándo termina una operación asíncrona de GPU. Sincronizamos antes y después de la medición, descartamos el calentamiento y repetimos siete veces. Medimos también el flujo completo.
+El reloj de CPU no sabe cuándo termina una operación asíncrona de GPU. Sincronizamos antes y después de la medición, descartamos el calentamiento y repetimos siete veces. El reloj mide tiempo de pared con datos residentes, no solo tiempo interno del kernel. Medimos además el flujo completo.
 
 ## Escena 4: Mediciones publicadas: 465 × 465
 
-Un estudio de Lykov y colaboradores reportó dieciséis milisegundos con NumPy en CPU y cero coma tres milisegundos con CuPy en una V100 para matrices complejas de cuatrocientos sesenta y cinco por cuatrocientos sesenta y cinco. Los autores informan una aceleración cercana a cincuenta veces. Son mediciones publicadas, no nuestras.
+Un estudio de Lykov y colaboradores reportó dieciséis milisegundos con NumPy en CPU y cero coma tres milisegundos con CuPy en una V100 para matrices complejas de cuatrocientos sesenta y cinco por cuatrocientos sesenta y cinco. Con esos tiempos redondeados, la división da cincuenta y tres coma tres; los autores informan una aceleración cercana a cincuenta veces. Son mediciones publicadas, no nuestras.
 
 ## Escena 5: Una matriz pequeña puede perder
 
@@ -22,7 +22,7 @@ En ese mismo estudio, cuando la matriz es de diez por diez, NumPy tarda cinco co
 
 ## Escena 6: Cómputo frente a tiempo total
 
-Distingamos el tiempo del cálculo con los arrays ya en la GPU del tiempo total con transferencias y gastos adicionales. Si necesitamos copiar de ida y vuelta cada vez, podemos perder toda la aceleración.
+Distinguimos el cálculo con arrays residentes del flujo completo. Si las etapas no se solapan, sus duraciones se suman; en presencia de solapamiento medimos directamente el tiempo total de pared. Si necesitamos copiar de ida y vuelta cada vez, podemos perder toda la aceleración.
 
 ## Escena 7: Repetí el benchmark vos mismo
 

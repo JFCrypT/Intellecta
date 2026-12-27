@@ -1,6 +1,6 @@
 {
   "episode": "EP068",
-  "version": "v1.0",
+  "version": "v1.1",
   "status": "PENDING_APPROVAL",
   "target_seconds": 85,
   "scenes": [
@@ -56,9 +56,9 @@
       "scene": 7,
       "title": "Comprobá el resultado",
       "definition": "Copiamos el resultado a RAM y lo contrastamos con NumPy.",
-      "formula": "\\max_i|c_i^{CPU}-c_i^{GPU}|",
-      "application": "Usá tolerancias para operaciones flotantes; no confundas sincronización con cálculo.",
-      "voiceover": "Tras lanzar el kernel, copiamos el array de salida a RAM; esta copia espera el trabajo correspondiente. Comprobamos la salida frente a NumPy. Los resultados flotantes pueden diferir en el último bit, por eso usamos tolerancias."
+      "formula": "|c_i^{GPU}-c_i^{CPU}|\\leq\\mathrm{atol}+\\mathrm{rtol}|c_i^{CPU}|",
+      "application": "Criterio de NumPy por elemento, para valores finitos. CPU es la referencia.",
+      "voiceover": "Tras lanzar el kernel, copiamos el array de salida a RAM; esta copia espera el trabajo correspondiente. Comprobamos la salida frente a NumPy. Para cada valor finito, el error absoluto debe ser menor o igual a la tolerancia absoluta más la tolerancia relativa por el módulo de la referencia CPU."
     }
   ]
 }
