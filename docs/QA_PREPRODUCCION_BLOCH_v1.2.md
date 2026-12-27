@@ -1,0 +1,10 @@
+# Propuesta v1.2 — esfera de Bloch
+Solicitud del propietario 27/12/2026 08:22 AR. Se retiene EP060 v1.1 previo a publicación. Nueva propuesta: una escena en EP060 (4/6), y una lámina en CS024 (2/5). El PDF y el manifiesto corresponden a la propuesta pendiente de autorización explícita. EP061 y EP062 conservan su aprobación v1.1.
+## Fuentes y verificación
+- J. Watrous, IBM Quantum Learning, [Bloch sphere](https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/bloch-sphere): parametrización del estado puro salvo fase global, θ polar, φ azimutal y vector de Bloch.
+- IBM Quantum Learning, [Superposition with Qiskit](https://quantum.cloud.ibm.com/learning/en/modules/quantum-mechanics/superposition-with-qiskit): amplitudes, fase relativa y representación de un qubit aislado.
+- Modelo: psi=(cos(theta/2),exp(i*phi)*sin(theta/2)), r=(sin(theta)cos(phi),sin(theta)sin(phi),cos(theta)). Proyección ortográfica numérica de ejes, esfera y arcos. Estado puro de un qubit en superficie, no se confunde con estados mixtos ni con mediciones simultáneas.
+- Ejemplo previo conservado: theta=pi/3, phi=pi/2, psi=(sqrt(3)/2,i/2), r=(0,sqrt(3)/2,1/2), P(0)=.75, P(1)=.25.
+- 500 combinaciones aleatorias cotejadas con esperanzas de Pauli, error máximo 3,33e-16, norma 1 y probabilidades de Born consistentes. Verificaciones previas de compuertas/Bell PASS.
+- Regeneración v1.1 19/19 SHA exactos; comparación pixel a pixel de regiones de contenido: cinco escenas originales y cuatro placas anteriores intactas; únicamente numeración, subtítulo ordinal de ficha y progreso ajustados. Inspección visual de las dos nuevas imágenes, fórmulas, ejes y texto legibles.
+- Renderer `scripts/preproduccion_bloch.py`, manifiesto `PREPRODUCCION_BLOCH_v1.2.json`. Sin audio nuevo; el MP4 anterior se conserva privado pero no se publica. Una vez aprobada la revisión, reutilizar voz comprobada de v1.1 y sintetizar solo la escena de Bloch, luego validar WAV/AAC y montaje completo.
