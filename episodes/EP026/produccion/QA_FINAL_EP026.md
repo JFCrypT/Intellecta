@@ -6,3 +6,5 @@
 - Puertas de Neón, Intellecta, original instrumental procedural synthwave, 106 BPM, semilla 2627, sin muestras/grabaciones externas; intervalo 0–61,6 s. 22 dB voz:música activo, mínimo por cue 22,29 dB según máscara de muestras activas, −20,53 LUFS / −1,92 dBTP. SHA-256 de pista mezclada 8df43a69a11e5bc1ee71debed91b139b6c999def555ca48134565afb9274e815. QA acústica objetiva, no CLAP/DNSMOS ni escucha humana. No repetir.
 - MP4 2.091.115 bytes SHA-256 ea723d88eaea58b455e7e85ba4ead8881226572daf424bbf7b3ca7a16b5de1e1. Publicar exclusivamente después de EP025, próximo turno 27/12 10:15 AR.
 - Regresión local: 148 pruebas, 145 PASS, 3 omitidas, tras configurar Inter. Sin gastos; sin medios de episodios en Git.
+
+**Actualización de calendario (27/12, 01:14 AR):** por instrucción del propietario, la publicación se desplaza a las 16:15 AR del 27/12, después del ciclo cuántico completo y del prefijo ICS correspondiente. QA, versión y medios intactos.

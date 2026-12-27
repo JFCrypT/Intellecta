@@ -30,4 +30,4 @@
 | [CS024](../cheatsheets/CS024/) | Computación cuántica | Dirac, Born, X/H/CNOT y Bell | Cuatro láminas v1.1 aprobadas (idénticas a v1.0); QA teórica PASS, QA final pendiente |
 
 ## Orden pendiente
-CS009 → CS024 → CS010 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.
+CS024 → CS009 → CS010 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.

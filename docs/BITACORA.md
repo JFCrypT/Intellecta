@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**27/12/2026, 01:14 AR — cambio de orden del propietario:** «primero computacion cuantica y luego ics.» Cuántica (EP060/061/062/CS024) ocupa 08:30/10:15/12:30/14:15; ICS (EP025/026/027/CS009) ocupa 15:15/16:15/17:15/19:15 tras cierre previo. Cuántica v1.1 aprobada; QA final pendiente. ICS conserva reserva 4/8, no reprocesar. No anticipar publicaciones ni cambiar controles o resto del calendario.
+
 **27/12/2026, 01:05 AR — EP027 y CS009 QA PASS:** EP027 v3.0, 71,5667 s, 6/6 visuales, 15/15 WAV/AAC, 19 subtítulos, 22 dB voz:música, Frecuencia de Cristal original. CS009 v3.1, 6/6 PNG exactos y 411 comprobaciones numéricas/estructurales, sin música. Respaldos recuperados byte a byte; reserva 4/8, ciclo ICS completo listo, ninguna publicación anticipada. 41/85 cerradas; próximo EP025 08:30.
 
 ## 27/12/2026, 00:45 AR — EP026 QA PASS y reserva

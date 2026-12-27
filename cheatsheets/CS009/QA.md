@@ -21,3 +21,5 @@ p6: aclarar condiciones de régimen final y constancia de la excitación, R equi
 
 ## QA final de reserva, 27/12/2026
 Versión v3.1, 6/6 PNG RGB 1080×1350 coinciden SHA-256 y bytes con APROBACION_VISUAL.json. Reproducción del generador original con dependencias fijadas, inspección del mosaico final, seis láminas legibles. Verificador independiente: 4 casos EDO primer orden, 4 RLC escalón, 3 polos paralelo; más 400 controles de traza/determinante sobre matrices de estado serie y paralelo con parámetros positivos. Se preserva el segundo cotejo de material de curso y auditoría v3.1. QA PASS; carrusel silencioso, sin modificar placas. Reservado, no publicado ni en Drive definitivo. Publicación 27/12 14:15 AR solo tras cierre EP027.
+
+**Actualización de calendario (27/12, 01:14 AR):** por instrucción del propietario, la publicación se desplaza a las 19:15 AR del 27/12, después del ciclo cuántico completo y del prefijo ICS correspondiente. QA, versión y medios intactos.

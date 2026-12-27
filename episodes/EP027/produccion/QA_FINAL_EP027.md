@@ -6,3 +6,5 @@
 - Frecuencia de Cristal (Intellecta), original synthwave procedural sin grabaciones ni muestras, 115 BPM, semilla 2713, intervalo 0–71,5667 s; 22 dB voz:música activa, mínimo por cue 22,68 dB, −20,47 LUFS y −1,91 dBTP. SHA-256 pista mezclada cd0dbca63a05f49f38b5133ce1b0d5ab0f683606d1b46b4837dfb0aa81c88062. QA acústica objetiva, no escucha humana/CLAP/DNSMOS. No repetir.
 - MP4 2377477 bytes SHA-256 b17a4f2d2c3d37f61008582262e4cf5be67e577e84ed5e414ff13baa9e7f6b33; publicar únicamente tras EP026 cerrado, objetivo 27/12 12:30 AR.
 - Regresión de repositorio: 145/148 PASS, 3 omitidas, fuentes Inter configuradas. Sin medios de episodios en Git ni gastos.
+
+**Actualización de calendario (27/12, 01:14 AR):** por instrucción del propietario, la publicación se desplaza a las 17:15 AR del 27/12, después del ciclo cuántico completo y del prefijo ICS correspondiente. QA, versión y medios intactos.
