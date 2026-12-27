@@ -1,0 +1,328 @@
+{
+  "duration_s": 61.6,
+  "frame_count": 1848,
+  "music_source_sections": [
+    {
+      "title": "Puertas de Neón",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 2627,
+      "source_start_s": 0,
+      "source_end_s": 61.6
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 79,
+      "voice_start_s": 0.06,
+      "voice_end_s": 2.46,
+      "text": "¿Por qué separar la red de una planta industrial?",
+      "sha256": "bc3ba86f4ac437d9a2587aae712b19454d37e5ba60b23fe086bfefc2fc789f8d"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 79,
+      "last_frame_exclusive": 195,
+      "voice_start_s": 2.6933333333333334,
+      "voice_end_s": 6.393333333333333,
+      "text": "En una red plana, la separación por funciones y riesgo es limitada.",
+      "sha256": "d78987ee8157456d43d336dae927be0aaab1072cb8ec7b633258d655821a9d2f"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 195,
+      "last_frame_exclusive": 356,
+      "voice_start_s": 6.56,
+      "voice_end_s": 11.620000000000001,
+      "text": "Segmentar significa establecer límites físicos o lógicos entre grupos de activos.",
+      "sha256": "b279cba1b330cb4f211d8114a554e10fc40b61d5ed6bf7ceef80fea35ca51a02"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 356,
+      "last_frame_exclusive": 463,
+      "voice_start_s": 11.926666666666668,
+      "voice_end_s": 15.326666666666668,
+      "text": "Una zona agrupa activos con requisitos comunes de seguridad.",
+      "sha256": "5ac99f12404333edf3fc5ca9378facaee00eb24ac88e6fde77bb4c80506ce334"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 463,
+      "last_frame_exclusive": 637,
+      "voice_start_s": 15.493333333333334,
+      "voice_end_s": 20.993333333333332,
+      "text": "Por ejemplo, gestión empresarial, servicios de intercambio y operación industrial.",
+      "sha256": "e557307bfb90f5cf2318db920d0f88bbd03538b87d87ce1a8215ddf3092f9ca6"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 637,
+      "last_frame_exclusive": 783,
+      "voice_start_s": 21.293333333333333,
+      "voice_end_s": 25.833333333333336,
+      "text": "Un conducto agrupa canales de comunicación entre zonas con requisitos comunes de seguridad.",
+      "sha256": "eeea38c5e117a43e28182f8244aa86593037b3d566a380f6266b58664a5eb865"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 783,
+      "last_frame_exclusive": 894,
+      "voice_start_s": 26.16,
+      "voice_end_s": 29.560000000000002,
+      "text": "Así se identifican los intercambios necesarios y sus controles.",
+      "sha256": "db2a6d6864a07c6309931fb4e41fcc1382e329c9a4d9e132acf215294cfa329f"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 894,
+      "last_frame_exclusive": 1039,
+      "voice_start_s": 29.86,
+      "voice_end_s": 34.52,
+      "text": "¿Cómo consulta gestión los datos de producción sin acceder directamente al control?",
+      "sha256": "9918bff0cc43060e1440e9dc8de33fff978a082d8c184ff749ee9453e5de8c5b"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 1039,
+      "last_frame_exclusive": 1177,
+      "voice_start_s": 34.693333333333335,
+      "voice_end_s": 38.99333333333333,
+      "text": "Una zona intermedia puede mediar ese intercambio de información autorizada.",
+      "sha256": "2b8fdd943087180772d2519ed51bb606f10a9221e866c86733896d48301aa45d"
+    },
+    {
+      "cue": 10,
+      "scene": 5,
+      "first_frame": 1177,
+      "last_frame_exclusive": 1274,
+      "voice_start_s": 39.29333333333334,
+      "voice_end_s": 42.35333333333333,
+      "text": "Pero segmentar no garantiza por sí solo la seguridad.",
+      "sha256": "45f4ccc87e86d6b84087cf63f3285409750647ad1ffa0bb03b9b0583a0d7d963"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1274,
+      "last_frame_exclusive": 1418,
+      "voice_start_s": 42.52666666666667,
+      "voice_end_s": 47.16666666666667,
+      "text": "La defensa en profundidad combina permisos, supervisión y mantenimiento.",
+      "sha256": "a8b1bc892d1e5947fcf9df26a03c4f24f399b1c9c93de812517af6fd0bffbd37"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1418,
+      "last_frame_exclusive": 1516,
+      "voice_start_s": 47.32666666666667,
+      "voice_end_s": 50.28666666666667,
+      "text": "Un diagrama no demuestra que los controles funcionen.",
+      "sha256": "42e29f220ad37b18ed583d9640129dc4cc3d4dfe8c57ed3a35619f364cb2899a"
+    },
+    {
+      "cue": 13,
+      "scene": 6,
+      "first_frame": 1516,
+      "last_frame_exclusive": 1693,
+      "voice_start_s": 50.593333333333334,
+      "voice_end_s": 56.31333333333333,
+      "text": "El diseño basado en riesgo identifica activos, evalúa consecuencias y establece requisitos.",
+      "sha256": "d4db3eb29c5e6c4ee40c86e2749bfc4e82fcc882a2147e349e16bbddedb005d0"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1693,
+      "last_frame_exclusive": 1848,
+      "voice_start_s": 56.49333333333333,
+      "voice_end_s": 61.35333333333333,
+      "text": "Hay que verificar que los controles cumplan sus funciones sin comprometer la operación segura.",
+      "sha256": "2c0956e55a4c2ee9dc1740af57d590ce8bb1b59d40f0a776b348be4c1717d46e"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 79,
+      "lines": [
+        "¿Por qué separar la red",
+        "de una planta industrial?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 79,
+      "last_frame_exclusive": 195,
+      "lines": [
+        "En una red plana, la separación",
+        "por funciones y riesgo es limitada."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 195,
+      "last_frame_exclusive": 356,
+      "lines": [
+        "Segmentar significa establecer límites",
+        "físicos o lógicos entre grupos de activos."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 356,
+      "last_frame_exclusive": 463,
+      "lines": [
+        "Una zona agrupa activos",
+        "con requisitos comunes de seguridad."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 463,
+      "last_frame_exclusive": 534,
+      "lines": [
+        "Por ejemplo, gestión empresarial,"
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 534,
+      "last_frame_exclusive": 637,
+      "lines": [
+        "servicios de intercambio",
+        "y operación industrial."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 637,
+      "last_frame_exclusive": 705,
+      "lines": [
+        "Un conducto agrupa canales de comunicación"
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 705,
+      "last_frame_exclusive": 783,
+      "lines": [
+        "entre zonas con requisitos",
+        "comunes de seguridad."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 783,
+      "last_frame_exclusive": 894,
+      "lines": [
+        "Así se identifican los intercambios",
+        "necesarios y sus controles."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 894,
+      "last_frame_exclusive": 975,
+      "lines": [
+        "¿Cómo consulta gestión",
+        "los datos de producción"
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 975,
+      "last_frame_exclusive": 1039,
+      "lines": [
+        "sin acceder directamente al control?"
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1039,
+      "last_frame_exclusive": 1177,
+      "lines": [
+        "Una zona intermedia puede mediar ese",
+        "intercambio de información autorizada."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1177,
+      "last_frame_exclusive": 1274,
+      "lines": [
+        "Pero segmentar no garantiza",
+        "por sí solo la seguridad."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1274,
+      "last_frame_exclusive": 1418,
+      "lines": [
+        "La defensa en profundidad combina",
+        "permisos, supervisión y mantenimiento."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1418,
+      "last_frame_exclusive": 1516,
+      "lines": [
+        "Un diagrama no demuestra",
+        "que los controles funcionen."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1516,
+      "last_frame_exclusive": 1606,
+      "lines": [
+        "El diseño basado en riesgo",
+        "identifica activos,"
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1606,
+      "last_frame_exclusive": 1693,
+      "lines": [
+        "evalúa consecuencias",
+        "y establece requisitos."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1693,
+      "last_frame_exclusive": 1765,
+      "lines": [
+        "Hay que verificar que",
+        "los controles cumplan"
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1765,
+      "last_frame_exclusive": 1848,
+      "lines": [
+        "sus funciones sin comprometer",
+        "la operación segura."
+      ],
+      "cue": 14
+    }
+  ]
+}

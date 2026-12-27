@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:02,633
+¿Por qué separar la red
+de una planta industrial?
+
+2
+00:00:02,633 --> 00:00:06,500
+En una red plana, la separación
+por funciones y riesgo es limitada.
+
+3
+00:00:06,500 --> 00:00:11,867
+Segmentar significa establecer límites
+físicos o lógicos entre grupos de activos.
+
+4
+00:00:11,867 --> 00:00:15,433
+Una zona agrupa activos
+con requisitos comunes de seguridad.
+
+5
+00:00:15,433 --> 00:00:17,800
+Por ejemplo, gestión empresarial,
+
+6
+00:00:17,800 --> 00:00:21,233
+servicios de intercambio
+y operación industrial.
+
+7
+00:00:21,233 --> 00:00:23,500
+Un conducto agrupa canales de comunicación
+
+8
+00:00:23,500 --> 00:00:26,100
+entre zonas con requisitos
+comunes de seguridad.
+
+9
+00:00:26,100 --> 00:00:29,800
+Así se identifican los intercambios
+necesarios y sus controles.
+
+10
+00:00:29,800 --> 00:00:32,500
+¿Cómo consulta gestión
+los datos de producción
+
+11
+00:00:32,500 --> 00:00:34,633
+sin acceder directamente al control?
+
+12
+00:00:34,633 --> 00:00:39,233
+Una zona intermedia puede mediar ese
+intercambio de información autorizada.
+
+13
+00:00:39,233 --> 00:00:42,467
+Pero segmentar no garantiza
+por sí solo la seguridad.
+
+14
+00:00:42,467 --> 00:00:47,267
+La defensa en profundidad combina
+permisos, supervisión y mantenimiento.
+
+15
+00:00:47,267 --> 00:00:50,533
+Un diagrama no demuestra
+que los controles funcionen.
+
+16
+00:00:50,533 --> 00:00:53,533
+El diseño basado en riesgo
+identifica activos,
+
+17
+00:00:53,533 --> 00:00:56,433
+evalúa consecuencias
+y establece requisitos.
+
+18
+00:00:56,433 --> 00:00:58,833
+Hay que verificar que
+los controles cumplan
+
+19
+00:00:58,833 --> 00:01:01,600
+sus funciones sin comprometer
+la operación segura.
