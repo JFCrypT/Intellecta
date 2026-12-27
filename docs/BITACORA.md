@@ -468,3 +468,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 13:39 AR: CS024 v1.3 cerrado; ciclo cuántico 4+1 completo, espejo y Drive 109/109. Próximo EP064 a 14:30, 46/90 cerradas; reserva 6/8. Remontar EP025 y EP027 sin regenerar audio.
 
 - 27/12 13:43 AR: EP025/EP027 v3.1 remontados sin regenerar voces ni música. AAC y PCM idénticos, 6/6 PNG exactos por pieza, 12 cuadros revisados por pieza, 4/4 respaldos privados verificados. Todas las piezas de hoy final PASS; 8/8 reserva.
+
+- 27/12 14:43 AR: EP064 v1.1 ML-KEM cerrado espejo y Drive 110/110, QA final y teoría posterior PASS. 47/90 cerradas, reserva7/8; siguiente EP065 15:30 AR.

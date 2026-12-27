@@ -201,7 +201,7 @@ Original procedural Intellecta, 113 BPM, semilla6263, sin muestras; intervalo 0�
 
 Original procedural Intellecta, 122 BPM semilla6377, sin muestras, intervalo 0–93,9333 s, voz:música 22 dB, mínimo cue 22,97 dB, −1,94 dBTP. SHA pista mezclada `5d45f76706681876afe68bcf4a7d05f3c8580c20d8089a430d10eaf8768de3eb`. No reutilizar.
 
-## EP064 · Pulso Modular (reserva)
+## EP064 · Pulso Modular (publicado)
 
 Original procedural Intellecta, 116 BPM semilla6481, sin muestras, intervalo 0–71,1667 s, voz:música 22 dB, mínimo cue 22,50 dB, −1,95 dBTP. SHA pista mezclada `11a8ab45096b9f7cab66eb504dfb9254f6362c5e49e156ef8c65d35ec21b2a63`. No reutilizar.
 
