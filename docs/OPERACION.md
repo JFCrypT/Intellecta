@@ -70,3 +70,6 @@ Conservar prototipo FastAPI/SQLite, cola y adaptadores **simulados**; no despleg
 ## 6. Métricas y revisión
 Medir desde Instagram Insights/TikTok Studio, clasificar por edad de publicación y formato, revisar diariamente y hacer balance semanal. Recuento nativo, no inferir cero de datos ausentes ni causalidad de correlaciones. No pagar publicidad. Seguir estrategia [ESTRATEGIA_CRECIMIENTO.md](ESTRATEGIA_CRECIMIENTO.md).
 > Historial: las versiones completas anteriores se preservan en [Git, corte previo a la reorganización](https://github.com/JFCrypT/Intellecta/tree/8827ebce3caeedecdf13cb4aa21d465ce337e313) y [BITACORA.md](BITACORA.md). No son instrucciones operativas.
+
+## Comprobación teórica posterior a aprobación visual (27/12)
+Antes de publicar, revisar cada escena y lámina contra fuentes académicas y técnicas oficiales confiables, con sección/página y correspondencia concreta; verificar cálculos/código/práctica en forma independiente según corresponda. No es suficiente el QA de preproducción. Registrar resultado y evidencia por ID y versión. Si se detecta discrepancia material, corregir y volver a aprobación visual. Sin PASS posterior a aprobación visual no se publica.

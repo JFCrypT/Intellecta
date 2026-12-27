@@ -1,10 +1,10 @@
 # Catálogo de videos e itinerario de producción
 
-**Plan:** 61 videos activos (28 publicados, 33 pendientes al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
+**Plan:** 65 lugares de video (28 publicados, 37 pendientes; EP046 retenido por duplicación potencial al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
-## Orden vigente (3 videos + 1 ficha)
+## Orden vigente (3 videos + 1 ficha; cuántica excepcional 4+1)
 
-[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. Orden actualizado expresamente por José: ciclo de linealización después de FEM y antes de ICS; computación cuántica antes de ICS según actualización del 27/12 a las 01:14 AR. El resto no cambia.
+[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. Orden actualizado expresamente por José: ciclo de linealización después de FEM y antes de ICS; computación cuántica antes de ICS según actualización del 27/12 a las 01:14 AR. Desde 27/12 08:35 AR: EP063 dentro de cuántica, luego poscuántica y después ICS. El resto no cambia salvo EP046 retenido para evitar repetir ML-KEM.
 
 Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013, EP037, EP012 y los CS ya archivados. Los ciclos posteriores son:
 
@@ -16,15 +16,16 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 4 | EP022 SCADA → EP023 Infraestructuras críticas → EP024 IA y verificación formal | CS008 | Cerrado |
 | 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | Ciclo FEM cerrado en ambas redes y Drive |
 | 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo cerrado en ambas redes y Drive; cuatro piezas publicadas |
-| 7 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy | CS024 | EP060 v1.1 retenido; propuesta Bloch v1.2 pendiente aprobación; EP061/062 v1.1 aprobados |
-| 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025, EP026, EP027 y CS009 QA PASS; ciclo completo en reserva |
+| 7 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy → EP063 Cuántica y criptografía | CS024 | Bloch v1.2 aprobada y retenida por tipografía; EP063 v1.0 aprobado |
+| 7b | EP064 ML-KEM → EP065 ML-DSA → EP066 SLH-DSA | CS025 | Fotogramas v1.1 aprobados; auditoría posterior y producción pendientes |
+| 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025 v3.1 aprobado; EP027 retenido por propiedad OPC UA; EP026 y CS009 en reserva, auditoría posterior pendiente |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
 | 10 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
 | 11 | EP007 Descenso por gradiente → EP010 Método de Newton → EP011 Transformada de Laplace | CS012 | En espera de turno |
 | 12 | EP015 P vs. NP → EP016 Conjetura de Hodge → EP017 Yang–Mills y salto de masa | CS013 | En espera de turno |
 | 13 | EP018 Conjetura de Poincaré → EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda → EP034 Álgebra de bloques y reducción de diagramas | CS014 | En espera de turno |
 | 14 | EP033 Modelos de sistemas de primer y segundo orden → EP043 Bode y márgenes de estabilidad → EP044 BJT: modelos de pequeña señal | CS015 | En espera de turno |
-| 15 | EP045 Transformada Z y control digital → EP046 ML-KEM → EP047 MOSFET: modelos de pequeña señal | CS016 | En espera de turno |
+| 15 | EP045 Transformada Z y control digital → EP046 lugar retenido (ML-KEM duplicado por EP064; reemplazo a definir) → EP047 MOSFET: modelos de pequeña señal | CS016 | En espera de turno |
 | 16 | EP048 Rectángulos vs trapecios → EP049 Regla de Simpson 1/3 → EP050 Integración digital en Arduino | CS020 | En espera de turno |
 | 17 | EP054 Autovalores y autovectores: interpretación geométrica → EP055 Cálculo de autovalores y autovectores → EP056 Rotación de cónicas por autovectores | CS022 | En espera de turno |
 
@@ -77,7 +78,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP043](../episodes/EP043/) | Control | Bode y márgenes de estabilidad | Frecuencia, ganancia y fase, cruce, márgenes, ejemplo con respuesta dinámica | Fotogramas aprobados; producción final y QA pendientes |
 | [EP044](../episodes/EP044/) | Electrónica | BJT: modelos de pequeña señal | Polarización DC, punto Q, equivalente incremental, emisor/base/colector común, parámetros; ejemplos complementarios a CS015 | Fotogramas aprobados; producción final y QA pendientes |
 | [EP045](../episodes/EP045/) | Control / matemática | Transformada Z y control digital | Señales discretas, dominio z, polos y ejemplo de sistema muestreado | Fotogramas aprobados; producción final y QA pendientes |
-| [EP046](../episodes/EP046/) | Criptografía | ML-KEM | Encapsulación, retículos, ruido y distinción de acuerdo de claves; cotejo con estándar oficial vigente | Fotogramas aprobados; producción final y QA pendientes |
+| [EP046](../episodes/EP046/) | Criptografía | ML-KEM | Tema duplicado por nuevo EP064 prioritario | Retenido; reemplazo temático futuro a definir, no producir ni publicar duplicado |
 | [EP047](../episodes/EP047/) | Electrónica | MOSFET: modelos de pequeña señal | Punto Q, modelo incremental Norton/Thévenin, fuente/puerta/drenador común y parámetros; complemento a CS016 | Fotogramas aprobados; producción final y QA pendientes |
 | [EP048](../episodes/EP048/) | Cálculo numérico | Rectángulos vs trapecios | Misma función, paso y valor exacto; áreas, error simple/compuesto y costo | Fotogramas aprobados; producción final y QA pendientes |
 | [EP049](../episodes/EP049/) | Cálculo numérico | Regla de Simpson 1/3 | Interpolación cuadrática, pesos 1-4-1, n par/equidistante, comparación de precisión | Fotogramas aprobados; producción final y QA pendientes |
@@ -91,8 +92,12 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP057](../episodes/EP057/) | Control | Linealización mediante Taylor | Punto de operación, recta tangente y error | v1.1 ampliada, 67,47 s, QA final PASS, publicado en ambas redes; breve retirado |
 | [EP058](../episodes/EP058/) | Control | Jacobianos y espacio de estados | A, B, C, D, ejemplo de dos estados | QA final PASS, 76,33 s, publicado en ambas redes |
 | [EP059](../episodes/EP059/) | Control | Péndulo invertido: modelo local | Pivote fijo, seno, comparación de modelos y estabilidad | QA final PASS, 74,07 s, publicado en ambas redes |
-| [EP060](../episodes/EP060/) | Computación cuántica | Bit vs qubit | Amplitudes complejas, superposición y Born | v1.1 QA PASS retenido; Bloch v1.2 propuesta pendiente de aprobación |
+| [EP060](../episodes/EP060/) | Computación cuántica | Bit vs qubit | Amplitudes complejas, superposición y Born | v1.2 QA audiovisual PASS retenido por revisión tipográfica |
 | [EP061](../episodes/EP061/) | Computación cuántica | Compuertas X, H y CNOT | Matrices unitarias y orden temporal | Fotogramas v1.1 aprobados; QA final pendiente |
 | [EP062](../episodes/EP062/) | Computación cuántica | Circuito de Bell y NumPy | H⊗I, CNOT, no separabilidad y medición | Fotogramas v1.1 aprobados; QA final pendiente |
+| [EP063](../episodes/EP063/) | Computación cuántica / criptografía | Impacto de computación cuántica | Shor, Grover, RSA/DH/ECC, recursos, transición PQC | Aprobación visual 27/12 08:45; auditoría posterior pendiente |
+| [EP064](../episodes/EP064/) | Criptografía poscuántica | ML-KEM | Module-LWE, KeyGen/Encaps/Decaps, KDF/AEAD | Aprobación visual 27/12 08:45; auditoría posterior pendiente |
+| [EP065](../episodes/EP065/) | Criptografía poscuántica | ML-DSA | Module-LWE/Module-SIS, firma y verificación | Aprobación visual 27/12 08:45; auditoría posterior pendiente |
+| [EP066](../episodes/EP066/) | Criptografía poscuántica | SLH-DSA | Merkle, FORS, WOTS+, XMSS e hipertree | Aprobación visual 27/12 08:45; auditoría posterior pendiente |
 
 Los ciclos v3.0, FEM v1.0, autovalores/cónicas v1.1 y linealización v1.0 se producen en su turno con QA final. Para modificaciones materiales de la versión aprobada, volver a presentar fotogramas. [Catálogo gráfico](CATALOGO_CHEATSHEETS.md), [publicaciones](PUBLICACIONES.md), [estado](ESTADO.md). No usar secuencias antiguas de la bitácora como cola.

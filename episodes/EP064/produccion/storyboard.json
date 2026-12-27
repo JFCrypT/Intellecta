@@ -1,0 +1,48 @@
+{
+  "episode": "EP064",
+  "version": "v1.1",
+  "status": "APPROVED_VISUAL",
+  "target_seconds": 80,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Cómo acordar una clave poscuántica?",
+      "definition": "ML-KEM establece un secreto compartido mediante encapsulación de claves (KEM).",
+      "formula": "(e_k,d_k)\\leftarrow\\mathrm{KeyGen}()",
+      "application": "FIPS 203. Deriva de CRYSTALS-Kyber; no cifra directamente mensajes de aplicación.",
+      "voiceover": "Un mecanismo de encapsulación de claves permite establecer un secreto compartido sin enviarlo directamente. ML-KEM es el estándar FIPS doscientos tres, derivado de Kyber."
+    },
+    {
+      "scene": 2,
+      "title": "Fundamento: Module-LWE",
+      "definition": "Se trabaja con módulos de polinomios y ecuaciones lineales con un error pequeño.",
+      "formula": "\\mathbf{t}=\\mathbf{A}\\mathbf{s}+\\mathbf{e}\\ (\\mathrm{mod}\\ q)",
+      "application": "R = Zq[x]/(x²⁵⁶+1), q=3329. Ejemplo escalar ilustrativo: módulo 17, no seguro.",
+      "voiceover": "La seguridad se relaciona con Module Learning with Errors. El producto matricial tiene un pequeño error. En este ejemplo escalar, solo para ilustrar, cinco por tres más uno da dieciséis módulo diecisiete. En ML-KEM se utilizan polinomios y dimensiones mucho mayores."
+    },
+    {
+      "scene": 3,
+      "title": "Encapsular con la clave pública",
+      "definition": "El emisor usa e_k y aleatoriedad interna; obtiene un secreto K y un ciphertext c.",
+      "formula": "(K,c)\\leftarrow\\mathrm{Encaps}(e_k)",
+      "application": "Solo c se transmite. K tiene 32 bytes en todos los conjuntos ML-KEM.",
+      "voiceover": "El emisor recibe la clave pública de encapsulación. Encapsula y obtiene dos resultados: un secreto de treinta y dos bytes y un ciphertext. Solo transmite el ciphertext."
+    },
+    {
+      "scene": 4,
+      "title": "Decapsular con la clave privada",
+      "definition": "El receptor usa d_k y c para recuperar el mismo secreto de una encapsulación válida.",
+      "formula": "K^\\prime\\leftarrow\\mathrm{Decaps}(d_k,c)",
+      "application": "K=K′ en funcionamiento correcto; el estándar incorpora rechazo implícito para c inválidos.",
+      "voiceover": "El receptor decapsula con su clave privada. Si la encapsulación es válida, ambos comparten el mismo secreto, salvo la diminuta probabilidad de fallo especificada. El estándar incorpora rechazo implícito para entradas inválidas de longitud válida."
+    },
+    {
+      "scene": 5,
+      "title": "Aplicación a comunicaciones",
+      "definition": "El secreto se incorpora a la derivación de claves de un protocolo autenticado.",
+      "formula": "K_{\\mathrm{sesion}}=\\mathrm{KDF}(K,\\mathrm{contexto})",
+      "application": "Con una clave derivada se usa AEAD. Un KEM por sí solo no autentica identidades.",
+      "voiceover": "En un protocolo, el secreto alimenta una derivación de claves. Después se usa cifrado autenticado, por ejemplo AES GCM. El KEM por sí solo no autentica a las partes: hacen falta las garantías del protocolo."
+    }
+  ]
+}

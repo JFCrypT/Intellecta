@@ -1,17 +1,34 @@
 # Calendario de publicación y reserva
 
-Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente y visualmente a las 09:24 AR (v1.0). A las 09:25 AR, José añadió computación cuántica (EP060–062, CS024) para el 27/12, v1.1 aprobada a las 09:43 AR. Plan total ampliado a 85 piezas (61 videos, 24 fichas). Se conserva el objetivo del 09/01 si cierran los ciclos especiales en sus días; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
+Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente y visualmente a las 09:24 AR (v1.0). A las 09:25 AR, José añadió computación cuántica (EP060–062, CS024) para el 27/12, v1.1 aprobada a las 09:43 AR. Plan ampliado por EP063 y el ciclo PQC: 90 lugares (65 videos, 25 fichas), incluido el lugar futuro EP046 retenido por duplicación potencial y sujeto a reemplazo. Se conserva el objetivo del 09/01 si cierran los ciclos especiales en sus días; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
 
 **Excepciones 26 y 27/12, exclusivamente:**
 
 **26/12:** completar FEM escalonado hasta 15:00 AR: EP052 09:17–09:19 publicado y verificado, EP053 12:30, CS021 14:15. Después, EP057 → EP058 → EP059 → CS023 con objetivo de cierre 20:00, v1.0 ya aprobado, sujeto a QA final autónomo y disponibilidad real de ambos destinos/Drive. No publicar en bloque ni saltar el orden. Si el ciclo no llega a cerrar, EP025 y las siguientes piezas quedan en reserva y se reajusta el calendario, sin superar los límites ordinarios a partir del 28/12.
 
-**27/12:** por indicación de José a las 01:14 AR, invertir el orden: cerrar computación cuántica hasta 15:00 (EP060 08:30, EP061 10:15, EP062 12:30, CS024 14:15, v1.1 aprobada, condicionado a QA final). Después publicar EP025→EP026→EP027→CS009 en 15:15/16:15/17:15/19:15, cierre objetivo 20:00, ciclo ICS completo en reserva con QA PASS. No publicar ICS hasta cerrar cuántica. Comprobación bibliográfica y cálculos previos a la aprobación cumplidos. No saltar ni duplicar piezas si se retrasa. Reanudar el 28/12 la tabla original sin republicar CS009 si quedó cerrado.
+**27/12:** orden definitivo indicado por José a las 08:35 AR: cuántica (excepción **4 videos + 1 ficha**), ciclo completo poscuántico (3+1), luego ICS (3+1). Horarios AR objetivo, sujetos a aprobación, QA, espejo, archivo y capacidad:
+| Hora | Pieza |
+|---|---|
+| 09:00 | EP060 Bit y qubit con Bloch v1.2 |
+| 10:15 | EP061 Compuertas cuánticas |
+| 11:30 | EP062 Bell y NumPy |
+| 12:30 | EP063 Cuántica y criptografía |
+| 13:30 | CS024 Cuántica v1.2 |
+| 14:30 | EP064 ML-KEM |
+| 15:30 | EP065 ML-DSA |
+| 16:30 | EP066 SLH-DSA |
+| 17:30 | CS025 Poscuántica |
+| 18:30 | EP025 ICS/Purdue |
+| 19:30 | EP026 Segmentación |
+| 20:30 | EP027 Protocolos |
+| 21:30 | CS009 Circuitos |
+
+No saltar ni duplicar si hay demora; excepción de 13 piezas exclusivamente el 27/12. EP046 ML-KEM posterior se retiene por duplicación potencial; reemplazo futuro a definir. Reanudar la tabla desde 28/12 sin repetir CS009 si cerrado.
 
 | Fecha AR | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|
 | 26/12 | Excepción: FEM hasta 15:00 | Linealización, condicionado | Objetivo hasta 20:00 |
-| 27/12 | Excepción: cuántica hasta 15:00 | ICS, condicionado al cierre previo | Objetivo hasta 20:00 |
+| 27/12 | Excepción: cuántica 4+1 y poscuántica 3+1 | ICS tras cierre de ambos | Objetivo 21:30 |
 | 28/12 | — (CS009 adelantado al 27/12) | EP028 | EP002 |
 | 29/12 | EP003 | CS010 | EP004 |
 | 30/12 | EP005 | EP006 | CS011 |
@@ -26,7 +43,7 @@ Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añ
 | 08/01 | EP054 | — | EP055 |
 | 09/01 | EP056 | — | CS022 |
 
-Temas y versiones: [videos](CATALOGO.md) · [fichas](CATALOGO_CHEATSHEETS.md). La secuencia 3+1 se conserva.
+Temas y versiones: [videos](CATALOGO.md) · [fichas](CATALOGO_CHEATSHEETS.md). La secuencia 3+1 se conserva, excepto cuántica 4+1 por instrucción expresa.
 
 ## Flujo
 - Separar producción de publicación. Procesar por orden, una pieza a la vez hasta QA final PASS y copia privada recuperable. La reserva móvil objetivo 4–8 piezas (1–2 ciclos); no exceder 8. Producción orientativa 2–4 piezas por día según reserva y capacidad. No producir sin necesidad cuando la reserva está completa.
@@ -39,3 +56,5 @@ Temas y versiones: [videos](CATALOGO.md) · [fichas](CATALOGO_CHEATSHEETS.md). L
 Al finalizar 85/85, informar al propietario, enlaces y bloque de comandos pull. Continuar con nueva etapa solo después de aprobar los fotogramas correspondientes.
 
 **27/12 08:23 AR:** EP060 v1.1 retenido por solicitud de incorporación de esfera de Bloch. No publicar hasta aprobación visual y QA final de la revisión. Se conserva orden cuántica→ICS y horarios objetivo condicionados al cierre anterior, sin saltos ni publicaciones duplicadas.
+
+**27/12 08:41 AR:** José solicitó revisión de subíndices de claves en PQC y pirámide Purdue triangular tradicional en EP025. No publicar EP025 v3.0 mientras se prepara y aprueba revisión. EP063 pendiente aprobación; horarios objetivos sujetos a QA.

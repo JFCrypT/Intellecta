@@ -1,0 +1,48 @@
+{
+  "episode": "EP065",
+  "version": "v1.1",
+  "status": "APPROVED_VISUAL",
+  "target_seconds": 80,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Firma digital poscuántica",
+      "definition": "ML-DSA permite comprobar integridad y autenticidad con una clave pública confiable.",
+      "formula": "\\sigma\\leftarrow\\mathrm{Sign}(s_k,M)",
+      "application": "FIPS 204, derivado de CRYSTALS-Dilithium. Firma no equivale a cifrado.",
+      "voiceover": "¿Cómo firmar un documento frente a la amenaza cuántica? ML-DSA es el estándar FIPS doscientos cuatro, derivado de Dilithium. No oculta el mensaje: permite validar su integridad y la firma."
+    },
+    {
+      "scene": 2,
+      "title": "Problemas de retículas",
+      "definition": "Module-LWE oculta información con ruido. Module-SIS busca relaciones modulares cortas.",
+      "formula": "\\mathbf{A}\\mathbf{z}=\\mathbf{0}\\ (\\mathrm{mod}\\ q)",
+      "application": "Module-SIS exige z no nulo y pequeño. Ilustración geométrica 2D; el esquema real usa módulos de polinomios.",
+      "voiceover": "ML-DSA se apoya en problemas de retículas modulares, relacionados con Module-LWE y Module-SIS. Este último busca relaciones no nulas y cortas que satisfagan una ecuación modular. La ilustración bidimensional no representa los parámetros reales."
+    },
+    {
+      "scene": 3,
+      "title": "Firmar: desafío y respuesta",
+      "definition": "Un compromiso aleatorio se vincula al mensaje mediante una función hash.",
+      "formula": "\\mathbf{z}=\\mathbf{y}+c\\mathbf{s}_1",
+      "application": "μ vincula clave pública y mensaje; w₁ son bits altos. Se controlan normas y se aplica rechazo.",
+      "voiceover": "El firmante genera un vector de enmascaramiento y un compromiso. El hash vincula ese compromiso con el mensaje y genera un desafío. La respuesta combina el enmascaramiento con parte del secreto. Se descartan respuestas que no cumplan las cotas."
+    },
+    {
+      "scene": 4,
+      "title": "Verificar la firma",
+      "definition": "El verificador reconstruye información del compromiso y vuelve a calcular el desafío.",
+      "formula": "\\mathrm{Verify}(p_k,M,\\sigma)\\in\\{0,1\\}",
+      "application": "ML-DSA usa redondeos, pistas y cotas; no se recupera la clave privada.",
+      "voiceover": "El verificador usa la clave pública, el mensaje y la firma. Reconstruye la información necesaria del compromiso y comprueba el desafío y las cotas. El resultado es aceptar o rechazar, no recuperar la clave privada."
+    },
+    {
+      "scene": 5,
+      "title": "Tamaños y aplicaciones",
+      "definition": "Las firmas permiten autenticar software, firmware, documentos o credenciales.",
+      "formula": "\\mathrm{ML\\!\\!-\\!\\!DSA\\!\\!-\\!\\!44}:\\ |\\sigma|=2420\\ \\mathrm{B}",
+      "application": "ML-DSA-44: clave pública 1312 bytes. FIPS 204, tabla 2. Claves públicas confiables.",
+      "voiceover": "Por ejemplo, ML-DSA cuarenta y cuatro usa una clave pública de mil trescientos doce bytes y una firma de dos mil cuatrocientos veinte. Se puede aplicar a firmware o documentos; la clave pública debe estar autenticada."
+    }
+  ]
+}

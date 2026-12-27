@@ -1,0 +1,82 @@
+{
+  "version": "v1.0",
+  "state": "aprobado_visual_propietario",
+  "frames": [
+    {
+      "id": "EP063",
+      "scene": 1,
+      "title": "¿Una computadora cuántica rompe toda la criptografía?",
+      "file": "EP063_v1.0_01.png",
+      "sha256": "2ff298b29360a08f2b687274497c69b9866ea00a40b10488d4054dd2a3a5b802",
+      "bytes": 176296
+    },
+    {
+      "id": "EP063",
+      "scene": 2,
+      "title": "Shor y la factorización",
+      "file": "EP063_v1.0_02.png",
+      "sha256": "3315106f9394680f18bcc45f1f1b4fc9f1d1d936898e780d4d212ee99dbf4744",
+      "bytes": 139582
+    },
+    {
+      "id": "EP063",
+      "scene": 3,
+      "title": "Shor: periodicidad e interferencia",
+      "file": "EP063_v1.0_03.png",
+      "sha256": "5a58c89849d9dc4bac3190d92c685b1b1aca3b4ab4e85d564dde420d82f79065",
+      "bytes": 126132
+    },
+    {
+      "id": "EP063",
+      "scene": 4,
+      "title": "¿Y Diffie–Hellman y ECC?",
+      "file": "EP063_v1.0_04.png",
+      "sha256": "91fd20a9b56345124cc7ab0acf866c076b3e435d27fa1d55bfbe05fa0f823100",
+      "bytes": 154064
+    },
+    {
+      "id": "EP063",
+      "scene": 5,
+      "title": "Grover: búsqueda cuadrática",
+      "file": "EP063_v1.0_05.png",
+      "sha256": "ea291445bd844aa79c9629517f0198b2a6eb257e45eec54541cff8971db07e33",
+      "bytes": 158367
+    },
+    {
+      "id": "EP063",
+      "scene": 6,
+      "title": "Algoritmo no equivale a máquina",
+      "file": "EP063_v1.0_06.png",
+      "sha256": "0def7234d1ab3e51a3024a491ab995e6f71d99d46b06cf274d904f2da2af5f20",
+      "bytes": 189312
+    },
+    {
+      "id": "EP063",
+      "scene": 7,
+      "title": "La respuesta: criptografía poscuántica",
+      "file": "EP063_v1.0_07.png",
+      "sha256": "0d4697818aa9ce4ac2f1223598db9c599ae79f8c35e59373d13a08e903eb224d",
+      "bytes": 189533
+    }
+  ],
+  "QA": {
+    "toy_product": 35,
+    "toy_prime_factors": [
+      5,
+      7
+    ],
+    "Grover_ideal_query_exponents": [
+      64,
+      128
+    ],
+    "classical_exponents": [
+      128,
+      256
+    ],
+    "notes": "Oracle query counts, not wall-clock or demonstrated key recovery. Shor polynomial in bit length; no claim of classical impossibility."
+  },
+  "approval": {
+    "date_ar": "2026-12-27 08:45",
+    "decision": "Aprobar los tres"
+  }
+}

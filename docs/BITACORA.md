@@ -435,3 +435,10 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12/2026 07:10 AR: EP060 Bit y qubit v1.1 QA final PASS, 51,0333 s, 5/5 escenas y 13/13 WAV/AAC, música original Fase de Luz. Reserva privada recuperada 2/2. No publicado. Ciclo ICS sigue reservado; orden cuántica primero, 5/8 reserva.
 
 - 27/12/2026 08:26 AR: el propietario solicitó esfera de Bloch. EP060 v1.1 retenido, propuesta v1.2 de nueva escena y ficha CS024 entregada y pendiente aprobación. 500 casos PASS con error máximo 3,33e-16, diseño previo sin cambios de contenido. El orden cuántica→ICS permanece; no publicar versión anterior.
+
+- 27/12/2026 08:27 AR: José aprobó EP060 y CS024 Bloch v1.2.
+- 27/12 08:35 AR: José indicó excepcionalmente cuántica 4+1 incluyendo EP063 impacto criptográfico antes de CS024, luego ciclo poscuántico 3+1 y después ICS. Se entregaron 7 escenas EP063 y 19 imágenes del ciclo PQC v1.0, QA teórica/visual interna PASS, aprobación pendiente. ICS 24/24 originales revisables reenviados. EP046 retenido por posible duplicación ML-KEM.
+
+- 27/12 08:41 AR: solicitada corrección de notación de claves en PQC y pirámide Purdue tradicional en EP025; v1.0 PQC y v3.0 EP025 retenidas para revisión visual, sin alterar otros contenidos.
+
+- 27/12 08:45 AR: José aprobó EP063 v1.0, PQC v1.1 (subíndices) y Purdue v3.1 triangular. Inició auditoría posterior a aprobación de las 13 piezas. 08:47 EP060 v1.2 QA audiovisual PASS, teoría posterior PASS, pero se retiene por glifos de Dirac en texto secundario detectados en auditoría; EP027 retenido por Value atributo/EngineeringUnits propiedad. Correcciones puntuales, no publicar hasta nueva aprobación.

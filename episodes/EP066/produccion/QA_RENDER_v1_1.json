@@ -1,0 +1,44 @@
+{
+  "frames": [
+    {
+      "id": "EP066",
+      "scene": 1,
+      "title": "¿Firmar solamente con hashes?",
+      "file": "EP066_v1.1_01.png",
+      "sha256": "f5f83712f66f29a5ab5ea06aacdcb969792c044c3ee30ab246028d59089ec86b",
+      "bytes": 148280
+    },
+    {
+      "id": "EP066",
+      "scene": 2,
+      "title": "Árbol de Merkle",
+      "file": "EP066_v1.1_02.png",
+      "sha256": "d121543fa756cf2c6aa321e066f0d238aa353c4ee771ff8503a133312d2f9df1",
+      "bytes": 127630
+    },
+    {
+      "id": "EP066",
+      "scene": 3,
+      "title": "Camino de autenticación",
+      "file": "EP066_v1.1_03.png",
+      "sha256": "31d9b43a40bfe3e8b329d15763b78187eb9c384c630cde927a45f02301769113",
+      "bytes": 146018
+    },
+    {
+      "id": "EP066",
+      "scene": 4,
+      "title": "Construcción SLH-DSA",
+      "file": "EP066_v1.1_04.png",
+      "sha256": "f6a648fa997f3804ed862b4dcd7ac99f8148da865c1274d67d5191018513741f",
+      "bytes": 171312
+    },
+    {
+      "id": "EP066",
+      "scene": 5,
+      "title": "Tamaño frente a velocidad",
+      "file": "EP066_v1.1_05.png",
+      "sha256": "839458b2a1466cdf76949799ad03c37743eaeba61eca7fbdb7d288740271615d",
+      "bytes": 175314
+    }
+  ]
+}

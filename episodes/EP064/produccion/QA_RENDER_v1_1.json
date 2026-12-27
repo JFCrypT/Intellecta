@@ -1,0 +1,44 @@
+{
+  "frames": [
+    {
+      "id": "EP064",
+      "scene": 1,
+      "title": "¿Cómo acordar una clave poscuántica?",
+      "file": "EP064_v1.1_01.png",
+      "sha256": "8ca4c07ce692918e006f7858faa522ccffae5c33b69f502349f1ad30b945b41f",
+      "bytes": 177778
+    },
+    {
+      "id": "EP064",
+      "scene": 2,
+      "title": "Fundamento: Module-LWE",
+      "file": "EP064_v1.1_02.png",
+      "sha256": "1cc86533bfe8925e0524d2ec6954f04077df7a36196fe51d867cc9bb1d069007",
+      "bytes": 174948
+    },
+    {
+      "id": "EP064",
+      "scene": 3,
+      "title": "Encapsular con la clave pública",
+      "file": "EP064_v1.1_03.png",
+      "sha256": "581831aa2ada3e203a880ebea380bb4c6d34be4672b23855ce23c6d7f3390c82",
+      "bytes": 154977
+    },
+    {
+      "id": "EP064",
+      "scene": 4,
+      "title": "Decapsular con la clave privada",
+      "file": "EP064_v1.1_04.png",
+      "sha256": "65c88e65eedd043003dfd35009b4c3055740e652d035ea2e67daf8169af2607b",
+      "bytes": 148883
+    },
+    {
+      "id": "EP064",
+      "scene": 5,
+      "title": "Aplicación a comunicaciones",
+      "file": "EP064_v1.1_05.png",
+      "sha256": "2c26da1166993dec0af7666b634b4726de10118b1d627f4dd8e8b6ed0189246e",
+      "bytes": 171393
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "episode": "EP063",
+  "version": "v1.0",
+  "status": "APPROVED_VISUAL",
+  "target_seconds": 80,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Una computadora cuántica rompe toda la criptografía?",
+      "definition": "No. Su impacto depende del problema matemático y del algoritmo utilizado.",
+      "formula": "\\mathrm{Shor}\\ne\\mathrm{Grover}",
+      "application": "Shor afecta claves públicas clásicas; Grover acelera búsquedas sin estructura.",
+      "voiceover": "Dos algoritmos cuánticos cambian el panorama criptográfico. Shor amenaza sistemas de clave pública clásicos. Grover, en cambio, acelera la búsqueda exhaustiva de claves. No son equivalentes."
+    },
+    {
+      "scene": 2,
+      "title": "Shor y la factorización",
+      "definition": "RSA usa un módulo N, producto de dos primos. Shor factoriza en tiempo polinómico en bits.",
+      "formula": "N=pq",
+      "application": "Ejemplo didáctico: N=35. Sus factores son 5 y 7; no es una clave real.",
+      "voiceover": "La seguridad de RSA depende de problemas asociados a factorizar enteros grandes. Multiplicar cinco por siete es fácil. Recuperar los factores de un módulo enorme es difícil clásicamente. Shor hace la factorización en tiempo polinómico."
+    },
+    {
+      "scene": 3,
+      "title": "Shor: periodicidad e interferencia",
+      "definition": "La factorización se puede reducir a buscar períodos de funciones modulares.",
+      "formula": "f(x)=2^x\\ \\mathrm{mod}\\ 7",
+      "application": "Período r=3. La transformada de Fourier cuántica ayuda a estimar períodos.",
+      "voiceover": "La clave conceptual de Shor es hallar períodos de funciones modulares. La transformada de Fourier cuántica permite que la interferencia revele información sobre ese período."
+    },
+    {
+      "scene": 4,
+      "title": "¿Y Diffie–Hellman y ECC?",
+      "definition": "La otra familia vulnerable se basa en el logaritmo discreto en grupos, incluidas curvas elípticas.",
+      "formula": "y=g^a\\ \\mathrm{mod}\\ p",
+      "application": "En curvas: Q=aG. Shor comprometería DH, ECDH y ECDSA.",
+      "voiceover": "En Diffie Hellman, obtener la potencia modular es fácil, pero recuperar el exponente secreto es difícil. En curvas elípticas ocurre algo similar con la multiplicación escalar. Shor también resuelve estos logaritmos discretos."
+    },
+    {
+      "scene": 5,
+      "title": "Grover: búsqueda cuadrática",
+      "definition": "Para una clave de k bits, Grover reduce las consultas ideales a la raíz del espacio de claves.",
+      "formula": "O(2^k)\\ \\longrightarrow\\ O(2^{k/2})",
+      "application": "Son consultas ideales. No equivalen a tiempo real de ataque.",
+      "voiceover": "Grover acelera la búsqueda no estructurada de una clave. Si hay dos elevado a k posibilidades, necesita del orden de dos elevado a k sobre dos consultas cuánticas. Es una mejora cuadrática, no la solución polinómica de Shor."
+    },
+    {
+      "scene": 6,
+      "title": "Algoritmo no equivale a máquina",
+      "definition": "Atacar claves reales exige qubits lógicos fiables, corrección de errores y circuitos largos.",
+      "formula": "\\mathrm{Coste}\\ne\\mathrm{Consultas}",
+      "application": "Qubits físicos, puertas y tiempo dependen del circuito, hardware y tamaño de clave.",
+      "voiceover": "Pero un algoritmo teórico no implica una ruptura inmediata. Atacar tamaños reales de clave requiere una computadora cuántica suficientemente grande y tolerante a fallos, capaz de ejecutar circuitos muy costosos."
+    },
+    {
+      "scene": 7,
+      "title": "La respuesta: criptografía poscuántica",
+      "definition": "Nuevos mecanismos de clave pública diseñados para resistir ataques cuánticos conocidos.",
+      "formula": "\\mathrm{RSA,\\ DH,\\ ECC}\\longrightarrow\\mathrm{PQC}",
+      "application": "Próximo ciclo: ML-KEM, ML-DSA y SLH-DSA.",
+      "voiceover": "Por eso ya existen estándares poscuánticos. ML KEM establece claves; ML DSA y SLH DSA generan firmas. Se ejecutan en computadoras convencionales. El próximo ciclo explica cómo funcionan y por qué son diferentes."
+    }
+  ]
+}

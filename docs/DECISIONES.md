@@ -24,3 +24,7 @@ Corte: 27/12/2026, 01:14 AR. Este archivo resume únicamente decisiones en vigor
 | Documentación | README presentación, reglas en AGENTS/Prompt, decisiones aquí, catálogo e itinerario separados, estado actual separado de Bitácora, recibos por pieza. |
 
 Los antecedentes, decisiones sustituidas y detalles originales de cátedra permanecen en [Bitácora](BITACORA.md), los QA/manifiestos por pieza y [el corte completo anterior](https://github.com/JFCrypT/Intellecta/tree/8827ebce3caeedecdf13cb4aa21d465ce337e313). La regla vigente de las 18:40 sustituye la de audio universal en CS de las 16:26–16:30.
+
+- 27/12 08:35 AR (José): excepción de cuántica 4 videos + 1 ficha, EP063 impacto criptográfico después de Bell y antes de CS024; inmediatamente después PQC 3+1 y luego ICS 3+1. Mantener aprobaciones, QA, orden y espejo. EP046 retenido por tema duplicado hasta definir reemplazo.
+
+- 27/12 08:43 AR: José exige comprobación teórica consciente e independiente **después de la aprobación visual**, para cada publicación, incluyendo las 13 piezas previstas hoy; bibliografía académica y fuentes técnicas oficiales confiables. Registrar por pieza correspondencia verificable, cálculos y límites; corregir y solicitar nueva aprobación si cambio material.
