@@ -1,2 +1,1 @@
-¿Qué diferencia a un qubit de un bit clásico? Repasá amplitudes complejas, superposición, regla de Born y fase relativa. ¿Qué información no aparece al medir solamente en Z? #Intellecta #ComputaciónCuántica #Qubits #Física #Informática
-Música: Fase de Luz, Intellecta
+¿Qué diferencia a un qubit de un bit clásico? Repasá amplitudes complejas, superposición, esfera de Bloch, regla de Born y fase relativa. ¿Qué información no aparece al medir solamente en Z? Música: Fase de Luz, Intellecta. #Intellecta #ComputaciónCuántica #Qubits #Física #Informática

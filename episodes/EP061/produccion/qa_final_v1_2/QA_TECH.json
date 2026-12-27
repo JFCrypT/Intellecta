@@ -1,0 +1,116 @@
+{
+  "duration_s": 55.0,
+  "frame_count": 1650,
+  "bytes": 1696171,
+  "sha256": "bda9e21b4e9ce08ea8e43bf2d60f11f32dda05c0c7d7cb7d29f9d46a0af491c1",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22.0,
+  "loudness": {
+    "input_i": "-19.91",
+    "input_tp": "-1.96",
+    "input_lra": "2.10",
+    "input_thresh": "-30.34",
+    "output_i": "-16.58",
+    "output_tp": "-1.50",
+    "output_lra": "2.10",
+    "output_thresh": "-26.97",
+    "normalization_type": "dynamic",
+    "target_offset": "0.58"
+  },
+  "max_cps": 17.1875,
+  "min_cue_sec": 2.8,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999460749346587
+    },
+    {
+      "cue": 2,
+      "correlation": 0.999976060999219
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999625774747077
+    },
+    {
+      "cue": 4,
+      "correlation": 0.9999093653543325
+    },
+    {
+      "cue": 5,
+      "correlation": 0.999970390558403
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999196521204216
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999366903505408
+    },
+    {
+      "cue": 8,
+      "correlation": 0.999953791896653
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999444866022026
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999548875599512
+    },
+    {
+      "cue": 11,
+      "correlation": 0.999959209263439
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999436077712225
+    },
+    {
+      "cue": 13,
+      "correlation": 0.9999725236544523
+    },
+    {
+      "cue": 14,
+      "correlation": 0.9999344069640123
+    },
+    {
+      "cue": 15,
+      "correlation": 0.9999430211358487
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "6e577cd3cf1d7c92955dc3a1c708b91c90c188c96473f87f4487bb6c1057e369",
+      "decoded_mae": 1.169203281402588
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "476db646cde3b55442202f3fdb9775e62589f8803658b72bb8e90ff2120bcf67",
+      "decoded_mae": 0.8662092685699463
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "ecf66aed4d10c282fa5135c116748dfb88a1138790d344b03c009c61e71d59a7",
+      "decoded_mae": 0.9022229313850403
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "39213f5eabc8010804e6737a1774e0464421d8be236f0ea01015510b533ff28e",
+      "decoded_mae": 0.9939393401145935
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "99935780277b13ee87b440d80812262217c4c93c25cd21daf5a6972380f3d5db",
+      "decoded_mae": 0.9090089201927185
+    }
+  ],
+  "asr_verified": 15,
+  "asr_total": 15,
+  "status": "PASS",
+  "visual_review": "10 fotogramas decodificados inspeccionados; 5/5 fuentes aprobadas exactas, notación corregida. Sin escucha humana.",
+  "theoretical_post_approval": "PASS, auditoría IBM/MIT y prueba independiente de unitarias/CNOT"
+}
