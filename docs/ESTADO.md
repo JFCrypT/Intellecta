@@ -1,21 +1,22 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 15:40 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **27/12/2026, 16:40 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
-| Videos | 34 | 65 | 31 |
+| Videos | 35 | 65 | 30 |
 | Cheat sheets | 14 | 25 | 11 |
-| Total | 48 (53 %) | 90 | 42 |
+| Total | 49 (54 %) | 90 | 41 |
 
 ## Producción y distribución vigente
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. Todas las 13 piezas aprobadas visualmente, revisión teórica posterior PASS; ninguna se publica sin QA audiovisual/gráfico final, reserva recuperable, espejo y archivo.
-- Reserva publicable actual **6/8**: EP066 v1.1, CS025 v1.1, EP025 v3.1, EP026 v3.0, EP027 v3.1 y CS009 v3.1. Todos con QA final y auditoría teórica posterior PASS; no producir reserva adicional hasta liberar cupo. EP046 lugar futuro retenido por posible duplicado ML-KEM.
-- Drive 111/111, 34 MP4 +77 PNG de 14 fichas, privacidad confirmada. Ciclos FEM, linealización y cuántica cerrados.
+- Reserva publicable actual **5/8**: CS025 v1.1, EP025 v3.1, EP026 v3.0, EP027 v3.1 y CS009 v3.1. Todos con QA final y auditoría teórica posterior PASS; no producir reserva adicional hasta liberar cupo. EP046 lugar futuro retenido por posible duplicado ML-KEM.
+- Drive 112/112, 35 MP4 +77 PNG de 14 fichas, privacidad confirmada. Ciclos FEM, linealización y cuántica cerrados.
 
 - **28/12:** excepción 8 piezas propuesta/horarios escalonados; primero EP028/EP002/EP003/CS010, luego EP067–069/CS026 pendientes aprobación visual. 25 fotogramas entregados; auditoría previa independiente v1.1 (18 intactos, 7 ajustes), PASS teórico y kernel exacto simulado en CPU, no ejecución GPU física. EP067 v1.0 y EP068/EP069/CS026 v1.1 pendientes aprobación; [auditoría](REVISION_TEORICA_GPU_v1.1.md). Repetir auditoría posterior. Sin alterar los totales del plan confirmado ni la reserva de hoy.
 
 ## Pieza activa y siguiente ciclo
+- **27/12/2026, 16:40 AR — EP066 SLH-DSA CERRADO:** v1.1, 70,0333 s, 18/18 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS FIPS205. [Instagram](https://www.instagram.com/reel/DhdskvHP-AY/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724070301495037192) públicos verificados (50 posts incl. bienvenida), un envío por red, etiquetas IA on y descripción espejo 307 chars. TT creación 16:38 AR, Everyone tras revisión; IG Shared reel y perfil verificado 16:39 AR. Copyright y Content Check Lite PASS. Música original Raíz Luminosa. [Drive privado](https://drive.google.com/file/d/1KKFnnPF3m55Br7eeT0d7uFucgU1lNbeY/view), MP4 SHA/bytes exactos, índice 112/112 (35 MP4 +77 PNG de 14 fichas). 49/90 cerradas, reserva 5/8; próxima CS025 17:30 AR. [Recibo](../episodes/EP066/PUBLICACION.json).
 - **27/12/2026, 15:40 AR — EP065 ML-DSA CERRADO:** v1.1, 70,6667 s, 17/17 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS FIPS204. [Instagram](https://www.instagram.com/reel/Dhdlq4HvXR_/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724054800047951124) públicos verificados (49 posts incl. bienvenida), un envío por red, etiquetas IA on y descripción espejo 328 chars. TT creación 15:37 AR, Everyone tras revisión; IG Shared reel y perfil verificado 15:40 AR. Copyright y Content Check Lite PASS. Música original Firma de Neón. [Drive privado](https://drive.google.com/file/d/1M26GGNaBFDVly3J6DtFMygpBUNYCGOzW/view), MP4 SHA/bytes exactos, índice 111/111 (34 MP4 +77 PNG de 14 fichas). 48/90 cerradas, reserva 6/8; próximo EP066 16:30 AR. [Recibo](../episodes/EP065/PUBLICACION.json).
 - **27/12/2026, 14:43 AR — EP064 ML-KEM CERRADO:** v1.1, 71,1667 s, 17/17 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS FIPS203/SP800-227. [Instagram](https://www.instagram.com/reel/DhdfBuePC2v/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724039842673249543) públicos verificados (48 posts incl. bienvenida), envío único por red, etiquetas IA on y descripción espejo 331 chars. TT creación 14:39 AR, Everyone tras revisión; IG Shared reel y perfil verificado 14:42 AR. Copyright y Content Check Lite PASS tras espera. Música original Pulso Modular. [Drive privado](https://drive.google.com/file/d/19zlQKJAnrLsKYtiBWwYRfSpfDOxT1U0j/view), MP4 SHA/bytes exactos, índice 110/110 (33 MP4 +77 PNG de 14 fichas). 47/90 cerradas, reserva 7/8; próximo EP065 15:30 AR. [Recibo](../episodes/EP064/PUBLICACION.json).
 - **27/12 13:43 AR — EP025/EP027 v3.1 RESERVA:** remontaje visual Purdue triangular y distinción EngineeringUnits propiedad, respectivamente. 6/6 PNG exactos en cada uno, 12 cuadros decodificados por episodio revisados, 68,0667/71,5667 s, audio AAC y PCM bit-idénticos al validado v3.0, 14/14 y 15/15 WAV/AAC originales (sin resíntesis), teoría post-aprobación PASS, respaldo privado 4/4 exacto. Turnos 18:30/20:30, tras PQC según orden. Todas las 13 piezas del día con QA final y teoría posterior PASS. 46/90 cerradas, reserva 8/8; próxima EP064 14:30.
