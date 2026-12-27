@@ -1,6 +1,6 @@
 # Catálogo musical synthwave
 
-**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Dieciséis títulos publicados (diez externos históricos y seis composiciones originales de Intellecta), tres originales adicionales mezclados y reservados para EP025, EP026 y EP027, y 26 candidatas de metadatos sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
+**Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Pistas publicadas detalladas en el ledger (incluidas las siete originales de cuántica/PQC y las de EP025/EP026), una original adicional mezclada y reservada para EP027, y 26 candidatas de metadatos sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
 
 **Histórico 25/12/2026, 18:00 AR:** se verificó el inventario de 10 fichas, 20 enlaces y 61 PNG privados y se documentó la limitación de Meta. Esta investigación se cerró a las 18:40 sin cambios en los originales; no bloquea CS008. Ver `docs/REGULARIZACION_MUSICAL_CS.md`.
 
@@ -171,11 +171,11 @@ Cinco candidatas adicionales de electrónica próxima al synthwave, no cinco pis
 | Chip Rising | Mikael Hellman | Chiptune cinematográfico retro | [Autor](https://mikaelhellman.com/tracks/powers-rising-chip/) |
 | Heart of Grace Waves | Mikael Hellman | Electrónica melódica ambiental | [Autor](https://mikaelhellman.com/tracks/hart-of-grace-electronica/) |
 
-Las dos últimas tienen asistencia de IA declarada por el autor; verificar cadena de derechos y requisitos de atribución. No se amplió la reserva de audio real en esta revisión: la herramienta Sound no estaba disponible y no se descargan grabaciones externas. Se mantienen intervalos inéditos del material autorizado y las pistas originales reservadas para EP025, EP026 y EP027. Continuar búsqueda de otras candidatas y disponibilidad autorizada; no utilizar pistas con condiciones de licencia incompatibles ni confundir metadatos con QA.
+Las dos últimas tienen asistencia de IA declarada por el autor; verificar cadena de derechos y requisitos de atribución. No se amplió la reserva de audio real en esta revisión: la herramienta Sound no estaba disponible y no se descargan grabaciones externas. Se mantienen intervalos inéditos del material autorizado y las pista original reservada para EP027. Continuar búsqueda de otras candidatas y disponibilidad autorizada; no utilizar pistas con condiciones de licencia incompatibles ni confundir metadatos con QA.
 
-## EP026 · Puertas de Neón (reserva, no publicado)
+## EP026 · Puertas de Neón (publicado)
 
-Composición original procedural Intellecta, 106 BPM, semilla 2627, sin muestras ni grabaciones externas. Intervalo reservado 0–61,6 s; SHA-256 pista mezclada `8df43a69a11e5bc1ee71debed91b139b6c999def555ca48134565afb9274e815`. Voz:música 22 dB, mínimo por cue 22,29 dB, −1,92 dBTP; QA objetivo, no escucha humana, no reutilizar. [QA](../episodes/EP026/produccion/QA_FINAL_EP026.md).
+Composición original procedural Intellecta, 106 BPM, semilla 2627, sin muestras ni grabaciones externas. Intervalo publicado 0–61,6 s; SHA-256 pista mezclada `8df43a69a11e5bc1ee71debed91b139b6c999def555ca48134565afb9274e815`. Voz:música 22 dB, mínimo por cue 22,29 dB, −1,92 dBTP; QA objetivo, no escucha humana, no reutilizar. [QA](../episodes/EP026/produccion/QA_FINAL_EP026.md).
 
 ## EP027 · Frecuencia de Cristal (reserva, no publicado)
 
@@ -215,7 +215,7 @@ Original procedural Intellecta, 111 BPM semilla6687, sin muestras, intervalo 0�
 
 ## Revisión de metadatos · 27/12/2026
 
-Siete composiciones originales distintas del ciclo cuántico y PQC (EP060–066) incorporadas y publicadas, verificadas en sus recibos individuales. Las tres originales EP025/026/027 siguen en reserva a este corte. No son candidatas externas ni audio disponible para reutilización; preservar títulos y cortes usados.
+Siete composiciones originales distintas del ciclo cuántico y PQC (EP060–066) incorporadas y publicadas, verificadas en sus recibos individuales. EP025/026 publicados; EP027 sigue en reserva al corte 19:38 AR. No son candidatas externas ni audio disponible para reutilización; preservar títulos y cortes usados.
 
 Cinco candidatas nuevas próximas al género, **solo metadatos** del autor y licencia CC BY 4.0 declarada. No se descargó ni reprodujo material protegido ni se validó audio o licencia de uso efectiva. Priorizar música original o archivos autorizados; todas requieren examen de ajuste, derechos, atribución y fragmento. Las dos últimas son menos enérgicas o más próximas a chiptune; no se consideran synthwave puro ni se seleccionan por defecto.
 
