@@ -1,1 +1,1 @@
-Una guía de computación cuántica para repasar estados, regla de Born, compuertas y el circuito de Bell. Guardala para consultar las expresiones clave. #Intellecta #ComputaciónCuántica #Física #Matemáticas #Informática
+Una guía de computación cuántica para repasar estados, esfera de Bloch, regla de Born, compuertas y el circuito de Bell. Guardala para consultar las expresiones clave. #Intellecta #ComputaciónCuántica #Física #Matemáticas #Informática

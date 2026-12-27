@@ -1,0 +1,129 @@
+1
+00:00:00,000 --> 00:00:03,500
+¿Una computadora cuántica
+rompe toda la criptografía?
+
+2
+00:00:03,500 --> 00:00:06,967
+Dos algoritmos cuánticos cambian
+el panorama criptográfico.
+
+3
+00:00:06,967 --> 00:00:11,567
+El algoritmo de Shor amenaza a
+los sistemas de clave pública clásicos.
+
+4
+00:00:11,567 --> 00:00:15,533
+El algoritmo de Grover acelera
+la búsqueda exhaustiva de claves.
+
+5
+00:00:15,533 --> 00:00:21,300
+La seguridad de RSA está asociada a la
+dificultad de factorizar enteros grandes.
+
+6
+00:00:21,300 --> 00:00:23,900
+Multiplicar cinco por siete es fácil.
+
+7
+00:00:23,900 --> 00:00:28,200
+Recuperar los factores de un módulo
+enorme es difícil clásicamente.
+
+8
+00:00:28,200 --> 00:00:32,133
+Con el algoritmo cuántico se puede
+factorizar en tiempo polinómico.
+
+9
+00:00:32,133 --> 00:00:36,367
+La clave conceptual es hallar
+períodos de funciones modulares.
+
+10
+00:00:36,367 --> 00:00:38,633
+La transformada cuántica de Fourier revela
+
+11
+00:00:38,633 --> 00:00:41,433
+información sobre el período
+mediante interferencia.
+
+12
+00:00:41,433 --> 00:00:45,200
+En Diffie Hellman,
+calcular una potencia modular es fácil.
+
+13
+00:00:45,200 --> 00:00:48,100
+Recuperar el exponente secreto es difícil.
+
+14
+00:00:48,100 --> 00:00:52,267
+En curvas elípticas ocurre algo
+similar con la multiplicación escalar.
+
+15
+00:00:52,267 --> 00:00:56,033
+El algoritmo de Shor también
+resuelve estos logaritmos discretos.
+
+16
+00:00:56,033 --> 00:01:00,000
+La búsqueda cuántica de Grover
+acelera la búsqueda no estructurada.
+
+17
+00:01:00,000 --> 00:01:02,233
+Con dos elevado a k posibilidades,
+
+18
+00:01:02,233 --> 00:01:06,200
+necesita del orden de dos elevado
+a la mitad de k consultas.
+
+19
+00:01:06,200 --> 00:01:09,533
+La mejora cuadrática se
+refiere a las consultas,
+
+20
+00:01:09,533 --> 00:01:12,267
+no garantiza el mismo ahorro de tiempo.
+
+21
+00:01:12,267 --> 00:01:15,933
+Un algoritmo teórico no
+implica una ruptura inmediata.
+
+22
+00:01:15,933 --> 00:01:18,733
+Atacar claves reales
+requiere una computadora
+
+23
+00:01:18,733 --> 00:01:22,000
+cuántica suficientemente
+grande y tolerante a fallos.
+
+24
+00:01:22,000 --> 00:01:24,700
+Por eso ya existen
+estándares poscuánticos.
+
+25
+00:01:24,700 --> 00:01:28,600
+El primero establece claves;
+los otros dos generan firmas digitales.
+
+26
+00:01:28,600 --> 00:01:31,300
+Se ejecutan en computadoras
+convencionales.
+
+27
+00:01:31,300 --> 00:01:33,933
+En el próximo ciclo
+veremos cómo funcionan.

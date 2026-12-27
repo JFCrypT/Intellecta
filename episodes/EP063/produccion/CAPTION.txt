@@ -1,0 +1,2 @@
+¿Por qué la computación cuántica amenaza la criptografía actual? Shor y Grover tienen efectos distintos: factorización y logaritmos discretos frente a búsqueda cuadrática ideal. Los algoritmos no equivalen a una ruptura inmediata. ¿Qué cambia con los estándares poscuánticos? #Intellecta #ComputaciónCuántica #Criptografía #PQC #Ciencia
+Música: Umbral Cuántico, Intellecta

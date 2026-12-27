@@ -1,0 +1,65 @@
+{
+  "id": "CS024",
+  "version": "v1.3",
+  "approved": "2026-12-27 08:50 AR",
+  "status": "PASS",
+  "theoretical_post_approval": "PASS",
+  "music": false,
+  "plates": [
+    {
+      "file": "CS024_01.png",
+      "sha256": "564be8a144e9242fcf4fc1365b2da5494b4fe573cf449da0d24184fe9ab9e529",
+      "bytes": 82719,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 1
+    },
+    {
+      "file": "CS024_02.png",
+      "sha256": "832a3d0ea336ccddc4c760302f61baa9d15c8d74e828e22a4ebb95d0b44a4e63",
+      "bytes": 159353,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 2
+    },
+    {
+      "file": "CS024_03.png",
+      "sha256": "bdddea91e1aaa22e90d34bdc429982664cf0d19c2107c5daf1805cfdbfa73c72",
+      "bytes": 109238,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 3
+    },
+    {
+      "file": "CS024_04.png",
+      "sha256": "216572df70cf4a81ee2a36cd38cec8ec8eb6f1c0226fbd6d0f743be498d1fc41",
+      "bytes": 72150,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 4
+    },
+    {
+      "file": "CS024_05.png",
+      "sha256": "6704c990091ea9f37a8de070e3723d0b701d4764fed8a8a63ff15b3de0a154cc",
+      "bytes": 102795,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 5
+    }
+  ]
+}

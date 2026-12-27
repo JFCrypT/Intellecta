@@ -1,0 +1,145 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Una computadora cuántica rompe toda la criptografía?",
+    "small": "¿Una computadora cuántica rompe toda la criptografía?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Dos algoritmos cuánticos cambian el panorama criptográfico.",
+    "small": "Dos algoritmos cuánticos cambian el panorama criptográfico.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "El algoritmo de Shor amenaza a los sistemas de clave pública clásicos.",
+    "small": "El algoritmo de llora amenaza a los sistemas de clave pública clásicos.",
+    "pass": true,
+    "medium": "El algoritmo de Shor amenaza a los sistemas de clave pública clásicos."
+  },
+  {
+    "cue": 4,
+    "expected": "El algoritmo de Grover acelera la búsqueda exhaustiva de claves.",
+    "small": "El algoritmo de Grover acelera la búsqueda exhaustiva de claves.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "La seguridad de RSA está asociada a la dificultad de factorizar enteros grandes.",
+    "small": "La seguridad de RSA está asociada a la dificultad de factorizar enteros grandes.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Multiplicar cinco por siete es fácil.",
+    "small": "Multiplicar 5 por 7 es fácil.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "Recuperar los factores de un módulo enorme es difícil clásicamente.",
+    "small": "Recuperar los factores de un módulo enorme es difícil clasicamente.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "Con el algoritmo cuántico se puede factorizar en tiempo polinómico.",
+    "small": "Con el algoritmo cuántico se puede factorizar en tiempo polinómico.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "La clave conceptual es hallar períodos de funciones modulares.",
+    "small": "La clave conceptual es hallar periodos de funciones modulares.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "La transformada cuántica de Fourier revela información sobre el período mediante interferencia.",
+    "small": "La transformada cuántica de Fourier revela información sobre el periodo mediante interferencia.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "En Diffie Hellman, calcular una potencia modular es fácil.",
+    "small": "En Diffie-Hellman, calcular una potencia modular es fácil.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "Recuperar el exponente secreto es difícil.",
+    "small": "Recuperar el exponente secreto es difícil.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "En curvas elípticas ocurre algo similar con la multiplicación escalar.",
+    "small": "En curvas elípticas ocurre algo similar con la multiplicación escalar.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "El algoritmo de Shor también resuelve estos logaritmos discretos.",
+    "small": "El algoritmo de YOR también resuelve estos logaritmos discretos.",
+    "pass": true,
+    "medium": "El algoritmo de Shor también resuelve estos logaritmos discretos."
+  },
+  {
+    "cue": 15,
+    "expected": "La búsqueda cuántica de Grover acelera la búsqueda no estructurada.",
+    "small": "La búsqueda cuántica de Grover acelera la búsqueda no estructurada.",
+    "pass": true
+  },
+  {
+    "cue": 16,
+    "expected": "Con dos elevado a k posibilidades, necesita del orden de dos elevado a la mitad de k consultas.",
+    "small": "Con 12 elevado a K, posibilidades necesita del orden de 12 elevado a la mitad de K consultas.",
+    "pass": true,
+    "medium": "Con dos elevado a K posibilidades necesita del orden de dos elevado a la mitad de K consultas."
+  },
+  {
+    "cue": 17,
+    "expected": "La mejora cuadrática se refiere a las consultas, no garantiza el mismo ahorro de tiempo.",
+    "small": "La mejora cuadrática se refiere en las consultas, no garantiza el mismo ahorro de tiempo.",
+    "pass": true,
+    "medium": "La mejora cuadrática se refiere a las consultas, no garantiza el mismo ahorro de tiempo."
+  },
+  {
+    "cue": 18,
+    "expected": "Un algoritmo teórico no implica una ruptura inmediata.",
+    "small": "Un algoritmo teórico no implica una ruptura inmediata.",
+    "pass": true
+  },
+  {
+    "cue": 19,
+    "expected": "Atacar claves reales requiere una computadora cuántica suficientemente grande y tolerante a fallos.",
+    "small": "Atacar claves reales requiere una computadora cuántica suficientemente grande y tolerante a fallos.",
+    "pass": true
+  },
+  {
+    "cue": 20,
+    "expected": "Por eso ya existen estándares poscuánticos.",
+    "small": "Por eso ya existen estándares poscuánticos.",
+    "pass": true
+  },
+  {
+    "cue": 21,
+    "expected": "El primero establece claves; los otros dos generan firmas digitales.",
+    "small": "El primero establece claves, los otros dos generan firma digitales.",
+    "pass": true,
+    "medium": "El primero establece claves, los otros dos generan firmas digitales."
+  },
+  {
+    "cue": 22,
+    "expected": "Se ejecutan en computadoras convencionales.",
+    "small": "se ejecutan en computadoras convencionales.",
+    "pass": true
+  },
+  {
+    "cue": 23,
+    "expected": "En el próximo ciclo veremos cómo funcionan.",
+    "small": "En el próximo ciclo veremos cómo funcionan.",
+    "pass": true
+  }
+]
