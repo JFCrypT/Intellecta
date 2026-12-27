@@ -1,0 +1,70 @@
+{
+  "id": "CS025",
+  "version": "v1.1",
+  "formato": "carrusel de fotos",
+  "cantidad": 4,
+  "qa_final": "PASS; 4/4 SHA-256 y tamaños exactos, post-aprobación teórica PASS",
+  "publisher": "Meta Business Suite / TikTok Studio",
+  "fecha_ar": "2026-12-27",
+  "scheduled_at_ar": "2026-12-27T17:30:00-03:00",
+  "musica": false,
+  "ai_generated": {
+    "instagram": null,
+    "tiktok": true
+  },
+  "title_tiktok": "Criptografía poscuántica: guía de consulta",
+  "caption": "¿Qué estándar poscuántico corresponde a cada función? Compará ML-KEM, ML-DSA y SLH-DSA, sus parámetros y requisitos de migración. Guardá la guía para repasar. #Intellecta #CriptografíaPoscuántica #Ciberseguridad #Criptografía #NIST",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.instagram.com/p/DhdzZbiRbh0/",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-27T17:39:00-03:00 (aprox.)",
+    "verification": "MBS mostró error posterior a un envío; 51 posts y carrusel visible con cuatro páginas y caption exacto. No se reenvió. Etiqueta IA no expuesta."
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724085696146722056",
+    "submissions": 1,
+    "created_at_ar": "2026-12-27T17:37:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-27T17:39:00-03:00 (aprox.)",
+    "verification": "Studio Everyone tras revisión, 51 posts, cuatro fotos cargadas en orden, etiqueta IA activada, sin selección de sonido, caption espejo."
+  },
+  "drive": {
+    "estado": "archivado",
+    "folder_id": "1pXRUxUoVVnpamPHqDFZnGMCgjJ_ag1jV",
+    "url": "https://drive.google.com/drive/folders/1pXRUxUoVVnpamPHqDFZnGMCgjJ_ag1jV",
+    "verificacion": "4/4 SHA-256, bytes, carpeta privada y propietario único verificados; índice 116/116."
+  },
+  "archivos": [
+    {
+      "file": "CS025_01.png",
+      "sha256": "6f5c5cd9829c067adc82c9c540f0a1d1331c25af59f635927bab91237f1429ac",
+      "bytes": 113620,
+      "drive_id": "10wcPip64GiQNnigJka2Rliftj8F53CiF",
+      "drive_url": "https://drive.google.com/file/d/10wcPip64GiQNnigJka2Rliftj8F53CiF/view?usp=drivesdk"
+    },
+    {
+      "file": "CS025_02.png",
+      "sha256": "239ebebcae4274d5db20aaad0ca79225ae533a8d868b10d5abe38accca49a33f",
+      "bytes": 154821,
+      "drive_id": "1oCJUhaliyqyBG9I7Bs4a1RNXd8-lDd8f",
+      "drive_url": "https://drive.google.com/file/d/1oCJUhaliyqyBG9I7Bs4a1RNXd8-lDd8f/view?usp=drivesdk"
+    },
+    {
+      "file": "CS025_03.png",
+      "sha256": "16ed3a4bfd9cf9242116d2c35cdcae8361aec6c58279f558c9f0c7939a294b57",
+      "bytes": 102065,
+      "drive_id": "1qdrKMWAVwTMvMaGzqXhEGXJIfhDOJuID",
+      "drive_url": "https://drive.google.com/file/d/1qdrKMWAVwTMvMaGzqXhEGXJIfhDOJuID/view?usp=drivesdk"
+    },
+    {
+      "file": "CS025_04.png",
+      "sha256": "9f683e86a73947e6f8a41bdf5cb98a603003b9fee6e0f4c958dec0560968f13b",
+      "bytes": 119953,
+      "drive_id": "1HxV3tvUv9HhRdHJQlDyls6M5DiXkjZZ3",
+      "drive_url": "https://drive.google.com/file/d/1HxV3tvUv9HhRdHJQlDyls6M5DiXkjZZ3/view?usp=drivesdk"
+    }
+  ]
+}

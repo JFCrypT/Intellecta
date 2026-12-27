@@ -1,21 +1,22 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 17:07 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **27/12/2026, 17:41 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
 | Videos | 35 | 68 | 33 |
-| Cheat sheets | 14 | 26 | 12 |
-| Total | 49 (52 %) | 94 | 45 |
+| Cheat sheets | 15 | 26 | 11 |
+| Total | 50 (53 %) | 94 | 44 |
 
 ## Producción y distribución vigente
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. Todas las 13 piezas aprobadas visualmente, revisión teórica posterior PASS; ninguna se publica sin QA audiovisual/gráfico final, reserva recuperable, espejo y archivo.
-- Reserva publicable actual **5/8**: CS025 v1.1, EP025 v3.1, EP026 v3.0, EP027 v3.1 y CS009 v3.1. Todos con QA final y auditoría teórica posterior PASS; no producir reserva adicional hasta liberar cupo. EP046 lugar futuro retenido por posible duplicado ML-KEM.
-- Drive 112/112, 35 MP4 +77 PNG de 14 fichas, privacidad confirmada. Ciclos FEM, linealización y cuántica cerrados.
+- Reserva publicable actual **4/8**: EP025 v3.1, EP026 v3.0, EP027 v3.1 y CS009 v3.1. Todos con QA final y auditoría teórica posterior PASS; no producir reserva adicional hasta liberar cupo. EP046 lugar futuro retenido por posible duplicado ML-KEM.
+- Drive 116/116, 35 MP4 +81 PNG de 15 fichas, privacidad confirmada. Ciclos FEM, linealización, cuántica y PQC cerrados.
 
 - **28/12:** excepción 8 piezas aprobada, primero EP028/EP002/EP003/CS010, luego EP067 v1.0 y EP068/EP069/CS026 v1.1, aprobados visualmente 27/12 17:07 AR. [Auditoría posterior](REVISION_POST_APROBACION_GPU_20261227.md) PASS: 25/25 exactos, 370 productos, 370 geometrías/bordes, 40 tolerancias, 4 tamaños CPU, kernel simulador CPU error 0. No GPU física propia; benchmark externo publicado identificado. QA final y reserva privada pendientes; no producir audiovisual extra hoy. Total confirmado 94.
 
 ## Pieza activa y siguiente ciclo
+- **27/12/2026, 17:41 AR — CS025 Criptografía poscuántica CERRADO:** v1.1 cuatro PNG aprobados exactos, teoría posterior y QA final PASS, sin música. [Instagram](https://www.instagram.com/p/DhdzZbiRbh0/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724085696146722056) públicos, 51 posts por perfil incl. bienvenida, único envío por red, caption espejo 231 chars. TT IA activada, Everyone tras revisión, creación 17:37; IG carrusel cuatro páginas verificado pese a error posterior MBS, no reenviado, IA no expuesta. [Drive](https://drive.google.com/drive/folders/1pXRUxUoVVnpamPHqDFZnGMCgjJ_ag1jV) 4/4 SHA/bytes exactos, índice 116/116 (35 MP4 y 81 PNG de 15 fichas). Ciclo PQC 3+1 completo; 50/94 cerradas, reserva 4/8, próxima EP025 Purdue v3.1 a 18:30 AR. [Recibo](../cheatsheets/CS025/PUBLICACION.json).
 - **27/12/2026, 16:40 AR — EP066 SLH-DSA CERRADO:** v1.1, 70,0333 s, 18/18 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS FIPS205. [Instagram](https://www.instagram.com/reel/DhdskvHP-AY/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724070301495037192) públicos verificados (50 posts incl. bienvenida), un envío por red, etiquetas IA on y descripción espejo 307 chars. TT creación 16:38 AR, Everyone tras revisión; IG Shared reel y perfil verificado 16:39 AR. Copyright y Content Check Lite PASS. Música original Raíz Luminosa. [Drive privado](https://drive.google.com/file/d/1KKFnnPF3m55Br7eeT0d7uFucgU1lNbeY/view), MP4 SHA/bytes exactos, índice 112/112 (35 MP4 +77 PNG de 14 fichas). 49/90 cerradas, reserva 5/8; próxima CS025 17:30 AR. [Recibo](../episodes/EP066/PUBLICACION.json).
 - **27/12/2026, 15:40 AR — EP065 ML-DSA CERRADO:** v1.1, 70,6667 s, 17/17 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS FIPS204. [Instagram](https://www.instagram.com/reel/Dhdlq4HvXR_/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724054800047951124) públicos verificados (49 posts incl. bienvenida), un envío por red, etiquetas IA on y descripción espejo 328 chars. TT creación 15:37 AR, Everyone tras revisión; IG Shared reel y perfil verificado 15:40 AR. Copyright y Content Check Lite PASS. Música original Firma de Neón. [Drive privado](https://drive.google.com/file/d/1M26GGNaBFDVly3J6DtFMygpBUNYCGOzW/view), MP4 SHA/bytes exactos, índice 111/111 (34 MP4 +77 PNG de 14 fichas). 48/90 cerradas, reserva 6/8; próximo EP066 16:30 AR. [Recibo](../episodes/EP065/PUBLICACION.json).
 - **27/12/2026, 14:43 AR — EP064 ML-KEM CERRADO:** v1.1, 71,1667 s, 17/17 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS FIPS203/SP800-227. [Instagram](https://www.instagram.com/reel/DhdfBuePC2v/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724039842673249543) públicos verificados (48 posts incl. bienvenida), envío único por red, etiquetas IA on y descripción espejo 331 chars. TT creación 14:39 AR, Everyone tras revisión; IG Shared reel y perfil verificado 14:42 AR. Copyright y Content Check Lite PASS tras espera. Música original Pulso Modular. [Drive privado](https://drive.google.com/file/d/19zlQKJAnrLsKYtiBWwYRfSpfDOxT1U0j/view), MP4 SHA/bytes exactos, índice 110/110 (33 MP4 +77 PNG de 14 fichas). 47/90 cerradas, reserva 7/8; próximo EP065 15:30 AR. [Recibo](../episodes/EP064/PUBLICACION.json).
