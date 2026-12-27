@@ -180,3 +180,7 @@ Composición original procedural Intellecta, 106 BPM, semilla 2627, sin muestras
 ## EP027 · Frecuencia de Cristal (reserva, no publicado)
 
 Composición original procedural Intellecta, 115 BPM, semilla 2713, sin muestras ni grabaciones externas, intervalo reservado 0–71,5667 s; SHA-256 pista mezclada `cd0dbca63a05f49f38b5133ce1b0d5ab0f683606d1b46b4837dfb0aa81c88062`. 22 dB voz:música, mínimo cue 22,68 dB, −1,91 dBTP, QA objetivo sin escucha humana. No reutilizar. [QA](../episodes/EP027/produccion/QA_FINAL_EP027.md).
+
+## EP060 · Fase de Luz (reserva, no publicado)
+
+Composición instrumental original Intellecta, 108 BPM semilla 6061, sin muestras externas. Intervalo 0–51,0333 s; SHA-256 pista mezclada `e758a30970cb8d5c46d0d96dfa620076a1bdef7b533da02a3a288ba457c19e97`. Voz:música 22 dB, mínimo cue 22,76 dB, −1,86 dBTP. QA objetiva, no escucha humana; no reutilizar. [QA](../episodes/EP060/produccion/QA_FINAL_EP060.md).

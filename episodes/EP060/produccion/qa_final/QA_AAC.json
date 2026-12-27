@@ -1,0 +1,86 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Qué diferencia a un qubit de un bit clásico?",
+    "small": "¿Qué diferencia a un COVID de un bit clásico?",
+    "pass": true,
+    "medium": "¿Qué diferencia a un qubit de un bit clásico?"
+  },
+  {
+    "cue": 2,
+    "expected": "Un bit clásico solo puede valer cero o uno.",
+    "small": "Un beat clásico, solo puede valer 0 o 1.",
+    "pass": true,
+    "medium": "Un bit clásico, solo puede valer 0 o 1."
+  },
+  {
+    "cue": 3,
+    "expected": "Un qubit puro, en cambio, se describe por un vector de amplitudes complejas.",
+    "small": "un quieubit puro, en cambio, se describe por un vector de amplitudes complejas.",
+    "pass": true,
+    "medium": "un qubit puro, en cambio, se describe por un vector de amplitudes complejas."
+  },
+  {
+    "cue": 4,
+    "expected": "Escribimos ket cero y ket uno como los vectores de la base computacional.",
+    "small": "escribimos KET0 y KET1 como los vectores de la base computacional.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "Las amplitudes alfa y beta pueden ser números complejos.",
+    "small": "Las amplitudes alfa y beta pueden ser números complejos.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "La norma del vector debe ser uno.",
+    "small": "La norma del rector debe ser 1.",
+    "pass": true,
+    "medium": "La norma del vector debe ser 1."
+  },
+  {
+    "cue": 7,
+    "expected": "Por ejemplo, raíz de tres sobre dos e i sobre dos son amplitudes válidas.",
+    "small": "Por ejemplo, raíz de 3 sobre 2 e y sobre 2 son amplitudes válidas.",
+    "pass": true,
+    "medium": "Por ejemplo, raíz de 3 sobre 2 e i sobre 2 son amplitudes válidas."
+  },
+  {
+    "cue": 8,
+    "expected": "Al medir en la base computacional, la probabilidad es el módulo al cuadrado.",
+    "small": "Al medir en la base computacional, la probabilidad es el módulo al cuadrado.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "La probabilidad de obtener cero es del setenta y cinco por ciento.",
+    "small": "La probabilidad de obtener cero es del 75%.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "La de obtener uno es del veinticinco por ciento.",
+    "small": "La de obtener uno es del 25%.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "Pero las probabilidades no describen por completo el estado.",
+    "small": "pero las probabilidades no describen por completo el estado.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "El signo relativo distingue más y menos:",
+    "small": "El signo relativo distingue más y menos.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "ambos dan mitad y mitad en Z, pero Hadamard permite diferenciarlos.",
+    "small": "Ambos dan mitad y mitad en zeta, pero Jadamar permite diferenciarlos.",
+    "pass": true,
+    "medium": "Ambos dan mitad y mitad en Z, pero Hadamar permite diferenciarlos."
+  }
+]

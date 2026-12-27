@@ -1,7 +1,7 @@
 {
   "episode": "EP060",
   "version": "v1.1",
-  "status": "PENDING_APPROVAL",
+  "status": "QA_FINAL_PASS_RESERVE",
   "target_seconds": 60,
   "scenes": [
     {

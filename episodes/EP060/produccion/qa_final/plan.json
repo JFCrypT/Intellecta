@@ -1,0 +1,265 @@
+{
+  "duration_s": 51.03333333333333,
+  "frame_count": 1531,
+  "music_source_sections": [
+    {
+      "title": "Fase de Luz",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 6061,
+      "source_start_s": 0,
+      "source_end_s": 51.03333333333333
+    }
+  ],
+  "active_ratio_dB": 22.000003814697266,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 84,
+      "voice_start_s": 0.06,
+      "voice_end_s": 2.68,
+      "text": "¿Qué diferencia a un qubit de un bit clásico?",
+      "sha256": "2a8945f76039678c19a76defdc5f4f5148c758ce443865960d75ff76db5ba6fd"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 84,
+      "last_frame_exclusive": 181,
+      "voice_start_s": 2.86,
+      "voice_end_s": 5.92,
+      "text": "Un bit clásico solo puede valer cero o uno.",
+      "sha256": "7c8531079add2a2582827fd66aa22357edb947b79d0fcc23c8e7fcd6124c52c8"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 181,
+      "last_frame_exclusive": 343,
+      "voice_start_s": 6.093333333333333,
+      "voice_end_s": 11.193333333333333,
+      "text": "Un qubit puro, en cambio, se describe por un vector de amplitudes complejas.",
+      "sha256": "6988d0e7ff1b9646aee99c9b83d2e2e6ac10cb26569c7df2f12c30743c743c20"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 343,
+      "last_frame_exclusive": 478,
+      "voice_start_s": 11.493333333333334,
+      "voice_end_s": 15.813333333333333,
+      "text": "Escribimos ket cero y ket uno como los vectores de la base computacional.",
+      "sha256": "d2b0f88943dde7333588d2f29d56238dd11c1627554a9b4dafce4d72cea259b3"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 478,
+      "last_frame_exclusive": 590,
+      "voice_start_s": 15.993333333333334,
+      "voice_end_s": 19.433333333333334,
+      "text": "Las amplitudes alfa y beta pueden ser números complejos.",
+      "sha256": "e665efc964099918bd68669f5ca78f7ff6f9d81629bd813753909c69e0b7548b"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 590,
+      "last_frame_exclusive": 667,
+      "voice_start_s": 19.726666666666667,
+      "voice_end_s": 22.10666666666667,
+      "text": "La norma del vector debe ser uno.",
+      "sha256": "19dd2831833d5cc6d3aeaa30d4aaa4cae08ac46630430834ca2c4228e8c7992b"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 667,
+      "last_frame_exclusive": 828,
+      "voice_start_s": 22.293333333333333,
+      "voice_end_s": 27.353333333333335,
+      "text": "Por ejemplo, raíz de tres sobre dos e i sobre dos son amplitudes válidas.",
+      "sha256": "a06d8d88926398aac196f500fa0e0814e35e134bcabef177187d7d4742dde1ff"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 828,
+      "last_frame_exclusive": 953,
+      "voice_start_s": 27.66,
+      "voice_end_s": 31.64,
+      "text": "Al medir en la base computacional, la probabilidad es el módulo al cuadrado.",
+      "sha256": "5fe6d7846fc5b78fba7a1a6dbb81e04859e121164736cffeb8ed453f7ac8ae28"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 953,
+      "last_frame_exclusive": 1094,
+      "voice_start_s": 31.826666666666664,
+      "voice_end_s": 36.36666666666667,
+      "text": "La probabilidad de obtener cero es del setenta y cinco por ciento.",
+      "sha256": "55e916b998b946becc6a16c91f6678dfc4135e82956adf304271cf9b8dde93b2"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1094,
+      "last_frame_exclusive": 1182,
+      "voice_start_s": 36.52666666666667,
+      "voice_end_s": 39.16666666666667,
+      "text": "La de obtener uno es del veinticinco por ciento.",
+      "sha256": "b0fecc894541e625d2b8abafdc305e9df43cf070f707102217205db203347f48"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1182,
+      "last_frame_exclusive": 1280,
+      "voice_start_s": 39.46,
+      "voice_end_s": 42.54,
+      "text": "Pero las probabilidades no describen por completo el estado.",
+      "sha256": "af86827157af64b58020ce8d5ab85eb75233f11e76bf06eb13dc66dabe803b39"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1280,
+      "last_frame_exclusive": 1366,
+      "voice_start_s": 42.72666666666667,
+      "voice_end_s": 45.406666666666666,
+      "text": "El signo relativo distingue más y menos:",
+      "sha256": "5660e35cdca61cca8f88782850edba26361783dd4acd8ea4e6313c5c51a1a908"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1366,
+      "last_frame_exclusive": 1531,
+      "voice_start_s": 45.593333333333334,
+      "voice_end_s": 50.81333333333333,
+      "text": "ambos dan mitad y mitad en Z, pero Hadamard permite diferenciarlos.",
+      "sha256": "772b41aba5c7e6e1bbd8be38b8a1de30f9381bef3527b060aa06ba12d8476bcf"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 84,
+      "lines": [
+        "¿Qué diferencia a un qubit",
+        "de un bit clásico?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 84,
+      "last_frame_exclusive": 181,
+      "lines": [
+        "Un bit clásico solo",
+        "puede valer cero o uno."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 181,
+      "last_frame_exclusive": 343,
+      "lines": [
+        "Un qubit puro, en cambio, se describe",
+        "por un vector de amplitudes complejas."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 343,
+      "last_frame_exclusive": 478,
+      "lines": [
+        "Escribimos ket cero y ket uno como",
+        "los vectores de la base computacional."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 478,
+      "last_frame_exclusive": 590,
+      "lines": [
+        "Las amplitudes alfa y beta",
+        "pueden ser números complejos."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 590,
+      "last_frame_exclusive": 667,
+      "lines": [
+        "La norma del vector debe ser uno."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 667,
+      "last_frame_exclusive": 828,
+      "lines": [
+        "Por ejemplo, raíz de tres sobre dos",
+        "e i sobre dos son amplitudes válidas."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 828,
+      "last_frame_exclusive": 953,
+      "lines": [
+        "Al medir en la base computacional,",
+        "la probabilidad es el módulo al cuadrado."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 953,
+      "last_frame_exclusive": 1094,
+      "lines": [
+        "La probabilidad de obtener cero",
+        "es del setenta y cinco por ciento."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1094,
+      "last_frame_exclusive": 1182,
+      "lines": [
+        "La de obtener uno es",
+        "del veinticinco por ciento."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1182,
+      "last_frame_exclusive": 1280,
+      "lines": [
+        "Pero las probabilidades no",
+        "describen por completo el estado."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1280,
+      "last_frame_exclusive": 1366,
+      "lines": [
+        "El signo relativo distingue más y menos:"
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1366,
+      "last_frame_exclusive": 1531,
+      "lines": [
+        "ambos dan mitad y mitad en Z,",
+        "pero Hadamard permite diferenciarlos."
+      ],
+      "cue": 13
+    }
+  ]
+}
