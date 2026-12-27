@@ -1,6 +1,6 @@
 # Catálogo de videos e itinerario de producción
 
-**Plan:** 68 lugares de video (37 publicados, 31 pendientes; EP046 retenido por duplicación potencial al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
+**Plan:** 68 lugares de video (38 publicados, 30 pendientes; EP046 retenido por duplicación potencial al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
 **Ciclo extraordinario 28/12 aprobado (no sustituye itinerario):** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. EP067 v1.0, EP068/EP069/CS026 v1.1 aprobados 27/12 17:07 AR; [auditoría teórica posterior PASS](REVISION_POST_APROBACION_GPU_20261227.md) con limitación GPU física. QA final pendiente. No usar anteriores.
 
@@ -20,7 +20,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo cerrado en ambas redes y Drive; cuatro piezas publicadas |
 | 7 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy → EP063 Cuántica y criptografía | CS024 | Cerrado, 4 videos + CS024 publicados y verificados; QA final/post-teoría PASS |
 | 7b | EP064 ML-KEM → EP065 ML-DSA → EP066 SLH-DSA | CS025 | Cerrado: EP064/065/066 y CS025 publicados en ambas redes y archivados, QA final/post-teoría PASS |
-| 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025 v3.1 y EP026 v3.0 cerrados; EP027 v3.1 y CS009 v3.1 en reserva QA final PASS; auditoría teórica posterior PASS. |
+| 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025 v3.1, EP026 v3.0 y EP027 v3.1 cerrados; CS009 v3.1 en reserva QA final PASS; auditoría teórica posterior PASS. |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
 | 9b (28/12) | EP067 CPU y GPU → EP068 CUDA Python → EP069 Benchmark CPU/GPU | CS026 | Aprobado visual y teóricamente; QA final pendiente |
 | 10 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
@@ -62,7 +62,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP024](../episodes/EP024/) | IA / matemáticas | IA y verificación formal | Enunciado, prueba, kernel y revisión | Publicado en ambas redes |
 | [EP025](../episodes/EP025/) | Ciberseguridad industrial | ICS | PLC, RTU, DCS, HMI, SCADA y proceso | v3.1 QA final y teoría posterior PASS; cerrado |
 | [EP026](../episodes/EP026/) | Ciberseguridad industrial | Segmentación industrial | Zonas, conductos y DMZ | v3.0 publicado espejo y Drive, QA final/post-teoría PASS |
-| [EP027](../episodes/EP027/) | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | v3.1 QA final PASS; reserva, turno 20:30 AR |
+| [EP027](../episodes/EP027/) | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | v3.1 publicado espejo y Drive, QA final/post-teoría PASS |
 | [EP028](../episodes/EP028/) | Ciberseguridad industrial | Safety vs. Security | Riesgos accidentales y deliberados | Fotogramas aprobados; producción final y QA pendientes |
 | [EP029](../episodes/EP029/) | Automatización / control | PID en PLC | Horno industrial simulado: mismo bloque PID integrado, con permiso por contactos y bobina en LD y condición IF equivalente en ST | Descartado temporalmente |
 | [EP030](../episodes/EP030/) | Control | Métodos de Ziegler–Nichols para la sintonización de PID | Dos métodos según Ogata, con ejemplos independientes: curva en S y tangente; lazo P (Ki=Kd=0), oscilación sostenida, Ku y Tu, cálculo posterior de ganancias PID. | Publicado en ambas redes |
