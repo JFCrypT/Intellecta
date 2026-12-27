@@ -138,9 +138,9 @@ Composición original instrumental Intellecta por síntesis procedural, 116 BPM,
 
 Composición original instrumental Intellecta, síntesis procedural 99 BPM, semilla 5319, sin grabaciones externas ni muestras. Intervalo 0–66,5667 s publicado, SHA-256 pista mezclada `5e7b8aff8eb0aac3ac8dd077cd000101e0d7e56a3c4dbede49283eb6d4df97cf`. Nivel voz:música 22 dB, mínimo por cue 19,39 dB; sin clipping. QA objetivo, no escucha humana ni CLAP/DNSMOS. No reutilizar. [QA](../episodes/EP053/produccion/QA_FINAL_EP053.md).
 
-## EP025 · Señal de Horizonte (reserva, no publicado)
+## EP025 · Señal de Horizonte (publicado)
 
-Composición original instrumental Intellecta, síntesis procedural 111 BPM, semilla 2526, sin muestras ni grabaciones externas. Intervalo reservado 0–68,0667 s, SHA-256 pista mezclada `778292043bf9127a907b700e5fde24f43d02dc7aa3bdc2c22c5a3d36ec90fe10`. Voz:música 22 dB; mínimo por cue 20,74 dB, −1,99 dBTP. QA objetivo, sin escucha humana ni CLAP/DNSMOS; no reutilizar. [QA](../episodes/EP025/produccion/QA_FINAL_EP025.md).
+Composición original instrumental Intellecta, síntesis procedural 111 BPM, semilla 2526, sin muestras ni grabaciones externas. Intervalo publicado 0–68,0667 s, SHA-256 pista mezclada `778292043bf9127a907b700e5fde24f43d02dc7aa3bdc2c22c5a3d36ec90fe10`. Voz:música 22 dB; mínimo por cue 20,74 dB, −1,99 dBTP. QA objetivo, sin escucha humana ni CLAP/DNSMOS; no reutilizar. [QA](../episodes/EP025/produccion/QA_FINAL_EP025.md).
 
 ## EP057 · Curva de Luz (mezcla breve retirada, no publicada)
 

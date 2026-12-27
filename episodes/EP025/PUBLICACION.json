@@ -1,0 +1,61 @@
+{
+  "episode": "EP025",
+  "version": "v3.1",
+  "status": "closed",
+  "published_date_ar": "2026-12-27",
+  "scheduled_at_ar": "2026-12-27T18:30:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/Dhd5x49PEES/",
+    "id": "Dhd5x49PEES",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-27T18:35:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724100087684615431",
+    "id": "7724100087684615431",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found after one Retry; Everyone verified after review",
+    "created_at_ar": "2026-12-27T18:33:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-27T18:35:00-03:00 (aprox.)"
+  },
+  "media": {
+    "filename": "EP025_FINAL_v3.1.mp4",
+    "sha256": "d810b7861d5456d3e7198f7428fbcae1cd4a7fddcd53f63643c8a2cbd9aa05d7",
+    "bytes": 2350729,
+    "duration_s": 68.06666666666666,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 2042
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 117,
+    "url": "https://drive.google.com/file/d/1gSsqGNFyvc51h6pfgXuUvD8RPpVVVPpj/view",
+    "folder_id": "1jzDQ9UdH7sXlxkcpx6X6d8yOY2qf0sx5"
+  },
+  "buffer": false,
+  "music": {
+    "title": "Señal de Horizonte",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 68.06666666666666,
+    "sha256_mixed_bed": "778292043bf9127a907b700e5fde24f43d02dc7aa3bdc2c22c5a3d36ec90fe10"
+  },
+  "theoretical_post_approval": "PASS",
+  "caption": "¿Cómo se controla un proceso industrial sin intervención constante?\n\nUn ICS mide, controla y supervisa procesos físicos. Del sensor al PLC, la válvula y el tanque: mirá cómo se cierra el lazo, qué distingue PLC, RTU, DCS, SCADA y HMI, y cómo el modelo Purdue organiza las funciones desde campo hasta empresa.\n\n¿Cuál de estas capas conocés mejor? Guardalo para repasar automatización industrial.\n\nMúsica: Señal de Horizonte, Intellecta\n\n#Intellecta #AutomatizaciónIndustrial #ICS #PLC #SistemasDeControl"
+}
