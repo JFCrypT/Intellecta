@@ -18,7 +18,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo cerrado en ambas redes y Drive; cuatro piezas publicadas |
 | 7 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy → EP063 Cuántica y criptografía | CS024 | Cerrado, 4 videos + CS024 publicados y verificados; QA final/post-teoría PASS |
 | 7b | EP064 ML-KEM → EP065 ML-DSA → EP066 SLH-DSA | CS025 | Fotogramas v1.1 aprobados; QA final y teoría posterior PASS; EP064/065/066/CS025 reserva |
-| 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025 y EP027 v3.1 aprobados y auditoría teórica PASS; remontaje pendiente. EP026 y CS009 reserva QA final y revisión teórica PASS. |
+| 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025 y EP027 v3.1 remontados QA final PASS; EP026 y CS009 reserva QA final PASS; auditoría teórica posterior PASS en toda la tanda. |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
 | 10 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
 | 11 | EP007 Descenso por gradiente → EP010 Método de Newton → EP011 Transformada de Laplace | CS012 | En espera de turno |
@@ -57,9 +57,9 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP022](../episodes/EP022/) | Ciberseguridad industrial | SCADA | Supervisión, alarmas, tendencias y consignas | Publicado en ambas redes |
 | [EP023](../episodes/EP023/) | Ciberseguridad industrial | Infraestructuras críticas | Servicios esenciales y dependencias | Publicado en ambas redes |
 | [EP024](../episodes/EP024/) | IA / matemáticas | IA y verificación formal | Enunciado, prueba, kernel y revisión | Publicado en ambas redes |
-| [EP025](../episodes/EP025/) | Ciberseguridad industrial | ICS | PLC, RTU, DCS, HMI, SCADA y proceso | QA final PASS; reserva, publicación 27/12 15:15 AR, tras cuántica |
-| [EP026](../episodes/EP026/) | Ciberseguridad industrial | Segmentación industrial | Zonas, conductos y DMZ | QA final PASS v3.0; reserva, no publicado |
-| [EP027](../episodes/EP027/) | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | QA final PASS v3.0; reserva, no publicado |
+| [EP025](../episodes/EP025/) | Ciberseguridad industrial | ICS | PLC, RTU, DCS, HMI, SCADA y proceso | v3.1 QA final PASS; reserva, turno 18:30 AR tras PQC |
+| [EP026](../episodes/EP026/) | Ciberseguridad industrial | Segmentación industrial | Zonas, conductos y DMZ | v3.0 QA final PASS; reserva, turno 19:30 AR |
+| [EP027](../episodes/EP027/) | Ciberseguridad industrial | Protocolos industriales | Modbus y OPC UA | v3.1 QA final PASS; reserva, turno 20:30 AR |
 | [EP028](../episodes/EP028/) | Ciberseguridad industrial | Safety vs. Security | Riesgos accidentales y deliberados | Fotogramas aprobados; producción final y QA pendientes |
 | [EP029](../episodes/EP029/) | Automatización / control | PID en PLC | Horno industrial simulado: mismo bloque PID integrado, con permiso por contactos y bobina en LD y condición IF equivalente en ST | Descartado temporalmente |
 | [EP030](../episodes/EP030/) | Control | Métodos de Ziegler–Nichols para la sintonización de PID | Dos métodos según Ogata, con ejemplos independientes: curva en S y tangente; lazo P (Ki=Kd=0), oscilación sostenida, Ku y Tu, cálculo posterior de ganancias PID. | Publicado en ambas redes |

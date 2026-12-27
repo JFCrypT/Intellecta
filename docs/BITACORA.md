@@ -466,3 +466,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 09:30 AR: EP062 Circuito de Bell v1.2 QA final PASS, 48,4667 s, 14/14 WAV/AAC, 5/5 fotogramas, teoría post-aprobación PASS; reserva privada exacta 2/2. CS009 cotejo directo con originales de cátedra recuperados en adenda. Próximo EP063; reserva 4/8, 42/90 cerradas.
 
 - 27/12 13:39 AR: CS024 v1.3 cerrado; ciclo cuántico 4+1 completo, espejo y Drive 109/109. Próximo EP064 a 14:30, 46/90 cerradas; reserva 6/8. Remontar EP025 y EP027 sin regenerar audio.
+
+- 27/12 13:43 AR: EP025/EP027 v3.1 remontados sin regenerar voces ni música. AAC y PCM idénticos, 6/6 PNG exactos por pieza, 12 cuadros revisados por pieza, 4/4 respaldos privados verificados. Todas las piezas de hoy final PASS; 8/8 reserva.
