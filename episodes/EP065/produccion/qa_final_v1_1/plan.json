@@ -1,0 +1,368 @@
+{
+  "duration_s": 70.66666666666667,
+  "frame_count": 2120,
+  "music_source_sections": [
+    {
+      "title": "Firma de Neón",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 6579,
+      "source_start_s": 0,
+      "source_end_s": 70.66666666666667
+    }
+  ],
+  "active_ratio_dB": 22.000003814697266,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 95,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.04,
+      "text": "¿Cómo firmar un documento frente a la amenaza cuántica?",
+      "sha256": "b68472f6e9ae0e5221a25cdcecd285ce37235d23ad99051d279b780e1ec880d3"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 95,
+      "last_frame_exclusive": 247,
+      "voice_start_s": 3.2266666666666666,
+      "voice_end_s": 8.126666666666667,
+      "text": "Este mecanismo deriva de Dilithium y está normalizado en el estándar doscientos cuatro.",
+      "sha256": "75ec5d95b668fc04615554235d160489e0dd1a5a551e0721e0d0e7231433c7b9"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 247,
+      "last_frame_exclusive": 363,
+      "voice_start_s": 8.293333333333333,
+      "voice_end_s": 11.873333333333333,
+      "text": "No oculta el mensaje: permite validar su integridad y la firma.",
+      "sha256": "c28da9ab0bd9851c3e5f0adc219cfd5d6f66d9b3381230b39105ce480580092d"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 363,
+      "last_frame_exclusive": 459,
+      "voice_start_s": 12.16,
+      "voice_end_s": 15.2,
+      "text": "Se apoya en problemas matemáticos de retículas modulares.",
+      "sha256": "b995a00d33425fa84d7abfe5017f813f4d1a8d270af26537df99a5a14e792ca4"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 459,
+      "last_frame_exclusive": 625,
+      "voice_start_s": 15.360000000000001,
+      "voice_end_s": 20.72,
+      "text": "Está relacionado con el aprendizaje con errores sobre módulos y con la búsqueda de relaciones cortas.",
+      "sha256": "430386b155efec7fefbcdcb73cea150778f3c69850635a60e6ab1d54f2e484fb"
+    },
+    {
+      "cue": 6,
+      "scene": 2,
+      "first_frame": 625,
+      "last_frame_exclusive": 759,
+      "voice_start_s": 20.89333333333333,
+      "voice_end_s": 25.19333333333333,
+      "text": "Este último problema busca relaciones no nulas que satisfagan una ecuación modular.",
+      "sha256": "26c5b5483fff6f104b7267e685fcd7de640609a34e1dbb45ec33f773368de452"
+    },
+    {
+      "cue": 7,
+      "scene": 2,
+      "first_frame": 759,
+      "last_frame_exclusive": 882,
+      "voice_start_s": 25.36,
+      "voice_end_s": 29.18,
+      "text": "La ilustración bidimensional no representa los parámetros reales.",
+      "sha256": "41c180c883ef46e0e66c5994d914e3c324757e595a332dd0886235042d3b6e66"
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 882,
+      "last_frame_exclusive": 1005,
+      "voice_start_s": 29.459999999999997,
+      "voice_end_s": 33.4,
+      "text": "El firmante genera un vector de enmascaramiento y un compromiso.",
+      "sha256": "09d4276d133adaf03485ec1076828d8ab1e82ba9b0c902b1587386ce7092bd03"
+    },
+    {
+      "cue": 9,
+      "scene": 3,
+      "first_frame": 1005,
+      "last_frame_exclusive": 1127,
+      "voice_start_s": 33.56,
+      "voice_end_s": 37.44,
+      "text": "El hash vincula el compromiso con el mensaje y genera un desafío.",
+      "sha256": "6f8d525c1659cf07198151478bca082e64536c1af07b4a7d2a87d839a74763d6"
+    },
+    {
+      "cue": 10,
+      "scene": 3,
+      "first_frame": 1127,
+      "last_frame_exclusive": 1246,
+      "voice_start_s": 37.62666666666667,
+      "voice_end_s": 41.406666666666666,
+      "text": "La respuesta combina el enmascaramiento con parte del secreto.",
+      "sha256": "48abc3f397443eda9717724b9c156aff540c69ac9af0d0c6ee715315a4a2d178"
+    },
+    {
+      "cue": 11,
+      "scene": 3,
+      "first_frame": 1246,
+      "last_frame_exclusive": 1334,
+      "voice_start_s": 41.593333333333334,
+      "voice_end_s": 44.233333333333334,
+      "text": "Se descartan respuestas que no cumplan las cotas.",
+      "sha256": "dc3af0b57e24264772c5f1f99dca3a3c949f7a73ec05c4130ed43140302a60d8"
+    },
+    {
+      "cue": 12,
+      "scene": 4,
+      "first_frame": 1334,
+      "last_frame_exclusive": 1451,
+      "voice_start_s": 44.52666666666667,
+      "voice_end_s": 48.24666666666667,
+      "text": "El verificador usa la clave pública, el mensaje y la firma.",
+      "sha256": "7773d05da036c07d112594643afa73c94b48297348ef88d3b77e94bbe4cbce2c"
+    },
+    {
+      "cue": 13,
+      "scene": 4,
+      "first_frame": 1451,
+      "last_frame_exclusive": 1587,
+      "voice_start_s": 48.42666666666667,
+      "voice_end_s": 52.78666666666667,
+      "text": "Reconstruye información del compromiso y comprueba el desafío y las cotas.",
+      "sha256": "20be629195e908439d0c15df36c7936645c7cfa291c81cd58991d0edc92772f7"
+    },
+    {
+      "cue": 14,
+      "scene": 4,
+      "first_frame": 1587,
+      "last_frame_exclusive": 1734,
+      "voice_start_s": 52.96,
+      "voice_end_s": 57.58,
+      "text": "El resultado es aceptar o rechazar. No recupera la clave privada.",
+      "sha256": "20bd323571dfa16024110884380b561471d2a47733ef23bcb7518fd1c8484eef"
+    },
+    {
+      "cue": 15,
+      "scene": 5,
+      "first_frame": 1734,
+      "last_frame_exclusive": 1873,
+      "voice_start_s": 57.86,
+      "voice_end_s": 61.959999999999994,
+      "text": "El primer conjunto de parámetros tiene una clave pública de mil trescientos doce bytes.",
+      "sha256": "e7169c8678e12217a96b420a12aebc992a11c7531787e5a17882cd6e4db6747f"
+    },
+    {
+      "cue": 16,
+      "scene": 5,
+      "first_frame": 1873,
+      "last_frame_exclusive": 1967,
+      "voice_start_s": 62.49333333333333,
+      "voice_end_s": 65.45333333333333,
+      "text": "La firma tiene dos mil cuatrocientos veinte bytes.",
+      "sha256": "f5e8040786804dc7f93411959f0282d8596f3ffb26a764e1d462edc3bccb11fc"
+    },
+    {
+      "cue": 17,
+      "scene": 5,
+      "first_frame": 1967,
+      "last_frame_exclusive": 2120,
+      "voice_start_s": 65.62666666666667,
+      "voice_end_s": 70.42666666666666,
+      "text": "Puede usarse en firmware o documentos, con una clave pública autenticada.",
+      "sha256": "e91a85e1edf6caf2bde73c4321346405a774c3cf691464f1d37b4dd98291e6b6"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 95,
+      "lines": [
+        "¿Cómo firmar un documento",
+        "frente a la amenaza cuántica?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 95,
+      "last_frame_exclusive": 167,
+      "lines": [
+        "Este mecanismo deriva de Dilithium y está"
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 167,
+      "last_frame_exclusive": 247,
+      "lines": [
+        "normalizado en el estándar",
+        "doscientos cuatro."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 247,
+      "last_frame_exclusive": 363,
+      "lines": [
+        "No oculta el mensaje:",
+        "permite validar su integridad y la firma."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 363,
+      "last_frame_exclusive": 459,
+      "lines": [
+        "Se apoya en problemas matemáticos",
+        "de retículas modulares."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 459,
+      "last_frame_exclusive": 537,
+      "lines": [
+        "Está relacionado",
+        "con el aprendizaje con errores"
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 537,
+      "last_frame_exclusive": 625,
+      "lines": [
+        "sobre módulos y con la búsqueda",
+        "de relaciones cortas."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 625,
+      "last_frame_exclusive": 759,
+      "lines": [
+        "Este último problema busca relaciones no",
+        "nulas que satisfagan una ecuación modular."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 759,
+      "last_frame_exclusive": 882,
+      "lines": [
+        "La ilustración bidimensional no",
+        "representa los parámetros reales."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 882,
+      "last_frame_exclusive": 1005,
+      "lines": [
+        "El firmante genera un vector",
+        "de enmascaramiento y un compromiso."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1005,
+      "last_frame_exclusive": 1127,
+      "lines": [
+        "El hash vincula el compromiso",
+        "con el mensaje y genera un desafío."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1127,
+      "last_frame_exclusive": 1246,
+      "lines": [
+        "La respuesta combina el enmascaramiento",
+        "con parte del secreto."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1246,
+      "last_frame_exclusive": 1334,
+      "lines": [
+        "Se descartan respuestas",
+        "que no cumplan las cotas."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1334,
+      "last_frame_exclusive": 1451,
+      "lines": [
+        "El verificador usa la clave pública,",
+        "el mensaje y la firma."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1451,
+      "last_frame_exclusive": 1587,
+      "lines": [
+        "Reconstruye información del compromiso",
+        "y comprueba el desafío y las cotas."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1587,
+      "last_frame_exclusive": 1734,
+      "lines": [
+        "El resultado es aceptar o rechazar.",
+        "No recupera la clave privada."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1734,
+      "last_frame_exclusive": 1795,
+      "lines": [
+        "El primer conjunto de parámetros tiene"
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1795,
+      "last_frame_exclusive": 1873,
+      "lines": [
+        "una clave pública de mil",
+        "trescientos doce bytes."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1873,
+      "last_frame_exclusive": 1967,
+      "lines": [
+        "La firma tiene dos mil",
+        "cuatrocientos veinte bytes."
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 1967,
+      "last_frame_exclusive": 2120,
+      "lines": [
+        "Puede usarse en firmware o documentos,",
+        "con una clave pública autenticada."
+      ],
+      "cue": 17
+    }
+  ]
+}

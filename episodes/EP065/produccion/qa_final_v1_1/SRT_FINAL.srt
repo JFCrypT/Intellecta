@@ -1,0 +1,97 @@
+1
+00:00:00,000 --> 00:00:03,167
+¿Cómo firmar un documento
+frente a la amenaza cuántica?
+
+2
+00:00:03,167 --> 00:00:05,567
+Este mecanismo deriva de Dilithium y está
+
+3
+00:00:05,567 --> 00:00:08,233
+normalizado en el estándar
+doscientos cuatro.
+
+4
+00:00:08,233 --> 00:00:12,100
+No oculta el mensaje:
+permite validar su integridad y la firma.
+
+5
+00:00:12,100 --> 00:00:15,300
+Se apoya en problemas matemáticos
+de retículas modulares.
+
+6
+00:00:15,300 --> 00:00:17,900
+Está relacionado
+con el aprendizaje con errores
+
+7
+00:00:17,900 --> 00:00:20,833
+sobre módulos y con la búsqueda
+de relaciones cortas.
+
+8
+00:00:20,833 --> 00:00:25,300
+Este último problema busca relaciones no
+nulas que satisfagan una ecuación modular.
+
+9
+00:00:25,300 --> 00:00:29,400
+La ilustración bidimensional no
+representa los parámetros reales.
+
+10
+00:00:29,400 --> 00:00:33,500
+El firmante genera un vector
+de enmascaramiento y un compromiso.
+
+11
+00:00:33,500 --> 00:00:37,567
+El hash vincula el compromiso
+con el mensaje y genera un desafío.
+
+12
+00:00:37,567 --> 00:00:41,533
+La respuesta combina el enmascaramiento
+con parte del secreto.
+
+13
+00:00:41,533 --> 00:00:44,467
+Se descartan respuestas
+que no cumplan las cotas.
+
+14
+00:00:44,467 --> 00:00:48,367
+El verificador usa la clave pública,
+el mensaje y la firma.
+
+15
+00:00:48,367 --> 00:00:52,900
+Reconstruye información del compromiso
+y comprueba el desafío y las cotas.
+
+16
+00:00:52,900 --> 00:00:57,800
+El resultado es aceptar o rechazar.
+No recupera la clave privada.
+
+17
+00:00:57,800 --> 00:00:59,833
+El primer conjunto de parámetros tiene
+
+18
+00:00:59,833 --> 00:01:02,433
+una clave pública de mil
+trescientos doce bytes.
+
+19
+00:01:02,433 --> 00:01:05,567
+La firma tiene dos mil
+cuatrocientos veinte bytes.
+
+20
+00:01:05,567 --> 00:01:10,667
+Puede usarse en firmware o documentos,
+con una clave pública autenticada.
