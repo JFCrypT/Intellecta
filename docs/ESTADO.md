@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 13:39 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **27/12/2026, 13:43 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -10,10 +10,11 @@ Corte de verificación: **27/12/2026, 13:39 AR**. El lanzamiento inaugural ya es
 
 ## Producción y distribución vigente
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. Todas las 13 piezas aprobadas visualmente, revisión teórica posterior PASS; ninguna se publica sin QA audiovisual/gráfico final, reserva recuperable, espejo y archivo.
-- Reserva publicable actual **6/8**: EP064 v1.1, EP065 v1.1, EP066 v1.1, CS025 v1.1, EP026 v3.0 y CS009 v3.1. EP025/027 nuevas revisiones v3.1 aprobadas y auditoría PASS; remontaje pendiente. PQC íntegro listo; siguientes remontes EP025 y EP027 condicionados al límite de reserva. EP046 lugar futuro retenido por posible duplicado ML-KEM.
+- Reserva publicable actual **8/8**: EP064 v1.1, EP065 v1.1, EP066 v1.1, CS025 v1.1, EP025 v3.1, EP026 v3.0, EP027 v3.1 y CS009 v3.1. Todos con QA final y auditoría teórica posterior PASS; no producir reserva adicional hasta liberar cupo. EP046 lugar futuro retenido por posible duplicado ML-KEM.
 - Drive 109/109, 32 MP4 +77 PNG de 14 fichas, privacidad confirmada. Ciclos FEM, linealización y cuántica cerrados.
 
 ## Pieza activa y siguiente ciclo
+- **27/12 13:43 AR — EP025/EP027 v3.1 RESERVA:** remontaje visual Purdue triangular y distinción EngineeringUnits propiedad, respectivamente. 6/6 PNG exactos en cada uno, 12 cuadros decodificados por episodio revisados, 68,0667/71,5667 s, audio AAC y PCM bit-idénticos al validado v3.0, 14/14 y 15/15 WAV/AAC originales (sin resíntesis), teoría post-aprobación PASS, respaldo privado 4/4 exacto. Turnos 18:30/20:30, tras PQC según orden. Todas las 13 piezas del día con QA final y teoría posterior PASS. 46/90 cerradas, reserva 8/8; próxima EP064 14:30.
 - **27/12/2026, 13:39 AR — CS024 Computación cuántica CERRADO:** v1.3 cinco PNG aprobados exactos, teoría posterior y QA final PASS, sin música. [Instagram](https://www.instagram.com/p/DhdX0MRRFhZ/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724023621416439060) públicos, 47 posts por perfil incl. bienvenida; un envío por red, caption espejo. TikTok IA activada, Everyone tras revisión; IG carrusel de cinco páginas verificado pese al error posterior de MBS (no se reenvió). [Drive](https://drive.google.com/drive/folders/1MQXLH0y7SnOwNCxykz3uMnl8TrI7vuFU) 5/5 SHA/bytes exactos, índice 109/109 (32 MP4 y 77 PNG de 14 fichas). Ciclo cuántico 4+1 completo; 46/90 cerradas, reserva 6/8, próximo EP064 14:30 AR. [Recibo](../cheatsheets/CS024/PUBLICACION.json).
 - **27/12 13:17 AR — EP066 v1.1 SLH-DSA y CS025 v1.1 RESERVA:** EP066 70,0333 s, 18/18 WAV/AAC y 5/5 escenas, FIPS205 teoría posterior PASS; tamaños 7856/17088/32 B exactos; Raíz Luminosa original, copias 2/2 exactas. CS025 cuatro PNG RGB 1080×1350 exactos, teoría posterior y QA final PASS, sin música, copias 4/4 recuperadas. Turnos 16:30 y 17:30 tras cierre previo. 45/90 cerradas, reserva 7/8. Próximo envío CS024 13:30.
 - **27/12 12:48 AR — EP065 v1.1 ML-DSA RESERVA:** 70,6667 s, 17/17 WAV/AAC y 5/5 escenas; cotejo FIPS204/ePrint, teoría posterior PASS; tamaños ML-DSA-44 1312 y 2420 B exactos. Pista Firma de Neón original; copia privada 2/2 exacta. Turno 15:30 después EP064 cerrado. 45/90 cerradas, reserva 5/8. Próxima producción EP066.

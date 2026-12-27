@@ -8,3 +8,5 @@
 - Regresión de repositorio: 145/148 PASS, 3 omitidas, fuentes Inter configuradas. Sin medios de episodios en Git ni gastos.
 
 **Actualización de calendario (27/12, 01:14 AR):** por instrucción del propietario, la publicación se desplaza a las 17:15 AR del 27/12, después del ciclo cuántico completo y del prefijo ICS correspondiente. QA, versión y medios intactos.
+
+**27/12, 13:43 AR:** esta versión v3.0 quedó retenida y sustituida por [v3.1 QA final PASS](QA_FINAL_v3.1.md). No publicar v3.0.
