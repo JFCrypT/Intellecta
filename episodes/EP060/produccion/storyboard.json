@@ -1,7 +1,7 @@
 {
   "episode": "EP060",
-  "version": "v1.1",
-  "status": "QA_FINAL_PASS_RESERVE",
+  "version": "v1.2",
+  "status": "HOLD_TYPOGRAPHIC_REVISION",
   "target_seconds": 60,
   "scenes": [
     {
@@ -30,6 +30,14 @@
     },
     {
       "scene": 4,
+      "title": "Esfera de Bloch",
+      "definition": "Un qubit puro, sin su fase global, se representa por un punto de la superficie de una esfera unitaria.",
+      "formula": "|\\psi\\rangle=\\cos(\\theta/2)|0\\rangle+e^{i\\phi}\\sin(\\theta/2)|1\\rangle",
+      "application": "Ejemplo anterior: θ=π/3 y φ=π/2. El ángulo θ fija las probabilidades en Z; φ es la fase relativa.",
+      "voiceover": "La esfera de Bloch representa geométricamente un qubit puro, sin su fase global. El ángulo theta se mide desde el eje zeta, y fi en el plano ecuatorial. En el ejemplo anterior, theta vale pi sobre tres y fi pi sobre dos. Theta determina las probabilidades en la base computacional, y fi expresa la fase relativa."
+    },
+    {
+      "scene": 5,
       "title": "Regla de Born",
       "definition": "Al medir en la base Z, el módulo cuadrado de cada amplitud determina su probabilidad.",
       "formula": "P(0)=|\\alpha|^2,\\quad P(1)=|\\beta|^2",
@@ -37,7 +45,7 @@
       "voiceover": "Al medir en la base computacional, la probabilidad es el módulo al cuadrado. En el ejemplo obtenemos cero con setenta y cinco por ciento de probabilidad y uno con veinticinco."
     },
     {
-      "scene": 5,
+      "scene": 6,
       "title": "Misma probabilidad, distinta fase",
       "definition": "Dos estados con igual probabilidad en Z pueden responder distinto a otra operación.",
       "formula": "|\\pm\\rangle=(|0\\rangle\\pm|1\\rangle)/\\sqrt{2}",

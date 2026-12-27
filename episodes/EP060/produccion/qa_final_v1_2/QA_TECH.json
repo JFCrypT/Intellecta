@@ -1,0 +1,129 @@
+{
+  "duration_s": 72.0,
+  "frame_count": 2160,
+  "bytes": 2382323,
+  "sha256": "0836c839d97e26ed93e720e04d477ee892e655ea96db1ecd85d97ac3ae27ccc4",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22.0,
+  "loudness": {
+    "input_i": "-20.09",
+    "input_tp": "-1.85",
+    "input_lra": "2.90",
+    "input_thresh": "-30.44",
+    "output_i": "-16.72",
+    "output_tp": "-1.50",
+    "output_lra": "2.50",
+    "output_thresh": "-27.03",
+    "normalization_type": "dynamic",
+    "target_offset": "0.72"
+  },
+  "max_cps": 18.367346938775512,
+  "min_cue_sec": 2.566666666666667,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999173387655426
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999651626308609
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999743216150127
+    },
+    {
+      "cue": 4,
+      "correlation": 0.9999523178812728
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999395501168442
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999836986151186
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999303804154569
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999326172797877
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999806829343232
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999243136406637
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999186481789741
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999444052811799
+    },
+    {
+      "cue": 13,
+      "correlation": 0.9999608122434824
+    },
+    {
+      "cue": 14,
+      "correlation": 0.9999475044709344
+    },
+    {
+      "cue": 15,
+      "correlation": 0.9999575573817417
+    },
+    {
+      "cue": 16,
+      "correlation": 0.9999298339698205
+    },
+    {
+      "cue": 17,
+      "correlation": 0.9999572445535198
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "f2a738c9670a051732e45cb4c97c6752a1220dd1100a0a64d0dd4b6171527ac7",
+      "decoded_mae": 1.1868294477462769
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "3d5002b0ea903c4fc21cad8c34878e5cb46bb2a182c7e035967c825ef1fa241e",
+      "decoded_mae": 0.8560847043991089
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "4d4a99bb572c98e44ee34424175ea5abc38e6172ef0d857203117e40812e99f5",
+      "decoded_mae": 1.167140245437622
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "2580a262887d447f357b747a7667978c629b28502b4bb9ee8fead7af16a6757a",
+      "decoded_mae": 1.055746078491211
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "73d2f43bb2731c79f44a4c3cb5e23b1c9c140f9190870bc11678d80b3297b6d6",
+      "decoded_mae": 0.9698241353034973
+    },
+    {
+      "scene": 6,
+      "approved_sha256": "07aec0c5f46b812dec1c9faaba4138ca298f52c3bd389f2e639424213abc6b38",
+      "decoded_mae": 1.2392823696136475
+    }
+  ],
+  "asr_verified": 17,
+  "asr_total": 17,
+  "status": "PASS",
+  "visual_review": "12 fotogramas decodificados revisados, 6/6 finales exactos respecto de aprobación; sin cortes en Bloch y leyendas. Sin escucha humana; QA objetiva.",
+  "theoretical_post_approval": "PASS, 1000 estados y fuentes IBM/MIT; revisión por escena documentada."
+}

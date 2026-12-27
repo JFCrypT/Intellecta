@@ -1,6 +1,6 @@
 # Catálogo de cheat sheets
 
-24 fichas de consulta (13 publicadas, 11 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
+25 fichas de consulta (13 publicadas, 12 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
 
 | ID | Tema | Alcance | Estado |
 |---|---|---|---|
@@ -27,7 +27,9 @@
 | [CS021](../cheatsheets/CS021/QA_FINAL_CS021.md) | Método de elementos finitos (FEM) | Forma débil, base P1, matriz y carga, ensamblaje, barra axial, conducción y convergencia; 4 láminas v1.0 aprobadas; QA final PASS; cierre del ciclo EP051→EP052→EP053. | Publicado en ambas redes y archivado, 4/4 PNG sin música |
 | [CS022](AUTOVALORES_CICLO_20261225.md) | Autovalores, autovectores y rotación de cónicas | 5 láminas: definiciones, ecuación característica, cálculo y diagonalización, transformación de ejes, ejemplos y comparación gráfica de elipse, hipérbola y parábola. | Aprobado visualmente; QA final y publicación en su turno |
 | [CS023](../cheatsheets/CS023/) | Linealización de sistemas | Taylor, Jacobianos A/B/C/D, ejemplo, estabilidad local y límites | Cuatro láminas v1.0 aprobadas exactas, QA final PASS, publicadas y archivadas sin música |
-| [CS024](../cheatsheets/CS024/) | Computación cuántica | Dirac, Born, X/H/CNOT y Bell | Cuatro láminas v1.1 aprobadas; propuesta v1.2 de cinco láminas (Bloch) pendiente aprobación; QA teórica PASS |
+| [CS024](../cheatsheets/CS024/) | Computación cuántica | Dirac, Born, X/H/CNOT y Bell | Cinco láminas v1.2 aprobadas, retenidas por corrección tipográfica de notación Dirac |
+
+| [CS025](../cheatsheets/CS025/) | Criptografía poscuántica | FIPS 203/204/205, roles, parámetros y migración | Aprobada visualmente v1.1, revisión posterior pendiente |
 
 ## Orden pendiente
-CS024 → CS009 → CS010 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.
+CS024 → CS025 → CS009 → CS010 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.

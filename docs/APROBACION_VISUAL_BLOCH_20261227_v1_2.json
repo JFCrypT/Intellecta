@@ -1,0 +1,133 @@
+{
+  "version": "v1.2",
+  "state": "aprobado_visual_propietario",
+  "frames": [
+    {
+      "id": "EP060",
+      "scene": 1,
+      "file": "EP060_v1.2_01.png",
+      "sha256": "f2a738c9670a051732e45cb4c97c6752a1220dd1100a0a64d0dd4b6171527ac7",
+      "bytes": 148551
+    },
+    {
+      "id": "EP060",
+      "scene": 2,
+      "file": "EP060_v1.2_02.png",
+      "sha256": "3d5002b0ea903c4fc21cad8c34878e5cb46bb2a182c7e035967c825ef1fa241e",
+      "bytes": 116117
+    },
+    {
+      "id": "EP060",
+      "scene": 3,
+      "file": "EP060_v1.2_03.png",
+      "sha256": "4d4a99bb572c98e44ee34424175ea5abc38e6172ef0d857203117e40812e99f5",
+      "bytes": 125884
+    },
+    {
+      "id": "EP060",
+      "scene": 4,
+      "file": "EP060_v1.2_04.png",
+      "sha256": "2580a262887d447f357b747a7667978c629b28502b4bb9ee8fead7af16a6757a",
+      "bytes": 245310
+    },
+    {
+      "id": "EP060",
+      "scene": 5,
+      "file": "EP060_v1.2_05.png",
+      "sha256": "73d2f43bb2731c79f44a4c3cb5e23b1c9c140f9190870bc11678d80b3297b6d6",
+      "bytes": 118415
+    },
+    {
+      "id": "EP060",
+      "scene": 6,
+      "file": "EP060_v1.2_06.png",
+      "sha256": "07aec0c5f46b812dec1c9faaba4138ca298f52c3bd389f2e639424213abc6b38",
+      "bytes": 150585
+    },
+    {
+      "id": "CS024",
+      "scene": 1,
+      "file": "CS024_01.png",
+      "sha256": "338fdce7a25cab4855aadc39d9a6d2dd99a5425aaee2c484f7157cf454b69eef",
+      "bytes": 82890
+    },
+    {
+      "id": "CS024",
+      "scene": 2,
+      "file": "CS024_02.png",
+      "sha256": "832a3d0ea336ccddc4c760302f61baa9d15c8d74e828e22a4ebb95d0b44a4e63",
+      "bytes": 159353
+    },
+    {
+      "id": "CS024",
+      "scene": 3,
+      "file": "CS024_03.png",
+      "sha256": "bdddea91e1aaa22e90d34bdc429982664cf0d19c2107c5daf1805cfdbfa73c72",
+      "bytes": 109238
+    },
+    {
+      "id": "CS024",
+      "scene": 4,
+      "file": "CS024_04.png",
+      "sha256": "ecbde4f6484e5485d46a2ceab62cdd92ecb60de472712c11463247baa6fa0f45",
+      "bytes": 72240
+    },
+    {
+      "id": "CS024",
+      "scene": 5,
+      "file": "CS024_05.png",
+      "sha256": "6704c990091ea9f37a8de070e3723d0b701d4764fed8a8a63ff15b3de0a154cc",
+      "bytes": 102795
+    }
+  ],
+  "QA": {
+    "cases": 500,
+    "max_pauli_error": 3.3306690738754696e-16,
+    "example_bloch": [
+      5.302876193624534e-17,
+      0.8660254037844386,
+      0.5000000000000001
+    ],
+    "example_born": [
+      0.7500000000000001,
+      0.24999999999999994
+    ],
+    "prior_checks": {
+      "unitarity": "X, H, CNOT PASS",
+      "normalization": 0.9999999999999999,
+      "born": [
+        0.7499999999999999,
+        0.25
+      ],
+      "bell_real": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865475
+      ],
+      "bell_imag": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "probabilities": [
+        0.4999999999999999,
+        0.0,
+        0.0,
+        0.4999999999999999
+      ],
+      "schmidt_rank": 2,
+      "reduced_density": "I/2 both"
+    }
+  },
+  "approval": {
+    "date_ar": "2026-12-27 08:27",
+    "version": "v1.2",
+    "scope": [
+      "EP060",
+      "CS024"
+    ],
+    "decision": "José respondió ok a la pregunta de aprobación conjunta de video y ficha; revisión Bloch aprobada."
+  }
+}

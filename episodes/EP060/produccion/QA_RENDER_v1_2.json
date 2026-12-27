@@ -1,0 +1,46 @@
+{
+  "frames": [
+    {
+      "id": "EP060",
+      "scene": 1,
+      "file": "EP060_v1.2_01.png",
+      "sha256": "f2a738c9670a051732e45cb4c97c6752a1220dd1100a0a64d0dd4b6171527ac7",
+      "bytes": 148551
+    },
+    {
+      "id": "EP060",
+      "scene": 2,
+      "file": "EP060_v1.2_02.png",
+      "sha256": "3d5002b0ea903c4fc21cad8c34878e5cb46bb2a182c7e035967c825ef1fa241e",
+      "bytes": 116117
+    },
+    {
+      "id": "EP060",
+      "scene": 3,
+      "file": "EP060_v1.2_03.png",
+      "sha256": "4d4a99bb572c98e44ee34424175ea5abc38e6172ef0d857203117e40812e99f5",
+      "bytes": 125884
+    },
+    {
+      "id": "EP060",
+      "scene": 4,
+      "file": "EP060_v1.2_04.png",
+      "sha256": "2580a262887d447f357b747a7667978c629b28502b4bb9ee8fead7af16a6757a",
+      "bytes": 245310
+    },
+    {
+      "id": "EP060",
+      "scene": 5,
+      "file": "EP060_v1.2_05.png",
+      "sha256": "73d2f43bb2731c79f44a4c3cb5e23b1c9c140f9190870bc11678d80b3297b6d6",
+      "bytes": 118415
+    },
+    {
+      "id": "EP060",
+      "scene": 6,
+      "file": "EP060_v1.2_06.png",
+      "sha256": "07aec0c5f46b812dec1c9faaba4138ca298f52c3bd389f2e639424213abc6b38",
+      "bytes": 150585
+    }
+  ]
+}

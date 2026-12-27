@@ -1,0 +1,36 @@
+{
+  "frames": [
+    {
+      "id": "CS025",
+      "scene": 1,
+      "title": "Tres estándares poscuánticos",
+      "file": "CS025_01.png",
+      "sha256": "d61d9209f93284fe35a536b03b24f5081140ca710c78debf5a7a2f4100886de7",
+      "bytes": 107853
+    },
+    {
+      "id": "CS025",
+      "scene": 2,
+      "title": "ML-KEM: parámetros",
+      "file": "CS025_02.png",
+      "sha256": "54a519a6ebb061357e5123001b7f3f13a19ae4f23d7f66bf757b00cd2890361b",
+      "bytes": 157033
+    },
+    {
+      "id": "CS025",
+      "scene": 3,
+      "title": "ML-DSA y SLH-DSA",
+      "file": "CS025_03.png",
+      "sha256": "b9c4f331dbdf15b2f55564123c53625934ae1800bbbcc0fa4ab86b939d3eacf7",
+      "bytes": 102970
+    },
+    {
+      "id": "CS025",
+      "scene": 4,
+      "title": "Migrar con criterio",
+      "file": "CS025_04.png",
+      "sha256": "9211c65982b5f8daa9ed4791f029277f13ac3aeed6e4bc161a8599fdc384231c",
+      "bytes": 120237
+    }
+  ]
+}
