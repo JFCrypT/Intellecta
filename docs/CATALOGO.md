@@ -2,7 +2,7 @@
 
 **Plan:** 65 lugares de video (34 publicados, 31 pendientes; EP046 retenido por duplicación potencial al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
-**Propuesta extraordinaria 28/12 (sin contar hasta aprobar fotogramas y no sustituye el itinerario):** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. [QA previa](QA_PREPRODUCCION_GPU_v1.0.md).
+**Propuesta extraordinaria 28/12 (sin contar hasta aprobar fotogramas y no sustituye el itinerario):** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. [Auditoría previa v1.1](REVISION_TEORICA_GPU_v1.1.md): EP067 v1.0 intacto, EP068/EP069/CS026 v1.1, 7 ajustes; pendiente aprobación. No usar anteriores.
 
 ## Orden vigente (3 videos + 1 ficha; cuántica excepcional 4+1)
 

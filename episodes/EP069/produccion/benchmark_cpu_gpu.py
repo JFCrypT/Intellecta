@@ -3,6 +3,7 @@ Ejecutar en GPU NVIDIA con CUDA compatible. --cpu-only NO produce comparación.
 No usa datos privados; no promete un speedup determinado.
 """
 import argparse
+import os
 import json
 from statistics import median
 from time import perf_counter
@@ -35,12 +36,13 @@ def run(sizes, cpu_only, output):
     except ImportError:meta['blas']='threadpoolctl no instalado'
     cp=None
     if not cpu_only:
+        os.environ["CUPY_TF32"]="0"
         import cupy as cp
         if cp.cuda.runtime.getDeviceCount()==0:
             raise RuntimeError('No se detectó GPU CUDA; no se generan mediciones GPU.')
         device=cp.cuda.Device()
         props=cp.cuda.runtime.getDeviceProperties(device.id)
-        meta.update(gpu=props['name'].decode() if isinstance(props['name'],bytes) else props['name'],cupy=cp.__version__,cuda_runtime=cp.cuda.runtime.runtimeGetVersion(),cuda_driver=cp.cuda.runtime.driverGetVersion())
+        meta.update(cupy_tf32=os.environ["CUPY_TF32"],gpu=props['name'].decode() if isinstance(props['name'],bytes) else props['name'],cupy=cp.__version__,cuda_runtime=cp.cuda.runtime.runtimeGetVersion(),cuda_driver=cp.cuda.runtime.driverGetVersion())
     rows=[]
     for n in sizes:
         A=rng.random((n,n),dtype=np.float32)
@@ -53,14 +55,14 @@ def run(sizes, cpu_only, output):
                 Ag,Bg=cp.asarray(A),cp.asarray(B)
                 gpu_result,gpu_ms,gpu_samples=measure(lambda:Ag @ Bg,sync)
                 back=cp.asnumpy(gpu_result)
-                np.testing.assert_allclose(cpu_result,back,rtol=2e-4,atol=1e-3)
-                row.update(gpu_ms=gpu_ms,gpu_samples_ms=gpu_samples,speedup_calculation=cpu_ms/gpu_ms,max_abs_error=float(np.max(np.abs(cpu_result-back))))
+                np.testing.assert_allclose(back,cpu_result,rtol=2e-4,atol=1e-3,equal_nan=False)
+                row.update(gpu_timing_scope='host wall clock, synchronized, resident inputs',gpu_ms=gpu_ms,gpu_samples_ms=gpu_samples,speedup_calculation=cpu_ms/gpu_ms,max_abs_error=float(np.max(np.abs(cpu_result-back))))
                 del Ag,Bg,gpu_result,back
                 def full():
                     return cp.asnumpy(cp.asarray(A) @ cp.asarray(B))
                 total_result,total_ms,total_samples=measure(full,sync)
-                np.testing.assert_allclose(cpu_result,total_result,rtol=2e-4,atol=1e-3)
-                row.update(gpu_total_ms=total_ms,gpu_total_samples_ms=total_samples,speedup_total=cpu_ms/total_ms,total_max_abs_error=float(np.max(np.abs(cpu_result-total_result))))
+                np.testing.assert_allclose(total_result,cpu_result,rtol=2e-4,atol=1e-3,equal_nan=False)
+                row.update(total_timing_scope='host wall clock, H2D + matmul + D2H + overhead',gpu_total_ms=total_ms,gpu_total_samples_ms=total_samples,speedup_total=cpu_ms/total_ms,total_max_abs_error=float(np.max(np.abs(cpu_result-total_result))))
         rows.append(row)
         print(json.dumps(row,ensure_ascii=False))
     Path(output).write_text(json.dumps(dict(metadata=meta,results=rows),indent=2,ensure_ascii=False)+'\n')

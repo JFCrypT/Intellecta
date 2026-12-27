@@ -474,3 +474,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 15:40 AR: EP065 v1.1 ML-DSA cerrado espejo y Drive 111/111, QA final y teoría posterior PASS. 48/90 cerradas, reserva6/8; siguiente EP066 16:30 AR.
 
 - 27/12 16:05 AR: José pidió ciclo GPU extra el 28 y los mismos tiempos escalonados. EP067/68/69 y CS026 v1.0 (6+7+7+5 PNG; 25/25 exactos en ZIP y píxeles PDF recuperados) entregados para aprobación; código reproducible y CPU-only comprobados. Benchmark real externo Lykov et al. 2021; GPU propia no disponible. Excepción de 8 ventanas programadas; aprobación GPU pendiente, sin voz/MP4.
+
+- 27/12 16:17 AR: a pedido de José se completó auditoría teórica previa independiente 25/25 piezas GPU, 250 productos, 170 grillas, 40 tolerancias y 4 tamaños CPU FP32 vs FP64 PASS; kernel Numba-CUDA simulador CPU 10 casos + N1000 error 0, no ejecución física GPU. V1.1 corrige 7/25 imágenes (EP067 v1.0 intacta; EP068/EP069/CS026 v1.1), 18/25 idénticas; nueva aprobación solicitada, no sintetizar antes del visto bueno. Benchmark externo documentado.

@@ -1,0 +1,62 @@
+{
+  "version": "v1.1",
+  "status": "PENDING_APPROVAL",
+  "frames": [
+    {
+      "id": "EP068",
+      "scene": 1,
+      "title": "CUDA desde Python",
+      "file": "EP068_v1.1_01.png",
+      "sha256": "bf96ea18b42abdeda8250b1299b515958ed516e3acdf1f0c8375ff72ba6a15b7",
+      "bytes": 132979
+    },
+    {
+      "id": "EP068",
+      "scene": 2,
+      "title": "Prepará el entorno CUDA",
+      "file": "EP068_v1.1_02.png",
+      "sha256": "e24d3c3d53fe1c5b4f5a6abeeb0ab1534508aa127e82f32a7a5a2836174510b6",
+      "bytes": 213857
+    },
+    {
+      "id": "EP068",
+      "scene": 3,
+      "title": "El mismo cálculo en CPU y GPU",
+      "file": "EP068_v1.1_03.png",
+      "sha256": "3fc3fb6764de17e8654c62d4c27da6f294599560d6c5febcb3d3531d82680ced",
+      "bytes": 209429
+    },
+    {
+      "id": "EP068",
+      "scene": 4,
+      "title": "De RAM a VRAM y de regreso",
+      "file": "EP068_v1.1_04.png",
+      "sha256": "4f9ecb101ddfdb00b639c90d113c17f77c8f3fd444494d26e33693be88868204",
+      "bytes": 178185
+    },
+    {
+      "id": "EP068",
+      "scene": 5,
+      "title": "Creá tu propio kernel",
+      "file": "EP068_v1.1_05.png",
+      "sha256": "6572a6fa7fbfeed423ca2a0d548dbffb72a5ca8f7eef93b2c6a7550a6762aea3",
+      "bytes": 162319
+    },
+    {
+      "id": "EP068",
+      "scene": 6,
+      "title": "Lanzá el kernel desde el host",
+      "file": "EP068_v1.1_06.png",
+      "sha256": "a1ea537e6542991c2f690ce931c54cf8377f2712013046723b88d7a8de57b5a4",
+      "bytes": 234582
+    },
+    {
+      "id": "EP068",
+      "scene": 7,
+      "title": "Comprobá el resultado",
+      "file": "EP068_v1.1_07.png",
+      "sha256": "33c7608fade70c7bafab42a314f9a091c57fea4e074ad98a450f5f7d58e306fc",
+      "bytes": 225864
+    }
+  ]
+}

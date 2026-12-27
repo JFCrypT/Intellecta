@@ -17,3 +17,5 @@
 - Script completo de benchmark FP32 con entradas idénticas, warm-up (CPU, GPU, flujo completo), mediana de 7, sincronización explícita, verificación de error y reporte de hardware; compilación sintáctica PASS. Modo CPU-only ejecutado para 128/512/1024/2048 con siete mediciones cada una. Los tiempos de CPU-only son internos y no se comparan con la V100 del artículo.
 - Dot Cloud no dispone de GPU/driver (nvidia-smi/archivos de dispositivo ausentes); Google Colab muestra inicio de sesión requerido. No hay ejecución propia real de GPU por ahora; se entrega código reproducible y se cita el resultado real publicado. No presentar la salida de ejemplos GPU como observada: es salida esperada. La auditoría final posterior a aprobación debe declarar este límite.
 - Revisión visual de todos los fotogramas y las fichas; variación interna de contenido en cuadros de animación analizada por código. Sin audio ni publicación antes de aprobación específica.
+
+Revisión posterior de preproducción: [auditoría GPU v1.1](../../../docs/REVISION_TEORICA_GPU_v1.1.md). La versión v1.0 queda retirada; Numba-CUDA simulator prueba el kernel exacto en CPU, no ejecución física GPU.

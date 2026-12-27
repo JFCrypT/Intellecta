@@ -26,4 +26,4 @@ Para mil elementos elegimos doscientos cincuenta y seis hilos por bloque. Cuatro
 
 ## Escena 7: Comprobá el resultado
 
-Tras lanzar el kernel, copiamos el array de salida a RAM; esta copia espera el trabajo correspondiente. Comprobamos la salida frente a NumPy. Los resultados flotantes pueden diferir en el último bit, por eso usamos tolerancias.
+Tras lanzar el kernel, copiamos el array de salida a RAM; esta copia espera el trabajo correspondiente. Comprobamos la salida frente a NumPy. Para cada valor finito, el error absoluto debe ser menor o igual a la tolerancia absoluta más la tolerancia relativa por el módulo de la referencia CPU.

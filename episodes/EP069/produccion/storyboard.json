@@ -1,6 +1,6 @@
 {
   "episode": "EP069",
-  "version": "v1.0",
+  "version": "v1.1",
   "status": "PENDING_APPROVAL",
   "target_seconds": 100,
   "scenes": [
@@ -25,16 +25,16 @@
       "title": "Medí el tiempo correctamente",
       "definition": "Las operaciones GPU pueden ser asíncronas respecto a la CPU.",
       "formula": "t= t_{\\mathrm{fin}}-t_{\\mathrm{inicio}}",
-      "application": "Calentamiento, sincronización y mediana de 7 repeticiones. Medí por separado la transferencia.",
-      "voiceover": "El reloj de CPU no sabe cuándo termina una operación asíncrona de GPU. Sincronizamos antes y después de la medición, descartamos el calentamiento y repetimos siete veces. Medimos también el flujo completo."
+      "application": "Mediana de 7 repeticiones con datos residentes. Medí también el flujo completo.",
+      "voiceover": "El reloj de CPU no sabe cuándo termina una operación asíncrona de GPU. Sincronizamos antes y después de la medición, descartamos el calentamiento y repetimos siete veces. El reloj mide tiempo de pared con datos residentes, no solo tiempo interno del kernel. Medimos además el flujo completo."
     },
     {
       "scene": 4,
       "title": "Mediciones publicadas: 465 × 465",
       "definition": "Lykov et al. (2021), producto de matrices complex128 en NVIDIA DGX-2 / V100.",
-      "formula": "S=\\frac{t_{CPU}}{t_{GPU}}\\approx 50",
-      "application": "16 ms (NumPy CPU) frente a 0,3 ms (CuPy GPU); tiempos redondeados por los autores.",
-      "voiceover": "Un estudio de Lykov y colaboradores reportó dieciséis milisegundos con NumPy en CPU y cero coma tres milisegundos con CuPy en una V100 para matrices complejas de cuatrocientos sesenta y cinco por cuatrocientos sesenta y cinco. Los autores informan una aceleración cercana a cincuenta veces. Son mediciones publicadas, no nuestras."
+      "formula": "S=\\frac{16}{0.3}\\approx 53.3",
+      "application": "16 ms NumPy CPU / 0,3 ms CuPy GPU (redondeados): el estudio reporta ≈50×.",
+      "voiceover": "Un estudio de Lykov y colaboradores reportó dieciséis milisegundos con NumPy en CPU y cero coma tres milisegundos con CuPy en una V100 para matrices complejas de cuatrocientos sesenta y cinco por cuatrocientos sesenta y cinco. Con esos tiempos redondeados, la división da cincuenta y tres coma tres; los autores informan una aceleración cercana a cincuenta veces. Son mediciones publicadas, no nuestras."
     },
     {
       "scene": 5,
@@ -47,10 +47,10 @@
     {
       "scene": 6,
       "title": "Cómputo frente a tiempo total",
-      "definition": "Una GPU puede calcular más rápido y, aun así, perder al transferir datos.",
+      "definition": "En un flujo secuencial, sin solapamiento, sumamos sus tiempos parciales.",
       "formula": "t_{total}=t_{H\\to D}+t_{calculo}+t_{D\\to H}+t_{otros}",
-      "application": "Compará también el flujo extremo a extremo cuando los datos empiezan en RAM.",
-      "voiceover": "Distingamos el tiempo del cálculo con los arrays ya en la GPU del tiempo total con transferencias y gastos adicionales. Si necesitamos copiar de ida y vuelta cada vez, podemos perder toda la aceleración."
+      "application": "Medí el tiempo total de pared. Con solapamiento no se suman directamente las etapas.",
+      "voiceover": "Distinguimos el cálculo con arrays residentes del flujo completo. Si las etapas no se solapan, sus duraciones se suman; en presencia de solapamiento medimos directamente el tiempo total de pared. Si necesitamos copiar de ida y vuelta cada vez, podemos perder toda la aceleración."
     },
     {
       "scene": 7,
