@@ -93,7 +93,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP058](../episodes/EP058/) | Control | Jacobianos y espacio de estados | A, B, C, D, ejemplo de dos estados | QA final PASS, 76,33 s, publicado en ambas redes |
 | [EP059](../episodes/EP059/) | Control | Péndulo invertido: modelo local | Pivote fijo, seno, comparación de modelos y estabilidad | QA final PASS, 74,07 s, publicado en ambas redes |
 | [EP060](../episodes/EP060/) | Computación cuántica | Bit vs qubit | Amplitudes complejas, superposición y Born | v1.3 publicado y archivado, QA final y posterior PASS |
-| [EP061](../episodes/EP061/) | Computación cuántica | Compuertas X, H y CNOT | Matrices unitarias y orden temporal | v1.2 QA final y teoría posterior PASS, reserva; no publicado |
+| [EP061](../episodes/EP061/) | Computación cuántica | Compuertas X, H y CNOT | Matrices unitarias y orden temporal | v1.2 cerrado, [publicación](../episodes/EP061/PUBLICACION.json) |
 | [EP062](../episodes/EP062/) | Computación cuántica | Circuito de Bell y NumPy | H⊗I, CNOT, no separabilidad y medición | v1.2 QA final y revisión posterior PASS, reserva |
 | [EP063](../episodes/EP063/) | Computación cuántica / criptografía | Impacto de computación cuántica | Shor, Grover, RSA/DH/ECC, recursos, transición PQC | Aprobación visual 27/12 08:45; auditoría posterior pendiente |
 | [EP064](../episodes/EP064/) | Criptografía poscuántica | ML-KEM | Module-LWE, KeyGen/Encaps/Decaps, KDF/AEAD | Aprobación visual 27/12 08:45; auditoría posterior pendiente |

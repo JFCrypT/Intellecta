@@ -1,0 +1,59 @@
+{
+  "episode": "EP061",
+  "version": "v1.2",
+  "status": "closed",
+  "published_date_ar": "2026-12-27",
+  "scheduled_at_ar": "2026-12-27T10:15:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/DhdBd7OPgft/",
+    "id": "DhdBd7OPgft",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-27T10:22:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723973255555534087",
+    "id": "7723973255555534087",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found; Everyone verified after review",
+    "created_at_ar": "2026-12-27T10:21:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-27T10:22:00-03:00 (aprox.)"
+  },
+  "media": {
+    "filename": "EP061_Compuertas_Cuanticas_v1.2.mp4",
+    "sha256": "bda9e21b4e9ce08ea8e43bf2d60f11f32dda05c0c7d7cb7d29f9d46a0af491c1",
+    "bytes": 1696171,
+    "duration_s": 55.0,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 1650
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 102
+  },
+  "buffer": false,
+  "music": {
+    "title": "Transformación Estelar",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 55.0,
+    "sha256_mixed_bed": "d7f07cf3118f7bd933d9a7fafb1eab637acb06370265c9d13d2f2dbef8c5c34c"
+  },
+  "theoretical_post_approval": "PASS",
+  "caption": "¿Cómo se modifica un estado cuántico? X, Hadamard y CNOT son matrices unitarias. Mirá cómo actúan sobre los estados y por qué importa el orden. #Intellecta #ComputaciónCuántica #ÁlgebraLineal #Qubits #Ciencia\nMúsica: Transformación Estelar, Intellecta"
+}
