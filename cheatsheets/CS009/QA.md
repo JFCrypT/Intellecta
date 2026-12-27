@@ -18,3 +18,6 @@ Material de transitorios, pp.1–4 y ejercicio con ξ=1/4, 1, 4: nomenclatura ξ
 
 ## Auditoría teórica final v3.1
 p6: aclarar condiciones de régimen final y constancia de la excitación, R equivalente positiva finita, 0− antes de conmutar. Auditoría de KVL/KCL: matrices de estado de serie y paralelo, polos, energía, constantes de tiempo, gráficos, continuidad y reducciones Thévenin/Norton. 400 controles independientes de traza/determinante; 4+4+3 pruebas del verificador original. No se agregó alcance. Láminas revisadas visualmente, sin aprobación editorial ni medición física.
+
+## QA final de reserva, 27/12/2026
+Versión v3.1, 6/6 PNG RGB 1080×1350 coinciden SHA-256 y bytes con APROBACION_VISUAL.json. Reproducción del generador original con dependencias fijadas, inspección del mosaico final, seis láminas legibles. Verificador independiente: 4 casos EDO primer orden, 4 RLC escalón, 3 polos paralelo; más 400 controles de traza/determinante sobre matrices de estado serie y paralelo con parámetros positivos. Se preserva el segundo cotejo de material de curso y auditoría v3.1. QA PASS; carrusel silencioso, sin modificar placas. Reservado, no publicado ni en Drive definitivo. Publicación 27/12 14:15 AR solo tras cierre EP027.

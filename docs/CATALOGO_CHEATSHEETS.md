@@ -12,7 +12,7 @@
 | [CS006](../cheatsheets/CS006/) | PID y Ziegler–Nichols | Forma ideal/paralela; dos procedimientos, reglas separadas, unidades y límites. | Publicado |
 | [CS007](../cheatsheets/CS007/) | PLC: Ladder y ST | Contactos NO/NC, bobina, memoria, lógica booleana y equivalencias de ejemplo. | Publicado |
 | [CS008](../cheatsheets/CS008/) | Compuertas lógicas | Símbolo, expresión, tabla de verdad y operación: AND, OR, XOR, NOT y complementarias. | Publicado |
-| [CS009](../cheatsheets/CS009/) | Circuitos RC, RL y RLC | Ecuaciones, constantes de tiempo, respuesta temporal y criterios de amortiguamiento. | Aprobado visualmente; QA final y publicación en su turno |
+| [CS009](../cheatsheets/CS009/) | Circuitos RC, RL y RLC | Ecuaciones, constantes de tiempo, respuesta temporal y criterios de amortiguamiento. | QA final PASS v3.1, 6/6 PNG; reserva sin música |
 | [CS010](../cheatsheets/CS010/) | PWM | Período, frecuencia, duty cycle, valor medio en señal ideal; limitaciones. | Aprobado visualmente; QA final y publicación en su turno |
 | [CS011](../cheatsheets/CS011/) | UART, SPI, I²C y CAN | Señales, topología, sincronismo, diferencias y ejemplos. | Aprobado visualmente; QA final y publicación en su turno |
 | [CS012](../cheatsheets/CS012/) | Criptografía | Simétrica, asimétrica, intercambio de claves: objetivos, primitivas y usos; no equivalencias engañosas. | Aprobado visualmente; QA final y publicación en su turno |

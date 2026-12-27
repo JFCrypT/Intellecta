@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**27/12/2026, 01:05 AR — EP027 y CS009 QA PASS:** EP027 v3.0, 71,5667 s, 6/6 visuales, 15/15 WAV/AAC, 19 subtítulos, 22 dB voz:música, Frecuencia de Cristal original. CS009 v3.1, 6/6 PNG exactos y 411 comprobaciones numéricas/estructurales, sin música. Respaldos recuperados byte a byte; reserva 4/8, ciclo ICS completo listo, ninguna publicación anticipada. 41/85 cerradas; próximo EP025 08:30.
+
 ## 27/12/2026, 00:45 AR — EP026 QA PASS y reserva
 
 Producción final segmentación industrial v3.0: 6/6 fotogramas exactos aprobados, 14/14 WAV y AAC, 61,6 s, 19 subtítulos, 22 dB voz:música. MP4 y QA recuperados byte a byte, sin publicación; reserva 2/8. Pista original Puertas de Neón; 41/85 cerradas. SIG: EP027 producción; EP025 sigue turno 08:30.

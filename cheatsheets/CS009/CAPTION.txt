@@ -1,0 +1,3 @@
+Repasá los circuitos RC, RL y RLC: ecuaciones diferenciales, constantes de tiempo, funciones de transferencia, amortiguamiento y criterios de polos. Incluye circuitos serie y paralelo y el procedimiento de Thévenin y Norton para transitorios de primer orden. Guardá esta guía para tus ejercicios. ¿Qué circuito te resulta más difícil?
+
+#Intellecta #Electrónica #Circuitos #Ingeniería #TeoríaDeCircuitos
