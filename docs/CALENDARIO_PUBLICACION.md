@@ -37,3 +37,5 @@ Temas y versiones: [videos](CATALOGO.md) · [fichas](CATALOGO_CHEATSHEETS.md). L
 - Mantener QA y aprobaciones vigentes, música synthwave para videos y carruseles silenciosos. No alterar publicaciones anteriores.
 
 Al finalizar 85/85, informar al propietario, enlaces y bloque de comandos pull. Continuar con nueva etapa solo después de aprobar los fotogramas correspondientes.
+
+**27/12 08:23 AR:** EP060 v1.1 retenido por solicitud de incorporación de esfera de Bloch. No publicar hasta aprobación visual y QA final de la revisión. Se conserva orden cuántica→ICS y horarios objetivo condicionados al cierre anterior, sin saltos ni publicaciones duplicadas.

@@ -433,3 +433,5 @@ EP037 publicado en [Instagram](https://www.instagram.com/reel/DhUF0svhkuv/) y [T
 Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependencias/modelos y reproducción visual por episodio. El motor editorial sigue coordinado online; el dashboard se reserva para la fase local. No trasladar credenciales ni medios a Git. Las versiones publicadas se conservan.
 
 - 27/12/2026 07:10 AR: EP060 Bit y qubit v1.1 QA final PASS, 51,0333 s, 5/5 escenas y 13/13 WAV/AAC, música original Fase de Luz. Reserva privada recuperada 2/2. No publicado. Ciclo ICS sigue reservado; orden cuántica primero, 5/8 reserva.
+
+- 27/12/2026 08:26 AR: el propietario solicitó esfera de Bloch. EP060 v1.1 retenido, propuesta v1.2 de nueva escena y ficha CS024 entregada y pendiente aprobación. 500 casos PASS con error máximo 3,33e-16, diseño previo sin cambios de contenido. El orden cuántica→ICS permanece; no publicar versión anterior.
