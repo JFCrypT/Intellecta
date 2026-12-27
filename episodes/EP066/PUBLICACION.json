@@ -1,0 +1,61 @@
+{
+  "episode": "EP066",
+  "version": "v1.1",
+  "status": "closed",
+  "published_date_ar": "2026-12-27",
+  "scheduled_at_ar": "2026-12-27T16:30:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/DhdskvHP-AY/",
+    "id": "DhdskvHP-AY",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-27T16:39:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724070301495037192",
+    "id": "7724070301495037192",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found; Everyone verified after review",
+    "created_at_ar": "2026-12-27T16:38:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-27T16:39:00-03:00 (aprox.)"
+  },
+  "media": {
+    "filename": "EP066_SLH_DSA_v1.1.mp4",
+    "sha256": "45266bc2b963395f27a9d31a75aaa2008703b8893d68e96f60ac2e7d0ec98554",
+    "bytes": 2329410,
+    "duration_s": 70.03333333333333,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 2101
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 112,
+    "url": "https://drive.google.com/file/d/1KKFnnPF3m55Br7eeT0d7uFucgU1lNbeY/view",
+    "folder_id": "1V-f3vGYN9aZ7dzk7FsX_gp9cpW6Cv108"
+  },
+  "buffer": false,
+  "music": {
+    "title": "Raíz Luminosa",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 70.03333333333333,
+    "sha256_mixed_bed": "0ebb9f305b92add60d131b3c02d77d6df45ae39ba2917f93fa9ae5a4db0f7822"
+  },
+  "theoretical_post_approval": "PASS",
+  "caption": "¿Cómo se construye una firma poscuántica basada en hash? SLH-DSA (FIPS 205) combina FORS, XMSS y WOTS+; un árbol de Merkle permite entender sus caminos de autenticación. Compará tamaños de firmas SHA2-128s y SHA2-128f. #Intellecta #Criptografía #PQC #SLHDSA #Ciberseguridad\nMúsica: Raíz Luminosa, Intellecta"
+}
