@@ -1,0 +1,337 @@
+{
+  "duration_s": 71.56666666666666,
+  "frame_count": 2147,
+  "music_source_sections": [
+    {
+      "title": "Frecuencia de Cristal",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 2713,
+      "source_start_s": 0,
+      "source_end_s": 71.56666666666666
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 110,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.56,
+      "text": "¿Cómo intercambian datos un controlador y una aplicación?",
+      "sha256": "80c47523d6f31a57a716f0217b1601592e7a90120ae320dce68a2dd9418a9860"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 110,
+      "last_frame_exclusive": 264,
+      "voice_start_s": 3.7266666666666666,
+      "voice_end_s": 8.566666666666666,
+      "text": "Modbus y OPC UA tienen enfoques distintos para comunicar información industrial.",
+      "sha256": "9da706f8ad07676906c49311dc0fd20c1233c93dbc9cf531539b2d359dee83f6"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 264,
+      "last_frame_exclusive": 415,
+      "voice_start_s": 8.860000000000001,
+      "voice_end_s": 13.72,
+      "text": "Modbus es un protocolo de aplicación con solicitudes y respuestas.",
+      "sha256": "44bcf60b41720e522ae1db1fb0f80b11696b5fd122fe14d55d3a002eeeb2a7f9"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 415,
+      "last_frame_exclusive": 558,
+      "voice_start_s": 13.893333333333334,
+      "voice_end_s": 18.35333333333333,
+      "text": "Un cliente consulta un registro de dieciséis bits y el servidor devuelve su valor.",
+      "sha256": "8b4b1e6e81c97d1a8dd4a2810e3b97eb960a49214f70973855b6f9a16b461e90"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 558,
+      "last_frame_exclusive": 705,
+      "voice_start_s": 18.66,
+      "voice_end_s": 23.400000000000002,
+      "text": "¿Cómo sabemos qué significa ese número? Necesitamos el mapa del dispositivo.",
+      "sha256": "ee521e3441244a62876ad0deb1b3d1b5b851a5f489d0c9aec4e33075dfc18a09"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 705,
+      "last_frame_exclusive": 831,
+      "voice_start_s": 23.56,
+      "voice_end_s": 27.6,
+      "text": "Si la escala ficticia es una décima de punto porcentual por unidad,",
+      "sha256": "4de44d85a149ee91db9180c31f003e4ed67e24b3cfb78462e8220e37cb61d77a"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 831,
+      "last_frame_exclusive": 960,
+      "voice_start_s": 27.759999999999998,
+      "voice_end_s": 31.78,
+      "text": "seiscientos cuarenta representa un nivel de sesenta y cuatro por ciento.",
+      "sha256": "711a1ce8b52a412cd38d07de57b1a7251e3c8b7a8a42085fa5be9547bb9d2d71"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 960,
+      "last_frame_exclusive": 1119,
+      "voice_start_s": 32.06,
+      "voice_end_s": 37.18,
+      "text": "En el otro enfoque, la información se representa mediante nodos, relaciones y atributos.",
+      "sha256": "c687d39b3b9dc546867d9d23f21134bfc9b67cd4adbd128870124932cb29212b"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 1119,
+      "last_frame_exclusive": 1279,
+      "voice_start_s": 37.36,
+      "voice_end_s": 42.519999999999996,
+      "text": "Por ejemplo, el tanque tiene una variable de nivel, de tipo y unidad conocidos.",
+      "sha256": "f36a02db1163121dedae10404ddbe8a0d607bb398fcfa90f005715b56ad61702"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1279,
+      "last_frame_exclusive": 1402,
+      "voice_start_s": 42.693333333333335,
+      "voice_end_s": 46.513333333333335,
+      "text": "El cliente puede explorar la estructura según los servicios implementados.",
+      "sha256": "88000c3884b5b886a6458b6aa753f4cb74c6681adbbe623b41a9945325ea8c3f"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1402,
+      "last_frame_exclusive": 1539,
+      "voice_start_s": 46.79333333333334,
+      "voice_end_s": 51.17333333333333,
+      "text": "Modbus clásico no incluye autenticación ni cifrado por sí mismo.",
+      "sha256": "cf992e4160dff359b92ab493d9afa90ac07139c9d0ba1aa18c630ae80db736a0"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1539,
+      "last_frame_exclusive": 1674,
+      "voice_start_s": 51.36,
+      "voice_end_s": 55.699999999999996,
+      "text": "El perfil Modbus Security incorpora TLS y certificados.",
+      "sha256": "ea46106e4a7b9addb5769f8e03f9f1ded5fbc0d5e1c98769900518c5cd01092f"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1674,
+      "last_frame_exclusive": 1829,
+      "voice_start_s": 55.86,
+      "voice_end_s": 60.739999999999995,
+      "text": "En OPC UA, la protección depende de los perfiles y de la configuración.",
+      "sha256": "ddeb038e4605d2837b5a70d7746bdcb8cc4498501a7dc73e785655c7e643ae87"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1829,
+      "last_frame_exclusive": 1997,
+      "voice_start_s": 61.02666666666667,
+      "voice_end_s": 66.44666666666667,
+      "text": "No hay un ganador universal: elegimos según equipos, datos y necesidades de seguridad.",
+      "sha256": "ccd1a85b1079c656ef4f31da7d82697b7b4611a6e427556afa17e926af709e41"
+    },
+    {
+      "cue": 15,
+      "scene": 6,
+      "first_frame": 1997,
+      "last_frame_exclusive": 2147,
+      "voice_start_s": 66.62666666666667,
+      "voice_end_s": 71.34666666666666,
+      "text": "Después verificamos que la comunicación y el significado de los datos sean compatibles.",
+      "sha256": "41165450dcad2b71af527d36007559cb8d9e73b159287644993adca40724e264"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 110,
+      "lines": [
+        "¿Cómo intercambian datos",
+        "un controlador y una aplicación?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 110,
+      "last_frame_exclusive": 264,
+      "lines": [
+        "Modbus y OPC UA tienen enfoques distintos",
+        "para comunicar información industrial."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 264,
+      "last_frame_exclusive": 415,
+      "lines": [
+        "Modbus es un protocolo de aplicación",
+        "con solicitudes y respuestas."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 415,
+      "last_frame_exclusive": 493,
+      "lines": [
+        "Un cliente consulta",
+        "un registro de dieciséis"
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 493,
+      "last_frame_exclusive": 558,
+      "lines": [
+        "bits y el servidor devuelve su valor."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 558,
+      "last_frame_exclusive": 705,
+      "lines": [
+        "¿Cómo sabemos qué significa ese número?",
+        "Necesitamos el mapa del dispositivo."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 705,
+      "last_frame_exclusive": 831,
+      "lines": [
+        "Si la escala ficticia es una décima",
+        "de punto porcentual por unidad,"
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 831,
+      "last_frame_exclusive": 960,
+      "lines": [
+        "seiscientos cuarenta representa",
+        "un nivel de sesenta y cuatro por ciento."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 960,
+      "last_frame_exclusive": 1048,
+      "lines": [
+        "En el otro enfoque,",
+        "la información se representa"
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1048,
+      "last_frame_exclusive": 1119,
+      "lines": [
+        "mediante nodos, relaciones y atributos."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1119,
+      "last_frame_exclusive": 1279,
+      "lines": [
+        "Por ejemplo, el tanque tiene una variable",
+        "de nivel, de tipo y unidad conocidos."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1279,
+      "last_frame_exclusive": 1402,
+      "lines": [
+        "El cliente puede explorar la estructura",
+        "según los servicios implementados."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1402,
+      "last_frame_exclusive": 1539,
+      "lines": [
+        "Modbus clásico no incluye",
+        "autenticación ni cifrado por sí mismo."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1539,
+      "last_frame_exclusive": 1674,
+      "lines": [
+        "El perfil Modbus Security",
+        "incorpora TLS y certificados."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1674,
+      "last_frame_exclusive": 1829,
+      "lines": [
+        "En OPC UA, la protección depende",
+        "de los perfiles y de la configuración."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1829,
+      "last_frame_exclusive": 1932,
+      "lines": [
+        "No hay un ganador universal:",
+        "elegimos según equipos,"
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1932,
+      "last_frame_exclusive": 1997,
+      "lines": [
+        "datos y necesidades de seguridad."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1997,
+      "last_frame_exclusive": 2065,
+      "lines": [
+        "Después verificamos que la comunicación"
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 2065,
+      "last_frame_exclusive": 2147,
+      "lines": [
+        "y el significado de los datos",
+        "sean compatibles."
+      ],
+      "cue": 15
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+¿Qué diferencia a Modbus de OPC UA? Modbus intercambia datos mediante solicitudes y respuestas; OPC UA también permite representar su estructura y significado. Un registro de 640 con una escala de 0,1 puntos porcentuales representa un nivel del 64 %. Ambos requieren evaluar interoperabilidad y seguridad. ¿Cuál utilizás?
+
+Música: Frecuencia de Cristal, Intellecta.
+
+#Intellecta #Modbus #OPCUA #Automatización #RedesIndustriales

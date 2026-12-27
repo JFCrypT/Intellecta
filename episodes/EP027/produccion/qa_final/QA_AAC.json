@@ -1,0 +1,94 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo intercambian datos un controlador y una aplicación?",
+    "small": "como intercambian datos, un controlador y una aplicación.",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Modbus y OPC UA tienen enfoques distintos para comunicar información industrial.",
+    "small": "Modbus y OPC UA tienen enfoques distintos para comunicar información industrial.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Modbus es un protocolo de aplicación con solicitudes y respuestas.",
+    "small": "Modbus es un protocolo de aplicación con solicitudes y respuestas.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Un cliente consulta un registro de dieciséis bits y el servidor devuelve su valor.",
+    "small": "Un cliente consulta un registro de 16 bits y el servidor devuelve su valor.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "¿Cómo sabemos qué significa ese número? Necesitamos el mapa del dispositivo.",
+    "small": "Cómo sabemos qué significa ese número. Necesitamos el mapa del dispositivo.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Si la escala ficticia es una décima de punto porcentual por unidad,",
+    "small": "Si la escala ficticia es una décima de punto porcentual por unidad.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "seiscientos cuarenta representa un nivel de sesenta y cuatro por ciento.",
+    "small": "640 representa un nivel de 64%.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "En el otro enfoque, la información se representa mediante nodos, relaciones y atributos.",
+    "small": "En el otro enfoque, la información se representa mediante nodos, relaciones y atributos.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Por ejemplo, el tanque tiene una variable de nivel, de tipo y unidad conocidos.",
+    "small": "Por ejemplo, el tanque tiene una variable de nivel, de tipo y unidad conocidos.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "El cliente puede explorar la estructura según los servicios implementados.",
+    "small": "El cliente puede explorar las estructuras según los servicios implementados.",
+    "pass": true,
+    "medium": "El cliente puede explorar la estructura según los servicios implementados."
+  },
+  {
+    "cue": 11,
+    "expected": "Modbus clásico no incluye autenticación ni cifrado por sí mismo.",
+    "small": "Modbus clásico no incluye autenticación ni cifrado por sí mismo.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "El perfil Modbus Security incorpora TLS y certificados.",
+    "small": "El perfil en Modbus Security incorpora TLS y certificados.",
+    "pass": true,
+    "medium": "El perfil Modbus Security incorpora TLS y certificados."
+  },
+  {
+    "cue": 13,
+    "expected": "En OPC UA, la protección depende de los perfiles y de la configuración.",
+    "small": "En OPS UA, la protección depende de los perfiles y de la configuración.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "No hay un ganador universal: elegimos según equipos, datos y necesidades de seguridad.",
+    "small": "No hay un ganador universal, elegimos según equipos, datos y necesidades de seguridad.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "Después verificamos que la comunicación y el significado de los datos sean compatibles.",
+    "small": "Después verificamos que la comunicación y el significado de los datos sean compatibles.",
+    "pass": true
+  }
+]
