@@ -1,0 +1,107 @@
+{
+  "duration_s": 51.03333333333333,
+  "frame_count": 1531,
+  "bytes": 1636142,
+  "sha256": "3ff55771f5127e1c221cf2cf0a398c4148277440cc018cf60e7b76dc516bb2df",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22.000003814697266,
+  "loudness": {
+    "input_i": "-19.84",
+    "input_tp": "-1.86",
+    "input_lra": "2.10",
+    "input_thresh": "-30.20",
+    "output_i": "-16.69",
+    "output_tp": "-1.50",
+    "output_lra": "1.90",
+    "output_thresh": "-26.98",
+    "normalization_type": "dynamic",
+    "target_offset": "0.69"
+  },
+  "max_cps": 18.367346938775512,
+  "min_cue_sec": 2.566666666666667,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999138484037263
+    },
+    {
+      "cue": 2,
+      "correlation": 0.999966567741747
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999726492866788
+    },
+    {
+      "cue": 4,
+      "correlation": 0.999952913483877
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999364651718086
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999822487047012
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999370107776788
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999680198021786
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999572815013832
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999421985705962
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999481431125882
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999141196365231
+    },
+    {
+      "cue": 13,
+      "correlation": 0.9999365390228271
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "6cd39b0c498a074c104b00aa350c91a3a0e539683e086dfa6f129cf19f051a52",
+      "decoded_mae": 1.1858439445495605
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "14e2bddc164782502abd4d67275414926fb588235ac18e063c7a35fdbd5f96ee",
+      "decoded_mae": 0.8551405072212219
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "acf6fb7202e5dc45554d1f340aec9e5c3bab544fbfc742b1b83f5998b17688f7",
+      "decoded_mae": 1.1628899574279785
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "ef1ebfae67881bd4a53cf8d7d57e604ee89983d3409ced67e2dbb1e1293edb20",
+      "decoded_mae": 0.9682353734970093
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "4f51ec8105b7ca5a88fe29a129c8700e88c84757d88ca25c3d8ff4c15adf95b7",
+      "decoded_mae": 1.240879774093628
+    }
+  ],
+  "asr_verified": 13,
+  "asr_total": 13,
+  "status": "PASS",
+  "visual_review": "Mosaico de 10 fotogramas decodificados inspeccionado; 5/5 finales aprobados, leyendas sin recorte. Sin escucha humana; QA acústica objetiva."
+}

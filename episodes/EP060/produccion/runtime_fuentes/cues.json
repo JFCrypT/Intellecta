@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Qué diferencia a un qubit de un bit clásico?",
+    "spoken": "¿Qué diferencia a un cúbit de un bit clásico?"
+  },
+  {
+    "scene": 1,
+    "text": "Un bit clásico solo puede valer cero o uno.",
+    "spoken": "Un bit, clásico, solo puede valer cero o uno."
+  },
+  {
+    "scene": 1,
+    "text": "Un qubit puro, en cambio, se describe por un vector de amplitudes complejas.",
+    "spoken": "Un cúbit puro, en cambio, se describe por un vector de amplitudes complejas."
+  },
+  {
+    "scene": 2,
+    "text": "Escribimos ket cero y ket uno como los vectores de la base computacional.",
+    "spoken": "Escribimos ket cero y ket uno como los vectores de la base computacional."
+  },
+  {
+    "scene": 2,
+    "text": "Las amplitudes alfa y beta pueden ser números complejos.",
+    "spoken": "Las amplitudes alfa y beta pueden ser números complejos."
+  },
+  {
+    "scene": 3,
+    "text": "La norma del vector debe ser uno.",
+    "spoken": "La norma del vector debe ser uno."
+  },
+  {
+    "scene": 3,
+    "text": "Por ejemplo, raíz de tres sobre dos e i sobre dos son amplitudes válidas.",
+    "spoken": "Por ejemplo, raíz de tres sobre dos e i sobre dos son amplitudes válidas."
+  },
+  {
+    "scene": 4,
+    "text": "Al medir en la base computacional, la probabilidad es el módulo al cuadrado.",
+    "spoken": "Al medir en la base computacional, la probabilidad es el módulo al cuadrado."
+  },
+  {
+    "scene": 4,
+    "text": "La probabilidad de obtener cero es del setenta y cinco por ciento.",
+    "spoken": "La probabilidad de obtener cero es del setenta y cinco por ciento."
+  },
+  {
+    "scene": 4,
+    "text": "La de obtener uno es del veinticinco por ciento.",
+    "spoken": "La de obtener uno es del veinticinco por ciento."
+  },
+  {
+    "scene": 5,
+    "text": "Pero las probabilidades no describen por completo el estado.",
+    "spoken": "Pero las probabilidades no describen por completo el estado."
+  },
+  {
+    "scene": 5,
+    "text": "El signo relativo distingue más y menos:",
+    "spoken": "El signo relativo distingue más y menos:"
+  },
+  {
+    "scene": 5,
+    "text": "ambos dan mitad y mitad en Z, pero Hadamard permite diferenciarlos.",
+    "spoken": "ambos dan mitad y mitad en zeta, pero Hadamár permite diferenciarlos."
+  }
+]
