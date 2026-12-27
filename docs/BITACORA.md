@@ -448,3 +448,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 08:53 AR: EP060 v1.3 tipografía corregida FINAL QA PASS, 72 s, 17/17 WAV/AAC, 6/6 placas aprobadas y post-aprobación teoría PASS, reserva privada roundtrip. Publicación no antes de 09:00 AR.
 
 - 27/12 09:08 AR: EP060 v1.3 cerrado en ambas redes, Drive individual SHA/bytes exactos e índice 101/101. 42/90 lugares. EP061 v1.2 QA final PASS y reserva a 09:09, siguiente producción EP062.
+
+- 27/12 09:30 AR: EP062 Circuito de Bell v1.2 QA final PASS, 48,4667 s, 14/14 WAV/AAC, 5/5 fotogramas, teoría post-aprobación PASS; reserva privada exacta 2/2. CS009 cotejo directo con originales de cátedra recuperados en adenda. Próximo EP063; reserva 4/8, 42/90 cerradas.

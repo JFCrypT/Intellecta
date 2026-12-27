@@ -1,0 +1,91 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo se forma un par entrelazado?",
+    "small": "¿Cómo se forma un par entrelazado?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Dos qubits se representan con cuatro amplitudes.",
+    "small": "dos COVID se representan con cuatro amplitudes.",
+    "pass": true,
+    "medium": "dos cubits se representan con cuatro amplitudes."
+  },
+  {
+    "cue": 3,
+    "expected": "Inicializamos los dos en cero.",
+    "small": "Inicializamos los dos en cero.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Primero aplicamos Hadamard al control y dejamos el objetivo igual.",
+    "small": "Primero aplicamos a damar al control y dejamos el objetivo igual.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "Aparecen dos términos, pero todavía tenemos un producto de estados.",
+    "small": "Aparecen dos términos, pero todavía tenemos un producto de estados.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Con el control en uno, la compuerta invierte el objetivo: de cero a uno.",
+    "small": "Con el control en 1, la comporta e invierte el objetivo de 0 a 1.",
+    "pass": true,
+    "medium": "Con el control en 1, la compuerta invierte el objetivo, de 0 a 1."
+  },
+  {
+    "cue": 7,
+    "expected": "Obtenemos un estado de Bell entrelazado, que no es producto de dos estados de un qubit.",
+    "small": "Obtenemos un estado de vel entrelazado, que no es producto de los estados de un cubit.",
+    "pass": true,
+    "medium": "Obtenemos un estado de Bell entrelazado, que no es producto de dos estados de un qubit."
+  },
+  {
+    "cue": 8,
+    "expected": "Al medir en Z obtenemos dos ceros o dos unos, con igual probabilidad.",
+    "small": "Al medir en z obtenemos 2 0s o 2 1s con igual probabilidad.",
+    "pass": true,
+    "medium": "Al medir en Z obtenemos dos ceros o dos unos, con igual probabilidad."
+  },
+  {
+    "cue": 9,
+    "expected": "Cada medición local sigue siendo aleatoria.",
+    "small": "Cada medición local sigue siendo aleatoria.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Esto no permite comunicación superlumínica.",
+    "small": "Esto no permite comunicación superlumínica.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "Podés reproducirlo en Python con NumPy.",
+    "small": "puedes reproducirlo en Python con NumPy.",
+    "pass": true,
+    "medium": "Podés reproducirlo en Python con NumPy."
+  },
+  {
+    "cue": 12,
+    "expected": "El producto tensorial construye Hadamard sobre el primer qubit,",
+    "small": "El producto tensorial construye a damar sobre el primer qubit.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "y luego multiplicamos por CNOT.",
+    "small": "y luego multiplicamos por C not.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "Los módulos cuadrados dan las probabilidades.",
+    "small": "Los módulos cuadrados dan las probabilidades.",
+    "pass": true
+  }
+]
