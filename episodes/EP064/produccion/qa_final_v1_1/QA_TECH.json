@@ -1,0 +1,123 @@
+{
+  "duration_s": 71.16666666666667,
+  "frame_count": 2135,
+  "bytes": 2419276,
+  "sha256": "02ff02e756c26f4fae1f6d72fde9fc4ae952cf1bd6bdaa8e0a4941d652fe6610",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22.0,
+  "loudness": {
+    "input_i": "-20.13",
+    "input_tp": "-1.95",
+    "input_lra": "2.50",
+    "input_thresh": "-30.49",
+    "output_i": "-16.75",
+    "output_tp": "-1.50",
+    "output_lra": "2.40",
+    "output_thresh": "-27.06",
+    "normalization_type": "dynamic",
+    "target_offset": "0.75"
+  },
+  "max_cps": 18.721804511278194,
+  "min_cue_sec": 2.1666666666666665,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999706070151079
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999378478061025
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999482710302251
+    },
+    {
+      "cue": 4,
+      "correlation": 0.999909968723585
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999732576696463
+    },
+    {
+      "cue": 6,
+      "correlation": 0.999913900298625
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999196589155365
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999579190869228
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999366459824349
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999419769135117
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999310870884437
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999623264659195
+    },
+    {
+      "cue": 13,
+      "correlation": 0.9999677324203665
+    },
+    {
+      "cue": 14,
+      "correlation": 0.9999434158387411
+    },
+    {
+      "cue": 15,
+      "correlation": 0.9999574461854109
+    },
+    {
+      "cue": 16,
+      "correlation": 0.9999748833310245
+    },
+    {
+      "cue": 17,
+      "correlation": 0.9998861587320704
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "8ca4c07ce692918e006f7858faa522ccffae5c33b69f502349f1ad30b945b41f",
+      "decoded_mae": 1.2406524419784546
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "1cc86533bfe8925e0524d2ec6954f04077df7a36196fe51d867cc9bb1d069007",
+      "decoded_mae": 1.2536959648132324
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "581831aa2ada3e203a880ebea380bb4c6d34be4672b23855ce23c6d7f3390c82",
+      "decoded_mae": 1.2281662225723267
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "65c88e65eedd043003dfd35009b4c3055740e652d035ea2e67daf8169af2607b",
+      "decoded_mae": 1.216780424118042
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "2c26da1166993dec0af7666b634b4726de10118b1d627f4dd8e8b6ed0189246e",
+      "decoded_mae": 1.2542402744293213
+    }
+  ],
+  "asr_verified": 17,
+  "asr_total": 17,
+  "status": "PASS",
+  "perceptual_review": "10 cuadros decodificados (mitad y fin de cada escena) inspeccionados; sin recortes ni solapamientos; QA objetiva, sin escucha humana."
+}

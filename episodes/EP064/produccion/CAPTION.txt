@@ -1,0 +1,2 @@
+¿Cómo se establece un secreto compartido en criptografía poscuántica? ML-KEM (FIPS 203) usa Module-LWE y encapsulación de claves. Mirá el flujo de generación, encapsulación, decapsulación y uso en un protocolo. Un KEM no autentica por sí solo. #Intellecta #Criptografía #PQC #MLKEM #Ciberseguridad
+Música: Pulso Modular, Intellecta
