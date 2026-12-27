@@ -1,0 +1,106 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo firmar un documento frente a la amenaza cuántica?",
+    "small": "¿Cómo firmar un documento frente a la amenaza cuántica?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Este mecanismo deriva de Dilithium y está normalizado en el estándar doscientos cuatro.",
+    "small": "Este mecanismo deriva de Dilitium y está normalizado en el estándar 204.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "No oculta el mensaje: permite validar su integridad y la firma.",
+    "small": "No oculta el mensaje, permite validar su integridad y la firma.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Se apoya en problemas matemáticos de retículas modulares.",
+    "small": "Se apoyen problemas matemáticos de retículas modulares.",
+    "pass": true,
+    "medium": "se apoya en problemas matemáticos de retículas modulares."
+  },
+  {
+    "cue": 5,
+    "expected": "Está relacionado con el aprendizaje con errores sobre módulos y con la búsqueda de relaciones cortas.",
+    "small": "Está relacionado con el aprendizaje, con errores sobre módulos y con la búsqueda de relaciones cortas.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Este último problema busca relaciones no nulas que satisfagan una ecuación modular.",
+    "small": "Este último problema busca relaciones no nulas que satisfagan una ecuación modular.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "La ilustración bidimensional no representa los parámetros reales.",
+    "small": "La ilustración bidimensional no representa los parámetros reales.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "El firmante genera un vector de enmascaramiento y un compromiso.",
+    "small": "El firmante genera un vector de mascaramiento y un compromiso.",
+    "pass": true,
+    "medium": "El firmante genera un vector de enmascaramiento y un compromiso."
+  },
+  {
+    "cue": 9,
+    "expected": "El hash vincula el compromiso con el mensaje y genera un desafío.",
+    "small": "El hash vincula el compromiso con el mensaje y genera un desafío.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "La respuesta combina el enmascaramiento con parte del secreto.",
+    "small": "La respuesta combina el enmascaramiento con parte del secreto.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "Se descartan respuestas que no cumplan las cotas.",
+    "small": "se descartan respuestas que no cumplan las cotas.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "El verificador usa la clave pública, el mensaje y la firma.",
+    "small": "El verificador usa la clave pública, el mensaje y la firma.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "Reconstruye información del compromiso y comprueba el desafío y las cotas.",
+    "small": "Reconstruye información del compromiso y comprueba el desafío y las cotas.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "El resultado es aceptar o rechazar. No recupera la clave privada.",
+    "small": "El resultado es aceptar o rechazar. No recupera la clave privada.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "El primer conjunto de parámetros tiene una clave pública de mil trescientos doce bytes.",
+    "small": "El primer conjunto de parámetros tiene una clave pública de 1312 bytes.",
+    "pass": true
+  },
+  {
+    "cue": 16,
+    "expected": "La firma tiene dos mil cuatrocientos veinte bytes.",
+    "small": "La firma tiene 2.420 bytes.",
+    "pass": true
+  },
+  {
+    "cue": 17,
+    "expected": "Puede usarse en firmware o documentos, con una clave pública autenticada.",
+    "small": "puede usarse en firmware o documentos, con una clave pública autenticada.",
+    "pass": true
+  }
+]

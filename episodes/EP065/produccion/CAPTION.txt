@@ -1,0 +1,2 @@
+¿Cómo firmar documentos y firmware de forma poscuántica? ML-DSA (FIPS 204) emplea retículas modulares y una estructura de desafío y respuesta. Repasá la firma, la verificación y los tamaños de ML-DSA-44. La clave pública debe ser auténtica. #Intellecta #Criptografía #PQC #MLDSA #Ciberseguridad
+Música: Firma de Neón, Intellecta

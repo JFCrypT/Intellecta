@@ -204,3 +204,7 @@ Original procedural Intellecta, 122 BPM semilla6377, sin muestras, intervalo 0�
 ## EP064 · Pulso Modular (reserva)
 
 Original procedural Intellecta, 116 BPM semilla6481, sin muestras, intervalo 0–71,1667 s, voz:música 22 dB, mínimo cue 22,50 dB, −1,95 dBTP. SHA pista mezclada `11a8ab45096b9f7cab66eb504dfb9254f6362c5e49e156ef8c65d35ec21b2a63`. No reutilizar.
+
+## EP065 · Firma de Neón (reserva)
+
+Original procedural Intellecta, 119 BPM semilla6579, sin muestras, intervalo 0–70,6667 s, voz:música 22 dB, mínimo cue 21,92 dB, −1,88 dBTP. SHA pista mezclada `91e53b5c05c35616ceb7a53c9a0eb44e76bddd33a4827efc8f19c70e0d490d78`. No reutilizar.

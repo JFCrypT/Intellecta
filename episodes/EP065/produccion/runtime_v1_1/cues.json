@@ -1,0 +1,87 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo firmar un documento frente a la amenaza cuántica?",
+    "spoken": "¿Cómo firmar un documento frente a la amenaza cuántica?"
+  },
+  {
+    "scene": 1,
+    "text": "Este mecanismo deriva de Dilithium y está normalizado en el estándar doscientos cuatro.",
+    "spoken": "Este mecanismo deriva de Dilít ium y está normalizado en el estándar doscientos cuatro."
+  },
+  {
+    "scene": 1,
+    "text": "No oculta el mensaje: permite validar su integridad y la firma.",
+    "spoken": "No oculta el mensaje: permite validar su integridad y la firma."
+  },
+  {
+    "scene": 2,
+    "text": "Se apoya en problemas matemáticos de retículas modulares.",
+    "spoken": "Se apoya en problemas matemáticos de retículas modulares."
+  },
+  {
+    "scene": 2,
+    "text": "Está relacionado con el aprendizaje con errores sobre módulos y con la búsqueda de relaciones cortas.",
+    "spoken": "Está relacionado con el aprendizaje con errores sobre módulos y con la búsqueda de relaciones cortas."
+  },
+  {
+    "scene": 2,
+    "text": "Este último problema busca relaciones no nulas que satisfagan una ecuación modular.",
+    "spoken": "Este último problema busca relaciones no nulas que satisfagan una ecuación modular."
+  },
+  {
+    "scene": 2,
+    "text": "La ilustración bidimensional no representa los parámetros reales.",
+    "spoken": "La ilustración bidimensional no representa los parámetros reales."
+  },
+  {
+    "scene": 3,
+    "text": "El firmante genera un vector de enmascaramiento y un compromiso.",
+    "spoken": "El firmante genera un vector de enmascaramiento y un compromiso."
+  },
+  {
+    "scene": 3,
+    "text": "El hash vincula el compromiso con el mensaje y genera un desafío.",
+    "spoken": "El jash vincula el compromiso con el mensaje y genera un desafío."
+  },
+  {
+    "scene": 3,
+    "text": "La respuesta combina el enmascaramiento con parte del secreto.",
+    "spoken": "La respuesta combina el enmascaramiento con parte del secreto."
+  },
+  {
+    "scene": 3,
+    "text": "Se descartan respuestas que no cumplan las cotas.",
+    "spoken": "Se descartan respuestas que no cumplan las cotas."
+  },
+  {
+    "scene": 4,
+    "text": "El verificador usa la clave pública, el mensaje y la firma.",
+    "spoken": "El verificador usa la clave pública, el mensaje y la firma."
+  },
+  {
+    "scene": 4,
+    "text": "Reconstruye información del compromiso y comprueba el desafío y las cotas.",
+    "spoken": "Reconstruye información del compromiso y comprueba el desafío y las cotas."
+  },
+  {
+    "scene": 4,
+    "text": "El resultado es aceptar o rechazar. No recupera la clave privada.",
+    "spoken": "El resultado es aceptar o rechazar. No recupera la clave privada."
+  },
+  {
+    "scene": 5,
+    "text": "El primer conjunto de parámetros tiene una clave pública de mil trescientos doce bytes.",
+    "spoken": "El primer conjunto de parámetros tiene una clave pública de mil trescientos doce bytes."
+  },
+  {
+    "scene": 5,
+    "text": "La firma tiene dos mil cuatrocientos veinte bytes.",
+    "spoken": "La firma tiene dos mil cuatrocientos veinte bytes."
+  },
+  {
+    "scene": 5,
+    "text": "Puede usarse en firmware o documentos, con una clave pública autenticada.",
+    "spoken": "Puede usarse en fírmuer o documentos, con una clave pública autenticada."
+  }
+]
