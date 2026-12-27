@@ -1,0 +1,61 @@
+{
+  "episode": "EP026",
+  "version": "v3.0",
+  "status": "closed",
+  "published_date_ar": "2026-12-27",
+  "scheduled_at_ar": "2026-12-27T19:30:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/DheA026vllV/",
+    "id": "DheA026vllV",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-27T19:37:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724115929994448135",
+    "id": "7724115929994448135",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found after one Retry; Everyone verified after review",
+    "created_at_ar": "2026-12-27T19:35:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-27T19:37:00-03:00 (aprox.)"
+  },
+  "media": {
+    "filename": "EP026_Segmentacion_Industrial_v3.0.mp4",
+    "sha256": "ea723d88eaea58b455e7e85ba4ead8881226572daf424bbf7b3ca7a16b5de1e1",
+    "bytes": 2091115,
+    "duration_s": 61.6,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 1848
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 118,
+    "url": "https://drive.google.com/file/d/16IIypgycPn-b3m6oNq8pgWkgd745YYL6/view",
+    "folder_id": "1mVH1JAtcyil8zVAxEaIZfh_HP834ty-r"
+  },
+  "buffer": false,
+  "music": {
+    "title": "Puertas de Neón",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 61.6,
+    "sha256_mixed_bed": "8df43a69a11e5bc1ee71debed91b139b6c999def555ca48134565afb9274e815"
+  },
+  "theoretical_post_approval": "PASS",
+  "caption": "¿Por qué separar las redes de una planta industrial? Una zona agrupa activos con necesidades comunes de seguridad; un conducto reúne canales de comunicación entre zonas. La segmentación forma parte de la defensa en profundidad y debe responder al riesgo y a la operación segura. ¿Qué grupos distinguirías en tu instalación?\n\nMúsica: Puertas de Neón, Intellecta.\n\n#Intellecta #CiberseguridadIndustrial #OT #Automatización #ISA62443"
+}
