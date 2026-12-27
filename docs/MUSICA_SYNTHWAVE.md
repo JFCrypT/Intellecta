@@ -212,3 +212,19 @@ Original procedural Intellecta, 119 BPM semilla6579, sin muestras, intervalo 0�
 ## EP066 · Raíz Luminosa (publicado)
 
 Original procedural Intellecta, 111 BPM semilla6687, sin muestras, intervalo 0–70,0333 s, voz:música 22 dB, mínimo cue 22,30 dB, −1,88 dBTP. SHA pista mezclada `0ebb9f305b92add60d131b3c02d77d6df45ae39ba2917f93fa9ae5a4db0f7822`. No reutilizar.
+
+## Revisión de metadatos · 27/12/2026
+
+Siete composiciones originales distintas del ciclo cuántico y PQC (EP060–066) incorporadas y publicadas, verificadas en sus recibos individuales. Las tres originales EP025/026/027 siguen en reserva a este corte. No son candidatas externas ni audio disponible para reutilización; preservar títulos y cortes usados.
+
+Cinco candidatas nuevas próximas al género, **solo metadatos** del autor y licencia CC BY 4.0 declarada. No se descargó ni reprodujo material protegido ni se validó audio o licencia de uso efectiva. Priorizar música original o archivos autorizados; todas requieren examen de ajuste, derechos, atribución y fragmento. Las dos últimas son menos enérgicas o más próximas a chiptune; no se consideran synthwave puro ni se seleccionan por defecto.
+
+| Pista | Autor | Descripción general | Fuente |
+|---|---|---|---|
+| Resonance | Scott Buckley | Electrónica oscura y ritmo progresivo | [Autor](https://www.scottbuckley.com.au/library/resonance/) |
+| Emergent | Scott Buckley | Híbrido orquestal y synth, impulso dramático | [Autor](https://www.scottbuckley.com.au/library/emergent/) |
+| Discovery | Scott Buckley | Híbrido electrónico/orquestal optimista | [Autor](https://www.scottbuckley.com.au/library/discovery/) |
+| The Chip Spy | Mikael Hellman | Chiptune electrónico con pulso, asistencia IA declarada | [Autor](https://mikaelhellman.com/tracks/the-chip-spy-chip/) |
+| Just Chilling | Mikael Hellman | Electrónica melódica suave para voz, alternativa de menor energía | [Autor](https://mikaelhellman.com/tracks/just-chilling/) |
+
+Retro Gamer #1 no se incorpora a la lista: su página mostraba señales contradictorias sobre reclamos de Content ID; Retro Gamer #2 se descarta para narración larga por la propia descripción del autor. Ninguna candidata es evidencia de disponibilidad de audio.
