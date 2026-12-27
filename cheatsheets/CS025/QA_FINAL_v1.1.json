@@ -1,0 +1,54 @@
+{
+  "id": "CS025",
+  "version": "v1.1",
+  "approved": "2026-12-27 08:45 AR",
+  "status": "PASS",
+  "theoretical_post_approval": "PASS",
+  "music": false,
+  "plates": [
+    {
+      "file": "CS025_01.png",
+      "sha256": "6f5c5cd9829c067adc82c9c540f0a1d1331c25af59f635927bab91237f1429ac",
+      "bytes": 113620,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 1
+    },
+    {
+      "file": "CS025_02.png",
+      "sha256": "239ebebcae4274d5db20aaad0ca79225ae533a8d868b10d5abe38accca49a33f",
+      "bytes": 154821,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 2
+    },
+    {
+      "file": "CS025_03.png",
+      "sha256": "16ed3a4bfd9cf9242116d2c35cdcae8361aec6c58279f558c9f0c7939a294b57",
+      "bytes": 102065,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 3
+    },
+    {
+      "file": "CS025_04.png",
+      "sha256": "9f683e86a73947e6f8a41bdf5cb98a603003b9fee6e0f4c958dec0560968f13b",
+      "bytes": 119953,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 4
+    }
+  ]
+}

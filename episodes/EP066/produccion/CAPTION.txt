@@ -1,0 +1,2 @@
+¿Cómo se construye una firma poscuántica basada en hash? SLH-DSA (FIPS 205) combina FORS, XMSS y WOTS+; un árbol de Merkle permite entender sus caminos de autenticación. Compará tamaños de firmas SHA2-128s y SHA2-128f. #Intellecta #Criptografía #PQC #SLHDSA #Ciberseguridad
+Música: Raíz Luminosa, Intellecta

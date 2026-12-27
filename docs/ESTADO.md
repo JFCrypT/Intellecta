@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 12:48 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **27/12/2026, 13:17 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -10,10 +10,11 @@ Corte de verificación: **27/12/2026, 12:48 AR**. El lanzamiento inaugural ya es
 
 ## Producción y distribución vigente
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. Todas las 13 piezas aprobadas visualmente, revisión teórica posterior PASS; ninguna se publica sin QA audiovisual/gráfico final, reserva recuperable, espejo y archivo.
-- Reserva publicable actual **5/8**: CS024 v1.3, EP064 v1.1, EP065 v1.1, EP026 v3.0 y CS009 v3.1. EP025/027 nuevas revisiones v3.1 aprobadas y auditoría PASS; remontaje pendiente. EP066 en producción. EP046 lugar futuro retenido por posible duplicado ML-KEM.
+- Reserva publicable actual **7/8**: CS024 v1.3, EP064 v1.1, EP065 v1.1, EP066 v1.1, CS025 v1.1, EP026 v3.0 y CS009 v3.1. EP025/027 nuevas revisiones v3.1 aprobadas y auditoría PASS; remontaje pendiente. PQC íntegro listo; siguientes remontes EP025 y EP027 condicionados al límite de reserva. EP046 lugar futuro retenido por posible duplicado ML-KEM.
 - Drive 104/104, 32 MP4 +72 PNG de 13 fichas, privacidad confirmada. Ciclos FEM y linealización cerrados.
 
 ## Pieza activa y siguiente ciclo
+- **27/12 13:17 AR — EP066 v1.1 SLH-DSA y CS025 v1.1 RESERVA:** EP066 70,0333 s, 18/18 WAV/AAC y 5/5 escenas, FIPS205 teoría posterior PASS; tamaños 7856/17088/32 B exactos; Raíz Luminosa original, copias 2/2 exactas. CS025 cuatro PNG RGB 1080×1350 exactos, teoría posterior y QA final PASS, sin música, copias 4/4 recuperadas. Turnos 16:30 y 17:30 tras cierre previo. 45/90 cerradas, reserva 7/8. Próximo envío CS024 13:30.
 - **27/12 12:48 AR — EP065 v1.1 ML-DSA RESERVA:** 70,6667 s, 17/17 WAV/AAC y 5/5 escenas; cotejo FIPS204/ePrint, teoría posterior PASS; tamaños ML-DSA-44 1312 y 2420 B exactos. Pista Firma de Neón original; copia privada 2/2 exacta. Turno 15:30 después EP064 cerrado. 45/90 cerradas, reserva 5/8. Próxima producción EP066.
 - **27/12/2026, 12:39 AR — EP063 Cuántica y criptografía CERRADO:** v1.0, 93,9333 s, 23/23 WAV/AAC, 7/7 fotogramas exactos, revisión teórica posterior PASS. [Instagram](https://www.instagram.com/reel/DhdQ82IvWsB/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724008137241447700) públicos verificados, envío único por red, etiquetas IA y descripción espejo. TT creación 12:36 AR, Everyone tras revisión; IG Shared reel y perfil verificado 12:38 AR. Copyright y Content Check Lite PASS tras Retry único. Música original Umbral Cuántico. Drive privado, MP4 individual SHA/bytes exactos, índice 104/104 (32 MP4 +72 PNG de 13 fichas). 45/90 cerradas; próximo CS024 13:30 AR. [Recibo](../episodes/EP063/PUBLICACION.json).
 - **27/12 12:06 AR — EP064 v1.1 ML-KEM RESERVA:** 71,1667 s, 17/17 WAV/AAC y 5/5 escenas, post-aprobación teoría FIPS203/SP800-227 PASS; pista original Pulso Modular; copia privada recuperada 2/2 exacta. Turno 14:30 tras cierre CS024; no publicar antes. 44/90 cerradas, reserva 5/8. Próxima producción EP065 ML-DSA.

@@ -1,0 +1,375 @@
+{
+  "duration_s": 70.03333333333333,
+  "frame_count": 2101,
+  "music_source_sections": [
+    {
+      "title": "Raíz Luminosa",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 6687,
+      "source_start_s": 0,
+      "source_end_s": 70.03333333333333
+    }
+  ],
+  "active_ratio_dB": 22.000003814697266,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 66,
+      "voice_start_s": 0.06,
+      "voice_end_s": 2.08,
+      "text": "¿Firmar solamente con funciones hash?",
+      "sha256": "c823d702148313640a029ff15e15cf7b5db750e7738d8b27c468e7f4ca34ffc6"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 66,
+      "last_frame_exclusive": 177,
+      "voice_start_s": 2.2600000000000002,
+      "voice_end_s": 5.800000000000001,
+      "text": "Este esquema de firmas poscuánticas deriva de SPHINCS más.",
+      "sha256": "2cc10f097ed75a05869634898f4d8b5d34fa1e18871e8126b8152b040c4fbe3a"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 177,
+      "last_frame_exclusive": 319,
+      "voice_start_s": 5.96,
+      "voice_end_s": 10.52,
+      "text": "No requiere mantener un contador persistente de índices entre firmas.",
+      "sha256": "cebb03f50c0b4acc0d2e5ce0eca9a7f773b66ee5c32d74c5045216981b7214d1"
+    },
+    {
+      "cue": 4,
+      "scene": 1,
+      "first_frame": 319,
+      "last_frame_exclusive": 398,
+      "voice_start_s": 10.693333333333333,
+      "voice_end_s": 13.033333333333333,
+      "text": "Sigue necesitando una clave privada.",
+      "sha256": "e9d7e80cc320935e6a6ac565e02508261978fd72e054544e1c23136f045ac085"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 398,
+      "last_frame_exclusive": 538,
+      "voice_start_s": 13.326666666666668,
+      "voice_end_s": 17.80666666666667,
+      "text": "Un árbol de Merkle combina pares de nodos mediante una función hash.",
+      "sha256": "35e1eb82a0512ee5b66f03a8803917c6df8564d3195cc9659a85f431fdf145ec"
+    },
+    {
+      "cue": 6,
+      "scene": 2,
+      "first_frame": 538,
+      "last_frame_exclusive": 651,
+      "voice_start_s": 17.993333333333332,
+      "voice_end_s": 21.593333333333334,
+      "text": "Cuatro hojas producen dos nodos internos y finalmente una raíz.",
+      "sha256": "c46c8c8c55ed2402d2f30327178dbe120f1c7f17c2b3b831321365237f60ae67"
+    },
+    {
+      "cue": 7,
+      "scene": 2,
+      "first_frame": 651,
+      "last_frame_exclusive": 732,
+      "voice_start_s": 21.759999999999998,
+      "voice_end_s": 24.16,
+      "text": "La raíz compromete el conjunto de hojas.",
+      "sha256": "5f97b0cc4c15e9670370fd9cfa4c5332fdad0629290c54b5ef84b2661944f916"
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 732,
+      "last_frame_exclusive": 832,
+      "voice_start_s": 24.459999999999997,
+      "voice_end_s": 27.619999999999997,
+      "text": "Para comprobar la hoja cero no necesitamos todo el árbol.",
+      "sha256": "9e8b97c380aa3bc7b76ddce70153330354c0a1d729d95735e278e45fdcbf30ba"
+    },
+    {
+      "cue": 9,
+      "scene": 3,
+      "first_frame": 832,
+      "last_frame_exclusive": 976,
+      "voice_start_s": 27.793333333333333,
+      "voice_end_s": 32.413333333333334,
+      "text": "Conocemos su hermano, la hoja uno, y el nodo del otro subárbol.",
+      "sha256": "404dd8bda64233d980046966daafa8a086dcd8e6deb915525f5cab5035169fbb"
+    },
+    {
+      "cue": 10,
+      "scene": 3,
+      "first_frame": 976,
+      "last_frame_exclusive": 1084,
+      "voice_start_s": 32.593333333333334,
+      "voice_end_s": 35.89333333333333,
+      "text": "Aplicando los hashes en orden reconstruimos la raíz.",
+      "sha256": "af69ca537ccb908f51aefba33d70aa22e2ecd6172d1b4c5e573da0420aaf9088"
+    },
+    {
+      "cue": 11,
+      "scene": 4,
+      "first_frame": 1084,
+      "last_frame_exclusive": 1252,
+      "voice_start_s": 36.193333333333335,
+      "voice_end_s": 41.61333333333333,
+      "text": "La primera etapa genera una firma sobre el resumen del mensaje usando un conjunto de árboles.",
+      "sha256": "7df5c1b2b8768e7d1a6dfceabf9a606556272b30c06af6d3d7fc1f17944f76e6"
+    },
+    {
+      "cue": 12,
+      "scene": 4,
+      "first_frame": 1252,
+      "last_frame_exclusive": 1369,
+      "voice_start_s": 41.79333333333334,
+      "voice_end_s": 45.53333333333333,
+      "text": "Un hiperárbol autentica la clave reconstruida de esa primera etapa.",
+      "sha256": "7df8fe9b7eea11a43ce1e09c353591522ab40d30a713319adeb3e42b56a4953a"
+    },
+    {
+      "cue": 13,
+      "scene": 4,
+      "first_frame": 1369,
+      "last_frame_exclusive": 1451,
+      "voice_start_s": 45.693333333333335,
+      "voice_end_s": 48.25333333333333,
+      "text": "Cada capa utiliza firmas de un solo uso.",
+      "sha256": "a08f31793852ae3b5bb62d511ab312180b83518fb66baf02c617779899311a6a"
+    },
+    {
+      "cue": 14,
+      "scene": 4,
+      "first_frame": 1451,
+      "last_frame_exclusive": 1598,
+      "voice_start_s": 48.42666666666667,
+      "voice_end_s": 53.04666666666667,
+      "text": "El verificador reconstruye la raíz y la compara con la clave pública.",
+      "sha256": "47b57897494c9eb96cdd6608ac84cf3f562ff6b3456cd5785733cde5beb7f75c"
+    },
+    {
+      "cue": 15,
+      "scene": 5,
+      "first_frame": 1598,
+      "last_frame_exclusive": 1750,
+      "voice_start_s": 53.32666666666667,
+      "voice_end_s": 58.22666666666667,
+      "text": "En la variante de menor tamaño, cada firma ocupa siete mil ochocientos cincuenta y seis bytes.",
+      "sha256": "51e13193bdcff0846350e0990a3ab61741b96c8adcffbdc3a3fdf858b9b3a827"
+    },
+    {
+      "cue": 16,
+      "scene": 5,
+      "first_frame": 1750,
+      "last_frame_exclusive": 1888,
+      "voice_start_s": 58.39333333333334,
+      "voice_end_s": 62.833333333333336,
+      "text": "En la variante rápida, la firma ocupa diecisiete mil ochenta y ocho bytes.",
+      "sha256": "04ae750abeed9996f1c6790db1f79bb93ab37deeb9a68e3f160d185267e60672"
+    },
+    {
+      "cue": 17,
+      "scene": 5,
+      "first_frame": 1888,
+      "last_frame_exclusive": 1991,
+      "voice_start_s": 62.99333333333333,
+      "voice_end_s": 66.25333333333333,
+      "text": "En ambos casos las claves públicas tienen treinta y dos bytes.",
+      "sha256": "43221561f74993e39c822b0aec91263c91cfae8a2aabe44f26d57c91947332d1"
+    },
+    {
+      "cue": 18,
+      "scene": 5,
+      "first_frame": 1991,
+      "last_frame_exclusive": 2101,
+      "voice_start_s": 66.42666666666666,
+      "voice_end_s": 69.80666666666666,
+      "text": "La elección depende del ancho de banda y del tiempo de firma.",
+      "sha256": "2561099a09a87fe199b76190281881fbd77746025bb402f21b868e38905817bc"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 66,
+      "lines": [
+        "¿Firmar solamente con funciones hash?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 66,
+      "last_frame_exclusive": 177,
+      "lines": [
+        "Este esquema de firmas",
+        "poscuánticas deriva de SPHINCS más."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 177,
+      "last_frame_exclusive": 319,
+      "lines": [
+        "No requiere mantener un contador",
+        "persistente de índices entre firmas."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 319,
+      "last_frame_exclusive": 398,
+      "lines": [
+        "Sigue necesitando una clave privada."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 398,
+      "last_frame_exclusive": 538,
+      "lines": [
+        "Un árbol de Merkle combina pares",
+        "de nodos mediante una función hash."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 538,
+      "last_frame_exclusive": 651,
+      "lines": [
+        "Cuatro hojas producen dos nodos",
+        "internos y finalmente una raíz."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 651,
+      "last_frame_exclusive": 732,
+      "lines": [
+        "La raíz compromete el conjunto de hojas."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 732,
+      "last_frame_exclusive": 832,
+      "lines": [
+        "Para comprobar la hoja cero",
+        "no necesitamos todo el árbol."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 832,
+      "last_frame_exclusive": 976,
+      "lines": [
+        "Conocemos su hermano, la hoja uno,",
+        "y el nodo del otro subárbol."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 976,
+      "last_frame_exclusive": 1084,
+      "lines": [
+        "Aplicando los hashes en orden",
+        "reconstruimos la raíz."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1084,
+      "last_frame_exclusive": 1175,
+      "lines": [
+        "La primera etapa genera",
+        "una firma sobre el resumen"
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1175,
+      "last_frame_exclusive": 1252,
+      "lines": [
+        "del mensaje usando un conjunto de árboles."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1252,
+      "last_frame_exclusive": 1369,
+      "lines": [
+        "Un hiperárbol autentica la clave",
+        "reconstruida de esa primera etapa."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1369,
+      "last_frame_exclusive": 1451,
+      "lines": [
+        "Cada capa utiliza firmas de un solo uso."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1451,
+      "last_frame_exclusive": 1598,
+      "lines": [
+        "El verificador reconstruye la raíz",
+        "y la compara con la clave pública."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1598,
+      "last_frame_exclusive": 1676,
+      "lines": [
+        "En la variante de menor tamaño,",
+        "cada firma ocupa"
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1676,
+      "last_frame_exclusive": 1750,
+      "lines": [
+        "siete mil ochocientos",
+        "cincuenta y seis bytes."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1750,
+      "last_frame_exclusive": 1888,
+      "lines": [
+        "En la variante rápida, la firma ocupa",
+        "diecisiete mil ochenta y ocho bytes."
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 1888,
+      "last_frame_exclusive": 1991,
+      "lines": [
+        "En ambos casos las claves públicas",
+        "tienen treinta y dos bytes."
+      ],
+      "cue": 17
+    },
+    {
+      "first_frame": 1991,
+      "last_frame_exclusive": 2101,
+      "lines": [
+        "La elección depende del ancho",
+        "de banda y del tiempo de firma."
+      ],
+      "cue": 18
+    }
+  ]
+}

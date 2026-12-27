@@ -1,0 +1,115 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Firmar solamente con funciones hash?",
+    "small": "¿Firmar solamente con funciones has?",
+    "pass": true,
+    "medium": "¿Firmar solamente con funciones hash?"
+  },
+  {
+    "cue": 2,
+    "expected": "Este esquema de firmas poscuánticas deriva de SPHINCS más.",
+    "small": "Este esquema de firmas poscoánticas deriva de Sphinx MASS.",
+    "pass": true,
+    "medium": "Este esquema de firmas poscuánticas deriva de Sphinx más."
+  },
+  {
+    "cue": 3,
+    "expected": "No requiere mantener un contador persistente de índices entre firmas.",
+    "small": "No requiere mantener un contador persistente de índices entre firmas.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Sigue necesitando una clave privada.",
+    "small": "sigue necesitando una clave privada.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "Un árbol de Merkle combina pares de nodos mediante una función hash.",
+    "small": "Un árbol de Merkle combina pares de nodos mediante una función hash.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Cuatro hojas producen dos nodos internos y finalmente una raíz.",
+    "small": "4 hojas producen 2 nodos internos y finalmente 1 raíz.",
+    "pass": true,
+    "medium": "Cuatro hojas producen dos nodos internos y finalmente una raíz."
+  },
+  {
+    "cue": 7,
+    "expected": "La raíz compromete el conjunto de hojas.",
+    "small": "La raíz compromete el conjunto de hojas.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "Para comprobar la hoja cero no necesitamos todo el árbol.",
+    "small": "Para comprobar la hoja cero no necesitamos todo el árbol.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Conocemos su hermano, la hoja uno, y el nodo del otro subárbol.",
+    "small": "Conocemos su hermano, la hoja uno y el nodo del otro subárbol.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Aplicando los hashes en orden reconstruimos la raíz.",
+    "small": "Aplicando los halles en orden, reconstruimos la raíz.",
+    "pass": true,
+    "medium": "Aplicando los hashes en orden, reconstruimos la raíz."
+  },
+  {
+    "cue": 11,
+    "expected": "La primera etapa genera una firma sobre el resumen del mensaje usando un conjunto de árboles.",
+    "small": "La primera etapa genera una firma sobre el resumen del mensaje usando un conjunto de árboles.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "Un hiperárbol autentica la clave reconstruida de esa primera etapa.",
+    "small": "Un hiperárbol auténtica, la clave reconstruida de esa primera etapa.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "Cada capa utiliza firmas de un solo uso.",
+    "small": "Cada capa utiliza firmas de un solo uso.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "El verificador reconstruye la raíz y la compara con la clave pública.",
+    "small": "El verificador reconstruye la raíz y la compara con la clave pública.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "En la variante de menor tamaño, cada firma ocupa siete mil ochocientos cincuenta y seis bytes.",
+    "small": "En la variante de menor tamaño cada firma ocupa 7.856 bytes.",
+    "pass": true
+  },
+  {
+    "cue": 16,
+    "expected": "En la variante rápida, la firma ocupa diecisiete mil ochenta y ocho bytes.",
+    "small": "En la variante rápida, Anafirma ocupa 17.088 bytes.",
+    "pass": true,
+    "medium": "En la variante rápida, la firma ocupa 17.088 bytes"
+  },
+  {
+    "cue": 17,
+    "expected": "En ambos casos las claves públicas tienen treinta y dos bytes.",
+    "small": "En ambos casos, las claves públicas tienen 32 bytes.",
+    "pass": true
+  },
+  {
+    "cue": 18,
+    "expected": "La elección depende del ancho de banda y del tiempo de firma.",
+    "small": "La elección depende del ancho de banda y del tiempo de firma.",
+    "pass": true
+  }
+]
