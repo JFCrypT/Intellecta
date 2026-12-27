@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 08:47 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **27/12/2026, 08:53 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -13,6 +13,8 @@ Corte de verificación: **27/12/2026, 08:47 AR**. El lanzamiento inaugural ya es
 - 27/12 (cambio de José 01:14 AR): computación cuántica primero hasta 15:00; ICS después hasta 20:00, condicionado a QA, espejo y archivo. EP060–062 y CS024: 19 fotogramas/fichas v1.1 aprobados; se corrigió solo el título y gancho de EP060 escena 1, otras 18 imágenes idénticas. QA teórico/visual PASS; producción final en su turno tras cierre de la producción anterior. El 28/12 se reanuda la tabla original sin repetir CS009 si fue cerrado.
 
 ## Pieza activa y siguiente ciclo
+- **27/12 08:53 AR EP060 v1.3 FINAL QA PASS:** 72 s, 17/17 WAV/AAC, 6/6 exactos, post-aprobación teoría PASS, audio AAC idéntico v1.2. Copia privada recuperada 2/2. Reserva v1.3 única, publicación 09:00 AR. No usar anteriores; EP061 v1.2 siguiente producción.
+- **27/12 08:51 AR: auditoría teórica posterior a aprobación PASS de las 13 piezas**: EP060–063/CS024, EP064–066/CS025, EP025–027/CS009, con revisiones de glifos y propiedad OPC UA aprobadas 08:50 AR. EP060 v1.3 remontaje en curso, EP061/62 v1.2, CS024 v1.3, PQC v1.1, EP025/27 v3.1, EP026/CS009 originales. Ver revisiones post aprobación por ciclo; CS009 concordancia de cátedra según evidencia previa, originales no accesibles en este turno. QA audiovisual pendiente de las piezas nuevas/revisadas.
 - **27/12 08:47 AR:** EP060 v1.2 audiovisual PASS (72 s, 17/17 WAV/AAC, 6/6 placas exactas), teoría posterior PASS, retenido por glifos tipográficos detectados en textos auxiliares, requiere mínima revisión y aprobación. EP063 v1.0/PQC v1.1/EP025 v3.1 aprobados 08:45; auditoría teórica consciente posterior en curso. EP027 retenido por distinción Value atributo / EngineeringUnits propiedad, corrección visual específica. No publicar versiones retenidas. 41/90 lugares cerrados.
 - **27/12 08:39 AR:** EP060/CS024 Bloch v1.2 aprobados por José; EP060 montaje/QA final en curso. Nuevo ciclo cuántica 4+1 (EP060–063, CS024), luego PQC (EP064–066, CS025), y luego ICS. EP063 preproducción teórica/visual PASS, aprobación pendiente; PQC v1.0 requiere ajustar notación de claves; EP025 v3.0 retenida para nueva pirámide Purdue por indicación del 27/12 08:41 AR. EP046 retenido por duplicación; reemplazo futuro a definir. 90 lugares de plan incluyendo EP046 retenido.
 - **27/12/2026, 08:26 AR — Bloch v1.2 propuesta:** José solicitó agregar la esfera de Bloch. EP060 v1.1 retenido, no publicar hasta aprobación de v1.2 y QA final. Nueva escena y lámina CS024 propuestas, 500 verificaciones PASS; EP061/062 intactos. [QA](QA_PREPRODUCCION_BLOCH_v1.2.md). 41/85 cerradas; ICS íntegro disponible.

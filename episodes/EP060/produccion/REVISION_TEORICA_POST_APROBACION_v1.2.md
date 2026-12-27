@@ -18,3 +18,6 @@ Aprobación de José 27/12 08:27 AR. Segundo cotejo 08:43–08:45 AR con fuentes
 - 1000 estados complejos aleatorios normalizados, comparación de matrices densidad obtenidas directamente contra expansión Pauli y comprobación de invariancia por fase global; PASS. Precisión de punto flotante.
 - 6/6 fotogramas de versión aprobada, sin discrepancias teóricas detectadas. No se declara ejecución en QPU.
 **Resultado teórico post-aprobación: PASS.** QA audiovisual se verifica por separado.
+
+### Adenda v1.3 aprobada 08:50:54 AR
+Dos placas corrigen exclusivamente representación de kets y texto menor. Se vuelven a contrastar la base computacional y H en Watrous, *Quantum information* y Shor, lección 2, pp.2–3; 6/6 SHA de nueva versión. Son los mismos estados, fórmulas y ejemplos; 4/6 placas idénticas. **PASS post última aprobación de EP060 v1.3**.

@@ -1,0 +1,130 @@
+{
+  "duration_s": 72.0,
+  "frame_count": 2160,
+  "bytes": 2381306,
+  "sha256": "b5fd601dd2d9631be1a92ea52e6b1286417d0c951f1879ffa68261c2eb2afc89",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22.0,
+  "loudness": {
+    "input_i": "-20.09",
+    "input_tp": "-1.85",
+    "input_lra": "2.90",
+    "input_thresh": "-30.44",
+    "output_i": "-16.72",
+    "output_tp": "-1.50",
+    "output_lra": "2.50",
+    "output_thresh": "-27.03",
+    "normalization_type": "dynamic",
+    "target_offset": "0.72"
+  },
+  "max_cps": 18.367346938775512,
+  "min_cue_sec": 2.566666666666667,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999173387655426
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999651626308609
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999743216150127
+    },
+    {
+      "cue": 4,
+      "correlation": 0.9999523178812728
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999395501168442
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999836986151186
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999303804154569
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999326172797877
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999806829343232
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999243136406637
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999186481789741
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999444052811799
+    },
+    {
+      "cue": 13,
+      "correlation": 0.9999608122434824
+    },
+    {
+      "cue": 14,
+      "correlation": 0.9999475044709344
+    },
+    {
+      "cue": 15,
+      "correlation": 0.9999575573817417
+    },
+    {
+      "cue": 16,
+      "correlation": 0.9999298339698205
+    },
+    {
+      "cue": 17,
+      "correlation": 0.9999572445535198
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "f2a738c9670a051732e45cb4c97c6752a1220dd1100a0a64d0dd4b6171527ac7",
+      "decoded_mae": 1.1868208646774292
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "e6b95fe25a827bb3bacfa8f1932cbc22bb0173ed3ba712e94d149692a66e06f8",
+      "decoded_mae": 0.8531646728515625
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "4d4a99bb572c98e44ee34424175ea5abc38e6172ef0d857203117e40812e99f5",
+      "decoded_mae": 1.167140245437622
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "2580a262887d447f357b747a7667978c629b28502b4bb9ee8fead7af16a6757a",
+      "decoded_mae": 1.055746078491211
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "73d2f43bb2731c79f44a4c3cb5e23b1c9c140f9190870bc11678d80b3297b6d6",
+      "decoded_mae": 0.9698851704597473
+    },
+    {
+      "scene": 6,
+      "approved_sha256": "7aceab625e005d23b628da02acf6d5ea231740f84c20cedfb3eedf43ef2a1243",
+      "decoded_mae": 1.2339915037155151
+    }
+  ],
+  "asr_verified": 17,
+  "asr_total": 17,
+  "status": "PASS",
+  "visual_review": "12 fotogramas decodificados inspeccionados; corrección de notación en escenas 2/6 confirmada; 6/6 fuentes aprobadas exactas.",
+  "theoretical_post_approval": "PASS post aprobación v1.3 (IBM/MIT, 1000 estados)",
+  "audio_identical_v12_sha256": "fcf7f80964c82f43f0f69c20d0b13d920c4beb60c52c38b7fccce3b343509293"
+}

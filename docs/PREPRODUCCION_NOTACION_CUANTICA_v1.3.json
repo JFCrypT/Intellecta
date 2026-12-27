@@ -1,0 +1,281 @@
+{
+  "state": "pendiente_aprobacion",
+  "frames": [
+    {
+      "id": "EP060",
+      "scene": 1,
+      "version": "v1.3",
+      "file": "EP060_v1.3_01.png",
+      "sha256": "f2a738c9670a051732e45cb4c97c6752a1220dd1100a0a64d0dd4b6171527ac7",
+      "previous_sha256": "f2a738c9670a051732e45cb4c97c6752a1220dd1100a0a64d0dd4b6171527ac7",
+      "bytes": 148551,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "EP060",
+      "scene": 2,
+      "version": "v1.3",
+      "file": "EP060_v1.3_02.png",
+      "sha256": "e6b95fe25a827bb3bacfa8f1932cbc22bb0173ed3ba712e94d149692a66e06f8",
+      "previous_sha256": "3d5002b0ea903c4fc21cad8c34878e5cb46bb2a182c7e035967c825ef1fa241e",
+      "bytes": 115781,
+      "changed": true,
+      "bbox": [
+        298,
+        628,
+        702,
+        682
+      ]
+    },
+    {
+      "id": "EP060",
+      "scene": 3,
+      "version": "v1.3",
+      "file": "EP060_v1.3_03.png",
+      "sha256": "4d4a99bb572c98e44ee34424175ea5abc38e6172ef0d857203117e40812e99f5",
+      "previous_sha256": "4d4a99bb572c98e44ee34424175ea5abc38e6172ef0d857203117e40812e99f5",
+      "bytes": 125884,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "EP060",
+      "scene": 4,
+      "version": "v1.3",
+      "file": "EP060_v1.3_04.png",
+      "sha256": "2580a262887d447f357b747a7667978c629b28502b4bb9ee8fead7af16a6757a",
+      "previous_sha256": "2580a262887d447f357b747a7667978c629b28502b4bb9ee8fead7af16a6757a",
+      "bytes": 245310,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "EP060",
+      "scene": 5,
+      "version": "v1.3",
+      "file": "EP060_v1.3_05.png",
+      "sha256": "73d2f43bb2731c79f44a4c3cb5e23b1c9c140f9190870bc11678d80b3297b6d6",
+      "previous_sha256": "73d2f43bb2731c79f44a4c3cb5e23b1c9c140f9190870bc11678d80b3297b6d6",
+      "bytes": 118415,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "EP060",
+      "scene": 6,
+      "version": "v1.3",
+      "file": "EP060_v1.3_06.png",
+      "sha256": "7aceab625e005d23b628da02acf6d5ea231740f84c20cedfb3eedf43ef2a1243",
+      "previous_sha256": "07aec0c5f46b812dec1c9faaba4138ca298f52c3bd389f2e639424213abc6b38",
+      "bytes": 150714,
+      "changed": true,
+      "bbox": [
+        355,
+        1620,
+        838,
+        1661
+      ]
+    },
+    {
+      "id": "EP061",
+      "scene": 1,
+      "version": "v1.2",
+      "file": "EP061_v1.2_01.png",
+      "sha256": "6e577cd3cf1d7c92955dc3a1c708b91c90c188c96473f87f4487bb6c1057e369",
+      "previous_sha256": "6e577cd3cf1d7c92955dc3a1c708b91c90c188c96473f87f4487bb6c1057e369",
+      "bytes": 115507,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "EP061",
+      "scene": 2,
+      "version": "v1.2",
+      "file": "EP061_v1.2_02.png",
+      "sha256": "476db646cde3b55442202f3fdb9775e62589f8803658b72bb8e90ff2120bcf67",
+      "previous_sha256": "476db646cde3b55442202f3fdb9775e62589f8803658b72bb8e90ff2120bcf67",
+      "bytes": 95441,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "EP061",
+      "scene": 3,
+      "version": "v1.2",
+      "file": "EP061_v1.2_03.png",
+      "sha256": "ecf66aed4d10c282fa5135c116748dfb88a1138790d344b03c009c61e71d59a7",
+      "previous_sha256": "771f6e7beb9c3449d1158942fbd7991f30b446f7a6c6ce3ad58579098b8de36b",
+      "bytes": 109622,
+      "changed": true,
+      "bbox": [
+        478,
+        1621,
+        776,
+        1660
+      ]
+    },
+    {
+      "id": "EP061",
+      "scene": 4,
+      "version": "v1.2",
+      "file": "EP061_v1.2_04.png",
+      "sha256": "39213f5eabc8010804e6737a1774e0464421d8be236f0ea01015510b533ff28e",
+      "previous_sha256": "2a7bf3569278f1ace9cbd0b30223591df30a47ce8bacc807bb53d2c426ab3db9",
+      "bytes": 156781,
+      "changed": true,
+      "bbox": [
+        505,
+        1620,
+        907,
+        1661
+      ]
+    },
+    {
+      "id": "EP061",
+      "scene": 5,
+      "version": "v1.2",
+      "file": "EP061_v1.2_05.png",
+      "sha256": "99935780277b13ee87b440d80812262217c4c93c25cd21daf5a6972380f3d5db",
+      "previous_sha256": "99935780277b13ee87b440d80812262217c4c93c25cd21daf5a6972380f3d5db",
+      "bytes": 105294,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "EP062",
+      "scene": 1,
+      "version": "v1.2",
+      "file": "EP062_v1.2_01.png",
+      "sha256": "c406adcf6c95fd310b31f96eae40f7c83989eea7b45b8615483ffb7317e200c6",
+      "previous_sha256": "38e24b94d288cf5c68cbd578a25ffc803a07ce783efe7ffcbe001f6626139679",
+      "bytes": 139703,
+      "changed": true,
+      "bbox": [
+        537,
+        1620,
+        830,
+        1661
+      ]
+    },
+    {
+      "id": "EP062",
+      "scene": 2,
+      "version": "v1.2",
+      "file": "EP062_v1.2_02.png",
+      "sha256": "25897e2650758fd95e3c3c92a513bca0ae3a48ac5eecb5f9ad448779de308d67",
+      "previous_sha256": "d900ae09e6d6376f0737aca739b30c03f06ae796830498b0df6d9de45b2a1f16",
+      "bytes": 128877,
+      "changed": true,
+      "bbox": [
+        416,
+        559,
+        900,
+        1661
+      ]
+    },
+    {
+      "id": "EP062",
+      "scene": 3,
+      "version": "v1.2",
+      "file": "EP062_v1.2_03.png",
+      "sha256": "3a054ce22b6f3acdb31f6b593ca8ab260ca77605f781ff87596174ef66220d1d",
+      "previous_sha256": "973da85cadff4cdf8a844b177f4ab2cc3168d35acee1dce6ebbe1e3ecba884cb",
+      "bytes": 110154,
+      "changed": true,
+      "bbox": [
+        416,
+        559,
+        598,
+        603
+      ]
+    },
+    {
+      "id": "EP062",
+      "scene": 4,
+      "version": "v1.2",
+      "file": "EP062_v1.2_04.png",
+      "sha256": "1b06703faf523c46c759f3f20fa1904fe63edad3d0612322e23a255e1e64a10f",
+      "previous_sha256": "1b06703faf523c46c759f3f20fa1904fe63edad3d0612322e23a255e1e64a10f",
+      "bytes": 130647,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "EP062",
+      "scene": 5,
+      "version": "v1.2",
+      "file": "EP062_v1.2_05.png",
+      "sha256": "024a30112489f037968772f3569c073c66687cf3549b706444db547f063dd69d",
+      "previous_sha256": "024a30112489f037968772f3569c073c66687cf3549b706444db547f063dd69d",
+      "bytes": 170965,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "CS024",
+      "scene": 1,
+      "version": "v1.3",
+      "file": "CS024_01.png",
+      "sha256": "564be8a144e9242fcf4fc1365b2da5494b4fe573cf449da0d24184fe9ab9e529",
+      "previous_sha256": "338fdce7a25cab4855aadc39d9a6d2dd99a5425aaee2c484f7157cf454b69eef",
+      "bytes": 82719,
+      "changed": true,
+      "bbox": [
+        365,
+        419,
+        691,
+        709
+      ]
+    },
+    {
+      "id": "CS024",
+      "scene": 2,
+      "version": "v1.3",
+      "file": "CS024_02.png",
+      "sha256": "832a3d0ea336ccddc4c760302f61baa9d15c8d74e828e22a4ebb95d0b44a4e63",
+      "previous_sha256": "832a3d0ea336ccddc4c760302f61baa9d15c8d74e828e22a4ebb95d0b44a4e63",
+      "bytes": 159353,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "CS024",
+      "scene": 3,
+      "version": "v1.3",
+      "file": "CS024_03.png",
+      "sha256": "bdddea91e1aaa22e90d34bdc429982664cf0d19c2107c5daf1805cfdbfa73c72",
+      "previous_sha256": "bdddea91e1aaa22e90d34bdc429982664cf0d19c2107c5daf1805cfdbfa73c72",
+      "bytes": 109238,
+      "changed": false,
+      "bbox": null
+    },
+    {
+      "id": "CS024",
+      "scene": 4,
+      "version": "v1.3",
+      "file": "CS024_04.png",
+      "sha256": "216572df70cf4a81ee2a36cd38cec8ec8eb6f1c0226fbd6d0f743be498d1fc41",
+      "previous_sha256": "ecbde4f6484e5485d46a2ceab62cdd92ecb60de472712c11463247baa6fa0f45",
+      "bytes": 72150,
+      "changed": true,
+      "bbox": [
+        338,
+        419,
+        432,
+        449
+      ]
+    },
+    {
+      "id": "CS024",
+      "scene": 5,
+      "version": "v1.3",
+      "file": "CS024_05.png",
+      "sha256": "6704c990091ea9f37a8de070e3723d0b701d4764fed8a8a63ff15b3de0a154cc",
+      "previous_sha256": "6704c990091ea9f37a8de070e3723d0b701d4764fed8a8a63ff15b3de0a154cc",
+      "bytes": 102795,
+      "changed": false,
+      "bbox": null
+    }
+  ]
+}
