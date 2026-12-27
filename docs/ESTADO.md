@@ -1,19 +1,20 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 14:43 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **27/12/2026, 15:40 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
-| Videos | 33 | 65 | 32 |
+| Videos | 34 | 65 | 31 |
 | Cheat sheets | 14 | 25 | 11 |
-| Total | 47 (52 %) | 90 | 43 |
+| Total | 48 (53 %) | 90 | 42 |
 
 ## Producción y distribución vigente
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. Todas las 13 piezas aprobadas visualmente, revisión teórica posterior PASS; ninguna se publica sin QA audiovisual/gráfico final, reserva recuperable, espejo y archivo.
-- Reserva publicable actual **7/8**: EP065 v1.1, EP066 v1.1, CS025 v1.1, EP025 v3.1, EP026 v3.0, EP027 v3.1 y CS009 v3.1. Todos con QA final y auditoría teórica posterior PASS; no producir reserva adicional hasta liberar cupo. EP046 lugar futuro retenido por posible duplicado ML-KEM.
-- Drive 110/110, 33 MP4 +77 PNG de 14 fichas, privacidad confirmada. Ciclos FEM, linealización y cuántica cerrados.
+- Reserva publicable actual **6/8**: EP066 v1.1, CS025 v1.1, EP025 v3.1, EP026 v3.0, EP027 v3.1 y CS009 v3.1. Todos con QA final y auditoría teórica posterior PASS; no producir reserva adicional hasta liberar cupo. EP046 lugar futuro retenido por posible duplicado ML-KEM.
+- Drive 111/111, 34 MP4 +77 PNG de 14 fichas, privacidad confirmada. Ciclos FEM, linealización y cuántica cerrados.
 
 ## Pieza activa y siguiente ciclo
+- **27/12/2026, 15:40 AR — EP065 ML-DSA CERRADO:** v1.1, 70,6667 s, 17/17 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS FIPS204. [Instagram](https://www.instagram.com/reel/Dhdlq4HvXR_/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724054800047951124) públicos verificados (49 posts incl. bienvenida), un envío por red, etiquetas IA on y descripción espejo 328 chars. TT creación 15:37 AR, Everyone tras revisión; IG Shared reel y perfil verificado 15:40 AR. Copyright y Content Check Lite PASS. Música original Firma de Neón. [Drive privado](https://drive.google.com/file/d/1M26GGNaBFDVly3J6DtFMygpBUNYCGOzW/view), MP4 SHA/bytes exactos, índice 111/111 (34 MP4 +77 PNG de 14 fichas). 48/90 cerradas, reserva 6/8; próximo EP066 16:30 AR. [Recibo](../episodes/EP065/PUBLICACION.json).
 - **27/12/2026, 14:43 AR — EP064 ML-KEM CERRADO:** v1.1, 71,1667 s, 17/17 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS FIPS203/SP800-227. [Instagram](https://www.instagram.com/reel/DhdfBuePC2v/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724039842673249543) públicos verificados (48 posts incl. bienvenida), envío único por red, etiquetas IA on y descripción espejo 331 chars. TT creación 14:39 AR, Everyone tras revisión; IG Shared reel y perfil verificado 14:42 AR. Copyright y Content Check Lite PASS tras espera. Música original Pulso Modular. [Drive privado](https://drive.google.com/file/d/19zlQKJAnrLsKYtiBWwYRfSpfDOxT1U0j/view), MP4 SHA/bytes exactos, índice 110/110 (33 MP4 +77 PNG de 14 fichas). 47/90 cerradas, reserva 7/8; próximo EP065 15:30 AR. [Recibo](../episodes/EP064/PUBLICACION.json).
 - **27/12 13:43 AR — EP025/EP027 v3.1 RESERVA:** remontaje visual Purdue triangular y distinción EngineeringUnits propiedad, respectivamente. 6/6 PNG exactos en cada uno, 12 cuadros decodificados por episodio revisados, 68,0667/71,5667 s, audio AAC y PCM bit-idénticos al validado v3.0, 14/14 y 15/15 WAV/AAC originales (sin resíntesis), teoría post-aprobación PASS, respaldo privado 4/4 exacto. Turnos 18:30/20:30, tras PQC según orden. Todas las 13 piezas del día con QA final y teoría posterior PASS. 46/90 cerradas, reserva 8/8; próxima EP064 14:30.
 - **27/12/2026, 13:39 AR — CS024 Computación cuántica CERRADO:** v1.3 cinco PNG aprobados exactos, teoría posterior y QA final PASS, sin música. [Instagram](https://www.instagram.com/p/DhdX0MRRFhZ/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724023621416439060) públicos, 47 posts por perfil incl. bienvenida; un envío por red, caption espejo. TikTok IA activada, Everyone tras revisión; IG carrusel de cinco páginas verificado pese al error posterior de MBS (no se reenvió). [Drive](https://drive.google.com/drive/folders/1MQXLH0y7SnOwNCxykz3uMnl8TrI7vuFU) 5/5 SHA/bytes exactos, índice 109/109 (32 MP4 y 77 PNG de 14 fichas). Ciclo cuántico 4+1 completo; 46/90 cerradas, reserva 6/8, próximo EP064 14:30 AR. [Recibo](../cheatsheets/CS024/PUBLICACION.json).

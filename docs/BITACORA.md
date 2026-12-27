@@ -470,3 +470,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 13:43 AR: EP025/EP027 v3.1 remontados sin regenerar voces ni música. AAC y PCM idénticos, 6/6 PNG exactos por pieza, 12 cuadros revisados por pieza, 4/4 respaldos privados verificados. Todas las piezas de hoy final PASS; 8/8 reserva.
 
 - 27/12 14:43 AR: EP064 v1.1 ML-KEM cerrado espejo y Drive 110/110, QA final y teoría posterior PASS. 47/90 cerradas, reserva7/8; siguiente EP065 15:30 AR.
+
+- 27/12 15:40 AR: EP065 v1.1 ML-DSA cerrado espejo y Drive 111/111, QA final y teoría posterior PASS. 48/90 cerradas, reserva6/8; siguiente EP066 16:30 AR.
