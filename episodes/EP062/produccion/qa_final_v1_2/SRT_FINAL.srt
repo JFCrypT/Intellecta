@@ -1,0 +1,69 @@
+1
+00:00:00,000 --> 00:00:02,067
+¿Cómo se forma un par entrelazado?
+
+2
+00:00:02,067 --> 00:00:05,367
+Dos qubits se representan
+con cuatro amplitudes.
+
+3
+00:00:05,367 --> 00:00:07,533
+Inicializamos los dos en cero.
+
+4
+00:00:07,533 --> 00:00:11,500
+Primero aplicamos Hadamard al
+control y dejamos el objetivo igual.
+
+5
+00:00:11,500 --> 00:00:15,267
+Aparecen dos términos, pero todavía
+tenemos un producto de estados.
+
+6
+00:00:15,267 --> 00:00:20,433
+Con el control en uno, la compuerta
+invierte el objetivo: de cero a uno.
+
+7
+00:00:20,433 --> 00:00:23,100
+Obtenemos un estado de Bell entrelazado,
+
+8
+00:00:23,100 --> 00:00:26,167
+que no es producto de dos
+estados de un qubit.
+
+9
+00:00:26,167 --> 00:00:30,967
+Al medir en Z obtenemos dos ceros
+o dos unos, con igual probabilidad.
+
+10
+00:00:30,967 --> 00:00:33,733
+Cada medición local
+sigue siendo aleatoria.
+
+11
+00:00:33,733 --> 00:00:36,633
+Esto no permite
+comunicación superlumínica.
+
+12
+00:00:36,633 --> 00:00:39,500
+Podés reproducirlo en Python con NumPy.
+
+13
+00:00:39,500 --> 00:00:43,100
+El producto tensorial construye
+Hadamard sobre el primer qubit,
+
+14
+00:00:43,100 --> 00:00:45,200
+y luego multiplicamos por CNOT.
+
+15
+00:00:45,200 --> 00:00:48,467
+Los módulos cuadrados
+dan las probabilidades.

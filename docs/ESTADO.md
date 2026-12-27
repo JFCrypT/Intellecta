@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 09:09 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **27/12/2026, 09:30 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -10,10 +10,11 @@ Corte de verificación: **27/12/2026, 09:09 AR**. El lanzamiento inaugural ya es
 
 ## Producción y distribución vigente
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. Todas las 13 piezas aprobadas visualmente, revisión teórica posterior PASS; ninguna se publica sin QA audiovisual/gráfico final, reserva recuperable, espejo y archivo.
-- Reserva publicable actual **3/8**: EP061 v1.2, EP026 v3.0 y CS009 v3.1. EP025/027 nuevas revisiones v3.1 aprobadas y auditoría PASS; remontaje pendiente. EP062 siguiente producción. EP046 lugar futuro retenido por posible duplicado ML-KEM.
+- Reserva publicable actual **4/8**: EP061 v1.2, EP062 v1.2, EP026 v3.0 y CS009 v3.1. EP025/027 nuevas revisiones v3.1 aprobadas y auditoría PASS; remontaje pendiente. EP063 siguiente producción. EP046 lugar futuro retenido por posible duplicado ML-KEM.
 - Drive 101/101, 29 MP4 +72 PNG de 13 fichas, privacidad confirmada. Ciclos FEM y linealización cerrados.
 
 ## Pieza activa y siguiente ciclo
+- **27/12 09:30 AR EP062 v1.2 RESERVA:** 48,4667 s, 14/14 WAV/AAC, 5/5 fotogramas exactos, auditoría teórica posterior PASS, Horizonte de Bell original; 2/2 respaldos privados recuperados. Turno 11:30 AR, no antes. Reserva 4/8, 42/90 cerradas. Siguiente producción EP063.
 - **27/12 09:09 AR EP061 v1.2 RESERVA:** 55 s, 15/15 WAV/AAC, 5/5 fotogramas exactos; auditoría teórica posterior PASS, Transformación Estelar original; copia privada 2/2 exacta. No publicar antes de 10:15. Próxima producción EP062.
 - **27/12/2026, 09:08 AR — EP060 Bit y qubit + Bloch CERRADO:** v1.3, 72 s, 17/17 WAV/AAC, 6/6 aprobadas exactas, revisión teórica post aprobación PASS. [Instagram](https://www.instagram.com/reel/Dhc4tjLvoLk/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723953513704770834) públicos verificados, un envío por red, 43 posts incl. bienvenida, etiquetas IA activadas, descripción espejo. TT creación 09:04 AR, verificado Everyone tras revisión; IG Shared reel y perfil verificado aprox. 09:05–09:06; previsto 09:00 AR. Copyright/Content Check Lite sin problemas tras único Retry. Música original Fase de Luz. Drive MP4 individual privado SHA/bytes exactos, índice 101/101 (29 MP4 +72 PNG de 13 fichas). 42/90 lugares cerrados; siguiente EP061 10:15. [Recibo](../episodes/EP060/PUBLICACION.json).
 - **27/12 08:53 AR EP060 v1.3 FINAL QA PASS:** 72 s, 17/17 WAV/AAC, 6/6 exactos, post-aprobación teoría PASS, audio AAC idéntico v1.2. Copia privada recuperada 2/2. Reserva v1.3 única, publicación 09:00 AR. No usar anteriores; EP061 v1.2 siguiente producción.

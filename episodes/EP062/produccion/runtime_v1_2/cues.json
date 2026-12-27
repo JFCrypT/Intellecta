@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo se forma un par entrelazado?",
+    "spoken": "¿Cómo se forma un par entrelazado?"
+  },
+  {
+    "scene": 1,
+    "text": "Dos qubits se representan con cuatro amplitudes.",
+    "spoken": "Dos qubits se representan con cuatro amplitudes."
+  },
+  {
+    "scene": 1,
+    "text": "Inicializamos los dos en cero.",
+    "spoken": "Inicializamos los dos en cero."
+  },
+  {
+    "scene": 2,
+    "text": "Primero aplicamos Hadamard al control y dejamos el objetivo igual.",
+    "spoken": "Primero aplicamos Hadamár al control y dejamos el objetivo igual."
+  },
+  {
+    "scene": 2,
+    "text": "Aparecen dos términos, pero todavía tenemos un producto de estados.",
+    "spoken": "Aparecen dos términos, pero todavía tenemos un producto de estados."
+  },
+  {
+    "scene": 3,
+    "text": "Con el control en uno, la compuerta invierte el objetivo: de cero a uno.",
+    "spoken": "Con el control en uno, la compuerta invierte el objetivo: de cero a uno."
+  },
+  {
+    "scene": 3,
+    "text": "Obtenemos un estado de Bell entrelazado, que no es producto de dos estados de un qubit.",
+    "spoken": "Obtenemos un estado de Bell entrelazado, que no es producto de dos estados de un qubit."
+  },
+  {
+    "scene": 4,
+    "text": "Al medir en Z obtenemos dos ceros o dos unos, con igual probabilidad.",
+    "spoken": "Al medir en zeta obtenemos dos ceros o dos unos, con igual probabilidad."
+  },
+  {
+    "scene": 4,
+    "text": "Cada medición local sigue siendo aleatoria.",
+    "spoken": "Cada medición local sigue siendo aleatoria."
+  },
+  {
+    "scene": 4,
+    "text": "Esto no permite comunicación superlumínica.",
+    "spoken": "Esto no permite comunicación superlumínica."
+  },
+  {
+    "scene": 5,
+    "text": "Podés reproducirlo en Python con NumPy.",
+    "spoken": "Podés reproducirlo en Páiton con Námpai."
+  },
+  {
+    "scene": 5,
+    "text": "El producto tensorial construye Hadamard sobre el primer qubit,",
+    "spoken": "El producto tensorial construye Hadamár sobre el primer qubit,"
+  },
+  {
+    "scene": 5,
+    "text": "y luego multiplicamos por CNOT.",
+    "spoken": "y luego multiplicamos por ce not."
+  },
+  {
+    "scene": 5,
+    "text": "Los módulos cuadrados dan las probabilidades.",
+    "spoken": "Los módulos cuadrados dan las probabilidades."
+  }
+]

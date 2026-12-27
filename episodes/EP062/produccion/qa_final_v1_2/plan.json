@@ -1,0 +1,290 @@
+{
+  "duration_s": 48.46666666666667,
+  "frame_count": 1454,
+  "music_source_sections": [
+    {
+      "title": "Horizonte de Bell",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 6263,
+      "source_start_s": 0,
+      "source_end_s": 48.46666666666667
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 62,
+      "voice_start_s": 0.06,
+      "voice_end_s": 1.94,
+      "text": "¿Cómo se forma un par entrelazado?",
+      "sha256": "e1aa8ece32627035b49114eca8cb29e3cd5d7ac2e4711ee3494cd68d529f1487"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 62,
+      "last_frame_exclusive": 161,
+      "voice_start_s": 2.126666666666667,
+      "voice_end_s": 5.2666666666666675,
+      "text": "Dos qubits se representan con cuatro amplitudes.",
+      "sha256": "923aa85b1f9f640c78c1729a7e938b8cf3dc86dcb756b18038d975b723509fa2"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 161,
+      "last_frame_exclusive": 226,
+      "voice_start_s": 5.426666666666666,
+      "voice_end_s": 7.306666666666667,
+      "text": "Inicializamos los dos en cero.",
+      "sha256": "223abf0445083b54a54f0cba88491a0e622aab4f7a6f23f17112760022510866"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 226,
+      "last_frame_exclusive": 345,
+      "voice_start_s": 7.593333333333333,
+      "voice_end_s": 11.393333333333333,
+      "text": "Primero aplicamos Hadamard al control y dejamos el objetivo igual.",
+      "sha256": "302a3e7cf42c34422b6f95da4cc7f27b629f37985a5b3b53b23bb440d3bdf45d"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 345,
+      "last_frame_exclusive": 458,
+      "voice_start_s": 11.56,
+      "voice_end_s": 15.04,
+      "text": "Aparecen dos términos, pero todavía tenemos un producto de estados.",
+      "sha256": "235979f1074493b282de5d678f6ced70bfe8bbce666e23b715db3f110948b1bf"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 458,
+      "last_frame_exclusive": 613,
+      "voice_start_s": 15.326666666666668,
+      "voice_end_s": 20.326666666666668,
+      "text": "Con el control en uno, la compuerta invierte el objetivo: de cero a uno.",
+      "sha256": "c57be026c6eb69feb094a9eef0f737e7e8ad98f866c0cd97f390b796a50e64f2"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 613,
+      "last_frame_exclusive": 785,
+      "voice_start_s": 20.493333333333332,
+      "voice_end_s": 25.933333333333334,
+      "text": "Obtenemos un estado de Bell entrelazado, que no es producto de dos estados de un qubit.",
+      "sha256": "dcde4262ddbe3a6e6f80cfcdca6497f75b53687d996637741ebffdec3ca0a89f"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 785,
+      "last_frame_exclusive": 929,
+      "voice_start_s": 26.226666666666667,
+      "voice_end_s": 30.846666666666668,
+      "text": "Al medir en Z obtenemos dos ceros o dos unos, con igual probabilidad.",
+      "sha256": "707d177750a5ad3d1085e9bee42926e97ee1dfdd41567dc4216bb8e929597f1e"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 929,
+      "last_frame_exclusive": 1012,
+      "voice_start_s": 31.026666666666664,
+      "voice_end_s": 33.626666666666665,
+      "text": "Cada medición local sigue siendo aleatoria.",
+      "sha256": "acf1a3817f0790fc475af5c04e9abd6ceebc8c3bc1f3fe1bef095e5a831f9597"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1012,
+      "last_frame_exclusive": 1099,
+      "voice_start_s": 33.79333333333334,
+      "voice_end_s": 36.413333333333334,
+      "text": "Esto no permite comunicación superlumínica.",
+      "sha256": "8ad30096e655e2be62581af10dfdbac206a9461232eed36e38549b89a66f88aa"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1099,
+      "last_frame_exclusive": 1185,
+      "voice_start_s": 36.693333333333335,
+      "voice_end_s": 39.373333333333335,
+      "text": "Podés reproducirlo en Python con NumPy.",
+      "sha256": "50ac3765938c9b69adf69a8f4753fbb1e576a42ffe50721265af5583412b8205"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1185,
+      "last_frame_exclusive": 1293,
+      "voice_start_s": 39.56,
+      "voice_end_s": 43.0,
+      "text": "El producto tensorial construye Hadamard sobre el primer qubit,",
+      "sha256": "1c6537b8cec1bf6eeb0ccb733efc5b0453a18a3fe6eeba849d7ac3bf307ef50a"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1293,
+      "last_frame_exclusive": 1356,
+      "voice_start_s": 43.160000000000004,
+      "voice_end_s": 45.1,
+      "text": "y luego multiplicamos por CNOT.",
+      "sha256": "b69db2b137ff0b387cb24ca3a9bcfdea97ef1b2ab3168875cc1f297353e5f053"
+    },
+    {
+      "cue": 14,
+      "scene": 5,
+      "first_frame": 1356,
+      "last_frame_exclusive": 1454,
+      "voice_start_s": 45.260000000000005,
+      "voice_end_s": 48.24,
+      "text": "Los módulos cuadrados dan las probabilidades.",
+      "sha256": "5d2e165aaa2ba6f93b72573fa965940b50a8cb804978d1eb94198aa269fd5d89"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 62,
+      "lines": [
+        "¿Cómo se forma un par entrelazado?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 62,
+      "last_frame_exclusive": 161,
+      "lines": [
+        "Dos qubits se representan",
+        "con cuatro amplitudes."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 161,
+      "last_frame_exclusive": 226,
+      "lines": [
+        "Inicializamos los dos en cero."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 226,
+      "last_frame_exclusive": 345,
+      "lines": [
+        "Primero aplicamos Hadamard al",
+        "control y dejamos el objetivo igual."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 345,
+      "last_frame_exclusive": 458,
+      "lines": [
+        "Aparecen dos términos, pero todavía",
+        "tenemos un producto de estados."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 458,
+      "last_frame_exclusive": 613,
+      "lines": [
+        "Con el control en uno, la compuerta",
+        "invierte el objetivo: de cero a uno."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 613,
+      "last_frame_exclusive": 693,
+      "lines": [
+        "Obtenemos un estado de Bell entrelazado,"
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 693,
+      "last_frame_exclusive": 785,
+      "lines": [
+        "que no es producto de dos",
+        "estados de un qubit."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 785,
+      "last_frame_exclusive": 929,
+      "lines": [
+        "Al medir en Z obtenemos dos ceros",
+        "o dos unos, con igual probabilidad."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 929,
+      "last_frame_exclusive": 1012,
+      "lines": [
+        "Cada medición local",
+        "sigue siendo aleatoria."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1012,
+      "last_frame_exclusive": 1099,
+      "lines": [
+        "Esto no permite",
+        "comunicación superlumínica."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1099,
+      "last_frame_exclusive": 1185,
+      "lines": [
+        "Podés reproducirlo en Python con NumPy."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1185,
+      "last_frame_exclusive": 1293,
+      "lines": [
+        "El producto tensorial construye",
+        "Hadamard sobre el primer qubit,"
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1293,
+      "last_frame_exclusive": 1356,
+      "lines": [
+        "y luego multiplicamos por CNOT."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1356,
+      "last_frame_exclusive": 1454,
+      "lines": [
+        "Los módulos cuadrados",
+        "dan las probabilidades."
+      ],
+      "cue": 14
+    }
+  ]
+}

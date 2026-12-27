@@ -1,0 +1,2 @@
+¿Cómo se entrelazan dos qubits? Construí el circuito de Bell con H y CNOT y comprobá las amplitudes y probabilidades en NumPy. La correlación no permite comunicación instantánea. #Intellecta #ComputaciónCuántica #Python #Entrelazamiento #Física
+Música: Horizonte de Bell, Intellecta

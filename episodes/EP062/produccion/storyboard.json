@@ -1,7 +1,7 @@
 {
   "episode": "EP062",
   "version": "v1.2",
-  "status": "APPROVED_VISUAL",
+  "status": "QA_FINAL_PASS_RESERVE",
   "target_seconds": 60,
   "scenes": [
     {
