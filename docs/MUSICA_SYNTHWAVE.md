@@ -189,7 +189,7 @@ Composición instrumental original Intellecta, 108 BPM semilla 6061, sin muestra
 
 Original procedural Intellecta 108 BPM semilla6061, sin muestras; intervalo 0–72 s, voz:música 22 dB, -1,85 dBTP. No reutilizar.
 
-## EP061 · Transformación Estelar (reserva)
+## EP061 · Transformación Estelar (publicado)
 
 Original procedural Intellecta 118 BPM semilla6162, sin muestras; intervalo 0–55 s, voz:música 22 dB, -1,96 dBTP. SHA pista mezclada `d7f07cf3118f7bd933d9a7fafb1eab637acb06370265c9d13d2f2dbef8c5c34c`. No reutilizar.
 
