@@ -1,0 +1,61 @@
+{
+  "episode": "EP065",
+  "version": "v1.1",
+  "status": "closed",
+  "published_date_ar": "2026-12-27",
+  "scheduled_at_ar": "2026-12-27T15:30:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/Dhdlq4HvXR_/",
+    "id": "Dhdlq4HvXR_",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-27T15:40:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724054800047951124",
+    "id": "7724054800047951124",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found; Everyone verified after review",
+    "created_at_ar": "2026-12-27T15:37:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-27T15:40:00-03:00 (aprox.)"
+  },
+  "media": {
+    "filename": "EP065_ML_DSA_v1.1.mp4",
+    "sha256": "78a62752c76d116124ec6efa13a48472fc6d3ff030cb5eed28690772a0887b59",
+    "bytes": 2295976,
+    "duration_s": 70.66666666666667,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 2120
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 111,
+    "url": "https://drive.google.com/file/d/1M26GGNaBFDVly3J6DtFMygpBUNYCGOzW/view",
+    "folder_id": "1mVPayx8Q4euGv3ZTElt46x-eFBgBOeuI"
+  },
+  "buffer": false,
+  "music": {
+    "title": "Firma de Neón",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 70.66666666666667,
+    "sha256_mixed_bed": "91e53b5c05c35616ceb7a53c9a0eb44e76bddd33a4827efc8f19c70e0d490d78"
+  },
+  "theoretical_post_approval": "PASS",
+  "caption": "¿Cómo firmar documentos y firmware de forma poscuántica? ML-DSA (FIPS 204) emplea retículas modulares y una estructura de desafío y respuesta. Repasá la firma, la verificación y los tamaños de ML-DSA-44. La clave pública debe ser auténtica. #Intellecta #Criptografía #PQC #MLDSA #Ciberseguridad\nMúsica: Firma de Neón, Intellecta"
+}
