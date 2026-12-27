@@ -1,0 +1,91 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Por qué separar la red de una planta industrial?",
+    "small": "¿Por qué separar la red de una planta industrial?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "En una red plana, la separación por funciones y riesgo es limitada.",
+    "small": "En una red plana, la separación por funciones y riesgo es limitada.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Segmentar significa establecer límites físicos o lógicos entre grupos de activos.",
+    "small": "Se inventar significa establecer límites físicos o lógicos entre grupos de activos.",
+    "pass": true,
+    "medium": "Segmentar significa establecer límites físicos o lógicos entre grupos de activos."
+  },
+  {
+    "cue": 4,
+    "expected": "Una zona agrupa activos con requisitos comunes de seguridad.",
+    "small": "una zona de grupo activos con requisitos comunes de seguridad.",
+    "pass": true,
+    "medium": "una zona agrupa activos con requisitos comunes de seguridad."
+  },
+  {
+    "cue": 5,
+    "expected": "Por ejemplo, gestión empresarial, servicios de intercambio y operación industrial.",
+    "small": "Por ejemplo, gestión empresarial, servicios de intercambio y operación industrial.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Un conducto agrupa canales de comunicación entre zonas con requisitos comunes de seguridad.",
+    "small": "Un conducto a Europa canales de comunicación entre zonas con requisitos comunes de seguridad.",
+    "pass": true,
+    "medium": "Un conducto agrupa canales de comunicación entre zonas con requisitos comunes de seguridad."
+  },
+  {
+    "cue": 7,
+    "expected": "Así se identifican los intercambios necesarios y sus controles.",
+    "small": "Así se identifican los intercambios necesarios y sus controles.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "¿Cómo consulta gestión los datos de producción sin acceder directamente al control?",
+    "small": "como consulta gestión los datos de producción sin acceder directamente al control.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Una zona intermedia puede mediar ese intercambio de información autorizada.",
+    "small": "Una zona intermedia puede mediar ese intercambio de información autorizada.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Pero segmentar no garantiza por sí solo la seguridad.",
+    "small": "Pero segmentar no garantiza por sí sólo la seguridad.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "La defensa en profundidad combina permisos, supervisión y mantenimiento.",
+    "small": "La defensa en profundidad combina permisos, supervisión y mantenimiento.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "Un diagrama no demuestra que los controles funcionen.",
+    "small": "Un diagrama no demuestra que los controles funcionen.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "El diseño basado en riesgo identifica activos, evalúa consecuencias y establece requisitos.",
+    "small": "El diseño basado en riesgo de identificar activos evalúa consecuencias y establece requisitos.",
+    "pass": true,
+    "medium": "El diseño basado en riesgo identifica activos, evalúa consecuencias y establece requisitos."
+  },
+  {
+    "cue": 14,
+    "expected": "Hay que verificar que los controles cumplan sus funciones sin comprometer la operación segura.",
+    "small": "Hay que verificar que los controles cumplen sus funciones sin comprometer la operación segura.",
+    "pass": true,
+    "medium": "Hay que verificar que los controles cumplan sus funciones sin comprometer la operación segura."
+  }
+]

@@ -1,0 +1,16 @@
+[
+ {"scene":1,"text":"¿Por qué separar la red de una planta industrial?","spoken":"¿Por qué separar la red de una planta industrial?"},
+ {"scene":1,"text":"En una red plana, la separación por funciones y riesgo es limitada.","spoken":"En una red plana, la separación por funciones y riesgo es limitada."},
+ {"scene":1,"text":"Segmentar significa establecer límites físicos o lógicos entre grupos de activos.","spoken":"Segmentar significa establecer límites físicos o lógicos entre grupos de activos."},
+ {"scene":2,"text":"Una zona agrupa activos con requisitos comunes de seguridad.","spoken":"Una zona agrupa activos con requisitos comunes de seguridad."},
+ {"scene":2,"text":"Por ejemplo, gestión empresarial, servicios de intercambio y operación industrial.","spoken":"Por ejemplo, gestión empresarial, servicios de intercambio y operación industrial."},
+ {"scene":3,"text":"Un conducto agrupa canales de comunicación entre zonas con requisitos comunes de seguridad.","spoken":"Un conducto agrupa canales de comunicación entre zonas con requisitos comunes de seguridad."},
+ {"scene":3,"text":"Así se identifican los intercambios necesarios y sus controles.","spoken":"Así se identifican los intercambios necesarios y sus controles."},
+ {"scene":4,"text":"¿Cómo consulta gestión los datos de producción sin acceder directamente al control?","spoken":"¿Cómo consulta gestión los datos de producción sin acceder directamente al control?"},
+ {"scene":4,"text":"Una zona intermedia puede mediar ese intercambio de información autorizada.","spoken":"Una zona intermedia puede mediar ese intercambio de información autorizada."},
+ {"scene":5,"text":"Pero segmentar no garantiza por sí solo la seguridad.","spoken":"Pero segmentar no garantiza por sí solo la seguridad."},
+ {"scene":5,"text":"La defensa en profundidad combina permisos, supervisión y mantenimiento.","spoken":"La defensa en profundidad combina permisos, supervisión y mantenimiento."},
+ {"scene":5,"text":"Un diagrama no demuestra que los controles funcionen.","spoken":"Un diagrama no demuestra que los controles funcionen."},
+ {"scene":6,"text":"El diseño basado en riesgo identifica activos, evalúa consecuencias y establece requisitos.","spoken":"El diseño basado en riesgo identifica activos, evalúa consecuencias y establece requisitos."},
+ {"scene":6,"text":"Hay que verificar que los controles cumplan sus funciones sin comprometer la operación segura.","spoken":"Hay que verificar que los controles cumplan sus funciones sin comprometer la operación segura."}
+]
