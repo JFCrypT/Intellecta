@@ -482,3 +482,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 17:07 AR: aprobación visual expresa de José para ciclo GPU corregido: EP067 v1.0 y EP068/EP069/CS026 v1.1. Auditoría posterior: 25/25 PNG exactos, 370 productos, 370 geometrías/bordes, 40 comparaciones tolerancias, 4 tamaños CPU vs FP64 y 10 casos kernel exacto simulado más N1000 PASS; fuentes oficiales y artículo verificados. Sin GPU física propia, sin cambios de fotogramas, QA final pendiente. 49/94 cerradas, 45 pendientes. Mantener hoy CS025/ICS.
 
 - 27/12 17:41 AR: CS025 v1.1 cuatro PNG espejo/Drive 116/116 exactos sin música; ciclo PQC 3+1 cerrado, 50/94 cerradas, reserva4/8. Próxima EP025 v3.1 18:30 AR.
+
+- 27/12 18:36 AR: EP025 v3.1 Purdue triangular publicado espejo, Drive 117/117 exactos, teoría posterior y QA final PASS. 51/94 cerradas, reserva3/8; siguiente EP026 19:30 AR.
