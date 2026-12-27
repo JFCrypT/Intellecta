@@ -1,0 +1,74 @@
+{
+  "backend": "Numba-CUDA simulator on CPU; NO physical GPU or measured speedup",
+  "numba_cuda": "0.30.4",
+  "numba": "0.68.1",
+  "cases": [
+    {
+      "N": 1,
+      "B": 32,
+      "G": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "N": 4,
+      "B": 32,
+      "G": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "N": 31,
+      "B": 32,
+      "G": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "N": 32,
+      "B": 32,
+      "G": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "N": 33,
+      "B": 32,
+      "G": 2,
+      "max_abs_error": 0.0
+    },
+    {
+      "N": 255,
+      "B": 256,
+      "G": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "N": 256,
+      "B": 256,
+      "G": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "N": 257,
+      "B": 256,
+      "G": 2,
+      "max_abs_error": 0.0
+    },
+    {
+      "N": 1000,
+      "B": 256,
+      "G": 4,
+      "max_abs_error": 0.0
+    },
+    {
+      "N": 1024,
+      "B": 256,
+      "G": 4,
+      "max_abs_error": 0.0
+    }
+  ],
+  "exact_example_N1000_first4": [
+    0.0,
+    2.0,
+    4.0,
+    6.0
+  ],
+  "exact_example_max_abs_error": 0.0
+}

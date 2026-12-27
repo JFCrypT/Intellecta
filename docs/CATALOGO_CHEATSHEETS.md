@@ -1,8 +1,8 @@
 # Catálogo de cheat sheets
 
-**Propuesta CS026 — Programación GPU, cinco láminas v1.1:** entregadas (4/5 intactas, lámina 4 precisa fases sin solapamiento); pendiente aprobación visual. No se contabiliza como plan confirmado.
+**CS026 — Programación GPU, cinco láminas v1.1:** aprobación visual 27/12 17:07 AR y auditoría posterior PASS; QA final pendiente. Incluida en plan confirmado.
 
-25 fichas de consulta (14 publicadas, 11 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
+26 fichas de consulta (14 publicadas, 12 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
 
 | ID | Tema | Alcance | Estado |
 |---|---|---|---|
@@ -30,8 +30,8 @@
 | [CS022](AUTOVALORES_CICLO_20261225.md) | Autovalores, autovectores y rotación de cónicas | 5 láminas: definiciones, ecuación característica, cálculo y diagonalización, transformación de ejes, ejemplos y comparación gráfica de elipse, hipérbola y parábola. | Aprobado visualmente; QA final y publicación en su turno |
 | [CS023](../cheatsheets/CS023/) | Linealización de sistemas | Taylor, Jacobianos A/B/C/D, ejemplo, estabilidad local y límites | Cuatro láminas v1.0 aprobadas exactas, QA final PASS, publicadas y archivadas sin música |
 | [CS024](../cheatsheets/CS024/) | Computación cuántica | Dirac, Bloch, Born, X/H/CNOT y Bell | Cinco láminas v1.3 publicadas, teoría posterior PASS, [recibo](../cheatsheets/CS024/PUBLICACION.json) |
-
 | [CS025](../cheatsheets/CS025/) | Criptografía poscuántica | FIPS 203/204/205, roles, parámetros y migración | Cuatro láminas v1.1 exactas, teoría posterior y QA final PASS, reserva |
+| [CS026](../cheatsheets/CS026/) | Programación GPU | CUDA, Python, fórmulas, tiempos y comandos reproducibles | Cinco láminas v1.1 aprobadas, teoría posterior PASS, QA final pendiente |
 
 ## Orden pendiente
-CS025 → CS009 → CS010 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.
+CS025 → CS009 → CS010 → CS026 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.

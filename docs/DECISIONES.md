@@ -28,3 +28,5 @@ Los antecedentes, decisiones sustituidas y detalles originales de cátedra perma
 - 27/12 08:35 AR (José): excepción de cuántica 4 videos + 1 ficha, EP063 impacto criptográfico después de Bell y antes de CS024; inmediatamente después PQC 3+1 y luego ICS 3+1. Mantener aprobaciones, QA, orden y espejo. EP046 retenido por tema duplicado hasta definir reemplazo.
 
 - 27/12 08:43 AR: José exige comprobación teórica consciente e independiente **después de la aprobación visual**, para cada publicación, incluyendo las 13 piezas previstas hoy; bibliografía académica y fuentes técnicas oficiales confiables. Registrar por pieza correspondencia verificable, cálculos y límites; corregir y solicitar nueva aprobación si cambio material.
+
+- 27/12 17:07 AR: José aprobó el ciclo GPU corregido (EP067 v1.0, EP068/EP069/CS026 v1.1), excepcional 28/12 después del ciclo original, ocho ventanas escalonadas. Plan confirmado 68 videos y 26 fichas. Auditoría posterior PASS, comparación de rendimiento basada en publicación científica identificada, no benchmark físico propio. QA final y reserva privada obligatorias antes de publicar.

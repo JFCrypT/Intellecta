@@ -478,3 +478,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 16:17 AR: a pedido de José se completó auditoría teórica previa independiente 25/25 piezas GPU, 250 productos, 170 grillas, 40 tolerancias y 4 tamaños CPU FP32 vs FP64 PASS; kernel Numba-CUDA simulador CPU 10 casos + N1000 error 0, no ejecución física GPU. V1.1 corrige 7/25 imágenes (EP067 v1.0 intacta; EP068/EP069/CS026 v1.1), 18/25 idénticas; nueva aprobación solicitada, no sintetizar antes del visto bueno. Benchmark externo documentado.
 
 - 27/12 16:40 AR: EP066 v1.1 SLH-DSA cerrado espejo y Drive 112/112; QA final y revisión teórica posterior PASS. 49/90 cerradas, reserva5/8; siguiente CS025 17:30 AR.
+
+- 27/12 17:07 AR: aprobación visual expresa de José para ciclo GPU corregido: EP067 v1.0 y EP068/EP069/CS026 v1.1. Auditoría posterior: 25/25 PNG exactos, 370 productos, 370 geometrías/bordes, 40 comparaciones tolerancias, 4 tamaños CPU vs FP64 y 10 casos kernel exacto simulado más N1000 PASS; fuentes oficiales y artículo verificados. Sin GPU física propia, sin cambios de fotogramas, QA final pendiente. 49/94 cerradas, 45 pendientes. Mantener hoy CS025/ICS.

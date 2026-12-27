@@ -1,0 +1,37 @@
+{
+  "status": "PASS_CON_LIMITACION_GPU_FISICA",
+  "random_matrix_products": 250,
+  "grid_cases": 170,
+  "tolerance_cases": 40,
+  "indices_1000_256": {
+    "blocks": 4,
+    "threads": 1024,
+    "guarded": 24
+  },
+  "small_speedup": "0.21481481481481481481481481481481481",
+  "large_speedup": "53.333333333333333333333333333333333",
+  "cpu_fp32_vs_fp64": [
+    {
+      "n": 128,
+      "max_abs_error": 2.744479580485404e-05,
+      "max_relative_error": 7.791086990710062e-07
+    },
+    {
+      "n": 512,
+      "max_abs_error": 9.6403142492818e-05,
+      "max_relative_error": 6.831650128305523e-07
+    },
+    {
+      "n": 1024,
+      "max_abs_error": 0.00022023566043571918,
+      "max_relative_error": 8.587721046671312e-07
+    },
+    {
+      "n": 2048,
+      "max_abs_error": 0.0003839882704141928,
+      "max_relative_error": 7.491472916640635e-07
+    }
+  ],
+  "syntax_files": 2,
+  "note": "No ejecución real de GPU ni medición propia de rendimiento GPU"
+}

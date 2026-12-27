@@ -1,0 +1,8 @@
+{
+  "complex_matrix_products": 120,
+  "independent_random_grid_boundaries": 200,
+  "large_speedup_exact": "160/3",
+  "small_speedup_exact": "29/135",
+  "cpu_advantage_small": "135/29",
+  "status": "PASS"
+}

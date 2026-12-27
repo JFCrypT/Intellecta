@@ -1,6 +1,6 @@
 # Calendario de publicación y reserva
 
-Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente y visualmente a las 09:24 AR (v1.0). A las 09:25 AR, José añadió computación cuántica (EP060–062, CS024) para el 27/12, v1.1 aprobada a las 09:43 AR. Plan ampliado por EP063 y el ciclo PQC: 90 lugares (65 videos, 25 fichas), incluido el lugar futuro EP046 retenido por duplicación potencial y sujeto a reemplazo. Se conserva el objetivo del 09/01 si cierran los ciclos especiales en sus días; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
+Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente y visualmente a las 09:24 AR (v1.0). A las 09:25 AR, José añadió computación cuántica (EP060–062, CS024) para el 27/12, v1.1 aprobada a las 09:43 AR. Plan ampliado por EP063, PQC y GPU: 94 lugares (68 videos, 26 fichas), incluido el lugar futuro EP046 retenido por duplicación potencial y sujeto a reemplazo. Se conserva el objetivo del 09/01 si cierran los ciclos especiales en sus días; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
 
 **Excepciones 26–28/12, exclusivamente:**
 
@@ -25,7 +25,7 @@ Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añ
 
 No saltar ni duplicar si hay demora; excepción de 13 piezas exclusivamente el 27/12. EP046 ML-KEM posterior se retiene por duplicación potencial; reemplazo futuro a definir. Reanudar según la excepción del 28/12, sin repetir CS009 si cerrado.
 
-**28/12:** José pidió el ciclo extraordinario de GPU y mantener los tiempos escalonados del 27. Objetivo 8 piezas, conservar el orden original, completar primero el ciclo 9 (EP028, EP002, EP003 y CS010), luego GPU. La propuesta GPU (EP067 v1.0 intacta; EP068/EP069/CS026 v1.1 tras auditoría previa) queda pendiente de aprobación visual; únicamente publicar tras auditoría teórica posterior y QA final PASS. Las ventanas de mañana se programaron a las 09:00, 10:15, 11:30, 13:30, 15:30, 16:30, 18:30 y 21:30 AR.
+**28/12:** José pidió el ciclo extraordinario de GPU y mantener los tiempos escalonados del 27. Objetivo 8 piezas, conservar el orden original, completar primero el ciclo 9 (EP028, EP002, EP003 y CS010), luego GPU. GPU (EP067 v1.0 intacta; EP068/EP069/CS026 v1.1) aprobado 27/12 17:07 AR, auditoría teórica posterior PASS con limitación GPU física; únicamente publicar tras QA final PASS. Las ventanas de mañana se programaron a las 09:00, 10:15, 11:30, 13:30, 15:30, 16:30, 18:30 y 21:30 AR.
 
 | Hora AR | Pieza del 28/12 |
 |---|---|
@@ -33,18 +33,18 @@ No saltar ni duplicar si hay demora; excepción de 13 piezas exclusivamente el 2
 | 10:15 | EP002 RC, RL y RLC |
 | 11:30 | EP003 Atractor de Lorenz |
 | 13:30 | CS010 PWM |
-| 15:30 | EP067 CPU y GPU (propuesto) |
-| 16:30 | EP068 CUDA con Python (propuesto) |
-| 18:30 | EP069 Benchmark CPU vs GPU (propuesto) |
-| 21:30 | CS026 Programación GPU (propuesto) |
+| 15:30 | EP067 CPU y GPU (aprobado) |
+| 16:30 | EP068 CUDA con Python (aprobado) |
+| 18:30 | EP069 Benchmark CPU vs GPU (aprobado) |
+| 21:30 | CS026 Programación GPU (aprobado) |
 
-No saltar piezas, no publicar en bloque y no repetir EP003/CS010 el 29 si cerraron el 28; EP004 sigue su turno ordinario. Si hay límites de capacidad o demora, replanificar. Pendiente aprobación GPU, no aumenta el total confirmado hasta resolución. Este ajuste es exclusivo del 28/12.
+No saltar piezas, no publicar en bloque y no repetir EP003/CS010 el 29 si cerraron el 28; EP004 sigue su turno ordinario. Si hay límites de capacidad o demora, replanificar. GPU incrementa el total confirmado a 94 piezas, sin alterar hoy. Este ajuste es exclusivo del 28/12.
 
 | Fecha AR | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|
 | 26/12 | Excepción: FEM hasta 15:00 | Linealización, condicionado | Objetivo hasta 20:00 |
 | 27/12 | Excepción: cuántica 4+1 y poscuántica 3+1 | ICS tras cierre de ambos | Objetivo 21:30 |
-| 28/12 | Excepción 8 piezas según horario anterior | EP069 sujeto a aprobación y QA | CS026 sujeto a aprobación y QA |
+| 28/12 | Excepción 8 piezas según horario anterior | EP069 sujeto a QA final | CS026 sujeto a QA final |
 | 29/12 | EP003 solo si pendiente | CS010 solo si pendiente | EP004 |
 | 30/12 | EP005 | EP006 | CS011 |
 | 31/12 | EP007 | EP010 | EP011 |
@@ -68,7 +68,7 @@ Temas y versiones: [videos](CATALOGO.md) · [fichas](CATALOGO_CHEATSHEETS.md). L
 - Revisar datos nativos a las 24 y 72 horas por pieza (vistas, retención, guardados, compartidos, seguidores cuando estén disponibles); ajustar horario común cada tres días si evidencia suficiente, registrar cambios sin alterar secuencia. Si se atrasa, comunicar revisión de fecha; no sacrificar rigor ni superar tres publicaciones diarias por red, salvo autorización explícita de José para 26 y 27/12.
 - Mantener QA y aprobaciones vigentes, música synthwave para videos y carruseles silenciosos. No alterar publicaciones anteriores.
 
-Al finalizar los 90 lugares del plan (incluido el reemplazo de EP046 una vez definido y aprobado), informar al propietario, enlaces y bloque de comandos pull. Continuar con nueva etapa solo después de aprobar los fotogramas correspondientes.
+Al finalizar los 94 lugares del plan (incluido el reemplazo de EP046 una vez definido y aprobado), informar al propietario, enlaces y bloque de comandos pull. Continuar con nueva etapa solo después de aprobar los fotogramas correspondientes.
 
 **27/12 08:23 AR:** EP060 v1.1 retenido por solicitud de incorporación de esfera de Bloch. No publicar hasta aprobación visual y QA final de la revisión. Se conserva orden cuántica→ICS y horarios objetivo condicionados al cierre anterior, sin saltos ni publicaciones duplicadas.
 
