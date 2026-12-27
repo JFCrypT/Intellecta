@@ -1,0 +1,59 @@
+{
+  "episode": "EP062",
+  "version": "v1.2",
+  "status": "closed",
+  "published_date_ar": "2026-12-27",
+  "scheduled_at_ar": "2026-12-27T11:30:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/DhdK2QJPsqx/",
+    "id": "DhdK2QJPsqx",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-27T11:45:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723994415110327553",
+    "id": "7723994415110327553",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found after about 11 minutes; Everyone verified after review",
+    "created_at_ar": "2026-12-27T11:43:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-27T11:45:00-03:00 (aprox.)"
+  },
+  "media": {
+    "filename": "EP062_Circuito_Bell_v1.2.mp4",
+    "sha256": "d311c768587c77943c6d83972416449ec6f87359ec7ed79c0550259a1732f703",
+    "bytes": 1502537,
+    "duration_s": 48.46666666666667,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 1454
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 103
+  },
+  "buffer": false,
+  "music": {
+    "title": "Horizonte de Bell",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 48.46666666666667,
+    "sha256_mixed_bed": "a4d8383a3bb76db5204b6f4eabffb3f1de849782c291f32a8f53ba1d8561e012"
+  },
+  "theoretical_post_approval": "PASS",
+  "caption": "¿Cómo se entrelazan dos qubits? Construí el circuito de Bell con H y CNOT y comprobá las amplitudes y probabilidades en NumPy. La correlación no permite comunicación instantánea. #Intellecta #ComputaciónCuántica #Python #Entrelazamiento #Física\nMúsica: Horizonte de Bell, Intellecta"
+}

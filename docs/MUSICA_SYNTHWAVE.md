@@ -193,7 +193,7 @@ Original procedural Intellecta 108 BPM semilla6061, sin muestras; intervalo 0–
 
 Original procedural Intellecta 118 BPM semilla6162, sin muestras; intervalo 0–55 s, voz:música 22 dB, -1,96 dBTP. SHA pista mezclada `d7f07cf3118f7bd933d9a7fafb1eab637acb06370265c9d13d2f2dbef8c5c34c`. No reutilizar.
 
-## EP062 · Horizonte de Bell (reserva)
+## EP062 · Horizonte de Bell (publicado)
 
 Original procedural Intellecta, 113 BPM, semilla6263, sin muestras; intervalo 0–48,4667 s, voz:música 22 dB, mínimo 22,28 dB, −1,91 dBTP. SHA pista mezclada `a4d8383a3bb76db5204b6f4eabffb3f1de849782c291f32a8f53ba1d8561e012`. No reutilizar.
 
