@@ -1,8 +1,8 @@
 # Catálogo de videos e itinerario de producción
 
-**Plan:** 65 lugares de video (35 publicados, 30 pendientes; EP046 retenido por duplicación potencial al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
+**Plan:** 68 lugares de video (35 publicados, 33 pendientes; EP046 retenido por duplicación potencial al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
-**Propuesta extraordinaria 28/12 (sin contar hasta aprobar fotogramas y no sustituye el itinerario):** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. [Auditoría previa v1.1](REVISION_TEORICA_GPU_v1.1.md): EP067 v1.0 intacto, EP068/EP069/CS026 v1.1, 7 ajustes; pendiente aprobación. No usar anteriores.
+**Ciclo extraordinario 28/12 aprobado (no sustituye itinerario):** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. EP067 v1.0, EP068/EP069/CS026 v1.1 aprobados 27/12 17:07 AR; [auditoría teórica posterior PASS](REVISION_POST_APROBACION_GPU_20261227.md) con limitación GPU física. QA final pendiente. No usar anteriores.
 
 ## Orden vigente (3 videos + 1 ficha; cuántica excepcional 4+1)
 
@@ -22,6 +22,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 7b | EP064 ML-KEM → EP065 ML-DSA → EP066 SLH-DSA | CS025 | Fotogramas v1.1 aprobados; QA final y teoría posterior PASS; EP064/065/066 cerrados; CS025 reserva |
 | 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025 y EP027 v3.1 remontados QA final PASS; EP026 y CS009 reserva QA final PASS; auditoría teórica posterior PASS en toda la tanda. |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
+| 9b (28/12) | EP067 CPU y GPU → EP068 CUDA Python → EP069 Benchmark CPU/GPU | CS026 | Aprobado visual y teóricamente; QA final pendiente |
 | 10 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
 | 11 | EP007 Descenso por gradiente → EP010 Método de Newton → EP011 Transformada de Laplace | CS012 | En espera de turno |
 | 12 | EP015 P vs. NP → EP016 Conjetura de Hodge → EP017 Yang–Mills y salto de masa | CS013 | En espera de turno |
@@ -101,5 +102,8 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP064](../episodes/EP064/) | Criptografía poscuántica | ML-KEM | Module-LWE, KeyGen/Encaps/Decaps, KDF/AEAD | v1.1 cerrado, teoría posterior PASS, [publicación](../episodes/EP064/PUBLICACION.json) |
 | [EP065](../episodes/EP065/) | Criptografía poscuántica | ML-DSA | Module-LWE/Module-SIS, firma y verificación | v1.1, teoría posterior y QA final PASS, cerrado |
 | [EP066](../episodes/EP066/) | Criptografía poscuántica | SLH-DSA | Merkle, FORS, WOTS+, XMSS e hipertree | v1.1, teoría posterior y QA final PASS, cerrado |
+| [EP067](../episodes/EP067/) | Computación paralela | CPU y GPU | Hilos, bloques, grilla, SM, warp, RAM/VRAM | v1.0 aprobado, teoría posterior PASS, QA final pendiente |
+| [EP068](../episodes/EP068/) | Computación paralela | CUDA con Python | CuPy, Numba-CUDA, transferencia y kernel suma vectorial | v1.1 aprobado, teoría posterior PASS, QA final pendiente |
+| [EP069](../episodes/EP069/) | Computación paralela | Benchmark CPU y GPU | Producto matricial, sincronización, medidas externas y código reproducible | v1.1 aprobado, teoría posterior PASS con limitación GPU física, QA final pendiente |
 
 Los ciclos v3.0, FEM v1.0, autovalores/cónicas v1.1 y linealización v1.0 se producen en su turno con QA final. Para modificaciones materiales de la versión aprobada, volver a presentar fotogramas. [Catálogo gráfico](CATALOGO_CHEATSHEETS.md), [publicaciones](PUBLICACIONES.md), [estado](ESTADO.md). No usar secuencias antiguas de la bitácora como cola.

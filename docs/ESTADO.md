@@ -1,19 +1,19 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 16:40 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **27/12/2026, 17:07 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
-| Videos | 35 | 65 | 30 |
-| Cheat sheets | 14 | 25 | 11 |
-| Total | 49 (54 %) | 90 | 41 |
+| Videos | 35 | 68 | 33 |
+| Cheat sheets | 14 | 26 | 12 |
+| Total | 49 (52 %) | 94 | 45 |
 
 ## Producción y distribución vigente
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. Todas las 13 piezas aprobadas visualmente, revisión teórica posterior PASS; ninguna se publica sin QA audiovisual/gráfico final, reserva recuperable, espejo y archivo.
 - Reserva publicable actual **5/8**: CS025 v1.1, EP025 v3.1, EP026 v3.0, EP027 v3.1 y CS009 v3.1. Todos con QA final y auditoría teórica posterior PASS; no producir reserva adicional hasta liberar cupo. EP046 lugar futuro retenido por posible duplicado ML-KEM.
 - Drive 112/112, 35 MP4 +77 PNG de 14 fichas, privacidad confirmada. Ciclos FEM, linealización y cuántica cerrados.
 
-- **28/12:** excepción 8 piezas propuesta/horarios escalonados; primero EP028/EP002/EP003/CS010, luego EP067–069/CS026 pendientes aprobación visual. 25 fotogramas entregados; auditoría previa independiente v1.1 (18 intactos, 7 ajustes), PASS teórico y kernel exacto simulado en CPU, no ejecución GPU física. EP067 v1.0 y EP068/EP069/CS026 v1.1 pendientes aprobación; [auditoría](REVISION_TEORICA_GPU_v1.1.md). Repetir auditoría posterior. Sin alterar los totales del plan confirmado ni la reserva de hoy.
+- **28/12:** excepción 8 piezas aprobada, primero EP028/EP002/EP003/CS010, luego EP067 v1.0 y EP068/EP069/CS026 v1.1, aprobados visualmente 27/12 17:07 AR. [Auditoría posterior](REVISION_POST_APROBACION_GPU_20261227.md) PASS: 25/25 exactos, 370 productos, 370 geometrías/bordes, 40 tolerancias, 4 tamaños CPU, kernel simulador CPU error 0. No GPU física propia; benchmark externo publicado identificado. QA final y reserva privada pendientes; no producir audiovisual extra hoy. Total confirmado 94.
 
 ## Pieza activa y siguiente ciclo
 - **27/12/2026, 16:40 AR — EP066 SLH-DSA CERRADO:** v1.1, 70,0333 s, 18/18 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS FIPS205. [Instagram](https://www.instagram.com/reel/DhdskvHP-AY/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724070301495037192) públicos verificados (50 posts incl. bienvenida), un envío por red, etiquetas IA on y descripción espejo 307 chars. TT creación 16:38 AR, Everyone tras revisión; IG Shared reel y perfil verificado 16:39 AR. Copyright y Content Check Lite PASS. Música original Raíz Luminosa. [Drive privado](https://drive.google.com/file/d/1KKFnnPF3m55Br7eeT0d7uFucgU1lNbeY/view), MP4 SHA/bytes exactos, índice 112/112 (35 MP4 +77 PNG de 14 fichas). 49/90 cerradas, reserva 5/8; próxima CS025 17:30 AR. [Recibo](../episodes/EP066/PUBLICACION.json).

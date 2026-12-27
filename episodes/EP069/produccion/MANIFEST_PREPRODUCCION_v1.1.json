@@ -1,6 +1,6 @@
 {
   "version": "v1.1",
-  "status": "PENDING_APPROVAL",
+  "status": "APPROVED_POST_THEORY_PASS_FINAL_QA_PENDING",
   "frames": [
     {
       "id": "EP069",
@@ -58,5 +58,12 @@
       "sha256": "800866f72570a11bbf7a74613b5a3d615ba69e5ce2ab4e50eae37cd646083727",
       "bytes": 262584
     }
-  ]
+  ],
+  "approval": {
+    "date_ar": "2026-12-27T17:07:04-03:00",
+    "selection": "Aprobar ciclo corregido",
+    "approved_zip_sha256": "2adccd089bcfe0af3dfd2c1c06d063db60d4f1101de36357d030a8114db9700f",
+    "post_theory": "PASS_CON_LIMITACION_GPU_FISICA",
+    "final_qa": "PENDING"
+  }
 }
