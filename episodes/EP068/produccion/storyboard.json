@@ -1,0 +1,64 @@
+{
+  "episode": "EP068",
+  "version": "v1.0",
+  "status": "PENDING_APPROVAL",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "CUDA desde Python",
+      "definition": "CuPy usa una API semejante a NumPy; Numba-CUDA permite definir kernels propios.",
+      "formula": "",
+      "application": "Requiere una GPU NVIDIA compatible, driver y paquetes para el entorno.",
+      "voiceover": "Para correr código en una GPU NVIDIA desde Python podemos usar CuPy, una biblioteca de arrays acelerados, o definir kernels con Numba-CUDA. Ambos requieren una GPU y un entorno CUDA compatible."
+    },
+    {
+      "scene": 2,
+      "title": "Prepará el entorno CUDA",
+      "definition": "Primero verificá la GPU y el driver. Después instalá paquetes compatibles.",
+      "formula": "",
+      "application": "Ejemplo para CUDA 12 y driver compatible. Elegí CUDA 12/13 según tu entorno.",
+      "voiceover": "Con nvidia-smi verificamos si existe una GPU NVIDIA y el estado de su driver. En un entorno virtual compatible con CUDA doce podemos instalar CuPy y Numba-CUDA desde PyPI. Si el entorno usa otra versión, consultamos las instrucciones oficiales."
+    },
+    {
+      "scene": 3,
+      "title": "El mismo cálculo en CPU y GPU",
+      "definition": "CuPy mueve arrays al dispositivo y ejecuta operaciones sobre ellos.",
+      "formula": "c_i=a_i+b_i",
+      "application": "Para este ejemplo, el resultado esperado es [11, 22, 33, 44].",
+      "voiceover": "Creamos dos vectores en NumPy, residentes en RAM. Con CuPy copiamos los mismos vectores a la GPU, sumamos y recuperamos el resultado. En CPU y GPU, la expresión de suma tiene la misma forma."
+    },
+    {
+      "scene": 4,
+      "title": "De RAM a VRAM y de regreso",
+      "definition": "Una transferencia explícita permite controlar dónde viven los datos.",
+      "formula": "\\mathrm{cp.asarray}\\qquad\\mathrm{cp.asnumpy}",
+      "application": "No copies cada dato innecesariamente. Conservá resultados intermedios en GPU.",
+      "voiceover": "CuPy asarray copia un array NumPy a memoria de dispositivo. Asnumpy recupera el resultado en RAM. Si hay varias operaciones encadenadas, suele convenir mantener los arrays en la GPU."
+    },
+    {
+      "scene": 5,
+      "title": "Creá tu propio kernel",
+      "definition": "Cada hilo calcula su índice global y una posición del vector.",
+      "formula": "c_i=a_i+b_i\\quad\\mathrm{si}\\ i<N",
+      "application": "El control de límite evita accesos fuera del vector.",
+      "voiceover": "Con Numba-CUDA usamos el decorador cuda jit para declarar un kernel que se ejecuta en la GPU y se lanza desde el host. Cada hilo obtiene su índice mediante cuda grid uno. Si el índice es válido, calcula una entrada del resultado."
+    },
+    {
+      "scene": 6,
+      "title": "Lanzá el kernel desde el host",
+      "definition": "Elegimos el número de hilos por bloque y calculamos la cantidad de bloques.",
+      "formula": "G=\\left\\lceil\\frac{N}{B}\\right\\rceil",
+      "application": "Con N=1000 y B=256: G=4, 1024 hilos lógicos, 24 sin trabajo útil.",
+      "voiceover": "Para mil elementos elegimos doscientos cincuenta y seis hilos por bloque. Cuatro bloques cubren los mil elementos. Los veinticuatro índices sobrantes no acceden al array gracias al control de límite."
+    },
+    {
+      "scene": 7,
+      "title": "Comprobá el resultado",
+      "definition": "Copiamos el resultado a RAM y lo contrastamos con NumPy.",
+      "formula": "\\max_i|c_i^{CPU}-c_i^{GPU}|",
+      "application": "Usá tolerancias para operaciones flotantes; no confundas sincronización con cálculo.",
+      "voiceover": "Tras lanzar el kernel, copiamos el array de salida a RAM; esta copia espera el trabajo correspondiente. Comprobamos la salida frente a NumPy. Los resultados flotantes pueden diferir en el último bit, por eso usamos tolerancias."
+    }
+  ]
+}

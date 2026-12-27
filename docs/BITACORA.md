@@ -472,3 +472,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 14:43 AR: EP064 v1.1 ML-KEM cerrado espejo y Drive 110/110, QA final y teoría posterior PASS. 47/90 cerradas, reserva7/8; siguiente EP065 15:30 AR.
 
 - 27/12 15:40 AR: EP065 v1.1 ML-DSA cerrado espejo y Drive 111/111, QA final y teoría posterior PASS. 48/90 cerradas, reserva6/8; siguiente EP066 16:30 AR.
+
+- 27/12 16:05 AR: José pidió ciclo GPU extra el 28 y los mismos tiempos escalonados. EP067/68/69 y CS026 v1.0 (6+7+7+5 PNG; 25/25 exactos en ZIP y píxeles PDF recuperados) entregados para aprobación; código reproducible y CPU-only comprobados. Benchmark real externo Lykov et al. 2021; GPU propia no disponible. Excepción de 8 ventanas programadas; aprobación GPU pendiente, sin voz/MP4.
