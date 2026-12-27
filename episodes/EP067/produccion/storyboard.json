@@ -1,0 +1,56 @@
+{
+  "episode": "EP067",
+  "version": "v1.0",
+  "status": "PENDING_APPROVAL",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Por qué usar una GPU?",
+      "definition": "CPU y GPU son procesadores con estrategias de ejecución distintas.",
+      "formula": "\\mathrm{CPU}:\\ \\mathrm{latencia}\\qquad\\mathrm{GPU}:\\ \\mathrm{rendimiento}",
+      "application": "CPU: tareas variadas y control. GPU: gran cantidad de trabajo paralelo.",
+      "voiceover": "Una CPU generalista cuenta con núcleos complejos que optimizan la latencia y ejecutan instrucciones variadas. Una GPU dedica muchos recursos al rendimiento agregado de tareas paralelas. Ambas pueden ejecutar trabajo en paralelo; no son excluyentes."
+    },
+    {
+      "scene": 2,
+      "title": "Paralelismo de datos",
+      "definition": "Una operación independiente puede aplicarse a muchas posiciones a la vez.",
+      "formula": "c_i=a_i+b_i,\\quad i=0,\\ldots,N-1",
+      "application": "Cada resultado depende solo de a_i y b_i. Ejemplo: suma de vectores.",
+      "voiceover": "En una suma de vectores, cada posición es independiente. Podemos calcular todas las sumas de manera concurrente. No todo algoritmo permite este tipo de paralelismo."
+    },
+    {
+      "scene": 3,
+      "title": "Modelo de programación CUDA",
+      "definition": "Un kernel se ejecuta mediante una grilla de bloques compuestos por hilos.",
+      "formula": "\\mathrm{grid}\\longrightarrow\\mathrm{blocks}\\longrightarrow\\mathrm{threads}",
+      "application": "Modelo lógico: los bloques se asignan a SM disponibles; no equivale a núcleos físicos.",
+      "voiceover": "CUDA organiza el trabajo en una grilla, compuesta por bloques de hilos. Un kernel es la función que cada hilo ejecuta. Los bloques se asignan a multiprocesadores de flujo, llamados SM."
+    },
+    {
+      "scene": 4,
+      "title": "Hilos, índices y warps",
+      "definition": "El índice global permite que cada hilo procese datos diferentes.",
+      "formula": "i=b_x B_x+t_x",
+      "application": "En NVIDIA, un warp agrupa 32 hilos. La divergencia de ramas puede reducir rendimiento.",
+      "voiceover": "El índice de un hilo se calcula multiplicando el índice de bloque por su tamaño y sumando su índice local. Los hilos de un bloque se agrupan en warps de treinta y dos. Las ramas divergentes pueden disminuir el aprovechamiento."
+    },
+    {
+      "scene": 5,
+      "title": "Host y dispositivo",
+      "definition": "En una GPU discreta, la CPU coordina y la GPU ejecuta los kernels.",
+      "formula": "\\mathrm{RAM}\\ \\rightleftarrows\\ \\mathrm{VRAM}",
+      "application": "Transferir tiene costo. Conviene reutilizar los datos que ya están en la GPU.",
+      "voiceover": "El host, la CPU, prepara los datos y solicita trabajo al dispositivo. Copia los datos a memoria de GPU y lanza el kernel. Recupera el resultado cuando hace falta. El costo de transferencia puede superar la ventaja de una operación pequeña."
+    },
+    {
+      "scene": 6,
+      "title": "¿Cuándo conviene cada uno?",
+      "definition": "Elegir depende del tamaño, paralelismo, memoria y transferencias.",
+      "formula": "",
+      "application": "Usá mediciones reales. Una GPU no acelera automáticamente todo código.",
+      "voiceover": "La CPU puede convenir para tareas pequeñas, secuenciales o con pocas operaciones. La GPU brilla en matrices grandes, simulaciones paralelizables y procesamiento masivo de datos. La elección debe medirse en cada caso."
+    }
+  ]
+}

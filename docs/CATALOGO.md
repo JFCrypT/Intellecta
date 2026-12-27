@@ -2,6 +2,8 @@
 
 **Plan:** 65 lugares de video (34 publicados, 31 pendientes; EP046 retenido por duplicación potencial al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
+**Propuesta extraordinaria 28/12 (sin contar hasta aprobar fotogramas y no sustituye el itinerario):** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. [QA previa](QA_PREPRODUCCION_GPU_v1.0.md).
+
 ## Orden vigente (3 videos + 1 ficha; cuántica excepcional 4+1)
 
 [Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. Orden actualizado expresamente por José: ciclo de linealización después de FEM y antes de ICS; computación cuántica antes de ICS según actualización del 27/12 a las 01:14 AR. Desde 27/12 08:35 AR: EP063 dentro de cuántica, luego poscuántica y después ICS. El resto no cambia salvo EP046 retenido para evitar repetir ML-KEM.

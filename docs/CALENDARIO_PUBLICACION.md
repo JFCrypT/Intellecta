@@ -2,7 +2,7 @@
 
 Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente y visualmente a las 09:24 AR (v1.0). A las 09:25 AR, José añadió computación cuántica (EP060–062, CS024) para el 27/12, v1.1 aprobada a las 09:43 AR. Plan ampliado por EP063 y el ciclo PQC: 90 lugares (65 videos, 25 fichas), incluido el lugar futuro EP046 retenido por duplicación potencial y sujeto a reemplazo. Se conserva el objetivo del 09/01 si cierran los ciclos especiales en sus días; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
 
-**Excepciones 26 y 27/12, exclusivamente:**
+**Excepciones 26–28/12, exclusivamente:**
 
 **26/12:** completar FEM escalonado hasta 15:00 AR: EP052 09:17–09:19 publicado y verificado, EP053 12:30, CS021 14:15. Después, EP057 → EP058 → EP059 → CS023 con objetivo de cierre 20:00, v1.0 ya aprobado, sujeto a QA final autónomo y disponibilidad real de ambos destinos/Drive. No publicar en bloque ni saltar el orden. Si el ciclo no llega a cerrar, EP025 y las siguientes piezas quedan en reserva y se reajusta el calendario, sin superar los límites ordinarios a partir del 28/12.
 
@@ -23,14 +23,29 @@ Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añ
 | 20:30 | EP027 Protocolos |
 | 21:30 | CS009 Circuitos |
 
-No saltar ni duplicar si hay demora; excepción de 13 piezas exclusivamente el 27/12. EP046 ML-KEM posterior se retiene por duplicación potencial; reemplazo futuro a definir. Reanudar la tabla desde 28/12 sin repetir CS009 si cerrado.
+No saltar ni duplicar si hay demora; excepción de 13 piezas exclusivamente el 27/12. EP046 ML-KEM posterior se retiene por duplicación potencial; reemplazo futuro a definir. Reanudar según la excepción del 28/12, sin repetir CS009 si cerrado.
+
+**28/12:** José pidió el ciclo extraordinario de GPU y mantener los tiempos escalonados del 27. Objetivo 8 piezas, conservar el orden original, completar primero el ciclo 9 (EP028, EP002, EP003 y CS010), luego GPU. La propuesta GPU v1.0 queda pendiente de aprobación visual; únicamente publicar tras auditoría teórica posterior y QA final PASS. Las ventanas de mañana se programaron a las 09:00, 10:15, 11:30, 13:30, 15:30, 16:30, 18:30 y 21:30 AR.
+
+| Hora AR | Pieza del 28/12 |
+|---|---|
+| 09:00 | EP028 Safety vs. Security |
+| 10:15 | EP002 RC, RL y RLC |
+| 11:30 | EP003 Atractor de Lorenz |
+| 13:30 | CS010 PWM |
+| 15:30 | EP067 CPU y GPU (propuesto) |
+| 16:30 | EP068 CUDA con Python (propuesto) |
+| 18:30 | EP069 Benchmark CPU vs GPU (propuesto) |
+| 21:30 | CS026 Programación GPU (propuesto) |
+
+No saltar piezas, no publicar en bloque y no repetir EP003/CS010 el 29 si cerraron el 28; EP004 sigue su turno ordinario. Si hay límites de capacidad o demora, replanificar. Pendiente aprobación GPU, no aumenta el total confirmado hasta resolución. Este ajuste es exclusivo del 28/12.
 
 | Fecha AR | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|
 | 26/12 | Excepción: FEM hasta 15:00 | Linealización, condicionado | Objetivo hasta 20:00 |
 | 27/12 | Excepción: cuántica 4+1 y poscuántica 3+1 | ICS tras cierre de ambos | Objetivo 21:30 |
-| 28/12 | — (CS009 adelantado al 27/12) | EP028 | EP002 |
-| 29/12 | EP003 | CS010 | EP004 |
+| 28/12 | Excepción 8 piezas según horario anterior | EP069 sujeto a aprobación y QA | CS026 sujeto a aprobación y QA |
+| 29/12 | EP003 solo si pendiente | CS010 solo si pendiente | EP004 |
 | 30/12 | EP005 | EP006 | CS011 |
 | 31/12 | EP007 | EP010 | EP011 |
 | 01/01 | CS012 | EP015 | EP016 |

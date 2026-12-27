@@ -1,0 +1,54 @@
+{
+  "version": "v1.0",
+  "status": "PENDING_APPROVAL",
+  "frames": [
+    {
+      "id": "EP067",
+      "scene": 1,
+      "title": "¿Por qué usar una GPU?",
+      "file": "EP067_v1.0_01.png",
+      "sha256": "7b029f1d08e058fef43a7d04713e21a76c4687168f91472ec8c7c3c685ec4c4f",
+      "bytes": 179375
+    },
+    {
+      "id": "EP067",
+      "scene": 2,
+      "title": "Paralelismo de datos",
+      "file": "EP067_v1.0_02.png",
+      "sha256": "a3ba6022c1784a4bfa15e794502f319ba8fca0325c487ef33c7a3af2557e4b6d",
+      "bytes": 152814
+    },
+    {
+      "id": "EP067",
+      "scene": 3,
+      "title": "Modelo de programación CUDA",
+      "file": "EP067_v1.0_03.png",
+      "sha256": "441015260c0fb5be1983d15da0a9d0085c107685ec68c16b076fc680cee1a681",
+      "bytes": 160665
+    },
+    {
+      "id": "EP067",
+      "scene": 4,
+      "title": "Hilos, índices y warps",
+      "file": "EP067_v1.0_04.png",
+      "sha256": "e5c0c0e406947d36b018668f4fd972f94dd69ebb3b45da4fa877bd59ee0167e2",
+      "bytes": 154408
+    },
+    {
+      "id": "EP067",
+      "scene": 5,
+      "title": "Host y dispositivo",
+      "file": "EP067_v1.0_05.png",
+      "sha256": "e407019c1386c368706910f41a946572dc643fada59acb3d4b684b1521494a28",
+      "bytes": 154929
+    },
+    {
+      "id": "EP067",
+      "scene": 6,
+      "title": "¿Cuándo conviene cada uno?",
+      "file": "EP067_v1.0_06.png",
+      "sha256": "2aa6c6f6e10b5382bfd0ab9b1b1f7f58f69d3ad60c177d5e7d2364d279eebe51",
+      "bytes": 135498
+    }
+  ]
+}

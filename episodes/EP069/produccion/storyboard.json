@@ -1,0 +1,64 @@
+{
+  "episode": "EP069",
+  "version": "v1.0",
+  "status": "PENDING_APPROVAL",
+  "target_seconds": 100,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Multiplicación de matrices",
+      "definition": "Cada entrada de la matriz resultado se obtiene con un producto interno.",
+      "formula": "C_{ij}=\\sum_{k=0}^{n-1}A_{ik}B_{kj}",
+      "application": "Para matrices densas cuadradas, el algoritmo clásico realiza O(n³) operaciones.",
+      "voiceover": "Comparemos una operación real: multiplicación de matrices. Cada entrada de la matriz resultado se calcula mediante productos y sumas. Para matrices cuadradas grandes, hay mucho trabajo que se puede distribuir."
+    },
+    {
+      "scene": 2,
+      "title": "Mismo cálculo; dos bibliotecas",
+      "definition": "NumPy usa bibliotecas CPU optimizadas; CuPy usa bibliotecas GPU.",
+      "formula": "\\mathbf{C}=\\mathbf{A}\\mathbf{B}",
+      "application": "Compará misma forma, datos y tipo numérico; no uses bucles Python como base artificial.",
+      "voiceover": "Generamos las matrices una sola vez, con los mismos datos y el mismo tipo. NumPy realiza el producto en CPU y CuPy el producto en GPU. Las bibliotecas optimizadas hacen la comparación más útil que un bucle Python ingenuo."
+    },
+    {
+      "scene": 3,
+      "title": "Medí el tiempo correctamente",
+      "definition": "Las operaciones GPU pueden ser asíncronas respecto a la CPU.",
+      "formula": "t= t_{\\mathrm{fin}}-t_{\\mathrm{inicio}}",
+      "application": "Calentamiento, sincronización y mediana de 7 repeticiones. Medí por separado la transferencia.",
+      "voiceover": "El reloj de CPU no sabe cuándo termina una operación asíncrona de GPU. Sincronizamos antes y después de la medición, descartamos el calentamiento y repetimos siete veces. Medimos también el flujo completo."
+    },
+    {
+      "scene": 4,
+      "title": "Mediciones publicadas: 465 × 465",
+      "definition": "Lykov et al. (2021), producto de matrices complex128 en NVIDIA DGX-2 / V100.",
+      "formula": "S=\\frac{t_{CPU}}{t_{GPU}}\\approx 50",
+      "application": "16 ms (NumPy CPU) frente a 0,3 ms (CuPy GPU); tiempos redondeados por los autores.",
+      "voiceover": "Un estudio de Lykov y colaboradores reportó dieciséis milisegundos con NumPy en CPU y cero coma tres milisegundos con CuPy en una V100 para matrices complejas de cuatrocientos sesenta y cinco por cuatrocientos sesenta y cinco. Los autores informan una aceleración cercana a cincuenta veces. Son mediciones publicadas, no nuestras."
+    },
+    {
+      "scene": 5,
+      "title": "Una matriz pequeña puede perder",
+      "definition": "En el mismo estudio, para matrices 10 × 10: CPU NumPy y GPU PyTorch.",
+      "formula": "S=5.8/27\\approx 0.21",
+      "application": "5,8 µs CPU; 27 µs mejor GPU (PyTorch). No es el mismo backend GPU del caso anterior.",
+      "voiceover": "En ese mismo estudio, cuando la matriz es de diez por diez, NumPy tarda cinco coma ocho microsegundos y el mejor backend GPU, PyTorch, veintisiete. No es CuPy en esa segunda medición. El caso ilustra el costo fijo de usar una GPU en problemas pequeños."
+    },
+    {
+      "scene": 6,
+      "title": "Cómputo frente a tiempo total",
+      "definition": "Una GPU puede calcular más rápido y, aun así, perder al transferir datos.",
+      "formula": "t_{total}=t_{H\\to D}+t_{calculo}+t_{D\\to H}+t_{otros}",
+      "application": "Compará también el flujo extremo a extremo cuando los datos empiezan en RAM.",
+      "voiceover": "Distingamos el tiempo del cálculo con los arrays ya en la GPU del tiempo total con transferencias y gastos adicionales. Si necesitamos copiar de ida y vuelta cada vez, podemos perder toda la aceleración."
+    },
+    {
+      "scene": 7,
+      "title": "Repetí el benchmark vos mismo",
+      "definition": "Con el script podés medir tamaños, error numérico y aceleración en tu GPU.",
+      "formula": "S=\\frac{\\operatorname{mediana}(t_{CPU})}{\\operatorname{mediana}(t_{GPU})}",
+      "application": "El resultado depende del hardware, biblioteca, precisión, tamaño y carga.",
+      "voiceover": "El benchmark reproducible compara distintos tamaños, usa los mismos datos, verifica el error y reporta ambos tiempos de GPU. No hay un factor de aceleración universal. Elegí el computador que minimiza el tiempo real para tu problema."
+    }
+  ]
+}

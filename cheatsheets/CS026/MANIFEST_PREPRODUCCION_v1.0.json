@@ -1,0 +1,46 @@
+{
+  "version": "v1.0",
+  "status": "PENDING_APPROVAL",
+  "frames": [
+    {
+      "id": "CS026",
+      "scene": 1,
+      "title": "CPU, GPU y modelo CUDA",
+      "file": "CS026_01.png",
+      "sha256": "e6ffca742ee86e49fea980ab370ff347fb490d35a1acb7bdbcdc50a5df6ee6bc",
+      "bytes": 95613
+    },
+    {
+      "id": "CS026",
+      "scene": 2,
+      "title": "Python con CUDA",
+      "file": "CS026_02.png",
+      "sha256": "fc1ac7c6906af364791dc68fba809651539d8b86ef0e3026562e70d5e614f0da",
+      "bytes": 96939
+    },
+    {
+      "id": "CS026",
+      "scene": 3,
+      "title": "Kernel propio con Numba-CUDA",
+      "file": "CS026_03.png",
+      "sha256": "8738d54a9623c0cc0353804b745706d578c1839cf1761eb06005867a68c07aff",
+      "bytes": 88463
+    },
+    {
+      "id": "CS026",
+      "scene": 4,
+      "title": "Medición de rendimiento",
+      "file": "CS026_04.png",
+      "sha256": "c6201bdb58428c82b77e7a772d20860a91fd5e143a9be53303c8ab4e54ff07f6",
+      "bytes": 112570
+    },
+    {
+      "id": "CS026",
+      "scene": 5,
+      "title": "Preparar el entorno CUDA",
+      "file": "CS026_05.png",
+      "sha256": "384e70061e2689ad5731809d641775436975a6606ee6d3b40326e07440fe51a7",
+      "bytes": 91707
+    }
+  ]
+}
