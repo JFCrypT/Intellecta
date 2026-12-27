@@ -184,3 +184,11 @@ Composición original procedural Intellecta, 115 BPM, semilla 2713, sin muestras
 ## EP060 · Fase de Luz (reserva, no publicado)
 
 Composición instrumental original Intellecta, 108 BPM semilla 6061, sin muestras externas. Intervalo 0–51,0333 s; SHA-256 pista mezclada `e758a30970cb8d5c46d0d96dfa620076a1bdef7b533da02a3a288ba457c19e97`. Voz:música 22 dB, mínimo cue 22,76 dB, −1,86 dBTP. QA objetiva, no escucha humana; no reutilizar. [QA](../episodes/EP060/produccion/QA_FINAL_EP060.md).
+
+## EP060 · Fase de Luz (publicado)
+
+Original procedural Intellecta 108 BPM semilla6061, sin muestras; intervalo 0–72 s, voz:música 22 dB, -1,85 dBTP. No reutilizar.
+
+## EP061 · Transformación Estelar (reserva)
+
+Original procedural Intellecta 118 BPM semilla6162, sin muestras; intervalo 0–55 s, voz:música 22 dB, -1,96 dBTP. SHA pista mezclada `d7f07cf3118f7bd933d9a7fafb1eab637acb06370265c9d13d2f2dbef8c5c34c`. No reutilizar.

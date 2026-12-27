@@ -1,0 +1,303 @@
+{
+  "duration_s": 55.0,
+  "frame_count": 1650,
+  "music_source_sections": [
+    {
+      "title": "Transformación Estelar",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 6162,
+      "source_start_s": 0,
+      "source_end_s": 55.0
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 108,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.5,
+      "text": "Una compuerta ideal actúa mediante una matriz unitaria.",
+      "sha256": "bf2e2770565c56304c6b9e8bdd9477939affc433c0f64b4ea59613505b9223bc"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 108,
+      "last_frame_exclusive": 204,
+      "voice_start_s": 3.66,
+      "voice_end_s": 6.68,
+      "text": "Conserva la norma y permite invertir la transformación.",
+      "sha256": "bed0ec4d4905642d5db1e4d0fb79ad4d03ffe66aa1dcab454c8417535109e1e8"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 204,
+      "last_frame_exclusive": 302,
+      "voice_start_s": 6.859999999999999,
+      "voice_end_s": 9.84,
+      "text": "Su traspuesta conjugada por la matriz da la identidad.",
+      "sha256": "3c68d81190ab9e2a80bba36aaa75a331c70b36b2526703dcd08a68e2290c7c5c"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 302,
+      "last_frame_exclusive": 398,
+      "voice_start_s": 10.126666666666667,
+      "voice_end_s": 13.166666666666666,
+      "text": "La compuerta equis intercambia cero y uno,",
+      "sha256": "e4bedc851ff89f09c265d2e124b835bf4c49d0d665913f75d7b7e675d74e1968"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 398,
+      "last_frame_exclusive": 482,
+      "voice_start_s": 13.326666666666668,
+      "voice_end_s": 15.966666666666669,
+      "text": "o las dos amplitudes de cualquier qubit.",
+      "sha256": "09a427aeb83bd094a29cf4346b47705a068f35ced8be930d1a0b8eb414156271"
+    },
+    {
+      "cue": 6,
+      "scene": 2,
+      "first_frame": 482,
+      "last_frame_exclusive": 566,
+      "voice_start_s": 16.126666666666665,
+      "voice_end_s": 18.746666666666666,
+      "text": "Dos aplicaciones recuperan el estado inicial.",
+      "sha256": "f59dc82509ee684b7f2636aae1b1819f9801e70d80347cb21fe4eb6f954ba4fe"
+    },
+    {
+      "cue": 7,
+      "scene": 2,
+      "first_frame": 566,
+      "last_frame_exclusive": 668,
+      "voice_start_s": 18.926666666666666,
+      "voice_end_s": 22.026666666666667,
+      "text": "En la matriz equis los unos están fuera de la diagonal.",
+      "sha256": "7e310c8ad4790d194b2aaabf207737467eeeb1af3cfcefb36079e972accc66fe"
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 668,
+      "last_frame_exclusive": 835,
+      "voice_start_s": 22.326666666666664,
+      "voice_end_s": 27.726666666666667,
+      "text": "La compuerta Hadamard lleva cero al estado más, y uno al estado menos.",
+      "sha256": "95cef8b8c2516cfa4025bb03dc9c37b3980fc9b4e664fd586fdc2e6a159b1353"
+    },
+    {
+      "cue": 9,
+      "scene": 3,
+      "first_frame": 835,
+      "last_frame_exclusive": 960,
+      "voice_start_s": 27.89333333333333,
+      "voice_end_s": 31.89333333333333,
+      "text": "Las amplitudes tienen el mismo módulo, pero distinto signo relativo.",
+      "sha256": "4eedf2a8a078ac62429efde0741d83ff1654a65ffc47dce4d7f3204cd7e84d80"
+    },
+    {
+      "cue": 10,
+      "scene": 3,
+      "first_frame": 960,
+      "last_frame_exclusive": 1088,
+      "voice_start_s": 32.06,
+      "voice_end_s": 36.019999999999996,
+      "text": "En la matriz Hadamard hay un factor de uno sobre raíz de dos.",
+      "sha256": "2dad11dbe9adcf7b9c1ca0dec700ff055f83dc9edc5e9e62005a269f653f6450"
+    },
+    {
+      "cue": 11,
+      "scene": 4,
+      "first_frame": 1088,
+      "last_frame_exclusive": 1191,
+      "voice_start_s": 36.32666666666667,
+      "voice_end_s": 39.586666666666666,
+      "text": "CNOT aplica equis al objetivo cuando el control vale uno.",
+      "sha256": "30551a9bafd921c8d37a0f906f329f07212248fa0727cd4368b1c464e08d67d7"
+    },
+    {
+      "cue": 12,
+      "scene": 4,
+      "first_frame": 1191,
+      "last_frame_exclusive": 1315,
+      "voice_start_s": 39.760000000000005,
+      "voice_end_s": 43.72,
+      "text": "Fijamos el orden: control a la izquierda, objetivo a la derecha.",
+      "sha256": "564f3d5d1ee7664f00fcd8f1904608d80a2f71a394a91f4ddddc7485be65b41b"
+    },
+    {
+      "cue": 13,
+      "scene": 4,
+      "first_frame": 1315,
+      "last_frame_exclusive": 1401,
+      "voice_start_s": 43.89333333333334,
+      "voice_end_s": 46.45333333333333,
+      "text": "Si el control vale cero, el objetivo no cambia.",
+      "sha256": "00afd1bba9211846a5793893db1d89e34988be49a9d3c414b8c31a6f9572dd86"
+    },
+    {
+      "cue": 14,
+      "scene": 5,
+      "first_frame": 1401,
+      "last_frame_exclusive": 1510,
+      "voice_start_s": 46.760000000000005,
+      "voice_end_s": 50.220000000000006,
+      "text": "En el dibujo, leemos las compuertas de izquierda a derecha.",
+      "sha256": "4f68106d0f66cf850436de5ff5b83412f2700dd1d3e6d0cf15b8a3aaaf8968ad"
+    },
+    {
+      "cue": 15,
+      "scene": 5,
+      "first_frame": 1510,
+      "last_frame_exclusive": 1650,
+      "voice_start_s": 50.39333333333334,
+      "voice_end_s": 54.75333333333334,
+      "text": "En el producto de matrices, la primera operación queda a la derecha.",
+      "sha256": "39e6834abcfa2501c7d767bddef7ccee489c46821d64524d66a150b1787a8380"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 108,
+      "lines": [
+        "Una compuerta ideal actúa",
+        "mediante una matriz unitaria."
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 108,
+      "last_frame_exclusive": 204,
+      "lines": [
+        "Conserva la norma y permite",
+        "invertir la transformación."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 204,
+      "last_frame_exclusive": 302,
+      "lines": [
+        "Su traspuesta conjugada",
+        "por la matriz da la identidad."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 302,
+      "last_frame_exclusive": 398,
+      "lines": [
+        "La compuerta equis intercambia cero y uno,"
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 398,
+      "last_frame_exclusive": 482,
+      "lines": [
+        "o las dos amplitudes de cualquier qubit."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 482,
+      "last_frame_exclusive": 566,
+      "lines": [
+        "Dos aplicaciones recuperan",
+        "el estado inicial."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 566,
+      "last_frame_exclusive": 668,
+      "lines": [
+        "En la matriz equis los unos",
+        "están fuera de la diagonal."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 668,
+      "last_frame_exclusive": 835,
+      "lines": [
+        "La compuerta Hadamard lleva cero al",
+        "estado más, y uno al estado menos."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 835,
+      "last_frame_exclusive": 960,
+      "lines": [
+        "Las amplitudes tienen el mismo módulo,",
+        "pero distinto signo relativo."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 960,
+      "last_frame_exclusive": 1088,
+      "lines": [
+        "En la matriz Hadamard hay",
+        "un factor de uno sobre raíz de dos."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1088,
+      "last_frame_exclusive": 1191,
+      "lines": [
+        "CNOT aplica equis al objetivo",
+        "cuando el control vale uno."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1191,
+      "last_frame_exclusive": 1315,
+      "lines": [
+        "Fijamos el orden: control a la izquierda,",
+        "objetivo a la derecha."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1315,
+      "last_frame_exclusive": 1401,
+      "lines": [
+        "Si el control vale cero,",
+        "el objetivo no cambia."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1401,
+      "last_frame_exclusive": 1510,
+      "lines": [
+        "En el dibujo, leemos las compuertas",
+        "de izquierda a derecha."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1510,
+      "last_frame_exclusive": 1650,
+      "lines": [
+        "En el producto de matrices,",
+        "la primera operación queda a la derecha."
+      ],
+      "cue": 15
+    }
+  ]
+}

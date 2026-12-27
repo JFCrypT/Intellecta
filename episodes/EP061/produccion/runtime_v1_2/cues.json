@@ -1,0 +1,77 @@
+[
+  {
+    "scene": 1,
+    "text": "Una compuerta ideal actúa mediante una matriz unitaria.",
+    "spoken": "Una compuerta ideal actúa mediante una matriz unitaria."
+  },
+  {
+    "scene": 1,
+    "text": "Conserva la norma y permite invertir la transformación.",
+    "spoken": "Conserva la norma y permite invertir la transformación."
+  },
+  {
+    "scene": 1,
+    "text": "Su traspuesta conjugada por la matriz da la identidad.",
+    "spoken": "Su traspuesta conjugada por la matriz da la identidad."
+  },
+  {
+    "scene": 2,
+    "text": "La compuerta equis intercambia cero y uno,",
+    "spoken": "La compuerta X intercambia cero y uno,"
+  },
+  {
+    "scene": 2,
+    "text": "o las dos amplitudes de cualquier qubit.",
+    "spoken": "o las dos amplitudes de cualquier qubit."
+  },
+  {
+    "scene": 2,
+    "text": "Dos aplicaciones recuperan el estado inicial.",
+    "spoken": "Dos aplicaciones recuperan el estado inicial."
+  },
+  {
+    "scene": 2,
+    "text": "En la matriz equis los unos están fuera de la diagonal.",
+    "spoken": "En la matriz equis los unos están fuera de la diagonal."
+  },
+  {
+    "scene": 3,
+    "text": "La compuerta Hadamard lleva cero al estado más, y uno al estado menos.",
+    "spoken": "La compuerta Hadamard lleva cero al estado más, y uno al estado menos."
+  },
+  {
+    "scene": 3,
+    "text": "Las amplitudes tienen el mismo módulo, pero distinto signo relativo.",
+    "spoken": "Las amplitudes tienen el mismo módulo, pero distinto signo relativo."
+  },
+  {
+    "scene": 3,
+    "text": "En la matriz Hadamard hay un factor de uno sobre raíz de dos.",
+    "spoken": "En la matriz Hadamár hay un factor de uno sobre raíz de dos."
+  },
+  {
+    "scene": 4,
+    "text": "CNOT aplica equis al objetivo cuando el control vale uno.",
+    "spoken": "ce not aplica X al objetivo cuando el control vale uno."
+  },
+  {
+    "scene": 4,
+    "text": "Fijamos el orden: control a la izquierda, objetivo a la derecha.",
+    "spoken": "Fijamos el orden: control a la izquierda, objetivo a la derecha."
+  },
+  {
+    "scene": 4,
+    "text": "Si el control vale cero, el objetivo no cambia.",
+    "spoken": "Si el control vale cero, el objetivo no cambia."
+  },
+  {
+    "scene": 5,
+    "text": "En el dibujo, leemos las compuertas de izquierda a derecha.",
+    "spoken": "En el dibujo, leemos las compuertas de izquierda a derecha."
+  },
+  {
+    "scene": 5,
+    "text": "En el producto de matrices, la primera operación queda a la derecha.",
+    "spoken": "En el producto de matrices, la primera operación queda a la derecha."
+  }
+]

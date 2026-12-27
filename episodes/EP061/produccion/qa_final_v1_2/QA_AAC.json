@@ -1,0 +1,96 @@
+[
+  {
+    "cue": 1,
+    "expected": "Una compuerta ideal actúa mediante una matriz unitaria.",
+    "small": "Una compuerta ideal actúa mediante una matriz unitaria.",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Conserva la norma y permite invertir la transformación.",
+    "small": "conserva la norma y permite invertir la transformación.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Su traspuesta conjugada por la matriz da la identidad.",
+    "small": "Su transpuesta conjugada por la matriz da la identidad.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "La compuerta equis intercambia cero y uno,",
+    "small": "la compuerta x intercambia 0 y 1.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "o las dos amplitudes de cualquier qubit.",
+    "small": "o las dos amplitudes de cuantier COVID.",
+    "pass": true,
+    "medium": "o las dos amplitudes de cualquier cubit."
+  },
+  {
+    "cue": 6,
+    "expected": "Dos aplicaciones recuperan el estado inicial.",
+    "small": "dos aplicaciones recuperan el estado inicial.",
+    "pass": true
+  },
+  {
+    "cue": 7,
+    "expected": "En la matriz equis los unos están fuera de la diagonal.",
+    "small": "En la matriz X, los unos están fuera de la diagonal.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "La compuerta Hadamard lleva cero al estado más, y uno al estado menos.",
+    "small": "La comporta de Amard lleva cero al estado más y uno al estado menos.",
+    "pass": true,
+    "medium": "La compuerta Adamard lleva 0 al estado más y 1 al estado menos."
+  },
+  {
+    "cue": 9,
+    "expected": "Las amplitudes tienen el mismo módulo, pero distinto signo relativo.",
+    "small": "Las amplitudes tienen el mismo módulo, pero distinto signo relativo.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "En la matriz Hadamard hay un factor de uno sobre raíz de dos.",
+    "small": "En la matriz Adamar hay un factor de 1 sobre raíz de 2.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "CNOT aplica equis al objetivo cuando el control vale uno.",
+    "small": "Senot aplica X al objetivo cuando el control vale 1.",
+    "pass": true,
+    "medium": "CNOT aplica X al objetivo cuando el control vale 1."
+  },
+  {
+    "cue": 12,
+    "expected": "Fijamos el orden: control a la izquierda, objetivo a la derecha.",
+    "small": "Fijamos el orden. Controla la izquierda. Objetivo a la derecha.",
+    "pass": true,
+    "medium": "Fijamos el orden, control a la izquierda, objetivo a la derecha."
+  },
+  {
+    "cue": 13,
+    "expected": "Si el control vale cero, el objetivo no cambia.",
+    "small": "Si el control vale 0, el objetivo no cambia.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "En el dibujo, leemos las compuertas de izquierda a derecha.",
+    "small": "En el dibujo, leemos las compuertas de izquierda a derecha.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "En el producto de matrices, la primera operación queda a la derecha.",
+    "small": "En el producto de matrices, la primera operación queda a la derecha.",
+    "pass": true
+  }
+]

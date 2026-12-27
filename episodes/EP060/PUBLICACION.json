@@ -1,0 +1,60 @@
+{
+  "episode": "EP060",
+  "version": "v1.3",
+  "status": "closed",
+  "published_date_ar": "2026-12-27",
+  "scheduled_at_ar": "2026-12-27T09:00:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/Dhc4tjLvoLk/",
+    "id": "Dhc4tjLvoLk",
+    "verified": true,
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-27T09:05:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723953513704770834",
+    "id": "7723953513704770834",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found after one retry; Everyone verified after review",
+    "created_at_ar": "2026-12-27T09:04:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-27T09:05:00-03:00 (aprox.)"
+  },
+  "post_count_each_including_welcome": 43,
+  "media": {
+    "filename": "EP060_Bit_y_Qubit_Bloch_v1.3.mp4",
+    "sha256": "b5fd601dd2d9631be1a92ea52e6b1286417d0c951f1879ffa68261c2eb2afc89",
+    "bytes": 2381306,
+    "duration_s": 72.0,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 2160
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 101
+  },
+  "buffer": false,
+  "music": {
+    "title": "Fase de Luz",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 72.0,
+    "sha256_mixed_bed": "51869d31133351fb5896970480b5a05f2b4d95bdb483d02dea066ae501e925d7"
+  },
+  "theoretical_post_approval": "PASS",
+  "caption": "¿Qué diferencia a un qubit de un bit clásico? Repasá amplitudes complejas, superposición, esfera de Bloch, regla de Born y fase relativa. ¿Qué información no aparece al medir solamente en Z? Música: Fase de Luz, Intellecta. #Intellecta #ComputaciónCuántica #Qubits #Física #Informática"
+}

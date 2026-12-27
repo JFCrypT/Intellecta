@@ -1,18 +1,21 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 08:53 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **27/12/2026, 09:09 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
-| Videos | 28 | 65 | 37 |
+| Videos | 29 | 65 | 36 |
 | Cheat sheets | 13 | 25 | 12 |
-| Total | 41 (46 %) | 90 | 49 |
+| Total | 42 (47 %) | 90 | 48 |
 
-## Producción y distribución
-- 26/12 09:13 AR: excepción de calendario por indicación del propietario, FEM escalonado hasta 15:00 y ciclo adicional de linealización con objetivo 20:00 condicionado a aprobación y QA. Reserva: **3/8 publicables** (EP026, EP027, CS009 QA PASS); EP025 y EP060 retenidos por revisiones, ciclos FEM y linealización cerrados. EP057–059 y CS023: 19 fotogramas/fichas v1.0, QA teórico y visual interno PASS, aprobación visual otorgada 09:24 AR; EP057 candidato de 37,6667 s retirado por corrección de criterio a las 10:00 AR: EP057 v1.1 ampliado QA PASS (67,47 s, 15/15 ASR AAC, 5/5 placas intactas) y EP058 QA PASS (76,33 s, 17/17 ASR AAC y 5/5 placas), reservados. EP059 QA PASS (74,07 s, 15/15 ASR AAC y 5/5 placas) y CS023 (4/4 placas sin música) listos; EP057, EP058, EP059 y CS023 publicados. No usar candidato breve. Ambos ciclos excepcionales del 26 cerrados antes de los objetivos. Próximo envío EP060 27/12 08:30 AR, según nuevo orden del propietario.
-- 27/12 (cambio de José 01:14 AR): computación cuántica primero hasta 15:00; ICS después hasta 20:00, condicionado a QA, espejo y archivo. EP060–062 y CS024: 19 fotogramas/fichas v1.1 aprobados; se corrigió solo el título y gancho de EP060 escena 1, otras 18 imágenes idénticas. QA teórico/visual PASS; producción final en su turno tras cierre de la producción anterior. El 28/12 se reanuda la tabla original sin repetir CS009 si fue cerrado.
+## Producción y distribución vigente
+- 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. Todas las 13 piezas aprobadas visualmente, revisión teórica posterior PASS; ninguna se publica sin QA audiovisual/gráfico final, reserva recuperable, espejo y archivo.
+- Reserva publicable actual **3/8**: EP061 v1.2, EP026 v3.0 y CS009 v3.1. EP025/027 nuevas revisiones v3.1 aprobadas y auditoría PASS; remontaje pendiente. EP062 siguiente producción. EP046 lugar futuro retenido por posible duplicado ML-KEM.
+- Drive 101/101, 29 MP4 +72 PNG de 13 fichas, privacidad confirmada. Ciclos FEM y linealización cerrados.
 
 ## Pieza activa y siguiente ciclo
+- **27/12 09:09 AR EP061 v1.2 RESERVA:** 55 s, 15/15 WAV/AAC, 5/5 fotogramas exactos; auditoría teórica posterior PASS, Transformación Estelar original; copia privada 2/2 exacta. No publicar antes de 10:15. Próxima producción EP062.
+- **27/12/2026, 09:08 AR — EP060 Bit y qubit + Bloch CERRADO:** v1.3, 72 s, 17/17 WAV/AAC, 6/6 aprobadas exactas, revisión teórica post aprobación PASS. [Instagram](https://www.instagram.com/reel/Dhc4tjLvoLk/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723953513704770834) públicos verificados, un envío por red, 43 posts incl. bienvenida, etiquetas IA activadas, descripción espejo. TT creación 09:04 AR, verificado Everyone tras revisión; IG Shared reel y perfil verificado aprox. 09:05–09:06; previsto 09:00 AR. Copyright/Content Check Lite sin problemas tras único Retry. Música original Fase de Luz. Drive MP4 individual privado SHA/bytes exactos, índice 101/101 (29 MP4 +72 PNG de 13 fichas). 42/90 lugares cerrados; siguiente EP061 10:15. [Recibo](../episodes/EP060/PUBLICACION.json).
 - **27/12 08:53 AR EP060 v1.3 FINAL QA PASS:** 72 s, 17/17 WAV/AAC, 6/6 exactos, post-aprobación teoría PASS, audio AAC idéntico v1.2. Copia privada recuperada 2/2. Reserva v1.3 única, publicación 09:00 AR. No usar anteriores; EP061 v1.2 siguiente producción.
 - **27/12 08:51 AR: auditoría teórica posterior a aprobación PASS de las 13 piezas**: EP060–063/CS024, EP064–066/CS025, EP025–027/CS009, con revisiones de glifos y propiedad OPC UA aprobadas 08:50 AR. EP060 v1.3 remontaje en curso, EP061/62 v1.2, CS024 v1.3, PQC v1.1, EP025/27 v3.1, EP026/CS009 originales. Ver revisiones post aprobación por ciclo; CS009 concordancia de cátedra según evidencia previa, originales no accesibles en este turno. QA audiovisual pendiente de las piezas nuevas/revisadas.
 - **27/12 08:47 AR:** EP060 v1.2 audiovisual PASS (72 s, 17/17 WAV/AAC, 6/6 placas exactas), teoría posterior PASS, retenido por glifos tipográficos detectados en textos auxiliares, requiere mínima revisión y aprobación. EP063 v1.0/PQC v1.1/EP025 v3.1 aprobados 08:45; auditoría teórica consciente posterior en curso. EP027 retenido por distinción Value atributo / EngineeringUnits propiedad, corrección visual específica. No publicar versiones retenidas. 41/90 lugares cerrados.

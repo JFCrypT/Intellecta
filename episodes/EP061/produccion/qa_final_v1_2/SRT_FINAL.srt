@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:03,600
+Una compuerta ideal actúa
+mediante una matriz unitaria.
+
+2
+00:00:03,600 --> 00:00:06,800
+Conserva la norma y permite
+invertir la transformación.
+
+3
+00:00:06,800 --> 00:00:10,067
+Su traspuesta conjugada
+por la matriz da la identidad.
+
+4
+00:00:10,067 --> 00:00:13,267
+La compuerta equis intercambia cero y uno,
+
+5
+00:00:13,267 --> 00:00:16,067
+o las dos amplitudes de cualquier qubit.
+
+6
+00:00:16,067 --> 00:00:18,867
+Dos aplicaciones recuperan
+el estado inicial.
+
+7
+00:00:18,867 --> 00:00:22,267
+En la matriz equis los unos
+están fuera de la diagonal.
+
+8
+00:00:22,267 --> 00:00:27,833
+La compuerta Hadamard lleva cero al
+estado más, y uno al estado menos.
+
+9
+00:00:27,833 --> 00:00:32,000
+Las amplitudes tienen el mismo módulo,
+pero distinto signo relativo.
+
+10
+00:00:32,000 --> 00:00:36,267
+En la matriz Hadamard hay
+un factor de uno sobre raíz de dos.
+
+11
+00:00:36,267 --> 00:00:39,700
+CNOT aplica equis al objetivo
+cuando el control vale uno.
+
+12
+00:00:39,700 --> 00:00:43,833
+Fijamos el orden: control a la izquierda,
+objetivo a la derecha.
+
+13
+00:00:43,833 --> 00:00:46,700
+Si el control vale cero,
+el objetivo no cambia.
+
+14
+00:00:46,700 --> 00:00:50,333
+En el dibujo, leemos las compuertas
+de izquierda a derecha.
+
+15
+00:00:50,333 --> 00:00:55,000
+En el producto de matrices,
+la primera operación queda a la derecha.

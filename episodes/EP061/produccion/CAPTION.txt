@@ -1,0 +1,2 @@
+¿Cómo se modifica un estado cuántico? X, Hadamard y CNOT son matrices unitarias. Mirá cómo actúan sobre los estados y por qué importa el orden. #Intellecta #ComputaciónCuántica #ÁlgebraLineal #Qubits #Ciencia
+Música: Transformación Estelar, Intellecta
