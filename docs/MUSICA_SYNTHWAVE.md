@@ -197,7 +197,7 @@ Original procedural Intellecta 118 BPM semilla6162, sin muestras; intervalo 0–
 
 Original procedural Intellecta, 113 BPM, semilla6263, sin muestras; intervalo 0–48,4667 s, voz:música 22 dB, mínimo 22,28 dB, −1,91 dBTP. SHA pista mezclada `a4d8383a3bb76db5204b6f4eabffb3f1de849782c291f32a8f53ba1d8561e012`. No reutilizar.
 
-## EP063 · Umbral Cuántico (reserva)
+## EP063 · Umbral Cuántico (publicado)
 
 Original procedural Intellecta, 122 BPM semilla6377, sin muestras, intervalo 0–93,9333 s, voz:música 22 dB, mínimo cue 22,97 dB, −1,94 dBTP. SHA pista mezclada `5d45f76706681876afe68bcf4a7d05f3c8580c20d8089a430d10eaf8768de3eb`. No reutilizar.
 
