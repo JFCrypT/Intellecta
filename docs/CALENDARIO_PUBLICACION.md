@@ -6,12 +6,12 @@ Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añ
 
 **26/12:** completar FEM escalonado hasta 15:00 AR: EP052 09:17–09:19 publicado y verificado, EP053 12:30, CS021 14:15. Después, EP057 → EP058 → EP059 → CS023 con objetivo de cierre 20:00, v1.0 ya aprobado, sujeto a QA final autónomo y disponibilidad real de ambos destinos/Drive. No publicar en bloque ni saltar el orden. Si el ciclo no llega a cerrar, EP025 y las siguientes piezas quedan en reserva y se reajusta el calendario, sin superar los límites ordinarios a partir del 28/12.
 
-**27/12:** cerrar ICS hasta 15:00 (EP025 08:30, EP026 10:15, EP027 12:30, CS009 14:15, horarios planificados). Después publicar EP060→EP061→EP062→CS024 en 15:15/16:15/17:15/19:15, cierre objetivo 20:00, v1.1 aprobada, condicionado a QA final. Comprobación bibliográfica y cálculos previos a la aprobación cumplidos. No saltar ni duplicar piezas si se retrasa. Reanudar el 28/12 la tabla original sin republicar CS009 si quedó cerrado.
+**27/12:** por indicación de José a las 01:14 AR, invertir el orden: cerrar computación cuántica hasta 15:00 (EP060 08:30, EP061 10:15, EP062 12:30, CS024 14:15, v1.1 aprobada, condicionado a QA final). Después publicar EP025→EP026→EP027→CS009 en 15:15/16:15/17:15/19:15, cierre objetivo 20:00, ciclo ICS completo en reserva con QA PASS. No publicar ICS hasta cerrar cuántica. Comprobación bibliográfica y cálculos previos a la aprobación cumplidos. No saltar ni duplicar piezas si se retrasa. Reanudar el 28/12 la tabla original sin republicar CS009 si quedó cerrado.
 
 | Fecha AR | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|
 | 26/12 | Excepción: FEM hasta 15:00 | Linealización, condicionado | Objetivo hasta 20:00 |
-| 27/12 | Excepción: ICS hasta 15:00 | Cuántica, condicionado | Objetivo hasta 20:00 |
+| 27/12 | Excepción: cuántica hasta 15:00 | ICS, condicionado al cierre previo | Objetivo hasta 20:00 |
 | 28/12 | — (CS009 adelantado al 27/12) | EP028 | EP002 |
 | 29/12 | EP003 | CS010 | EP004 |
 | 30/12 | EP005 | EP006 | CS011 |
