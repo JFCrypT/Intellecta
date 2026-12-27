@@ -1,0 +1,488 @@
+{
+  "duration_s": 93.93333333333334,
+  "frame_count": 2818,
+  "music_source_sections": [
+    {
+      "title": "Umbral Cuántico",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 6377,
+      "source_start_s": 0,
+      "source_end_s": 93.93333333333334
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 105,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.4,
+      "text": "¿Una computadora cuántica rompe toda la criptografía?",
+      "sha256": "5faf400907dccd2838e31aea1ac28ee7fd8288f9ea0098f828a1702f0bff506a"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 105,
+      "last_frame_exclusive": 209,
+      "voice_start_s": 3.56,
+      "voice_end_s": 6.859999999999999,
+      "text": "Dos algoritmos cuánticos cambian el panorama criptográfico.",
+      "sha256": "05339ae33474d99026759474a81dc20d1c36bedd27698722da13a5fa104c14bd"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 209,
+      "last_frame_exclusive": 347,
+      "voice_start_s": 7.026666666666666,
+      "voice_end_s": 11.466666666666667,
+      "text": "El algoritmo de Shor amenaza a los sistemas de clave pública clásicos.",
+      "sha256": "817474aa9163c9b38cdc050be785e24dac434c65f050cf4b403d93b79e3068f8"
+    },
+    {
+      "cue": 4,
+      "scene": 1,
+      "first_frame": 347,
+      "last_frame_exclusive": 466,
+      "voice_start_s": 11.626666666666667,
+      "voice_end_s": 15.286666666666667,
+      "text": "El algoritmo de Grover acelera la búsqueda exhaustiva de claves.",
+      "sha256": "2fff835eb147931c6db3c7b4bbfb58c4c59869bdb26966dec493bf749f6651ec"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 466,
+      "last_frame_exclusive": 639,
+      "voice_start_s": 15.593333333333334,
+      "voice_end_s": 21.173333333333332,
+      "text": "La seguridad de RSA está asociada a la dificultad de factorizar enteros grandes.",
+      "sha256": "096c1d7e8ab1a6b179a95e28924377dcc91204170e7bbe611bfa77c62497a14b"
+    },
+    {
+      "cue": 6,
+      "scene": 2,
+      "first_frame": 639,
+      "last_frame_exclusive": 717,
+      "voice_start_s": 21.36,
+      "voice_end_s": 23.8,
+      "text": "Multiplicar cinco por siete es fácil.",
+      "sha256": "82def30dcaa79724c642c9c387447c3a8e7e1eb422f0a9664d5fa616ef30f371"
+    },
+    {
+      "cue": 7,
+      "scene": 2,
+      "first_frame": 717,
+      "last_frame_exclusive": 846,
+      "voice_start_s": 23.959999999999997,
+      "voice_end_s": 28.08,
+      "text": "Recuperar los factores de un módulo enorme es difícil clásicamente.",
+      "sha256": "e80499710456d0a3039805b1bf14f86dbb39c217edaaf982f003abcb4df57022"
+    },
+    {
+      "cue": 8,
+      "scene": 2,
+      "first_frame": 846,
+      "last_frame_exclusive": 964,
+      "voice_start_s": 28.259999999999998,
+      "voice_end_s": 31.9,
+      "text": "Con el algoritmo cuántico se puede factorizar en tiempo polinómico.",
+      "sha256": "f8426783b7ea219d9a20fb960724846e7689c2d92e98ee8bcc1d67dfcb934750"
+    },
+    {
+      "cue": 9,
+      "scene": 3,
+      "first_frame": 964,
+      "last_frame_exclusive": 1091,
+      "voice_start_s": 32.193333333333335,
+      "voice_end_s": 36.25333333333333,
+      "text": "La clave conceptual es hallar períodos de funciones modulares.",
+      "sha256": "758ec72a810997f34cdeeda7ab02872fed27036c312c439c7cc39352abdb77b7"
+    },
+    {
+      "cue": 10,
+      "scene": 3,
+      "first_frame": 1091,
+      "last_frame_exclusive": 1243,
+      "voice_start_s": 36.42666666666667,
+      "voice_end_s": 41.20666666666666,
+      "text": "La transformada cuántica de Fourier revela información sobre el período mediante interferencia.",
+      "sha256": "99bf1749e7003a72b993336b3a092d521c3e22f2197ff712db5b87d9b14d9c05"
+    },
+    {
+      "cue": 11,
+      "scene": 4,
+      "first_frame": 1243,
+      "last_frame_exclusive": 1356,
+      "voice_start_s": 41.49333333333333,
+      "voice_end_s": 45.093333333333334,
+      "text": "En Diffie Hellman, calcular una potencia modular es fácil.",
+      "sha256": "114924cd917cf999f292d06b7f9595fa0e99f2f4bf9c195bbe5c8358b556950d"
+    },
+    {
+      "cue": 12,
+      "scene": 4,
+      "first_frame": 1356,
+      "last_frame_exclusive": 1443,
+      "voice_start_s": 45.260000000000005,
+      "voice_end_s": 47.980000000000004,
+      "text": "Recuperar el exponente secreto es difícil.",
+      "sha256": "2e657d9c55af036e8281bce7901eef121b69e049e3282b5deef7d02ba06a2ae0"
+    },
+    {
+      "cue": 13,
+      "scene": 4,
+      "first_frame": 1443,
+      "last_frame_exclusive": 1568,
+      "voice_start_s": 48.160000000000004,
+      "voice_end_s": 52.14,
+      "text": "En curvas elípticas ocurre algo similar con la multiplicación escalar.",
+      "sha256": "3f82175cd7039a4c892929ac20388046bc527dbec5f0cb5f8b1be3bd86b208c1"
+    },
+    {
+      "cue": 14,
+      "scene": 4,
+      "first_frame": 1568,
+      "last_frame_exclusive": 1681,
+      "voice_start_s": 52.32666666666667,
+      "voice_end_s": 55.78666666666667,
+      "text": "El algoritmo de Shor también resuelve estos logaritmos discretos.",
+      "sha256": "8043e8a2aa8d78b9c19940a47866ebb546a82bbe1dc54e6244ee2f22682fbd69"
+    },
+    {
+      "cue": 15,
+      "scene": 5,
+      "first_frame": 1681,
+      "last_frame_exclusive": 1800,
+      "voice_start_s": 56.093333333333334,
+      "voice_end_s": 59.89333333333333,
+      "text": "La búsqueda cuántica de Grover acelera la búsqueda no estructurada.",
+      "sha256": "e7bd3af41e09eae2e1ea258dd860de56bf0f56132a20f7246e275dab5bb0292b"
+    },
+    {
+      "cue": 16,
+      "scene": 5,
+      "first_frame": 1800,
+      "last_frame_exclusive": 1986,
+      "voice_start_s": 60.06,
+      "voice_end_s": 66.08,
+      "text": "Con dos elevado a k posibilidades, necesita del orden de dos elevado a la mitad de k consultas.",
+      "sha256": "1eee6107006a0427087907c9e8d564acd68dcaa2e1212644b30eacf0da1febb8"
+    },
+    {
+      "cue": 17,
+      "scene": 5,
+      "first_frame": 1986,
+      "last_frame_exclusive": 2168,
+      "voice_start_s": 66.26,
+      "voice_end_s": 72.02000000000001,
+      "text": "La mejora cuadrática se refiere a las consultas, no garantiza el mismo ahorro de tiempo.",
+      "sha256": "662e2d779aa30a08819ecdf409cee9ad3703da974fd988c11c79a231cb3a8172"
+    },
+    {
+      "cue": 18,
+      "scene": 6,
+      "first_frame": 2168,
+      "last_frame_exclusive": 2278,
+      "voice_start_s": 72.32666666666667,
+      "voice_end_s": 75.80666666666667,
+      "text": "Un algoritmo teórico no implica una ruptura inmediata.",
+      "sha256": "735c6e20ff9241045558fa0d69a221d5f018b9bbade74f8224b677f2473bf86b"
+    },
+    {
+      "cue": 19,
+      "scene": 6,
+      "first_frame": 2278,
+      "last_frame_exclusive": 2460,
+      "voice_start_s": 75.99333333333334,
+      "voice_end_s": 81.77333333333334,
+      "text": "Atacar claves reales requiere una computadora cuántica suficientemente grande y tolerante a fallos.",
+      "sha256": "890959f5ac62f76197473de83008e7308fe9cad1ab327352193c684e3c08d7a8"
+    },
+    {
+      "cue": 20,
+      "scene": 7,
+      "first_frame": 2460,
+      "last_frame_exclusive": 2541,
+      "voice_start_s": 82.06,
+      "voice_end_s": 84.58,
+      "text": "Por eso ya existen estándares poscuánticos.",
+      "sha256": "cb49017e2cc674247c69f8066404e8e12294c47d4a049be80229942e0d172f40"
+    },
+    {
+      "cue": 21,
+      "scene": 7,
+      "first_frame": 2541,
+      "last_frame_exclusive": 2658,
+      "voice_start_s": 84.76,
+      "voice_end_s": 88.48,
+      "text": "El primero establece claves; los otros dos generan firmas digitales.",
+      "sha256": "50719bf5fa1bb1fc72731f313c65b5c54e0cd49543b192b3047ba12e718eb465"
+    },
+    {
+      "cue": 22,
+      "scene": 7,
+      "first_frame": 2658,
+      "last_frame_exclusive": 2739,
+      "voice_start_s": 88.66,
+      "voice_end_s": 91.19999999999999,
+      "text": "Se ejecutan en computadoras convencionales.",
+      "sha256": "2f3b53208dfe2c9a768092491152555655e89078e9e86fc15e1eb140e770764b"
+    },
+    {
+      "cue": 23,
+      "scene": 7,
+      "first_frame": 2739,
+      "last_frame_exclusive": 2818,
+      "voice_start_s": 91.36,
+      "voice_end_s": 93.7,
+      "text": "En el próximo ciclo veremos cómo funcionan.",
+      "sha256": "240046a7abaafb13e7d90d2179f7b8979bfc40876700ee9634e5b87049ce11ff"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 105,
+      "lines": [
+        "¿Una computadora cuántica",
+        "rompe toda la criptografía?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 105,
+      "last_frame_exclusive": 209,
+      "lines": [
+        "Dos algoritmos cuánticos cambian",
+        "el panorama criptográfico."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 209,
+      "last_frame_exclusive": 347,
+      "lines": [
+        "El algoritmo de Shor amenaza a",
+        "los sistemas de clave pública clásicos."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 347,
+      "last_frame_exclusive": 466,
+      "lines": [
+        "El algoritmo de Grover acelera",
+        "la búsqueda exhaustiva de claves."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 466,
+      "last_frame_exclusive": 639,
+      "lines": [
+        "La seguridad de RSA está asociada a la",
+        "dificultad de factorizar enteros grandes."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 639,
+      "last_frame_exclusive": 717,
+      "lines": [
+        "Multiplicar cinco por siete es fácil."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 717,
+      "last_frame_exclusive": 846,
+      "lines": [
+        "Recuperar los factores de un módulo",
+        "enorme es difícil clásicamente."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 846,
+      "last_frame_exclusive": 964,
+      "lines": [
+        "Con el algoritmo cuántico se puede",
+        "factorizar en tiempo polinómico."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 964,
+      "last_frame_exclusive": 1091,
+      "lines": [
+        "La clave conceptual es hallar",
+        "períodos de funciones modulares."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1091,
+      "last_frame_exclusive": 1159,
+      "lines": [
+        "La transformada cuántica de Fourier revela"
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1159,
+      "last_frame_exclusive": 1243,
+      "lines": [
+        "información sobre el período",
+        "mediante interferencia."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1243,
+      "last_frame_exclusive": 1356,
+      "lines": [
+        "En Diffie Hellman,",
+        "calcular una potencia modular es fácil."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1356,
+      "last_frame_exclusive": 1443,
+      "lines": [
+        "Recuperar el exponente secreto es difícil."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1443,
+      "last_frame_exclusive": 1568,
+      "lines": [
+        "En curvas elípticas ocurre algo",
+        "similar con la multiplicación escalar."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1568,
+      "last_frame_exclusive": 1681,
+      "lines": [
+        "El algoritmo de Shor también",
+        "resuelve estos logaritmos discretos."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1681,
+      "last_frame_exclusive": 1800,
+      "lines": [
+        "La búsqueda cuántica de Grover",
+        "acelera la búsqueda no estructurada."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1800,
+      "last_frame_exclusive": 1867,
+      "lines": [
+        "Con dos elevado a k posibilidades,"
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 1867,
+      "last_frame_exclusive": 1986,
+      "lines": [
+        "necesita del orden de dos elevado",
+        "a la mitad de k consultas."
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 1986,
+      "last_frame_exclusive": 2086,
+      "lines": [
+        "La mejora cuadrática se",
+        "refiere a las consultas,"
+      ],
+      "cue": 17
+    },
+    {
+      "first_frame": 2086,
+      "last_frame_exclusive": 2168,
+      "lines": [
+        "no garantiza el mismo ahorro de tiempo."
+      ],
+      "cue": 17
+    },
+    {
+      "first_frame": 2168,
+      "last_frame_exclusive": 2278,
+      "lines": [
+        "Un algoritmo teórico no",
+        "implica una ruptura inmediata."
+      ],
+      "cue": 18
+    },
+    {
+      "first_frame": 2278,
+      "last_frame_exclusive": 2362,
+      "lines": [
+        "Atacar claves reales",
+        "requiere una computadora"
+      ],
+      "cue": 19
+    },
+    {
+      "first_frame": 2362,
+      "last_frame_exclusive": 2460,
+      "lines": [
+        "cuántica suficientemente",
+        "grande y tolerante a fallos."
+      ],
+      "cue": 19
+    },
+    {
+      "first_frame": 2460,
+      "last_frame_exclusive": 2541,
+      "lines": [
+        "Por eso ya existen",
+        "estándares poscuánticos."
+      ],
+      "cue": 20
+    },
+    {
+      "first_frame": 2541,
+      "last_frame_exclusive": 2658,
+      "lines": [
+        "El primero establece claves;",
+        "los otros dos generan firmas digitales."
+      ],
+      "cue": 21
+    },
+    {
+      "first_frame": 2658,
+      "last_frame_exclusive": 2739,
+      "lines": [
+        "Se ejecutan en computadoras",
+        "convencionales."
+      ],
+      "cue": 22
+    },
+    {
+      "first_frame": 2739,
+      "last_frame_exclusive": 2818,
+      "lines": [
+        "En el próximo ciclo",
+        "veremos cómo funcionan."
+      ],
+      "cue": 23
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Una computadora cuántica rompe toda la criptografía?",
+    "spoken": "¿Una computadora cuántica rompe toda la criptografía?"
+  },
+  {
+    "scene": 1,
+    "text": "Dos algoritmos cuánticos cambian el panorama criptográfico.",
+    "spoken": "Dos algoritmos cuánticos cambian el panorama criptográfico."
+  },
+  {
+    "scene": 1,
+    "text": "El algoritmo de Shor amenaza a los sistemas de clave pública clásicos.",
+    "spoken": "El algoritmo de Shor amenaza a los sistemas de clave pública clásicos."
+  },
+  {
+    "scene": 1,
+    "text": "El algoritmo de Grover acelera la búsqueda exhaustiva de claves.",
+    "spoken": "El algoritmo de Gróver acelera la búsqueda exhaustiva de claves."
+  },
+  {
+    "scene": 2,
+    "text": "La seguridad de RSA está asociada a la dificultad de factorizar enteros grandes.",
+    "spoken": "La seguridad de erre ese a está asociada a la dificultad de factorizar enteros grandes."
+  },
+  {
+    "scene": 2,
+    "text": "Multiplicar cinco por siete es fácil.",
+    "spoken": "Multiplicar cinco por siete es fácil."
+  },
+  {
+    "scene": 2,
+    "text": "Recuperar los factores de un módulo enorme es difícil clásicamente.",
+    "spoken": "Recuperar los factores de un módulo enorme es difícil clásicamente."
+  },
+  {
+    "scene": 2,
+    "text": "Con el algoritmo cuántico se puede factorizar en tiempo polinómico.",
+    "spoken": "Con el algoritmo cuántico se puede factorizar en tiempo polinómico."
+  },
+  {
+    "scene": 3,
+    "text": "La clave conceptual es hallar períodos de funciones modulares.",
+    "spoken": "La clave conceptual es hallar períodos de funciones modulares."
+  },
+  {
+    "scene": 3,
+    "text": "La transformada cuántica de Fourier revela información sobre el período mediante interferencia.",
+    "spoken": "La transformada cuántica de Fourier revela información sobre el período mediante interferencia."
+  },
+  {
+    "scene": 4,
+    "text": "En Diffie Hellman, calcular una potencia modular es fácil.",
+    "spoken": "En Difi Jelman, calcular una potencia modular es fácil."
+  },
+  {
+    "scene": 4,
+    "text": "Recuperar el exponente secreto es difícil.",
+    "spoken": "Recuperar el exponente secreto es difícil."
+  },
+  {
+    "scene": 4,
+    "text": "En curvas elípticas ocurre algo similar con la multiplicación escalar.",
+    "spoken": "En curvas elípticas ocurre algo similar con la multiplicación escalar."
+  },
+  {
+    "scene": 4,
+    "text": "El algoritmo de Shor también resuelve estos logaritmos discretos.",
+    "spoken": "El algoritmo de Shor también resuelve estos logaritmos discretos."
+  },
+  {
+    "scene": 5,
+    "text": "La búsqueda cuántica de Grover acelera la búsqueda no estructurada.",
+    "spoken": "La búsqueda cuántica de Gróver acelera la búsqueda no estructurada."
+  },
+  {
+    "scene": 5,
+    "text": "Con dos elevado a k posibilidades, necesita del orden de dos elevado a la mitad de k consultas.",
+    "spoken": "Con dos elevado a ka posibilidades, necesita del orden de dos elevado a la mitad de ka consultas."
+  },
+  {
+    "scene": 5,
+    "text": "La mejora cuadrática se refiere a las consultas, no garantiza el mismo ahorro de tiempo.",
+    "spoken": "La mejora cuadrática se refiere a las consultas, no garantiza el mismo ahorro de tiempo."
+  },
+  {
+    "scene": 6,
+    "text": "Un algoritmo teórico no implica una ruptura inmediata.",
+    "spoken": "Un algoritmo teórico no implica una ruptura inmediata."
+  },
+  {
+    "scene": 6,
+    "text": "Atacar claves reales requiere una computadora cuántica suficientemente grande y tolerante a fallos.",
+    "spoken": "Atacar claves reales requiere una computadora cuántica suficientemente grande y tolerante a fallos."
+  },
+  {
+    "scene": 7,
+    "text": "Por eso ya existen estándares poscuánticos.",
+    "spoken": "Por eso ya existen estándares poscuánticos."
+  },
+  {
+    "scene": 7,
+    "text": "El primero establece claves; los otros dos generan firmas digitales.",
+    "spoken": "El primero establece claves; los otros dos generan firmas digitales."
+  },
+  {
+    "scene": 7,
+    "text": "Se ejecutan en computadoras convencionales.",
+    "spoken": "Se ejecutan en computadoras convencionales."
+  },
+  {
+    "scene": 7,
+    "text": "En el próximo ciclo veremos cómo funcionan.",
+    "spoken": "En el próximo ciclo veremos cómo funcionan."
+  }
+]
