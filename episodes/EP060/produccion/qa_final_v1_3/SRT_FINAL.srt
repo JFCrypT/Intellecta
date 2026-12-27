@@ -1,0 +1,86 @@
+1
+00:00:00,000 --> 00:00:02,800
+¿Qué diferencia a un qubit
+de un bit clásico?
+
+2
+00:00:02,800 --> 00:00:06,033
+Un bit clásico solo
+puede valer cero o uno.
+
+3
+00:00:06,033 --> 00:00:11,433
+Un qubit puro, en cambio, se describe
+por un vector de amplitudes complejas.
+
+4
+00:00:11,433 --> 00:00:15,933
+Escribimos ket cero y ket uno como
+los vectores de la base computacional.
+
+5
+00:00:15,933 --> 00:00:19,667
+Las amplitudes alfa y beta
+pueden ser números complejos.
+
+6
+00:00:19,667 --> 00:00:22,233
+La norma del vector debe ser uno.
+
+7
+00:00:22,233 --> 00:00:27,600
+Por ejemplo, raíz de tres sobre dos
+e i sobre dos son amplitudes válidas.
+
+8
+00:00:27,600 --> 00:00:32,567
+La esfera de Bloch permite representar
+un qubit puro, sin la fase global.
+
+9
+00:00:32,567 --> 00:00:37,533
+El ángulo polar se mide desde el polo
+norte; el azimut, en el plano ecuatorial.
+
+10
+00:00:37,533 --> 00:00:42,233
+En el ejemplo anterior, theta vale
+pi sobre tres y fi vale pi sobre dos.
+
+11
+00:00:42,233 --> 00:00:45,967
+El ángulo polar determina
+las probabilidades de medición,
+
+12
+00:00:45,967 --> 00:00:48,567
+y el azimut representa la fase relativa.
+
+13
+00:00:48,567 --> 00:00:52,733
+Al medir en la base computacional,
+la probabilidad es el módulo al cuadrado.
+
+14
+00:00:52,733 --> 00:00:57,433
+La probabilidad de obtener cero
+es del setenta y cinco por ciento.
+
+15
+00:00:57,433 --> 00:01:00,367
+La de obtener uno es
+del veinticinco por ciento.
+
+16
+00:01:00,367 --> 00:01:03,633
+Pero las probabilidades no
+describen por completo el estado.
+
+17
+00:01:03,633 --> 00:01:06,500
+El signo relativo distingue más y menos:
+
+18
+00:01:06,500 --> 00:01:12,000
+ambos dan mitad y mitad en Z,
+pero Hadamard permite diferenciarlos.

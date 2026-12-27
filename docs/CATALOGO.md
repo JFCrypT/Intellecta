@@ -16,9 +16,9 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 4 | EP022 SCADA → EP023 Infraestructuras críticas → EP024 IA y verificación formal | CS008 | Cerrado |
 | 5 | EP051 Método de elementos finitos (FEM) → EP052 FEM estructural → EP053 FEM térmico en Python | CS021 | Ciclo FEM cerrado en ambas redes y Drive |
 | 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo cerrado en ambas redes y Drive; cuatro piezas publicadas |
-| 7 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy → EP063 Cuántica y criptografía | CS024 | Bloch v1.2 aprobada y retenida por tipografía; EP063 v1.0 aprobado |
-| 7b | EP064 ML-KEM → EP065 ML-DSA → EP066 SLH-DSA | CS025 | Fotogramas v1.1 aprobados; auditoría posterior y producción pendientes |
-| 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025 v3.1 aprobado; EP027 retenido por propiedad OPC UA; EP026 y CS009 en reserva, auditoría posterior pendiente |
+| 7 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy → EP063 Cuántica y criptografía | CS024 | Cuántica v1.3/v1.2/v1.2/cierre v1.0 aprobada y post-QA teórica PASS; QA audiovisual pendiente |
+| 7b | EP064 ML-KEM → EP065 ML-DSA → EP066 SLH-DSA | CS025 | Fotogramas v1.1 aprobados; auditoría teórica posterior PASS; producción pendiente |
+| 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025 y EP027 v3.1 aprobados y auditoría teórica PASS; remontaje pendiente. EP026 y CS009 reserva QA final y revisión teórica PASS. |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
 | 10 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
 | 11 | EP007 Descenso por gradiente → EP010 Método de Newton → EP011 Transformada de Laplace | CS012 | En espera de turno |
@@ -92,7 +92,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP057](../episodes/EP057/) | Control | Linealización mediante Taylor | Punto de operación, recta tangente y error | v1.1 ampliada, 67,47 s, QA final PASS, publicado en ambas redes; breve retirado |
 | [EP058](../episodes/EP058/) | Control | Jacobianos y espacio de estados | A, B, C, D, ejemplo de dos estados | QA final PASS, 76,33 s, publicado en ambas redes |
 | [EP059](../episodes/EP059/) | Control | Péndulo invertido: modelo local | Pivote fijo, seno, comparación de modelos y estabilidad | QA final PASS, 74,07 s, publicado en ambas redes |
-| [EP060](../episodes/EP060/) | Computación cuántica | Bit vs qubit | Amplitudes complejas, superposición y Born | v1.2 QA audiovisual PASS retenido por revisión tipográfica |
+| [EP060](../episodes/EP060/) | Computación cuántica | Bit vs qubit | Amplitudes complejas, superposición y Born | v1.3 QA final y teoría post-aprobación PASS, reserva, pendiente publicación |
 | [EP061](../episodes/EP061/) | Computación cuántica | Compuertas X, H y CNOT | Matrices unitarias y orden temporal | Fotogramas v1.1 aprobados; QA final pendiente |
 | [EP062](../episodes/EP062/) | Computación cuántica | Circuito de Bell y NumPy | H⊗I, CNOT, no separabilidad y medición | Fotogramas v1.1 aprobados; QA final pendiente |
 | [EP063](../episodes/EP063/) | Computación cuántica / criptografía | Impacto de computación cuántica | Shor, Grover, RSA/DH/ECC, recursos, transición PQC | Aprobación visual 27/12 08:45; auditoría posterior pendiente |

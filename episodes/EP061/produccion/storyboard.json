@@ -1,7 +1,7 @@
 {
   "episode": "EP061",
-  "version": "v1.0",
-  "status": "PENDING_APPROVAL",
+  "version": "v1.2",
+  "status": "APPROVED_VISUAL",
   "target_seconds": 60,
   "scenes": [
     {

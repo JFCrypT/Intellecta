@@ -1,0 +1,349 @@
+{
+  "duration_s": 72.0,
+  "frame_count": 2160,
+  "music_source_sections": [
+    {
+      "title": "Fase de Luz",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 6061,
+      "source_start_s": 0,
+      "source_end_s": 72.0
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 84,
+      "voice_start_s": 0.06,
+      "voice_end_s": 2.68,
+      "text": "¿Qué diferencia a un qubit de un bit clásico?",
+      "sha256": "2a8945f76039678c19a76defdc5f4f5148c758ce443865960d75ff76db5ba6fd"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 84,
+      "last_frame_exclusive": 181,
+      "voice_start_s": 2.86,
+      "voice_end_s": 5.92,
+      "text": "Un bit clásico solo puede valer cero o uno.",
+      "sha256": "7c8531079add2a2582827fd66aa22357edb947b79d0fcc23c8e7fcd6124c52c8"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 181,
+      "last_frame_exclusive": 343,
+      "voice_start_s": 6.093333333333333,
+      "voice_end_s": 11.193333333333333,
+      "text": "Un qubit puro, en cambio, se describe por un vector de amplitudes complejas.",
+      "sha256": "6988d0e7ff1b9646aee99c9b83d2e2e6ac10cb26569c7df2f12c30743c743c20"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 343,
+      "last_frame_exclusive": 478,
+      "voice_start_s": 11.493333333333334,
+      "voice_end_s": 15.813333333333333,
+      "text": "Escribimos ket cero y ket uno como los vectores de la base computacional.",
+      "sha256": "d2b0f88943dde7333588d2f29d56238dd11c1627554a9b4dafce4d72cea259b3"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 478,
+      "last_frame_exclusive": 590,
+      "voice_start_s": 15.993333333333334,
+      "voice_end_s": 19.433333333333334,
+      "text": "Las amplitudes alfa y beta pueden ser números complejos.",
+      "sha256": "e665efc964099918bd68669f5ca78f7ff6f9d81629bd813753909c69e0b7548b"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 590,
+      "last_frame_exclusive": 667,
+      "voice_start_s": 19.726666666666667,
+      "voice_end_s": 22.10666666666667,
+      "text": "La norma del vector debe ser uno.",
+      "sha256": "19dd2831833d5cc6d3aeaa30d4aaa4cae08ac46630430834ca2c4228e8c7992b"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 667,
+      "last_frame_exclusive": 828,
+      "voice_start_s": 22.293333333333333,
+      "voice_end_s": 27.353333333333335,
+      "text": "Por ejemplo, raíz de tres sobre dos e i sobre dos son amplitudes válidas.",
+      "sha256": "a06d8d88926398aac196f500fa0e0814e35e134bcabef177187d7d4742dde1ff"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 828,
+      "last_frame_exclusive": 977,
+      "voice_start_s": 27.66,
+      "voice_end_s": 32.46,
+      "text": "La esfera de Bloch permite representar un qubit puro, sin la fase global.",
+      "sha256": "d1c5cbcaf48a29eedf92815ca71e97723d3a0f19b1e18e4642f8c6f5bca36c18"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 977,
+      "last_frame_exclusive": 1126,
+      "voice_start_s": 32.62666666666667,
+      "voice_end_s": 37.406666666666666,
+      "text": "El ángulo polar se mide desde el polo norte; el azimut, en el plano ecuatorial.",
+      "sha256": "beabafc64183c7fe929129a8287d257dcdf35db8f90c12152c3a4f9e089fdb31"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1126,
+      "last_frame_exclusive": 1267,
+      "voice_start_s": 37.593333333333334,
+      "voice_end_s": 42.11333333333333,
+      "text": "En el ejemplo anterior, theta vale pi sobre tres y fi vale pi sobre dos.",
+      "sha256": "3ddc863aa65e5bc0401e20a7728bc2896306026290ec74a64c3ef181670ab716"
+    },
+    {
+      "cue": 11,
+      "scene": 4,
+      "first_frame": 1267,
+      "last_frame_exclusive": 1457,
+      "voice_start_s": 42.29333333333334,
+      "voice_end_s": 48.333333333333336,
+      "text": "El ángulo polar determina las probabilidades de medición, y el azimut representa la fase relativa.",
+      "sha256": "d7e5018d69bb01b1590b2ef7473ade9161297ed90ddde44f841567a37b4da025"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1457,
+      "last_frame_exclusive": 1582,
+      "voice_start_s": 48.62666666666667,
+      "voice_end_s": 52.60666666666667,
+      "text": "Al medir en la base computacional, la probabilidad es el módulo al cuadrado.",
+      "sha256": "5fe6d7846fc5b78fba7a1a6dbb81e04859e121164736cffeb8ed453f7ac8ae28"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1582,
+      "last_frame_exclusive": 1723,
+      "voice_start_s": 52.79333333333334,
+      "voice_end_s": 57.333333333333336,
+      "text": "La probabilidad de obtener cero es del setenta y cinco por ciento.",
+      "sha256": "55e916b998b946becc6a16c91f6678dfc4135e82956adf304271cf9b8dde93b2"
+    },
+    {
+      "cue": 14,
+      "scene": 5,
+      "first_frame": 1723,
+      "last_frame_exclusive": 1811,
+      "voice_start_s": 57.49333333333333,
+      "voice_end_s": 60.13333333333333,
+      "text": "La de obtener uno es del veinticinco por ciento.",
+      "sha256": "b0fecc894541e625d2b8abafdc305e9df43cf070f707102217205db203347f48"
+    },
+    {
+      "cue": 15,
+      "scene": 6,
+      "first_frame": 1811,
+      "last_frame_exclusive": 1909,
+      "voice_start_s": 60.42666666666667,
+      "voice_end_s": 63.50666666666667,
+      "text": "Pero las probabilidades no describen por completo el estado.",
+      "sha256": "af86827157af64b58020ce8d5ab85eb75233f11e76bf06eb13dc66dabe803b39"
+    },
+    {
+      "cue": 16,
+      "scene": 6,
+      "first_frame": 1909,
+      "last_frame_exclusive": 1995,
+      "voice_start_s": 63.693333333333335,
+      "voice_end_s": 66.37333333333333,
+      "text": "El signo relativo distingue más y menos:",
+      "sha256": "5660e35cdca61cca8f88782850edba26361783dd4acd8ea4e6313c5c51a1a908"
+    },
+    {
+      "cue": 17,
+      "scene": 6,
+      "first_frame": 1995,
+      "last_frame_exclusive": 2160,
+      "voice_start_s": 66.56,
+      "voice_end_s": 71.78,
+      "text": "ambos dan mitad y mitad en Z, pero Hadamard permite diferenciarlos.",
+      "sha256": "772b41aba5c7e6e1bbd8be38b8a1de30f9381bef3527b060aa06ba12d8476bcf"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 84,
+      "lines": [
+        "¿Qué diferencia a un qubit",
+        "de un bit clásico?"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 84,
+      "last_frame_exclusive": 181,
+      "lines": [
+        "Un bit clásico solo",
+        "puede valer cero o uno."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 181,
+      "last_frame_exclusive": 343,
+      "lines": [
+        "Un qubit puro, en cambio, se describe",
+        "por un vector de amplitudes complejas."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 343,
+      "last_frame_exclusive": 478,
+      "lines": [
+        "Escribimos ket cero y ket uno como",
+        "los vectores de la base computacional."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 478,
+      "last_frame_exclusive": 590,
+      "lines": [
+        "Las amplitudes alfa y beta",
+        "pueden ser números complejos."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 590,
+      "last_frame_exclusive": 667,
+      "lines": [
+        "La norma del vector debe ser uno."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 667,
+      "last_frame_exclusive": 828,
+      "lines": [
+        "Por ejemplo, raíz de tres sobre dos",
+        "e i sobre dos son amplitudes válidas."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 828,
+      "last_frame_exclusive": 977,
+      "lines": [
+        "La esfera de Bloch permite representar",
+        "un qubit puro, sin la fase global."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 977,
+      "last_frame_exclusive": 1126,
+      "lines": [
+        "El ángulo polar se mide desde el polo",
+        "norte; el azimut, en el plano ecuatorial."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1126,
+      "last_frame_exclusive": 1267,
+      "lines": [
+        "En el ejemplo anterior, theta vale",
+        "pi sobre tres y fi vale pi sobre dos."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1267,
+      "last_frame_exclusive": 1379,
+      "lines": [
+        "El ángulo polar determina",
+        "las probabilidades de medición,"
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1379,
+      "last_frame_exclusive": 1457,
+      "lines": [
+        "y el azimut representa la fase relativa."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1457,
+      "last_frame_exclusive": 1582,
+      "lines": [
+        "Al medir en la base computacional,",
+        "la probabilidad es el módulo al cuadrado."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1582,
+      "last_frame_exclusive": 1723,
+      "lines": [
+        "La probabilidad de obtener cero",
+        "es del setenta y cinco por ciento."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1723,
+      "last_frame_exclusive": 1811,
+      "lines": [
+        "La de obtener uno es",
+        "del veinticinco por ciento."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 1811,
+      "last_frame_exclusive": 1909,
+      "lines": [
+        "Pero las probabilidades no",
+        "describen por completo el estado."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 1909,
+      "last_frame_exclusive": 1995,
+      "lines": [
+        "El signo relativo distingue más y menos:"
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 1995,
+      "last_frame_exclusive": 2160,
+      "lines": [
+        "ambos dan mitad y mitad en Z,",
+        "pero Hadamard permite diferenciarlos."
+      ],
+      "cue": 17
+    }
+  ]
+}

@@ -442,3 +442,7 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 08:41 AR: solicitada corrección de notación de claves en PQC y pirámide Purdue tradicional en EP025; v1.0 PQC y v3.0 EP025 retenidas para revisión visual, sin alterar otros contenidos.
 
 - 27/12 08:45 AR: José aprobó EP063 v1.0, PQC v1.1 (subíndices) y Purdue v3.1 triangular. Inició auditoría posterior a aprobación de las 13 piezas. 08:47 EP060 v1.2 QA audiovisual PASS, teoría posterior PASS, pero se retiene por glifos de Dirac en texto secundario detectados en auditoría; EP027 retenido por Value atributo/EngineeringUnits propiedad. Correcciones puntuales, no publicar hasta nueva aprobación.
+
+- 27/12 08:50 AR: José aprobó corrección cuántica de nueve placas (EP060 v1.3, EP061/62 v1.2, CS024 v1.3) y OPC UA EP027 v3.1. Revisión post última aprobación PASS para las 13 piezas, informes y pruebas por ciclo; ninguna publicación aún, QA audiovisual y reserva de versiones nuevas pendiente.
+
+- 27/12 08:53 AR: EP060 v1.3 tipografía corregida FINAL QA PASS, 72 s, 17/17 WAV/AAC, 6/6 placas aprobadas y post-aprobación teoría PASS, reserva privada roundtrip. Publicación no antes de 09:00 AR.
