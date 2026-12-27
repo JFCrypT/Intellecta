@@ -1,0 +1,104 @@
+1
+00:00:00,000 --> 00:00:02,233
+¿Cómo acordar una clave poscuántica?
+
+2
+00:00:02,233 --> 00:00:05,033
+Un mecanismo de encapsulación
+permite establecer
+
+3
+00:00:05,033 --> 00:00:08,100
+un secreto compartido sin
+transmitirlo directamente.
+
+4
+00:00:08,100 --> 00:00:10,267
+Este mecanismo deriva de Kyber y está
+
+5
+00:00:10,267 --> 00:00:12,767
+normalizado en el estándar
+doscientos tres.
+
+6
+00:00:12,767 --> 00:00:17,200
+Su seguridad se relaciona con el problema
+de aprendizaje con errores sobre módulos.
+
+7
+00:00:17,200 --> 00:00:19,800
+El producto matricial
+tiene un pequeño error.
+
+8
+00:00:19,800 --> 00:00:24,967
+En este ejemplo escalar, cinco por tres
+más uno da dieciséis módulo diecisiete.
+
+9
+00:00:24,967 --> 00:00:28,833
+En el esquema real se usan polinomios
+y dimensiones mucho mayores.
+
+10
+00:00:28,833 --> 00:00:32,133
+El emisor recibe la clave
+pública de encapsulación.
+
+11
+00:00:32,133 --> 00:00:34,533
+Al encapsular obtiene
+un secreto de treinta
+
+12
+00:00:34,533 --> 00:00:37,200
+y dos bytes y un texto
+cifrado de encapsulación.
+
+13
+00:00:37,200 --> 00:00:39,600
+Solo transmite ese encapsulado.
+
+14
+00:00:39,600 --> 00:00:42,900
+El receptor lo decapsula
+usando su clave privada.
+
+15
+00:00:42,900 --> 00:00:46,300
+Si la encapsulación es válida,
+ambos obtienen el mismo secreto,
+
+16
+00:00:46,300 --> 00:00:48,500
+salvo una diminuta probabilidad de fallo.
+
+17
+00:00:48,500 --> 00:00:51,533
+Ante un encapsulado
+inválido de longitud válida,
+
+18
+00:00:51,533 --> 00:00:54,767
+el rechazo implícito devuelve
+un valor alternativo.
+
+19
+00:00:54,767 --> 00:00:58,833
+En un protocolo, el secreto puede
+alimentar una derivación de claves.
+
+20
+00:00:58,833 --> 00:01:04,700
+Después se usa cifrado autenticado,
+por ejemplo AES GCM.
+
+21
+00:01:04,700 --> 00:01:08,600
+Un mecanismo de encapsulación
+por sí solo no autentica las partes.
+
+22
+00:01:08,600 --> 00:01:11,167
+Esa garantía debe venir del protocolo.

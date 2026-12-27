@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 11:45 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Corte de verificación: **27/12/2026, 12:06 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -10,10 +10,11 @@ Corte de verificación: **27/12/2026, 11:45 AR**. El lanzamiento inaugural ya es
 
 ## Producción y distribución vigente
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. Todas las 13 piezas aprobadas visualmente, revisión teórica posterior PASS; ninguna se publica sin QA audiovisual/gráfico final, reserva recuperable, espejo y archivo.
-- Reserva publicable actual **4/8**: EP063 v1.0, CS024 v1.3, EP026 v3.0 y CS009 v3.1. EP025/027 nuevas revisiones v3.1 aprobadas y auditoría PASS; remontaje pendiente. EP064 en producción. EP046 lugar futuro retenido por posible duplicado ML-KEM.
+- Reserva publicable actual **5/8**: EP063 v1.0, CS024 v1.3, EP064 v1.1, EP026 v3.0 y CS009 v3.1. EP025/027 nuevas revisiones v3.1 aprobadas y auditoría PASS; remontaje pendiente. EP065 siguiente producción. EP046 lugar futuro retenido por posible duplicado ML-KEM.
 - Drive 103/103, 31 MP4 +72 PNG de 13 fichas, privacidad confirmada. Ciclos FEM y linealización cerrados.
 
 ## Pieza activa y siguiente ciclo
+- **27/12 12:06 AR — EP064 v1.1 ML-KEM RESERVA:** 71,1667 s, 17/17 WAV/AAC y 5/5 escenas, post-aprobación teoría FIPS203/SP800-227 PASS; pista original Pulso Modular; copia privada recuperada 2/2 exacta. Turno 14:30 tras cierre CS024; no publicar antes. 44/90 cerradas, reserva 5/8. Próxima producción EP065 ML-DSA.
 - **27/12/2026, 11:45 AR — EP062 Circuito de Bell CERRADO:** v1.2, 48,4667 s, 14/14 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS. [Instagram](https://www.instagram.com/reel/DhdK2QJPsqx/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723994415110327553) públicos verificados, envío único por red, etiquetas IA activadas y descripción espejo. TT creación 11:43 AR, Everyone tras revisión; IG Shared reel y perfil verificado 11:45 AR. Copyright y Content Check Lite sin problemas tras esperar revisión aprox. 11 minutos. Música original Horizonte de Bell. Drive privado, MP4 individual verificado por tamaño/SHA-256, índice 103/103 (31 MP4 +72 PNG de 13 fichas). 44/90 cerradas; próximo EP063 12:30 AR. [Recibo](../episodes/EP062/PUBLICACION.json).
 - **27/12 10:49 AR — EP063 v1.0 y CS024 v1.3 RESERVA:** EP063 93,9333 s, 7/7 escenas y 23/23 WAV/AAC, Umbral Cuántico original, post aprobación teoría PASS, 2/2 copias privadas exactas. CS024 cinco PNG RGB 1080×1350 exactos, post-aprobación teórica y QA final PASS, silenciosa, 5/5 copias privadas recuperadas exactas. Turnos 12:30 y 13:30 respectivamente tras cierre anterior; próximo envío EP062 11:30. 43/90 cerradas, reserva 5/8. Próxima producción EP064 ML-KEM.
 - **27/12/2026, 10:23 AR — EP061 Compuertas cuánticas CERRADO:** v1.2, 55 s, 15/15 WAV/AAC, 5/5 fotogramas exactos, revisión teórica posterior PASS. [Instagram](https://www.instagram.com/reel/DhdBd7OPgft/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7723973255555534087) públicos verificados, envío único por red, etiquetas IA activadas y descripción espejo. TT creación 10:21 AR, Everyone tras revisión; IG Shared reel y perfil verificado 10:22 AR. Copyright y Content Check Lite sin problemas. Música original Transformación Estelar. Drive privado, MP4 individual verificado por tamaño/SHA-256, índice 102/102 (30 MP4 +72 PNG de 13 fichas). 43/90 cerradas; próximo EP062 11:30 AR. [Recibo](../episodes/EP061/PUBLICACION.json).

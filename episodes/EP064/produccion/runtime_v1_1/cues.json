@@ -1,0 +1,87 @@
+[
+  {
+    "scene": 1,
+    "text": "¿Cómo acordar una clave poscuántica?",
+    "spoken": "¿Cómo acordar una clave poscuántica?"
+  },
+  {
+    "scene": 1,
+    "text": "Un mecanismo de encapsulación permite establecer un secreto compartido sin transmitirlo directamente.",
+    "spoken": "Un mecanismo de encapsulación permite establecer un secreto compartido sin transmitirlo directamente."
+  },
+  {
+    "scene": 1,
+    "text": "Este mecanismo deriva de Kyber y está normalizado en el estándar doscientos tres.",
+    "spoken": "Este mecanismo deriva de Kyber y está normalizado en el estándar doscientos tres."
+  },
+  {
+    "scene": 2,
+    "text": "Su seguridad se relaciona con el problema de aprendizaje con errores sobre módulos.",
+    "spoken": "Su seguridad se relaciona con el problema de aprendizaje con errores sobre módulos."
+  },
+  {
+    "scene": 2,
+    "text": "El producto matricial tiene un pequeño error.",
+    "spoken": "El producto matricial tiene un pequeño error."
+  },
+  {
+    "scene": 2,
+    "text": "En este ejemplo escalar, cinco por tres más uno da dieciséis módulo diecisiete.",
+    "spoken": "En este ejemplo escalar, cinco por tres más uno da dieciséis módulo diecisiete."
+  },
+  {
+    "scene": 2,
+    "text": "En el esquema real se usan polinomios y dimensiones mucho mayores.",
+    "spoken": "En el esquema real se usan polinomios y dimensiones mucho mayores."
+  },
+  {
+    "scene": 3,
+    "text": "El emisor recibe la clave pública de encapsulación.",
+    "spoken": "El emisor recibe la clave pública de encapsulación."
+  },
+  {
+    "scene": 3,
+    "text": "Al encapsular obtiene un secreto de treinta y dos bytes y un texto cifrado de encapsulación.",
+    "spoken": "Al encapsular obtiene un secreto de treinta y dos bytes y un texto cifrado de encapsulación."
+  },
+  {
+    "scene": 3,
+    "text": "Solo transmite ese encapsulado.",
+    "spoken": "Solo transmite ese encapsulado."
+  },
+  {
+    "scene": 4,
+    "text": "El receptor lo decapsula usando su clave privada.",
+    "spoken": "El receptor lo decapsula usando su clave privada."
+  },
+  {
+    "scene": 4,
+    "text": "Si la encapsulación es válida, ambos obtienen el mismo secreto, salvo una diminuta probabilidad de fallo.",
+    "spoken": "Si la encapsulación es válida, ambos obtienen el mismo secreto, salvo una diminuta probabilidad de fallo."
+  },
+  {
+    "scene": 4,
+    "text": "Ante un encapsulado inválido de longitud válida, el rechazo implícito devuelve un valor alternativo.",
+    "spoken": "Ante un encapsulado inválido de longitud válida, el rechazo implícito devuelve un valor alternativo."
+  },
+  {
+    "scene": 5,
+    "text": "En un protocolo, el secreto puede alimentar una derivación de claves.",
+    "spoken": "En un protocolo, el secreto puede alimentar una derivación de claves."
+  },
+  {
+    "scene": 5,
+    "text": "Después se usa cifrado autenticado, por ejemplo AES GCM.",
+    "spoken": "Después se usa cifrado autenticado, por ejemplo a e ese ge ce eme."
+  },
+  {
+    "scene": 5,
+    "text": "Un mecanismo de encapsulación por sí solo no autentica las partes.",
+    "spoken": "Un mecanismo de encapsulación por sí solo no autentica las partes."
+  },
+  {
+    "scene": 5,
+    "text": "Esa garantía debe venir del protocolo.",
+    "spoken": "Esa garantía debe venir del protocolo."
+  }
+]

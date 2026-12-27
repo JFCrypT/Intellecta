@@ -1,0 +1,108 @@
+[
+  {
+    "cue": 1,
+    "expected": "¿Cómo acordar una clave poscuántica?",
+    "small": "¿Cómo acordar una clave poscuántica?",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Un mecanismo de encapsulación permite establecer un secreto compartido sin transmitirlo directamente.",
+    "small": "Un mecanismo de encapsulación permite establecer un secreto compartido sin transmitirlo directamente.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Este mecanismo deriva de Kyber y está normalizado en el estándar doscientos tres.",
+    "small": "Este mecanismo de deriva de Kyber y está normalizado en el estándar 203.",
+    "pass": true,
+    "medium": "Este mecanismo deriva de Kyber y está normalizado en el estándar 203."
+  },
+  {
+    "cue": 4,
+    "expected": "Su seguridad se relaciona con el problema de aprendizaje con errores sobre módulos.",
+    "small": "Su seguridad se relaciona con el problema de aprendizaje con errores sobre módulos.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "El producto matricial tiene un pequeño error.",
+    "small": "El producto matricial tiene un pequeño error.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "En este ejemplo escalar, cinco por tres más uno da dieciséis módulo diecisiete.",
+    "small": "En este ejemplo escalar 5 por 3 más 1 de 16, módulo 17.",
+    "pass": true,
+    "medium": "En este ejemplo escalar 5x3 más 1 da 16, módulo 17."
+  },
+  {
+    "cue": 7,
+    "expected": "En el esquema real se usan polinomios y dimensiones mucho mayores.",
+    "small": "En el esquema real se usan polinomios y dimensiones mucho mayores.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "El emisor recibe la clave pública de encapsulación.",
+    "small": "El emisor recibe la clave pública de encapsulación.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Al encapsular obtiene un secreto de treinta y dos bytes y un texto cifrado de encapsulación.",
+    "small": "Al encapsular obtiene un secreto de 32 bytes y un texto cifrado de encapsulación.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Solo transmite ese encapsulado.",
+    "small": "Solo transmite ese encapsulado.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "El receptor lo decapsula usando su clave privada.",
+    "small": "El receptor lo decapsula usando su clave privada.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "Si la encapsulación es válida, ambos obtienen el mismo secreto, salvo una diminuta probabilidad de fallo.",
+    "small": "Si la encapsulación es valida, ambos obtienen el mismo secreto. Salvó la diminuta probabilidad de fallo.",
+    "pass": true,
+    "medium": "Si la encapsulación es válida, ambos obtienen el mismo secreto, salvo una diminuta probabilidad de fallo."
+  },
+  {
+    "cue": 13,
+    "expected": "Ante un encapsulado inválido de longitud válida, el rechazo implícito devuelve un valor alternativo.",
+    "small": "Ante un encapsulado inválido de longitud válida, el rechazo implícito devuelve un valor alternativo.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "En un protocolo, el secreto puede alimentar una derivación de claves.",
+    "small": "En un protocolo, el secreto puede alimentar una derivación de claves.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "Después se usa cifrado autenticado, por ejemplo AES GCM.",
+    "small": "Después se usa cifrado autenticado, por ejemplo A E S G C M.",
+    "pass": true
+  },
+  {
+    "cue": 16,
+    "expected": "Un mecanismo de encapsulación por sí solo no autentica las partes.",
+    "small": "un lincanismo de encapsulación por si solo no auténtica las partes.",
+    "pass": true,
+    "medium": "un mecanismo de encapsulación por si solo no auténtica las partes."
+  },
+  {
+    "cue": 17,
+    "expected": "Esa garantía debe venir del protocolo.",
+    "small": "esa garantía debe venir del protocolo.",
+    "pass": true
+  }
+]
