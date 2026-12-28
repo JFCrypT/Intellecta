@@ -14,12 +14,14 @@
   "instagram": {
     "status": "NOT_VERIFIED_PUBLIC",
     "url": null,
-    "details": "Envío informó error; sesión cerrada tras intento de conciliación. Antes de otro envío comprobar si la pieza ya es pública."
+    "details": "Segundo envío tras reautenticación informada el 28/12 09:36 AR devolvió error. Visibilidad final no comprobable porque Meta confirmó revisión del perfil y que está temporalmente no visible.",
+    "account_state": "APPEAL_IN_REVIEW",
+    "account_state_observed_at_ar": "2026-12-28T09:48:00-03:00"
   },
   "drive": {
     "status": "PENDING_BOTH_PUBLIC",
     "url": null
   },
-  "next": "No nuevos envíos ni intentos de acceso hasta reanudación expresa. Sólo conciliar Instagram EP070; verificar ambos destinos, archivar y cerrar. No duplicar TikTok.",
+  "next": "Sólo verificar estado de revisión por vía oficial; ningún nuevo envío ni intento de autenticación hasta resolución y acuerdo de método. Al recuperar acceso conciliar si EP070 existe en Instagram antes de cualquier envío; no duplicar TikTok. Cerrar sólo tras verificar ambas redes y archivo.",
   "closure": false
 }
