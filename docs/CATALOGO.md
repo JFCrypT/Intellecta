@@ -111,7 +111,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP069](../episodes/EP069/) | Computación paralela | Benchmark CPU y GPU | Producto matricial, sincronización, medidas externas y código reproducible | v1.1 aprobado, teoría posterior PASS con limitación GPU física, QA final pendiente |
 
 | EP070 | IA | Tokens y embeddings | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 QA final PASS; TikTok público, Instagram pendiente; no cerrado |
-| EP071 | IA | Transformer y atención Q/K/V | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 aprobada; QA teórica PASS, voz verificada, montaje y QA audiovisual en curso |
+| EP071 | IA | Transformer y atención Q/K/V | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 QA teórica y final PASS; reserva privada, publicación pendiente |
 | EP072 | IA | Cuantización e inferencia | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
 | EP073 | Electrónica / embebidos | Arduino vs. ESP32 vs. Raspberry Pi | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
 | EP074 | Electrónica / embebidos | ADC, GPIO e interrupciones | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |

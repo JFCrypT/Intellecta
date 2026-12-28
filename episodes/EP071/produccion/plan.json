@@ -1,0 +1,345 @@
+{
+  "duration_s": 70.56666666666666,
+  "frame_count": 2117,
+  "music_source_sections": [
+    {
+      "title": "Atención de Neón",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 7173,
+      "source_start_s": 0,
+      "source_end_s": 70.56666666666666
+    }
+  ],
+  "active_ratio_dB": 22.000003814697266,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 156,
+      "voice_start_s": 0.06,
+      "voice_end_s": 5.1,
+      "text": "La atención permite que una representación incorpore información de otras posiciones.",
+      "sha256": "a2c1307feda809ddb5e611f4f2a7e430468c2df1515d75c1e22062faf7f5f4fa"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 156,
+      "last_frame_exclusive": 308,
+      "voice_start_s": 5.26,
+      "voice_end_s": 10.04,
+      "text": "Consultas y claves determinan la afinidad. La salida es una suma ponderada de valores.",
+      "sha256": "7bc92e2acf687d1ea102e5b822b9ac07b6759e115c218b2cb812468297d5e214"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 308,
+      "last_frame_exclusive": 463,
+      "voice_start_s": 10.326666666666668,
+      "voice_end_s": 15.326666666666668,
+      "text": "En la atención sobre la misma entrada, se aplican tres matrices de pesos entrenables.",
+      "sha256": "a6ba9740acc873740e49c9b6fc3c64a0f1f6ecb36829efba3470d3cecbb48c47"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 463,
+      "last_frame_exclusive": 636,
+      "voice_start_s": 15.493333333333334,
+      "voice_end_s": 20.953333333333333,
+      "text": "Consultas y claves comparten dimensión por cabeza. Los valores pueden tener otra dimensión.",
+      "sha256": "bf47b7519b0d38a38a88fd2ffeab3bf63fd06674570fa3a86c6736866ed99efa"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 636,
+      "last_frame_exclusive": 846,
+      "voice_start_s": 21.259999999999998,
+      "voice_end_s": 28.1,
+      "text": "La consulta uno, cero tiene producto interno uno con la primera clave y cero con la segunda.",
+      "sha256": "0b9d2979e38d4f235d4c60786447c02a43282dac6205d6d018f8ff879e4cc8e1"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 846,
+      "last_frame_exclusive": 994,
+      "voice_start_s": 28.259999999999998,
+      "voice_end_s": 32.9,
+      "text": "Dividimos por raíz de dos. Obtenemos cero coma siete cero siete y cero.",
+      "sha256": "51aaac4ba53e40694bdc28241b33080243ca8b99a8753dd92651a2e4ad40738b"
+    },
+    {
+      "cue": 7,
+      "scene": 4,
+      "first_frame": 994,
+      "last_frame_exclusive": 1168,
+      "voice_start_s": 33.193333333333335,
+      "voice_end_s": 38.81333333333333,
+      "text": "Softmax convierte las puntuaciones en pesos: cerca de sesenta y siete y treinta y tres por ciento.",
+      "sha256": "06209c8fdf86c3f0cd8f11b88cc2c8c73d7678f5f73e6372dacd98a8d807dad6"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 1168,
+      "last_frame_exclusive": 1282,
+      "voice_start_s": 38.99333333333333,
+      "voice_end_s": 42.61333333333333,
+      "text": "Multiplicamos cada vector de valores por su peso y sumamos.",
+      "sha256": "14ead3be4d410865b1f146549def7fe7cba811b08e83252f0b7dd479351dd16a"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 1282,
+      "last_frame_exclusive": 1436,
+      "voice_start_s": 42.79333333333334,
+      "voice_end_s": 47.63333333333333,
+      "text": "Sin redondear antes, obtenemos uno coma tres cuatro cero y uno coma tres dos uno.",
+      "sha256": "0e3491db0d848ac033a568486915ebcf0edd3fce1302bd30213c4bf110bab20f"
+    },
+    {
+      "cue": 10,
+      "scene": 5,
+      "first_frame": 1436,
+      "last_frame_exclusive": 1538,
+      "voice_start_s": 47.92666666666667,
+      "voice_end_s": 51.14666666666667,
+      "text": "La máscara suma menos infinito a cada puntuación futura.",
+      "sha256": "9451acfbbf09149d149ab62bfe66c0af9ff99dbc59f89be732e3b57996aed029"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1538,
+      "last_frame_exclusive": 1709,
+      "voice_start_s": 51.32666666666667,
+      "voice_end_s": 56.74666666666667,
+      "text": "Después de normalizar, su peso es cero. La última consulta puede atender a ambas claves.",
+      "sha256": "07b03ba1d069131364028c75acd602f1599f46857e7f5e7e3e93770a713e555f"
+    },
+    {
+      "cue": 12,
+      "scene": 6,
+      "first_frame": 1709,
+      "last_frame_exclusive": 1853,
+      "voice_start_s": 57.02666666666667,
+      "voice_end_s": 61.64666666666667,
+      "text": "El código en NumPy reproduce la última consulta, con las dos claves permitidas.",
+      "sha256": "db5eee2134394c4ef6b0d1adce40d8a9276b7281e89378e17aa19a4b799b5911"
+    },
+    {
+      "cue": 13,
+      "scene": 6,
+      "first_frame": 1853,
+      "last_frame_exclusive": 1933,
+      "voice_start_s": 61.82666666666667,
+      "voice_end_s": 64.32666666666667,
+      "text": "No hace falta agregar máscara en este ejemplo.",
+      "sha256": "0207e75affaa962a9f868b1695723857ba87cc32cb55923f3b7459f8d9f20e0b"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 1933,
+      "last_frame_exclusive": 2117,
+      "voice_start_s": 64.49333333333334,
+      "voice_end_s": 70.33333333333334,
+      "text": "Con múltiples cabezas, se usan distintas proyecciones, se concatenan las salidas y se proyectan otra vez.",
+      "sha256": "531536be1184a7582ca849b77222b0b74a63367722525254f0d59d1ea7272e2a"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 156,
+      "lines": [
+        "La atención permite que una representación",
+        "incorpore información de otras posiciones."
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 156,
+      "last_frame_exclusive": 231,
+      "lines": [
+        "Consultas y claves determinan la afinidad."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 231,
+      "last_frame_exclusive": 308,
+      "lines": [
+        "La salida es una suma",
+        "ponderada de valores."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 308,
+      "last_frame_exclusive": 378,
+      "lines": [
+        "En la atención sobre la misma entrada,"
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 378,
+      "last_frame_exclusive": 463,
+      "lines": [
+        "se aplican tres matrices",
+        "de pesos entrenables."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 463,
+      "last_frame_exclusive": 559,
+      "lines": [
+        "Consultas y claves comparten",
+        "dimensión por cabeza."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 559,
+      "last_frame_exclusive": 636,
+      "lines": [
+        "Los valores pueden tener otra dimensión."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 636,
+      "last_frame_exclusive": 738,
+      "lines": [
+        "La consulta uno,",
+        "cero tiene producto interno"
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 738,
+      "last_frame_exclusive": 846,
+      "lines": [
+        "uno con la primera clave",
+        "y cero con la segunda."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 846,
+      "last_frame_exclusive": 994,
+      "lines": [
+        "Dividimos por raíz de dos. Obtenemos",
+        "cero coma siete cero siete y cero."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 994,
+      "last_frame_exclusive": 1073,
+      "lines": [
+        "Softmax convierte",
+        "las puntuaciones en pesos:"
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 1073,
+      "last_frame_exclusive": 1168,
+      "lines": [
+        "cerca de sesenta y siete",
+        "y treinta y tres por ciento."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 1168,
+      "last_frame_exclusive": 1282,
+      "lines": [
+        "Multiplicamos cada vector",
+        "de valores por su peso y sumamos."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1282,
+      "last_frame_exclusive": 1436,
+      "lines": [
+        "Sin redondear antes, obtenemos uno coma",
+        "tres cuatro cero y uno coma tres dos uno."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1436,
+      "last_frame_exclusive": 1538,
+      "lines": [
+        "La máscara suma menos infinito",
+        "a cada puntuación futura."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1538,
+      "last_frame_exclusive": 1615,
+      "lines": [
+        "Después de normalizar, su peso es cero."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1615,
+      "last_frame_exclusive": 1709,
+      "lines": [
+        "La última consulta puede",
+        "atender a ambas claves."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1709,
+      "last_frame_exclusive": 1853,
+      "lines": [
+        "El código en NumPy reproduce la última",
+        "consulta, con las dos claves permitidas."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1853,
+      "last_frame_exclusive": 1933,
+      "lines": [
+        "No hace falta agregar",
+        "máscara en este ejemplo."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 1933,
+      "last_frame_exclusive": 2029,
+      "lines": [
+        "Con múltiples cabezas,",
+        "se usan distintas proyecciones,"
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 2029,
+      "last_frame_exclusive": 2117,
+      "lines": [
+        "se concatenan las salidas",
+        "y se proyectan otra vez."
+      ],
+      "cue": 14
+    }
+  ]
+}

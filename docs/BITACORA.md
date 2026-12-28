@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**28/12 09:24 AR — EP071 Transformer RESERVA:** v1.1, QA teórica y final PASS, 70,5667 s, 14/14 WAV/AAC, 21 subtítulos, 6/6 PNG exactos, 13 cuadros examinados. Atención de Neón synthwave original. Respaldo MP4/ZIP 2/2 exactos. La retoma de cue10 confirmó la formulación no material en AAC; cue11 ajuste gramatical. No se publica: espejo EP070 pendiente. 54/134 cerradas, 0/40 prioritarias cerradas; 2 videos y 10 fichas terminados (EP070 parcial). Inicia EP072.
+
 **28/12 08:52 AR — Incidencia de sincronización EP070:** TikTok público verificado, Instagram rechazó envío y cerró sesión. 54/134 cerradas; EP070 no se cierra ni archiva en Drive todavía. Se detienen nuevos intentos de acceso a petición del propietario y todo envío adicional hasta conciliar EP070. Continuar producción privada con QA íntegro. Mandato 08:26–08:29: prioritarios en flujo continuo sin horarios, objetivo 40 hoy sin sacrificar calidad, teoría ni fidelidad. Nuevo control: ambos destinos preparados; verificar Instagram público antes de iniciar TikTok; ante fallo detener y reconciliar.
 
 **27/12 23:54 AR — Auditoría previa independiente solicitada por José:** 208/208; 139 PASS, 44 matices, 21 materiales y 4 visuales. [Informe y matrices](AUDITORIA_TEORICA_PRIORITARIOS_20261227.md). No recomendable aprobar v1.0; informe 49 páginas/matriz y expediente entregados, pendientes decisión sobre correcciones/visual. No producción ni publicación, originales intactos. 54/134 cerradas.
