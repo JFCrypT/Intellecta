@@ -1,0 +1,62 @@
+[
+  {
+    "scene": 1,
+    "text": "OrcaSlicer convierte la malla en capas y trayectorias de extrusión.",
+    "spoken": "Orca sláiser convierte la malla en capas y trayectorias de extrusión."
+  },
+  {
+    "scene": 1,
+    "text": "Seleccioná el perfil de máquina, el filamento y el proceso.",
+    "spoken": "Seleccioná el perfil de máquina, el filamento y el proceso."
+  },
+  {
+    "scene": 2,
+    "text": "Importá el STL y verificá sus dimensiones en milímetros.",
+    "spoken": "Importá el ese te ele y verificá sus dimensiones en milímetros."
+  },
+  {
+    "scene": 2,
+    "text": "Apoyá la base de cuarenta por treinta. El agujero vertical no necesita un techo horizontal.",
+    "spoken": "Apoyá la base de cuarenta por treinta. El agujero vertical no necesita un techo horizontal."
+  },
+  {
+    "scene": 3,
+    "text": "Para diez milímetros de alto, con capas de cero coma dos, resultan cincuenta capas.",
+    "spoken": "Para diez milímetros de alto, con capas de cero coma dos, resultan cincuenta capas."
+  },
+  {
+    "scene": 3,
+    "text": "Esto supone una primera capa igual a las demás y altura constante.",
+    "spoken": "Esto supone una primera capa igual a las demás y altura constante."
+  },
+  {
+    "scene": 4,
+    "text": "Ejemplo inicial: boquilla de cero coma cuatro; ancho de línea de cero coma cuarenta y cinco.",
+    "spoken": "Ejemplo inicial: boquilla de cero coma cuatro; ancho de línea de cero coma cuarenta y cinco."
+  },
+  {
+    "scene": 4,
+    "text": "Tres paredes y veinte por ciento de relleno. No son ajustes universales.",
+    "spoken": "Tres paredes y veinte por ciento de relleno. No son ajustes universales."
+  },
+  {
+    "scene": 5,
+    "text": "Revisá cada capa: contorno exterior y perímetros del orificio.",
+    "spoken": "Revisá cada capa: contorno exterior y perímetros del orificio."
+  },
+  {
+    "scene": 5,
+    "text": "El tiempo, el material y los soportes dependen del perfil. Estos dibujos son esquemas.",
+    "spoken": "El tiempo, el material y los soportes dependen del perfil. Estos dibujos son esquemas."
+  },
+  {
+    "scene": 6,
+    "text": "El código G contiene instrucciones interpretadas por el firmware de la impresora.",
+    "spoken": "El código G contiene instrucciones interpretadas por el firmware de la impresora."
+  },
+  {
+    "scene": 6,
+    "text": "El comando G uno mueve ejes y puede extruir. Este fragmento no es un archivo listo para imprimir.",
+    "spoken": "El comando G uno mueve ejes y puede extruir. Este fragmento no es un archivo listo para imprimir."
+  }
+]

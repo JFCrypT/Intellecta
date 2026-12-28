@@ -1,0 +1,62 @@
+{
+  "episode": "EP087",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 80,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Cómo se mueve la punta?",
+      "definition": "El Jacobiano de posición transforma velocidades articulares en velocidad cartesiana.",
+      "formula": "\\dot{\\mathbf{p}}=J(\\mathbf{q})\\dot{\\mathbf{q}}",
+      "application": "En el brazo plano 2R, J es una matriz 2×2 para x,y.",
+      "voiceover": "El Jacobiano de posición contiene las derivadas parciales horizontal y vertical respecto a los ángulos. Al multiplicarlo por las velocidades articulares obtenemos la velocidad de la punta.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 2,
+      "title": "Construí el Jacobiano",
+      "definition": "Derivá las ecuaciones de cinemática directa respecto a q₁ y q₂.",
+      "formula": "J_{ij}=\\frac{\\partial p_i}{\\partial q_j}",
+      "application": "La primera columna corresponde a q₁; la segunda a q₂.",
+      "voiceover": "La primera fila contiene derivadas de equis; la segunda, de ye. Cada columna indica el aporte de una articulación al movimiento de la punta.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 3,
+      "title": "Ejemplo de velocidad",
+      "definition": "Evaluá J en q₁=0°, q₂=90° y multiplicá por las velocidades.",
+      "formula": "\\dot q_1=0.1,\\quad\\dot q_2=0.2\\ \\mathrm{rad/s}",
+      "application": "Resultado: vx=−0,045 m/s; vy=0,020 m/s.",
+      "voiceover": "Con velocidades de cero coma uno y cero coma dos radianes por segundo, el ejemplo da dos componentes. Menos cero coma cero cuarenta y cinco en equis y cero coma cero veinte en ye, metros por segundo.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 4,
+      "title": "¿Cuándo es singular?",
+      "definition": "Si el rango de J baja, la punta pierde una dirección instantánea de movimiento.",
+      "formula": "\\det J=L_1L_2\\sin q_2",
+      "application": "Singular cuando q₂=0 o π (mód. 2π). Brazo alineado o plegado.",
+      "voiceover": "El determinante es el producto de longitudes por el seno del segundo ángulo. Vale cero si el brazo está extendido o plegado. Se pierde una dirección instantánea de movimiento.",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 5,
+      "title": "Trayectoria cartesiana interior",
+      "definition": "Elegí una ruta de mesa dentro del alcance y conservá una rama no singular.",
+      "formula": "\\mathbf{p}(s)=(1-s)\\mathbf{p}_A+s\\mathbf{p}_B",
+      "application": "0 <= s <= 1 (sin unidades); de (0,16; 0,10) a (0,22; 0,08) m.",
+      "voiceover": "Elegimos un segmento interior al alcance de un brazo de mesa. El parámetro ese, de cero a uno, no es un tiempo físico. Usamos una misma rama y revisamos que ninguna de cien muestras sea singular.",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 6,
+      "title": "Validá la simulación",
+      "definition": "Recalculá la trayectoria mediante fk y compará contra el camino solicitado.",
+      "formula": "",
+      "application": "100 muestras geométricas; no se implementó control físico ni dinámica.",
+      "voiceover": "Aplicamos la inversa y luego la directa a cien puntos del segmento. El error es la distancia entre punto pedido y calculado. Es error geométrico numérico, no una medida de seguimiento ni restricciones físicas.",
+      "frame_version": "v1.0"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+¿Qué sucede antes de enviar datos por HTTPS? PKI, identidad X.509 y handshake TLS 1.3 con ECDHE, CertificateVerify y Finished. ¿Qué parte te interesa profundizar? #Intellecta #TLS #PKI #Criptografía #Seguridad
+Música: Canal Esmeralda — Intellecta.

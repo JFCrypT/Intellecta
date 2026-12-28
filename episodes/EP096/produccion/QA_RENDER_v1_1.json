@@ -1,0 +1,35 @@
+{
+  "status": "APPROVED_EXACT",
+  "frames": [
+    {
+      "scene": 1,
+      "file": "EP096_v1.0_01.png",
+      "sha256": "4c7f034f901b55c1f3645a27461fa921b446bbd7bc0a66178ac691ddffeecd8e",
+      "version": "v1.0"
+    },
+    {
+      "scene": 2,
+      "file": "EP096_v1.1_02.png",
+      "sha256": "843500f32c16056ac84f1b7c66d2aacec0c31aae58f4cf2da631ad3d6d2f4250",
+      "version": "v1.1"
+    },
+    {
+      "scene": 3,
+      "file": "EP096_v1.0_03.png",
+      "sha256": "7df715c48c0760b4140b2a8293acd93bef662aba405325c6f03e5924589c0515",
+      "version": "v1.0"
+    },
+    {
+      "scene": 4,
+      "file": "EP096_v1.1_04.png",
+      "sha256": "ac1e2d40a303a0c352229c09a09504ea885c19f2cbd88a66c76fcf4aedb0eac2",
+      "version": "v1.1"
+    },
+    {
+      "scene": 5,
+      "file": "EP096_v1.1_05.png",
+      "sha256": "16112df647ec300e2d2a1c469ded84361a680af1d29c50dce49c37f584ce7071",
+      "version": "v1.1"
+    }
+  ]
+}

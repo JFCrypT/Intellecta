@@ -1,0 +1,3 @@
+¿Cómo llama a herramientas un agente de IA? Contrato, solicitud JSON, ejecución validada, errores y resultados. Simulación local reproducible con Python.
+#Intellecta #IA #AgentesIA #Python #JSON #Software
+Música: Conexión de Silicio — Intellecta.

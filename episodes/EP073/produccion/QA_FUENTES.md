@@ -1,0 +1,15 @@
+# EP073 v1.1 — revisión posterior a aprobación visual (28/12/2026)
+
+**PASS teórico y numérico.** Fotogramas aprobados preservados; se coteja contenido de cada escena/lámina contra fuente primaria y ejemplo. La auditoría independiente previa se conserva en auditoria_previa.json.
+
+| Escena/lámina | Fuente/ubicación | Dictamen y evidencia |
+|---|---|---|
+| 1 | [Microchip ATmega328P, 7810D](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf) p.1, características; [Arduino UNO R3](https://docs.arduino.cc/hardware/uno-rev3/) | PASS: Arquitectura funcional: señales entrada/proceso/salida; alimentación independiente. No se identifica energía con dato. |
+| 2 | [Microchip ATmega328P, 7810D](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf) p.1, [Raspberry Pi 5 Product Brief](https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5/documents/RP-008348-DS-10-raspberry-pi-5-product-brief.pdf?disposition=inline#page=3) p.3 | PASS: MCU integra CPU, periféricos, memoria; SBC integra SoC y recursos de cómputo. |
+| 3 | [Arduino UNO R3](https://docs.arduino.cc/hardware/uno-rev3/) descripción del hardware; [Microchip ATmega328P, 7810D](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf) p.1 | PASS: UNO R3: ATmega328P AVR, 16 MHz, 14 GPIO digitales, 6 analógicos, 32 KB Flash, 2 KB SRAM. No UNO R4. |
+| 4 | [Espressif ESP32-WROOM-32 v3.8](https://documentation.espressif.com/esp32-wroom-32_datasheet_en.pdf#page=2) portada NRND y §1 | PASS: ESP32 WROOM-32 clásico, dual core hasta 240 MHz, Wi-Fi/BT, ADC nominal 12 bits, lógica 3,3 V. No es recomendación de nuevos diseños ni toda la familia. |
+| 5 | [Raspberry Pi 5 Product Brief](https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5/documents/RP-008348-DS-10-raspberry-pi-5-product-brief.pdf?disposition=inline#page=3) p.3, GPIO; documentación SBC oficial | PASS: BCM2712 cuatro A76 64 bits a 2,4 GHz; GPIO digitales 3,3 V, no ADC de usuario en conector. |
+| 6 | [Arduino UNO R3](https://docs.arduino.cc/hardware/uno-rev3/), [Espressif ESP32-WROOM-32 v3.8](https://documentation.espressif.com/esp32-wroom-32_datasheet_en.pdf#page=2), [Raspberry Pi 5 Product Brief](https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5/documents/RP-008348-DS-10-raspberry-pi-5-product-brief.pdf?disposition=inline#page=3) | PASS: La elección es por necesidades; no comparar directamente frecuencia ni presumir tiempo real estricto con Linux. |
+
+Procedimiento: cotejo de símbolos/unidades, hipótesis, límites y expresiones, cálculo independiente, comparación de SHA-256 con los 4/6 PNG aprobados y extremo del renderer. qa_post.py reproduce las verificaciones.
+No recuperé documento de cátedra concreto de José para estas escenas. No se da por verificada concordancia exacta con la cátedra. No se fabricaron placas, no se hicieron ensayos físicos, ni se verificó control de motores ni se ejecutó ERC/DRC sobre un proyecto KiCad real. QA audiovisual pendiente, no publicación.

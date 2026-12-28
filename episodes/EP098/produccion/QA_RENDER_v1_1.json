@@ -1,0 +1,411 @@
+{
+  "status": "APPROVED_EXACT",
+  "episode": "EP098",
+  "frames": [
+    {
+      "id": "EP098",
+      "scene": 1,
+      "title": "¿Qué es una constelación?",
+      "file": "EP098_v1.0_01.png",
+      "sha256": "dc9dd2ad6741519c1b172c7263ee3f5613f34668f6781fbab66018e8a73fe370",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            279,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP098_v1.0_01.png",
+      "original_sha256": "dc9dd2ad6741519c1b172c7263ee3f5613f34668f6781fbab66018e8a73fe370",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "EP098",
+      "scene": 2,
+      "title": "QPSK: cuatro fases",
+      "file": "EP098_v1.0_02.png",
+      "sha256": "3ba3d115681abda8ecdbb9bdf2afd245adf939fbd48e4937e253062a7382b349",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            477,
+            83
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP098_v1.0_02.png",
+      "original_sha256": "3ba3d115681abda8ecdbb9bdf2afd245adf939fbd48e4937e253062a7382b349",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "EP098",
+      "scene": 3,
+      "title": "16-QAM: amplitud y fase",
+      "file": "EP098_v1.0_03.png",
+      "sha256": "679200fc9c1ac41bd2c5a78ac5304fee26d81bd8a3a5711979c38b16a0a9514c",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            828,
+            81
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP098_v1.0_03.png",
+      "original_sha256": "679200fc9c1ac41bd2c5a78ac5304fee26d81bd8a3a5711979c38b16a0a9514c",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "EP098",
+      "scene": 4,
+      "title": "Bits, símbolos y velocidad",
+      "file": "EP098_v1.0_04.png",
+      "sha256": "22f0e58f8e9409ae42bf93691ed70bd4fdf5093c10c45a7f58770ce30384a954",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            421,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP098_v1.0_04.png",
+      "original_sha256": "22f0e58f8e9409ae42bf93691ed70bd4fdf5093c10c45a7f58770ce30384a954",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "EP098",
+      "scene": 5,
+      "title": "La contrapartida: distancia",
+      "file": "EP098_v1.0_05.png",
+      "sha256": "ac26aff23af42947ccad9945314e30d3de65b74f9dd5b901b4f9069f16362523",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.922,
+          "size": [
+            853,
+            80
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP098_v1.0_05.png",
+      "original_sha256": "ac26aff23af42947ccad9945314e30d3de65b74f9dd5b901b4f9069f16362523",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    }
+  ]
+}

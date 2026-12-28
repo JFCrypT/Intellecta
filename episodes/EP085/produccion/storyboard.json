@@ -1,0 +1,62 @@
+{
+  "episode": "EP085",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 80,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Dónde termina el brazo?",
+      "definition": "La cinemática directa calcula la posición desde las coordenadas articulares.",
+      "formula": "\\mathbf{p}=f(\\mathbf{q})",
+      "application": "Brazo educativo plano de dos articulaciones rotacionales y dos eslabones.",
+      "voiceover": "La cinemática directa relaciona los ángulos de un brazo de mesa con la posición de su extremo.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 2,
+      "title": "Dos eslabones y dos ángulos",
+      "definition": "q₁ se mide desde el eje x; q₂ respecto al primer eslabón.",
+      "formula": "\\phi=q_1+q_2",
+      "application": "L₁=0,20 m; L₂=0,15 m. La orientación final es la suma de ángulos.",
+      "voiceover": "Dos eslabones rígidos, de veinte y quince centímetros. El primer ángulo se mide desde el eje horizontal. El segundo es relativo al primer eslabón. Su orientación absoluta es la suma de ambos.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 3,
+      "title": "Proyectá sobre x e y",
+      "definition": "Cada eslabón aporta sus componentes horizontal y vertical.",
+      "formula": "x=L_1\\cos q_1+L_2\\cos(q_1+q_2)",
+      "application": "La proyección en y usa seno de los mismos ángulos.",
+      "voiceover": "La coordenada horizontal suma las proyecciones con coseno; la vertical, con seno. Es un brazo ideal plano, con origen en la primera articulación.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 4,
+      "title": "Ejemplo de posición",
+      "definition": "Con q₁=0° y q₂=90°, el primer eslabón queda horizontal y el segundo vertical.",
+      "formula": "y=L_1\\sin q_1+L_2\\sin(q_1+q_2)",
+      "application": "Resultado: x=0,20 m; y=0,15 m. Orientación final: 90°.",
+      "voiceover": "Con cero y noventa grados, el primer eslabón aporta veinte centímetros horizontales y el otro quince verticales. La punta queda en cero coma veinte y cero coma quince metros.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 5,
+      "title": "Calculá en Python",
+      "definition": "Pasá ángulos a radianes antes de evaluar las funciones trigonométricas.",
+      "formula": "\\mathbf{q}=(0,\\pi/2)",
+      "application": "La función fk calcula x,y en metros; p es la posición de la punta.",
+      "voiceover": "Pasamos de grados a radianes y calculamos las dos componentes con NumPy. Podemos repetir el cálculo para muchos pares de ángulos. La inversa busca los ángulos para una posición.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 6,
+      "title": "Del ángulo a la trayectoria",
+      "definition": "Cada instante aporta un par q₁(t), q₂(t) y una posición.",
+      "formula": "",
+      "application": "La cinemática no calcula fuerzas ni torque; para eso hace falta la dinámica.",
+      "voiceover": "Si variamos los ángulos, la punta recorre una trayectoria geométrica. Esta simulación no predice fuerzas, motores, precisión mecánica ni seguimiento real.",
+      "frame_version": "v1.0"
+    }
+  ]
+}

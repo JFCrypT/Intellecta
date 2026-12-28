@@ -1,0 +1,102 @@
+[
+  {
+    "scene": 1,
+    "text": "El modo equis ye del osciloscopio no usa el tiempo como eje horizontal.",
+    "spoken": "El modo equis ye del osciloscopio no usa el tiempo como eje horizontal."
+  },
+  {
+    "scene": 1,
+    "text": "Cada entrada controla una coordenada.",
+    "spoken": "Cada entrada controla una coordenada."
+  },
+  {
+    "scene": 1,
+    "text": "Dos señales senoidales generan así una curva paramétrica.",
+    "spoken": "Dos señales senoidales generan así una curva paramétrica."
+  },
+  {
+    "scene": 2,
+    "text": "Con igual frecuencia, amplitud y escala, el desfase cambia la forma.",
+    "spoken": "Con igual frecuencia, amplitud y escala, el desfase cambia la forma."
+  },
+  {
+    "scene": 2,
+    "text": "Fase cero da una recta ascendente.",
+    "spoken": "Fase cero da una recta ascendente."
+  },
+  {
+    "scene": 2,
+    "text": "Noventa grados da un círculo y ciento ochenta da una recta descendente.",
+    "spoken": "Noventa grados da un círculo y ciento ochenta da una recta descendente."
+  },
+  {
+    "scene": 3,
+    "text": "Con traza centrada y frecuencias iguales, mirá el corte vertical en equis igual a cero.",
+    "spoken": "Con traza centrada y frecuencias iguales, mirá el corte vertical en equis igual a cero."
+  },
+  {
+    "scene": 3,
+    "text": "Dividí el módulo del corte por la amplitud vertical.",
+    "spoken": "Dividí el módulo del corte por la amplitud vertical."
+  },
+  {
+    "scene": 3,
+    "text": "Con uno sobre dos obtenemos la mitad.",
+    "spoken": "Con uno sobre dos obtenemos la mitad."
+  },
+  {
+    "scene": 3,
+    "text": "El ángulo principal es treinta grados.",
+    "spoken": "El ángulo principal es treinta grados."
+  },
+  {
+    "scene": 3,
+    "text": "Ese cociente no identifica por sí solo el signo ni el cuadrante.",
+    "spoken": "Ese cociente no identifica por sí solo el signo ni el cuadrante."
+  },
+  {
+    "scene": 4,
+    "text": "La curva cierra si las frecuencias positivas tienen razón racional.",
+    "spoken": "La curva cierra si las frecuencias positivas tienen razón racional."
+  },
+  {
+    "scene": 4,
+    "text": "Escribimos esa razón con enteros coprimos.",
+    "spoken": "Escribimos esa razón con enteros coprimos."
+  },
+  {
+    "scene": 4,
+    "text": "Cien y ciento cincuenta hertz tienen razón dos a tres.",
+    "spoken": "Cien y ciento cincuenta hertz tienen razón dos a tres."
+  },
+  {
+    "scene": 4,
+    "text": "El período común es veinte milisegundos.",
+    "spoken": "El período común es veinte milisegundos."
+  },
+  {
+    "scene": 5,
+    "text": "El código genera dos señales con esas frecuencias.",
+    "spoken": "El código genera dos señales con esas frecuencias."
+  },
+  {
+    "scene": 5,
+    "text": "Una entrada se grafica contra la otra.",
+    "spoken": "Una entrada se grafica contra la otra."
+  },
+  {
+    "scene": 5,
+    "text": "Usá la misma escala en ambos ejes.",
+    "spoken": "Usá la misma escala en ambos ejes."
+  },
+  {
+    "scene": 5,
+    "text": "Cambiá la fase para explorar otras formas.",
+    "spoken": "Cambiá la fase para explorar otras formas."
+  },
+  {
+    "scene": 5,
+    "text": "Es una simulación, no una medición.",
+    "spoken": "Es una simulación, no una medición."
+  }
+]

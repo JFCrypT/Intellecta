@@ -1,0 +1,92 @@
+[
+  {
+    "scene": 1,
+    "text": "Sumemos dos sinusoides de igual amplitud con frecuencias muy próximas.",
+    "spoken": "Sumemos dos sinusoides de igual amplitud con frecuencias muy próximas."
+  },
+  {
+    "scene": 1,
+    "text": "Sumamos cuatrocientos cuarenta y cuatrocientos cuarenta y cuatro hertz.",
+    "spoken": "Sumamos cuatrocientos cuarenta y cuatrocientos cuarenta y cuatro hertz."
+  },
+  {
+    "scene": 1,
+    "text": "La amplitud resultante oscila.",
+    "spoken": "La amplitud resultante oscila."
+  },
+  {
+    "scene": 2,
+    "text": "La identidad trigonométrica separa una oscilación rápida y una envolvente.",
+    "spoken": "La identidad trigonométrica separa una oscilación rápida y una envolvente."
+  },
+  {
+    "scene": 2,
+    "text": "La frecuencia media es cuatrocientos cuarenta y dos hertz.",
+    "spoken": "La frecuencia media es cuatrocientos cuarenta y dos hertz."
+  },
+  {
+    "scene": 2,
+    "text": "La diferencia es cuatro hertz.",
+    "spoken": "La diferencia es cuatro hertz."
+  },
+  {
+    "scene": 2,
+    "text": "La envolvente en módulo presenta cuatro máximos por segundo.",
+    "spoken": "La envolvente en módulo presenta cuatro máximos por segundo."
+  },
+  {
+    "scene": 3,
+    "text": "Sonificar datos es representarlos mediante sonidos usando una regla elegida.",
+    "spoken": "Sonificar datos es representarlos mediante sonidos usando una regla elegida."
+  },
+  {
+    "scene": 3,
+    "text": "Simulamos un sensor de temperatura.",
+    "spoken": "Simulamos un sensor de temperatura."
+  },
+  {
+    "scene": 3,
+    "text": "Cada grado adicional aumenta la frecuencia en veinte hertz.",
+    "spoken": "Cada grado adicional aumenta la frecuencia en veinte hertz."
+  },
+  {
+    "scene": 3,
+    "text": "De veinte a treinta grados, el mapa va de cuatrocientos a seiscientos hertz.",
+    "spoken": "De veinte a treinta grados, el mapa va de cuatrocientos a seiscientos hertz."
+  },
+  {
+    "scene": 4,
+    "text": "Para construir una señal de frecuencia variable, acumulamos fase muestra a muestra.",
+    "spoken": "Para construir una señal de frecuencia variable, acumulamos fase muestra a muestra."
+  },
+  {
+    "scene": 4,
+    "text": "Partimos de fase cero antes de la primera muestra.",
+    "spoken": "Partimos de fase cero antes de la primera muestra."
+  },
+  {
+    "scene": 4,
+    "text": "El programa calcula ocho mil muestras en un segundo.",
+    "spoken": "El programa calcula ocho mil muestras en un segundo."
+  },
+  {
+    "scene": 4,
+    "text": "El último valor es apenas menor que seiscientos hertz.",
+    "spoken": "El último valor es apenas menor que seiscientos hertz."
+  },
+  {
+    "scene": 5,
+    "text": "La señal numérica usa una amplitud de cero coma dos y el seno de la fase acumulada.",
+    "spoken": "La señal numérica usa una amplitud de cero coma dos y el seno de la fase acumulada."
+  },
+  {
+    "scene": 5,
+    "text": "El sensor no está emitiendo ese sonido.",
+    "spoken": "El sensor no está emitiendo ese sonido."
+  },
+  {
+    "scene": 5,
+    "text": "Es una convención elegida para interpretar sus datos.",
+    "spoken": "Es una convención elegida para interpretar sus datos."
+  }
+]

@@ -1,0 +1,2 @@
+¿Cómo sabe un índice vectorial qué recuperar? Similitud coseno, top-k, precisión y recall con cálculo reproducible. ¿Qué pasa si el segundo resultado no sirve? #Intellecta #RAG #Matemáticas #Python #IA
+Música: Coseno Boreal — Intellecta.

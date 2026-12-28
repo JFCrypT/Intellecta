@@ -1,0 +1,149 @@
+{
+  "episode": "EP089",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 75,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Qué vector se parece a la consulta?",
+      "definition": "La búsqueda asigna una puntuación de similitud a cada fragmento.",
+      "formula": "q=(1,1,0)",
+      "application": "Consulta: umbral de alarma térmica. Vectores didácticos, no embeddings reales.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Consulta: alarma térmica",
+            "q = [1, 1, 0]"
+          ],
+          [
+            "D1: alarma térmica",
+            "[2, 1, 0]"
+          ],
+          [
+            "D2 / D3",
+            "[1, 0, 2] / [0, 0, 1]"
+          ]
+        ]
+      ],
+      "voiceover": "Convertimos pregunta y fragmentos a vectores de un mismo espacio. En este ejemplo los vectores son manuales, para comprobar los cálculos.",
+      "frame": "EP089_v1.1_01.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 2,
+      "title": "Similitud coseno",
+      "definition": "Mide el coseno del ángulo entre dos vectores no nulos.",
+      "formula": "\\cos(q,e)=\\frac{q\\cdot e}{\\|q\\|\\,\\|e\\|}",
+      "application": "D1: 3 dividido por raíz de 10 ≈ 0,949.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Producto interno",
+            "1×2 + 1×1 + 0×0 = 3"
+          ],
+          [
+            "Normas",
+            "||q|| = √2; ||D1|| = √5"
+          ],
+          [
+            "Similitud",
+            "3 / √10 ≈ 0,949"
+          ]
+        ]
+      ],
+      "voiceover": "La similitud mide el coseno del ángulo entre vectores no nulos. El producto interno es tres, las normas raíz de dos y raíz de cinco. Dividimos tres por raíz de diez, cerca de cero coma nueve cuatro nueve. No es una probabilidad.",
+      "frame": "EP089_v1.1_02.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 3,
+      "title": "Ordenar candidatos",
+      "definition": "Top-k selecciona las k puntuaciones más altas.",
+      "formula": "\\mathrm{top}_k\\left(\\cos(q,e_i)\\right)",
+      "application": "Con k=2 recuperamos D1 y D2; recuperar no garantiza relevancia.",
+      "visual": [
+        "bars",
+        [
+          "COSENO CON q",
+          [
+            [
+              "D1 · alarma térmica",
+              0.948683,
+              1
+            ],
+            [
+              "D2 · muestreo",
+              0.316228,
+              0
+            ],
+            [
+              "D3 · bomba",
+              0,
+              0
+            ]
+          ],
+          "Valores calculados; rango general del coseno: −1 a 1."
+        ]
+      ],
+      "voiceover": "El segundo coseno vale cerca de cero coma tres uno seis, el tercero vale cero. Seleccionamos los dos mejores. El segundo no responde la consulta.",
+      "frame": "EP089_v1.1_03.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 4,
+      "title": "Implementación en NumPy",
+      "definition": "Normalizamos las filas y calculamos el producto con q.",
+      "formula": "s=\\widehat{E}\\,\\widehat{q}",
+      "application": "Se requieren normas no nulas. El orden es D1, D2, D3.",
+      "visual": [
+        "code",
+        [
+          "Python / ranking",
+          [
+            "q = np.array([1,1,0])",
+            "En = E/np.linalg.norm(",
+            "    E,axis=1,keepdims=True)",
+            "qn = q/np.linalg.norm(q)",
+            "s = En @ qn",
+            "top = np.argsort(-s)[:2]"
+          ],
+          "top = [0, 1] · D1, D2"
+        ]
+      ],
+      "voiceover": "En Python, normalizamos las filas y la consulta para calcular sus productos. Ordenamos las puntuaciones. La búsqueda aproximada requiere evaluar su exactitud.",
+      "frame": "EP089_v1.0_04.png",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 5,
+      "title": "Medir la recuperación",
+      "definition": "Recall@k mide la fracción de documentos relevantes recuperados.",
+      "formula": "R@k=\\frac{|T_k\\cap R|}{|R|}",
+      "application": "Si solo D1 es relevante: recall@2=1 y precision@2=1/2.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Conjunto relevante R",
+            "{D1}"
+          ],
+          [
+            "Recuperados T₂",
+            "{D1, D2}"
+          ],
+          [
+            "Resultado",
+            "Recall = 1; precisión = 0,5"
+          ]
+        ]
+      ],
+      "voiceover": "Solo un documento es relevante y lo recuperamos. El recall vale uno. Uno de los dos recuperados es relevante. La precisión vale cero coma cinco.",
+      "frame": "EP089_v1.0_05.png",
+      "frame_version": "v1.0"
+    }
+  ],
+  "title": "RAG: SIMILITUD Y RECUPERACIÓN"
+}

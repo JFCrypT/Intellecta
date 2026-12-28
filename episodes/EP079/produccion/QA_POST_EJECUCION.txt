@@ -1,0 +1,5 @@
+PASS código escena, FreeCAD ['1', '0', '0'] 11497.345175425633 235812
+PASS variante 8 11497.345175425633
+PASS variante 10 11214.601836602551
+PASS imágenes hash y pixel exactos: 6
+PASS volumen independiente, 2 variantes

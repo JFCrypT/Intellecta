@@ -1,0 +1,44 @@
+[
+  {
+    "id": "EP073/01",
+    "claim": "Sistema embebido y flujo entrada–proceso–salida",
+    "source": "A,M,R; definición general",
+    "verdict": "CORRECCIÓN MATERIAL",
+    "evidence_and_exact_correction": "Diagrama muestra flecha salida→alimentación: confunde flujo de datos con energía. Separar alimentación como rama lateral que suministra al proceso/periféricos, sin flecha que salga del actuador. Definición válida."
+  },
+  {
+    "id": "EP073/02",
+    "claim": "MCU CPU+memoria+periféricos; SBC placa completa",
+    "source": "M portada, R Classic SBC",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Bloques son esquemáticos; CPU vs MCU vs SBC diferenciados, no categorías de velocidad."
+  },
+  {
+    "id": "EP073/03",
+    "claim": "UNO R3 AVR 8 bits 16 MHz 14 digitales/6 analógicas, Flash 32 KB SRAM 2 KB",
+    "source": "A, M portada",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Especificaciones correctas; schema conceptual no pinout físico. Flash parte reservada bootloader no se promete utilizable entera."
+  },
+  {
+    "id": "EP073/04",
+    "claim": "DevKitC WROOM-32 32 bits LX6 dual 240 MHz máx, Wi-Fi Bluetooth 12 bits ADC lógica 3,3",
+    "source": "E §1.1, ADC",
+    "verdict": "MATIZ",
+    "evidence_and_exact_correction": "WROOM-32 clásico está NRND; mantener ejemplo educativo y aclarar «módulo clásico, no recomendado para diseños nuevos; no aplica a toda familia ESP32»."
+  },
+  {
+    "id": "EP073/05",
+    "claim": "Pi 5 BCM2712 4 Cortex-A76 64 bits 2,4 GHz GPIO 3,3 y ADC externo",
+    "source": "R tabla, pinout",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Correcto como GPIO usuario; Linux de uso general, sin ADC analógico de usuario."
+  },
+  {
+    "id": "EP073/06",
+    "claim": "Elección por requisitos y no MHz",
+    "source": "M, E, R",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Clasificación por casos típicos y no promesa de rendimiento; voz excluye tiempo real estricto Linux."
+  }
+]

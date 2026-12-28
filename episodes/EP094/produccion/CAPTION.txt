@@ -1,0 +1,2 @@
+¿Por qué un hash rápido no basta para almacenar contraseñas? Argon2id, salt, formato PHC y verificación en Python. ¿Conocías los parámetros del RFC 9106? #Intellecta #Criptografía #Argon2id #Seguridad #Python
+Música: Sal de Cristal — Intellecta.

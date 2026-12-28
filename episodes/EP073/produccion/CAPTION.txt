@@ -1,0 +1,1 @@
+Arduino UNO R3, ESP32 clásico y Raspberry Pi 5: arquitectura, memoria, periféricos y criterios de elección. El módulo WROOM-32 es NRND. Comparación didáctica, no benchmark. #Intellecta #SistemasEmbebidos #Arduino #ESP32 #RaspberryPi

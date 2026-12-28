@@ -1,0 +1,185 @@
+{
+  "episode": "EP078",
+  "title": "AGENTES IA: COOPERACIÓN Y QA",
+  "version": "v1.1",
+  "status": "PENDING_VISUAL_APPROVAL_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Por qué varios agentes?",
+      "definition": "En este esquema multiagente se reparten roles y coordinan mensajes.",
+      "formula": "",
+      "application": "Simulación de roles mediante funciones, no una arquitectura universal.",
+      "voiceover": "Un esquema multiagente puede dividir responsabilidades: formular el plan, ejecutar y verificar. Ilustramos esos roles mediante funciones locales. No es una arquitectura universal de agentes ni garantiza calidad.",
+      "visual": [
+        "cards",
+        [
+          [
+            "PLANIFICADOR",
+            "Define el trabajo y criterio"
+          ],
+          [
+            "EJECUTOR",
+            "Calcula sobre entradas"
+          ],
+          [
+            "VERIFICADOR",
+            "Comprueba resultados"
+          ],
+          [
+            "COORDINADOR",
+            "Decide cierre o corrección"
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Un objetivo, roles coordinados",
+      "definition": "El reparto indica qué resultado produce cada participante.",
+      "formula": "",
+      "application": "Entrada [22,24,26] °C; salida media y aviso de máximo > 25 °C.",
+      "voiceover": "La tarea compartida es analizar tres temperaturas. El planificador divide el problema. El ejecutor propone media, máximo y aviso. El verificador calcula los resultados esperados desde las muestras, sin confiar en el informe.",
+      "visual": [
+        "cards",
+        [
+          [
+            "PLAN",
+            "1: media · 2: máximo · 3: aviso"
+          ],
+          [
+            "EJECUCIÓN",
+            "Propone reporte numérico"
+          ],
+          [
+            "VERIFICACIÓN",
+            "Recalcula desde la entrada"
+          ],
+          [
+            "CIERRE",
+            "Aceptar si coinciden"
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Detectar una salida incorrecta",
+      "definition": "Un segundo componente comprueba el resultado contra reglas externas.",
+      "formula": "\\left|\\bar T_{rep}-\\bar T_{ref}\\right|<\\epsilon",
+      "application": "Informe inicial simulado: media 25 frente a referencia 24. Falla.",
+      "voiceover": "Supongamos que el ejecutor informa una media de veinticinco. El verificador obtiene veinticuatro directamente de las muestras. El error es un grado, supera una tolerancia pequeña y el resultado es rechazado aunque el aviso sea correcto.",
+      "visual": [
+        "table",
+        [
+          "Métrica",
+          "Propuesto",
+          "Referencia"
+        ],
+        [
+          [
+            "Media",
+            "25",
+            "24"
+          ],
+          [
+            "Máximo",
+            "26",
+            "26"
+          ],
+          [
+            "Aviso",
+            "Sí",
+            "Sí"
+          ]
+        ],
+        "Resultado: RECHAZADO · error de media = 1 °C."
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Un verificador independiente",
+      "definition": "La función valida datos de entrada e informe, y recalcula las métricas.",
+      "formula": "",
+      "application": "Acepta lista/tupla numérica no vacía, reporte de tres campos y aviso booleano.",
+      "voiceover": "La prueba local exige lista o tupla numérica finita y no vacía, y reporte de tres campos con aviso booleano estricto. Rechaza entradas malformadas, por ejemplo None. Recalcula media y máximo desde las muestras y contrasta con el informe. En producción, se valida también el contrato serializado y se controlan excepciones y límites.",
+      "visual": [
+        "code",
+        [
+          "from statistics import mean",
+          "from math import isfinite",
+          "def num(v):",
+          "    return type(v) in (int,float) and isfinite(v)",
+          "def verificar(xs, rep):",
+          "    try:",
+          "        if type(xs) not in (list,tuple):return False",
+          "        if type(rep) is not tuple: return False",
+          "        if len(rep)!=3 or not xs: return False",
+          "        if not all(map(num,xs)): return False",
+          "        if not all(map(num,rep[:2])): return False",
+          "        if type(rep[2]) is not bool: return False",
+          "        m,mx=mean(xs),max(xs)",
+          "        return (abs(rep[0]-m)<1e-6 and",
+          "            rep[1]==mx and rep[2]==(mx>25))",
+          "    except (TypeError,ValueError,OverflowError):",
+          "        return False"
+        ],
+        "Python / verificador local",
+        "Rechaza datos malformados, tipos incorrectos y no finitos."
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "Retroalimentación y corrección acotada",
+      "definition": "El coordinador repite solo pasos necesarios dentro de límites establecidos.",
+      "formula": "",
+      "application": "Un máximo de dos intentos en la simulación. Si no verifica, informa fallo.",
+      "voiceover": "Este experimento no llama a agentes reales: usa dos propuestas previamente definidas para ilustrar el flujo de corrección. La primera falla y la segunda coincide. Si ambas fallaran, el coordinador informaría fallo.",
+      "visual": [
+        "code",
+        [
+          "xs = [22, 24, 26]",
+          "propuestas = [(25,26,True),",
+          "              (24,26,True)]",
+          "for rep in propuestas:",
+          "    if verificar(xs, rep):",
+          "        print('ACEPTADO', rep)",
+          "        break",
+          "else: print('FALLO')"
+        ],
+        "Simulación / hasta 2 intentos",
+        "ACEPTADO (24, 26, True)"
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Medir si la cooperación aporta valor",
+      "definition": "Evaluar exactitud, coste y latencia frente a un flujo de referencia.",
+      "formula": "r=N_{\\mathrm{aceptadas}}/N_{\\mathrm{evaluadas}}",
+      "application": "N evaluadas > 0. Comparar con referencia bajo las mismas tareas.",
+      "voiceover": "Definimos una tasa de éxito propia del ejemplo: tareas aceptadas tras verificación sobre tareas evaluadas, con denominador positivo. Compará coste, latencia y calidad con una referencia bajo las mismas tareas y condiciones. El ejemplo no prueba superioridad de varios agentes.",
+      "visual": [
+        "cards",
+        [
+          [
+            "CALIDAD",
+            "Aceptadas tras verificar / evaluadas"
+          ],
+          [
+            "COSTO",
+            "Llamadas, tokens, recursos"
+          ],
+          [
+            "LATENCIA",
+            "Tiempo total de tarea"
+          ],
+          [
+            "CONTROL",
+            "Errores, bloqueos y permisos"
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "scene": 1,
+    "text": "La tasa de error de bit es el cociente entre bits incorrectos y total transmitido.",
+    "spoken": "La tasa de error de bit es el cociente entre bits incorrectos y total transmitido."
+  },
+  {
+    "scene": 1,
+    "text": "Veinticinco errores en diez mil bits equivalen a cero coma veinticinco por ciento.",
+    "spoken": "Veinticinco errores en diez mil bits equivalen a cero coma veinticinco por ciento."
+  },
+  {
+    "scene": 2,
+    "text": "En nuestro modelo, al símbolo enviado le sumamos ruido gaussiano blanco complejo.",
+    "spoken": "En nuestro modelo, al símbolo enviado le sumamos ruido gaussiano blanco complejo."
+  },
+  {
+    "scene": 2,
+    "text": "Las dos componentes del ruido son independientes.",
+    "spoken": "Las dos componentes del ruido son independientes."
+  },
+  {
+    "scene": 2,
+    "text": "Cada una tiene varianza igual a la mitad de la densidad de ruido.",
+    "spoken": "Cada una tiene varianza igual a la mitad de la densidad de ruido."
+  },
+  {
+    "scene": 2,
+    "text": "Suponemos recepción coherente, sincronización ideal y ausencia de codificación correctora.",
+    "spoken": "Suponemos recepción coherente, sincronización ideal y ausencia de codificación correctora."
+  },
+  {
+    "scene": 3,
+    "text": "Normalizamos la energía media por símbolo a uno.",
+    "spoken": "Normalizamos la energía media por símbolo a uno."
+  },
+  {
+    "scene": 3,
+    "text": "La energía por bit depende de cuántos bits lleva cada símbolo.",
+    "spoken": "La energía por bit depende de cuántos bits lleva cada símbolo."
+  },
+  {
+    "scene": 3,
+    "text": "Fijamos la relación energía de bit a densidad de ruido.",
+    "spoken": "Fijamos la relación energía de bit a densidad de ruido."
+  },
+  {
+    "scene": 3,
+    "text": "No la energía por símbolo respecto al ruido.",
+    "spoken": "No la energía por símbolo respecto al ruido."
+  },
+  {
+    "scene": 3,
+    "text": "Por eso la varianza de ruido depende del esquema que estamos comparando.",
+    "spoken": "Por eso la varianza de ruido depende del esquema que estamos comparando."
+  },
+  {
+    "scene": 4,
+    "text": "El código genera ruido, recibe símbolos y decide por mínima distancia euclídea.",
+    "spoken": "El código genera ruido, recibe símbolos y decide por mínima distancia euclídea."
+  },
+  {
+    "scene": 4,
+    "text": "Después compara las etiquetas Gray enviadas y recibidas.",
+    "spoken": "Después compara las etiquetas Gray enviadas y recibidas."
+  },
+  {
+    "scene": 4,
+    "text": "Simulamos doscientos mil símbolos por esquema y punto.",
+    "spoken": "Simulamos doscientos mil símbolos por esquema y punto."
+  },
+  {
+    "scene": 5,
+    "text": "En este intervalo, la constelación de cuatro puntos tiene menor tasa de error.",
+    "spoken": "En este intervalo, la constelación de cuatro puntos tiene menor tasa de error."
+  },
+  {
+    "scene": 5,
+    "text": "A seis decibeles estimamos cerca de cero coma veinticinco por ciento.",
+    "spoken": "A seis decibeles estimamos cerca de cero coma veinticinco por ciento."
+  },
+  {
+    "scene": 5,
+    "text": "La otra opción da dos coma ocho por ciento.",
+    "spoken": "La otra opción da dos coma ocho por ciento."
+  },
+  {
+    "scene": 5,
+    "text": "Son resultados de una simulación controlada, no una medición de un enlace físico.",
+    "spoken": "Son resultados de una simulación controlada, no una medición de un enlace físico."
+  }
+]

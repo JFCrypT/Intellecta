@@ -1,0 +1,44 @@
+[
+  {
+    "id": "EP087/01",
+    "claim": "p_dot=J(q)q_dot",
+    "source": "LR cap.5",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Jacobiano de posición 2×2, no twist 6×2; correcto y declarado."
+  },
+  {
+    "id": "EP087/02",
+    "claim": "Derivadas parciales y matriz 2×2",
+    "source": "LR cap.5; diferencias centrales",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Elementos y signos correctos, filas x/y, columnas q1/q2; error referencia <9e-11."
+  },
+  {
+    "id": "EP087/03",
+    "claim": "Ejemplo velocidad vx=-.045, vy=.020",
+    "source": "LR cap.5; cálculo directo",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Verificado con J=[[-.15,-.15],[.20,0]], qdot=(.1,.2) rad/s."
+  },
+  {
+    "id": "EP087/04",
+    "claim": "det J=L1 L2 sin q2, rango cae en 0/π",
+    "source": "LR §5.3; prueba det",
+    "verdict": "CORRECCIÓN VISUAL",
+    "evidence_and_exact_correction": "Fórmula válida. PNG completo confirma tofu en vᵧ: rotular v_y o mathtext. Separar v_x=0 de flecha vertical y mover leyenda inferior para que eje y no cruce texto; vx=0 es para postura extendida horizontal, no general."
+  },
+  {
+    "id": "EP087/05",
+    "claim": "Camino lineal interior parametrizado",
+    "source": "LR cap.6 y cap.9 distinción trayectoria",
+    "verdict": "CORRECCIÓN VISUAL",
+    "evidence_and_exact_correction": "PNG tofu ∈ y etiqueta L2 encima/detrás de eslabón. Cambiar «t∈[0,1]» a «0 <= s <= 1 (parámetro sin unidades)» y fórmula p(s)=(1−s)pA+s pB. Ubicar L2 al costado. No llamar s tiempo físico; falta ley temporal. Ruta sí interior min abs(det)=.026816."
+  },
+  {
+    "id": "EP087/06",
+    "claim": "100 muestras FK(IK), error máximo <1e-12 m",
+    "source": "LR cap.6; prueba 100",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Cálculo numérico verdadero, diagrama código, no control físico. PNG completo 06 sin tofu; escena 05 contiene ese glifo y etiqueta."
+  }
+]

@@ -1,0 +1,1 @@
+ADC, GPIO e interrupciones: medir una entrada analógica, actuar sobre un LED y copiar un contador de forma atómica. Ejemplo ideal UNO R3, código comprobado en host, no hardware. #Intellecta #Arduino #ADC #Firmware

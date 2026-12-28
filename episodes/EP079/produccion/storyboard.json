@@ -1,0 +1,87 @@
+{
+  "episode": "EP079",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "De una idea a una pieza",
+      "definition": "En CAD paramétrico, las dimensiones y relaciones editables gobiernan la geometría.",
+      "formula": "",
+      "application": "La IA propone código; vos definís, revisás y verificás el diseño.",
+      "diagram": "workflow",
+      "voiceover": "En CAD paramétrico, las dimensiones editables gobiernan la geometría. La IA puede proponer código. Vos definís las restricciones y verificás la pieza.",
+      "file": "EP079_v1.1_01.png",
+      "version": "v1.1",
+      "sha256": "2346b0461ef984fd97624e9839929620c672b8b77a605cc06c233cf52f018621",
+      "audit_resolution": "Definición limita relaciones editables al CAD paramétrico; voz distingue CAD general y script paramétrico."
+    },
+    {
+      "scene": 2,
+      "title": "Definí los parámetros",
+      "definition": "Las dimensiones nominales gobiernan la geometría del modelo.",
+      "formula": "L=40,\\ W=30,\\ H=10,\\ D=8\\;\\mathrm{mm}",
+      "application": "Ejemplo didáctico: bloque con orificio central pasante.",
+      "diagram": "dims",
+      "voiceover": "Creamos un bloque de cuarenta por treinta por diez milímetros. El orificio central pasante tiene ocho milímetros de diámetro.",
+      "file": "EP079_v1.0_02.png",
+      "version": "v1.0",
+      "sha256": "2e2a30e27ec8c7f46b7b633dcc52e75e107c41166709accd5e03cd302c002fdb",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 3,
+      "title": "Código paramétrico en Python",
+      "definition": "FreeCAD expone herramientas geométricas mediante el módulo Part.",
+      "formula": "",
+      "application": "Ejecutá el bloque en la consola Python de FreeCAD o como macro.",
+      "diagram": "code1",
+      "voiceover": "En Python, importamos FreeCAD y el módulo Part. Definimos las cuatro medidas. Generamos el bloque y un cilindro centrado, de radio igual a la mitad del diámetro.",
+      "file": "EP079_v1.0_03.png",
+      "version": "v1.0",
+      "sha256": "ee2c164a19420c207f12dba3a0bdbfbed10dac1348f63377ead3d552e22ca9f9",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 4,
+      "title": "Restá el cilindro al bloque",
+      "definition": "Una diferencia booleana recorta el sólido que actúa como herramienta.",
+      "formula": "V=LWH-\\pi(D/2)^2H",
+      "application": "Volumen teórico: 11 497,345 mm³. El agujero es pasante.",
+      "diagram": "cut",
+      "voiceover": "La diferencia booleana resta el cilindro al bloque. El volumen se calcula restando el volumen cilíndrico al del prisma. El resultado es cercano a once mil cuatrocientos noventa y siete milímetros cúbicos.",
+      "file": "EP079_v1.0_04.png",
+      "version": "v1.0",
+      "sha256": "72f624849f28d1332849c64fb83e5539e10398d76e112b6244527c5c61874a3a",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 5,
+      "title": "Verificá antes de exportar",
+      "definition": "El kernel geométrico comprueba que el sólido sea válido.",
+      "formula": "",
+      "application": "Modelo ejecutado en FreeCAD. La comprobación no garantiza que sea imprimible.",
+      "diagram": "code2",
+      "voiceover": "Validamos el sólido y su volumen previsto. El ejemplo se comprobó en FreeCAD. Lo mostramos y exportamos a STL. Es una malla triangular sin unidades explícitas.",
+      "file": "EP079_v1.0_05.png",
+      "version": "v1.0",
+      "sha256": "b1829c79babccf6cdd9f4e02970c49d835291b639f4d42cd351d70b7081a21be",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 6,
+      "title": "Cambiá una medida y regenerá",
+      "definition": "Un diseño paramétrico permite variar una dimensión sin redibujar la pieza.",
+      "formula": "D:8\\rightarrow10\\;\\mathrm{mm}",
+      "application": "V = 11 214,602 mm³. Parámetros en script: reejecutá, verificá y exportá de nuevo.",
+      "diagram": "variant",
+      "voiceover": "Cambiá el diámetro a diez milímetros y ejecutá nuevamente el código. El nuevo volumen es cercano a once mil doscientos quince milímetros cúbicos. Es un script parametrizado, no un árbol persistente de diseño. Volvé a validar y exportar.",
+      "file": "EP079_v1.1_06.png",
+      "version": "v1.1",
+      "sha256": "48e9c18243da7aed1ba18c4f923865c140c0e9a248f0de7f6319366be09032ee",
+      "audit_resolution": "Aplicación y voz explicitan parámetros del script, reejecución y ausencia de objeto paramétrico persistente/autoactualizable."
+    }
+  ],
+  "title": "DISEÑO PARAMÉTRICO CON FREECAD"
+}

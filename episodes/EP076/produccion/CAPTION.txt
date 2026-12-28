@@ -1,0 +1,3 @@
+¿Cuándo una IA se convierte en agente? Objetivo, estado, política y acciones con feedback en un ejemplo simulado. ¿Cómo definirías el cierre?
+#Intellecta #IA #AgentesIA #Control #Python
+Música: Pulso de Decisión — Intellecta.

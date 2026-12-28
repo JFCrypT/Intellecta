@@ -1,0 +1,44 @@
+[
+  {
+    "id": "EP074/01",
+    "claim": "Potenciómetro A0, ADC y D13",
+    "source": "A, M §23",
+    "verdict": "MATIZ",
+    "evidence_and_exact_correction": "Agregar pequeño diagrama completo potenciómetro 10 kΩ entre 5 V y GND, cursor A0, tierra común y LED integrado. Vref nominal; hoy solo aparece flujo."
+  },
+  {
+    "id": "EP074/02",
+    "claim": "INPUT_PULLUP activo bajo, abierto HIGH cerrado LOW",
+    "source": "M I/O, A GPIO",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Esquema resistencia pull-up interna/switch a GND correcto. D13 salida no entra en circuito del pulsador."
+  },
+  {
+    "id": "EP074/03",
+    "claim": "N bits, 2^N códigos y paso Vref/2^N",
+    "source": "M §23.6.3",
+    "verdict": "CORRECCIÓN VISUAL",
+    "evidence_and_exact_correction": "PNG tiene glifos tofu por ᴺ. Cambiar texto por «Un ADC de N bits genera 2^N códigos: 0 a 2^N − 1» (ASCII ^), o mathtext. Paso 4,883 mV correcto; escalera 3 bits conceptual, matizar transición a 0,5 LSB según datasheet si se llama ideal ATmega."
+  },
+  {
+    "id": "EP074/04",
+    "claim": "ADC ideal k·Vref/1024; código 512 → 2,5 V",
+    "source": "M §23.7",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Código .ino original probado 1024 valores. Diferenciar 4,995 V código máximo de 5 V referencia; la etiqueta estimación y calibración es correcta."
+  },
+  {
+    "id": "EP074/05",
+    "claim": "D2/D3 IRQ, volatile y copia atómica",
+    "source": "A attachInterrupt; M external interrupts",
+    "verdict": "MATIZ",
+    "evidence_and_exact_correction": "Ejemplo correcto para UNO y sensor limpio; agregar «contador acumulado uint32_t, se desborda; no se cuentan todos los flancos si llegan más rápido de lo que atiende ISR». Al ser sketch simple, interrupts() restaura estado habilitado esperado; opción robusta ATOMIC_BLOCK(ATOMIC_RESTORESTATE)."
+  },
+  {
+    "id": "EP074/06",
+    "claim": "GPIO salida umbral 512; bucle imprime contador",
+    "source": "A, M y harness",
+    "verdict": "MATIZ",
+    "evidence_and_exact_correction": "Visual dice 100 ms de pausa, no período exacto (correcto). Voz «Cada cien milisegundos» contradice delay posterior a lectura/serial. Cambiar «En cada vuelta, lee y actualiza; luego hace una pausa de 100 ms, además del tiempo de ejecución»."
+  }
+]

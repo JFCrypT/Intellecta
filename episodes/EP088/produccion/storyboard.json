@@ -1,0 +1,142 @@
+{
+  "episode": "EP088",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 75,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Cómo consulta una IA tus documentos?",
+      "definition": "RAG recupera información externa para condicionar la generación de una respuesta.",
+      "formula": "",
+      "application": "No requiere reentrenar el modelo para añadir documentos a su índice.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Pregunta",
+            "¿Cuál es el umbral de alarma térmica?"
+          ],
+          [
+            "Recuperación",
+            "Buscar fragmentos pertinentes"
+          ],
+          [
+            "Generación",
+            "Respuesta basada en contexto"
+          ]
+        ]
+      ],
+      "voiceover": "RAG combina recuperación de información externa con generación. Los fragmentos condicionan la respuesta, pero no garantizan su verdad. Podemos actualizar el índice sin reentrenar el modelo.",
+      "frame": "EP088_v1.1_01.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 2,
+      "title": "Fragmentar documentos",
+      "definition": "Un chunk es un fragmento de texto; L y O son enteros, con 0≤O<L.",
+      "formula": "s=L-O",
+      "application": "Ejemplo: L=100 tokens; solapamiento O=20; avance s=80.",
+      "visual": [
+        "flow",
+        [
+          [
+            "D1: alarma térmica",
+            "Umbral de alarma térmica: 35 °C."
+          ],
+          [
+            "D2: muestreo",
+            "Intervalo de lectura: 2 segundos."
+          ],
+          [
+            "D3: bomba",
+            "Tensión nominal: 12 V."
+          ]
+        ]
+      ],
+      "voiceover": "Dividimos documentos en fragmentos y conservamos su origen y versión. Con cien tokens por ventana y veinte de solapamiento, avanzamos ochenta. El solapamiento debe ser menor que la ventana. El corpus es inventado.",
+      "frame": "EP088_v1.1_02.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 3,
+      "title": "Embeddings: texto a vector",
+      "definition": "Un encoder transforma texto en una representación numérica.",
+      "formula": "e=f_{\\theta}(x)\\in\\mathbb{R}^{d}",
+      "application": "Los vectores reales se aprenden; aquí usamos tres componentes didácticas.",
+      "visual": [
+        "flow",
+        [
+          [
+            "D1: alarma térmica",
+            "[2, 1, 0]"
+          ],
+          [
+            "D2: muestreo",
+            "[1, 0, 2]"
+          ],
+          [
+            "D3: bomba",
+            "[0, 0, 1]"
+          ]
+        ]
+      ],
+      "voiceover": "Un embedding representa texto mediante un vector numérico. Estos tres componentes son ejemplos manuales, no salidas de un modelo.",
+      "frame": "EP088_v1.1_03.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 4,
+      "title": "Indexar: vector + metadatos",
+      "definition": "Un índice vincula los vectores con los fragmentos y su origen.",
+      "formula": "E\\in\\mathbb{R}^{N\\times d}",
+      "application": "N=3 fragmentos, d=3 componentes. Guardar ID, texto y ubicación.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Fragmentos",
+            "D1, D2, D3"
+          ],
+          [
+            "Matriz E",
+            "Cada fila corresponde a un fragmento"
+          ],
+          [
+            "Índice vectorial",
+            "Vector + ID + texto + versión"
+          ]
+        ]
+      ],
+      "voiceover": "Cada fila del índice reúne un vector con su identificador y fragmento. Podemos comparar todos los vectores o usar búsqueda aproximada, con sus límites.",
+      "frame": "EP088_v1.0_04.png",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 5,
+      "title": "Preparación reproducible",
+      "definition": "El índice de ejemplo se puede construir sin depender de una API.",
+      "formula": "",
+      "application": "Consulta y documentos requieren un espacio vectorial compatible, no solo igual dimensión.",
+      "visual": [
+        "code",
+        [
+          "Python / corpus mínimo",
+          [
+            "import numpy as np",
+            "ids = [\"D1\",\"D2\",\"D3\"]",
+            "E = np.array([[2,1,0],",
+            "              [1,0,2],",
+            "              [0,0,1]])",
+            "assert E.shape == (3,3)"
+          ],
+          "Matriz de tres vectores ilustrativos"
+        ]
+      ],
+      "voiceover": "El código construye un índice con tres vectores de tres componentes. Consultas y documentos requieren representaciones compatibles, no solo igual dimensión.",
+      "frame": "EP088_v1.1_05.png",
+      "frame_version": "v1.1"
+    }
+  ],
+  "title": "RAG: PREPARAR DOCUMENTOS"
+}

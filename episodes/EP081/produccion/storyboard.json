@@ -1,0 +1,87 @@
+{
+  "episode": "EP081",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Nominal no significa medido",
+      "definition": "El tamaño real puede diferir del CAD por material, máquina y proceso.",
+      "formula": "e_D=D_{med}-D_{nom}",
+      "application": "Un orificio de 8 mm diseñado puede no medir exactamente 8 mm al imprimir.",
+      "diagram": "measure",
+      "voiceover": "El error dimensional es el tamaño medido menos el nominal. La contracción, la temperatura y la extrusión generan desviaciones. Los ejemplos son hipotéticos.",
+      "file": "EP081_v1.0_01.png",
+      "version": "v1.0",
+      "sha256": "8270366fd99292390c961253ea8656f91e74fed5e71a8e8024a22cc18d905315",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 2,
+      "title": "Diseñá la holgura",
+      "definition": "La holgura diametral es la diferencia entre agujero y eje.",
+      "formula": "C=D_h-D_s=8.2-8.0=0.2\\;\\mathrm{mm}",
+      "application": "Holgura radial nominal: 0,1 mm si ambos son concéntricos.",
+      "diagram": "fit",
+      "voiceover": "Un agujero de ocho coma dos y un eje de ocho tienen dos décimas de holgura diametral. Si comparten centro, es una décima por lado. Holgura no significa tolerancia.",
+      "file": "EP081_v1.0_02.png",
+      "version": "v1.0",
+      "sha256": "830e1b855c1bdd1af09159092be1bbbd86e87dce4228c98f818f20087407bdd7",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 3,
+      "title": "Considerá la variación",
+      "definition": "La tolerancia define límites dimensionales permitidos.",
+      "formula": "C_{min}=D_{h,min}-D_{s,max}",
+      "application": "Agujero 8,2 ± 0,1; eje 8,0 ± 0,1 mm. Cmin = 0: no garantiza ajuste libre.",
+      "diagram": "worst",
+      "voiceover": "Con tolerancia de una décima para cada dimensión, evaluamos los límites extremos. La holgura mínima es cero y la máxima cuatro décimas. En el peor caso hay contacto nominal. No se garantiza un ajuste libre.",
+      "file": "EP081_v1.1_03.png",
+      "version": "v1.1",
+      "sha256": "843687d9ad2ae2cddfb8033453cfc03e4888fe17db3cd175b75e94e4833057b6",
+      "audit_resolution": "Cmin=0 explícitamente no garantiza ajuste deslizante; guion explica contacto nominal extremo."
+    },
+    {
+      "scene": 4,
+      "title": "Probá una placa de calibración",
+      "definition": "Una probeta compara ajustes antes de fabricar el conjunto completo.",
+      "formula": "",
+      "application": "Propuesta: agujeros de 8,0; 8,2; 8,4 y 8,6 mm para un eje de 8 mm.",
+      "diagram": "coupon",
+      "voiceover": "Probá una placa de calibración con agujeros de ocho a ocho coma seis milímetros. Medí los agujeros y el eje real con el calibre. Después comprobá el ajuste.",
+      "file": "EP081_v1.0_04.png",
+      "version": "v1.0",
+      "sha256": "960d65f3d30c629730b64fe9ec2e3aea799cb9946e087a5a81efe1a25e04de51",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 5,
+      "title": "Corregí con mediciones reales",
+      "definition": "Una corrección dimensional debe partir de una desviación observada.",
+      "formula": "e_D=8.0-8.2=-0.2\\;\\mathrm{mm}",
+      "application": "Ejemplo hipotético: modificar CAD o calibrar compensación XY; repetir y medir.",
+      "diagram": "correct",
+      "voiceover": "Si el nominal fuera ocho coma dos y midiera ocho, el error sería menos dos décimas. Corregí el diseño o calibrá la compensación del orificio. Imprimí y medí otra vez.",
+      "file": "EP081_v1.0_05.png",
+      "version": "v1.0",
+      "sha256": "bcddc8ffe5265bee3fb14f1249f4e8adef93138965e66a9ad25a3cf2911268df",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 6,
+      "title": "Cerrá el ciclo de ingeniería",
+      "definition": "Diseñar, fabricar, medir y ajustar es un proceso iterativo.",
+      "formula": "",
+      "application": "No extrapoles una tolerancia universal. Verificá material, orientación y equipo.",
+      "diagram": "iterate",
+      "voiceover": "Diseñá, fabricá, medí y ajustá. Repetí hasta lograr el encastre requerido. Cada máquina, perfil y material se valida físicamente. No hay una tolerancia universal.",
+      "file": "EP081_v1.0_06.png",
+      "version": "v1.0",
+      "sha256": "77cce5536a4e87bb1cc7008c67c3d5bfd3ff651cb0b332ff61116cdf520842cf",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    }
+  ],
+  "title": "IMPRESIÓN, AJUSTE Y TOLERANCIAS"
+}

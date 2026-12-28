@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 1,
+    "text": "El error dimensional es el tamaño medido menos el nominal.",
+    "spoken": "El error dimensional es el tamaño medido menos el nominal."
+  },
+  {
+    "scene": 1,
+    "text": "La contracción, la temperatura y la extrusión generan desviaciones. Los ejemplos son hipotéticos.",
+    "spoken": "La contracción, la temperatura y la extrusión generan desviaciones. Los ejemplos son hipotéticos."
+  },
+  {
+    "scene": 2,
+    "text": "Un agujero de ocho coma dos y un eje de ocho tienen dos décimas de holgura diametral.",
+    "spoken": "Un agujero de ocho coma dos y un eje de ocho tienen dos décimas de holgura diametral."
+  },
+  {
+    "scene": 2,
+    "text": "Si comparten centro, es una décima por lado. Holgura no significa tolerancia.",
+    "spoken": "Si comparten centro, es una décima por lado. Holgura no significa tolerancia."
+  },
+  {
+    "scene": 3,
+    "text": "Con tolerancia de una décima para cada dimensión, evaluamos los límites extremos.",
+    "spoken": "Con tolerancia de una décima para cada dimensión, evaluamos los límites extremos."
+  },
+  {
+    "scene": 3,
+    "text": "La holgura mínima es cero y la máxima cuatro décimas.",
+    "spoken": "La holgura mínima es cero y la máxima cuatro décimas."
+  },
+  {
+    "scene": 3,
+    "text": "En el peor caso hay contacto nominal. No se garantiza un ajuste libre.",
+    "spoken": "En el peor caso hay contacto nominal. No se garantiza un ajuste libre."
+  },
+  {
+    "scene": 4,
+    "text": "Probá una placa de calibración con agujeros de ocho a ocho coma seis milímetros.",
+    "spoken": "Probá una placa de calibración con agujeros de ocho a ocho coma seis milímetros."
+  },
+  {
+    "scene": 4,
+    "text": "Medí los agujeros y el eje real con el calibre. Después comprobá el ajuste.",
+    "spoken": "Medí los agujeros y el eje real con el calibre. Después comprobá el ajuste."
+  },
+  {
+    "scene": 5,
+    "text": "Si el nominal fuera ocho coma dos y midiera ocho, el error sería menos dos décimas.",
+    "spoken": "Si el nominal fuera ocho coma dos y midiera ocho, el error sería menos dos décimas."
+  },
+  {
+    "scene": 5,
+    "text": "Corregí el diseño o calibrá la compensación del orificio. Imprimí y medí otra vez.",
+    "spoken": "Corregí el diseño o calibrá la compensación del orificio. Imprimí y medí otra vez."
+  },
+  {
+    "scene": 6,
+    "text": "Diseñá, fabricá, medí y ajustá. Repetí hasta lograr el encastre requerido.",
+    "spoken": "Diseñá, fabricá, medí y ajustá. Repetí hasta lograr el encastre requerido."
+  },
+  {
+    "scene": 6,
+    "text": "Cada máquina, perfil y material se valida físicamente. No hay una tolerancia universal.",
+    "spoken": "Cada máquina, perfil y material se valida físicamente. No hay una tolerancia universal."
+  }
+]

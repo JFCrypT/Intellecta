@@ -1,0 +1,87 @@
+{
+  "episode": "EP082",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Por qué se usa silicio?",
+      "definition": "El silicio semiconductor permite modificar la conducción eléctrica.",
+      "formula": "\\sigma=q(n\\mu_n+p\\mu_p)",
+      "application": "La conductividad depende de electrones, huecos y sus movilidades.",
+      "diagram": "carriers",
+      "voiceover": "El silicio es un semiconductor. En el modelo de deriva de bajo campo, la conductividad depende de la carga elemental. También depende de las densidades de electrones y huecos, y sus movilidades.",
+      "file": "EP082_v1.0_01.png",
+      "version": "v1.0",
+      "sha256": "2ce7c8802d5ace2b51c9dfc0d0600ca23e59063b187be319c02260ebed600e02",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 2,
+      "title": "Dopaje: tipos n y p",
+      "definition": "Introducir átomos donadores o aceptores cambia los portadores mayoritarios.",
+      "formula": "n>p\\;\\mathrm{(tipo\\ n)}\\qquad p>n\\;\\mathrm{(tipo\\ p)}",
+      "application": "Fósforo: donador. Boro: aceptor. El material no queda globalmente cargado.",
+      "diagram": "doping",
+      "voiceover": "En silicio, el fósforo dona electrones. El boro favorece los huecos. Los iones fijos compensan las cargas de los portadores en regiones homogéneas.",
+      "file": "EP082_v1.0_02.png",
+      "version": "v1.0",
+      "sha256": "97e54466aa884f07f46809dcdce9304988cfe30b1914b9c4ec6469e9ed2f20e2",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 3,
+      "title": "Del cristal a la oblea",
+      "definition": "En CMOS de silicio se emplean típicamente obleas de silicio monocristalino.",
+      "formula": "D=300\\;\\mathrm{mm}\\quad A=\\pi(150)^2",
+      "application": "Área circular ideal ≈ 70 686 mm². El área útil real es menor.",
+      "diagram": "wafer",
+      "voiceover": "En CMOS de silicio, se obtienen lingotes monocristalinos. Se cortan y pulen las obleas. El diámetro de esta oblea es trescientos milímetros. El área ideal es cercana a setenta mil seiscientos ochenta y seis milímetros cuadrados. El área útil es menor. Existen obleas de otros materiales y estructuras.",
+      "file": "EP082_v1.1_03.png",
+      "version": "v1.1",
+      "sha256": "afdb6e78f8a060fa59e9d725d19e5a0f65306c3f7642d2119d9b70ff61e50a51",
+      "audit_resolution": "Definición y voz acotan oblea monocristalina a CMOS de silicio típico, sin universalizar."
+    },
+    {
+      "scene": 4,
+      "title": "Construí patrones por capas",
+      "definition": "La fabricación alterna deposición, litografía, grabado y otros procesos.",
+      "formula": "",
+      "application": "Esquema simplificado: cada capa puede requerir varias operaciones y máscaras.",
+      "diagram": "process",
+      "voiceover": "Se depositan películas, se transfiere un patrón con litografía y se graba o modifica el material. Según la etapa se implantan dopantes. El proceso se repite y se mide.",
+      "file": "EP082_v1.0_04.png",
+      "version": "v1.0",
+      "sha256": "523e36d0f862051d157fc6fec6a13dfa4f562b4375d47e7a11e4946b53ce5f01",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 5,
+      "title": "Conectá los transistores",
+      "definition": "Las interconexiones metálicas y vías conectan dispositivos en el circuito.",
+      "formula": "",
+      "application": "Las capas de metal se separan por aislantes y se enlazan mediante vías.",
+      "diagram": "metal",
+      "voiceover": "Las capas metálicas se separan por aislantes y se conectan mediante vías verticales. Este corte de interconexiones es simplificado. No detalla los contactos a transistores.",
+      "file": "EP082_v1.1_05.png",
+      "version": "v1.1",
+      "sha256": "b62ef093b134de38c0118bb50a63a05342696eb5e4d1e106405a62cc38f777a0",
+      "audit_resolution": "Panel rotulado corte BEOL simplificado; contactos a dispositivos no detallados, narración coherente."
+    },
+    {
+      "scene": 6,
+      "title": "De la oblea al encapsulado",
+      "definition": "Los dies se separan, se encapsulan y se someten a pruebas.",
+      "formula": "Y=\\frac{N_{buenos}}{N_{evaluados}}\\times100\\%",
+      "application": "Ejemplo hipotético: 90 dies válidos de 100 evaluados → rendimiento 90 %.",
+      "diagram": "package",
+      "voiceover": "Se prueban los circuitos en la oblea, se separan y encapsulan. Hay pruebas posteriores. Si noventa de cien circuitos evaluados son válidos, el rendimiento de esa etapa es noventa por ciento.",
+      "file": "EP082_v1.0_06.png",
+      "version": "v1.0",
+      "sha256": "dc47ecfa1469504da3419b5ee471b588364607c7336ccd7145521bdb6eb89c4e",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    }
+  ],
+  "title": "DEL SILICIO AL MICROCHIP"
+}

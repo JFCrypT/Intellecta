@@ -1,0 +1,2 @@
+PASS imágenes hash y pixel exactos: 6
+PASS: límites [Decimal('0.2'), Decimal('0.0'), Decimal('0.4'), Decimal('0.2')] holgura radial 0.1; error hipotético -0.2; Cmin=0 no garantiza ajuste.

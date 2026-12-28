@@ -1,0 +1,127 @@
+{
+  "status": "APPROVED_EXACT",
+  "version": "v1.1",
+  "approval": "28/12/2026 00:40 AR. Aprobación explícita de los diez ciclos v1.1.",
+  "frames": [
+    {
+      "id": "EP082",
+      "scene": 1,
+      "title": "¿Por qué se usa silicio?",
+      "file": "EP082_v1.0_01.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP082_v1.0_01.png",
+      "original_sha256": "2ce7c8802d5ace2b51c9dfc0d0600ca23e59063b187be319c02260ebed600e02",
+      "sha256": "2ce7c8802d5ace2b51c9dfc0d0600ca23e59063b187be319c02260ebed600e02",
+      "revised_sha256": "2ce7c8802d5ace2b51c9dfc0d0600ca23e59063b187be319c02260ebed600e02",
+      "bytes": 164068,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "Sze, Li y Ng, Physics of Semiconductor Devices, 4.ª ed., cap. 1 extracto editorial completo; §1.4 y §1.5.2 Resistivity and Hall Effect, fórmula de deriva y conductividad — https://catalogimages.wiley.com/images/db/pdf/9781119429111.excerpt.pdf#page=1 | MIT 6.012, Fonstad, 2009, Lecture 1 diap. 7–13 (dopantes, neutralidad); diap. 18–21 (deriva y conductividad) — https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/a37c73e7fcff4bcb5c5f1177e12d0891_MIT6_012F09_lec01.pdf"
+    },
+    {
+      "id": "EP082",
+      "scene": 2,
+      "title": "Dopaje: tipos n y p",
+      "file": "EP082_v1.0_02.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP082_v1.0_02.png",
+      "original_sha256": "97e54466aa884f07f46809dcdce9304988cfe30b1914b9c4ec6469e9ed2f20e2",
+      "sha256": "97e54466aa884f07f46809dcdce9304988cfe30b1914b9c4ec6469e9ed2f20e2",
+      "revised_sha256": "97e54466aa884f07f46809dcdce9304988cfe30b1914b9c4ec6469e9ed2f20e2",
+      "bytes": 156362,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "Sze, Li y Ng, Physics of Semiconductor Devices, 4.ª ed., cap. 1 extracto editorial completo; §1.4 y §1.5.2 Resistivity and Hall Effect, fórmula de deriva y conductividad — https://catalogimages.wiley.com/images/db/pdf/9781119429111.excerpt.pdf#page=1 | MIT 6.012, Fonstad, 2009, Lecture 1 diap. 7–13 (dopantes, neutralidad); diap. 18–21 (deriva y conductividad) — https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/a37c73e7fcff4bcb5c5f1177e12d0891_MIT6_012F09_lec01.pdf"
+    },
+    {
+      "id": "EP082",
+      "scene": 3,
+      "title": "Del cristal a la oblea",
+      "file": "EP082_v1.1_03.png",
+      "version": "v1.1",
+      "changed": true,
+      "original_file": "EP082_v1.0_03.png",
+      "original_sha256": "6d36ff6ad8a69c5bcf40c3a6faf755b85c11ba6ca4d569f1ec4207dcf0b25f03",
+      "sha256": "afdb6e78f8a060fa59e9d725d19e5a0f65306c3f7642d2119d9b70ff61e50a51",
+      "revised_sha256": "afdb6e78f8a060fa59e9d725d19e5a0f65306c3f7642d2119d9b70ff61e50a51",
+      "bytes": 145162,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "MATIZ",
+      "resolution": "Definición y voz acotan oblea monocristalina a CMOS de silicio típico, sin universalizar.",
+      "source_sections": "Intel Tech101 Explaining Common Chip Terms, Wafers Become Dies / Process Nodes and PDKs / Yield and PPA — https://www.intel.com/content/www/us/en/newsroom/tech101/explaining-common-chip-terms.html | ASML Six crucial steps in semiconductor manufacturing, Deposition/Photoresist coating/Lithography/Etch/Ion implantation/Packaging — https://www.asml.com/en/company/stories/2021/semiconductor-manufacturing-process-steps"
+    },
+    {
+      "id": "EP082",
+      "scene": 4,
+      "title": "Construí patrones por capas",
+      "file": "EP082_v1.0_04.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP082_v1.0_04.png",
+      "original_sha256": "523e36d0f862051d157fc6fec6a13dfa4f562b4375d47e7a11e4946b53ce5f01",
+      "sha256": "523e36d0f862051d157fc6fec6a13dfa4f562b4375d47e7a11e4946b53ce5f01",
+      "revised_sha256": "523e36d0f862051d157fc6fec6a13dfa4f562b4375d47e7a11e4946b53ce5f01",
+      "bytes": 159587,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "ASML Six crucial steps in semiconductor manufacturing, Deposition/Photoresist coating/Lithography/Etch/Ion implantation/Packaging — https://www.asml.com/en/company/stories/2021/semiconductor-manufacturing-process-steps | ASML How microchips are made, Tiny skyscrapers: capas superpuestas e interconectadas — https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made"
+    },
+    {
+      "id": "EP082",
+      "scene": 5,
+      "title": "Conectá los transistores",
+      "file": "EP082_v1.1_05.png",
+      "version": "v1.1",
+      "changed": true,
+      "original_file": "EP082_v1.0_05.png",
+      "original_sha256": "17f9a2c5bede39d08f67846eeb97e1846f1ba9928febb9c6c5240859a60aa1ec",
+      "sha256": "b62ef093b134de38c0118bb50a63a05342696eb5e4d1e106405a62cc38f777a0",
+      "revised_sha256": "b62ef093b134de38c0118bb50a63a05342696eb5e4d1e106405a62cc38f777a0",
+      "bytes": 119232,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "MATIZ",
+      "resolution": "Panel rotulado corte BEOL simplificado; contactos a dispositivos no detallados, narración coherente.",
+      "source_sections": "ASML How microchips are made, Tiny skyscrapers: capas superpuestas e interconectadas — https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made | imec A view on the logic technology roadmap, FinFETs at the front-end-of-line; estructura 3 caras y canal corto; FEOL/MOL/BEOL — https://www.imec-int.com/en/articles/view-logic-technology-roadmap | Intel Tech101 Explaining Common Chip Terms, Wafers Become Dies / Process Nodes and PDKs / Yield and PPA — https://www.intel.com/content/www/us/en/newsroom/tech101/explaining-common-chip-terms.html"
+    },
+    {
+      "id": "EP082",
+      "scene": 6,
+      "title": "De la oblea al encapsulado",
+      "file": "EP082_v1.0_06.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP082_v1.0_06.png",
+      "original_sha256": "dc47ecfa1469504da3419b5ee471b588364607c7336ccd7145521bdb6eb89c4e",
+      "sha256": "dc47ecfa1469504da3419b5ee471b588364607c7336ccd7145521bdb6eb89c4e",
+      "revised_sha256": "dc47ecfa1469504da3419b5ee471b588364607c7336ccd7145521bdb6eb89c4e",
+      "bytes": 143794,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "Intel Tech101 Explaining Common Chip Terms, Wafers Become Dies / Process Nodes and PDKs / Yield and PPA — https://www.intel.com/content/www/us/en/newsroom/tech101/explaining-common-chip-terms.html | ASML Six crucial steps in semiconductor manufacturing, Deposition/Photoresist coating/Lithography/Etch/Ion implantation/Packaging — https://www.asml.com/en/company/stories/2021/semiconductor-manufacturing-process-steps"
+    }
+  ]
+}

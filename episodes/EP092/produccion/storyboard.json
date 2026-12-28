@@ -1,0 +1,59 @@
+{
+  "episode": "EP092",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "title": "¿Qué dibuja el modo XY?",
+      "definition": "En modo XY cada eje recibe la tensión de un canal, en lugar de representar el tiempo.",
+      "formula": "x=A\\cos(2\\pi f_x t),\\ y=B\\cos(2\\pi f_y t+\\phi)",
+      "application": "Dos señales senoidales producen una curva paramétrica.",
+      "kind": "xy",
+      "voiceover": "El modo equis ye del osciloscopio no usa el tiempo como eje horizontal. Cada entrada controla una coordenada. Dos señales senoidales generan así una curva paramétrica.",
+      "visual": "xy",
+      "scene": 1
+    },
+    {
+      "title": "Misma frecuencia, distinta fase",
+      "definition": "Para amplitudes iguales y frecuencia común, la forma depende del desfase.",
+      "formula": "\\phi=0,\\ \\pi/2,\\ \\pi",
+      "application": "En ejes con igual escala: recta, círculo, recta inversa.",
+      "kind": "phases",
+      "voiceover": "Con igual frecuencia, amplitud y escala, el desfase cambia la forma. Fase cero da una recta ascendente. Noventa grados da un círculo y ciento ochenta da una recta descendente.",
+      "visual": "phases",
+      "scene": 2
+    },
+    {
+      "title": "Desfase a partir de la elipse",
+      "definition": "Traza centrada y frecuencias iguales: el cociente |y₀|/B del corte vertical da |sin φ|.",
+      "formula": "|\\sin\\phi|=|y_0|/B",
+      "application": "B=2 V, |y₀|=1 V → |sin φ|=0,5; fase principal 30°, ambigua.",
+      "kind": "ellipse",
+      "voiceover": "Con traza centrada y frecuencias iguales, mirá el corte vertical en equis igual a cero. Dividí el módulo del corte por la amplitud vertical. Con uno sobre dos obtenemos la mitad. El ángulo principal es treinta grados. Ese cociente no identifica por sí solo el signo ni el cuadrante.",
+      "visual": "ellipse",
+      "scene": 3
+    },
+    {
+      "title": "Razones de frecuencia",
+      "definition": "Si las frecuencias positivas tienen razón racional exacta p/q, con p,q coprimos, la curva cierra.",
+      "formula": "f_x/f_y=p/q,\\quad T_0=p/f_x=q/f_y",
+      "application": "100 y 150 Hz: razón 2:3; período común 20 ms.",
+      "kind": "ratios",
+      "voiceover": "La curva cierra si las frecuencias positivas tienen razón racional. Escribimos esa razón con enteros coprimos. Cien y ciento cincuenta hertz tienen razón dos a tres. El período común es veinte milisegundos.",
+      "visual": "ratios",
+      "scene": 4
+    },
+    {
+      "title": "Probalo con Python",
+      "definition": "Generá ambos canales y graficá y contra x; aspect igual evita deformación.",
+      "formula": "",
+      "application": "Verificá con una razón 2:3. Cambiá la fase y las frecuencias.",
+      "kind": "lisscode",
+      "voiceover": "El código genera dos señales con esas frecuencias. Una entrada se grafica contra la otra. Usá la misma escala en ambos ejes. Cambiá la fase para explorar otras formas. Es una simulación, no una medición.",
+      "visual": "lisscode",
+      "scene": 5
+    }
+  ],
+  "title": "FIGURAS DE LISSAJOUS"
+}

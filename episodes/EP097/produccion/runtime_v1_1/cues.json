@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "Modular consiste en cambiar un parámetro de una portadora en función de los datos.",
+    "spoken": "Modular consiste en cambiar un parámetro de una portadora en función de los datos."
+  },
+  {
+    "scene": 1,
+    "text": "El modulador combina la señal de información con la portadora local.",
+    "spoken": "El modulador combina la señal de información con la portadora local."
+  },
+  {
+    "scene": 1,
+    "text": "Después transmite la señal modulada por el canal.",
+    "spoken": "Después transmite la señal modulada por el canal."
+  },
+  {
+    "scene": 2,
+    "text": "En la modulación por amplitud, los símbolos se distinguen por el nivel de la portadora.",
+    "spoken": "En la modulación por amplitud, los símbolos se distinguen por el nivel de la portadora."
+  },
+  {
+    "scene": 2,
+    "text": "Un caso binario enciende la portadora para uno y la suprime para cero.",
+    "spoken": "Un caso binario enciende la portadora para uno y la suprime para cero."
+  },
+  {
+    "scene": 3,
+    "text": "En la modulación por frecuencia, elegimos una frecuencia durante cada intervalo de símbolo.",
+    "spoken": "En la modulación por frecuencia, elegimos una frecuencia durante cada intervalo de símbolo."
+  },
+  {
+    "scene": 3,
+    "text": "En el ejemplo hay dos o cuatro kilohertz, con igual amplitud.",
+    "spoken": "En el ejemplo hay dos o cuatro kilohertz, con igual amplitud."
+  },
+  {
+    "scene": 3,
+    "text": "La fase depende de cómo implementemos la señal.",
+    "spoken": "La fase depende de cómo implementemos la señal."
+  },
+  {
+    "scene": 3,
+    "text": "Acá usamos ciclos enteros y mantenemos continuidad.",
+    "spoken": "Acá usamos ciclos enteros y mantenemos continuidad."
+  },
+  {
+    "scene": 4,
+    "text": "En la modulación por fase, cada símbolo selecciona un ángulo.",
+    "spoken": "En la modulación por fase, cada símbolo selecciona un ángulo."
+  },
+  {
+    "scene": 4,
+    "text": "Cero usa fase cero y uno usa ciento ochenta grados.",
+    "spoken": "Cero usa fase cero y uno usa ciento ochenta grados."
+  },
+  {
+    "scene": 4,
+    "text": "La amplitud y frecuencia permanecen constantes.",
+    "spoken": "La amplitud y frecuencia permanecen constantes."
+  },
+  {
+    "scene": 5,
+    "text": "El receptor demodula la señal, decide qué símbolo recibió y recupera sus bits.",
+    "spoken": "El receptor demodula la señal, decide qué símbolo recibió y recupera sus bits."
+  },
+  {
+    "scene": 5,
+    "text": "La separación entre estados y las condiciones del canal influyen en los errores.",
+    "spoken": "La separación entre estados y las condiciones del canal influyen en los errores."
+  }
+]

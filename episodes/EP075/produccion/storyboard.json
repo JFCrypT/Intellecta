@@ -1,0 +1,62 @@
+{
+  "episode": "EP075",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 80,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Cómo pasa un circuito a PCB?",
+      "definition": "El esquemático define conexiones; la PCB materializa esas redes en cobre.",
+      "formula": "",
+      "application": "Ejemplo didáctico: indicador LED pasivo de 5 V. No se fabricó ni midió una placa.",
+      "voiceover": "El esquemático define las conexiones. La PCB las materializa en pistas de cobre. Seguimos un indicador LED alimentado a cinco volts. El esquema es conceptual; no fabricamos una placa.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 2,
+      "title": "Definí las conexiones",
+      "definition": "J1 alimenta la resistencia R1 y el LED D1 conectados en serie.",
+      "formula": "I=(V_{CC}-V_F)/R",
+      "application": "5 V, Vf=2 V supuesto, 330 Ω: I=9,09 mA; PR=27,27 mW. Validá datasheet.",
+      "voiceover": "El pin uno alimenta la resistencia de trescientos treinta ohms y el LED vuelve a tierra. Con caída supuesta de dos volts, estimamos nueve coma cero nueve miliamperes y veintisiete coma veintisiete miliwatts de disipación. Verificá las fichas técnicas reales.",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 3,
+      "title": "Símbolos y footprints",
+      "definition": "Un símbolo describe función y pines; un footprint define huellas físicas.",
+      "formula": "",
+      "application": "Asigná footprints desde esquemático. J1: 2,54 mm; R1 axial; LED THT de 5 mm.",
+      "voiceover": "El símbolo representa la función y los pines. El footprint define huellas físicas y dimensiones. Asigná los encapsulados desde el esquemático y controlá las reglas eléctricas antes de actualizar la PCB.",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 4,
+      "title": "Ubicá y ruteá la placa",
+      "definition": "Las conexiones se implementan como pistas y planos de cobre según sus redes.",
+      "formula": "",
+      "application": "Ruteo ilustrativo: VCC, unión R1–D1 y GND. Verificá polaridad y distancias.",
+      "voiceover": "Ubicamos los componentes y el contorno; unimos las redes correspondientes. Anchos y aislamiento dependen de la corriente y capacidad de fabricación.",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 5,
+      "title": "Comprobaciones ERC y DRC",
+      "definition": "ERC revisa reglas eléctricas del esquema; DRC, reglas físicas y conectividad de PCB.",
+      "formula": "",
+      "application": "No garantizan funcionamiento eléctrico. Contrastá con cálculos y datasheets.",
+      "voiceover": "ERC revisa conexiones eléctricas. DRC revisa reglas físicas, distancias, cortos y conexiones faltantes. Ninguno garantiza por sí solo el funcionamiento del circuito.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 6,
+      "title": "Exportá archivos de fabricación",
+      "definition": "Gerber describe las capas; los archivos de perforación describen los agujeros.",
+      "formula": "",
+      "application": "KiCad: Plot → Gerber, Generate Drill Files; inspeccioná archivos con GerbView.",
+      "voiceover": "Generá Gerber de cobre, máscara, serigrafía y contorno según las capas necesarias. Generá los archivos de perforación e inspeccionalos. Fabricar es una etapa posterior.",
+      "frame_version": "v1.0"
+    }
+  ]
+}

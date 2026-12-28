@@ -1,0 +1,62 @@
+[
+  {
+    "scene": 1,
+    "text": "Convertimos pregunta y fragmentos a vectores de un mismo espacio.",
+    "spoken": "Convertimos pregunta y fragmentos a vectores de un mismo espacio."
+  },
+  {
+    "scene": 1,
+    "text": "En este ejemplo los vectores son manuales, para comprobar los cálculos.",
+    "spoken": "En este ejemplo los vectores son manuales, para comprobar los cálculos."
+  },
+  {
+    "scene": 2,
+    "text": "La similitud mide el coseno del ángulo entre vectores no nulos.",
+    "spoken": "La similitud mide el coseno del ángulo entre vectores no nulos."
+  },
+  {
+    "scene": 2,
+    "text": "El producto interno es tres, las normas raíz de dos y raíz de cinco.",
+    "spoken": "El producto interno es tres, las normas raíz de dos y raíz de cinco."
+  },
+  {
+    "scene": 2,
+    "text": "Dividimos tres por raíz de diez, cerca de cero coma nueve cuatro nueve.",
+    "spoken": "Dividimos tres por raíz de diez, cerca de cero coma nueve cuatro nueve."
+  },
+  {
+    "scene": 2,
+    "text": "No es una probabilidad.",
+    "spoken": "No es una probabilidad."
+  },
+  {
+    "scene": 3,
+    "text": "El segundo coseno vale cerca de cero coma tres uno seis, el tercero vale cero.",
+    "spoken": "El segundo coseno vale cerca de cero coma tres uno seis, el tercero vale cero."
+  },
+  {
+    "scene": 3,
+    "text": "Seleccionamos los dos mejores. El segundo no responde la consulta.",
+    "spoken": "Seleccionamos los dos mejores. El segundo no responde la consulta."
+  },
+  {
+    "scene": 4,
+    "text": "En Python, normalizamos las filas y la consulta para calcular sus productos.",
+    "spoken": "En Paiton, normalizamos las filas y la consulta para calcular sus productos."
+  },
+  {
+    "scene": 4,
+    "text": "Ordenamos las puntuaciones. La búsqueda aproximada requiere evaluar su exactitud.",
+    "spoken": "Ordenamos las puntuaciones. La búsqueda aproximada requiere evaluar su exactitud."
+  },
+  {
+    "scene": 5,
+    "text": "Solo un documento es relevante y lo recuperamos. El recall vale uno.",
+    "spoken": "Solo un documento es relevante y lo recuperamos. El ricol vale uno."
+  },
+  {
+    "scene": 5,
+    "text": "Uno de los dos recuperados es relevante. La precisión vale cero coma cinco.",
+    "spoken": "Uno de los dos recuperados es relevante. La precisión vale cero coma cinco."
+  }
+]

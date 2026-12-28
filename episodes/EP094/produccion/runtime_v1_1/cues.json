@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 1,
+    "text": "No guardamos contraseñas en claro ni cifradas de forma reversible.",
+    "spoken": "No guardamos contraseñas en claro ni cifradas de forma reversible."
+  },
+  {
+    "scene": 1,
+    "text": "Usamos una derivación especializada con costo configurable, como Argon2id.",
+    "spoken": "Usamos una derivación especializada con costo configurable, como Argon dos i de."
+  },
+  {
+    "scene": 2,
+    "text": "Generamos un salt aleatorio distinto en cada nuevo registro de contraseña.",
+    "spoken": "Generamos un salt aleatorio distinto en cada nuevo registro de contraseña."
+  },
+  {
+    "scene": 2,
+    "text": "Se conserva el salt y se reutiliza al verificar.",
+    "spoken": "Se conserva el salt y se reutiliza al verificar."
+  },
+  {
+    "scene": 2,
+    "text": "No es secreto ni sustituye una contraseña fuerte.",
+    "spoken": "No es secreto ni sustituye una contraseña fuerte."
+  },
+  {
+    "scene": 3,
+    "text": "La segunda recomendación del RFC nueve mil ciento seis usa sesenta y cuatro mebibytes.",
+    "spoken": "La segunda recomendación del erre efe ce nueve mil ciento seis usa sesenta y cuatro mebibytes."
+  },
+  {
+    "scene": 3,
+    "text": "Tres pasadas, cuatro vías, salt de dieciséis bytes y resultado de treinta y dos bytes.",
+    "spoken": "Tres pasadas, cuatro vías, salt de dieciséis baits y resultado de treinta y dos baits."
+  },
+  {
+    "scene": 3,
+    "text": "Hay que ajustar el costo a recursos y políticas.",
+    "spoken": "Hay que ajustar el costo a recursos y políticas."
+  },
+  {
+    "scene": 4,
+    "text": "El ejemplo en Python usa la biblioteca cryptography desde la versión cuarenta y cinco.",
+    "spoken": "El ejemplo en Paiton usa la biblioteca cripto grafi desde la versión cuarenta y cinco."
+  },
+  {
+    "scene": 4,
+    "text": "Guardamos el formato PHC con parámetros, salt y resultado, nunca la contraseña.",
+    "spoken": "Guardamos el formato pe hache ce con parámetros, salt y resultado, nunca la contraseña."
+  },
+  {
+    "scene": 5,
+    "text": "La biblioteca reutiliza los parámetros del registro y verifica el valor presentado.",
+    "spoken": "La biblioteca reutiliza los parámetros del registro y verifica el valor presentado."
+  },
+  {
+    "scene": 5,
+    "text": "Si no coincide, se rechaza sin revelar detalles.",
+    "spoken": "Si no coincide, se rechaza sin revelar detalles."
+  },
+  {
+    "scene": 5,
+    "text": "Limitamos intentos y protegemos comunicaciones y recuperación de cuenta.",
+    "spoken": "Limitamos intentos y protegemos comunicaciones y recuperación de cuenta."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "Una herramienta es una función externa. El modelo propone una llamada estructurada.",
+    "spoken": "Una herramienta es una función externa. El modelo propone una llamada estructurada."
+  },
+  {
+    "scene": 1,
+    "text": "Es la aplicación la que valida y ejecuta la función, no el modelo por sí solo.",
+    "spoken": "Es la aplicación la que valida y ejecuta la función, no el modelo por sí solo."
+  },
+  {
+    "scene": 2,
+    "text": "La imagen muestra una llamada en formato JSON, no un esquema.",
+    "spoken": "La imagen muestra una llamada en formato yeison, no un esquema."
+  },
+  {
+    "scene": 2,
+    "text": "El contrato requiere un identificador de tipo cadena, restringido a ese uno, sin argumentos extra.",
+    "spoken": "El contrato requiere un identificador de tipo cadena, restringido a ese uno, sin argumentos extra."
+  },
+  {
+    "scene": 2,
+    "text": "El entorno comprueba los argumentos, la herramienta y los permisos antes de ejecutar.",
+    "spoken": "El entorno comprueba los argumentos, la herramienta y los permisos antes de ejecutar."
+  },
+  {
+    "scene": 3,
+    "text": "La función local simula un sensor. Para otro identificador devuelve un error.",
+    "spoken": "La función local simula un sensor. Para otro identificador devuelve un error."
+  },
+  {
+    "scene": 3,
+    "text": "En un sistema real, la aplicación verifica previamente el esquema y los permisos.",
+    "spoken": "En un sistema real, la aplicación verifica previamente el esquema y los permisos."
+  },
+  {
+    "scene": 4,
+    "text": "Después de leer las muestras ejecutamos otra operación: calcular la media.",
+    "spoken": "Después de leer las muestras ejecutamos otra operación: calcular la media."
+  },
+  {
+    "scene": 4,
+    "text": "Con veintidós, veinticuatro y veintiséis obtenemos veinticuatro grados Celsius.",
+    "spoken": "Con veintidós, veinticuatro y veintiséis obtenemos veinticuatro grados Celsius."
+  },
+  {
+    "scene": 4,
+    "text": "Si la lista está vacía la función devuelve un error, no inventa un valor.",
+    "spoken": "Si la lista está vacía la función devuelve un error, no inventa un valor."
+  },
+  {
+    "scene": 5,
+    "text": "Los errores también son observaciones. El agente puede corregir la llamada bajo límites.",
+    "spoken": "Los errores también son observaciones. El agente puede corregir la llamada bajo límites."
+  },
+  {
+    "scene": 5,
+    "text": "No se debe ejecutar ninguna acción fuera de los permisos autorizados.",
+    "spoken": "No se debe ejecutar ninguna acción fuera de los permisos autorizados."
+  },
+  {
+    "scene": 6,
+    "text": "El registro vincula cada llamada con sus resultados.",
+    "spoken": "El registro vincula cada llamada con sus resultados."
+  },
+  {
+    "scene": 6,
+    "text": "Un texto no prueba ejecución. Hace falta la respuesta del entorno y su verificación.",
+    "spoken": "Un texto no prueba ejecución. Hace falta la respuesta del entorno y su verificación."
+  }
+]

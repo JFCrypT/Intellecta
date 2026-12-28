@@ -1,0 +1,62 @@
+{
+  "episode": "EP073",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 80,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Qué hay dentro de un equipo?",
+      "definition": "Un sistema embebido ejecuta una función concreta dentro de otro equipo.",
+      "formula": "",
+      "application": "Elegí la plataforma según tiempo de respuesta, consumo, memoria y periféricos.",
+      "voiceover": "Un sistema embebido cumple una función específica dentro de otro equipo, como un termómetro o un controlador. La alimentación suministra energía; no es la salida del flujo de datos.",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 2,
+      "title": "CPU, MCU y SBC",
+      "definition": "Una MCU integra CPU, memoria y periféricos. Una SBC es una computadora en una placa.",
+      "formula": "",
+      "application": "CPU = unidad de procesamiento; MCU = microcontrolador; SBC = computadora de placa única.",
+      "voiceover": "La CPU ejecuta instrucciones. Un microcontrolador integra CPU, memoria y periféricos. Una computadora de placa única reúne un sistema capaz de ejecutar un sistema operativo.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 3,
+      "title": "Arduino UNO R3",
+      "definition": "Placa con ATmega328P AVR de 8 bits, reloj de 16 MHz y lógica de 5 V.",
+      "formula": "",
+      "application": "14 E/S digitales, 6 entradas analógicas, 32 KB Flash y 2 KB SRAM.",
+      "voiceover": "Arduino UNO R3 usa un ATmega trescientos veintiocho P, de ocho bits y dieciséis megahertz. Catorce pines digitales, seis analógicos, treinta y dos kilobytes de Flash y dos de SRAM.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 4,
+      "title": "ESP32 DevKitC",
+      "definition": "Ejemplo clásico: ESP32-WROOM-32, doble núcleo Xtensa a hasta 240 MHz.",
+      "formula": "",
+      "application": "Wi-Fi, Bluetooth, ADC 12 bits nominales, lógica 3,3 V. Módulo clásico: NRND.",
+      "voiceover": "ESP32 DevKitC clásico incorpora dos núcleos, conectividad inalámbrica y lógica de tres coma tres volts. El módulo WROOM treinta y dos no se recomienda para diseños nuevos. No extrapoles a toda la familia.",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 5,
+      "title": "Raspberry Pi 5",
+      "definition": "SBC: BCM2712, cuatro Cortex-A76 de 64 bits a 2,4 GHz.",
+      "formula": "",
+      "application": "Ejecuta Linux; GPIO de 3,3 V. Para medir tensión analógica, agregá un ADC externo.",
+      "voiceover": "Raspberry Pi cinco tiene cuatro núcleos de sesenta y cuatro bits, a dos coma cuatro gigahertz. Ejecuta Linux, usa lógica de tres coma tres volts y necesita un ADC externo para medir tensión.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 6,
+      "title": "¿Cuál elegir?",
+      "definition": "La arquitectura y los requisitos del proyecto pesan más que comparar solo MHz.",
+      "formula": "",
+      "application": "UNO: lazo simple. ESP32: nodo conectado. Pi 5: interfaz gráfica y procesamiento.",
+      "voiceover": "UNO para un lazo simple; ESP32 para un nodo conectado; Raspberry Pi para interfaz y procesamiento. Elegí por tus requisitos, no solo frecuencia. Linux general no garantiza tiempo real estricto.",
+      "frame_version": "v1.0"
+    }
+  ]
+}

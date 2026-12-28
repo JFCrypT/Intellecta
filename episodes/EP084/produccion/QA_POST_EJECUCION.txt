@@ -1,0 +1,2 @@
+PASS imágenes hash y pixel exactos: 6
+PASS condición región lineal, corriente convencional D→S, electrones S→D; VDS=0 sin corriente neta ideal.

@@ -1,0 +1,87 @@
+[
+  {
+    "scene": 1,
+    "text": "Una constelación representa cada símbolo mediante dos coordenadas: en fase y en cuadratura.",
+    "spoken": "Una constelación representa cada símbolo mediante dos coordenadas: en fase y en cuadratura."
+  },
+  {
+    "scene": 1,
+    "text": "Podemos escribirlas como las partes real e imaginaria de un número complejo.",
+    "spoken": "Podemos escribirlas como las partes real e imaginaria de un número complejo."
+  },
+  {
+    "scene": 1,
+    "text": "Un símbolo puede representar varios bits.",
+    "spoken": "Un símbolo puede representar varios bits."
+  },
+  {
+    "scene": 2,
+    "text": "Con cuatro fases distintas y amplitud constante, cada símbolo lleva dos bits.",
+    "spoken": "Con cuatro fases distintas y amplitud constante, cada símbolo lleva dos bits."
+  },
+  {
+    "scene": 2,
+    "text": "Estos cuatro puntos tienen energía unitaria.",
+    "spoken": "Estos cuatro puntos tienen energía unitaria."
+  },
+  {
+    "scene": 2,
+    "text": "El código Gray asigna etiquetas vecinas que difieren en un solo bit.",
+    "spoken": "El código Gray asigna etiquetas vecinas que difieren en un solo bit."
+  },
+  {
+    "scene": 3,
+    "text": "Con dieciséis puntos en cuadrícula, cada símbolo representa cuatro bits.",
+    "spoken": "Con dieciséis puntos en cuadrícula, cada símbolo representa cuatro bits."
+  },
+  {
+    "scene": 3,
+    "text": "Usamos cuatro niveles por eje.",
+    "spoken": "Usamos cuatro niveles por eje."
+  },
+  {
+    "scene": 3,
+    "text": "Dividimos por raíz de diez para normalizar la energía media a uno.",
+    "spoken": "Dividimos por raíz de diez para normalizar la energía media a uno."
+  },
+  {
+    "scene": 3,
+    "text": "Las etiquetas por eje siguen el orden Gray que ves en pantalla.",
+    "spoken": "Las etiquetas por eje siguen el orden Gray que ves en pantalla."
+  },
+  {
+    "scene": 4,
+    "text": "La tasa binaria bruta es la tasa de símbolos por la cantidad de bits por símbolo.",
+    "spoken": "La tasa binaria bruta es la tasa de símbolos por la cantidad de bits por símbolo."
+  },
+  {
+    "scene": 4,
+    "text": "Con un millón de símbolos por segundo, obtenemos dos millones de bits.",
+    "spoken": "Con un millón de símbolos por segundo, obtenemos dos millones de bits."
+  },
+  {
+    "scene": 4,
+    "text": "En dieciséis estados, cuatro millones de bits por segundo.",
+    "spoken": "En dieciséis estados, cuatro millones de bits por segundo."
+  },
+  {
+    "scene": 4,
+    "text": "No contamos sobrecarga ni codificación adicional.",
+    "spoken": "No contamos sobrecarga ni codificación adicional."
+  },
+  {
+    "scene": 5,
+    "text": "A igual energía media de símbolo, los dieciséis puntos tienen menor distancia mínima.",
+    "spoken": "A igual energía media de símbolo, los dieciséis puntos tienen menor distancia mínima."
+  },
+  {
+    "scene": 5,
+    "text": "Eso no garantiza igual tasa de error, ni igual ancho de banda.",
+    "spoken": "Eso no garantiza igual tasa de error, ni igual ancho de banda."
+  },
+  {
+    "scene": 5,
+    "text": "Ahora podemos comparar ambas opciones bajo ruido.",
+    "spoken": "Ahora podemos comparar ambas opciones bajo ruido."
+  }
+]

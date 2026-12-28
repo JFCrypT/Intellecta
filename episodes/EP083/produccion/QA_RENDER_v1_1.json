@@ -1,0 +1,127 @@
+{
+  "status": "APPROVED_EXACT",
+  "version": "v1.1",
+  "approval": "28/12/2026 00:40 AR. Aprobación explícita de los diez ciclos v1.1.",
+  "frames": [
+    {
+      "id": "EP083",
+      "scene": 1,
+      "title": "Imprimir a escala nanométrica",
+      "file": "EP083_v1.1_01.png",
+      "version": "v1.1",
+      "changed": true,
+      "original_file": "EP083_v1.0_01.png",
+      "original_sha256": "544ea243998132724d928f7964f1e7a097fcf52b03f9d8ac60a54c73564e3e99",
+      "sha256": "69e012cba68db4cb15b232fd523ba5dbe5fcf08a211b5e515d90e27537382682",
+      "revised_sha256": "69e012cba68db4cb15b232fd523ba5dbe5fcf08a211b5e515d90e27537382682",
+      "bytes": 131925,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "MATIZ",
+      "resolution": "Rótulo DUV por transmisión; guion distingue óptica reflectiva EUV.",
+      "source_sections": "ASML Six crucial steps in semiconductor manufacturing, Deposition/Photoresist coating/Lithography/Etch/Ion implantation/Packaging — https://www.asml.com/en/company/stories/2021/semiconductor-manufacturing-process-steps | ASML Lenses & mirrors, Numerical aperture / Immersion lithography / EUV needs mirrors / High NA EUV — https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors"
+    },
+    {
+      "id": "EP083",
+      "scene": 2,
+      "title": "De la máscara al material",
+      "file": "EP083_v1.0_02.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP083_v1.0_02.png",
+      "original_sha256": "bd289551ee470df5cba67c20608094a9da96fcab5ab2b62d2daddae41bbb4605",
+      "sha256": "bd289551ee470df5cba67c20608094a9da96fcab5ab2b62d2daddae41bbb4605",
+      "revised_sha256": "bd289551ee470df5cba67c20608094a9da96fcab5ab2b62d2daddae41bbb4605",
+      "bytes": 127508,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "ASML Six crucial steps in semiconductor manufacturing, Deposition/Photoresist coating/Lithography/Etch/Ion implantation/Packaging — https://www.asml.com/en/company/stories/2021/semiconductor-manufacturing-process-steps"
+    },
+    {
+      "id": "EP083",
+      "scene": 3,
+      "title": "DUV: ultravioleta profundo",
+      "file": "EP083_v1.0_03.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP083_v1.0_03.png",
+      "original_sha256": "8c0f34de7faa9ed088fbd9b3a36671d0df15542a9b191740e45b5c439478aac9",
+      "sha256": "8c0f34de7faa9ed088fbd9b3a36671d0df15542a9b191740e45b5c439478aac9",
+      "revised_sha256": "8c0f34de7faa9ed088fbd9b3a36671d0df15542a9b191740e45b5c439478aac9",
+      "bytes": 143002,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "ASML Light & lasers, Lasers and DUV / ArF / EUV — https://www.asml.com/en/technology/lithography-principles/light-and-lasers | ASML Lenses & mirrors, Numerical aperture / Immersion lithography / EUV needs mirrors / High NA EUV — https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors"
+    },
+    {
+      "id": "EP083",
+      "scene": 4,
+      "title": "EUV: ultravioleta extremo",
+      "file": "EP083_v1.0_04.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP083_v1.0_04.png",
+      "original_sha256": "8f9022354ccd21769fea43074c2597486a10e3200a2e0b1d7384bd222fc65160",
+      "sha256": "8f9022354ccd21769fea43074c2597486a10e3200a2e0b1d7384bd222fc65160",
+      "revised_sha256": "8f9022354ccd21769fea43074c2597486a10e3200a2e0b1d7384bd222fc65160",
+      "bytes": 148110,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "ASML Light & lasers, Lasers and DUV / ArF / EUV — https://www.asml.com/en/technology/lithography-principles/light-and-lasers | ASML Lenses & mirrors, Numerical aperture / Immersion lithography / EUV needs mirrors / High NA EUV — https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors | ASML EUV lithography systems, EXE systems y NXE systems: 8 nm/0,55 y 13 nm/0,33 nominales — https://www.asml.com/en/products/euv-lithography-systems"
+    },
+    {
+      "id": "EP083",
+      "scene": 5,
+      "title": "Resolución: criterio de Rayleigh",
+      "file": "EP083_v1.0_05.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP083_v1.0_05.png",
+      "original_sha256": "8e0873b86ea23d27aefdb4292b7b7d1ae327d44b722223df4984f0affc84638a",
+      "sha256": "8e0873b86ea23d27aefdb4292b7b7d1ae327d44b722223df4984f0affc84638a",
+      "revised_sha256": "8e0873b86ea23d27aefdb4292b7b7d1ae327d44b722223df4984f0affc84638a",
+      "bytes": 163932,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "ASML Rayleigh criterion equation, CD, λ, NA, k1; factor depende del proceso — https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion | ASML Lenses & mirrors, Numerical aperture / Immersion lithography / EUV needs mirrors / High NA EUV — https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors"
+    },
+    {
+      "id": "EP083",
+      "scene": 6,
+      "title": "Mayor apertura, menor CD",
+      "file": "EP083_v1.0_06.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP083_v1.0_06.png",
+      "original_sha256": "313b48d6c2eea30a24ab8ba5fb1db66016d058d7eec91ac45c1648bb44bffe36",
+      "sha256": "313b48d6c2eea30a24ab8ba5fb1db66016d058d7eec91ac45c1648bb44bffe36",
+      "revised_sha256": "313b48d6c2eea30a24ab8ba5fb1db66016d058d7eec91ac45c1648bb44bffe36",
+      "bytes": 161932,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "ASML Rayleigh criterion equation, CD, λ, NA, k1; factor depende del proceso — https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion | ASML EUV lithography systems, EXE systems y NXE systems: 8 nm/0,55 y 13 nm/0,33 nominales — https://www.asml.com/en/products/euv-lithography-systems"
+    }
+  ]
+}

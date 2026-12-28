@@ -1,0 +1,3 @@
+¿Cómo coordinás y verificás agentes de IA? Roles, referencia independiente, rechazo de errores y métricas. Una simulación determinista en Python, no benchmark de modelos.
+#Intellecta #AgentesIA #IA #Python #Validación
+Música: Vector de Confianza — Intellecta.

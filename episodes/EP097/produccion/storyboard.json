@@ -1,0 +1,59 @@
+{
+  "episode": "EP097",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "title": "¿Qué significa modular?",
+      "definition": "Los datos de la moduladora cambian parámetros de una portadora.",
+      "formula": "s(t)=A\\cos(2\\pi f_ct+\\phi)",
+      "application": "ASK modifica amplitud; FSK frecuencia; PSK fase.",
+      "kind": "mod",
+      "voiceover": "Modular consiste en cambiar un parámetro de una portadora en función de los datos. El modulador combina la señal de información con la portadora local. Después transmite la señal modulada por el canal.",
+      "visual": "mod",
+      "scene": 1
+    },
+    {
+      "title": "ASK: cambios de amplitud",
+      "definition": "Amplitude Shift Keying asigna una amplitud a cada símbolo.",
+      "formula": "s_b(t)=A_b\\cos(2\\pi f_ct)",
+      "application": "OOK es un caso binario: A₀=0, A₁=A.",
+      "kind": "ask",
+      "voiceover": "En la modulación por amplitud, los símbolos se distinguen por el nivel de la portadora. Un caso binario enciende la portadora para uno y la suprime para cero.",
+      "visual": "ask",
+      "scene": 2
+    },
+    {
+      "title": "FSK: cambios de frecuencia",
+      "definition": "Frequency Shift Keying asigna una frecuencia a cada símbolo.",
+      "formula": "s_b(t)=A\\cos(2\\pi f_b t+\\phi_b)",
+      "application": "Durante cada intervalo Ts: 2 o 4 kHz, amplitud constante.",
+      "kind": "fsk",
+      "voiceover": "En la modulación por frecuencia, elegimos una frecuencia durante cada intervalo de símbolo. En el ejemplo hay dos o cuatro kilohertz, con igual amplitud. La fase depende de cómo implementemos la señal. Acá usamos ciclos enteros y mantenemos continuidad.",
+      "visual": "fsk",
+      "scene": 3
+    },
+    {
+      "title": "PSK: cambios de fase",
+      "definition": "Phase Shift Keying asigna fases discretas a los símbolos.",
+      "formula": "s_b(t)=A\\cos(2\\pi f_ct+\\pi b)",
+      "application": "BPSK: bit 0 → 0°, bit 1 → 180°.",
+      "kind": "psk",
+      "voiceover": "En la modulación por fase, cada símbolo selecciona un ángulo. Cero usa fase cero y uno usa ciento ochenta grados. La amplitud y frecuencia permanecen constantes.",
+      "visual": "psk",
+      "scene": 4
+    },
+    {
+      "title": "De la forma de onda a los bits",
+      "definition": "La demodulación estima el símbolo y después recupera su etiqueta de bits.",
+      "formula": "\\hat b\\in\\{0,1\\}",
+      "application": "La separación entre estados y el canal influyen en los errores.",
+      "kind": "compare",
+      "voiceover": "El receptor demodula la señal, decide qué símbolo recibió y recupera sus bits. La separación entre estados y las condiciones del canal influyen en los errores.",
+      "visual": "compare",
+      "scene": 5
+    }
+  ],
+  "title": "MODULACIÓN DIGITAL: ASK, FSK Y PSK"
+}

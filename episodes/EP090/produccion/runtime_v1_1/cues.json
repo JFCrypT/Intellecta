@@ -1,0 +1,62 @@
+[
+  {
+    "scene": 1,
+    "text": "Un agente ideal consulta el índice y comprueba la evidencia para la pregunta.",
+    "spoken": "Un agente ideal consulta el índice y comprueba la evidencia para la pregunta."
+  },
+  {
+    "scene": 1,
+    "text": "Aquí simulamos solo una decisión mediante una regla, sin modelo generativo.",
+    "spoken": "Aquí simulamos solo una decisión mediante una regla, sin modelo generativo."
+  },
+  {
+    "scene": 2,
+    "text": "Una cita identifica la fuente que debe respaldar una afirmación.",
+    "spoken": "Una cita identifica la fuente que debe respaldar una afirmación."
+  },
+  {
+    "scene": 2,
+    "text": "El documento uno dice que la alarma se activa a treinta y cinco grados Celsius.",
+    "spoken": "El documento uno dice que la alarma se activa a treinta y cinco grados Celsius."
+  },
+  {
+    "scene": 2,
+    "text": "Eso no equivale a un límite absoluto de operación.",
+    "spoken": "Eso no equivale a un límite absoluto de operación."
+  },
+  {
+    "scene": 3,
+    "text": "Si falta evidencia, nos abstenemos o solicitamos otra fuente.",
+    "spoken": "Si falta evidencia, nos abstenemos o solicitamos otra fuente."
+  },
+  {
+    "scene": 3,
+    "text": "El umbral de similitud por sí solo no garantiza respaldo.",
+    "spoken": "El umbral de similitud por sí solo no garantiza respaldo."
+  },
+  {
+    "scene": 4,
+    "text": "La tabla contiene tres hechos ficticios con sus fuentes.",
+    "spoken": "La tabla contiene tres hechos ficticios con sus fuentes."
+  },
+  {
+    "scene": 4,
+    "text": "La regla devuelve el valor si conoce el campo; si no, se abstiene.",
+    "spoken": "La regla devuelve el valor si conoce el campo; si no, se abstiene."
+  },
+  {
+    "scene": 4,
+    "text": "No estamos ejecutando recuperación semántica ni generación.",
+    "spoken": "No estamos ejecutando recuperación semántica ni generación."
+  },
+  {
+    "scene": 5,
+    "text": "Probamos tres consultas y obtenemos tres decisiones correctas, incluida la abstención.",
+    "spoken": "Probamos tres consultas y obtenemos tres decisiones correctas, incluida la abstención."
+  },
+  {
+    "scene": 5,
+    "text": "Es una prueba de lógica, no un benchmark de calidad de un modelo.",
+    "spoken": "Es una prueba de lógica, no un bench mark de calidad de un modelo."
+  }
+]

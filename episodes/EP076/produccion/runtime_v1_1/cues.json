@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 1,
+    "text": "Un agente basado en un modelo de lenguaje añade objetivo, estado, acciones y una política.",
+    "spoken": "Un agente basado en un modelo de lenguaje añade objetivo, estado, acciones y una política."
+  },
+  {
+    "scene": 1,
+    "text": "Puede actuar sobre un entorno y recibir resultados. No todos los agentes necesitan un modelo de lenguaje.",
+    "spoken": "Puede actuar sobre un entorno y recibir resultados. No todos los agentes necesitan un modelo de lenguaje."
+  },
+  {
+    "scene": 2,
+    "text": "Definamos una tarea simulada: calcular la temperatura media y el máximo.",
+    "spoken": "Definamos una tarea simulada: calcular la temperatura media y el máximo."
+  },
+  {
+    "scene": 2,
+    "text": "El informe debe avisar si el máximo supera veinticinco grados Celsius.",
+    "spoken": "El informe debe avisar si el máximo supera veinticinco grados Celsius."
+  },
+  {
+    "scene": 3,
+    "text": "El estado conserva la meta, los datos obtenidos y los pasos completados.",
+    "spoken": "El estado conserva la meta, los datos obtenidos y los pasos completados."
+  },
+  {
+    "scene": 3,
+    "text": "Primero registra la lectura, luego la media y el máximo. No significa que el modelo cambie sus pesos.",
+    "spoken": "Primero registra la lectura, luego la media y el máximo. No significa que el modelo cambie sus pesos."
+  },
+  {
+    "scene": 4,
+    "text": "Una política elige una acción según el estado. El entorno devuelve una observación.",
+    "spoken": "Una política elige una acción según el estado. El entorno devuelve una observación."
+  },
+  {
+    "scene": 4,
+    "text": "La acción y la observación actualizan el estado. Después comprobamos si terminar o seguir.",
+    "spoken": "La acción y la observación actualizan el estado. Después comprobamos si terminar o seguir."
+  },
+  {
+    "scene": 4,
+    "text": "ReAct intercala razonamiento y acciones cuando corresponde. El diagrama es solo un esquema didáctico.",
+    "spoken": "Re act intercala razonamiento y acciones cuando corresponde. El diagrama es solo un esquema didáctico."
+  },
+  {
+    "scene": 5,
+    "text": "Las temperaturas simuladas son veintidós, veinticuatro y veintiséis. La media vale veinticuatro grados.",
+    "spoken": "Las temperaturas simuladas son veintidós, veinticuatro y veintiséis. La media vale veinticuatro grados."
+  },
+  {
+    "scene": 5,
+    "text": "El máximo vale veintiséis, supera el umbral. Corresponde un aviso y un resultado verificado.",
+    "spoken": "El máximo vale veintiséis, supera el umbral. Corresponde un aviso y un resultado verificado."
+  },
+  {
+    "scene": 6,
+    "text": "El sistema controla permisos, presupuesto y reglas de parada.",
+    "spoken": "El sistema controla permisos, presupuesto y reglas de parada."
+  },
+  {
+    "scene": 6,
+    "text": "Ante un error puede revisar el plan. Si no dispone de evidencia suficiente, informa el bloqueo.",
+    "spoken": "Ante un error puede revisar el plan. Si no dispone de evidencia suficiente, informa el bloqueo."
+  }
+]

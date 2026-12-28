@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "En CAD paramétrico, las dimensiones editables gobiernan la geometría.",
+    "spoken": "En cad paramétrico, las dimensiones editables gobiernan la geometría."
+  },
+  {
+    "scene": 1,
+    "text": "La IA puede proponer código. Vos definís las restricciones y verificás la pieza.",
+    "spoken": "La i a puede proponer código. Vos definís las restricciones y verificás la pieza."
+  },
+  {
+    "scene": 2,
+    "text": "Creamos un bloque de cuarenta por treinta por diez milímetros.",
+    "spoken": "Creamos un bloque de cuarenta por treinta por diez milímetros."
+  },
+  {
+    "scene": 2,
+    "text": "El orificio central pasante tiene ocho milímetros de diámetro.",
+    "spoken": "El orificio central pasante tiene ocho milímetros de diámetro."
+  },
+  {
+    "scene": 3,
+    "text": "En Python, importamos FreeCAD y el módulo Part. Definimos las cuatro medidas.",
+    "spoken": "En Paiton, importamos Fri cad y el módulo Part. Definimos las cuatro medidas."
+  },
+  {
+    "scene": 3,
+    "text": "Generamos el bloque y un cilindro centrado, de radio igual a la mitad del diámetro.",
+    "spoken": "Generamos el bloque y un cilindro centrado, de radio igual a la mitad del diámetro."
+  },
+  {
+    "scene": 4,
+    "text": "La diferencia booleana resta el cilindro al bloque.",
+    "spoken": "La diferencia booleana resta el cilindro al bloque."
+  },
+  {
+    "scene": 4,
+    "text": "El volumen se calcula restando el volumen cilíndrico al del prisma.",
+    "spoken": "El volumen se calcula restando el volumen cilíndrico al del prisma."
+  },
+  {
+    "scene": 4,
+    "text": "El resultado es cercano a once mil cuatrocientos noventa y siete milímetros cúbicos.",
+    "spoken": "El resultado es cercano a once mil cuatrocientos noventa y siete milímetros cúbicos."
+  },
+  {
+    "scene": 5,
+    "text": "Validamos el sólido y su volumen previsto. El ejemplo se comprobó en FreeCAD.",
+    "spoken": "Validamos el sólido y su volumen previsto. El ejemplo se comprobó en Fri cad."
+  },
+  {
+    "scene": 5,
+    "text": "Lo mostramos y exportamos a STL. Es una malla triangular sin unidades explícitas.",
+    "spoken": "Lo mostramos y exportamos a ese te ele. Es una malla triangular sin unidades explícitas."
+  },
+  {
+    "scene": 6,
+    "text": "Cambiá el diámetro a diez milímetros y ejecutá nuevamente el código.",
+    "spoken": "Cambiá el diámetro a diez milímetros y ejecutá nuevamente el código."
+  },
+  {
+    "scene": 6,
+    "text": "El nuevo volumen es cercano a once mil doscientos quince milímetros cúbicos.",
+    "spoken": "El nuevo volumen es cercano a once mil doscientos quince milímetros cúbicos."
+  },
+  {
+    "scene": 6,
+    "text": "Es un script parametrizado, no un árbol persistente de diseño. Volvé a validar y exportar.",
+    "spoken": "Es un script parametrizado, no un árbol persistente de diseño. Volvé a validar y exportar."
+  }
+]

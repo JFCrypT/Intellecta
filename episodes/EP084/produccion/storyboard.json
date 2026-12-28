@@ -1,0 +1,87 @@
+{
+  "episode": "EP084",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "El transistor controla corriente",
+      "definition": "Un MOSFET usa un campo eléctrico de compuerta para controlar el canal.",
+      "formula": "V_{GS}>V_{TH},\\quad 0<V_{DS}<V_{GS}-V_{TH}",
+      "application": "nMOS de enriquecimiento: electrones S→D; corriente convencional I_D de D→S.",
+      "diagram": "mos",
+      "voiceover": "Un MOSFET utiliza una compuerta aislada para controlar el canal. En un transistor de canal N de enriquecimiento, la tensión de compuerta supera el umbral. Para el canal continuo dibujado, usamos la región lineal. La tensión de drenador a fuente es positiva, menor que la tensión de compuerta menos el umbral. Los electrones se desplazan de fuente a drenador. La corriente convencional va al revés. Sin diferencia de tensión entre fuente y drenador, no hay corriente neta en este modelo.",
+      "file": "EP084_v1.1_01.png",
+      "version": "v1.1",
+      "sha256": "fe20d3e4ee228885b44ff445c7e0a2d83eddecd0a9609e72dd96940d8b2f063c",
+      "audit_resolution": "Corriente convencional ID marcada D→S, electrones S→D, con VGS>VTH y región lineal 0<VDS<VGS−VTH en ejemplo de nMOS de enriquecimiento. Guion distingue inversión de conducción neta."
+    },
+    {
+      "scene": 2,
+      "title": "MOSFET planar",
+      "definition": "La compuerta está sobre una superficie plana del canal.",
+      "formula": "",
+      "application": "Al reducir la longitud de canal, los efectos de canal corto cobran importancia.",
+      "diagram": "planar",
+      "voiceover": "El MOSFET planar controla el canal desde su superficie superior. Al acortar el canal, el drenador afecta más su potencial y complica el control electrostático.",
+      "file": "EP084_v1.0_02.png",
+      "version": "v1.0",
+      "sha256": "6f4f474b98b31d6551a93c016b57f2de52300e7ce59ccd055901b7824a4b084a",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 3,
+      "title": "FinFET: canal en aleta",
+      "definition": "El canal forma una aleta vertical; la compuerta lo controla por tres caras.",
+      "formula": "",
+      "application": "El control electrostático mejora frente a una geometría planar comparable.",
+      "diagram": "fin",
+      "voiceover": "El FinFET dispone el canal en una aleta de silicio. La compuerta aislada controla tres caras, mejorando el control electrostático.",
+      "file": "EP084_v1.0_03.png",
+      "version": "v1.0",
+      "sha256": "d8b408568f2313eaa1eeb41f394a5acd4d0b46489084d229699ba35bfe3271ec",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 4,
+      "title": "GAAFET: rodeá el canal",
+      "definition": "La compuerta de un transistor GAA rodea toda la sección del canal.",
+      "formula": "",
+      "application": "En nanosheets apiladas, varias hojas de silicio forman canales en paralelo.",
+      "diagram": "gaa",
+      "voiceover": "En un GAAFET, la compuerta rodea la sección completa del canal. Por ejemplo, varias láminas horizontales de silicio apiladas forman canales en paralelo.",
+      "file": "EP084_v1.0_04.png",
+      "version": "v1.0",
+      "sha256": "652238c516287398192701db707dafe9702c3819e13662f486b4608c64fd19c4",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 5,
+      "title": "Compará las arquitecturas",
+      "definition": "La geometría modifica el control del canal y el diseño de la celda.",
+      "formula": "",
+      "application": "Planar: superior. FinFET: tres caras. GAA: todo el perímetro.",
+      "diagram": "compare",
+      "voiceover": "Planar: control superior. FinFET: tres caras. GAAFET: todo el perímetro. No podemos deducir velocidad ni consumo sin conocer materiales, polarización y circuito.",
+      "file": "EP084_v1.0_05.png",
+      "version": "v1.0",
+      "sha256": "fcdc04f6d6433ab2bfc0835c81847ec7cf1a9f12f7e4f9bb26d3c11606d9ddca",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 6,
+      "title": "¿Qué significa el nodo de 2 nm?",
+      "definition": "El nodo identifica una generación de tecnología de fabricación.",
+      "formula": "",
+      "application": "Pitch de compuertas, pitch metálico y longitud de canal son métricas distintas.",
+      "diagram": "node",
+      "voiceover": "Un nodo de fabricación identifica una generación tecnológica. No es una medida física única. Compará distancia entre compuertas, longitud de canal, interconexiones y densidad en condiciones comparables.",
+      "file": "EP084_v1.0_06.png",
+      "version": "v1.0",
+      "sha256": "dcfa519ea5629c9624eafa5225ba2fa4358f6fd1c41c09a4f11c5282df4fe1fc",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    }
+  ],
+  "title": "MOSFET PLANAR, FINFET Y GAAFET"
+}

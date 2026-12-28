@@ -1,0 +1,145 @@
+{
+  "episode": "EP090",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 75,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "De la pregunta a la respuesta",
+      "definition": "El agente coordina búsqueda, evaluación de evidencia y respuesta.",
+      "formula": "",
+      "application": "Ejemplo didáctico determinista, sin invocar un LLM ni una API.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Consulta",
+            "¿Cuál es el umbral de alarma térmica?"
+          ],
+          [
+            "Recuperar y evaluar",
+            "D1: umbral de alarma térmica = 35 °C"
+          ],
+          [
+            "Responder",
+            "35 °C [D1]"
+          ]
+        ]
+      ],
+      "voiceover": "Un agente ideal consulta el índice y comprueba la evidencia para la pregunta. Aquí simulamos solo una decisión mediante una regla, sin modelo generativo.",
+      "frame": "EP090_v1.1_01.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 2,
+      "title": "Añadir citas verificables",
+      "definition": "Una cita identifica la fuente que debe respaldar una afirmación.",
+      "formula": "",
+      "application": "Respuesta: umbral de alarma térmica de 35 °C [D1].",
+      "visual": [
+        "flow",
+        [
+          [
+            "Evidencia recuperada",
+            "D1: umbral de alarma térmica = 35 °C"
+          ],
+          [
+            "Afirmación",
+            "El umbral de alarma térmica es 35 °C."
+          ],
+          [
+            "Cita",
+            "[D1] identifica el fragmento"
+          ]
+        ]
+      ],
+      "voiceover": "Una cita identifica la fuente que debe respaldar una afirmación. El documento uno dice que la alarma se activa a treinta y cinco grados Celsius. Eso no equivale a un límite absoluto de operación.",
+      "frame": "EP090_v1.1_02.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 3,
+      "title": "¿Y si falta información?",
+      "definition": "Abstenerse cuando los documentos no fundamentan la respuesta.",
+      "formula": "",
+      "application": "Pregunta sobre presión máxima: no está documentada en D1–D3.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Consulta",
+            "¿Presión máxima?"
+          ],
+          [
+            "Recuperación",
+            "Sin fragmento suficientemente pertinente"
+          ],
+          [
+            "Abstención",
+            "No hay evidencia suficiente."
+          ]
+        ]
+      ],
+      "voiceover": "Si falta evidencia, nos abstenemos o solicitamos otra fuente. El umbral de similitud por sí solo no garantiza respaldo.",
+      "frame": "EP090_v1.0_03.png",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 4,
+      "title": "Decisión mínima reproducible",
+      "definition": "Una tabla de hechos de ejemplo simula la política de respuesta.",
+      "formula": "",
+      "application": "La regla verifica el campo. No ejecuta recuperación ni generación con un LLM.",
+      "visual": [
+        "code",
+        [
+          "Python / regla didáctica",
+          [
+            "facts = {\"alarma térmica\":",
+            "    (\"35 °C\",\"D1\"),",
+            "    \"muestreo\": (\"2 s\",\"D2\"),",
+            "    \"bomba\": (\"12 V\",\"D3\")}",
+            "def responder(campo):",
+            "    if campo not in facts:",
+            "        return \"Sin evidencia\"",
+            "    valor, doc = facts[campo]",
+            "    return f\"{valor} [{doc}]\""
+          ],
+          "responder(\"alarma térmica\") → 35 °C [D1]"
+        ]
+      ],
+      "voiceover": "La tabla contiene tres hechos ficticios con sus fuentes. La regla devuelve el valor si conoce el campo; si no, se abstiene. No estamos ejecutando recuperación semántica ni generación.",
+      "frame": "EP090_v1.1_04.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 5,
+      "title": "Evaluar más allá de la salida",
+      "definition": "Separá métricas de recuperación, soporte y abstención.",
+      "formula": "A=\\frac{N_{\\mathrm{correctas}}}{N_{\\mathrm{casos}}}",
+      "application": "Prueba sintética de tres consultas: 2 respuestas respaldadas, 1 abstención correcta.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Alarma térmica",
+            "35 °C [D1] · correcta"
+          ],
+          [
+            "Muestreo",
+            "2 s [D2] · correcta"
+          ],
+          [
+            "Presión máxima",
+            "Sin evidencia · correcta"
+          ]
+        ]
+      ],
+      "voiceover": "Probamos tres consultas y obtenemos tres decisiones correctas, incluida la abstención. Es una prueba de lógica, no un benchmark de calidad de un modelo.",
+      "frame": "EP090_v1.1_05.png",
+      "frame_version": "v1.1"
+    }
+  ],
+  "title": "AGENTE RAG: RESPONDER CON EVIDENCIA"
+}

@@ -1,0 +1,145 @@
+{
+  "episode": "EP094",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 75,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Guardar contraseñas sin guardarlas",
+      "definition": "El verificador conserva una derivación lenta, no el texto de la contraseña.",
+      "formula": "",
+      "application": "Hash de contraseña: no cifrado reversible; no usar SHA-256 solo.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Registro",
+            "Contraseña elegida por usuario"
+          ],
+          [
+            "Derivación",
+            "Argon2id + salt + parámetros"
+          ],
+          [
+            "Base de datos",
+            "Derivación, salt y parámetros"
+          ]
+        ]
+      ],
+      "voiceover": "No guardamos contraseñas en claro ni cifradas de forma reversible. Usamos una derivación especializada con costo configurable, como Argon2id.",
+      "frame": "EP094_v1.0_01.png",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 2,
+      "title": "Salt: valores distintos por registro",
+      "definition": "El salt es un valor aleatorio público, distinto en cada nuevo registro de contraseña.",
+      "formula": "h=\\mathrm{Argon2id}(P,S,m,t,p)",
+      "application": "128 bits recomendados; se almacena y reutiliza al verificar.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Contraseña P",
+            "Igual para dos cuentas de ejemplo"
+          ],
+          [
+            "Salt S₁ / S₂",
+            "16 bytes aleatorios e independientes"
+          ],
+          [
+            "Derivaciones",
+            "h₁ y h₂ normalmente diferentes"
+          ]
+        ]
+      ],
+      "voiceover": "Generamos un salt aleatorio distinto en cada nuevo registro de contraseña. Se conserva el salt y se reutiliza al verificar. No es secreto ni sustituye una contraseña fuerte.",
+      "frame": "EP094_v1.1_02.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 3,
+      "title": "Argon2id: costo configurable",
+      "definition": "Combina costo de memoria, iteraciones y paralelismo.",
+      "formula": "m=65536\\ \\mathrm{KiB},\\quad t=3,\\quad p=4",
+      "application": "RFC 9106, segunda configuración recomendada: 64 MiB, 3 pasadas, 4 lanes.",
+      "visual": [
+        "flow",
+        [
+          [
+            "Memoria m",
+            "64 MiB"
+          ],
+          [
+            "Iteraciones t",
+            "3 pasadas"
+          ],
+          [
+            "Paralelismo p",
+            "4 lanes; tag de 32 bytes"
+          ]
+        ]
+      ],
+      "voiceover": "La segunda recomendación del RFC nueve mil ciento seis usa sesenta y cuatro mebibytes. Tres pasadas, cuatro vías, salt de dieciséis bytes y resultado de treinta y dos bytes. Hay que ajustar el costo a recursos y políticas.",
+      "frame": "EP094_v1.0_03.png",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 4,
+      "title": "Registro en Python",
+      "definition": "La implementación genera salt aleatorio y conserva el formato PHC.",
+      "formula": "",
+      "application": "cryptography ≥45. P son bytes ya obtenidos; nunca registrar P.",
+      "visual": [
+        "code",
+        [
+          "Python / cryptography",
+          [
+            "from importlib import import_module",
+            "Argon2id = import_module(",
+            " \"cryptography.hazmat.primitives\"",
+            " \".kdf.argon2\").Argon2id",
+            "from os import urandom",
+            "kdf = Argon2id(salt=urandom(16),",
+            " length=32, iterations=3, lanes=4,",
+            " memory_cost=65536)",
+            "phc = kdf.derive_phc_encoded(P)"
+          ],
+          "P son bytes de la contraseña; no registrar P."
+        ]
+      ],
+      "voiceover": "El ejemplo en Python usa la biblioteca cryptography desde la versión cuarenta y cinco. Guardamos el formato PHC con parámetros, salt y resultado, nunca la contraseña.",
+      "frame": "EP094_v1.1_04.png",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 5,
+      "title": "Verificar sin comparar texto claro",
+      "definition": "Repetimos el esquema con los parámetros guardados y comparamos de modo seguro.",
+      "formula": "",
+      "application": "La biblioteca rechaza contraseñas incorrectas. Limitar intentos y proteger el registro.",
+      "visual": [
+        "code",
+        [
+          "Python / verificar PHC",
+          [
+            "from importlib import import_module",
+            "InvalidKey = import_module(",
+            " \"cryptography.exceptions\").InvalidKey",
+            "try:",
+            "    Argon2id.verify_phc_encoded(P, phc)",
+            "    valido = True",
+            "except InvalidKey:",
+            "    valido = False"
+          ],
+          "Aceptar o rechazar sin revelar detalles."
+        ]
+      ],
+      "voiceover": "La biblioteca reutiliza los parámetros del registro y verifica el valor presentado. Si no coincide, se rechaza sin revelar detalles. Limitamos intentos y protegemos comunicaciones y recuperación de cuenta.",
+      "frame": "EP094_v1.1_05.png",
+      "frame_version": "v1.1"
+    }
+  ],
+  "title": "CONTRASEÑAS Y ARGON2ID"
+}

@@ -1,0 +1,1 @@
+Jacobiano, velocidades, singularidades y un segmento interior al alcance: verificamos 100 muestras de un brazo educativo ideal. No es una prueba física. #Intellecta #Robotica #Control #Python

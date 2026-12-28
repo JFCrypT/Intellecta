@@ -1,0 +1,16 @@
+{
+  "status": "PASS_POST_APROBACION_TEORICA",
+  "ep": "EP094",
+  "approved_png_sha_pixel_exact": 5,
+  "scene_content_dynamic": 5,
+  "scope": "QA teórica; no audio/video final ni publicación.",
+  "rfc9106_known_answer": true,
+  "PHC_parameters": "m=65536,t=3,p=4",
+  "salt_bytes": 16,
+  "tag_bytes": 32,
+  "verified": true,
+  "rejected_incorrect": 3,
+  "code_exact_executed": 2,
+  "cryptography_version": "50.0.0",
+  "limit": "No política regulatoria o seguridad absoluta; ejemplo ficticio local."
+}

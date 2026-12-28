@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "properties": {
+    "sensor_id": {
+      "type": "string",
+      "enum": [
+        "S1"
+      ]
+    }
+  },
+  "required": [
+    "sensor_id"
+  ],
+  "additionalProperties": false
+}
