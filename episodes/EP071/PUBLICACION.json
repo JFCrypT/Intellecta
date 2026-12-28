@@ -1,0 +1,68 @@
+{
+  "episode": "EP071",
+  "version": "v1.1",
+  "status": "closed",
+  "published_date_ar": "2026-12-28",
+  "scheduled_at_ar": "2026-12-28T12:30:00-03:00",
+  "instagram": {
+    "url": "https://www.instagram.com/reel/Dhf0_OGPh4S/",
+    "id": "Dhf0_OGPh4S",
+    "mbs_media_id": "18119789206859413",
+    "verified": true,
+    "account": "@intellecta.knowledge",
+    "method": "Meta Business Suite",
+    "ai_label": "not exposed",
+    "copyright": "No issues",
+    "submissions": 1,
+    "published_at_ar": "2026-12-28T12:30:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-28T12:32:00-03:00 (aprox.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724378117887905032",
+    "id": "7724378117887905032",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "music_copyright": "No issues found",
+    "content_check": "error inicial, Retry único, en progreso durante envío; Everyone verificado tras revisión",
+    "created_at_ar": "2026-12-28T12:32:00-03:00 (precisión minuto)",
+    "public_verified_at_ar": "2026-12-28T12:34:00-03:00 (aprox.)"
+  },
+  "media": {
+    "filename": "EP071_FINAL_v1.1.mp4",
+    "sha256": "d7ff58781711ccc1d99353b3e73d859cd393751bfaf1f46978c9071f9779c421",
+    "bytes": 2310466,
+    "duration_s": 70.56666666666666,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 2117,
+    "same_uploaded_file_both_networks": true
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_count": 127,
+    "index_sha256": "8cef7010a8a85a04d062316e74316758e8da1f973cd40301c02e25d588af2ba5",
+    "url": "https://drive.google.com/file/d/1nggMqzXyraltyDpGp4cU5ydJmFL6OF5C/view?usp=drivesdk",
+    "folder_id": "1l-BXeCMSwvkf0AvMRmqDeph-B--1MLeE"
+  },
+  "buffer": false,
+  "music": {
+    "title": "Atención de Neón",
+    "author": "Intellecta",
+    "source": "original procedural",
+    "offset_s": 0,
+    "end_s": 70.56666666666666,
+    "sha256_mixed_bed": "c3ab724ff97b3f4252ad8424f58cba6f00547875c142692a64c6da3d742a1eb4"
+  },
+  "theoretical_post_approval": "PASS",
+  "qa_final": "PASS",
+  "caption": "¿Cómo funciona la atención de un Transformer? Consultas, claves y valores, softmax, máscara causal y un cálculo reproducible en Python. ¿Qué cambia con varias cabezas?\n#Intellecta #IA #Transformer #LLM #Python #MachineLearning\nMúsica: Atención de Neón — Intellecta."
+}
