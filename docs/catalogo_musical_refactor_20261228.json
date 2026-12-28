@@ -405,9 +405,21 @@
     "fuente": "https://opengameart.org/content/retro-wave-collection",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA bacdf4eae1d6031a357837389b86f5b114997629be60ca9cb3d2e14284fee34b",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.176, diferencia similitud referencial vs rechazada 0.284; Duración 210.768 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP052: 30.00–96.27s, EP025: 112.00–180.07s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.176, diferencia similitud referencial vs rechazada 0.284; Duración 210.768 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP052: 30.00–96.27s, EP025: 112.00–180.07s",
+    "uso_refactor": [
+      {
+        "episodio": "EP052",
+        "inicio_s": 30,
+        "fin_s": 96.26666666666667
+      },
+      {
+        "episodio": "EP025",
+        "inicio_s": 112,
+        "fin_s": 180.06666666666666
+      }
+    ]
   },
   {
     "titulo": "Retro Soundtrack",
@@ -425,9 +437,16 @@
     "fuente": "https://opengameart.org/content/retro-wave-collection",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA 10c172f2fcc6cd889fcbefcd8ac64d18e494748223973fba906d7371575181ed",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.509, diferencia similitud referencial vs rechazada 0.291; Duración 169.968 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP063: 35.00–128.93s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.509, diferencia similitud referencial vs rechazada 0.291; Duración 169.968 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP063: 35.00–128.93s",
+    "uso_refactor": [
+      {
+        "episodio": "EP063",
+        "inicio_s": 35,
+        "fin_s": 128.93333333333334
+      }
+    ]
   },
   {
     "titulo": "Lost In The Jungle",
@@ -485,9 +504,21 @@
     "fuente": "https://opengameart.org/content/retro-wave-collection",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA 5af6bb3a28e3e8a45996c64638ebfbaf7abb71954a2a957de4b89141f555dbf2",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.516, diferencia similitud referencial vs rechazada 0.289; Duración 214.272 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP064: 45.00–116.17s, EP071: 118.00–188.57s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.516, diferencia similitud referencial vs rechazada 0.289; Duración 214.272 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP064: 45.00–116.17s, EP071: 118.00–188.57s",
+    "uso_refactor": [
+      {
+        "episodio": "EP064",
+        "inicio_s": 45,
+        "fin_s": 116.16666666666667
+      },
+      {
+        "episodio": "EP071",
+        "inicio_s": 118,
+        "fin_s": 188.56666666666666
+      }
+    ]
   },
   {
     "titulo": "Machines With Feelings",
@@ -535,9 +566,21 @@
     "fuente": "https://opengameart.org/content/long-road",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA 257ed96d5713b92995fdf1a886f170ea9312a9301a3878953687484148ef4037",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.493, diferencia similitud referencial vs rechazada 0.152; Duración 205.712 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP053: 29.00–95.57s, EP066: 105.00–175.03s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.493, diferencia similitud referencial vs rechazada 0.152; Duración 205.712 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP053: 29.00–95.57s, EP066: 105.00–175.03s",
+    "uso_refactor": [
+      {
+        "episodio": "EP053",
+        "inicio_s": 29,
+        "fin_s": 95.56666666666668
+      },
+      {
+        "episodio": "EP066",
+        "inicio_s": 105,
+        "fin_s": 175.03333333333333
+      }
+    ]
   },
   {
     "titulo": "Lost in the Snow Wave",
@@ -545,9 +588,16 @@
     "fuente": "https://opengameart.org/content/lost-in-the-snow-wave",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA f15f646b30db4dfb6ca69bb73b1ea4e3825c3e2cd8ce73576e49a877dd7a3fab",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.123, diferencia similitud referencial vs rechazada 0.186; Duración 172.500 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP065: 42.00–112.67s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.123, diferencia similitud referencial vs rechazada 0.186; Duración 172.500 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP065: 42.00–112.67s",
+    "uso_refactor": [
+      {
+        "episodio": "EP065",
+        "inicio_s": 42,
+        "fin_s": 112.66666666666667
+      }
+    ]
   },
   {
     "titulo": "Arion",
@@ -575,9 +625,16 @@
     "fuente": "https://opengameart.org/content/mechanical-golem",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA e02f2a93f9589dcf8cb97c56326f9bc9160080c0c14aae5cbdcc03166f51118a",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.956, diferencia similitud referencial vs rechazada 0.388; Duración 80.000 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP051: 3.00–64.63s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.956, diferencia similitud referencial vs rechazada 0.388; Duración 80.000 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP051: 3.00–64.63s",
+    "uso_refactor": [
+      {
+        "episodio": "EP051",
+        "inicio_s": 3,
+        "fin_s": 64.63333333333333
+      }
+    ]
   },
   {
     "titulo": "Eyeless (Retrowave)",
@@ -605,9 +662,16 @@
     "fuente": "https://opengameart.org/content/synthwave-1",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA 5c36241db12e49600052588321851625a7678affebce3bd0763b0739ae789cf1",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.627, diferencia similitud referencial vs rechazada 0.273; Duración 192.144 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP062: 25.00–73.47s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.627, diferencia similitud referencial vs rechazada 0.273; Duración 192.144 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP062: 25.00–73.47s",
+    "uso_refactor": [
+      {
+        "episodio": "EP062",
+        "inicio_s": 103,
+        "fin_s": 151.46666666666667
+      }
+    ]
   },
   {
     "titulo": "Cyber March",
@@ -615,9 +679,16 @@
     "fuente": "https://opengameart.org/content/cyber-march",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA d498390c9cb4ec54b6e9f9744800bab4d2d2346e3210b0f120b8b4b8a46a38d0",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.512, diferencia similitud referencial vs rechazada 0.350; Duración 243.618 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP060: 60.00–132.00s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.512, diferencia similitud referencial vs rechazada 0.350; Duración 243.618 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP060: 60.00–132.00s",
+    "uso_refactor": [
+      {
+        "episodio": "EP060",
+        "inicio_s": 60,
+        "fin_s": 132
+      }
+    ]
   },
   {
     "titulo": "All The Fight Left!",
@@ -625,9 +696,21 @@
     "fuente": "https://opengameart.org/content/all-the-fight-left",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA b6ce971879313d6a5011589da68b561db04278bae65eb44af937f7ec039ecbcd",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.268, diferencia similitud referencial vs rechazada 0.387; Duración 171.984 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP058: 20.00–96.33s, EP027: 98.00–169.57s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.268, diferencia similitud referencial vs rechazada 0.387; Duración 171.984 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP058: 20.00–96.33s, EP027: 98.00–169.57s",
+    "uso_refactor": [
+      {
+        "episodio": "EP058",
+        "inicio_s": 20,
+        "fin_s": 96.33333333333333
+      },
+      {
+        "episodio": "EP027",
+        "inicio_s": 98,
+        "fin_s": 169.56666666666666
+      }
+    ]
   },
   {
     "titulo": "Space City",
@@ -635,9 +718,16 @@
     "fuente": "https://opengameart.org/content/space-city",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA 1bdf0aebe84817f9fc34da8c4beb6448e29cf70b6e0a788f6aaea7c9e70878b3",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.066, diferencia similitud referencial vs rechazada 0.290; Duración 116.898 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP070: 12.00–101.50s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.066, diferencia similitud referencial vs rechazada 0.290; Duración 116.898 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP070: 12.00–101.50s",
+    "uso_refactor": [
+      {
+        "episodio": "EP070",
+        "inicio_s": 12,
+        "fin_s": 101.5
+      }
+    ]
   },
   {
     "titulo": "Space Adventure",
@@ -645,9 +735,16 @@
     "fuente": "https://opengameart.org/content/space-adventure",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA d778093ed7e826b8ad604f489cda3675b2d8203576d906a0d2553cfe20f0a93f",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.305, diferencia similitud referencial vs rechazada 0.248; Duración 130.325 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP057: 30.00–97.47s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.305, diferencia similitud referencial vs rechazada 0.248; Duración 130.325 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP057: 30.00–97.47s",
+    "uso_refactor": [
+      {
+        "episodio": "EP057",
+        "inicio_s": 30,
+        "fin_s": 97.46666666666667
+      }
+    ]
   },
   {
     "titulo": "Cyber Runner Music – cyber_runner",
@@ -665,9 +762,16 @@
     "fuente": "https://opengameart.org/content/slipstream",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA ee06e88fdcfa6bd78b393777b6dee08779e5d99e2d610b0beb69a670354cda5f",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.275, diferencia similitud referencial vs rechazada 0.278; Duración 64.000 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP061: 2.00–57.00s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.275, diferencia similitud referencial vs rechazada 0.278; Duración 64.000 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP061: 2.00–57.00s",
+    "uso_refactor": [
+      {
+        "episodio": "EP061",
+        "inicio_s": 2,
+        "fin_s": 57
+      }
+    ]
   },
   {
     "titulo": "Aerobics Synth Wave",
@@ -725,9 +829,21 @@
     "fuente": "https://opengameart.org/content/synth-wave",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA d09b65f3cc1d5306c318bdf27622cc99feb3edb0b7483c463dc38b3432aa9827",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.901, diferencia similitud referencial vs rechazada 0.326; Duración 192.055 s; SHA exacto; autor dedica grabación al dominio público"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.901, diferencia similitud referencial vs rechazada 0.326; Duración 192.055 s; SHA exacto; autor dedica grabación al dominio público",
+    "uso_refactor": [
+      {
+        "episodio": "EP059",
+        "inicio_s": 30,
+        "fin_s": 104.06666666666668
+      },
+      {
+        "episodio": "EP026",
+        "inicio_s": 110,
+        "fin_s": 171.6
+      }
+    ]
   },
   {
     "titulo": "synthwave_type",
