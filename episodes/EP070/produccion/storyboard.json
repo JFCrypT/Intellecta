@@ -1,0 +1,195 @@
+{
+  "episode": "EP070",
+  "title": "LLM: TOKENS Y EMBEDDINGS",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Cómo genera texto un LLM?",
+      "definition": "Un modelo de lenguaje autorregresivo predice una distribución para el siguiente token.",
+      "formula": "p(t_i\\mid t_1,\\ldots,t_{i-1})",
+      "application": "El modelo genera tokens iterativamente, aunque puede reproducir texto memorizado.",
+      "voiceover": "Un modelo autorregresivo estima probabilidades para el siguiente token. Elige uno, lo agrega al contexto y repite. No es una búsqueda literal de frases, aunque puede reproducir fragmentos memorizados.",
+      "visual": [
+        "cards",
+        [
+          [
+            "TEXTO",
+            "El circuito funciona"
+          ],
+          [
+            "TOKENIZADOR",
+            "Convierte texto en índices"
+          ],
+          [
+            "MODELO",
+            "Calcula probabilidades"
+          ],
+          [
+            "DECODIFICACIÓN",
+            "Elige el próximo token"
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Tokenizar no es contar palabras",
+      "definition": "Un token es una unidad del vocabulario: puede ser un fragmento o una palabra.",
+      "formula": "\\mathrm{texto}\\longrightarrow[t_1,t_2,t_3,t_4]",
+      "application": "La división y los IDs dependen de cada tokenizador.",
+      "voiceover": "Un token puede representar una palabra, fragmento, espacio o puntuación. Partimos de Electrónica digital, con punto. Mostramos el espacio explícitamente. Los identificadores son inventados y dependen del tokenizador; la siguiente tabla representa otro vocabulario didáctico.",
+      "visual": [
+        "table",
+        [
+          "Fragmento",
+          "ID"
+        ],
+        [
+          [
+            "Electró",
+            "17"
+          ],
+          [
+            "nica",
+            "8"
+          ],
+          [
+            "[espacio]digital",
+            "23"
+          ],
+          [
+            ".",
+            "5"
+          ]
+        ],
+        "Texto: Electrónica digital. [espacio] indica un espacio. Vocabulario ficticio."
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Cada ID busca un vector",
+      "definition": "Un embedding es la representación numérica aprendida de un token.",
+      "formula": "\\mathbf{x}_i=E[t_i,:]",
+      "application": "En este ejemplo, la tabla E tiene 4 filas y 3 columnas.",
+      "voiceover": "En otro vocabulario ilustrativo, la tabla de embeddings asigna un vector aprendido a cada índice, entre cero y tres. El token dos recupera la tercera fila, destacada. Estos componentes no son propiedades semánticas explícitas.",
+      "visual": [
+        "selected_table",
+        [
+          "Fila",
+          "x₁",
+          "x₂",
+          "x₃"
+        ],
+        [
+          [
+            "0",
+            "0,2",
+            "0,1",
+            "0,8"
+          ],
+          [
+            "1",
+            "0,4",
+            "0,7",
+            "0,1"
+          ],
+          [
+            "2",
+            "0,9",
+            "0,2",
+            "0,1"
+          ],
+          [
+            "3",
+            "0,1",
+            "0,5",
+            "0,4"
+          ]
+        ],
+        "Otro vocabulario didáctico (IDs 0–3). ID 2 → [0,9; 0,2; 0,1].",
+        2
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Del contexto a los logits",
+      "definition": "El modelo transforma las representaciones en puntuaciones sobre el vocabulario.",
+      "formula": "\\mathbf{z}=W\\mathbf{h}+\\mathbf{b}",
+      "application": "Los logits son puntuaciones reales; aún no son probabilidades.",
+      "voiceover": "Los embeddings pasan por capas del modelo, que combinan información del contexto. Una proyección final produce logits, una puntuación para cada posible token.",
+      "visual": [
+        "cards",
+        [
+          [
+            "ENTRADA",
+            "Embeddings + posición"
+          ],
+          [
+            "TRANSFORMER",
+            "Atención y red feed-forward"
+          ],
+          [
+            "ESTADO FINAL",
+            "Vector contextual h"
+          ],
+          [
+            "LOGITS",
+            "[2, 1, 0] en vocabulario de 3"
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "Softmax: de logits a probabilidades",
+      "definition": "La función softmax asigna valores positivos cuya suma es uno.",
+      "formula": "p_j=\\frac{e^{z_j}}{\\sum_k e^{z_k}}",
+      "application": "Logits [2,1,0] → probabilidades aproximadas [0,665; 0,245; 0,090].",
+      "voiceover": "Con estos tres logits, softmax eleva cada puntuación como exponencial y normaliza. El token sí tiene cerca del sesenta y seis coma cinco por ciento. Decodificación voraz elegiría el más probable; muestreo puede elegir otros.",
+      "visual": [
+        "probability",
+        [
+          [
+            "«sí»",
+            66.5
+          ],
+          [
+            "«no»",
+            24.5
+          ],
+          [
+            "«.»",
+            9.0
+          ]
+        ],
+        "%",
+        "Cada pista representa 100%. Distribución ilustrativa sobre 3 tokens."
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Probá la predicción en Python",
+      "definition": "El token elegido se agrega al prefijo y el proceso se repite.",
+      "formula": "\\hat t=\\arg\\max_j p_j",
+      "application": "Greedy elige el máximo. El muestreo selecciona según probabilidades.",
+      "voiceover": "Podemos calcular esta distribución con NumPy. Restar el máximo evita exponenciales innecesariamente grandes. La generación voraz elige sí. El modelo recibe el contexto ampliado, calcula otra distribución y puede detenerse al emitir el token de fin.",
+      "visual": [
+        "code",
+        [
+          "import numpy as np",
+          "z = np.array([2., 1., 0.])",
+          "e = np.exp(z - z.max())",
+          "p = e / e.sum()",
+          "v = ['sí', 'no', '.']",
+          "token = v[p.argmax()]",
+          "print(token, p.round(3))"
+        ],
+        "Softmax estable / ejemplo",
+        "sí [0.665 0.245 0.090]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "scene": 1,
+    "text": "Un modelo autorregresivo estima probabilidades para el siguiente token.",
+    "spoken": "Un modelo autorregresivo estima probabilidades para el siguiente token."
+  },
+  {
+    "scene": 1,
+    "text": "Elige uno, lo agrega al contexto y repite.",
+    "spoken": "Elige uno, lo agrega al contexto y repite."
+  },
+  {
+    "scene": 1,
+    "text": "No es una búsqueda literal de frases, aunque puede reproducir fragmentos memorizados.",
+    "spoken": "No es una búsqueda literal de frases, aunque puede reproducir fragmentos memorizados."
+  },
+  {
+    "scene": 2,
+    "text": "Un token puede representar una palabra, fragmento, espacio o puntuación.",
+    "spoken": "Un token puede representar una palabra, fragmento, espacio o puntuación."
+  },
+  {
+    "scene": 2,
+    "text": "Partimos de Electrónica digital, con punto. Mostramos el espacio explícitamente.",
+    "spoken": "Partimos de Electrónica digital, con punto. Mostramos el espacio explícitamente."
+  },
+  {
+    "scene": 2,
+    "text": "Los identificadores son inventados y dependen del tokenizador; la siguiente tabla representa otro vocabulario didáctico.",
+    "spoken": "Los identificadores son inventados y dependen del tokenizador; la siguiente tabla representa otro vocabulario didáctico."
+  },
+  {
+    "scene": 3,
+    "text": "En otro vocabulario ilustrativo, la tabla de embeddings asigna un vector aprendido a cada índice, entre cero y tres.",
+    "spoken": "En otro vocabulario ilustrativo, la tabla de embédings asigna un vector aprendido a cada índice, entre cero y tres."
+  },
+  {
+    "scene": 3,
+    "text": "El token dos recupera la tercera fila, destacada.",
+    "spoken": "El token dos recupera la tercera fila, destacada."
+  },
+  {
+    "scene": 3,
+    "text": "Estos componentes no son propiedades semánticas explícitas.",
+    "spoken": "Estos componentes no son propiedades semánticas explícitas."
+  },
+  {
+    "scene": 4,
+    "text": "Los embeddings pasan por capas del modelo, que combinan información del contexto.",
+    "spoken": "Los embédings pasan por capas del modelo, que combinan información del contexto."
+  },
+  {
+    "scene": 4,
+    "text": "Una proyección final produce logits, una puntuación para cada posible token.",
+    "spoken": "Una proyección final produce lóyits, una puntuación para cada posible token."
+  },
+  {
+    "scene": 5,
+    "text": "Con estos tres logits, softmax eleva cada puntuación como exponencial y normaliza.",
+    "spoken": "Con estos tres lóyits, soft máx eleva cada puntuación como exponencial y normaliza."
+  },
+  {
+    "scene": 5,
+    "text": "El token sí tiene cerca del sesenta y seis coma cinco por ciento.",
+    "spoken": "El token sí tiene cerca del sesenta y seis coma cinco por ciento."
+  },
+  {
+    "scene": 5,
+    "text": "Decodificación voraz elegiría el más probable; muestreo puede elegir otros.",
+    "spoken": "Decodificación voraz elegiría el más probable; muestreo puede elegir otros."
+  },
+  {
+    "scene": 6,
+    "text": "Podemos calcular esta distribución con NumPy.",
+    "spoken": "Podemos calcular esta distribución con Núm pai."
+  },
+  {
+    "scene": 6,
+    "text": "Restar el máximo evita exponenciales innecesariamente grandes.",
+    "spoken": "Restar el máximo evita exponenciales innecesariamente grandes."
+  },
+  {
+    "scene": 6,
+    "text": "La generación voraz elige sí.",
+    "spoken": "La generación voraz elige sí."
+  },
+  {
+    "scene": 6,
+    "text": "El modelo recibe el contexto ampliado, calcula otra distribución y puede detenerse al emitir el token de fin.",
+    "spoken": "El modelo recibe el contexto ampliado, calcula otra distribución y puede detenerse al emitir el token de fin."
+  }
+]

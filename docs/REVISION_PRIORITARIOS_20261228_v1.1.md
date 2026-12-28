@@ -35,3 +35,5 @@ Se resolvieron las 25 correcciones imprescindibles (21 materiales y 4 visuales) 
 Paquete privado recuperable (sin medios en Git): 29173727 B, SHA-256 `1ed7b23bb6f1b45b577ce36aaecabe1d57ff45e40d2c75a3b8abe6a549a2d67c`. La matriz por escena conserva hash anterior, actual y resolución. La aprobación visual explícita sigue pendiente. Después de aprobación repetir cotejo de teoría/fuentes y QA por pieza; no publicar antes de PASS.
 
 No hubo síntesis de voz, música, montaje, publicaciones ni archivo Drive definitivo. 54/134 cerradas, 40 prioritarias y 40 anteriores pendientes; no intercalar backlog antiguo ni GPU.
+
+**28/12 00:40 AR:** José aprobó expresamente los diez ciclos revisados. [Registro de aprobación](APROBACION_VISUAL_PRIORITARIOS_20261228_v1.1.json). Se habilita producción autónoma por pieza con nueva comprobación teórica y QA; no repetir aprobación salvo corrección material.

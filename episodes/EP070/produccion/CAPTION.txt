@@ -1,0 +1,3 @@
+¿Cómo predice el siguiente token un LLM? De la tokenización y los embeddings a los logits y softmax, con un ejemplo reproducible en Python. ¿Greedy o muestreo?
+#Intellecta #IA #LLM #Python #MachineLearning #Informatica
+Música: Pulso Vectorial — Intellecta.

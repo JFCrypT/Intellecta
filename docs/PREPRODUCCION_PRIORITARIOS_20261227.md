@@ -33,3 +33,5 @@
 No se afirma auditoría posterior ni QA audiovisual. No se produjo voz, sonido o video final, no se publicó, no se archivó en Drive definitivo. 54/134 piezas cerradas; 40 prioritarias nuevas y 40 anteriores pendientes. Reserva publicable 0/8.
 
 **28/12 00:09 AR:** José autorizó corregir todas las observaciones. [Revisión v1.1](REVISION_PRIORITARIOS_20261228_v1.1.md), 76 imágenes corregidas, 132 originales inmutables, 69 observaciones resueltas; aprobación visual de v1.1 pendiente. No producir ni publicar.
+
+**28/12 00:40 AR:** [Aprobación de v1.1](APROBACION_VISUAL_PRIORITARIOS_20261228_v1.1.json), no v1.0. Se habilita la producción autónoma de los 40 prioritarios.
