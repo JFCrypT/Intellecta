@@ -4,14 +4,14 @@
   "sha256": "7e9b8975ba840ab8850915e45db1a71f4ad827fac58a0bd865fd23816609ff2d",
   "bytes": 3446617,
   "qa": "PASS",
-  "status": "PARTIAL_MIRROR_HOLD",
+  "status": "CLOSED_SUPERSEDED",
   "tiktok": {
-    "status": "UNDER_REVIEW",
+    "status": "PUBLIC_VERIFIED",
     "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724360739514748181",
     "previous_deleted_url": "https://www.tiktok.com/@intellecta.knowledge/video/7724316029333130503",
     "previous_deletion_verified": true,
     "privacy_selected": "Everyone",
-    "privacy_observed": "Only me",
+    "privacy_observed": "Everyone",
     "ai_label": true
   },
   "instagram": {
@@ -22,11 +22,11 @@
     "copyright": "no issues"
   },
   "drive": {
-    "status": "PENDING_BOTH_PUBLIC",
-    "url": null
+    "status": "VERIFIED_PRIVATE",
+    "url": "https://drive.google.com/file/d/1l7M6UvIui3ETZqoqElzz696xBfvpAUrA/view?usp=drivesdk"
   },
-  "next": "Verificar TikTok nuevo Everyone y enlace público; no reintentar ni cambiar privacidad. Archivar MP4 ajustado exacto y cerrar espejo; siguiente EP071 únicamente en ventana planificada.",
-  "closure": false,
+  "next": "Ver PUBLICACION.json; versión ajustada publicada en ambas redes y archivada.",
+  "closure": true,
   "duration_s": 89.5,
   "authorization_ar": "2026-12-28T11:16:59-03:00",
   "original_private_sha256": "512333640bc9c13a8025b1a0de7c7793ffe904c5a22ce345f39cf76acb09c0cf"

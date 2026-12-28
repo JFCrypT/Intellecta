@@ -17,6 +17,23 @@ Un ciclo completo por día: videos a las 09:00, 12:30 y 18:30 AR; ficha a las 21
 | 05/01 | Autenticación y criptografía en Internet | EP094 | EP095 | EP096 | CS035 |
 | 06/01 | Comunicaciones digitales | EP097 | EP098 | EP099 | CS036 |
 
+## Cola original reprogramada tras cierre prioritario
+
+Mismos horarios, objetivo 07/01–16/01. EP046 en propuesta de reemplazo TinyML, no aprobación visual ni producción final todavía.
+
+| Fecha AR | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
+|---|---|---|---|---|---|
+| 07/01 | Ing. y sistemas | EP028 | EP002 | EP003 | CS010 |
+| 08/01 | GPU | EP067 | EP068 | EP069 | CS026 |
+| 09/01 | Estimación y algoritmos | EP004 | EP005 | EP006 | CS011 |
+| 10/01 | Métodos matemáticos | EP007 | EP010 | EP011 | CS012 |
+| 11/01 | Problemas abiertos | EP015 | EP016 | EP017 | CS013 |
+| 12/01 | Matemática y circuitos | EP018 | EP031 | EP034 | CS014 |
+| 13/01 | Control y electrónica | EP033 | EP043 | EP044 | CS015 |
+| 14/01 | Control digital y electrónica | EP045 | EP046 (retenido, TinyML en propuesta visual) | EP047 | CS016 |
+| 15/01 | Integración numérica | EP048 | EP049 | EP050 | CS020 |
+| 16/01 | Autovalores y autovectores | EP054 | EP055 | EP056 | CS022 |
+
 ## Calendario anterior (histórico)
 
 Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente y visualmente a las 09:24 AR (v1.0). A las 09:25 AR, José añadió computación cuántica (EP060–062, CS024) para el 27/12, v1.1 aprobada a las 09:43 AR. Plan ampliado por EP063, PQC y GPU: 94 lugares (68 videos, 26 fichas), incluido el lugar futuro EP046 retenido por duplicación potencial y sujeto a reemplazo. Se conserva el objetivo del 09/01 si cierran los ciclos especiales en sus días; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
