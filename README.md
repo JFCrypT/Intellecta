@@ -26,7 +26,7 @@ Intellecta investiga, diseña, produce y distribuye videos educativos originales
 
 ## Identidad y formatos
 
-- **Videos:** animaciones y simulaciones originales, subtítulos, narración masculina rioplatense Orpheus 1795 (`male`) y música synthwave variada, con derechos verificados. Duración habitual de 60–90 s; hasta 120 s solo con justificación.
+- **Videos:** animaciones y simulaciones originales, subtítulos, narración masculina rioplatense Orpheus 1795 (`male`) y grabaciones synthwave instrumentales existentes y variadas, con derechos verificados; portada del primer fotograma exacto. Duración habitual de 60–90 s; hasta 120 s solo con justificación.
 - **Cheat sheets:** carruseles gráficos de fórmulas, tablas, circuitos y procedimientos para consulta rápida. Complementan, no repiten, los videos. Se publican sin música para conservar formato de fotos y automatización en ambas redes.
 - **Distribución:** Instagram y TikTok son espejos de contenido. Los videos mantienen música synthwave autorizada y variada; los carruseles de imágenes permanecen sin audio. Publicación nativa, sin dependencia de Buffer. Consultar [operación](docs/OPERACION.md) para el estado y el procedimiento.
 - **Cadencia:** tres videos y una ficha, salvo excepciones expresamente indicadas por el propietario.
