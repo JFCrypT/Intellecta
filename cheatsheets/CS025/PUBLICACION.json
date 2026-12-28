@@ -5,7 +5,7 @@
   "cantidad": 4,
   "qa_final": "PASS; 4/4 SHA-256 y tamaños exactos, post-aprobación teórica PASS",
   "publisher": "Meta Business Suite / TikTok Studio",
-  "fecha_ar": "2026-12-27",
+  "fecha_ar": "2026-12-28",
   "scheduled_at_ar": "2026-12-27T17:30:00-03:00",
   "musica": false,
   "ai_generated": {
@@ -17,25 +17,20 @@
   "instagram": {
     "status": "published",
     "verified": true,
-    "url": "https://www.instagram.com/p/DhdzZbiRbh0/",
+    "url": "https://www.instagram.com/intellecta.knowledge/p/Dhgotpwxnmh/",
     "submissions": 1,
-    "public_verified_at_ar": "2026-12-27T17:39:00-03:00 (aprox.)",
-    "verification": "MBS mostró error posterior a un envío; 51 posts y carrusel visible con cuatro páginas y caption exacto. No se reenvió. Etiqueta IA no expuesta."
+    "verification": "Profile 51 posts; exact caption and four numbered images."
   },
   "tiktok": {
     "status": "published",
     "verified": true,
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724085696146722056",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/photo/7724494228302073096",
     "submissions": 1,
-    "created_at_ar": "2026-12-27T17:37:00-03:00 (precisión minuto)",
-    "public_verified_at_ar": "2026-12-27T17:39:00-03:00 (aprox.)",
-    "verification": "Studio Everyone tras revisión, 51 posts, cuatro fotos cargadas en orden, etiqueta IA activada, sin selección de sonido, caption espejo."
+    "verification": "Everyone; four original photos in order; AI label; no sound added."
   },
   "drive": {
     "estado": "archivado",
-    "folder_id": "1pXRUxUoVVnpamPHqDFZnGMCgjJ_ag1jV",
-    "url": "https://drive.google.com/drive/folders/1pXRUxUoVVnpamPHqDFZnGMCgjJ_ag1jV",
-    "verificacion": "4/4 SHA-256, bytes, carpeta privada y propietario único verificados; índice 116/116."
+    "verificacion": "4/4 original SHA-256 and bytes; private folder preserved; index updated."
   },
   "archivos": [
     {
@@ -66,5 +61,30 @@
       "drive_id": "1HxV3tvUv9HhRdHJQlDyls6M5DiXkjZZ3",
       "drive_url": "https://drive.google.com/file/d/1HxV3tvUv9HhRdHJQlDyls6M5DiXkjZZ3/view?usp=drivesdk"
     }
-  ]
+  ],
+  "refactor_musical": {
+    "date": "2026-12-28",
+    "previous_publication": {
+      "fecha_ar": "2026-12-27",
+      "instagram": {
+        "status": "published",
+        "verified": true,
+        "url": "https://www.instagram.com/p/DhdzZbiRbh0/",
+        "submissions": 1,
+        "public_verified_at_ar": "2026-12-27T17:39:00-03:00 (aprox.)",
+        "verification": "MBS mostró error posterior a un envío; 51 posts y carrusel visible con cuatro páginas y caption exacto. No se reenvió. Etiqueta IA no expuesta."
+      },
+      "tiktok": {
+        "status": "published",
+        "verified": true,
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724085696146722056",
+        "submissions": 1,
+        "created_at_ar": "2026-12-27T17:37:00-03:00 (precisión minuto)",
+        "public_verified_at_ar": "2026-12-27T17:39:00-03:00 (aprox.)",
+        "verification": "Studio Everyone tras revisión, 51 posts, cuatro fotos cargadas en orden, etiqueta IA activada, sin selección de sonido, caption espejo."
+      }
+    },
+    "preserved_png": true,
+    "reason": "restore original order after video music refactor"
+  }
 }

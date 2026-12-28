@@ -2,34 +2,31 @@
   "episode": "EP064",
   "version": "v1.1",
   "status": "closed",
-  "published_date_ar": "2026-12-27",
+  "published_date_ar": "2026-12-28",
   "scheduled_at_ar": "2026-12-27T14:30:00-03:00",
   "instagram": {
-    "url": "https://www.instagram.com/reel/DhdfBuePC2v/",
-    "id": "DhdfBuePC2v",
+    "url": "https://www.instagram.com/intellecta.knowledge/reel/DhgnuGYS9sr/",
+    "id": "DhgnuGYS9sr",
     "verified": true,
-    "ai_label": true,
+    "ai_label": null,
     "account": "@intellecta.knowledge",
-    "submissions": 1,
-    "public_verified_at_ar": "2026-12-27T14:42:00-03:00 (aprox.)"
+    "submissions": 1
   },
   "tiktok": {
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724039842673249543",
-    "id": "7724039842673249543",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724491990980627720",
+    "id": "7724491990980627720",
     "verified": true,
     "visibility": "Everyone",
     "ai_label": true,
     "account": "@intellecta.knowledge",
     "submissions": 1,
     "music_copyright": "No issues found",
-    "content_check": "No issues found; Everyone verified after review",
-    "created_at_ar": "2026-12-27T14:39:00-03:00 (precisión minuto)",
-    "public_verified_at_ar": "2026-12-27T14:42:00-03:00 (aprox.)"
+    "content_check": "Everyone verified after review"
   },
   "media": {
     "filename": "EP064_ML_KEM_v1.1.mp4",
-    "sha256": "02ff02e756c26f4fae1f6d72fde9fc4ae952cf1bd6bdaa8e0a4941d652fe6610",
-    "bytes": 2419276,
+    "sha256": "3f84869ffea612731de65cb9052b10710a7b5a19ace4dad4e7715e59a3a0b1a4",
+    "bytes": 2411620,
     "duration_s": 71.16666666666667,
     "dimensions": [
       1080,
@@ -43,19 +40,71 @@
     "private": true,
     "size_sha256_match": true,
     "individual_archive": true,
-    "index_count": 110,
-    "url": "https://drive.google.com/file/d/19zlQKJAnrLsKYtiBWwYRfSpfDOxT1U0j/view",
-    "folder_id": "1k_2rKQkdyEWVJuAHeleOlnvtLduB83cf"
+    "updated_in_place": true
   },
   "buffer": false,
   "music": {
-    "title": "Pulso Modular",
-    "author": "Intellecta",
-    "source": "original procedural",
-    "offset_s": 0,
-    "end_s": 71.16666666666667,
-    "sha256_mixed_bed": "11a8ab45096b9f7cab66eb504dfb9254f6362c5e49e156ef8c65d35ec21b2a63"
+    "title": "We used To Dance",
+    "author": "HoliznaCC0",
+    "source": "https://opengameart.org/content/retro-wave-collection",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "offset_s": 45,
+    "end_s": 116.16666666666667
   },
   "theoretical_post_approval": "PASS",
-  "caption": "¿Cómo se establece un secreto compartido en criptografía poscuántica? ML-KEM (FIPS 203) usa Module-LWE y encapsulación de claves. Mirá el flujo de generación, encapsulación, decapsulación y uso en un protocolo. Un KEM no autentica por sí solo. #Intellecta #Criptografía #PQC #MLKEM #Ciberseguridad\nMúsica: Pulso Modular, Intellecta"
+  "caption": "¿Cómo se establece un secreto compartido en criptografía poscuántica? ML-KEM (FIPS 203) usa Module-LWE y encapsulación de claves. Mirá el flujo de generación, encapsulación, decapsulación y uso en un protocolo. Un KEM no autentica por sí solo. #Intellecta #Criptografía #PQC #MLKEM #Ciberseguridad\nMúsica: We used To Dance, HoliznaCC0.",
+  "cover": "first video frame PNG explicitly uploaded and public covers verified on both",
+  "refactor_musical": {
+    "date": "2026-12-28",
+    "video_packets_preserved": true,
+    "original_voice_preserved": true,
+    "previous_publication": {
+      "published_date_ar": "2026-12-27",
+      "instagram": {
+        "url": "https://www.instagram.com/reel/DhdfBuePC2v/",
+        "id": "DhdfBuePC2v",
+        "verified": true,
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "submissions": 1,
+        "public_verified_at_ar": "2026-12-27T14:42:00-03:00 (aprox.)"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724039842673249543",
+        "id": "7724039842673249543",
+        "verified": true,
+        "visibility": "Everyone",
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "submissions": 1,
+        "music_copyright": "No issues found",
+        "content_check": "No issues found; Everyone verified after review",
+        "created_at_ar": "2026-12-27T14:39:00-03:00 (precisión minuto)",
+        "public_verified_at_ar": "2026-12-27T14:42:00-03:00 (aprox.)"
+      },
+      "media": {
+        "filename": "EP064_ML_KEM_v1.1.mp4",
+        "sha256": "02ff02e756c26f4fae1f6d72fde9fc4ae952cf1bd6bdaa8e0a4941d652fe6610",
+        "bytes": 2419276,
+        "duration_s": 71.16666666666667,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "fps": 30,
+        "frames": 2135
+      },
+      "music": {
+        "title": "Pulso Modular",
+        "author": "Intellecta",
+        "source": "original procedural",
+        "offset_s": 0,
+        "end_s": 71.16666666666667,
+        "sha256_mixed_bed": "11a8ab45096b9f7cab66eb504dfb9254f6362c5e49e156ef8c65d35ec21b2a63"
+      },
+      "status": "retired during authorized musical refactor"
+    },
+    "qa": "PASS; same exact corrected master uploaded to both native platforms and private Drive"
+  },
+  "post_count_each_including_welcome": 48
 }
