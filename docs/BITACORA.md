@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**27/12 23:54 AR — Auditoría previa independiente solicitada por José:** 208/208; 139 PASS, 44 matices, 21 materiales y 4 visuales. [Informe y matrices](AUDITORIA_TEORICA_PRIORITARIOS_20261227.md). No recomendable aprobar v1.0; informe 49 páginas/matriz y expediente entregados, pendientes decisión sobre correcciones/visual. No producción ni publicación, originales intactos. 54/134 cerradas.
+
 **27/12 23:28 AR — Fotogramas de ciclo prioritario v1.0 ENTREGADOS:** 10 PDF con 208 PNG (168 fotogramas, 40 fichas), QA previa y fuentes, 208/208 manifest y pixels exactos en PDF materializado; ZIP recuperable verificado. [Preproducción](PREPRODUCCION_PRIORITARIOS_20261227.md). Aprobación visual conjunta PENDIENTE; no producir audiovisual hasta OK expreso. 54/134 cerradas, reserva 0/8.
 
 **27/12/2026 23:14 AR — Prioridad absoluta:** José seleccionó diez ciclos nuevos (diez distintos tras eliminar repetición exacta de sistemas embebidos y separar agentes generales de RAG). [Plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099/CS027–036. 40 nuevas piezas pendientes de fotogramas y aprobación visual; no intercalar el itinerario anterior ni GPU hasta cerrar CS036. Se mantienen aprobaciones de piezas previas. 54/134 cerradas, 80 pendientes (40 prioritarias +40 anteriores); Drive125/125, reserva0/8. Próximo LLM por dentro.
