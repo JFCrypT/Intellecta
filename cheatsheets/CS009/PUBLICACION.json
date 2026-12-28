@@ -1,0 +1,84 @@
+{
+  "id": "CS009",
+  "version": "v3.1",
+  "formato": "carrusel de fotos",
+  "cantidad": 6,
+  "qa_final": "PASS; 6/6 SHA-256 y tamaños exactos, 411 verificaciones independientes, teoría post-aprobación PASS y concordancia directa de cátedra documentada",
+  "publisher": "Meta Business Suite / TikTok Studio",
+  "fecha_ar": "2026-12-27",
+  "scheduled_at_ar": "2026-12-27T21:30:00-03:00",
+  "musica": false,
+  "ai_generated": {
+    "instagram": null,
+    "tiktok": true
+  },
+  "title_tiktok": "Circuitos RC, RL y RLC: guía de consulta",
+  "caption": "Repasá los circuitos RC, RL y RLC: ecuaciones diferenciales, constantes de tiempo, funciones de transferencia, amortiguamiento y criterios de polos. Incluye circuitos serie y paralelo y el procedimiento de Thévenin y Norton para transitorios de primer orden. Guardá esta guía para tus ejercicios. ¿Qué circuito te resulta más difícil?\n\n#Intellecta #Electrónica #Circuitos #Ingeniería #TeoríaDeCircuitos",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.instagram.com/p/DheNtnyRahu/",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-27T21:29:00-03:00 (aprox.)",
+    "verification": "MBS Publish una vez, perfil nativo 55 posts incl. bienvenida, caption espejo y seis páginas verificadas por img_index 1–6. Etiqueta IA no expuesta; no Boost ni música."
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724144979790138625",
+    "submissions": 1,
+    "created_at_ar": "2026-12-27T21:27:00-03:00 (precisión minuto del sitio)",
+    "public_verified_at_ar": "2026-12-27T21:29:00-03:00 (aprox.)",
+    "verification": "Studio Everyone tras revisión, 55 posts incl. bienvenida, seis fotos cargadas en orden, etiqueta IA activada, sin selección de sonido, caption espejo."
+  },
+  "drive": {
+    "estado": "archivado",
+    "folder_id": "15_fdTZGzPIBPeYWB-6jwU9yTJXgNfI_R",
+    "url": "https://drive.google.com/drive/folders/15_fdTZGzPIBPeYWB-6jwU9yTJXgNfI_R",
+    "verificacion": "6/6 SHA-256, bytes, carpeta privada y propietario único verificados; índice 125/125."
+  },
+  "archivos": [
+    {
+      "file": "CS009_01.png",
+      "sha256": "d38f3b330ac53e922cca42e42904e8f9edf9d5f2c61c5ba9c767d6555da8761d",
+      "bytes": 99296,
+      "drive_id": "177c4sPNWf15P9GQqeZTdX6hy5mYgoUUU",
+      "drive_url": "https://drive.google.com/file/d/177c4sPNWf15P9GQqeZTdX6hy5mYgoUUU/view?usp=drivesdk"
+    },
+    {
+      "file": "CS009_02.png",
+      "sha256": "ee2a091e79e0a09399af8e60ab522596e1598e3466a0f795d26e4b41b08a27fc",
+      "bytes": 92480,
+      "drive_id": "1pFVPGnQ8yn09c5CByoYkbcqTUtWHExgH",
+      "drive_url": "https://drive.google.com/file/d/1pFVPGnQ8yn09c5CByoYkbcqTUtWHExgH/view?usp=drivesdk"
+    },
+    {
+      "file": "CS009_03.png",
+      "sha256": "5b4dd408348bbc4fb5952e135d03e42eb7b77eb62197e5da93392e2667495573",
+      "bytes": 112803,
+      "drive_id": "1DsbARl-Ud3z5-bu4Smd2iFzNdg5Myeoi",
+      "drive_url": "https://drive.google.com/file/d/1DsbARl-Ud3z5-bu4Smd2iFzNdg5Myeoi/view?usp=drivesdk"
+    },
+    {
+      "file": "CS009_04.png",
+      "sha256": "dd32093b533e5a9fc6f583321adc4dcb4e5a8f95738c2bc87981f5c56a8794ae",
+      "bytes": 109716,
+      "drive_id": "1n3t7bQ_1RlWubHQgZ4CG6eyMUKEZDmTw",
+      "drive_url": "https://drive.google.com/file/d/1n3t7bQ_1RlWubHQgZ4CG6eyMUKEZDmTw/view?usp=drivesdk"
+    },
+    {
+      "file": "CS009_05.png",
+      "sha256": "efaedce02342ae17fff3a12ef67d0403ab4f1dc8c36a9d001cb3509a9666a16b",
+      "bytes": 108299,
+      "drive_id": "1v9mlv-_OEsUPZkLUzFozLSmxMT6G8uCe",
+      "drive_url": "https://drive.google.com/file/d/1v9mlv-_OEsUPZkLUzFozLSmxMT6G8uCe/view?usp=drivesdk"
+    },
+    {
+      "file": "CS009_06.png",
+      "sha256": "ad433acbd3e1941b68e790d74c02acb771a7cad999edf0aed439a1fdd24aee84",
+      "bytes": 80560,
+      "drive_id": "1Haxt98dfa7EuogVSj-kdc3OHg42yq9v9",
+      "drive_url": "https://drive.google.com/file/d/1Haxt98dfa7EuogVSj-kdc3OHg42yq9v9/view?usp=drivesdk"
+    }
+  ]
+}

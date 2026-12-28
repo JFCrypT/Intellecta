@@ -20,7 +20,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 6 | EP057 Linealización mediante Taylor → EP058 Jacobianos y espacio de estados → EP059 Péndulo invertido: comparación local | CS023 | Ciclo cerrado en ambas redes y Drive; cuatro piezas publicadas |
 | 7 | EP060 Bit vs qubit → EP061 Compuertas X, H y CNOT → EP062 Circuito de Bell y NumPy → EP063 Cuántica y criptografía | CS024 | Cerrado, 4 videos + CS024 publicados y verificados; QA final/post-teoría PASS |
 | 7b | EP064 ML-KEM → EP065 ML-DSA → EP066 SLH-DSA | CS025 | Cerrado: EP064/065/066 y CS025 publicados en ambas redes y archivados, QA final/post-teoría PASS |
-| 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | EP025 v3.1, EP026 v3.0 y EP027 v3.1 cerrados; CS009 v3.1 en reserva QA final PASS; auditoría teórica posterior PASS. |
+| 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | Cerrado: EP025 v3.1, EP026 v3.0, EP027 v3.1 y CS009 v3.1 publicados espejo y archivados; QA final y auditoría teórica posterior PASS. |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
 | 9b (28/12) | EP067 CPU y GPU → EP068 CUDA Python → EP069 Benchmark CPU/GPU | CS026 | Aprobado visual y teóricamente; QA final pendiente |
 | 10 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |

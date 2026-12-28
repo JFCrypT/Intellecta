@@ -4,7 +4,7 @@ Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añ
 
 **Excepciones 26–28/12, exclusivamente:**
 
-**26/12:** completar FEM escalonado hasta 15:00 AR: EP052 09:17–09:19 publicado y verificado, EP053 12:30, CS021 14:15. Después, EP057 → EP058 → EP059 → CS023 con objetivo de cierre 20:00, v1.0 ya aprobado, sujeto a QA final autónomo y disponibilidad real de ambos destinos/Drive. No publicar en bloque ni saltar el orden. Si el ciclo no llega a cerrar, EP025 y las siguientes piezas quedan en reserva y se reajusta el calendario, sin superar los límites ordinarios a partir del 28/12.
+**26/12:** completar FEM escalonado hasta 15:00 AR: EP052 09:17–09:19 publicado y verificado, EP053 12:30, CS021 14:15. Después, EP057 → EP058 → EP059 → CS023 con objetivo de cierre 20:00, v1.0 ya aprobado, sujeto a QA final autónomo y disponibilidad real de ambos destinos/Drive. No publicar en bloque ni saltar el orden. Si el ciclo no llega a cerrar, EP025 y las siguientes piezas quedan en reserva y se reajusta el calendario, sin superar los límites ordinarios a partir del 29/12, salvo la excepción aprobada del 28/12.
 
 **27/12:** orden definitivo indicado por José a las 08:35 AR: cuántica (excepción **4 videos + 1 ficha**), ciclo completo poscuántico (3+1), luego ICS (3+1). Horarios AR objetivo, sujetos a aprobación, QA, espejo, archivo y capacidad:
 | Hora | Pieza |
@@ -23,7 +23,7 @@ Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añ
 | 20:30 | EP027 Protocolos |
 | 21:30 | CS009 Circuitos |
 
-No saltar ni duplicar si hay demora; excepción de 13 piezas exclusivamente el 27/12. EP046 ML-KEM posterior se retiene por duplicación potencial; reemplazo futuro a definir. Reanudar según la excepción del 28/12, sin repetir CS009 si cerrado.
+Cierre del 27/12: 13/13 piezas publicadas en ambas redes y archivadas, QA final y post-aprobación PASS, 54/94 cerradas. No saltar ni duplicar si hay demora; excepción de 13 piezas exclusivamente el 27/12. EP046 ML-KEM posterior se retiene por duplicación potencial; reemplazo futuro a definir. Reanudar según la excepción del 28/12, sin repetir CS009 si cerrado.
 
 **28/12:** José pidió el ciclo extraordinario de GPU y mantener los tiempos escalonados del 27. Objetivo 8 piezas, conservar el orden original, completar primero el ciclo 9 (EP028, EP002, EP003 y CS010), luego GPU. GPU (EP067 v1.0 intacta; EP068/EP069/CS026 v1.1) aprobado 27/12 17:07 AR, auditoría teórica posterior PASS con limitación GPU física; únicamente publicar tras QA final PASS. Las ventanas de mañana se programaron a las 09:00, 10:15, 11:30, 13:30, 15:30, 16:30, 18:30 y 21:30 AR.
 
@@ -65,7 +65,7 @@ Temas y versiones: [videos](CATALOGO.md) · [fichas](CATALOGO_CHEATSHEETS.md). L
 - Reserva privada con versión, hash, QA, subtítulos, caption y ubicación autorizada recuperable, nunca medios ni ubicaciones privadas en Git. No enviar anticipadamente al Drive definitivo.
 - En cada turno, publicar solo la pieza debida y QA PASS en ambos destinos. Comprobar ambos compositores antes del primer envío, conciliar ambos, archivo individual Drive, recibos, estado. No duplicar, no publicar deliberadamente en una sola red ni enviar en bloque para recuperar atrasos.
 - Si una sesión interrumpe producción, preservar checkpoint y reanudar la misma pieza. Cinco ventanas aproximadas AR 00:30/08:30/12:30/18:30/21:30; priorizar publicación debida dentro de ventana, luego producción. Evitar ejecuciones simultáneas. Sin servicios pagos ni compra de créditos; detener si se alcanza límite y reanudar cuando restablecido. El estado de publicación se cuenta solo al cerrar espejo y Drive.
-- Revisar datos nativos a las 24 y 72 horas por pieza (vistas, retención, guardados, compartidos, seguidores cuando estén disponibles); ajustar horario común cada tres días si evidencia suficiente, registrar cambios sin alterar secuencia. Si se atrasa, comunicar revisión de fecha; no sacrificar rigor ni superar tres publicaciones diarias por red, salvo autorización explícita de José para 26 y 27/12.
+- Revisar datos nativos a las 24 y 72 horas por pieza (vistas, retención, guardados, compartidos, seguidores cuando estén disponibles); ajustar horario común cada tres días si evidencia suficiente, registrar cambios sin alterar secuencia. Si se atrasa, comunicar revisión de fecha; no sacrificar rigor ni superar tres publicaciones diarias por red, salvo autorización explícita de José para 26, 27 y 28/12.
 - Mantener QA y aprobaciones vigentes, música synthwave para videos y carruseles silenciosos. No alterar publicaciones anteriores.
 
 Al finalizar los 94 lugares del plan (incluido el reemplazo de EP046 una vez definido y aprobado), informar al propietario, enlaces y bloque de comandos pull. Continuar con nueva etapa solo después de aprobar los fotogramas correspondientes.
