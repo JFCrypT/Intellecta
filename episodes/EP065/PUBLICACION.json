@@ -2,34 +2,31 @@
   "episode": "EP065",
   "version": "v1.1",
   "status": "closed",
-  "published_date_ar": "2026-12-27",
+  "published_date_ar": "2026-12-28",
   "scheduled_at_ar": "2026-12-27T15:30:00-03:00",
   "instagram": {
-    "url": "https://www.instagram.com/reel/Dhdlq4HvXR_/",
-    "id": "Dhdlq4HvXR_",
+    "url": "https://www.instagram.com/intellecta.knowledge/reel/DhgoD80B-It/",
+    "id": "DhgoD80B-It",
     "verified": true,
-    "ai_label": true,
+    "ai_label": null,
     "account": "@intellecta.knowledge",
-    "submissions": 1,
-    "public_verified_at_ar": "2026-12-27T15:40:00-03:00 (aprox.)"
+    "submissions": 1
   },
   "tiktok": {
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724054800047951124",
-    "id": "7724054800047951124",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724492790482177286",
+    "id": "7724492790482177286",
     "verified": true,
     "visibility": "Everyone",
     "ai_label": true,
     "account": "@intellecta.knowledge",
     "submissions": 1,
     "music_copyright": "No issues found",
-    "content_check": "No issues found; Everyone verified after review",
-    "created_at_ar": "2026-12-27T15:37:00-03:00 (precisión minuto)",
-    "public_verified_at_ar": "2026-12-27T15:40:00-03:00 (aprox.)"
+    "content_check": "Everyone verified after review"
   },
   "media": {
     "filename": "EP065_ML_DSA_v1.1.mp4",
-    "sha256": "78a62752c76d116124ec6efa13a48472fc6d3ff030cb5eed28690772a0887b59",
-    "bytes": 2295976,
+    "sha256": "f6be23aeff7316287fe578f5392b9acb23bb8226a5412532d3e169287450be52",
+    "bytes": 2317395,
     "duration_s": 70.66666666666667,
     "dimensions": [
       1080,
@@ -43,19 +40,71 @@
     "private": true,
     "size_sha256_match": true,
     "individual_archive": true,
-    "index_count": 111,
-    "url": "https://drive.google.com/file/d/1M26GGNaBFDVly3J6DtFMygpBUNYCGOzW/view",
-    "folder_id": "1mVPayx8Q4euGv3ZTElt46x-eFBgBOeuI"
+    "updated_in_place": true
   },
   "buffer": false,
   "music": {
-    "title": "Firma de Neón",
-    "author": "Intellecta",
-    "source": "original procedural",
-    "offset_s": 0,
-    "end_s": 70.66666666666667,
-    "sha256_mixed_bed": "91e53b5c05c35616ceb7a53c9a0eb44e76bddd33a4827efc8f19c70e0d490d78"
+    "title": "Lost in the Snow Wave",
+    "author": "hatmix",
+    "source": "https://opengameart.org/content/lost-in-the-snow-wave",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "offset_s": 42,
+    "end_s": 112.66666666666667
   },
   "theoretical_post_approval": "PASS",
-  "caption": "¿Cómo firmar documentos y firmware de forma poscuántica? ML-DSA (FIPS 204) emplea retículas modulares y una estructura de desafío y respuesta. Repasá la firma, la verificación y los tamaños de ML-DSA-44. La clave pública debe ser auténtica. #Intellecta #Criptografía #PQC #MLDSA #Ciberseguridad\nMúsica: Firma de Neón, Intellecta"
+  "caption": "¿Cómo firmar documentos y firmware de forma poscuántica? ML-DSA (FIPS 204) emplea retículas modulares y una estructura de desafío y respuesta. Repasá la firma, la verificación y los tamaños de ML-DSA-44. La clave pública debe ser auténtica. #Intellecta #Criptografía #PQC #MLDSA #Ciberseguridad\nMúsica: Lost in the Snow Wave, hatmix.",
+  "cover": "first video frame PNG explicitly uploaded and public covers verified on both",
+  "refactor_musical": {
+    "date": "2026-12-28",
+    "video_packets_preserved": true,
+    "original_voice_preserved": true,
+    "previous_publication": {
+      "published_date_ar": "2026-12-27",
+      "instagram": {
+        "url": "https://www.instagram.com/reel/Dhdlq4HvXR_/",
+        "id": "Dhdlq4HvXR_",
+        "verified": true,
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "submissions": 1,
+        "public_verified_at_ar": "2026-12-27T15:40:00-03:00 (aprox.)"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724054800047951124",
+        "id": "7724054800047951124",
+        "verified": true,
+        "visibility": "Everyone",
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "submissions": 1,
+        "music_copyright": "No issues found",
+        "content_check": "No issues found; Everyone verified after review",
+        "created_at_ar": "2026-12-27T15:37:00-03:00 (precisión minuto)",
+        "public_verified_at_ar": "2026-12-27T15:40:00-03:00 (aprox.)"
+      },
+      "media": {
+        "filename": "EP065_ML_DSA_v1.1.mp4",
+        "sha256": "78a62752c76d116124ec6efa13a48472fc6d3ff030cb5eed28690772a0887b59",
+        "bytes": 2295976,
+        "duration_s": 70.66666666666667,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "fps": 30,
+        "frames": 2120
+      },
+      "music": {
+        "title": "Firma de Neón",
+        "author": "Intellecta",
+        "source": "original procedural",
+        "offset_s": 0,
+        "end_s": 70.66666666666667,
+        "sha256_mixed_bed": "91e53b5c05c35616ceb7a53c9a0eb44e76bddd33a4827efc8f19c70e0d490d78"
+      },
+      "status": "retired during authorized musical refactor"
+    },
+    "qa": "PASS; same exact corrected master uploaded to both native platforms and private Drive"
+  },
+  "post_count_each_including_welcome": 49
 }
