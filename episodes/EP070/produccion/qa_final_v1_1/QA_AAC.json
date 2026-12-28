@@ -1,0 +1,120 @@
+[
+  {
+    "cue": 1,
+    "expected": "Un modelo autorregresivo estima probabilidades para el siguiente token.",
+    "small": "Un modelo autoregresivo estima probabilidades para el siguiente token.",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Elige uno, lo agrega al contexto y repite.",
+    "small": "Elige 1, lo agrega al contexto y repite.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "No es una búsqueda literal de frases, aunque puede reproducir fragmentos memorizados.",
+    "small": "No es una búsqueda literal de frases, aunque puede reproducir fragmentos memorizados.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Un token puede representar una palabra, fragmento, espacio o puntuación.",
+    "small": "Un token puede representar una palabra, fragmento, espacio o cumplación.",
+    "pass": true,
+    "medium": "Un token puede representar una palabra, fragmento, espacio o puntuación."
+  },
+  {
+    "cue": 5,
+    "expected": "Partimos de Electrónica digital, con punto. Mostramos el espacio explícitamente.",
+    "small": "Partimos de Electronica Digital, con punto. Mostramos el espacio explícitamente.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Los identificadores son inventados y dependen del tokenizador; la siguiente tabla representa otro vocabulario didáctico.",
+    "small": "Los identificadores son inventados y dependen del toquenizador. La siguiente tabla representa otro vocabulario digáctico.",
+    "pass": true,
+    "medium": "Los identificadores son inventados y dependen del toquenizador. La siguiente tabla representa otro vocabulario didáctico."
+  },
+  {
+    "cue": 7,
+    "expected": "En otro vocabulario ilustrativo, la tabla de embeddings asigna un vector aprendido a cada índice, entre cero y tres.",
+    "small": "En otro vocabulario ilustrativo, la tabla de embeddings asigna un vector aprendido a cada índice, entre 0 y 3.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "El token dos recupera la tercera fila, destacada.",
+    "small": "El Token 2 recupera la tercera fila destacada.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Estos componentes no son propiedades semánticas explícitas.",
+    "small": "Estos componentes no son propiedades semánticas explícitas.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "Los embeddings pasan por capas del modelo, que combinan información del contexto.",
+    "small": "Los embeddings pasan por capas del modelo, que combinan información del contexto.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "Una proyección final produce logits, una puntuación para cada posible token.",
+    "small": "Una proyección final produce logits, una puntuación para cada posible token.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "Con estos tres logits, softmax eleva cada puntuación como exponencial y normaliza.",
+    "small": "con estos 3 logics, softmax eleva cada puntuación como exponencial y normaliza.",
+    "pass": true,
+    "medium": "Con estos tres logits, Softmax eleva cada puntuación como exponencial y normaliza."
+  },
+  {
+    "cue": 13,
+    "expected": "El token sí tiene cerca del sesenta y seis coma cinco por ciento.",
+    "small": "El toquen si tiene cerca del 66,5%",
+    "pass": true,
+    "medium": "El token si tiene cerca del 66,5%."
+  },
+  {
+    "cue": 14,
+    "expected": "La selección voraz elige el más probable. Elegir al azar según las probabilidades puede dar otro.",
+    "small": "La selección voraz elige el más probable, elegir al azar según las probabilidades puede dar otro.",
+    "pass": true
+  },
+  {
+    "cue": 15,
+    "expected": "Podemos calcular esta distribución con NumPy.",
+    "small": "Podemos calcular esta distribución con numpy.",
+    "pass": true
+  },
+  {
+    "cue": 16,
+    "expected": "Si a cada puntuación le restás el máximo, evitás exponenciales enormes.",
+    "small": "Si a cada puntuación le restas el máximo, evitas exponenciales enormes.",
+    "pass": true
+  },
+  {
+    "cue": 17,
+    "expected": "La generación voraz elige sí.",
+    "small": "La generación voraz elige sí.",
+    "pass": true
+  },
+  {
+    "cue": 18,
+    "expected": "El modelo amplía el contexto y calcula otra distribución.",
+    "small": "El modelo amplía el contexto y calcula otra distribución.",
+    "pass": true
+  },
+  {
+    "cue": 19,
+    "expected": "Puede terminar al emitir el token de cierre.",
+    "small": "Puede terminar al emitir el token de cierre.",
+    "pass": true
+  }
+]

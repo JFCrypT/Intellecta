@@ -18,8 +18,8 @@ Los embeddings pasan por capas del modelo, que combinan información del context
 
 ## Escena 5: Softmax: de logits a probabilidades
 
-Con estos tres logits, softmax eleva cada puntuación como exponencial y normaliza. El token sí tiene cerca del sesenta y seis coma cinco por ciento. Decodificación voraz elegiría el más probable; muestreo puede elegir otros.
+Con estos tres logits, softmax eleva cada puntuación como exponencial y normaliza. El token sí tiene cerca del sesenta y seis coma cinco por ciento. La selección voraz elige el más probable. Elegir al azar según las probabilidades puede dar otro.
 
 ## Escena 6: Probá la predicción en Python
 
-Podemos calcular esta distribución con NumPy. Restar el máximo evita exponenciales innecesariamente grandes. La generación voraz elige sí. El modelo recibe el contexto ampliado, calcula otra distribución y puede detenerse al emitir el token de fin.
+Podemos calcular esta distribución con NumPy. Si a cada puntuación le restás el máximo, evitás exponenciales enormes. La generación voraz elige sí. El modelo amplía el contexto y calcula otra distribución. Puede terminar al emitir el token de cierre.
