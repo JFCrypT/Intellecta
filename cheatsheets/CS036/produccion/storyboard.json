@@ -1,0 +1,90 @@
+[
+  [
+    "ASK, FSK y PSK",
+    "01 / Parámetro modificado",
+    [
+      [
+        "ASK",
+        "s_b=A_b\\cos(2\\pi f_ct)",
+        "Amplitud discreta. OOK: cero o amplitud A."
+      ],
+      [
+        "FSK",
+        "s_b=A\\cos(2\\pi f_b t+\\phi_b)",
+        "Frecuencia discreta. BFSK: dos estados."
+      ],
+      [
+        "PSK",
+        "s_b=A\\cos(2\\pi f_ct+\\phi_b)",
+        "Fase discreta. BPSK: 0 y π."
+      ]
+    ],
+    "Modulación: la señal moduladora cambia un parámetro de la portadora."
+  ],
+  [
+    "Constelaciones I-Q",
+    "02 / Bits por símbolo",
+    [
+      [
+        "SÍMBOLO COMPLEJO",
+        "s=I+jQ",
+        "QPSK: (±1±j)/sqrt(2). Cuatro fases."
+      ],
+      [
+        "16-QAM",
+        "I,Q\\in\\{-3,-1,1,3\\}/\\sqrt{10}",
+        "Gray por eje: 00, 01, 11, 10. Energía media Es=1."
+      ],
+      [
+        "TASAS BRUTAS",
+        "R_b=R_s\\log_2 M",
+        "1 Mbaud: 2 Mbit/s QPSK, 4 Mbit/s 16-QAM. Sin sobrecarga."
+      ]
+    ],
+    "M es el número de símbolos; R_s en baud; R_b en bit/s."
+  ],
+  [
+    "BER y canal AWGN",
+    "03 / Comparación",
+    [
+      [
+        "ESTIMADOR BER",
+        "\\widehat P_b=N_{err}/N_b",
+        "Contar bits, no símbolos. 25/10000 = 0,0025."
+      ],
+      [
+        "AWGN COMPLEJO",
+        "r=s+n,\\quad n_I,n_Q\\sim\\mathcal{N}(0,N_0/2)",
+        "Ruido independiente en ambos ejes."
+      ],
+      [
+        "NORMALIZACIÓN",
+        "\\gamma_b=10^{(E_b/N_0)_{dB}/10}",
+        "Es=1; k=log₂ M; Eb=1/k; N₀=1/(kγb)."
+      ]
+    ],
+    "Para rendimiento BER por bit, comparar a igual E_b/N₀; no a igual E_s/N₀."
+  ],
+  [
+    "Simulación reproducible",
+    "04 / Recepción y resultados",
+    [
+      [
+        "DETECCIÓN COHERENTE",
+        "\\hat s=\\arg\\min_{c\\in\\mathcal{C}}|r-c|^2",
+        "Punto más cercano. Etiquetas Gray y bits equiprobables."
+      ],
+      [
+        "QPSK TEÓRICA",
+        "P_b=Q(\\sqrt{2\\gamma_b})",
+        "Q es la cola gaussiana estándar. Sin FEC."
+      ],
+      [
+        "16-QAM TEÓRICA EXACTA",
+        "P_b=(3Q(u)+2Q(3u)-Q(5u))/4",
+        "u=sqrt(0,8 γb); Gray cuadrada y AWGN coherente."
+      ]
+    ],
+    "Monte Carlo: 200.000 símbolos por punto. Sin sincronización imperfecta, interferencia ni fading."
+  ]
+]

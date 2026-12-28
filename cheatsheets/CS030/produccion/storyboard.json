@@ -1,0 +1,127 @@
+{
+  "episode": "CS030",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "pages": [
+    {
+      "index": 1,
+      "title": "CAD: parámetros y geometría",
+      "file": "CS030_v1.0_01.png",
+      "version": "v1.0",
+      "sha256": "cff9a23966128ca3fcb0d55ee2c41fe4d27d0a1f827c1c329e089d67c6948081",
+      "audit_resolution": "PASS: preservado byte idéntico.",
+      "content": [
+        "CAD: parámetros y geometría",
+        "01 / FreeCAD y diseño verificable",
+        [
+          [
+            "DIMENSIONES NOMINALES",
+            "L,W,H,D\\;[\\mathrm{mm}]",
+            "Ejemplo: bloque 40×30×10 mm, orificio central D=8 mm."
+          ],
+          [
+            "OPERACIÓN BOOLEANA",
+            "V=LWH-\\pi(D/2)^2H",
+            "Part.makeBox; Part.makeCylinder; bloque.cut(cilindro)."
+          ],
+          [
+            "VALIDAR Y EXPORTAR",
+            "V\\approx11497.345\\;\\mathrm{mm}^3",
+            "Forma válida, un sólido; STL aproxima superficie con triángulos."
+          ]
+        ],
+        "La IA no sustituye la validación geométrica ni la verificación física."
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Slicing: del STL al G-code",
+      "file": "CS030_v1.0_02.png",
+      "version": "v1.0",
+      "sha256": "7ff72a913fc71475915898aab9f228420a17b1054f856460ff3a09d4f3fb33eb",
+      "audit_resolution": "PASS: preservado byte idéntico.",
+      "content": [
+        "Slicing: del STL al G-code",
+        "02 / Parámetros del proceso",
+        [
+          [
+            "CAPAS UNIFORMES",
+            "N=H/h",
+            "Para 10 mm y h=0,2 mm: 50 capas nominales, incluida primera capa."
+          ],
+          [
+            "PAREDES Y RELLENO",
+            "d=0.4,\\quad w=0.45\\;\\mathrm{mm}",
+            "Ejemplo: boquilla 0,4 mm, ancho línea 0,45 mm, 3 paredes, relleno 20 %."
+          ],
+          [
+            "VISTA PREVIA",
+            "\\mathrm{STL}\\longrightarrow\\mathrm{Gcode}",
+            "Seleccioná máquina y filamento; revisá trayectorias, soportes y dimensiones."
+          ]
+        ],
+        "Los ajustes son orientativos; las estimaciones dependen del perfil."
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Holguras y tolerancias",
+      "file": "CS030_v1.1_03.png",
+      "version": "v1.1",
+      "sha256": "04237270fc23ac483b4c522f19c9fd88e570f1f0700f73bd3ef22226dd497ad0",
+      "audit_resolution": "Cmin=0 no garantiza ajuste libre; considerar forma, temperatura y rugosidad, sin afirmar mediciones reales.",
+      "content": [
+        "Holguras y tolerancias",
+        "03 / Diseño de ajustes",
+        [
+          [
+            "HOLGURA DIAMETRAL",
+            "C=D_h-D_s",
+            "Ejemplo: agujero 8,2 mm, eje 8 mm; C=0,2 mm."
+          ],
+          [
+            "LÍMITES",
+            "C_{min}=D_{h,min}-D_{s,max}",
+            "Agujero 8,2 ±0,1; eje 8 ±0,1 mm: Cmin=0 mm."
+          ],
+          [
+            "MÁXIMO",
+            "C_{max}=D_{h,max}-D_{s,min}",
+            "Para el mismo ejemplo, Cmax=0,4 mm. Holgura radial nominal C/2."
+          ]
+        ],
+        "Valores nominales, no mediciones. Cmin=0 no garantiza ajuste libre: considerar forma, temperatura y rugosidad."
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Medición y calibración",
+      "file": "CS030_v1.0_04.png",
+      "version": "v1.0",
+      "sha256": "f9ec3d15226796644fcc78ff036d915f680a166abe107e65dedf7a1c7fbcce59",
+      "audit_resolution": "PASS: preservado byte idéntico.",
+      "content": [
+        "Medición y calibración",
+        "04 / Cerrar el ciclo",
+        [
+          [
+            "ERROR DIMENSIONAL",
+            "e_D=D_{med}-D_{nom}",
+            "Ejemplo hipotético: 8,0−8,2 = −0,2 mm."
+          ],
+          [
+            "PROBETA DE AJUSTE",
+            "D_h=8.0,8.2,8.4,8.6\\;\\mathrm{mm}",
+            "Probar cuatro agujeros y medir con calibre junto con el eje."
+          ],
+          [
+            "ITERAR",
+            "\\mathrm{CAD}\\to\\mathrm{impresion}\\to\\mathrm{medicion}",
+            "Corregir CAD o compensación XY, imprimir de nuevo y comprobar."
+          ]
+        ],
+        "No se declara impresión física; cada material y equipo requiere validación."
+      ]
+    }
+  ]
+}

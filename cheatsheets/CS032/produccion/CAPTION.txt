@@ -1,0 +1,1 @@
+Guía de consulta de robótica matemática: cinemática directa e inversa, Jacobiano, singularidades y trayectoria geométrica. Brazo plano 2R ideal. #Intellecta #Robotica #Matematica

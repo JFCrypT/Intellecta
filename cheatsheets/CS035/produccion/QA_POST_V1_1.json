@@ -1,0 +1,11 @@
+{
+  "status": "PASS_POST_APROBACION_TEORICA",
+  "id": "CS035",
+  "approved_png_sha_pixel_exact": 4,
+  "silent": true,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "scope": "Sin audio ni publicaci\u00f3n; cotejo en QA_FUENTES.md."
+}

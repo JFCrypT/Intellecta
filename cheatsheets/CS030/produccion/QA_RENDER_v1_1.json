@@ -1,0 +1,87 @@
+{
+  "status": "APPROVED_EXACT",
+  "version": "v1.1",
+  "approval": "28/12/2026 00:40 AR. Aprobación explícita de los diez ciclos v1.1.",
+  "frames": [
+    {
+      "id": "CS030",
+      "scene": 1,
+      "title": "CAD: parámetros y geometría",
+      "file": "CS030_v1.0_01.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "CS030_v1.0_01.png",
+      "original_sha256": "cff9a23966128ca3fcb0d55ee2c41fe4d27d0a1f827c1c329e089d67c6948081",
+      "sha256": "cff9a23966128ca3fcb0d55ee2c41fe4d27d0a1f827c1c329e089d67c6948081",
+      "revised_sha256": "cff9a23966128ca3fcb0d55ee2c41fe4d27d0a1f827c1c329e089d67c6948081",
+      "bytes": 103441,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "FreeCAD Documentation, Topological data scripting, Introduction, Geometry/Topology, Boolean operations/Subtraction — https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Topological_data_scripting.md | Gibson, Rosen, Stucker y Khorasani, Additive Manufacturing Technologies, 3.ª ed. (2021), cap. 3 pp. 53–76, resumen editorial consultado; libro completo no disponible sin suscripción — https://link.springer.com/chapter/10.1007/978-3-030-56127-7_3"
+    },
+    {
+      "id": "CS030",
+      "scene": 2,
+      "title": "Slicing: del STL al G-code",
+      "file": "CS030_v1.0_02.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "CS030_v1.0_02.png",
+      "original_sha256": "7ff72a913fc71475915898aab9f228420a17b1054f856460ff3a09d4f3fb33eb",
+      "sha256": "7ff72a913fc71475915898aab9f228420a17b1054f856460ff3a09d4f3fb33eb",
+      "revised_sha256": "7ff72a913fc71475915898aab9f228420a17b1054f856460ff3a09d4f3fb33eb",
+      "bytes": 93278,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "Mismos autores, cap. 6 Material Extrusion pp. 171–201, resumen editorial consultado — https://link.springer.com/chapter/10.1007/978-3-030-56127-7_6 | OrcaSlicer wiki oficial, Line Width, definición métrica, first layer y line types; Arachne varía ancho — https://github.com/OrcaSlicer/OrcaSlicer/wiki/quality_settings_line_width"
+    },
+    {
+      "id": "CS030",
+      "scene": 3,
+      "title": "Holguras y tolerancias",
+      "file": "CS030_v1.1_03.png",
+      "version": "v1.1",
+      "changed": true,
+      "original_file": "CS030_v1.0_03.png",
+      "original_sha256": "48c19bfa846c56dc107962ebee0f8e0bd577f30144a035f17e614cd3c5ac749b",
+      "sha256": "04237270fc23ac483b4c522f19c9fd88e570f1f0700f73bd3ef22226dd497ad0",
+      "revised_sha256": "04237270fc23ac483b4c522f19c9fd88e570f1f0700f73bd3ef22226dd497ad0",
+      "bytes": 93661,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "audit_status": "MATIZ",
+      "resolution": "Cmin=0 no garantiza ajuste libre; considerar forma, temperatura y rugosidad, sin afirmar mediciones reales.",
+      "source_sections": "ISO 286-1:2010 y 286-2:2010, alcance/introducción pública. Conceptos de límites y ajustes; no se emplean clases normalizadas — https://www.iso.org/standard/45975.html | OrcaSlicer wiki oficial, Filament Tolerance Calibration, Handy Models / Orca Tolerance Test — https://github.com/OrcaSlicer/OrcaSlicer/wiki/tolerance_calib"
+    },
+    {
+      "id": "CS030",
+      "scene": 4,
+      "title": "Medición y calibración",
+      "file": "CS030_v1.0_04.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "CS030_v1.0_04.png",
+      "original_sha256": "f9ec3d15226796644fcc78ff036d915f680a166abe107e65dedf7a1c7fbcce59",
+      "sha256": "f9ec3d15226796644fcc78ff036d915f680a166abe107e65dedf7a1c7fbcce59",
+      "revised_sha256": "f9ec3d15226796644fcc78ff036d915f680a166abe107e65dedf7a1c7fbcce59",
+      "bytes": 119282,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "OrcaSlicer wiki oficial, Filament Tolerance Calibration, Handy Models / Orca Tolerance Test — https://github.com/OrcaSlicer/OrcaSlicer/wiki/tolerance_calib | Gibson, Rosen, Stucker y Khorasani, Additive Manufacturing Technologies, 3.ª ed. (2021), cap. 3 pp. 53–76, resumen editorial consultado; libro completo no disponible sin suscripción — https://link.springer.com/chapter/10.1007/978-3-030-56127-7_3"
+    }
+  ]
+}

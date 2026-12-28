@@ -1,0 +1,101 @@
+{
+  "id": "CS035",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "cards": [
+    [
+      "Contraseñas: Argon2id",
+      "01 / Derivación lenta",
+      [
+        [
+          "REGISTRAR",
+          "h=\\mathrm{Argon2id}(P,S,m,t,p)",
+          "Salt aleatorio de 16 bytes; almacenar parámetros, salt y tag."
+        ],
+        [
+          "COSTO RFC 9106",
+          "m=64\\mathrm{MiB},\\ t=3,\\ p=4",
+          "Segunda recomendación; tag de 32 bytes. Ajustar según recursos y política."
+        ],
+        [
+          "VERIFICAR",
+          "",
+          "Argon2id.verify_phc_encoded(P, phc) reutiliza salt y parámetros del registro."
+        ]
+      ],
+      "No usar un hash rápido solo para almacenar contraseñas."
+    ],
+    [
+      "Passkeys / WebAuthn",
+      "02 / Registro y autenticación",
+      [
+        [
+          "REGISTRO",
+          "",
+          "Servidor guarda ID de credencial y clave pública; privada no se transmite al sitio."
+        ],
+        [
+          "ASERCIÓN",
+          "\\sigma=\\mathrm{Sign}_{sk}(A\\|H(C))",
+          "A=authenticatorData; C=clientDataJSON; H=SHA-256."
+        ],
+        [
+          "VALIDACIÓN",
+          "",
+          "Tipo, challenge, origin, rpIdHash; UP=1, UV si se exige, BE/BS coherentes, firma y credencial."
+        ]
+      ],
+      "La passkey resiste phishing por vinculación con el RP; no elimina todos los riesgos."
+    ],
+    [
+      "PKI y certificados X.509",
+      "03 / Identidad y confianza",
+      [
+        [
+          "CERTIFICADO",
+          "",
+          "Identidad, clave pública, vigencia, extensiones y firma del emisor."
+        ],
+        [
+          "CADENA",
+          "",
+          "Ancla de confianza → CA intermedia → servidor. Verificar restricciones y firmas."
+        ],
+        [
+          "IDENTIDAD DEL SERVICIO",
+          "",
+          "Validar nombre esperado contra SAN, vigencia y política de confianza."
+        ]
+      ],
+      "Certificado válido no implica que la aplicación sea confiable."
+    ],
+    [
+      "TLS 1.3: handshake",
+      "04 / Flujo completo típico",
+      [
+        [
+          "ACUERDO",
+          "Z=\\mathrm{ECDH}(sk_C,pk_S)",
+          "ClientHello / ServerHello; secreto y HKDF derivan material de tráfico."
+        ],
+        [
+          "AUTENTICACIÓN",
+          "",
+          "EncryptedExtensions, Certificate, CertificateVerify (firma ligada al hash del transcript), Finished (HMAC): cifrados."
+        ],
+        [
+          "DATOS",
+          "",
+          "Finished del cliente; cifrado autenticado AEAD con claves derivadas por dirección."
+        ]
+      ],
+      "Flujo ECDHE sin PSK, 0-RTT, HRR ni autenticación de cliente."
+    ]
+  ],
+  "frames": [
+    "CS035_v1.1_01.png",
+    "CS035_v1.1_02.png",
+    "CS035_v1.0_03.png",
+    "CS035_v1.1_04.png"
+  ]
+}

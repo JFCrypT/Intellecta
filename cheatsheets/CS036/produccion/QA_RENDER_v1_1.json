@@ -1,0 +1,75 @@
+{
+  "status": "APPROVED_EXACT",
+  "cheatsheet": "CS036",
+  "silent": true,
+  "frames": [
+    {
+      "id": "CS036",
+      "scene": 1,
+      "title": "ASK, FSK y PSK",
+      "file": "CS036_01.png",
+      "sha256": "62341475ff92bec38fd4d4c9bc7c6a969c68b40d8960adce3246328407e601f9",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "original_file": "CS036_01.png",
+      "original_sha256": "62341475ff92bec38fd4d4c9bc7c6a969c68b40d8960adce3246328407e601f9",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "CS036",
+      "scene": 2,
+      "title": "Constelaciones I-Q",
+      "file": "CS036_02.png",
+      "sha256": "5e3d9f5ffea25b21f541f6e9d8e85b86fa73f0b52d4fe9d493bf2324867fbd7a",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "original_file": "CS036_02.png",
+      "original_sha256": "5e3d9f5ffea25b21f541f6e9d8e85b86fa73f0b52d4fe9d493bf2324867fbd7a",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "CS036",
+      "scene": 3,
+      "title": "BER y canal AWGN",
+      "file": "CS036_v1.1_03.png",
+      "sha256": "45f57d45a5f4207db743b4ce668dd385a5ac5a3d37d2b638d1dc103ed806b94b",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "original_file": "CS036_03.png",
+      "original_sha256": "a43ec0f83f5ede4d0f9d0fa897df968550db3229d206705b7c5905eb8cc705c7",
+      "changed": true,
+      "frame_version": "v1.1",
+      "audit": "MATIZ",
+      "resolution": "Pie: «Para rendimiento BER por bit, comparar a igual Eb/N₀; no a igual Es/N₀»."
+    },
+    {
+      "id": "CS036",
+      "scene": 4,
+      "title": "Simulación reproducible",
+      "file": "CS036_04.png",
+      "sha256": "feb6a8c2fa2b724107959f5a71787b862ddbf50ebbaaa8b580503eba09d0ad43",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "original_file": "CS036_04.png",
+      "original_sha256": "feb6a8c2fa2b724107959f5a71787b862ddbf50ebbaaa8b580503eba09d0ad43",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    }
+  ]
+}

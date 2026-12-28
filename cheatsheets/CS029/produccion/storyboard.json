@@ -1,0 +1,96 @@
+{
+  "id": "CS029",
+  "category": "AGENTES DE IA",
+  "version": "v1.1",
+  "status": "PENDING_VISUAL_APPROVAL_V1_1",
+  "pages": [
+    [
+      "LLM y agente",
+      "01 / Objetivo, estado y entorno",
+      [
+        [
+          "LLM",
+          null,
+          "Estima y genera tokens. No ejecuta acciones por el solo hecho de describirlas."
+        ],
+        [
+          "AGENTE",
+          null,
+          "Sistema que usa una política, estado y acciones disponibles para avanzar hacia una meta."
+        ],
+        [
+          "ESTADO",
+          "s_t=(\\mathrm{objetivo},\\mathrm{datos},\\mathrm{paso})",
+          "Registra meta, observaciones y progreso; la memoria tiene límites."
+        ]
+      ],
+      "Ejemplo: analizar temperaturas simuladas y verificar el resultado."
+    ],
+    [
+      "Bucle del agente",
+      "02 / Plan, acción, observación",
+      [
+        [
+          "POLÍTICA",
+          "a_t=\\pi(s_t)",
+          "Selecciona la acción a partir del estado disponible."
+        ],
+        [
+          "OBSERVACIÓN",
+          "s_{t+1}=U(s_t,a_t,o_t)",
+          "Esquema didáctico: acción y observación actualizan estado."
+        ],
+        [
+          "CIERRE",
+          null,
+          "Éxito comprobado, falta de permisos, límite de pasos o bloqueo."
+        ]
+      ],
+      "ReAct intercala razonamiento y acciones cuando corresponde; no inventar observaciones."
+    ],
+    [
+      "Herramientas",
+      "03 / Contrato y ejecución",
+      [
+        [
+          "SOLICITUD",
+          null,
+          "Nombre de función y argumentos estructurados. Ej.: leer_sensor, sensor_id=S1."
+        ],
+        [
+          "VALIDACIÓN",
+          null,
+          "Comprobar esquema y tipo, permisos, estado, límites y función permitida."
+        ],
+        [
+          "EJECUCIÓN",
+          "\\bar T=(22+24+26)/3=24\\,^\\circ\\mathrm{C}",
+          "La aplicación ejecuta, registra y devuelve el valor o error."
+        ]
+      ],
+      "Separar una propuesta del LLM de una acción confirmada."
+    ],
+    [
+      "Cooperación y QA",
+      "04 / Roles, feedback y calidad",
+      [
+        [
+          "PLANIFICADOR",
+          null,
+          "Define pasos y criterio verificable. Ejecutor calcula y devuelve el informe."
+        ],
+        [
+          "VERIFICADOR",
+          "e=|\\bar T_{rep}-\\bar T_{ref}|",
+          "Referencia recalculada desde datos originales, independiente del informe. Media 25 vs 24: falla."
+        ],
+        [
+          "COORDINADOR",
+          "r=N_{\\mathrm{aceptadas}}/N_{\\mathrm{evaluadas}}",
+          "Tareas aceptadas tras verificar / evaluadas (N>0). Medir coste y latencia bajo iguales condiciones."
+        ]
+      ],
+      "Simulación comprobada, no benchmark real de sistemas multiagente."
+    ]
+  ]
+}

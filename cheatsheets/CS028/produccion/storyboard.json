@@ -1,0 +1,95 @@
+{
+  "episode": "CS028",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "pages": [
+    [
+      "MCU frente a SBC",
+      "01 / Plataformas educativas",
+      [
+        [
+          "UNO R3",
+          null,
+          "ATmega328P, AVR 8 bits, 16 MHz, lógica 5 V. 32 KB Flash; 2 KB SRAM; 10 bits ADC."
+        ],
+        [
+          "ESP32 DEVKITC",
+          null,
+          "WROOM-32 (clásico, NRND), Xtensa 32 bits doble núcleo hasta 240 MHz; 3,3 V; ADC 12 bits nominales."
+        ],
+        [
+          "RASPBERRY PI 5",
+          null,
+          "BCM2712, Cortex-A76 64 bits, 4 núcleos a 2,4 GHz; Linux, GPIO 3,3 V; ADC externo."
+        ]
+      ],
+      "NRND: no recomendado para diseños nuevos. No conectar 5 V a GPIO de 3,3 V."
+    ],
+    [
+      "Conversión analógica",
+      "02 / ADC ideal",
+      [
+        [
+          "CANTIDAD DE CÓDIGOS",
+          "M=2^N,\\quad k=0,\\ldots,M-1",
+          "N es la resolución nominal en bits; M es la cantidad de niveles."
+        ],
+        [
+          "PASO DE CUANTIZACIÓN",
+          "\\Delta V=V_{ref}/2^N",
+          "N=10, Vref=5 V ideal → 4,883 mV por LSB."
+        ],
+        [
+          "ESTIMACIÓN DE TENSIÓN",
+          "\\widehat V=k\\,\\Delta V",
+          "k=512 → 2,5 V; referencia real y errores afectan exactitud."
+        ]
+      ],
+      "ESP32: atenuación, calibración y no linealidad condicionan rango y exactitud; consultá el datasheet."
+    ],
+    [
+      "GPIO e interrupciones",
+      "03 / Firmware",
+      [
+        [
+          "ENTRADA",
+          null,
+          "pinMode(2, INPUT_PULLUP); abierto HIGH, cerrado LOW. Los niveles deben ser compatibles con la placa."
+        ],
+        [
+          "SALIDA",
+          null,
+          "pinMode(13, OUTPUT); digitalWrite(13, HIGH); en UNO R3 controla LED integrado."
+        ],
+        [
+          "INTERRUPCIÓN",
+          null,
+          "attachInterrupt(digitalPinToInterrupt(2), cuenta, FALLING). ISR corta; volatile y acceso atómico al contador."
+        ]
+      ],
+      "Un pulsador mecánico puede rebotar; no interpretar cada flanco como un evento independiente."
+    ],
+    [
+      "Flujo de diseño PCB",
+      "04 / KiCad",
+      [
+        [
+          "ESQUEMÁTICO",
+          null,
+          "Conexiones, símbolos, valores, polaridad y ERC. Asigná footprints de los componentes reales."
+        ],
+        [
+          "PCB",
+          null,
+          "Actualizar desde esquemático. Contorno, ubicación, cobre, pistas, separación y DRC."
+        ],
+        [
+          "SALIDAS",
+          null,
+          "Gerber por capa y archivos de taladros. Inspeccioná en GerbView antes de fabricar."
+        ]
+      ],
+      "ERC/DRC no sustituyen simulación, cálculos, inspección y prueba de funcionamiento."
+    ]
+  ]
+}

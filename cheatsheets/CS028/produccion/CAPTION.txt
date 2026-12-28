@@ -1,0 +1,1 @@
+Guía de consulta: MCU y SBC, ADC, GPIO, interrupciones y flujo esquemático a PCB. Cuatro láminas, ejemplos ideales y límites explícitos. #Intellecta #SistemasEmbebidos #Electronica

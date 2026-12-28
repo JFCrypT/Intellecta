@@ -1,0 +1,127 @@
+{
+  "episode": "CS031",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "pages": [
+    {
+      "index": 1,
+      "title": "Silicio, dopaje y obleas",
+      "file": "CS031_v1.0_01.png",
+      "version": "v1.0",
+      "sha256": "a6fc147b054391ea208f96de7caddcd5524431979c510c753116d8c57d45d109",
+      "audit_resolution": "PASS: preservado byte idéntico.",
+      "content": [
+        "Silicio, dopaje y obleas",
+        "01 / Fundamentos de semiconductores",
+        [
+          [
+            "CONDUCTIVIDAD",
+            "\\sigma=q(n\\mu_n+p\\mu_p)",
+            "Modelo de deriva: n, p densidades; μn, μp movilidades."
+          ],
+          [
+            "DOPAJE",
+            "n>p\\;(n)\\qquad p>n\\;(p)",
+            "Fósforo donador, boro aceptor en Si; portadores mayoritarios."
+          ],
+          [
+            "OBLEA",
+            "A=\\pi(D/2)^2",
+            "D=300 mm: área circular ideal ≈70 686 mm²; útil menor."
+          ]
+        ],
+        "La conductividad depende también de temperatura y movilidad."
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Fabricación por capas",
+      "file": "CS031_v1.0_02.png",
+      "version": "v1.0",
+      "sha256": "28f61843eacbc37c1124224a89fc3a074399d008a760ebfd0f95db0838b19046",
+      "audit_resolution": "PASS: preservado byte idéntico.",
+      "content": [
+        "Fabricación por capas",
+        "02 / Procesos e interconexión",
+        [
+          [
+            "PATRÓN",
+            "\\mathrm{Deposicion}\\to\\mathrm{litografia}\\to\\mathrm{grabado}",
+            "Fotoresist, exposición y revelado; se repiten procesos según capa."
+          ],
+          [
+            "INTERCONEXIONES",
+            "\\mathrm{metal}\\;\\leftrightarrow\\;\\mathrm{vias}",
+            "Niveles separados por dieléctricos; vías para conexiones verticales."
+          ],
+          [
+            "TEST Y RENDIMIENTO",
+            "Y=100\\frac{N_{buenos}}{N_{evaluados}}",
+            "Ejemplo hipotético: 90 de 100 dies válidos, Y=90 %."
+          ]
+        ],
+        "La oblea es evaluada y cortada; los dies se encapsulan y vuelven a probar."
+      ]
+    },
+    {
+      "index": 3,
+      "title": "DUV y EUV: resolución",
+      "file": "CS031_v1.0_03.png",
+      "version": "v1.0",
+      "sha256": "d5cf7018d32297e0389164dad7a76ba62817fcfb7ea25e9b72ef990f6ffcea6a",
+      "audit_resolution": "PASS: preservado byte idéntico.",
+      "content": [
+        "DUV y EUV: resolución",
+        "03 / Criterio de Rayleigh",
+        [
+          [
+            "DIMENSIÓN CRÍTICA",
+            "CD=k_1\\lambda/NA",
+            "λ: longitud de onda; NA: apertura numérica; k₁: factor del proceso."
+          ],
+          [
+            "DUV ArF",
+            "\\lambda=193\\;\\mathrm{nm}\\quad NA=1.35",
+            "Con k₁=0,33, CD≈47,18 nm. Ejemplo de inmersión."
+          ],
+          [
+            "EUV / HIGH-NA",
+            "\\lambda=13.5\\;\\mathrm{nm}\\quad NA=0.33,0.55",
+            "Mismo k₁: CD=13,5 y 8,1 nm. Ejercicio, no medición."
+          ]
+        ],
+        "Resolución de litografía ≠ nombre del nodo. ASML declara 8 nm para High-NA."
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Arquitecturas MOSFET",
+      "file": "CS031_v1.0_04.png",
+      "version": "v1.0",
+      "sha256": "d0a5abf95abd8144ae28ea9fa6d6763c8c8a53733d37e876caa037833456b13d",
+      "audit_resolution": "PASS: preservado byte idéntico.",
+      "content": [
+        "Arquitecturas MOSFET",
+        "04 / Control electrostático",
+        [
+          [
+            "PLANAR",
+            "\\mathrm{gate}\\;\\mathrm{sobre}\\;\\mathrm{canal}",
+            "Compuerta aislada en la cara superior; efecto de campo."
+          ],
+          [
+            "FINFET",
+            "\\mathrm{gate}\\;\\mathrm{en}\\;3\\;\\mathrm{caras}",
+            "Canal en aleta; compuerta por laterales y cara superior."
+          ],
+          [
+            "GAAFET",
+            "\\mathrm{gate}\\;\\mathrm{rodea}\\;\\mathrm{canal}",
+            "Compuerta rodea cada nanosheet; dieléctrico entre gate y canal."
+          ]
+        ],
+        "El nodo es una generación de proceso, no una medida universal."
+      ]
+    }
+  ]
+}

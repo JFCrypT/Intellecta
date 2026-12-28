@@ -1,0 +1,55 @@
+{
+  "id": "CS030",
+  "version": "v1.1",
+  "approved": "28/12/2026 00:40 AR",
+  "status": "PASS",
+  "theoretical_post_approval": "PASS",
+  "music": false,
+  "plates": [
+    {
+      "file": "CS030_v1.0_01.png",
+      "sha256": "cff9a23966128ca3fcb0d55ee2c41fe4d27d0a1f827c1c329e089d67c6948081",
+      "bytes": 103441,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 1
+    },
+    {
+      "file": "CS030_v1.0_02.png",
+      "sha256": "7ff72a913fc71475915898aab9f228420a17b1054f856460ff3a09d4f3fb33eb",
+      "bytes": 93278,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 2
+    },
+    {
+      "file": "CS030_v1.1_03.png",
+      "sha256": "04237270fc23ac483b4c522f19c9fd88e570f1f0700f73bd3ef22226dd497ad0",
+      "bytes": 93661,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 3
+    },
+    {
+      "file": "CS030_v1.0_04.png",
+      "sha256": "f9ec3d15226796644fcc78ff036d915f680a166abe107e65dedf7a1c7fbcce59",
+      "bytes": 119282,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 4
+    }
+  ],
+  "scope": "Control final independiente: SHA-256 y bytes exactos con manifiesto aprobado y manifiesto de auditoría posterior; PNG RGB 1080×1350 legible, orden exacto, copia privada recuperada byte-idéntica; sin audio. Publicación pendiente."
+}

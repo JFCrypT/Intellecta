@@ -1,0 +1,30 @@
+{
+  "status": "APPROVED_EXACT",
+  "frames": [
+    {
+      "scene": 1,
+      "file": "CS028_v1.1_01.png",
+      "sha256": "49ed53ffc45a0374bc18e7ade53c131fac3901cd868189a2905122fe457d73bb",
+      "version": "v1.1"
+    },
+    {
+      "scene": 2,
+      "file": "CS028_v1.0_02.png",
+      "sha256": "d53afc82c7c97269ae39745ffdb1a9ce9eca88ecdcccc97c0fa84f3214ebeb39",
+      "version": "v1.0"
+    },
+    {
+      "scene": 3,
+      "file": "CS028_v1.0_03.png",
+      "sha256": "28b3b340a807840fc0c0b47f4526b3396bf3d4b7dd1a0e83f06c6aa7ee5fab3a",
+      "version": "v1.0"
+    },
+    {
+      "scene": 4,
+      "file": "CS028_v1.0_04.png",
+      "sha256": "0e259c8cd26b41b8210d4af7f1d6e71a6e0143ac10ca8acc467a64e876b5e8a6",
+      "version": "v1.0"
+    }
+  ],
+  "approval": "28/12/2026 00:40 AR. Aprobación explícita de los diez ciclos v1.1."
+}

@@ -1,0 +1,2 @@
+PASS imágenes hash y pixel exactos: 4
+PASS fórmulas CAD/FFF/tolerancias; no impresión física.

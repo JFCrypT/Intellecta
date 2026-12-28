@@ -1,0 +1,75 @@
+{
+  "status": "APPROVED_EXACT",
+  "cheatsheet": "CS034",
+  "silent": true,
+  "frames": [
+    {
+      "id": "CS034",
+      "scene": 1,
+      "title": "Complejos y fasores",
+      "file": "CS034_v1.1_01.png",
+      "sha256": "28373bffa1ebc6edabe157ca99dbe362cefc26cef5800188891efe8656eb504f",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "original_file": "CS034_01.png",
+      "original_sha256": "40925899b07b70486dd72b908c3eb61be3336175d8232755f6babf216c84967e",
+      "changed": true,
+      "frame_version": "v1.1",
+      "audit": "CORRECCION_MATERIAL",
+      "resolution": "Cambiar «Fase con atan2(b,a)» por «Para z≠0, fase con atan2(b,a)». Pie «3+j4: módulo 5, fase 53,13°»."
+    },
+    {
+      "id": "CS034",
+      "scene": 2,
+      "title": "Modo XY y Lissajous",
+      "file": "CS034_v1.1_02.png",
+      "sha256": "564fd58093e4f62ba8c2fd9fc6dc068db4cd6ab887fb5dd28d875245bcd425de",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "original_file": "CS034_02.png",
+      "original_sha256": "fa3a76b2754ea2d9c4e5850e12462e531d6473c07484cc5acaa835e841552f42",
+      "changed": true,
+      "frame_version": "v1.1",
+      "audit": "CORRECCION_MATERIAL",
+      "resolution": "FASE: «Con traza centrada y fₓ=fᵧ, cociente |y₀|/B del corte x=0. Ambigüedad de signo/cuadrante». Modelo: «y=B cos(2π f_y t+φ). Ejes X, Y con escala declarada»."
+    },
+    {
+      "id": "CS034",
+      "scene": 3,
+      "title": "Pulsaciones",
+      "file": "CS034_03.png",
+      "sha256": "03ba9927848a40f1c00f55512086fda73249130941edf623246a3c39b4bd775a",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "original_file": "CS034_03.png",
+      "original_sha256": "03ba9927848a40f1c00f55512086fda73249130941edf623246a3c39b4bd775a",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "CS034",
+      "scene": 4,
+      "title": "Sonificación de sensores",
+      "file": "CS034_v1.1_04.png",
+      "sha256": "573a18d8383428d978769c67b728b5fbcc5bad4f11edf38778bcd06c8a40b917",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "original_file": "CS034_04.png",
+      "original_sha256": "0e00a66dc54bedd9ae347be8eaa715e6ef65a54c7f74d766df0526fe1a23d9e2",
+      "changed": true,
+      "frame_version": "v1.1",
+      "audit": "MATIZ",
+      "resolution": "Añadir «θ[-1]=0 si se inicia con cumsum» y declarar 400–600 Hz como rango ideal de mapeo."
+    }
+  ]
+}
