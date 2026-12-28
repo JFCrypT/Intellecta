@@ -1,0 +1,125 @@
+{
+  "duration_s": 70.56666666666666,
+  "frame_count": 2117,
+  "bytes": 2310466,
+  "sha256": "d7ff58781711ccc1d99353b3e73d859cd393751bfaf1f46978c9071f9779c421",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22.000003814697266,
+  "loudness": {
+    "input_i": "-20.40",
+    "input_tp": "-1.94",
+    "input_lra": "3.10",
+    "input_thresh": "-30.85",
+    "output_i": "-16.76",
+    "output_tp": "-1.50",
+    "output_lra": "2.40",
+    "output_thresh": "-27.15",
+    "normalization_type": "dynamic",
+    "target_offset": "0.76"
+  },
+  "max_cps": 17.25,
+  "min_cue_sec": 2.3333333333333335,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999159809264421
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999516629678149
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999000066044903
+    },
+    {
+      "cue": 4,
+      "correlation": 0.9999499603478659
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999377171680518
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999638524532742
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999372850877819
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999735177210937
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999550463120919
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999394751307256
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999526315990188
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999777189910461
+    },
+    {
+      "cue": 13,
+      "correlation": 0.999916478673178
+    },
+    {
+      "cue": 14,
+      "correlation": 0.9999112938344609
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "e8f0126aa52e63373e41c679964abee92da8d165304c659dac2ea590dfb4f57b",
+      "decoded_mae": 1.3426508903503418
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "d3d188e360e7b790dd3ad62b1bd43b335c418c3d9f132d0eb9ef277bc8d959fc",
+      "decoded_mae": 1.3514856100082397
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "db5366ea860c1c41fd0caeadc055fea7b5492f445ad7a3efeff264404d1c6b62",
+      "decoded_mae": 1.1460955142974854
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "5137386000850a760acf552abc2458f423712d299602b06847972ab0c628ed11",
+      "decoded_mae": 1.1453874111175537
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "62de1c66413277104abd1efeb3fc407bb9b69d7595b65674215150a6dfe80011",
+      "decoded_mae": 1.2998777627944946
+    },
+    {
+      "scene": 6,
+      "approved_sha256": "c13ca96f63bc593fefc2ba34589118ca06be6df379d684cd26e2e0fe0c2de326",
+      "decoded_mae": 1.2428184747695923
+    }
+  ],
+  "asr_verified": 14,
+  "asr_total": 14,
+  "status": "PASS",
+  "visual_review": "13 cuadros decodificados examinados (dos por escena y retoma cue10), subtítulos/figuras legibles sin superposición; 6/6 fuentes aprobadas exactas",
+  "subtitle_segments": 21,
+  "subtitle_exact": true,
+  "voice_wav_verified": 14,
+  "music_title": "Atención de Neón",
+  "music_bpm": 120,
+  "music_seed": 7173,
+  "music_sha256": "c3ab724ff97b3f4252ad8424f58cba6f00547875c142692a64c6da3d742a1eb4",
+  "perceptual_scope": "Revisión visual directa de cuadros decodificados y análisis acústico objetivo; no se afirma escucha humana.",
+  "publication": "PENDING_MIRROR_HOLD"
+}

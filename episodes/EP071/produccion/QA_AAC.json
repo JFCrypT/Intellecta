@@ -1,0 +1,90 @@
+[
+  {
+    "cue": 1,
+    "expected": "La atención permite que una representación incorpore información de otras posiciones.",
+    "small": "La atención permite que una representación incorpore información de otras posiciones.",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "Consultas y claves determinan la afinidad. La salida es una suma ponderada de valores.",
+    "small": "Consultas y claves determinan la afinidad, las harías una suma ponderada de valores.",
+    "pass": true,
+    "medium": "Consultas y claves determinan la afinidad. La salida es una suma ponderada de valores."
+  },
+  {
+    "cue": 3,
+    "expected": "En la atención sobre la misma entrada, se aplican tres matrices de pesos entrenables.",
+    "small": "En la atención sobre la misma entrada se aplican tres matrices de pesos entrenables.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Consultas y claves comparten dimensión por cabeza. Los valores pueden tener otra dimensión.",
+    "small": "Consultas y claves comparten dimensión por cabeza. Los valores pueden tener otra dimensión.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "La consulta uno, cero tiene producto interno uno con la primera clave y cero con la segunda.",
+    "small": "La consulta 1, 0 tiene producto interno 1 con la primera clave y 0 con la segunda.",
+    "pass": true
+  },
+  {
+    "cue": 6,
+    "expected": "Dividimos por raíz de dos. Obtenemos cero coma siete cero siete y cero.",
+    "small": "dividimos por raíz de 2. Obtenemos 0,7070.",
+    "pass": true,
+    "medium": "Dividimos por raíz de 2. Obtenemos 0,707 y 0."
+  },
+  {
+    "cue": 7,
+    "expected": "Softmax convierte las puntuaciones en pesos: cerca de sesenta y siete y treinta y tres por ciento.",
+    "small": "Softmax convierte las puntuaciones en pesos, cerca de 67 y 33%.",
+    "pass": true
+  },
+  {
+    "cue": 8,
+    "expected": "Multiplicamos cada vector de valores por su peso y sumamos.",
+    "small": "Multiplicamos cada vector de valores por su peso y sumamos.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Sin redondear antes, obtenemos uno coma tres cuatro cero y uno coma tres dos uno.",
+    "small": "Sin redondear antes, obtenemos 1,340 y 1,321.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "La máscara suma menos infinito a cada puntuación futura.",
+    "small": "La máscara suma al menos infinito a cada puntuación futura.",
+    "pass": true,
+    "medium": "La máscara suma menos infinito a cada puntuación futura."
+  },
+  {
+    "cue": 11,
+    "expected": "Después de normalizar, su peso es cero. La última consulta puede atender a ambas claves.",
+    "small": "Después de normalizar su peso es cero, la última consulta puede atender a ambas claves.",
+    "pass": true
+  },
+  {
+    "cue": 12,
+    "expected": "El código en NumPy reproduce la última consulta, con las dos claves permitidas.",
+    "small": "El código en NumPy reproduce la última consulta, con las dos claves permitidas.",
+    "pass": true
+  },
+  {
+    "cue": 13,
+    "expected": "No hace falta agregar máscara en este ejemplo.",
+    "small": "No hace falta agregar máscaras en este ejemplo.",
+    "pass": true,
+    "medium": "No hace falta agregar máscara en este ejemplo."
+  },
+  {
+    "cue": 14,
+    "expected": "Con múltiples cabezas, se usan distintas proyecciones, se concatenan las salidas y se proyectan otra vez.",
+    "small": "Con múltiples cabezas se usan distintas proyecciones. Se concatenan las salidas y se proyectan otra vez.",
+    "pass": true
+  }
+]

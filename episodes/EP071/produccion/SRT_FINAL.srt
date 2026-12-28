@@ -1,0 +1,100 @@
+1
+00:00:00,000 --> 00:00:05,200
+La atención permite que una representación
+incorpore información de otras posiciones.
+
+2
+00:00:05,200 --> 00:00:07,700
+Consultas y claves determinan la afinidad.
+
+3
+00:00:07,700 --> 00:00:10,267
+La salida es una suma
+ponderada de valores.
+
+4
+00:00:10,267 --> 00:00:12,600
+En la atención sobre la misma entrada,
+
+5
+00:00:12,600 --> 00:00:15,433
+se aplican tres matrices
+de pesos entrenables.
+
+6
+00:00:15,433 --> 00:00:18,633
+Consultas y claves comparten
+dimensión por cabeza.
+
+7
+00:00:18,633 --> 00:00:21,200
+Los valores pueden tener otra dimensión.
+
+8
+00:00:21,200 --> 00:00:24,600
+La consulta uno,
+cero tiene producto interno
+
+9
+00:00:24,600 --> 00:00:28,200
+uno con la primera clave
+y cero con la segunda.
+
+10
+00:00:28,200 --> 00:00:33,133
+Dividimos por raíz de dos. Obtenemos
+cero coma siete cero siete y cero.
+
+11
+00:00:33,133 --> 00:00:35,767
+Softmax convierte
+las puntuaciones en pesos:
+
+12
+00:00:35,767 --> 00:00:38,933
+cerca de sesenta y siete
+y treinta y tres por ciento.
+
+13
+00:00:38,933 --> 00:00:42,733
+Multiplicamos cada vector
+de valores por su peso y sumamos.
+
+14
+00:00:42,733 --> 00:00:47,867
+Sin redondear antes, obtenemos uno coma
+tres cuatro cero y uno coma tres dos uno.
+
+15
+00:00:47,867 --> 00:00:51,267
+La máscara suma menos infinito
+a cada puntuación futura.
+
+16
+00:00:51,267 --> 00:00:53,833
+Después de normalizar, su peso es cero.
+
+17
+00:00:53,833 --> 00:00:56,967
+La última consulta puede
+atender a ambas claves.
+
+18
+00:00:56,967 --> 00:01:01,767
+El código en NumPy reproduce la última
+consulta, con las dos claves permitidas.
+
+19
+00:01:01,767 --> 00:01:04,433
+No hace falta agregar
+máscara en este ejemplo.
+
+20
+00:01:04,433 --> 00:01:07,633
+Con múltiples cabezas,
+se usan distintas proyecciones,
+
+21
+00:01:07,633 --> 00:01:10,567
+se concatenan las salidas
+y se proyectan otra vez.

@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Último cierre verificado: **27/12/2026, 21:30 AR**; planificación actualizada **28/12/2026, 08:52 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Último cierre verificado: **27/12/2026, 21:30 AR**; planificación actualizada **28/12/2026, 09:24 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -9,7 +9,8 @@
 | Total | 54 (40,3 %) | 134 | 80 |
 
 ## Producción y distribución vigente
-- **28/12 08:59 AR — diez cheat sheets en reserva privada:** CS027–036, 40/40 PNG RGB 1080×1350 exactos con manifiesto aprobado, manifiestos posteriores y copia privada recuperada. Sin música. Auditoría teórica y QA final PASS. Pendientes de publicación en el orden de los diez ciclos. EP071: diez de catorce locuciones verificadas y respaldadas, síntesis en curso.
+- **28/12 09:24 AR — EP071 v1.1 QA final PASS, reserva:** 70,5667 s, 14/14 WAV y AAC, 21 subtítulos exactos, 6/6 PNG aprobados exactos y 13 cuadros examinados. Música original Atención de Neón. Respaldo MP4/ZIP recuperado 2/2 byte-idéntico; no publicación. [QA final](../episodes/EP071/produccion/QA_FINAL_EP071_v1.1.md). Próxima producción EP072. Mantener bloqueo de distribución hasta conciliar EP070.
+- **28/12 08:59 AR — diez cheat sheets en reserva privada:** CS027–036, 40/40 PNG RGB 1080×1350 exactos con manifiesto aprobado, manifiestos posteriores y copia privada recuperada. Sin música. Auditoría teórica y QA final PASS. Pendientes de publicación en el orden de los diez ciclos.
 - **28/12 08:52 AR — incidencia EP070:** TikTok público verificado, [EP070](https://www.tiktok.com/@intellecta.knowledge/video/7724316029333130503); Instagram rechazó el envío y cerró sesión. EP070 QA final PASS y respaldo privado recuperable, sin cierre espejo ni archivo Drive definitivo. 54/134 cerradas; 0/40 prioritarias cerradas en ambos perfiles. El propietario pidió detener nuevos intentos de acceso; continuar producción privada, no publicar más hasta conciliar EP070. Posteriormente, IG público verificado primero, TT después, detener envíos ante cualquier diferencia.
 - **28/12 08:26–08:29 AR:** 40 piezas prioritarias en flujo continuo sin horarios; objetivo hoy, no sacrificar calidad/rigor. Las 39 piezas restantes cuentan con comprobación teórica posterior y 202 PNG aprobados exactos; runtimes y guiones preparados. QA audiovisual de videos aún pendiente; no equiparar preparación con finalización.
 - **27/12 23:54 AR: auditoría previa solicitada por José completada.** [Dictamen](AUDITORIA_TEORICA_PRIORITARIOS_20261227.md): 208/208 entradas, 139 PASS, 44 matices, 21 correcciones materiales y 4 visuales. v1.0 NO recomendable; pendiente decisión de corrección y aprobación explícita de revisión. No producir ni publicar prioritaria/original hasta entonces. PNG v1.0 intactos.
