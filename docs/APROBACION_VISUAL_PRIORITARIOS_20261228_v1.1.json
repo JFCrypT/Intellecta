@@ -1,0 +1,21 @@
+{
+  "version": "v1.1",
+  "status": "APPROVED",
+  "approved_at": "2026-12-28T00:40:19-03:00",
+  "scope": {
+    "cycles": 10,
+    "episodes": 30,
+    "cheatsheets": 10,
+    "frames": 208
+  },
+  "approved_manifest": "MANIFIESTO_FOTOGRAMAS_PRIORITARIOS_v1.1.json",
+  "approved_manifest_sha256": "e3a5d36504af722d22d826d74f610627919c12d6942cad06ca7db9af4a216a91",
+  "changed": 76,
+  "unchanged": 132,
+  "rules": [
+    "Autonomous production in order EP070..CS036",
+    "Theoretical verification after approval per piece",
+    "New visual approval for material changes",
+    "Mirror both networks, archive after verified publication"
+  ]
+}
