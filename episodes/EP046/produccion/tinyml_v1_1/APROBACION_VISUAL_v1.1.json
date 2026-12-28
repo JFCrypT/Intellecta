@@ -1,0 +1,61 @@
+{
+  "episode": "EP046",
+  "topic": "TinyML: IA sin Internet en un ESP32-S3",
+  "version": "TinyML-v1.1",
+  "status": "APPROVED_VISUAL_POST_THEORY_PASS",
+  "approved_at_ar": "2026-12-28T11:46:41-03:00",
+  "source_message_id": "Sentinel_d30402e65fe4819190c4e33903c9fa0b",
+  "previous_topic": "ML-KEM, no publicar (duplicado EP064); preservar fuente histórica bajo produccion/",
+  "scheduled_slot_ar": "2027-01-14T12:30:00-03:00",
+  "frames": [
+    {
+      "scene": 1,
+      "filename": "EP046_TinyML_v1.1_01.png",
+      "sha256": "cf8dca2ab1915e99527fcc575af1e98edb291e8046aea04501a7a10ea8aea6d4"
+    },
+    {
+      "scene": 2,
+      "filename": "EP046_TinyML_v1.1_02.png",
+      "sha256": "ae5ec0d83432e2c5278a9a7dc4141dfe37c917995180e9ad7c2b94d371698c0f"
+    },
+    {
+      "scene": 3,
+      "filename": "EP046_TinyML_v1.1_03.png",
+      "sha256": "1a8ac834c7e582d698bea394a7ffc542168dd2e646c62bb1376e0826562056ff"
+    },
+    {
+      "scene": 4,
+      "filename": "EP046_TinyML_v1.1_04.png",
+      "sha256": "f7cddae969ea50ff1ce6182daa3d0adc2ea31dc17cab0a72821d0ca4144d8ee4"
+    },
+    {
+      "scene": 5,
+      "filename": "EP046_TinyML_v1.1_05.png",
+      "sha256": "3c3774fa126d6b671d70f115575e01f3a69c79b3b494de3ce5f8907087f86205"
+    },
+    {
+      "scene": 6,
+      "filename": "EP046_TinyML_v1.1_06.png",
+      "sha256": "0b6a5196fc7dcedc7140a0e8ab863a85e58f66119e61fee0e0a817d1c759a031"
+    },
+    {
+      "scene": 7,
+      "filename": "EP046_TinyML_v1.1_07.png",
+      "sha256": "cd5981c3cf7ffd7112750afb9282750a63a9d052b8b2a46adbc6623990d7e06c"
+    }
+  ],
+  "posterior_validation": {
+    "status": "PASS",
+    "private_zip_sha256": "dd32e8ba6484e7744ecd9b2b20e5dab5e5cb839a7e99aea4e7c64e3debfef0c7",
+    "pdf_sha256": "f798e16a8fb5f79d823dc4e0b6eee3080b8c8782ac765a9497ecd7850036cd3d",
+    "roundtrip_png_pdf": "7/7 exactos RGB",
+    "numeric": {
+      "gradient_components": 240,
+      "rms_vectors": 500,
+      "integer_combinations": 65025,
+      "train_steps": 1000
+    },
+    "hardware_scope": "datos sintéticos, host C++17, sin IMU ni MCU físicos"
+  },
+  "production": "No iniciar producción audiovisual final hasta cerrar todos los ciclos prioritarios y respetar orden. Aplicar QA final previo a publicar."
+}
