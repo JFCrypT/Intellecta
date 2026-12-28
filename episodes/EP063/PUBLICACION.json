@@ -2,34 +2,32 @@
   "episode": "EP063",
   "version": "v1.0",
   "status": "closed",
-  "published_date_ar": "2026-12-27",
+  "published_date_ar": "2026-12-28",
   "scheduled_at_ar": "2026-12-27T12:30:00-03:00",
   "instagram": {
-    "url": "https://www.instagram.com/reel/DhdQ82IvWsB/",
-    "id": "DhdQ82IvWsB",
+    "url": "https://www.instagram.com/intellecta.knowledge/reel/DhgmzpTvRga/",
+    "id": "DhgmzpTvRga",
     "verified": true,
     "ai_label": true,
     "account": "@intellecta.knowledge",
     "submissions": 1,
-    "public_verified_at_ar": "2026-12-27T12:38:00-03:00 (aprox.)"
+    "route": "Native Instagram; original aspect and duration, sound enabled; MBS draft unsubmitted (90s editor limit)"
   },
   "tiktok": {
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724008137241447700",
-    "id": "7724008137241447700",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724489904167669000",
+    "id": "7724489904167669000",
     "verified": true,
     "visibility": "Everyone",
     "ai_label": true,
     "account": "@intellecta.knowledge",
     "submissions": 1,
     "music_copyright": "No issues found",
-    "content_check": "No issues found after one retry; Everyone verified after review",
-    "created_at_ar": "2026-12-27T12:36:00-03:00 (precisión minuto)",
-    "public_verified_at_ar": "2026-12-27T12:38:00-03:00 (aprox.)"
+    "content_check": "Everyone verified after review"
   },
   "media": {
     "filename": "EP063_Cuantica_y_Criptografia_v1.0.mp4",
-    "sha256": "1c7ffe5c3a72d8e280b4b63edf6ef7429e2c430d6b49a4e3f846f26fb4f21ded",
-    "bytes": 2975457,
+    "sha256": "3717aa40b7ea2e9c6e34fdec1ec1bf8ec055913480c46e393eca5fd694dcebf6",
+    "bytes": 2979307,
     "duration_s": 93.93333333333334,
     "dimensions": [
       1080,
@@ -43,17 +41,71 @@
     "private": true,
     "size_sha256_match": true,
     "individual_archive": true,
-    "index_count": 104
+    "updated_in_place": true
   },
   "buffer": false,
   "music": {
-    "title": "Umbral Cuántico",
-    "author": "Intellecta",
-    "source": "original procedural",
-    "offset_s": 0,
-    "end_s": 93.93333333333334,
-    "sha256_mixed_bed": "5d45f76706681876afe68bcf4a7d05f3c8580c20d8089a430d10eaf8768de3eb"
+    "title": "Cyber Anxiety",
+    "author": "HoliznaCC0",
+    "source": "https://opengameart.org/content/retro-wave-collection",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "offset_s": 35,
+    "end_s": 128.93333333333334
   },
   "theoretical_post_approval": "PASS",
-  "caption": "¿Por qué la computación cuántica amenaza la criptografía actual? Shor y Grover tienen efectos distintos: factorización y logaritmos discretos frente a búsqueda cuadrática ideal. Los algoritmos no equivalen a una ruptura inmediata. ¿Qué cambia con los estándares poscuánticos? #Intellecta #ComputaciónCuántica #Criptografía #PQC #Ciencia\nMúsica: Umbral Cuántico, Intellecta"
+  "caption": "¿Por qué la computación cuántica amenaza la criptografía actual? Shor y Grover tienen efectos distintos: factorización y logaritmos discretos frente a búsqueda cuadrática ideal. Los algoritmos no equivalen a una ruptura inmediata. ¿Qué cambia con los estándares poscuánticos? #Intellecta #ComputaciónCuántica #Criptografía #PQC #Ciencia\nMúsica: Cyber Anxiety, HoliznaCC0.",
+  "cover": "first video frame PNG explicitly uploaded and public covers verified on both",
+  "refactor_musical": {
+    "date": "2026-12-28",
+    "video_packets_preserved": true,
+    "original_voice_preserved": true,
+    "previous_publication": {
+      "published_date_ar": "2026-12-27",
+      "instagram": {
+        "url": "https://www.instagram.com/reel/DhdQ82IvWsB/",
+        "id": "DhdQ82IvWsB",
+        "verified": true,
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "submissions": 1,
+        "public_verified_at_ar": "2026-12-27T12:38:00-03:00 (aprox.)"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724008137241447700",
+        "id": "7724008137241447700",
+        "verified": true,
+        "visibility": "Everyone",
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "submissions": 1,
+        "music_copyright": "No issues found",
+        "content_check": "No issues found after one retry; Everyone verified after review",
+        "created_at_ar": "2026-12-27T12:36:00-03:00 (precisión minuto)",
+        "public_verified_at_ar": "2026-12-27T12:38:00-03:00 (aprox.)"
+      },
+      "media": {
+        "filename": "EP063_Cuantica_y_Criptografia_v1.0.mp4",
+        "sha256": "1c7ffe5c3a72d8e280b4b63edf6ef7429e2c430d6b49a4e3f846f26fb4f21ded",
+        "bytes": 2975457,
+        "duration_s": 93.93333333333334,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "fps": 30,
+        "frames": 2818
+      },
+      "music": {
+        "title": "Umbral Cuántico",
+        "author": "Intellecta",
+        "source": "original procedural",
+        "offset_s": 0,
+        "end_s": 93.93333333333334,
+        "sha256_mixed_bed": "5d45f76706681876afe68bcf4a7d05f3c8580c20d8089a430d10eaf8768de3eb"
+      },
+      "status": "retired during authorized musical refactor"
+    },
+    "qa": "PASS; same exact corrected master uploaded to both native platforms and private Drive"
+  },
+  "post_count_each_including_welcome": 46
 }
