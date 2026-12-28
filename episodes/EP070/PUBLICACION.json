@@ -6,35 +6,28 @@
   "scheduled_at_ar": "2026-12-28T09:00:00-03:00",
   "authorization_ar": "2026-12-28T11:16:59-03:00",
   "instagram": {
-    "url": "https://www.instagram.com/reel/DhftKBNQwRP/",
-    "id": "DhftKBNQwRP",
+    "url": "https://www.instagram.com/intellecta.knowledge/reel/Dhgq_pnREwl/",
+    "id": "Dhgq_pnREwl",
     "verified": true,
+    "ai_label": null,
     "account": "@intellecta.knowledge",
-    "method": "Meta Business Suite",
-    "ai_label": "not exposed",
-    "copyright": "No issues",
-    "adjusted_version_submissions": 1,
-    "public_verified_at_ar": "2026-12-28T11:22:00-03:00 (aprox.)"
+    "submissions": 1
   },
   "tiktok": {
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724360739514748181",
-    "id": "7724360739514748181",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724499464450280722",
+    "id": "7724499464450280722",
     "verified": true,
     "visibility": "Everyone",
     "ai_label": true,
     "account": "@intellecta.knowledge",
-    "adjusted_version_submissions": 1,
+    "submissions": 1,
     "music_copyright": "No issues found",
-    "content_check": "Everyone verified after review",
-    "created_at_ar": "2026-12-28T11:24:00-03:00 (precisión minuto)",
-    "public_verified_at_ar": "2026-12-28T11:31:00-03:00 (aprox.)",
-    "superseded_previous_id": "7724316029333130503",
-    "previous_deletion_authorized_verified": true
+    "content_check": "Everyone verified after review"
   },
   "media": {
     "filename": "EP070_FINAL_v1.1_89.5s.mp4",
-    "sha256": "7e9b8975ba840ab8850915e45db1a71f4ad827fac58a0bd865fd23816609ff2d",
-    "bytes": 3446617,
+    "sha256": "69610e4d0ec607677522ae98ae75931abf567c4d4bb59c20b6d38ed0b23b19d8",
+    "bytes": 3448675,
     "duration_s": 89.5,
     "dimensions": [
       1080,
@@ -49,19 +42,75 @@
     "private": true,
     "size_sha256_match": true,
     "individual_archive": true,
-    "index_count": 126,
-    "index_sha256": "6b346d1610f8695164bf1f2c26203428613c110e89331fa680019aa5c6d46255",
-    "url": "https://drive.google.com/file/d/1l7M6UvIui3ETZqoqElzz696xBfvpAUrA/view?usp=drivesdk",
-    "folder_id": "1VEN-mcW9Xq1_b1AAe6qbjj2Gf5QLVRFz"
+    "updated_in_place": true
   },
   "buffer": false,
   "music": {
-    "title": "Pulso Vectorial",
-    "author": "Intellecta",
-    "source": "original procedural",
-    "tempo_adjustment": 1.02048417132216
+    "title": "Space City",
+    "author": "MintoDog",
+    "source": "https://opengameart.org/content/space-city",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "offset_s": 12,
+    "end_s": 101.5
   },
   "theoretical_post_approval": "PASS",
   "qa_adjustment": "QA_AJUSTE_89_5s.json",
-  "caption": "¿Cómo predice el siguiente token un LLM? De la tokenización y los embeddings a los logits y softmax, con un ejemplo reproducible en Python. ¿Greedy o muestreo?\n#Intellecta #IA #LLM #Python #MachineLearning #Informatica\nMúsica: Pulso Vectorial — Intellecta."
+  "caption": "¿Cómo predice el siguiente token un LLM? De la tokenización y los embeddings a los logits y softmax, con un ejemplo reproducible en Python. ¿Greedy o muestreo?\n#Intellecta #IA #LLM #Python #MachineLearning #Informatica\nMúsica: Space City, MintoDog.",
+  "cover": "first video frame PNG explicitly uploaded and public covers verified on both",
+  "refactor_musical": {
+    "date": "2026-12-28",
+    "video_packets_preserved": true,
+    "original_voice_preserved": true,
+    "previous_publication": {
+      "published_date_ar": "2026-12-28",
+      "instagram": {
+        "url": "https://www.instagram.com/reel/DhftKBNQwRP/",
+        "id": "DhftKBNQwRP",
+        "verified": true,
+        "account": "@intellecta.knowledge",
+        "method": "Meta Business Suite",
+        "ai_label": "not exposed",
+        "copyright": "No issues",
+        "adjusted_version_submissions": 1,
+        "public_verified_at_ar": "2026-12-28T11:22:00-03:00 (aprox.)"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724360739514748181",
+        "id": "7724360739514748181",
+        "verified": true,
+        "visibility": "Everyone",
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "adjusted_version_submissions": 1,
+        "music_copyright": "No issues found",
+        "content_check": "Everyone verified after review",
+        "created_at_ar": "2026-12-28T11:24:00-03:00 (precisión minuto)",
+        "public_verified_at_ar": "2026-12-28T11:31:00-03:00 (aprox.)",
+        "superseded_previous_id": "7724316029333130503",
+        "previous_deletion_authorized_verified": true
+      },
+      "media": {
+        "filename": "EP070_FINAL_v1.1_89.5s.mp4",
+        "sha256": "7e9b8975ba840ab8850915e45db1a71f4ad827fac58a0bd865fd23816609ff2d",
+        "bytes": 3446617,
+        "duration_s": 89.5,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "fps": 30,
+        "frames": 2685,
+        "same_uploaded_file_both_networks": true
+      },
+      "music": {
+        "title": "Pulso Vectorial",
+        "author": "Intellecta",
+        "source": "original procedural",
+        "tempo_adjustment": 1.02048417132216
+      },
+      "status": "retired during authorized musical refactor"
+    },
+    "qa": "PASS; same exact corrected master uploaded to both native platforms and private Drive"
+  },
+  "post_count_each_including_welcome": 56
 }
