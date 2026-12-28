@@ -5,8 +5,7 @@
   "cantidad": 4,
   "qa_final": "PASS; 4/4 SHA-256 y tamaños exactos, QA teórico y visual",
   "publisher": "Meta Business Suite / TikTok Studio",
-  "fecha_ar": "2026-12-26",
-  "scheduled_at_ar": "2026-12-26T19:15:00-03:00",
+  "fecha_ar": "2026-12-28",
   "musica": false,
   "ai_generated": {
     "instagram": null,
@@ -17,23 +16,20 @@
   "instagram": {
     "status": "published",
     "verified": true,
-    "url": "https://www.instagram.com/p/DhbZ7rzRctj/",
+    "url": "https://www.instagram.com/intellecta.knowledge/p/DhgjoA9RA3x/",
     "submissions": 1,
-    "public_verified_at_ar": "2026-12-26T19:17:00-03:00 (aprox.)",
-    "verification": "Meta Business Suite reportó error luego de un envío; publicación nativa confirmada, 42 posts, caption exacto, navegación por las cuatro páginas; no se reenvió. Etiqueta IA no expuesta."
+    "verification": "Profile 42 posts; exact caption and four numbered images."
   },
   "tiktok": {
     "status": "published",
     "verified": true,
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723740062776626453",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/photo/7724482712609754376",
     "submissions": 1,
-    "created_at_ar": "2026-12-26T19:16:00-03:00 (precisión minuto)",
-    "public_verified_at_ar": "2026-12-26T19:17:00-03:00 (aprox.)",
-    "verification": "Studio Everyone tras revisión, 42 posts, caption espejo, cuatro fotos cargadas en orden, etiqueta IA activada, sin selección de sonido. Borrador previo de CS008 preservado privado; no republicado."
+    "verification": "Everyone; four original photos in order; AI label; no sound added."
   },
   "drive": {
     "estado": "archivado",
-    "verificacion": "4/4 SHA-256, bytes, carpeta privada y propietario único verificados; índice 100/100."
+    "verificacion": "4/4 original SHA-256 and bytes; private folder preserved; index updated."
   },
   "archivos": [
     {
@@ -56,5 +52,30 @@
       "sha256": "c750cd5342a1623792c8762330c55e8efcee8705c13c2a7c49c3567d2fc12fd7",
       "bytes": 119425
     }
-  ]
+  ],
+  "refactor_musical": {
+    "date": "2026-12-28",
+    "previous_publication": {
+      "fecha_ar": "2026-12-26",
+      "instagram": {
+        "status": "published",
+        "verified": true,
+        "url": "https://www.instagram.com/p/DhbZ7rzRctj/",
+        "submissions": 1,
+        "public_verified_at_ar": "2026-12-26T19:17:00-03:00 (aprox.)",
+        "verification": "Meta Business Suite reportó error luego de un envío; publicación nativa confirmada, 42 posts, caption exacto, navegación por las cuatro páginas; no se reenvió. Etiqueta IA no expuesta."
+      },
+      "tiktok": {
+        "status": "published",
+        "verified": true,
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723740062776626453",
+        "submissions": 1,
+        "created_at_ar": "2026-12-26T19:16:00-03:00 (precisión minuto)",
+        "public_verified_at_ar": "2026-12-26T19:17:00-03:00 (aprox.)",
+        "verification": "Studio Everyone tras revisión, 42 posts, caption espejo, cuatro fotos cargadas en orden, etiqueta IA activada, sin selección de sonido. Borrador previo de CS008 preservado privado; no republicado."
+      }
+    },
+    "preserved_png": true,
+    "reason": "restore original order after video music refactor"
+  }
 }
