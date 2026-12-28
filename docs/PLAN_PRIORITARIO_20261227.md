@@ -1,5 +1,7 @@
 # Bloque prioritario de Intellecta — 27/12/2026 23:14 AR
 
+**VIGENTE 28/12 14:28 AR: itinerario suspendido por refactor musical.** Solo synthwave instrumental estricta; retirar y reponer las piezas con error musical en el orden previo, recolocar fichas intercaladas sin música, espejo exacto. 18 videos afectados identificados, 22 anteriores en auditoría. No publicar nada nuevo ni eliminar sin reemplazo QA/backup verificado. Base pendiente de incorporar archivos autorizados. Ver [refactor musical](REFACTOR_MUSICAL_20261228.md) y [catálogo actualizado](catalogo_musical_refactor_20261228.json). Las fechas anteriores son históricas hasta finalizar refactor.
+
 Mandato expreso de José: prioridad absoluta de los ciclos seleccionados, flujo continuo hasta concluir todos, luego retomar la planificación previa. Se eliminó el duplicado exacto de sistemas embebidos; agentes generales (planificación, herramientas y coordinación) y RAG (recuperación y respuestas fundamentadas) son ciclos distintos. Orden por potencial estimado, no garantía de vistas.
 
 | Orden | Ciclo | Video 1 | Video 2 | Video 3 | Cheat sheet | Impacto | Estado |

@@ -3,6 +3,7 @@
 Este archivo contiene **solo las instrucciones activas para cualquier agente**. La especificación editorial y técnica está en [Prompt Maestro](docs/Intellecta_Prompt_Maestro_v3.0.md); ante una nueva indicación explícita del propietario, actualizar la fuente correspondiente, no duplicar la bitácora en este archivo.
 
 ## Mandato y alcance
+- **28/12 14:28 AR, vigente:** [refactor musical](docs/REFACTOR_MUSICAL_20261228.md) suspende todo el itinerario; synthwave instrumental estricta, ampliar base, retirar y reponer los afectados con nuevo QA y backup, recolocar fichas intercaladas silenciosas, espejo y orden. No música genérica ni composiciones inventadas por el agente. Solo pistas synthwave existentes con título, autor, procedencia, archivo autorizado y QA real. No reactivar hasta completar reparaciones.
 - Operar de manera autónoma exclusivamente en `JFCrypT/Intellecta`: investigar, desarrollar, probar, corregir, realizar commits, PR, merges y publicar las piezas autorizadas de acuerdo con los permisos efectivos. Consultar HEAD real y no sobrescribir cambios concurrentes. No extender esta autorización a otros repositorios.
 - No contratar servicios pagos, activar facturación ni usar la computadora de José. Producción en Dot Cloud, Codex Cloud solo si hace falta y está disponible; servicios conectados de forma autorizada. No evadir controles de plataforma.
 

@@ -1,5 +1,7 @@
 # Catálogo de videos e itinerario de producción
 
+**VIGENTE 28/12 14:28 AR: itinerario suspendido por refactor musical.** Solo synthwave instrumental estricta; retirar y reponer las piezas con error musical en el orden previo, recolocar fichas intercaladas sin música, espejo exacto. 18 videos afectados identificados, 22 anteriores en auditoría. No publicar nada nuevo ni eliminar sin reemplazo QA/backup verificado. Base pendiente de incorporar archivos autorizados. Ver [refactor musical](REFACTOR_MUSICAL_20261228.md) y [catálogo actualizado](catalogo_musical_refactor_20261228.json). Las fechas anteriores son históricas hasta finalizar refactor.
+
 **Plan:** 98 lugares de video (40 publicados, 58 pendientes; EP046 reemplazado por TinyML v1.1 aprobado al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
 **Ciclo GPU aprobado, ahora suspendido hasta cerrar los diez prioritarios:** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. EP067 v1.0, EP068/EP069/CS026 v1.1 aprobados 27/12 17:07 AR; [auditoría teórica posterior PASS](REVISION_POST_APROBACION_GPU_20261227.md) con limitación GPU física. QA final pendiente. No usar anteriores.

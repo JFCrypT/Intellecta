@@ -1,5 +1,7 @@
 # Calendario de publicación y reserva
 
+**VIGENTE 28/12 14:28 AR: itinerario suspendido por refactor musical.** Solo synthwave instrumental estricta; retirar y reponer las piezas con error musical en el orden previo, recolocar fichas intercaladas sin música, espejo exacto. 18 videos afectados identificados, 22 anteriores en auditoría. No publicar nada nuevo ni eliminar sin reemplazo QA/backup verificado. Base pendiente de incorporar archivos autorizados. Ver [refactor musical](REFACTOR_MUSICAL_20261228.md) y [catálogo actualizado](catalogo_musical_refactor_20261228.json). Las fechas anteriores son históricas hasta finalizar refactor.
+
 ## Mandato vigente desde 28/12 11:16 AR
 
 Un ciclo completo por día: videos a las 09:00, 12:30 y 18:30 AR; ficha a las 21:30 AR, del 28/12/2026 al 06/01/2027. Publicar en orden tras QA PASS y respaldo, con espejo precedente verificado y archivado; si hay bloqueo, desplazar calendario sin agrupar. Todos los diez ciclos v1.1 aprobados. Sin Buffer ni gastos. EP070 se concilia hoy primero; no publicar siguiente pieza hasta confirmar ambas redes públicas y archivo individual Drive. Tras CS036 cerrar prioridades y reanudar desde 07/01 según orden EP028/EP002/EP003/CS010, luego GPU y resto; no intercalar.
