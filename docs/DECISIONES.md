@@ -1,6 +1,6 @@
 # Decisiones vigentes del propietario
 
-Corte: 27/12/2026, 01:14 AR. Este archivo resume únicamente decisiones en vigor. [Bitácora](BITACORA.md) contiene acontecimientos e investigación histórica.
+Corte: 27/12/2026, 23:14 AR. Este archivo resume únicamente decisiones en vigor. [Bitácora](BITACORA.md) contiene acontecimientos e investigación histórica.
 
 | Ámbito | Decisión actual |
 |---|---|
@@ -14,8 +14,9 @@ Corte: 27/12/2026, 01:14 AR. Este archivo resume únicamente decisiones en vigor
 | Duración | Normal 60–90 s según necesidad, máximo 120 s si justificado; menor solo naturalmente completo. No perseguir 30–45 s ni forzar formato breve; estrategia narrativa adaptada al rigor. EP037 largo se conserva. |
 | QA | Aprobación visual previa por versión; QA final autónomo con fuentes fiables, material estudiado cuando aplica, pruebas teóricas/prácticas y audiovisuales. No pedir aprobación rutinaria después de la visual. |
 | Diseño didáctico | Títulos, definiciones, fórmulas, ejemplos y código central donde corresponde; diferencias precisas, esquemas legibles, hook/rehook sin engaño y estructura adaptable gancho → problema/definición → solución/ejemplo → cierre útil; respetar piezas y aprobaciones previas; no mencionar cátedra o institución. |
-| Cadencia y orden | Tres videos + una ficha; linealización después de FEM y computación cuántica antes de ICS por indicación del propietario del 27/12, 01:14 AR; resto en orden. Producción final secuencial hasta QA y respaldo privado; distribución desacoplada con reserva móvil de 4–8 piezas. Plan 61 videos/24 CS; EP029 descartado temporalmente. |
-| Calendario | 15 días, 26/12 a 09/01; 51 piezas pendientes en el corte inicial ampliado, 2–3 posts ordinarios por día por red. Excepciones 26 y 27: FEM/cuántica hasta 15:00, linealización/ICS hasta 20:00 si aprobado y QA; resto desde 28/12 12:30/18:30/21:30 AR. Revisión cada tres días según métricas; [calendario](CALENDARIO_PUBLICACION.md). |
+| Prioridad absoluta | 27/12 23:14 AR: [10 ciclos prioritarios](PLAN_PRIORITARIO_20261227.md) EP070–099/CS027–036, 40 piezas consecutivas sin intercalar cola anterior, incluido GPU. Tras CS036 retomar EP028 y orden previo. Aprobación temática no visual. |
+| Cadencia y orden | Tres videos + una ficha; linealización después de FEM y computación cuántica antes de ICS por indicación del propietario del 27/12, 01:14 AR; resto en orden. Producción final secuencial hasta QA y respaldo privado; distribución desacoplada con reserva móvil de 4–8 piezas. Plan 98 videos/36 CS (134 lugares); EP029 descartado temporalmente. |
+| Calendario | Fechas anteriores desde 28/12 suspendidas; ventanas operativas existentes para bloque prioritario, sin prometer publicación sin aprobación y QA. Revisar cada tres días; [calendario](CALENDARIO_PUBLICACION.md). |
 | Aprobaciones pendientes | V3.0, FEM v1.0 y autovalores/cónicas v1.1 aprobados para su turno; no reinterpretar versiones descartadas como vigentes. Linealización v1.0 (EP057–059, CS023) aprobada visualmente 26/12 09:24 AR. Cuántica v1.1 (EP060–062, CS024) aprobada a las 09:43 AR, con corrección de gancho EP060 y resto intacto. |
 | Captions | Gancho, explicación, pregunta y hashtags; en videos línea Música: título y autor. No texto Créditos/voz sintética/CC BY por rutina; respetar requisitos de licencia y etiqueta IA. |
 | Drive | Archivo privado individual por ID al verificar las dos publicaciones; ZIP históricos no se repiten. Git solo código, documentos y marca. |
@@ -30,3 +31,5 @@ Los antecedentes, decisiones sustituidas y detalles originales de cátedra perma
 - 27/12 08:43 AR: José exige comprobación teórica consciente e independiente **después de la aprobación visual**, para cada publicación, incluyendo las 13 piezas previstas hoy; bibliografía académica y fuentes técnicas oficiales confiables. Registrar por pieza correspondencia verificable, cálculos y límites; corregir y solicitar nueva aprobación si cambio material.
 
 - 27/12 17:07 AR: José aprobó el ciclo GPU corregido (EP067 v1.0, EP068/EP069/CS026 v1.1), excepcional 28/12 después del ciclo original, ocho ventanas escalonadas. Plan confirmado 68 videos y 26 fichas. Auditoría posterior PASS, comparación de rendimiento basada en publicación científica identificada, no benchmark físico propio. QA final y reserva privada obligatorias antes de publicar.
+
+- 27/12 23:14 AR: José ordenó prioridad absoluta de los diez ciclos nuevos y reanudar la planificación anterior solo tras concluir todos. GPU conserva aprobación y QA posterior; no se produce/publica hasta su turno posterior. Ver [plan prioritario](PLAN_PRIORITARIO_20261227.md).

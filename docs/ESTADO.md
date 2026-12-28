@@ -1,19 +1,20 @@
 # Estado operativo de Intellecta
 
-Corte de verificación: **27/12/2026, 21:30 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Último cierre verificado: **27/12/2026, 21:30 AR**; planificación actualizada **23:14 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
-| Videos | 38 | 68 | 30 |
-| Cheat sheets | 16 | 26 | 10 |
-| Total | 54 (57 %) | 94 | 40 |
+| Videos | 38 | 98 | 60 |
+| Cheat sheets | 16 | 36 | 20 |
+| Total | 54 (40,3 %) | 134 | 80 |
 
 ## Producción y distribución vigente
+- **Mandato 27/12 23:14 AR:** [10 ciclos prioritarios](PLAN_PRIORITARIO_20261227.md) EP070–099/CS027–036, 40 nuevas piezas en flujo continuo antes de TODA la cola previa (40 pendientes). Prioritarios 0/40, antiguos 54/94; reserva 0/8. Próximo: preproducción visual del ciclo LLM EP070–072/CS027; aprobación explícita pendiente. No publicar EP028 ni GPU hasta cerrar CS036; conservar aprobaciones, QA y materiales anteriores.
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. 13/13 piezas publicadas y archivadas, con aprobación visual, revisión teórica posterior y QA final PASS.
-- Reserva publicable actual **0/8**. Próxima producción el 28/12 desde 00:30 AR; no producir medios adicionales el 27. EP046 lugar futuro retenido por posible duplicado ML-KEM.
+- Reserva publicable actual **0/8**. Próxima ventana 28/12 00:30 AR para preproducción prioritaria LLM; sin producción final hasta aprobación visual. EP046 lugar futuro retenido por posible duplicado ML-KEM.
 - Drive 125/125, 38 MP4 +87 PNG de 16 fichas, privacidad confirmada. Ciclos FEM, linealización, cuántica, PQC e ICS cerrados.
 
-- **28/12:** excepción 8 piezas aprobada, primero EP028/EP002/EP003/CS010, luego EP067 v1.0 y EP068/EP069/CS026 v1.1, aprobados visualmente 27/12 17:07 AR. [Auditoría posterior](REVISION_POST_APROBACION_GPU_20261227.md) PASS: 25/25 exactos, 370 productos, 370 geometrías/bordes, 40 tolerancias, 4 tamaños CPU, kernel simulador CPU error 0. No GPU física propia; benchmark externo publicado identificado. QA final y reserva privada pendientes; no producir audiovisual extra hoy. Total confirmado 94.
+- **Plan anterior del 28/12, suspendido por mandato 23:14:** excepción 8 piezas aprobada, primero EP028/EP002/EP003/CS010, luego EP067 v1.0 y EP068/EP069/CS026 v1.1, aprobados visualmente 27/12 17:07 AR. [Auditoría posterior](REVISION_POST_APROBACION_GPU_20261227.md) PASS: 25/25 exactos, 370 productos, 370 geometrías/bordes, 40 tolerancias, 4 tamaños CPU, kernel simulador CPU error 0. No GPU física propia; benchmark externo publicado identificado. QA final y reserva privada pendientes; no producir audiovisual extra hoy. Total confirmado 94.
 
 ## Pieza activa y siguiente ciclo
 - **27/12/2026, 21:30 AR — CS009 Circuitos RC, RL y RLC CERRADO:** v3.1, 6/6 PNG 1080×1350 aprobados exactos sin música, 411 comprobaciones numéricas PASS, teoría posterior y concordancia de cátedra documentada. [Instagram](https://www.instagram.com/p/DheNtnyRahu/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724144979790138625) públicos verificados (55 posts incl. bienvenida), único envío por red, descripción espejo 402 chars. TT Everyone tras revisión, creación 21:27 AR según sitio, IA activa; IG MBS solo IG sin Boost, seis páginas verificadas y etiqueta IA no expuesta. [Drive privado](https://drive.google.com/drive/folders/15_fdTZGzPIBPeYWB-6jwU9yTJXgNfI_R), 6/6 SHA/bytes exactos, índice 125/125 (38 MP4 +87 PNG de 16 fichas). Ciclos cuántica 4+1, PQC 3+1 e ICS 3+1 cerrados: 13/13 publicaciones del 27; 54/94 cerradas, reserva 0/8. Siguiente EP028 el 28/12 09:00 AR, producción desde 00:30 AR; GPU después del ciclo original. [Recibo](../cheatsheets/CS009/PUBLICACION.json).

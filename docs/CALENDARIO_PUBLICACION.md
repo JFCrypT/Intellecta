@@ -1,5 +1,10 @@
 # Calendario de publicación y reserva
 
+## Mandato vigente desde 27/12 23:14 AR
+**Prioridad absoluta del [bloque de diez ciclos](PLAN_PRIORITARIO_20261227.md)**, desde EP070 hasta CS036, 40 nuevas piezas. Ninguna pieza del plan anterior (incluido GPU) se produce ni publica mientras quede alguna prioritaria sin cerrar. Preproducción y aprobación visual por versión, auditoría posterior y QA final; aprovechar ventanas operativas, no prometer horarios sin aprobación/QA. Tras cerrar CS036, reanudar cola antigua EP028 → EP002 → EP003 → CS010, luego GPU y resto en orden. Fechas del plan previo desde 28/12 quedan obsoletas; NO ejecutar sus horarios de publicación. Total 134 lugares, 54 cerrados y 80 pendientes. El calendario siguiente se preserva como registro histórico del plan previo.
+
+## Calendario anterior (histórico)
+
 Calendario base aprobado el 26/12/2026 a las 00:03 AR. A las 09:13 AR, José añadió un ciclo prioritario de linealización (EP057–059, CS023), aprobado temáticamente y visualmente a las 09:24 AR (v1.0). A las 09:25 AR, José añadió computación cuántica (EP060–062, CS024) para el 27/12, v1.1 aprobada a las 09:43 AR. Plan ampliado por EP063, PQC y GPU: 94 lugares (68 videos, 26 fichas), incluido el lugar futuro EP046 retenido por duplicación potencial y sujeto a reemplazo. Se conserva el objetivo del 09/01 si cierran los ciclos especiales en sus días; si se retrasa, mantener orden y revisar fecha. No es garantía de fecha ni alcance.
 
 **Excepciones 26–28/12, exclusivamente:**
@@ -68,7 +73,7 @@ Temas y versiones: [videos](CATALOGO.md) · [fichas](CATALOGO_CHEATSHEETS.md). L
 - Revisar datos nativos a las 24 y 72 horas por pieza (vistas, retención, guardados, compartidos, seguidores cuando estén disponibles); ajustar horario común cada tres días si evidencia suficiente, registrar cambios sin alterar secuencia. Si se atrasa, comunicar revisión de fecha; no sacrificar rigor ni superar tres publicaciones diarias por red, salvo autorización explícita de José para 26, 27 y 28/12.
 - Mantener QA y aprobaciones vigentes, música synthwave para videos y carruseles silenciosos. No alterar publicaciones anteriores.
 
-Al finalizar los 94 lugares del plan (incluido el reemplazo de EP046 una vez definido y aprobado), informar al propietario, enlaces y bloque de comandos pull. Continuar con nueva etapa solo después de aprobar los fotogramas correspondientes.
+Al finalizar los 134 lugares del plan (incluido el reemplazo de EP046 una vez definido y aprobado), informar al propietario, enlaces y bloque de comandos pull. Continuar con nueva etapa solo después de aprobar los fotogramas correspondientes.
 
 **27/12 08:23 AR:** EP060 v1.1 retenido por solicitud de incorporación de esfera de Bloch. No publicar hasta aprobación visual y QA final de la revisión. Se conserva orden cuántica→ICS y horarios objetivo condicionados al cierre anterior, sin saltos ni publicaciones duplicadas.
 
