@@ -6,7 +6,7 @@
 
 ## Orden vigente: prioridad absoluta desde 27/12 23:14 AR
 
-El [plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099 / CS027–036 precede a todas las piezas pendientes del itinerario anterior, incluido GPU. Diez ciclos consecutivos, cada uno 3+1; ninguna pieza anterior antes de CS036 cerrada. Todos los fotogramas nuevos pendientes aprobación visual. Mantener aprobaciones anteriores y reanudar luego desde EP028.
+El [plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099 / CS027–036 precede a todas las piezas pendientes del itinerario anterior, incluido GPU. Diez ciclos consecutivos, cada uno 3+1; ninguna pieza anterior antes de CS036 cerrada. Todos los fotogramas nuevos v1.0 entregados; aprobación visual conjunta pendiente. [Preproducción](PREPRODUCCION_PRIORITARIOS_20261227.md). Mantener aprobaciones anteriores y reanudar luego desde EP028.
 
 ## Itinerario anterior (historial cerrado y cola suspendida)
 
@@ -110,35 +110,35 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP068](../episodes/EP068/) | Computación paralela | CUDA con Python | CuPy, Numba-CUDA, transferencia y kernel suma vectorial | v1.1 aprobado, teoría posterior PASS, QA final pendiente |
 | [EP069](../episodes/EP069/) | Computación paralela | Benchmark CPU y GPU | Producto matricial, sincronización, medidas externas y código reproducible | v1.1 aprobado, teoría posterior PASS con limitación GPU física, QA final pendiente |
 
-| EP070 | IA | Tokens y embeddings | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | Plan temático; pendiente fotogramas/aprobación |
-| EP071 | IA | Transformer y atención Q/K/V | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | Plan temático; pendiente fotogramas/aprobación |
-| EP072 | IA | Cuantización e inferencia | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | Plan temático; pendiente fotogramas/aprobación |
-| EP073 | Electrónica / embebidos | Arduino vs. ESP32 vs. Raspberry Pi | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | Plan temático; pendiente fotogramas/aprobación |
-| EP074 | Electrónica / embebidos | ADC, GPIO e interrupciones | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | Plan temático; pendiente fotogramas/aprobación |
-| EP075 | Electrónica / embebidos | Diseño PCB en KiCad | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | Plan temático; pendiente fotogramas/aprobación |
-| EP076 | IA | LLM vs. agente | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | Plan temático; pendiente fotogramas/aprobación |
-| EP077 | IA | Herramientas y ejecución | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | Plan temático; pendiente fotogramas/aprobación |
-| EP078 | IA | Agentes cooperativos y verificación | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | Plan temático; pendiente fotogramas/aprobación |
-| EP079 | Diseño / fabricación digital | FreeCAD y diseño paramétrico asistido por IA | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | Plan temático; pendiente fotogramas/aprobación |
-| EP080 | Diseño / fabricación digital | Slicing en OrcaSlicer | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | Plan temático; pendiente fotogramas/aprobación |
-| EP081 | Diseño / fabricación digital | Impresión, ajuste y tolerancias | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | Plan temático; pendiente fotogramas/aprobación |
-| EP082 | Electrónica | Silicio, oblea y fabricación | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | Plan temático; pendiente fotogramas/aprobación |
-| EP083 | Electrónica | Litografía DUV/EUV | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | Plan temático; pendiente fotogramas/aprobación |
-| EP084 | Electrónica | MOSFET planar, FinFET y GAAFET | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | Plan temático; pendiente fotogramas/aprobación |
-| EP085 | Control / robótica educativa | Cinemática directa | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | Plan temático; pendiente fotogramas/aprobación |
-| EP086 | Control / robótica educativa | Cinemática inversa | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | Plan temático; pendiente fotogramas/aprobación |
-| EP087 | Control / robótica educativa | Jacobiano y singularidades | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | Plan temático; pendiente fotogramas/aprobación |
-| EP088 | IA | Fragmentación, embeddings e indexación | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | Plan temático; pendiente fotogramas/aprobación |
-| EP089 | IA | Recuperación vectorial y similitud coseno | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | Plan temático; pendiente fotogramas/aprobación |
-| EP090 | IA | Agente RAG con fuentes y evaluación | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | Plan temático; pendiente fotogramas/aprobación |
-| EP091 | Matemática / señales | Complejos, Euler y fasores | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | Plan temático; pendiente fotogramas/aprobación |
-| EP092 | Matemática / señales | Figuras de Lissajous | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | Plan temático; pendiente fotogramas/aprobación |
-| EP093 | Matemática / señales | Pulsaciones y sonificación de sensores | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | Plan temático; pendiente fotogramas/aprobación |
-| EP094 | Criptografía / seguridad | Hashing, salt y Argon2id | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | Plan temático; pendiente fotogramas/aprobación |
-| EP095 | Criptografía / seguridad | Passkeys y WebAuthn | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | Plan temático; pendiente fotogramas/aprobación |
-| EP096 | Criptografía / seguridad | PKI, X.509 y TLS 1.3 | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | Plan temático; pendiente fotogramas/aprobación |
-| EP097 | Telecomunicaciones | ASK, FSK y PSK | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | Plan temático; pendiente fotogramas/aprobación |
-| EP098 | Telecomunicaciones | QPSK y 16-QAM | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | Plan temático; pendiente fotogramas/aprobación |
-| EP099 | Telecomunicaciones | BER: simulación con ruido | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | Plan temático; pendiente fotogramas/aprobación |
+| EP070 | IA | Tokens y embeddings | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP071 | IA | Transformer y atención Q/K/V | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP072 | IA | Cuantización e inferencia | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP073 | Electrónica / embebidos | Arduino vs. ESP32 vs. Raspberry Pi | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP074 | Electrónica / embebidos | ADC, GPIO e interrupciones | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP075 | Electrónica / embebidos | Diseño PCB en KiCad | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP076 | IA | LLM vs. agente | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP077 | IA | Herramientas y ejecución | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP078 | IA | Agentes cooperativos y verificación | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP079 | Diseño / fabricación digital | FreeCAD y diseño paramétrico asistido por IA | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP080 | Diseño / fabricación digital | Slicing en OrcaSlicer | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP081 | Diseño / fabricación digital | Impresión, ajuste y tolerancias | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP082 | Electrónica | Silicio, oblea y fabricación | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP083 | Electrónica | Litografía DUV/EUV | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP084 | Electrónica | MOSFET planar, FinFET y GAAFET | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP085 | Control / robótica educativa | Cinemática directa | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP086 | Control / robótica educativa | Cinemática inversa | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP087 | Control / robótica educativa | Jacobiano y singularidades | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP088 | IA | Fragmentación, embeddings e indexación | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP089 | IA | Recuperación vectorial y similitud coseno | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP090 | IA | Agente RAG con fuentes y evaluación | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP091 | Matemática / señales | Complejos, Euler y fasores | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP092 | Matemática / señales | Figuras de Lissajous | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP093 | Matemática / señales | Pulsaciones y sonificación de sensores | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP094 | Criptografía / seguridad | Hashing, salt y Argon2id | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP095 | Criptografía / seguridad | Passkeys y WebAuthn | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP096 | Criptografía / seguridad | PKI, X.509 y TLS 1.3 | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP097 | Telecomunicaciones | ASK, FSK y PSK | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP098 | Telecomunicaciones | QPSK y 16-QAM | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP099 | Telecomunicaciones | BER: simulación con ruido | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | v1.0 fotogramas entregados; pendiente aprobación conjunta |
 
 Los ciclos v3.0, FEM v1.0, autovalores/cónicas v1.1 y linealización v1.0 se producen en su turno con QA final. Para modificaciones materiales de la versión aprobada, volver a presentar fotogramas. [Catálogo gráfico](CATALOGO_CHEATSHEETS.md), [publicaciones](PUBLICACIONES.md), [estado](ESTADO.md). No usar secuencias antiguas de la bitácora como cola.
