@@ -2,7 +2,7 @@
 
 **CS026 — Programación GPU, cinco láminas v1.1:** aprobación visual 27/12 17:07 AR y auditoría posterior PASS; QA final pendiente. Incluida en plan confirmado.
 
-26 fichas de consulta (15 publicadas, 11 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
+26 fichas de consulta (16 publicadas, 10 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
 
 | ID | Tema | Alcance | Estado |
 |---|---|---|---|
@@ -14,7 +14,7 @@
 | [CS006](../cheatsheets/CS006/) | PID y Ziegler–Nichols | Forma ideal/paralela; dos procedimientos, reglas separadas, unidades y límites. | Publicado |
 | [CS007](../cheatsheets/CS007/) | PLC: Ladder y ST | Contactos NO/NC, bobina, memoria, lógica booleana y equivalencias de ejemplo. | Publicado |
 | [CS008](../cheatsheets/CS008/) | Compuertas lógicas | Símbolo, expresión, tabla de verdad y operación: AND, OR, XOR, NOT y complementarias. | Publicado |
-| [CS009](../cheatsheets/CS009/) | Circuitos RC, RL y RLC | Ecuaciones, constantes de tiempo, respuesta temporal y criterios de amortiguamiento. | QA final PASS v3.1, 6/6 PNG; reserva sin música |
+| [CS009](../cheatsheets/CS009/) | Circuitos RC, RL y RLC | Ecuaciones, constantes de tiempo, respuesta temporal y criterios de amortiguamiento. | Publicado espejo y Drive, QA final/post-teoría PASS v3.1, 6/6 PNG sin música |
 | [CS010](../cheatsheets/CS010/) | PWM | Período, frecuencia, duty cycle, valor medio en señal ideal; limitaciones. | Aprobado visualmente; QA final y publicación en su turno |
 | [CS011](../cheatsheets/CS011/) | UART, SPI, I²C y CAN | Señales, topología, sincronismo, diferencias y ejemplos. | Aprobado visualmente; QA final y publicación en su turno |
 | [CS012](../cheatsheets/CS012/) | Criptografía | Simétrica, asimétrica, intercambio de claves: objetivos, primitivas y usos; no equivalencias engañosas. | Aprobado visualmente; QA final y publicación en su turno |
@@ -34,4 +34,4 @@
 | [CS026](../cheatsheets/CS026/) | Programación GPU | CUDA, Python, fórmulas, tiempos y comandos reproducibles | Cinco láminas v1.1 aprobadas, teoría posterior PASS, QA final pendiente |
 
 ## Orden pendiente
-CS009 → CS010 → CS026 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.
+CS010 → CS026 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.
