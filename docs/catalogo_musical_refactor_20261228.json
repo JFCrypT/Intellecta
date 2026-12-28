@@ -398,5 +398,345 @@
     "estado": "Candidata; requiere archivo y QA",
     "archivo": "Pendiente de archivo autorizado",
     "observaciones": "Confirmar ajuste estricto; no asumir por etiquetas; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Drama",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA bacdf4eae1d6031a357837389b86f5b114997629be60ca9cb3d2e14284fee34b",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.176, diferencia similitud referencial vs rechazada 0.284; Duración 210.768 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP052: 30.00–96.27s, EP025: 112.00–180.07s"
+  },
+  {
+    "titulo": "Retro Soundtrack",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA b5f4aaee16d26df31fb64d19d80d98190b617a3e8bfa41c4f20a977bdbf56982",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.518, diferencia similitud referencial vs rechazada 0.165; Duración 157.680 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Cyber Anxiety",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA 10c172f2fcc6cd889fcbefcd8ac64d18e494748223973fba906d7371575181ed",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.509, diferencia similitud referencial vs rechazada 0.291; Duración 169.968 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP063: 35.00–128.93s"
+  },
+  {
+    "titulo": "Lost In The Jungle",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA e50fd5b7f3275040ba246df9ce2ed9a07b7c015d90ce628692f3c7615cd9dee3",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.652, diferencia similitud referencial vs rechazada 0.168; Duración 162.288 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Night Life",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA 119b628fece763ccaf3da607d848258e6a281d6a45d0e27ac6c6841ee3022b21",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.867, diferencia similitud referencial vs rechazada 0.324; Duración 223.992 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Day Dreams",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA 345324857ee7c8ffc6ae15b8d646036f3630fbc7c4470cc633907715bfaad44f",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.197, diferencia similitud referencial vs rechazada 0.023; Duración 197.520 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Fires Uptown",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA 01fc5e02157285c9ceb8f3c2d303768dfb02a43896f9c75a07629628330af126",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.883, diferencia similitud referencial vs rechazada 0.401; Duración 190.992 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Mutant Club",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA 385d8b71a88b933f5360ef63ed1e777ceb869e32ad6b1c6a4b784cba56a0255c",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.409, diferencia similitud referencial vs rechazada 0.150; Duración 130.680 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "We used To Dance",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA 5af6bb3a28e3e8a45996c64638ebfbaf7abb71954a2a957de4b89141f555dbf2",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.516, diferencia similitud referencial vs rechazada 0.289; Duración 214.272 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP064: 45.00–116.17s, EP071: 118.00–188.57s"
+  },
+  {
+    "titulo": "Machines With Feelings",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA abe5a49446af9a06514277dd4e585694cd0be70a4191ed9932a419f3086a4930",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.755, diferencia similitud referencial vs rechazada 0.195; Duración 197.976 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Retro Synths",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA 0aba9efcd8b2d6b127ac69676e15c7364ba5e2ed0adc811a19aa2da2eb2ed1d7",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.751, diferencia similitud referencial vs rechazada -0.042; Duración 222.960 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "50 Over The Speed Limit",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA c00de3e6294bc7dbd484c26815dfcfe0787cb352e7129a0e84ba14941fcab37f",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.325, diferencia similitud referencial vs rechazada 0.177; Duración 130.680 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Dear Mr Super Computer",
+    "autor": "HoliznaCC0",
+    "fuente": "https://opengameart.org/content/retro-wave-collection",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA ea56caa66bd6c7ae35e07da2ee3912588e4934970d887f6cc1427716c30ef66b",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.337, diferencia similitud referencial vs rechazada 0.087; Duración 140.280 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Long Road",
+    "autor": "oglsdl",
+    "fuente": "https://opengameart.org/content/long-road",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA 257ed96d5713b92995fdf1a886f170ea9312a9301a3878953687484148ef4037",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.493, diferencia similitud referencial vs rechazada 0.152; Duración 205.712 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP053: 29.00–95.57s, EP066: 105.00–175.03s"
+  },
+  {
+    "titulo": "Lost in the Snow Wave",
+    "autor": "hatmix",
+    "fuente": "https://opengameart.org/content/lost-in-the-snow-wave",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA f15f646b30db4dfb6ca69bb73b1ea4e3825c3e2cd8ce73576e49a877dd7a3fab",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.123, diferencia similitud referencial vs rechazada 0.186; Duración 172.500 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP065: 42.00–112.67s"
+  },
+  {
+    "titulo": "Arion",
+    "autor": "congusbongus",
+    "fuente": "https://opengameart.org/content/arion",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA 427d9ad69cea48f0fbd7cd7324f9b5a4c4f161bc563fcfc381bb1c90d94c8591",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.879, diferencia similitud referencial vs rechazada 0.037; Duración 223.950 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Midnight Drive",
+    "autor": "congusbongus",
+    "fuente": "https://opengameart.org/content/midnight-drive",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA 0cec2b4468bd7e6ebc9ad0de21cdba7ada6260680d1c9e05bc8f5c733cf3e23f",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.081, diferencia similitud referencial vs rechazada -0.105; Duración 203.569 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Mechanical Golem",
+    "autor": "Umplix",
+    "fuente": "https://opengameart.org/content/mechanical-golem",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA e02f2a93f9589dcf8cb97c56326f9bc9160080c0c14aae5cbdcc03166f51118a",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.956, diferencia similitud referencial vs rechazada 0.388; Duración 80.000 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP051: 3.00–64.63s"
+  },
+  {
+    "titulo": "Eyeless (Retrowave)",
+    "autor": "Never Sleep",
+    "fuente": "https://opengameart.org/content/eyeless-retrowave",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA 6288dc70d26af0a07900a1fbc721cd1f2146773869990cff19d2351952656cca",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.339, diferencia similitud referencial vs rechazada 0.226; Duración 211.000 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Good Ending - Diamond Dust",
+    "autor": "NBJDLukasAbsolute",
+    "fuente": "https://opengameart.org/content/good-ending-diamond-dust",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA b360b7a4473c09837a6b17ca6d08520bcee2e7b36409cb67e7c5a70edb46bc7c",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.484, diferencia similitud referencial vs rechazada 0.266; Duración 84.000 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "synthwave",
+    "autor": "G_P",
+    "fuente": "https://opengameart.org/content/synthwave-1",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA 5c36241db12e49600052588321851625a7678affebce3bd0763b0739ae789cf1",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.627, diferencia similitud referencial vs rechazada 0.273; Duración 192.144 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP062: 25.00–73.47s"
+  },
+  {
+    "titulo": "Cyber March",
+    "autor": "iamoneabe",
+    "fuente": "https://opengameart.org/content/cyber-march",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA d498390c9cb4ec54b6e9f9744800bab4d2d2346e3210b0f120b8b4b8a46a38d0",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.512, diferencia similitud referencial vs rechazada 0.350; Duración 243.618 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP060: 60.00–132.00s"
+  },
+  {
+    "titulo": "All The Fight Left!",
+    "autor": "Holizna",
+    "fuente": "https://opengameart.org/content/all-the-fight-left",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA b6ce971879313d6a5011589da68b561db04278bae65eb44af937f7ec039ecbcd",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.268, diferencia similitud referencial vs rechazada 0.387; Duración 171.984 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP058: 20.00–96.33s, EP027: 98.00–169.57s"
+  },
+  {
+    "titulo": "Space City",
+    "autor": "MintoDog",
+    "fuente": "https://opengameart.org/content/space-city",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA 1bdf0aebe84817f9fc34da8c4beb6448e29cf70b6e0a788f6aaea7c9e70878b3",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.066, diferencia similitud referencial vs rechazada 0.290; Duración 116.898 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP070: 12.00–101.50s"
+  },
+  {
+    "titulo": "Space Adventure",
+    "autor": "MintoDog",
+    "fuente": "https://opengameart.org/content/space-adventure",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA d778093ed7e826b8ad604f489cda3675b2d8203576d906a0d2553cfe20f0a93f",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.305, diferencia similitud referencial vs rechazada 0.248; Duración 130.325 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP057: 30.00–97.47s"
+  },
+  {
+    "titulo": "Cyber Runner Music – cyber_runner",
+    "autor": "ansimuz",
+    "fuente": "https://opengameart.org/content/cyber-runner-music",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA edd41877a1b3a4fd4f4afbc1b6d9ad483b210178ec52d2c533b6d0969efe9d3a",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.277, diferencia similitud referencial vs rechazada 0.193; Duración 98.000 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP059: 12.00–86.07s"
+  },
+  {
+    "titulo": "Slipstream",
+    "autor": "cinameng",
+    "fuente": "https://opengameart.org/content/slipstream",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA ee06e88fdcfa6bd78b393777b6dee08779e5d99e2d610b0beb69a670354cda5f",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.275, diferencia similitud referencial vs rechazada 0.278; Duración 64.000 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP061: 2.00–57.00s"
+  },
+  {
+    "titulo": "Aerobics Synth Wave",
+    "autor": "Pro Sensory",
+    "fuente": "https://opengameart.org/content/aerobics-synth-wave",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
+    "archivo": "SHA 15281c6009faf208c3a5aa0ac80fddc27346528f7d1e5bf2efc5025b29ab591d",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.283, diferencia similitud referencial vs rechazada 0.193; Duración 134.339 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP026: 30.00–91.60s"
+  },
+  {
+    "titulo": "Futility Belt",
+    "autor": "iamoneabe",
+    "fuente": "https://opengameart.org/content/futility-belt",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA aa083d32aff1fdcfd5867cdbb5e040bd90420a92a339d59b912cc7169c375393",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.201, diferencia similitud referencial vs rechazada 0.033; Duración 429.218 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Nova",
+    "autor": "SpringySpringo",
+    "fuente": "https://opengameart.org/content/nova",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA e099911ca7e1d4a1579aaa2841190b5ea1fae2ce0a7b6ae9c3fac10b67c526bc",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.193, diferencia similitud referencial vs rechazada 0.283; Duración 73.169 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Down to Business - Day 25",
+    "autor": "Zane Little Music",
+    "fuente": "https://opengameart.org/content/down-to-business-day-25",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA 3bb3f317fe8b666ce8363a1632952fbba1a580653695e4084b4dc9c4acb41a7f",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.279, diferencia similitud referencial vs rechazada 0.274; Duración 45.250 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Ganymede",
+    "autor": "congusbongus",
+    "fuente": "https://opengameart.org/content/ganymede",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA 3955b1e89a5d98957cce95b70a14e92e3abb9c2f058049748413a41c4ee51d8d",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.840, diferencia similitud referencial vs rechazada -0.005; Duración 183.258 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "Synth Wave",
+    "autor": "Pro Sensory",
+    "fuente": "https://opengameart.org/content/synth-wave",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA d09b65f3cc1d5306c318bdf27622cc99feb3edb0b7483c463dc38b3432aa9827",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.901, diferencia similitud referencial vs rechazada 0.326; Duración 192.055 s; SHA exacto; autor dedica grabación al dominio público"
+  },
+  {
+    "titulo": "synthwave_type",
+    "autor": "G_P",
+    "fuente": "https://opengameart.org/content/synthwavetype",
+    "licencia_declarada": "CC0 1.0 Universal public domain dedication",
+    "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
+    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "archivo": "SHA df87e826f113f3fc425b24fc85361e1f5866045eb44f06096ea64b792a362389",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.071, diferencia similitud referencial vs rechazada 0.264; Duración 113.162 s; SHA exacto; autor dedica grabación al dominio público"
   }
 ]
