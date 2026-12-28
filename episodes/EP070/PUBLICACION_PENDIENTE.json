@@ -1,27 +1,33 @@
 {
   "id": "EP070",
   "version": "v1.1",
-  "sha256": "512333640bc9c13a8025b1a0de7c7793ffe904c5a22ce345f39cf76acb09c0cf",
-  "bytes": 2891821,
+  "sha256": "7e9b8975ba840ab8850915e45db1a71f4ad827fac58a0bd865fd23816609ff2d",
+  "bytes": 3446617,
   "qa": "PASS",
   "status": "PARTIAL_MIRROR_HOLD",
   "tiktok": {
-    "status": "PUBLIC_VERIFIED",
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724316029333130503",
-    "published_at_ar": "2026-12-28T08:31:00-03:00",
-    "precision": "minute"
+    "status": "UNDER_REVIEW",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724360739514748181",
+    "previous_deleted_url": "https://www.tiktok.com/@intellecta.knowledge/video/7724316029333130503",
+    "previous_deletion_verified": true,
+    "privacy_selected": "Everyone",
+    "privacy_observed": "Only me",
+    "ai_label": true
   },
   "instagram": {
-    "status": "NOT_VERIFIED_PUBLIC",
-    "url": null,
-    "details": "Perfil propio accesible tras recarga, Profile status y Features you can use todas disponibles, 55 posts y EP070 ausente. MBS editor exacto 91,3333 s; copyright sin problemas, exige <90 s; no submit.",
-    "account_state": "ACCESS_RESTORED_ALL_FEATURES",
-    "account_state_observed_at_ar": "2026-12-28T10:49:00-03:00"
+    "status": "PUBLIC_VERIFIED",
+    "url": "https://www.instagram.com/reel/DhftKBNQwRP/",
+    "method": "Meta Business Suite",
+    "ai_label": "not exposed",
+    "copyright": "no issues"
   },
   "drive": {
     "status": "PENDING_BOTH_PUBLIC",
     "url": null
   },
-  "next": "Acuerdo de ajuste no material de duración o vía oficial apropiada pendiente; no duplicar TikTok. Verificar Instagram tras publicar, archivar y cerrar sólo si ambos públicos.",
-  "closure": false
+  "next": "Verificar TikTok nuevo Everyone y enlace público; no reintentar ni cambiar privacidad. Archivar MP4 ajustado exacto y cerrar espejo; siguiente EP071 únicamente en ventana planificada.",
+  "closure": false,
+  "duration_s": 89.5,
+  "authorization_ar": "2026-12-28T11:16:59-03:00",
+  "original_private_sha256": "512333640bc9c13a8025b1a0de7c7793ffe904c5a22ce345f39cf76acb09c0cf"
 }
