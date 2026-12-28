@@ -1,0 +1,1726 @@
+{
+  "status": "PENDING_VISUAL_APPROVAL",
+  "version": "v1.0",
+  "cycles": 10,
+  "episodes": 30,
+  "cheatsheets": 10,
+  "frames": 208,
+  "records": [
+    {
+      "ciclo": 1,
+      "id": "EP070",
+      "scene": 1,
+      "file": "ciclo01/EP070_v1.0_01.png",
+      "sha256": "9c1a909dfdbaf8c47871e9afceb3d27735106a4bf1f38afce6830f8559eb44c9",
+      "bytes": 156901
+    },
+    {
+      "ciclo": 1,
+      "id": "EP070",
+      "scene": 2,
+      "file": "ciclo01/EP070_v1.0_02.png",
+      "sha256": "e5f7c7980c5ac6d961d7358f348a7ec4cfa38f3fadd8088d14805bda778ca6f6",
+      "bytes": 134660
+    },
+    {
+      "ciclo": 1,
+      "id": "EP070",
+      "scene": 3,
+      "file": "ciclo01/EP070_v1.0_03.png",
+      "sha256": "9fdb33637e4e68d64f561e0ec269bdc0b668931099864e6aac628edbc6289369",
+      "bytes": 130898
+    },
+    {
+      "ciclo": 1,
+      "id": "EP070",
+      "scene": 4,
+      "file": "ciclo01/EP070_v1.0_04.png",
+      "sha256": "7d456e028e6efd9801ca5e00eec74b6f217ea7f8a04a891a557cf281d301033f",
+      "bytes": 154212
+    },
+    {
+      "ciclo": 1,
+      "id": "EP070",
+      "scene": 5,
+      "file": "ciclo01/EP070_v1.0_05.png",
+      "sha256": "0e980ab5fb38e38b49fa318a7201b878fe8673c8d2ae629e263004ff31465bd4",
+      "bytes": 137501
+    },
+    {
+      "ciclo": 1,
+      "id": "EP070",
+      "scene": 6,
+      "file": "ciclo01/EP070_v1.0_06.png",
+      "sha256": "6cc81f7aaf8c841b537784f9a1efe17c7f9449aaa6458abbc02af4029b70ca1f",
+      "bytes": 175586
+    },
+    {
+      "ciclo": 1,
+      "id": "EP071",
+      "scene": 1,
+      "file": "ciclo01/EP071_v1.0_01.png",
+      "sha256": "e8f0126aa52e63373e41c679964abee92da8d165304c659dac2ea590dfb4f57b",
+      "bytes": 176680
+    },
+    {
+      "ciclo": 1,
+      "id": "EP071",
+      "scene": 2,
+      "file": "ciclo01/EP071_v1.0_02.png",
+      "sha256": "d3d188e360e7b790dd3ad62b1bd43b335c418c3d9f132d0eb9ef277bc8d959fc",
+      "bytes": 173609
+    },
+    {
+      "ciclo": 1,
+      "id": "EP071",
+      "scene": 3,
+      "file": "ciclo01/EP071_v1.0_03.png",
+      "sha256": "db5366ea860c1c41fd0caeadc055fea7b5492f445ad7a3efeff264404d1c6b62",
+      "bytes": 117310
+    },
+    {
+      "ciclo": 1,
+      "id": "EP071",
+      "scene": 4,
+      "file": "ciclo01/EP071_v1.0_04.png",
+      "sha256": "5137386000850a760acf552abc2458f423712d299602b06847972ab0c628ed11",
+      "bytes": 127254
+    },
+    {
+      "ciclo": 1,
+      "id": "EP071",
+      "scene": 5,
+      "file": "ciclo01/EP071_v1.0_05.png",
+      "sha256": "62de1c66413277104abd1efeb3fc407bb9b69d7595b65674215150a6dfe80011",
+      "bytes": 142542
+    },
+    {
+      "ciclo": 1,
+      "id": "EP071",
+      "scene": 6,
+      "file": "ciclo01/EP071_v1.0_06.png",
+      "sha256": "c13ca96f63bc593fefc2ba34589118ca06be6df379d684cd26e2e0fe0c2de326",
+      "bytes": 211438
+    },
+    {
+      "ciclo": 1,
+      "id": "EP072",
+      "scene": 1,
+      "file": "ciclo01/EP072_v1.0_01.png",
+      "sha256": "f8a0e2b2c04f1e5d361b5d71e7691e3730d442b6a9afa73ef8de899a3608fd6f",
+      "bytes": 160316
+    },
+    {
+      "ciclo": 1,
+      "id": "EP072",
+      "scene": 2,
+      "file": "ciclo01/EP072_v1.0_02.png",
+      "sha256": "71b2abf40d0ad2ab483152fc62fd041a607cd1e0026661174c156fb95d8d76b6",
+      "bytes": 137071
+    },
+    {
+      "ciclo": 1,
+      "id": "EP072",
+      "scene": 3,
+      "file": "ciclo01/EP072_v1.0_03.png",
+      "sha256": "825413f6f9574324db41a2c50e774f4013ed21d1f0fb952e68dc053299925f92",
+      "bytes": 155180
+    },
+    {
+      "ciclo": 1,
+      "id": "EP072",
+      "scene": 4,
+      "file": "ciclo01/EP072_v1.0_04.png",
+      "sha256": "996092ebc743daaef911df35b43886cbe4cc45fce95253890fb3a961cb612927",
+      "bytes": 165742
+    },
+    {
+      "ciclo": 1,
+      "id": "EP072",
+      "scene": 5,
+      "file": "ciclo01/EP072_v1.0_05.png",
+      "sha256": "cd0d5f255afa8cd4a158e60c3d74f2d48e8bd42b9c3c257ab06ae42d1d975a85",
+      "bytes": 158595
+    },
+    {
+      "ciclo": 1,
+      "id": "EP072",
+      "scene": 6,
+      "file": "ciclo01/EP072_v1.0_06.png",
+      "sha256": "e217f3402f75d494211cd30559f4eb589c5ed1bf4acfe1b8d282fe3f682975b1",
+      "bytes": 167643
+    },
+    {
+      "ciclo": 1,
+      "id": "CS027",
+      "scene": 1,
+      "file": "ciclo01/CS027_v1.0_01.png",
+      "sha256": "3e8016adacfe90a17400e27e8b1e5a153a64872c3e8466fb5e625ac764b6bbbb",
+      "bytes": 77306
+    },
+    {
+      "ciclo": 1,
+      "id": "CS027",
+      "scene": 2,
+      "file": "ciclo01/CS027_v1.0_02.png",
+      "sha256": "ee8f98f388d4138f165408ce11962d11de314c76f56671c0afe6f4d427ff6f1f",
+      "bytes": 86979
+    },
+    {
+      "ciclo": 1,
+      "id": "CS027",
+      "scene": 3,
+      "file": "ciclo01/CS027_v1.0_03.png",
+      "sha256": "b03bb2d2939ce4dbd3f7600f4680751d65ba46e0a20d51d41d714234c8ae2f0a",
+      "bytes": 119854
+    },
+    {
+      "ciclo": 1,
+      "id": "CS027",
+      "scene": 4,
+      "file": "ciclo01/CS027_v1.0_04.png",
+      "sha256": "97efb5148791a0ef80c1305ad7a3f13a33e3897f288efe0c480cfa0fa315bb26",
+      "bytes": 99639
+    },
+    {
+      "ciclo": 2,
+      "id": "EP073",
+      "scene": 1,
+      "file": "ciclo02/EP073_v1.0_01.png",
+      "sha256": "6904a2f0f42d37b5ea215a9cc15b83e0442330fa943becc15ece2fae9a8751ee",
+      "bytes": 145584
+    },
+    {
+      "ciclo": 2,
+      "id": "EP073",
+      "scene": 2,
+      "file": "ciclo02/EP073_v1.0_02.png",
+      "sha256": "87449a0cdd22805cb2de0be8a4d5007a985c9ae837290a8c4456f94cc4bb8c34",
+      "bytes": 186857
+    },
+    {
+      "ciclo": 2,
+      "id": "EP073",
+      "scene": 3,
+      "file": "ciclo02/EP073_v1.0_03.png",
+      "sha256": "661c15ccb2aa4e3998df1be20e70af347a7bb15703b213d7d6223f982360e779",
+      "bytes": 147631
+    },
+    {
+      "ciclo": 2,
+      "id": "EP073",
+      "scene": 4,
+      "file": "ciclo02/EP073_v1.0_04.png",
+      "sha256": "a9fcf13f1828025838e182e1ae9603bda2569bf896d2ba16a1cea857611d0af5",
+      "bytes": 159986
+    },
+    {
+      "ciclo": 2,
+      "id": "EP073",
+      "scene": 5,
+      "file": "ciclo02/EP073_v1.0_05.png",
+      "sha256": "dbe8922775507ab8b982cf306ab412b8d2da9528df2cf51bf407ab56f92cabc6",
+      "bytes": 151271
+    },
+    {
+      "ciclo": 2,
+      "id": "EP073",
+      "scene": 6,
+      "file": "ciclo02/EP073_v1.0_06.png",
+      "sha256": "ccffa226c2fc264a0a481065a2d63b5e0c37e566a4ede05ab70d0fcdf7ae13e9",
+      "bytes": 151725
+    },
+    {
+      "ciclo": 2,
+      "id": "EP074",
+      "scene": 1,
+      "file": "ciclo02/EP074_v1.0_01.png",
+      "sha256": "6bf946ff557105c690e778af2f0acd80bd6e15bf06cf7957ee15fe507df8b1f7",
+      "bytes": 133529
+    },
+    {
+      "ciclo": 2,
+      "id": "EP074",
+      "scene": 2,
+      "file": "ciclo02/EP074_v1.0_02.png",
+      "sha256": "f2cac898b76c77dfecc6f8f6c45578b8801414a0da352565bd833eb53b063ee8",
+      "bytes": 119676
+    },
+    {
+      "ciclo": 2,
+      "id": "EP074",
+      "scene": 3,
+      "file": "ciclo02/EP074_v1.0_03.png",
+      "sha256": "b48c9031a514fdc3ee87fc728357f54e691aad32611632e66ad91d487b9898e9",
+      "bytes": 123188
+    },
+    {
+      "ciclo": 2,
+      "id": "EP074",
+      "scene": 4,
+      "file": "ciclo02/EP074_v1.0_04.png",
+      "sha256": "dcf5635c70e569d30e5972380423f9c043134809b8b8452a73b7856eace43930",
+      "bytes": 189958
+    },
+    {
+      "ciclo": 2,
+      "id": "EP074",
+      "scene": 5,
+      "file": "ciclo02/EP074_v1.0_05.png",
+      "sha256": "ab61fec0f88aecf0083e5961ad644d5a22d160b978229c808df62aa5c03331de",
+      "bytes": 209461
+    },
+    {
+      "ciclo": 2,
+      "id": "EP074",
+      "scene": 6,
+      "file": "ciclo02/EP074_v1.0_06.png",
+      "sha256": "700e373ce337279985b159820fcef836553d8d5d4a9324289b96c2e2e5b5ce77",
+      "bytes": 199984
+    },
+    {
+      "ciclo": 2,
+      "id": "EP075",
+      "scene": 1,
+      "file": "ciclo02/EP075_v1.0_01.png",
+      "sha256": "ce355d6812eeadaad51412ca93d07c1a238fad9fc6a91470a85323bedbf56b21",
+      "bytes": 135707
+    },
+    {
+      "ciclo": 2,
+      "id": "EP075",
+      "scene": 2,
+      "file": "ciclo02/EP075_v1.0_02.png",
+      "sha256": "3f6b259fde6920aec8b3cb18e4f2bffc3271251b23ae1045fb37432d372e761b",
+      "bytes": 126367
+    },
+    {
+      "ciclo": 2,
+      "id": "EP075",
+      "scene": 3,
+      "file": "ciclo02/EP075_v1.0_03.png",
+      "sha256": "7032083eb2994d6b8bc445fc7479e55342e7e8e7962e26592f26e3c63dbb1263",
+      "bytes": 141726
+    },
+    {
+      "ciclo": 2,
+      "id": "EP075",
+      "scene": 4,
+      "file": "ciclo02/EP075_v1.0_04.png",
+      "sha256": "9e7a771efc3709f2cd468af8c4b3ed9dbd46989f142019a1cd82288a8537ed18",
+      "bytes": 138346
+    },
+    {
+      "ciclo": 2,
+      "id": "EP075",
+      "scene": 5,
+      "file": "ciclo02/EP075_v1.0_05.png",
+      "sha256": "7569fd23ca1cef502a713a98e53c3bc08fa898d92a2dd7d77c61a19d4af43ce8",
+      "bytes": 154505
+    },
+    {
+      "ciclo": 2,
+      "id": "EP075",
+      "scene": 6,
+      "file": "ciclo02/EP075_v1.0_06.png",
+      "sha256": "46dc9bd7e0b55dd29461ee69de42eed32f1e05001076d4cae794d7c14cf14417",
+      "bytes": 142017
+    },
+    {
+      "ciclo": 2,
+      "id": "CS028",
+      "scene": 1,
+      "file": "ciclo02/CS028_v1.0_01.png",
+      "sha256": "8c419ed638552c85534e7a716df9d4c31c85f4137fd040b874b771d5c90a2487",
+      "bytes": 109552
+    },
+    {
+      "ciclo": 2,
+      "id": "CS028",
+      "scene": 2,
+      "file": "ciclo02/CS028_v1.0_02.png",
+      "sha256": "d53afc82c7c97269ae39745ffdb1a9ce9eca88ecdcccc97c0fa84f3214ebeb39",
+      "bytes": 96857
+    },
+    {
+      "ciclo": 2,
+      "id": "CS028",
+      "scene": 3,
+      "file": "ciclo02/CS028_v1.0_03.png",
+      "sha256": "28b3b340a807840fc0c0b47f4526b3396bf3d4b7dd1a0e83f06c6aa7ee5fab3a",
+      "bytes": 94639
+    },
+    {
+      "ciclo": 2,
+      "id": "CS028",
+      "scene": 4,
+      "file": "ciclo02/CS028_v1.0_04.png",
+      "sha256": "0e259c8cd26b41b8210d4af7f1d6e71a6e0143ac10ca8acc467a64e876b5e8a6",
+      "bytes": 89752
+    },
+    {
+      "ciclo": 3,
+      "id": "EP076",
+      "scene": 1,
+      "file": "ciclo03/EP076_v1.0_01.png",
+      "sha256": "cfeefcfeb961b303d0d50c06bfc77dbed7ae01867850c90d7815a752f6759d85",
+      "bytes": 159829
+    },
+    {
+      "ciclo": 3,
+      "id": "EP076",
+      "scene": 2,
+      "file": "ciclo03/EP076_v1.0_02.png",
+      "sha256": "45c70256ae8bd22f2eb1a8aa617764ca0aa805efd7cdb9191aadf645efdae1fb",
+      "bytes": 148607
+    },
+    {
+      "ciclo": 3,
+      "id": "EP076",
+      "scene": 3,
+      "file": "ciclo03/EP076_v1.0_03.png",
+      "sha256": "4c6dd92782814a1d1d3fc0063482afc9e896a0bc151fea045cab3943b4ee082a",
+      "bytes": 165034
+    },
+    {
+      "ciclo": 3,
+      "id": "EP076",
+      "scene": 4,
+      "file": "ciclo03/EP076_v1.0_04.png",
+      "sha256": "ad4d0ee4fffcb7fb739e8ab05fcd2437e67cbfe8ab6a3dec7406a8119694b2cf",
+      "bytes": 155536
+    },
+    {
+      "ciclo": 3,
+      "id": "EP076",
+      "scene": 5,
+      "file": "ciclo03/EP076_v1.0_05.png",
+      "sha256": "1d37273aa7dce691e585f220bb2863cb45f4b0b9b381c06d697fc6f423a6e01f",
+      "bytes": 147291
+    },
+    {
+      "ciclo": 3,
+      "id": "EP076",
+      "scene": 6,
+      "file": "ciclo03/EP076_v1.0_06.png",
+      "sha256": "6b266cba0e6f1a6a65bab2ae106a98a16af38cf7411b32078af10ed6bee7699e",
+      "bytes": 163745
+    },
+    {
+      "ciclo": 3,
+      "id": "EP077",
+      "scene": 1,
+      "file": "ciclo03/EP077_v1.0_01.png",
+      "sha256": "bb5d4ac714990149c29345448b763a60355c99ce4cf181dd8b6dd3df8f4ab55f",
+      "bytes": 159716
+    },
+    {
+      "ciclo": 3,
+      "id": "EP077",
+      "scene": 2,
+      "file": "ciclo03/EP077_v1.0_02.png",
+      "sha256": "cae41c2173d3dda312ece9f1687c6b9714ce423188c50f6dc47fd229a17423b8",
+      "bytes": 142105
+    },
+    {
+      "ciclo": 3,
+      "id": "EP077",
+      "scene": 3,
+      "file": "ciclo03/EP077_v1.0_03.png",
+      "sha256": "9ee0239d1521d787de42d240e5801b06c62fc519e22121bbf5b75f2620072208",
+      "bytes": 158244
+    },
+    {
+      "ciclo": 3,
+      "id": "EP077",
+      "scene": 4,
+      "file": "ciclo03/EP077_v1.0_04.png",
+      "sha256": "4726b785490f7ea93a4461bc15fa753a643b0974f5ad826f32aeabce8724112e",
+      "bytes": 158607
+    },
+    {
+      "ciclo": 3,
+      "id": "EP077",
+      "scene": 5,
+      "file": "ciclo03/EP077_v1.0_05.png",
+      "sha256": "74f3eae359b3e24836914182a7903bf4b78137af126b9296849b954c5ba3f9f9",
+      "bytes": 154621
+    },
+    {
+      "ciclo": 3,
+      "id": "EP077",
+      "scene": 6,
+      "file": "ciclo03/EP077_v1.0_06.png",
+      "sha256": "e2d4580dbc0a8c07a7e641783f82bf6cef06258d5c3ceb2a86510dcff0e3f26b",
+      "bytes": 141387
+    },
+    {
+      "ciclo": 3,
+      "id": "EP078",
+      "scene": 1,
+      "file": "ciclo03/EP078_v1.0_01.png",
+      "sha256": "c008e6d7e5c474aed9c95a035df2523dd9b62646bfecaf288e8ff756d23ccfca",
+      "bytes": 162050
+    },
+    {
+      "ciclo": 3,
+      "id": "EP078",
+      "scene": 2,
+      "file": "ciclo03/EP078_v1.0_02.png",
+      "sha256": "83eeb14c8eae941e19c7ebcbe1a0ac85771bf6f8c956b9bb0f481d548ee4c187",
+      "bytes": 151994
+    },
+    {
+      "ciclo": 3,
+      "id": "EP078",
+      "scene": 3,
+      "file": "ciclo03/EP078_v1.0_03.png",
+      "sha256": "f87db09d0baa0b7633b81a326695ab0f5aa67085f434320b8523849af5830fea",
+      "bytes": 139119
+    },
+    {
+      "ciclo": 3,
+      "id": "EP078",
+      "scene": 4,
+      "file": "ciclo03/EP078_v1.0_04.png",
+      "sha256": "ad713cecee4adfe0e2c8a9f8b2b677d3aecab4fc6a00ca6f262ca27071d1d548",
+      "bytes": 172851
+    },
+    {
+      "ciclo": 3,
+      "id": "EP078",
+      "scene": 5,
+      "file": "ciclo03/EP078_v1.0_05.png",
+      "sha256": "9e06a3ec51141b0f05e79fa7aaeb1353ebf5f115d13fb2240c84882eeb41e28e",
+      "bytes": 171165
+    },
+    {
+      "ciclo": 3,
+      "id": "EP078",
+      "scene": 6,
+      "file": "ciclo03/EP078_v1.0_06.png",
+      "sha256": "1c657d7529025350eb5666a02bce60784ff94747b3f0dafc1c6a29898bae235d",
+      "bytes": 158512
+    },
+    {
+      "ciclo": 3,
+      "id": "CS029",
+      "scene": 1,
+      "file": "ciclo03/CS029_v1.0_01.png",
+      "sha256": "3e903a39efbbe8a0dfa7124286ce35036979e140a00c7c96fafb2c315a2c7501",
+      "bytes": 86424
+    },
+    {
+      "ciclo": 3,
+      "id": "CS029",
+      "scene": 2,
+      "file": "ciclo03/CS029_v1.0_02.png",
+      "sha256": "1ee606f7efbb01ecd79507b0b164b9d4769bd6eed6e3927aec6e42a53655d488",
+      "bytes": 78481
+    },
+    {
+      "ciclo": 3,
+      "id": "CS029",
+      "scene": 3,
+      "file": "ciclo03/CS029_v1.0_03.png",
+      "sha256": "619653369348f30700009750aec152175c1c1405ac0e657689a9589b682a03d7",
+      "bytes": 81470
+    },
+    {
+      "ciclo": 3,
+      "id": "CS029",
+      "scene": 4,
+      "file": "ciclo03/CS029_v1.0_04.png",
+      "sha256": "2ad7499a1ceea9801d071c42e66928f176d0283cd34c0e55b1dc666fee2d872f",
+      "bytes": 96662
+    },
+    {
+      "ciclo": 4,
+      "id": "EP079",
+      "scene": 1,
+      "file": "ciclo04/EP079_v1.0_01.png",
+      "sha256": "76bb270a14ad9376d9b0d116578e75da795ae16c54d5d821f3e6f906e675230a",
+      "bytes": 150225
+    },
+    {
+      "ciclo": 4,
+      "id": "EP079",
+      "scene": 2,
+      "file": "ciclo04/EP079_v1.0_02.png",
+      "sha256": "2e2a30e27ec8c7f46b7b633dcc52e75e107c41166709accd5e03cd302c002fdb",
+      "bytes": 123117
+    },
+    {
+      "ciclo": 4,
+      "id": "EP079",
+      "scene": 3,
+      "file": "ciclo04/EP079_v1.0_03.png",
+      "sha256": "ee2c164a19420c207f12dba3a0bdbfbed10dac1348f63377ead3d552e22ca9f9",
+      "bytes": 188587
+    },
+    {
+      "ciclo": 4,
+      "id": "EP079",
+      "scene": 4,
+      "file": "ciclo04/EP079_v1.0_04.png",
+      "sha256": "72f624849f28d1332849c64fb83e5539e10398d76e112b6244527c5c61874a3a",
+      "bytes": 138762
+    },
+    {
+      "ciclo": 4,
+      "id": "EP079",
+      "scene": 5,
+      "file": "ciclo04/EP079_v1.0_05.png",
+      "sha256": "b1829c79babccf6cdd9f4e02970c49d835291b639f4d42cd351d70b7081a21be",
+      "bytes": 221388
+    },
+    {
+      "ciclo": 4,
+      "id": "EP079",
+      "scene": 6,
+      "file": "ciclo04/EP079_v1.0_06.png",
+      "sha256": "56dfc549452f7b5b28748981e7bd84e0e7fc3c4e12256f3e595f8ab0c18b114b",
+      "bytes": 134708
+    },
+    {
+      "ciclo": 4,
+      "id": "EP080",
+      "scene": 1,
+      "file": "ciclo04/EP080_v1.0_01.png",
+      "sha256": "b9de1c98d53f61e95b65afc277e27f0165cd85af3add667af51406e0c51a93b5",
+      "bytes": 139423
+    },
+    {
+      "ciclo": 4,
+      "id": "EP080",
+      "scene": 2,
+      "file": "ciclo04/EP080_v1.0_02.png",
+      "sha256": "49cac50fde017b53363b6d083bb92c8f2f38d4336f3cf0ff195e67f1253243ab",
+      "bytes": 136475
+    },
+    {
+      "ciclo": 4,
+      "id": "EP080",
+      "scene": 3,
+      "file": "ciclo04/EP080_v1.0_03.png",
+      "sha256": "0535b9e837fab3ff11347160490c388d2371464f0415fd46da5d574340b32a42",
+      "bytes": 111402
+    },
+    {
+      "ciclo": 4,
+      "id": "EP080",
+      "scene": 4,
+      "file": "ciclo04/EP080_v1.0_04.png",
+      "sha256": "61657f1ba7aedfc1e0ff51fc9fc48ae955c59d2943447c7356c019245919116c",
+      "bytes": 155885
+    },
+    {
+      "ciclo": 4,
+      "id": "EP080",
+      "scene": 5,
+      "file": "ciclo04/EP080_v1.0_05.png",
+      "sha256": "7e04bc890ba385abbe7370811423a2e97623b79acbeea8b692dc3bc3a2c8f92a",
+      "bytes": 154589
+    },
+    {
+      "ciclo": 4,
+      "id": "EP080",
+      "scene": 6,
+      "file": "ciclo04/EP080_v1.0_06.png",
+      "sha256": "20fbcc7529aaa3f1648794d09cf7a1dcc717e571fdbb1aa58ae4733cfcc61940",
+      "bytes": 172973
+    },
+    {
+      "ciclo": 4,
+      "id": "EP081",
+      "scene": 1,
+      "file": "ciclo04/EP081_v1.0_01.png",
+      "sha256": "8270366fd99292390c961253ea8656f91e74fed5e71a8e8024a22cc18d905315",
+      "bytes": 133861
+    },
+    {
+      "ciclo": 4,
+      "id": "EP081",
+      "scene": 2,
+      "file": "ciclo04/EP081_v1.0_02.png",
+      "sha256": "830e1b855c1bdd1af09159092be1bbbd86e87dce4228c98f818f20087407bdd7",
+      "bytes": 197091
+    },
+    {
+      "ciclo": 4,
+      "id": "EP081",
+      "scene": 3,
+      "file": "ciclo04/EP081_v1.0_03.png",
+      "sha256": "1a079207cc821784ee2cb2abca20bfc00601ab1cc6febe84fb14b679df4bbf8d",
+      "bytes": 134337
+    },
+    {
+      "ciclo": 4,
+      "id": "EP081",
+      "scene": 4,
+      "file": "ciclo04/EP081_v1.0_04.png",
+      "sha256": "960d65f3d30c629730b64fe9ec2e3aea799cb9946e087a5a81efe1a25e04de51",
+      "bytes": 143996
+    },
+    {
+      "ciclo": 4,
+      "id": "EP081",
+      "scene": 5,
+      "file": "ciclo04/EP081_v1.0_05.png",
+      "sha256": "bcddc8ffe5265bee3fb14f1249f4e8adef93138965e66a9ad25a3cf2911268df",
+      "bytes": 143203
+    },
+    {
+      "ciclo": 4,
+      "id": "EP081",
+      "scene": 6,
+      "file": "ciclo04/EP081_v1.0_06.png",
+      "sha256": "77cce5536a4e87bb1cc7008c67c3d5bfd3ff651cb0b332ff61116cdf520842cf",
+      "bytes": 144670
+    },
+    {
+      "ciclo": 4,
+      "id": "CS030",
+      "scene": 1,
+      "file": "ciclo04/CS030_v1.0_01.png",
+      "sha256": "cff9a23966128ca3fcb0d55ee2c41fe4d27d0a1f827c1c329e089d67c6948081",
+      "bytes": 103441
+    },
+    {
+      "ciclo": 4,
+      "id": "CS030",
+      "scene": 2,
+      "file": "ciclo04/CS030_v1.0_02.png",
+      "sha256": "7ff72a913fc71475915898aab9f228420a17b1054f856460ff3a09d4f3fb33eb",
+      "bytes": 93278
+    },
+    {
+      "ciclo": 4,
+      "id": "CS030",
+      "scene": 3,
+      "file": "ciclo04/CS030_v1.0_03.png",
+      "sha256": "48c19bfa846c56dc107962ebee0f8e0bd577f30144a035f17e614cd3c5ac749b",
+      "bytes": 89198
+    },
+    {
+      "ciclo": 4,
+      "id": "CS030",
+      "scene": 4,
+      "file": "ciclo04/CS030_v1.0_04.png",
+      "sha256": "f9ec3d15226796644fcc78ff036d915f680a166abe107e65dedf7a1c7fbcce59",
+      "bytes": 119282
+    },
+    {
+      "ciclo": 5,
+      "id": "EP082",
+      "scene": 1,
+      "file": "ciclo05/EP082_v1.0_01.png",
+      "sha256": "2ce7c8802d5ace2b51c9dfc0d0600ca23e59063b187be319c02260ebed600e02",
+      "bytes": 164068
+    },
+    {
+      "ciclo": 5,
+      "id": "EP082",
+      "scene": 2,
+      "file": "ciclo05/EP082_v1.0_02.png",
+      "sha256": "97e54466aa884f07f46809dcdce9304988cfe30b1914b9c4ec6469e9ed2f20e2",
+      "bytes": 156362
+    },
+    {
+      "ciclo": 5,
+      "id": "EP082",
+      "scene": 3,
+      "file": "ciclo05/EP082_v1.0_03.png",
+      "sha256": "6d36ff6ad8a69c5bcf40c3a6faf755b85c11ba6ca4d569f1ec4207dcf0b25f03",
+      "bytes": 141528
+    },
+    {
+      "ciclo": 5,
+      "id": "EP082",
+      "scene": 4,
+      "file": "ciclo05/EP082_v1.0_04.png",
+      "sha256": "523e36d0f862051d157fc6fec6a13dfa4f562b4375d47e7a11e4946b53ce5f01",
+      "bytes": 159587
+    },
+    {
+      "ciclo": 5,
+      "id": "EP082",
+      "scene": 5,
+      "file": "ciclo05/EP082_v1.0_05.png",
+      "sha256": "17f9a2c5bede39d08f67846eeb97e1846f1ba9928febb9c6c5240859a60aa1ec",
+      "bytes": 115205
+    },
+    {
+      "ciclo": 5,
+      "id": "EP082",
+      "scene": 6,
+      "file": "ciclo05/EP082_v1.0_06.png",
+      "sha256": "dc47ecfa1469504da3419b5ee471b588364607c7336ccd7145521bdb6eb89c4e",
+      "bytes": 143794
+    },
+    {
+      "ciclo": 5,
+      "id": "EP083",
+      "scene": 1,
+      "file": "ciclo05/EP083_v1.0_01.png",
+      "sha256": "544ea243998132724d928f7964f1e7a097fcf52b03f9d8ac60a54c73564e3e99",
+      "bytes": 134838
+    },
+    {
+      "ciclo": 5,
+      "id": "EP083",
+      "scene": 2,
+      "file": "ciclo05/EP083_v1.0_02.png",
+      "sha256": "bd289551ee470df5cba67c20608094a9da96fcab5ab2b62d2daddae41bbb4605",
+      "bytes": 127508
+    },
+    {
+      "ciclo": 5,
+      "id": "EP083",
+      "scene": 3,
+      "file": "ciclo05/EP083_v1.0_03.png",
+      "sha256": "8c0f34de7faa9ed088fbd9b3a36671d0df15542a9b191740e45b5c439478aac9",
+      "bytes": 143002
+    },
+    {
+      "ciclo": 5,
+      "id": "EP083",
+      "scene": 4,
+      "file": "ciclo05/EP083_v1.0_04.png",
+      "sha256": "8f9022354ccd21769fea43074c2597486a10e3200a2e0b1d7384bd222fc65160",
+      "bytes": 148110
+    },
+    {
+      "ciclo": 5,
+      "id": "EP083",
+      "scene": 5,
+      "file": "ciclo05/EP083_v1.0_05.png",
+      "sha256": "8e0873b86ea23d27aefdb4292b7b7d1ae327d44b722223df4984f0affc84638a",
+      "bytes": 163932
+    },
+    {
+      "ciclo": 5,
+      "id": "EP083",
+      "scene": 6,
+      "file": "ciclo05/EP083_v1.0_06.png",
+      "sha256": "313b48d6c2eea30a24ab8ba5fb1db66016d058d7eec91ac45c1648bb44bffe36",
+      "bytes": 161932
+    },
+    {
+      "ciclo": 5,
+      "id": "EP084",
+      "scene": 1,
+      "file": "ciclo05/EP084_v1.0_01.png",
+      "sha256": "df469490d348db171a1771e9e989a869fc704a8f3e3697e42ee31a6d897ec6ef",
+      "bytes": 108171
+    },
+    {
+      "ciclo": 5,
+      "id": "EP084",
+      "scene": 2,
+      "file": "ciclo05/EP084_v1.0_02.png",
+      "sha256": "6f4f474b98b31d6551a93c016b57f2de52300e7ce59ccd055901b7824a4b084a",
+      "bytes": 109744
+    },
+    {
+      "ciclo": 5,
+      "id": "EP084",
+      "scene": 3,
+      "file": "ciclo05/EP084_v1.0_03.png",
+      "sha256": "d8b408568f2313eaa1eeb41f394a5acd4d0b46489084d229699ba35bfe3271ec",
+      "bytes": 102649
+    },
+    {
+      "ciclo": 5,
+      "id": "EP084",
+      "scene": 4,
+      "file": "ciclo05/EP084_v1.0_04.png",
+      "sha256": "652238c516287398192701db707dafe9702c3819e13662f486b4608c64fd19c4",
+      "bytes": 112246
+    },
+    {
+      "ciclo": 5,
+      "id": "EP084",
+      "scene": 5,
+      "file": "ciclo05/EP084_v1.0_05.png",
+      "sha256": "fcdc04f6d6433ab2bfc0835c81847ec7cf1a9f12f7e4f9bb26d3c11606d9ddca",
+      "bytes": 125667
+    },
+    {
+      "ciclo": 5,
+      "id": "EP084",
+      "scene": 6,
+      "file": "ciclo05/EP084_v1.0_06.png",
+      "sha256": "dcfa519ea5629c9624eafa5225ba2fa4358f6fd1c41c09a4f11c5282df4fe1fc",
+      "bytes": 138762
+    },
+    {
+      "ciclo": 5,
+      "id": "CS031",
+      "scene": 1,
+      "file": "ciclo05/CS031_v1.0_01.png",
+      "sha256": "a6fc147b054391ea208f96de7caddcd5524431979c510c753116d8c57d45d109",
+      "bytes": 88820
+    },
+    {
+      "ciclo": 5,
+      "id": "CS031",
+      "scene": 2,
+      "file": "ciclo05/CS031_v1.0_02.png",
+      "sha256": "28f61843eacbc37c1124224a89fc3a074399d008a760ebfd0f95db0838b19046",
+      "bytes": 124546
+    },
+    {
+      "ciclo": 5,
+      "id": "CS031",
+      "scene": 3,
+      "file": "ciclo05/CS031_v1.0_03.png",
+      "sha256": "d5cf7018d32297e0389164dad7a76ba62817fcfb7ea25e9b72ef990f6ffcea6a",
+      "bytes": 122712
+    },
+    {
+      "ciclo": 5,
+      "id": "CS031",
+      "scene": 4,
+      "file": "ciclo05/CS031_v1.0_04.png",
+      "sha256": "d0a5abf95abd8144ae28ea9fa6d6763c8c8a53733d37e876caa037833456b13d",
+      "bytes": 87038
+    },
+    {
+      "ciclo": 6,
+      "id": "EP085",
+      "scene": 1,
+      "file": "ciclo06/EP085_v1.0_01.png",
+      "sha256": "19a0e7308f4a4a4d87ba9c48039978acc5aa9a2dd5817fc804fac081656d6881",
+      "bytes": 98949
+    },
+    {
+      "ciclo": 6,
+      "id": "EP085",
+      "scene": 2,
+      "file": "ciclo06/EP085_v1.0_02.png",
+      "sha256": "7b7dfd4475dca422fde7317e4d52fe94d9940c3457ce78556f9cc667b496ca7e",
+      "bytes": 117655
+    },
+    {
+      "ciclo": 6,
+      "id": "EP085",
+      "scene": 3,
+      "file": "ciclo06/EP085_v1.0_03.png",
+      "sha256": "da7474a5659d0102565aeae461bcdce91f39fb9accb9098db3918dcb258c5313",
+      "bytes": 131645
+    },
+    {
+      "ciclo": 6,
+      "id": "EP085",
+      "scene": 4,
+      "file": "ciclo06/EP085_v1.0_04.png",
+      "sha256": "876ca14ebe2062f42ca9b06f42c1f5377651ec1c3ea1dccff5d0d7771d06d6e4",
+      "bytes": 139111
+    },
+    {
+      "ciclo": 6,
+      "id": "EP085",
+      "scene": 5,
+      "file": "ciclo06/EP085_v1.0_05.png",
+      "sha256": "b7b21da6088792bebb16e26b3283e269fc37b2fa7e1319050875421e0ee8b5a7",
+      "bytes": 191529
+    },
+    {
+      "ciclo": 6,
+      "id": "EP085",
+      "scene": 6,
+      "file": "ciclo06/EP085_v1.0_06.png",
+      "sha256": "e063b23e2b42b106b01746c03a317967a012b30e001c01bcd02218a3f98e10f6",
+      "bytes": 115736
+    },
+    {
+      "ciclo": 6,
+      "id": "EP086",
+      "scene": 1,
+      "file": "ciclo06/EP086_v1.0_01.png",
+      "sha256": "5a8730801453e7942cbb8700abc19c6d32969b9fd2041c2d8f41c9dee35ecb82",
+      "bytes": 115717
+    },
+    {
+      "ciclo": 6,
+      "id": "EP086",
+      "scene": 2,
+      "file": "ciclo06/EP086_v1.0_02.png",
+      "sha256": "375d0ef24bf6432b8338e71696697dbbb1f256f5118053e4581416ed3976f480",
+      "bytes": 176984
+    },
+    {
+      "ciclo": 6,
+      "id": "EP086",
+      "scene": 3,
+      "file": "ciclo06/EP086_v1.0_03.png",
+      "sha256": "aa2ce5f74ce6306c7eccd032c906d4f0883c5ab9538a4c03f9c0ad8a22c5acee",
+      "bytes": 137999
+    },
+    {
+      "ciclo": 6,
+      "id": "EP086",
+      "scene": 4,
+      "file": "ciclo06/EP086_v1.0_04.png",
+      "sha256": "d6df3bdb02336ae109201690701046dcdedb78929d7c475e5644df54daa27681",
+      "bytes": 145410
+    },
+    {
+      "ciclo": 6,
+      "id": "EP086",
+      "scene": 5,
+      "file": "ciclo06/EP086_v1.0_05.png",
+      "sha256": "f5389163fe438fbc15206bfc0611796d406800174e09c997d3413b7b4c47078c",
+      "bytes": 131317
+    },
+    {
+      "ciclo": 6,
+      "id": "EP086",
+      "scene": 6,
+      "file": "ciclo06/EP086_v1.0_06.png",
+      "sha256": "02e27f56577ba2fa9f4bd8da2528947be711418027b6b5afe4c9419b2f0885e2",
+      "bytes": 198628
+    },
+    {
+      "ciclo": 6,
+      "id": "EP087",
+      "scene": 1,
+      "file": "ciclo06/EP087_v1.0_01.png",
+      "sha256": "637d6f3fde9a498bdf111e69978db00a2578a8c4ba69d9b16a6c067bbba00f79",
+      "bytes": 113185
+    },
+    {
+      "ciclo": 6,
+      "id": "EP087",
+      "scene": 2,
+      "file": "ciclo06/EP087_v1.0_02.png",
+      "sha256": "35beb84ffecd8a84b01e369d1324a9fee8b5bdb060811b9213e8fe0a63374bf8",
+      "bytes": 143209
+    },
+    {
+      "ciclo": 6,
+      "id": "EP087",
+      "scene": 3,
+      "file": "ciclo06/EP087_v1.0_03.png",
+      "sha256": "fe769d0aa4f441fe3eeda372008c4a768ec22ef37b34eee943694be1a8df7c3d",
+      "bytes": 121774
+    },
+    {
+      "ciclo": 6,
+      "id": "EP087",
+      "scene": 4,
+      "file": "ciclo06/EP087_v1.0_04.png",
+      "sha256": "c09698c508bd8cfe2d7e3884e7bc70eaa9183011a039592357a6e8f4b3dfd598",
+      "bytes": 121459
+    },
+    {
+      "ciclo": 6,
+      "id": "EP087",
+      "scene": 5,
+      "file": "ciclo06/EP087_v1.0_05.png",
+      "sha256": "6daf91a4a22b6de975bb1d185c208985a6f9a2120d66a581424b6ebce4b28978",
+      "bytes": 133387
+    },
+    {
+      "ciclo": 6,
+      "id": "EP087",
+      "scene": 6,
+      "file": "ciclo06/EP087_v1.0_06.png",
+      "sha256": "c344212e08c09b912857bbdef3b8187e544f503da27944dfa92953b70e5a5b62",
+      "bytes": 196663
+    },
+    {
+      "ciclo": 6,
+      "id": "CS032",
+      "scene": 1,
+      "file": "ciclo06/CS032_v1.0_01.png",
+      "sha256": "1e79cfde8582df3a49dc45297b2dbfb78db92b7e523124d285ee68bf9c61a5b9",
+      "bytes": 107164
+    },
+    {
+      "ciclo": 6,
+      "id": "CS032",
+      "scene": 2,
+      "file": "ciclo06/CS032_v1.0_02.png",
+      "sha256": "adb28401668edde06442c7bf260dc4bd701d8db90c9dfe78333a1e4c20f579e1",
+      "bytes": 147514
+    },
+    {
+      "ciclo": 6,
+      "id": "CS032",
+      "scene": 3,
+      "file": "ciclo06/CS032_v1.0_03.png",
+      "sha256": "15f4f4186f417bfa3b8143f8a770c711adea82e056da34219b928e58dadf9d6f",
+      "bytes": 115734
+    },
+    {
+      "ciclo": 6,
+      "id": "CS032",
+      "scene": 4,
+      "file": "ciclo06/CS032_v1.0_04.png",
+      "sha256": "6aedf4095dd9e5314ebba9ff9bcc526776b5926e66e4679b2c75e8e1e0c6511d",
+      "bytes": 107710
+    },
+    {
+      "ciclo": 7,
+      "id": "EP088",
+      "scene": 1,
+      "file": "ciclo07/EP088_v1.0_01.png",
+      "sha256": "80a7cbe90bb1c940a6c2d01559f7bc25d88946e7e1b6810d6b600c81d7c1eefd",
+      "bytes": 152680
+    },
+    {
+      "ciclo": 7,
+      "id": "EP088",
+      "scene": 2,
+      "file": "ciclo07/EP088_v1.0_02.png",
+      "sha256": "5c3ab8e771d1f9827730ec91729266e1be53e70e4073d1211d7c150a5350741c",
+      "bytes": 145195
+    },
+    {
+      "ciclo": 7,
+      "id": "EP088",
+      "scene": 3,
+      "file": "ciclo07/EP088_v1.0_03.png",
+      "sha256": "1459ee6d32b2f64a282c7e4c02b46b7ea4e2b0364fc250dd2071641a022bfc80",
+      "bytes": 127814
+    },
+    {
+      "ciclo": 7,
+      "id": "EP088",
+      "scene": 4,
+      "file": "ciclo07/EP088_v1.0_04.png",
+      "sha256": "aa3c139f47608fab6da8785a30dffb7836cd033c5abf6f62353ac957a15170a8",
+      "bytes": 146353
+    },
+    {
+      "ciclo": 7,
+      "id": "EP088",
+      "scene": 5,
+      "file": "ciclo07/EP088_v1.0_05.png",
+      "sha256": "3e845a00df8e50d788f51aa6f409928d881a8f67c6af790fa7d06a0f21c92ce2",
+      "bytes": 144484
+    },
+    {
+      "ciclo": 7,
+      "id": "EP089",
+      "scene": 1,
+      "file": "ciclo07/EP089_v1.0_01.png",
+      "sha256": "43c23cd89ff574411938d10d840f0c97207d51d59633ff669f889f6beb3eb121",
+      "bytes": 135947
+    },
+    {
+      "ciclo": 7,
+      "id": "EP089",
+      "scene": 2,
+      "file": "ciclo07/EP089_v1.0_02.png",
+      "sha256": "b056126dde1608b3def08cab6b941ed7a3a67c16a240a03305947d816bc644b3",
+      "bytes": 126639
+    },
+    {
+      "ciclo": 7,
+      "id": "EP089",
+      "scene": 3,
+      "file": "ciclo07/EP089_v1.0_03.png",
+      "sha256": "799028f07a4a85cb214679ac541e650067294f2142d97f67af6b323ba743aee9",
+      "bytes": 153528
+    },
+    {
+      "ciclo": 7,
+      "id": "EP089",
+      "scene": 4,
+      "file": "ciclo07/EP089_v1.0_04.png",
+      "sha256": "f2e09247356d3d92f902742d60a6eccaef05c66be5a323f597263a81bad0039a",
+      "bytes": 144096
+    },
+    {
+      "ciclo": 7,
+      "id": "EP089",
+      "scene": 5,
+      "file": "ciclo07/EP089_v1.0_05.png",
+      "sha256": "b670c39a30224ea27db2fb00cda54e6fb58554c7b7911c3b35b8b0b53c0c7b44",
+      "bytes": 139794
+    },
+    {
+      "ciclo": 7,
+      "id": "EP090",
+      "scene": 1,
+      "file": "ciclo07/EP090_v1.0_01.png",
+      "sha256": "5c2bfd414119560a57d1424f2980127554882ad2c337ae62aebed05e7738348b",
+      "bytes": 131400
+    },
+    {
+      "ciclo": 7,
+      "id": "EP090",
+      "scene": 2,
+      "file": "ciclo07/EP090_v1.0_02.png",
+      "sha256": "b112c12b0d87a267a5d1ece1cfbbb94657ac86f2ff06e26a6159af546b116873",
+      "bytes": 139643
+    },
+    {
+      "ciclo": 7,
+      "id": "EP090",
+      "scene": 3,
+      "file": "ciclo07/EP090_v1.0_03.png",
+      "sha256": "db5522ae3b712afcf362bcc14b577d2b15f203136da8c02b611693b7e0c03abc",
+      "bytes": 144758
+    },
+    {
+      "ciclo": 7,
+      "id": "EP090",
+      "scene": 4,
+      "file": "ciclo07/EP090_v1.0_04.png",
+      "sha256": "21e72ac0a9f3f2861d7e882c930241fb1caae15691a742bba893ab5594d83d95",
+      "bytes": 190440
+    },
+    {
+      "ciclo": 7,
+      "id": "EP090",
+      "scene": 5,
+      "file": "ciclo07/EP090_v1.0_05.png",
+      "sha256": "e517c32b4da4ef2c51ba7ea59c54ba021277f5481f7599cc41a65a3c0fdd4378",
+      "bytes": 140375
+    },
+    {
+      "ciclo": 7,
+      "id": "CS033",
+      "scene": 1,
+      "file": "ciclo07/CS033_v1.0_01.png",
+      "sha256": "002433400f4a0db04d73a2b316601ce477bf591eb2e2ad01c764b7fcf6110ba0",
+      "bytes": 82951
+    },
+    {
+      "ciclo": 7,
+      "id": "CS033",
+      "scene": 2,
+      "file": "ciclo07/CS033_v1.0_02.png",
+      "sha256": "e12fa9fa07ab9a5eabd4a1e8c4724128446baf432c6ba804dff30c907c876154",
+      "bytes": 93741
+    },
+    {
+      "ciclo": 7,
+      "id": "CS033",
+      "scene": 3,
+      "file": "ciclo07/CS033_v1.0_03.png",
+      "sha256": "79935f86fa175b18c4dc2882d1a5d04b271bb104bcec4378b2572f236e88d5d1",
+      "bytes": 62864
+    },
+    {
+      "ciclo": 7,
+      "id": "CS033",
+      "scene": 4,
+      "file": "ciclo07/CS033_v1.0_04.png",
+      "sha256": "7b13548d41aac98516767e78efe9db9c5fbea4e416e3f0abfabc854c98f55f2a",
+      "bytes": 82197
+    },
+    {
+      "ciclo": 8,
+      "id": "EP091",
+      "scene": 1,
+      "file": "ciclo08/EP091_v1.0_01.png",
+      "sha256": "d0e39b7c4edede66f4c7bedbd7530b0dd77c352857873d723f302ab9dc8df280",
+      "bytes": 85348
+    },
+    {
+      "ciclo": 8,
+      "id": "EP091",
+      "scene": 2,
+      "file": "ciclo08/EP091_v1.0_02.png",
+      "sha256": "83563ae5f3ea97907c6e654aba0ec641f95ba366d540d76d781febe7610cb692",
+      "bytes": 93534
+    },
+    {
+      "ciclo": 8,
+      "id": "EP091",
+      "scene": 3,
+      "file": "ciclo08/EP091_v1.0_03.png",
+      "sha256": "80b7cf59027240a973d734d8db98eaa08be75f5e9fb255c7b9210120beb174bd",
+      "bytes": 120118
+    },
+    {
+      "ciclo": 8,
+      "id": "EP091",
+      "scene": 4,
+      "file": "ciclo08/EP091_v1.0_04.png",
+      "sha256": "9fd820627c783c08dfb5768202024c6f87244b122ea8d625fc59b8f019a7f9bc",
+      "bytes": 131451
+    },
+    {
+      "ciclo": 8,
+      "id": "EP091",
+      "scene": 5,
+      "file": "ciclo08/EP091_v1.0_05.png",
+      "sha256": "872cd66439984cd72fa93be78f2af713e26aba4ff91db0e730587d2816fd441e",
+      "bytes": 96022
+    },
+    {
+      "ciclo": 8,
+      "id": "EP092",
+      "scene": 1,
+      "file": "ciclo08/EP092_v1.0_01.png",
+      "sha256": "7dd8397ab174e9435cea2424da5a03395307407f37443af8b5e02161f7eb6f57",
+      "bytes": 146585
+    },
+    {
+      "ciclo": 8,
+      "id": "EP092",
+      "scene": 2,
+      "file": "ciclo08/EP092_v1.0_02.png",
+      "sha256": "ded0f2d5124fabb5deef857b787e439dece009c3271e1c4e3e181a41bc11fbee",
+      "bytes": 132469
+    },
+    {
+      "ciclo": 8,
+      "id": "EP092",
+      "scene": 3,
+      "file": "ciclo08/EP092_v1.0_03.png",
+      "sha256": "bd87e5f6d40b2642188a88190e8c3a71f4f1e59a63b57356ee7dbe9040076515",
+      "bytes": 119995
+    },
+    {
+      "ciclo": 8,
+      "id": "EP092",
+      "scene": 4,
+      "file": "ciclo08/EP092_v1.0_04.png",
+      "sha256": "36d60435bc1737205043d76c57dc7e5e6154ed3d90e366488c55ea4bb91e290e",
+      "bytes": 201968
+    },
+    {
+      "ciclo": 8,
+      "id": "EP092",
+      "scene": 5,
+      "file": "ciclo08/EP092_v1.0_05.png",
+      "sha256": "57407f3791732250f753757511a6c3f1f26059769f7bf90e3b62e9429549b303",
+      "bytes": 178653
+    },
+    {
+      "ciclo": 8,
+      "id": "EP093",
+      "scene": 1,
+      "file": "ciclo08/EP093_v1.0_01.png",
+      "sha256": "4d9225130c87598025761638f4970fc559af55c755864773b1ae0e887d971c1e",
+      "bytes": 169593
+    },
+    {
+      "ciclo": 8,
+      "id": "EP093",
+      "scene": 2,
+      "file": "ciclo08/EP093_v1.0_02.png",
+      "sha256": "c7faf0e050b1501654f602404288d574b27c12489ef83ac080e6d2f2beb96270",
+      "bytes": 177260
+    },
+    {
+      "ciclo": 8,
+      "id": "EP093",
+      "scene": 3,
+      "file": "ciclo08/EP093_v1.0_03.png",
+      "sha256": "20488494f6e8e9e043c7d00bbc64dba2b7ee107945c30e2bfd54631252c68aea",
+      "bytes": 110245
+    },
+    {
+      "ciclo": 8,
+      "id": "EP093",
+      "scene": 4,
+      "file": "ciclo08/EP093_v1.0_04.png",
+      "sha256": "3c0b0308a0d8ad7464fb47763fa4599635f7ecd964a840f84126f4898eb27f9b",
+      "bytes": 169810
+    },
+    {
+      "ciclo": 8,
+      "id": "EP093",
+      "scene": 5,
+      "file": "ciclo08/EP093_v1.0_05.png",
+      "sha256": "099abc99d492a6e8e8602716be1770a9f3c14e5d439d83a55e8d4700954e63d5",
+      "bytes": 123935
+    },
+    {
+      "ciclo": 8,
+      "id": "CS034",
+      "scene": 1,
+      "file": "ciclo08/CS034_01.png",
+      "sha256": "40925899b07b70486dd72b908c3eb61be3336175d8232755f6babf216c84967e",
+      "bytes": 98544
+    },
+    {
+      "ciclo": 8,
+      "id": "CS034",
+      "scene": 2,
+      "file": "ciclo08/CS034_02.png",
+      "sha256": "fa3a76b2754ea2d9c4e5850e12462e531d6473c07484cc5acaa835e841552f42",
+      "bytes": 97017
+    },
+    {
+      "ciclo": 8,
+      "id": "CS034",
+      "scene": 3,
+      "file": "ciclo08/CS034_03.png",
+      "sha256": "03ba9927848a40f1c00f55512086fda73249130941edf623246a3c39b4bd775a",
+      "bytes": 119271
+    },
+    {
+      "ciclo": 8,
+      "id": "CS034",
+      "scene": 4,
+      "file": "ciclo08/CS034_04.png",
+      "sha256": "0e00a66dc54bedd9ae347be8eaa715e6ef65a54c7f74d766df0526fe1a23d9e2",
+      "bytes": 92180
+    },
+    {
+      "ciclo": 9,
+      "id": "EP094",
+      "scene": 1,
+      "file": "ciclo09/EP094_v1.0_01.png",
+      "sha256": "a069cd248461020be9da51e22897cd9e8e5cb4e499e9c4c271f03951955ae665",
+      "bytes": 153337
+    },
+    {
+      "ciclo": 9,
+      "id": "EP094",
+      "scene": 2,
+      "file": "ciclo09/EP094_v1.0_02.png",
+      "sha256": "f7b8f0b91c14724ec785af8258de9ad2026bd9506059b55f52a9a9fdf386654a",
+      "bytes": 172367
+    },
+    {
+      "ciclo": 9,
+      "id": "EP094",
+      "scene": 3,
+      "file": "ciclo09/EP094_v1.0_03.png",
+      "sha256": "da4eb90e1bece2174f85bf39ccea006b611bca3dfcb9958d649704d52247ab6a",
+      "bytes": 156181
+    },
+    {
+      "ciclo": 9,
+      "id": "EP094",
+      "scene": 4,
+      "file": "ciclo09/EP094_v1.0_04.png",
+      "sha256": "e80b9648530e0fe15234145ebb10fb8b7d6380d6acaf6d18e204bd01dec102ee",
+      "bytes": 236051
+    },
+    {
+      "ciclo": 9,
+      "id": "EP094",
+      "scene": 5,
+      "file": "ciclo09/EP094_v1.0_05.png",
+      "sha256": "be45eec0055616bddb41809df93e4c9159bf85c23fd3afd180f02dfcd117828d",
+      "bytes": 163363
+    },
+    {
+      "ciclo": 9,
+      "id": "EP095",
+      "scene": 1,
+      "file": "ciclo09/EP095_v1.0_01.png",
+      "sha256": "e4f1bd6c73a36e183c538f14b231887fbe0c5288d7202507ebfbaaca61b88720",
+      "bytes": 174215
+    },
+    {
+      "ciclo": 9,
+      "id": "EP095",
+      "scene": 2,
+      "file": "ciclo09/EP095_v1.0_02.png",
+      "sha256": "56f06c29972d41adde5cf6c2ee2f6e710cca54c506bd6c46b3db212482326f30",
+      "bytes": 133542
+    },
+    {
+      "ciclo": 9,
+      "id": "EP095",
+      "scene": 3,
+      "file": "ciclo09/EP095_v1.0_03.png",
+      "sha256": "7a0d6676289c3d39c44e8ce4a11843c106ee12989df9d571e3a86bbc0b70beee",
+      "bytes": 177212
+    },
+    {
+      "ciclo": 9,
+      "id": "EP095",
+      "scene": 4,
+      "file": "ciclo09/EP095_v1.0_04.png",
+      "sha256": "8b46232b2a051fe12908b4c2911776e5ae10e66e272db70c9c3717780094575d",
+      "bytes": 156503
+    },
+    {
+      "ciclo": 9,
+      "id": "EP095",
+      "scene": 5,
+      "file": "ciclo09/EP095_v1.0_05.png",
+      "sha256": "ce1212be22b89721f9ed2f2821d936c384a68a7821e1b1fffb97fb12f0a5e1ef",
+      "bytes": 164842
+    },
+    {
+      "ciclo": 9,
+      "id": "EP096",
+      "scene": 1,
+      "file": "ciclo09/EP096_v1.0_01.png",
+      "sha256": "4c7f034f901b55c1f3645a27461fa921b446bbd7bc0a66178ac691ddffeecd8e",
+      "bytes": 163146
+    },
+    {
+      "ciclo": 9,
+      "id": "EP096",
+      "scene": 2,
+      "file": "ciclo09/EP096_v1.0_02.png",
+      "sha256": "7b6dd0dfb096bc9e0e4307b320e4c969b526122a57b21ef3b622fd37ae8a01ae",
+      "bytes": 181569
+    },
+    {
+      "ciclo": 9,
+      "id": "EP096",
+      "scene": 3,
+      "file": "ciclo09/EP096_v1.0_03.png",
+      "sha256": "7df715c48c0760b4140b2a8293acd93bef662aba405325c6f03e5924589c0515",
+      "bytes": 183721
+    },
+    {
+      "ciclo": 9,
+      "id": "EP096",
+      "scene": 4,
+      "file": "ciclo09/EP096_v1.0_04.png",
+      "sha256": "be6edb1f0f483109d0fcf0e59957d3ccdbdf083e07a94469f332534130e231ab",
+      "bytes": 151451
+    },
+    {
+      "ciclo": 9,
+      "id": "EP096",
+      "scene": 5,
+      "file": "ciclo09/EP096_v1.0_05.png",
+      "sha256": "4b4ddf1f3e37d4058b2793b9abce233ba122a53df973f33b4ebcb2174fa9d9a3",
+      "bytes": 180297
+    },
+    {
+      "ciclo": 9,
+      "id": "CS035",
+      "scene": 1,
+      "file": "ciclo09/CS035_v1.0_01.png",
+      "sha256": "dd0d6cb476105e8660d9d6890ea1c25a738652cca1d3cf5423ae2d2136cbec5f",
+      "bytes": 97580
+    },
+    {
+      "ciclo": 9,
+      "id": "CS035",
+      "scene": 2,
+      "file": "ciclo09/CS035_v1.0_02.png",
+      "sha256": "bdd1aea1b062c42225667462ea3fcc19f434c9a07379dd83ebfb20d494fdaf83",
+      "bytes": 90756
+    },
+    {
+      "ciclo": 9,
+      "id": "CS035",
+      "scene": 3,
+      "file": "ciclo09/CS035_v1.0_03.png",
+      "sha256": "44b2e036ff15cb78c736611e018c875fd066de929569b203d4a827456f9030e3",
+      "bytes": 75696
+    },
+    {
+      "ciclo": 9,
+      "id": "CS035",
+      "scene": 4,
+      "file": "ciclo09/CS035_v1.0_04.png",
+      "sha256": "ac20fb2b4250537c3d1a5642ae0c6bb034956412d80cbd932ae941dbf5247b54",
+      "bytes": 82951
+    },
+    {
+      "ciclo": 10,
+      "id": "EP097",
+      "scene": 1,
+      "file": "ciclo10/EP097_v1.0_01.png",
+      "sha256": "9386ac85a15d1260fa1c926d47e9fcd545fae993cae313e333198cfcf9589ad8",
+      "bytes": 151790
+    },
+    {
+      "ciclo": 10,
+      "id": "EP097",
+      "scene": 2,
+      "file": "ciclo10/EP097_v1.0_02.png",
+      "sha256": "fcf463c67b02c1e813b55518d17c054a620aa425a1e004735a27394004c16dc1",
+      "bytes": 149944
+    },
+    {
+      "ciclo": 10,
+      "id": "EP097",
+      "scene": 3,
+      "file": "ciclo10/EP097_v1.0_03.png",
+      "sha256": "765f4d7f8c4d60b5ccdc5bd9163eaac94bdb2df35c4b2dead88f012a7cbf7a14",
+      "bytes": 166541
+    },
+    {
+      "ciclo": 10,
+      "id": "EP097",
+      "scene": 4,
+      "file": "ciclo10/EP097_v1.0_04.png",
+      "sha256": "53d7f589fbe1d600251fc1394d0e07fcf24438566700885a86d6a198c6b46fc4",
+      "bytes": 158793
+    },
+    {
+      "ciclo": 10,
+      "id": "EP097",
+      "scene": 5,
+      "file": "ciclo10/EP097_v1.0_05.png",
+      "sha256": "57525dcb860e7f20a5a4b070ef16bf329c7bfddd01d730342bc74fa153573688",
+      "bytes": 144238
+    },
+    {
+      "ciclo": 10,
+      "id": "EP098",
+      "scene": 1,
+      "file": "ciclo10/EP098_v1.0_01.png",
+      "sha256": "dc9dd2ad6741519c1b172c7263ee3f5613f34668f6781fbab66018e8a73fe370",
+      "bytes": 94614
+    },
+    {
+      "ciclo": 10,
+      "id": "EP098",
+      "scene": 2,
+      "file": "ciclo10/EP098_v1.0_02.png",
+      "sha256": "3ba3d115681abda8ecdbb9bdf2afd245adf939fbd48e4937e253062a7382b349",
+      "bytes": 88888
+    },
+    {
+      "ciclo": 10,
+      "id": "EP098",
+      "scene": 3,
+      "file": "ciclo10/EP098_v1.0_03.png",
+      "sha256": "679200fc9c1ac41bd2c5a78ac5304fee26d81bd8a3a5711979c38b16a0a9514c",
+      "bytes": 124699
+    },
+    {
+      "ciclo": 10,
+      "id": "EP098",
+      "scene": 4,
+      "file": "ciclo10/EP098_v1.0_04.png",
+      "sha256": "22f0e58f8e9409ae42bf93691ed70bd4fdf5093c10c45a7f58770ce30384a954",
+      "bytes": 160051
+    },
+    {
+      "ciclo": 10,
+      "id": "EP098",
+      "scene": 5,
+      "file": "ciclo10/EP098_v1.0_05.png",
+      "sha256": "ac26aff23af42947ccad9945314e30d3de65b74f9dd5b901b4f9069f16362523",
+      "bytes": 156532
+    },
+    {
+      "ciclo": 10,
+      "id": "EP099",
+      "scene": 1,
+      "file": "ciclo10/EP099_v1.0_01.png",
+      "sha256": "0baa58ec99cad02238aece1736d6ea24996e2fc9f122a9a920ce187451f00ea9",
+      "bytes": 112872
+    },
+    {
+      "ciclo": 10,
+      "id": "EP099",
+      "scene": 2,
+      "file": "ciclo10/EP099_v1.0_02.png",
+      "sha256": "a5841d3ab2e41b3faf64fe66aa8c24656fa5e0476f4eacf834bf233cbb9af03c",
+      "bytes": 172553
+    },
+    {
+      "ciclo": 10,
+      "id": "EP099",
+      "scene": 3,
+      "file": "ciclo10/EP099_v1.0_03.png",
+      "sha256": "878db5f9e9e8aaa89c5b9f2fd4e7ed9a5051c34163cfcedf5966426fc42ab7f1",
+      "bytes": 126608
+    },
+    {
+      "ciclo": 10,
+      "id": "EP099",
+      "scene": 4,
+      "file": "ciclo10/EP099_v1.0_04.png",
+      "sha256": "1104c89333030b286fb59b41a58845d18c5107a4fe04582a8c17159ba148e2b4",
+      "bytes": 232039
+    },
+    {
+      "ciclo": 10,
+      "id": "EP099",
+      "scene": 5,
+      "file": "ciclo10/EP099_v1.0_05.png",
+      "sha256": "75b70f669a2a5f9dc3bb7fe562ccb248324637e56c90b35a0d1060f36d2288c6",
+      "bytes": 174518
+    },
+    {
+      "ciclo": 10,
+      "id": "CS036",
+      "scene": 1,
+      "file": "ciclo10/CS036_01.png",
+      "sha256": "62341475ff92bec38fd4d4c9bc7c6a969c68b40d8960adce3246328407e601f9",
+      "bytes": 96373
+    },
+    {
+      "ciclo": 10,
+      "id": "CS036",
+      "scene": 2,
+      "file": "ciclo10/CS036_02.png",
+      "sha256": "5e3d9f5ffea25b21f541f6e9d8e85b86fa73f0b52d4fe9d493bf2324867fbd7a",
+      "bytes": 104488
+    },
+    {
+      "ciclo": 10,
+      "id": "CS036",
+      "scene": 3,
+      "file": "ciclo10/CS036_03.png",
+      "sha256": "a43ec0f83f5ede4d0f9d0fa897df968550db3229d206705b7c5905eb8cc705c7",
+      "bytes": 129378
+    },
+    {
+      "ciclo": 10,
+      "id": "CS036",
+      "scene": 4,
+      "file": "ciclo10/CS036_04.png",
+      "sha256": "feb6a8c2fa2b724107959f5a71787b862ddbf50ebbaaa8b580503eba09d0ad43",
+      "bytes": 148269
+    }
+  ],
+  "pdfs": [
+    {
+      "file": "01_Intellecta_LLM_por_dentro_Fotogramas_v1.0.pdf",
+      "sha256": "b85af1838d76ed2c7446f3fe3e7bad2f03d7a36c0d1fda1f050b2921dbd5d9b4",
+      "bytes": 2805844
+    },
+    {
+      "file": "02_Intellecta_Sistemas_embebidos_Fotogramas_v1.0.pdf",
+      "sha256": "98496c0db322436ca608b2c5447073a1bb3c82445ef8ad597ed60655f7489e78",
+      "bytes": 2798540
+    },
+    {
+      "file": "03_Intellecta_Agentes_de_IA_Fotogramas_v1.0.pdf",
+      "sha256": "4995ec4200b5a9991e3020f3a8ecaa42dd126c0b0612d6495fb59e263edc6da5",
+      "bytes": 2815094
+    },
+    {
+      "file": "04_Intellecta_CAD_IA_impresion_3D_Fotogramas_v1.0.pdf",
+      "sha256": "a0933a4f555bec7627d76e04b2664026e67cd2b15a941e6ce0f32ed725b63f69",
+      "bytes": 2806130
+    },
+    {
+      "file": "05_Intellecta_Semiconductores_Fotogramas_v1.0.pdf",
+      "sha256": "96562af2010e04ab6baf0d82b4f63d41a39b70fb7c0c8dacf221f0966715a647",
+      "bytes": 2576982
+    },
+    {
+      "file": "06_Intellecta_Robotica_matematica_Fotogramas_v1.0.pdf",
+      "sha256": "57c293f4311fa828d50bd8dff9775c16207d2cce1ec413d1def6a885c5cddb7e",
+      "bytes": 2665322
+    },
+    {
+      "file": "07_Intellecta_Agentes_IA_RAG_Fotogramas_v1.0.pdf",
+      "sha256": "86b7564803f8de14a2c8d3a9c7409efdef7ac0076c6b73a11b7a87193c189459",
+      "bytes": 2209074
+    },
+    {
+      "file": "08_Intellecta_Senales_osciloscopio_Fotogramas_v1.0.pdf",
+      "sha256": "c63062166081ef1a933a79868f4e549c394636f30484bbb0d50f973f4599397f",
+      "bytes": 2249683
+    },
+    {
+      "file": "09_Intellecta_Autenticacion_criptografia_Fotogramas_v1.0.pdf",
+      "sha256": "cc8c806a19cda34d09c44535d7c29e8b19084340e327d7a5bb82ce3c1fabf810",
+      "bytes": 2549026
+    },
+    {
+      "file": "10_Intellecta_Comunicaciones_digitales_Fotogramas_v1.0.pdf",
+      "sha256": "f9a893a3943b885cc0cb185ca8b51fcc5ba5cdf153e2cb7e2dddc402dbb8de74",
+      "bytes": 2431821
+    }
+  ]
+}

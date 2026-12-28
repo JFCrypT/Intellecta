@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**27/12 23:28 AR — Fotogramas de ciclo prioritario v1.0 ENTREGADOS:** 10 PDF con 208 PNG (168 fotogramas, 40 fichas), QA previa y fuentes, 208/208 manifest y pixels exactos en PDF materializado; ZIP recuperable verificado. [Preproducción](PREPRODUCCION_PRIORITARIOS_20261227.md). Aprobación visual conjunta PENDIENTE; no producir audiovisual hasta OK expreso. 54/134 cerradas, reserva 0/8.
+
 **27/12/2026 23:14 AR — Prioridad absoluta:** José seleccionó diez ciclos nuevos (diez distintos tras eliminar repetición exacta de sistemas embebidos y separar agentes generales de RAG). [Plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099/CS027–036. 40 nuevas piezas pendientes de fotogramas y aprobación visual; no intercalar el itinerario anterior ni GPU hasta cerrar CS036. Se mantienen aprobaciones de piezas previas. 54/134 cerradas, 80 pendientes (40 prioritarias +40 anteriores); Drive125/125, reserva0/8. Próximo LLM por dentro.
 
 **27/12 13:17 AR — EP066 v1.1 SLH-DSA y CS025 v1.1 RESERVA:** EP066 70,0333 s, 18/18 WAV/AAC y 5/5 escenas, FIPS205 teoría posterior PASS; tamaños 7856/17088/32 B exactos; Raíz Luminosa original, copias 2/2 exactas. CS025 cuatro PNG RGB 1080×1350 exactos, teoría posterior y QA final PASS, sin música, copias 4/4 recuperadas. Turnos 16:30 y 17:30 tras cierre previo. 45/90 cerradas, reserva 7/8. Próximo envío CS024 13:30.
