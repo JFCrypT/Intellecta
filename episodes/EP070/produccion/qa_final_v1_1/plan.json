@@ -1,0 +1,421 @@
+{
+  "duration_s": 91.33333333333333,
+  "frame_count": 2740,
+  "music_source_sections": [
+    {
+      "title": "Pulso Vectorial",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 7071,
+      "source_start_s": 0,
+      "source_end_s": 91.33333333333333
+    }
+  ],
+  "active_ratio_dB": 22.000003814697266,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 118,
+      "voice_start_s": 0.06,
+      "voice_end_s": 3.82,
+      "text": "Un modelo autorregresivo estima probabilidades para el siguiente token.",
+      "sha256": "123fd3fa0c4b4ea452fa70669545e8b5668c54099520a5b196baed2aa8d68582"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 118,
+      "last_frame_exclusive": 211,
+      "voice_start_s": 3.993333333333333,
+      "voice_end_s": 6.933333333333334,
+      "text": "Elige uno, lo agrega al contexto y repite.",
+      "sha256": "35b65ee0a6dd4408b53ca76ff06af66f80695ed8779dd3f05aea235fbadbd8f1"
+    },
+    {
+      "cue": 3,
+      "scene": 1,
+      "first_frame": 211,
+      "last_frame_exclusive": 362,
+      "voice_start_s": 7.093333333333333,
+      "voice_end_s": 11.833333333333332,
+      "text": "No es una búsqueda literal de frases, aunque puede reproducir fragmentos memorizados.",
+      "sha256": "0953c052f7324a9f3bb1423bec9cbe851950781d49f2750ec24896ff8110deaf"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 362,
+      "last_frame_exclusive": 525,
+      "voice_start_s": 12.126666666666667,
+      "voice_end_s": 17.386666666666667,
+      "text": "Un token puede representar una palabra, fragmento, espacio o puntuación.",
+      "sha256": "df45739a3dce37f4855992dc61a460c229614ad0fbc3bc71955fb5470af77022"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 525,
+      "last_frame_exclusive": 737,
+      "voice_start_s": 17.56,
+      "voice_end_s": 24.46,
+      "text": "Partimos de Electrónica digital, con punto. Mostramos el espacio explícitamente.",
+      "sha256": "81406ff5948e968907ea56960f673e218044943c3b4cc82af6f1e94bc59e5119"
+    },
+    {
+      "cue": 6,
+      "scene": 2,
+      "first_frame": 737,
+      "last_frame_exclusive": 986,
+      "voice_start_s": 24.626666666666665,
+      "voice_end_s": 32.626666666666665,
+      "text": "Los identificadores son inventados y dependen del tokenizador; la siguiente tabla representa otro vocabulario didáctico.",
+      "sha256": "fc0697b7291cd6d8999ded3ccaabc058d68c7fab880841278d878cdd7013fb72"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 986,
+      "last_frame_exclusive": 1200,
+      "voice_start_s": 32.92666666666667,
+      "voice_end_s": 39.88666666666667,
+      "text": "En otro vocabulario ilustrativo, la tabla de embeddings asigna un vector aprendido a cada índice, entre cero y tres.",
+      "sha256": "e52209a24cac0047c95bd75e2cc74e727df898d5e039f8203b1fbecd1a09669e"
+    },
+    {
+      "cue": 8,
+      "scene": 3,
+      "first_frame": 1200,
+      "last_frame_exclusive": 1309,
+      "voice_start_s": 40.06,
+      "voice_end_s": 43.52,
+      "text": "El token dos recupera la tercera fila, destacada.",
+      "sha256": "f90b724489cb4bad2a55ae34ad3cf2f3846d712a5f49129a310efdfd8175b17d"
+    },
+    {
+      "cue": 9,
+      "scene": 3,
+      "first_frame": 1309,
+      "last_frame_exclusive": 1447,
+      "voice_start_s": 43.693333333333335,
+      "voice_end_s": 48.013333333333335,
+      "text": "Estos componentes no son propiedades semánticas explícitas.",
+      "sha256": "69ccafefe42bf085377f307cc5c0c0e5dcb630d8726623a2d8ea3a17ef755c46"
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "first_frame": 1447,
+      "last_frame_exclusive": 1622,
+      "voice_start_s": 48.29333333333334,
+      "voice_end_s": 53.95333333333333,
+      "text": "Los embeddings pasan por capas del modelo, que combinan información del contexto.",
+      "sha256": "c1f573f0065652898a60549b00e625f4930f24ef5beb0b8ff788ebb5d2d2d6ca"
+    },
+    {
+      "cue": 11,
+      "scene": 4,
+      "first_frame": 1622,
+      "last_frame_exclusive": 1776,
+      "voice_start_s": 54.12666666666667,
+      "voice_end_s": 58.96666666666667,
+      "text": "Una proyección final produce logits, una puntuación para cada posible token.",
+      "sha256": "2d51175364b707a6e16e5a2b00144a2021e0f9232fae214bb6e975207fe6649a"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1776,
+      "last_frame_exclusive": 1934,
+      "voice_start_s": 59.260000000000005,
+      "voice_end_s": 64.36,
+      "text": "Con estos tres logits, softmax eleva cada puntuación como exponencial y normaliza.",
+      "sha256": "a049d5891dc1ca28d56fcf2ddd48b580411f2234b504190c663ddc39cf8cb7af"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 1934,
+      "last_frame_exclusive": 2060,
+      "voice_start_s": 64.52666666666667,
+      "voice_end_s": 68.54666666666667,
+      "text": "El token sí tiene cerca del sesenta y seis coma cinco por ciento.",
+      "sha256": "6243c736aaf8a1d3082de4b128c2199ad338be247e47c550288109b8ad0cee23"
+    },
+    {
+      "cue": 14,
+      "scene": 5,
+      "first_frame": 2060,
+      "last_frame_exclusive": 2244,
+      "voice_start_s": 68.72666666666667,
+      "voice_end_s": 74.56666666666668,
+      "text": "La selección voraz elige el más probable. Elegir al azar según las probabilidades puede dar otro.",
+      "sha256": "a32bc249e045624e7b5f70ef952302939569a244a101ab1d4bbc12f8df5f67ef"
+    },
+    {
+      "cue": 15,
+      "scene": 6,
+      "first_frame": 2244,
+      "last_frame_exclusive": 2345,
+      "voice_start_s": 74.86,
+      "voice_end_s": 78.03999999999999,
+      "text": "Podemos calcular esta distribución con NumPy.",
+      "sha256": "9dd5e8963d90713ad96d074a9b843efe39e2d5cc310d767832c684188eafaa62"
+    },
+    {
+      "cue": 16,
+      "scene": 6,
+      "first_frame": 2345,
+      "last_frame_exclusive": 2485,
+      "voice_start_s": 78.22666666666667,
+      "voice_end_s": 82.70666666666668,
+      "text": "Si a cada puntuación le restás el máximo, evitás exponenciales enormes.",
+      "sha256": "99fded7d187a45c2218b54a14da3a2a0135a2f7ea7678df33056214e73e65c40"
+    },
+    {
+      "cue": 17,
+      "scene": 6,
+      "first_frame": 2485,
+      "last_frame_exclusive": 2550,
+      "voice_start_s": 82.89333333333333,
+      "voice_end_s": 84.89333333333333,
+      "text": "La generación voraz elige sí.",
+      "sha256": "8992f451dddf34e8bc138d1870488304b56ccfc2e37b1afd4b16e7f1c76c24a7"
+    },
+    {
+      "cue": 18,
+      "scene": 6,
+      "first_frame": 2550,
+      "last_frame_exclusive": 2656,
+      "voice_start_s": 85.06,
+      "voice_end_s": 88.42,
+      "text": "El modelo amplía el contexto y calcula otra distribución.",
+      "sha256": "38f07aa167c17c2bf51b23599fc5b93f221443c8e9b85488f0b321f156278561"
+    },
+    {
+      "cue": 19,
+      "scene": 6,
+      "first_frame": 2656,
+      "last_frame_exclusive": 2740,
+      "voice_start_s": 88.59333333333333,
+      "voice_end_s": 91.09333333333333,
+      "text": "Puede terminar al emitir el token de cierre.",
+      "sha256": "21cc69eaed04d86c0bda328c10a679c9650d0e78dbd368e1f85dbef5c963e764"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 118,
+      "lines": [
+        "Un modelo autorregresivo estima",
+        "probabilidades para el siguiente token."
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 118,
+      "last_frame_exclusive": 211,
+      "lines": [
+        "Elige uno, lo agrega al contexto y repite."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 211,
+      "last_frame_exclusive": 278,
+      "lines": [
+        "No es una búsqueda literal de frases,"
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 278,
+      "last_frame_exclusive": 362,
+      "lines": [
+        "aunque puede reproducir",
+        "fragmentos memorizados."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 362,
+      "last_frame_exclusive": 525,
+      "lines": [
+        "Un token puede representar una palabra,",
+        "fragmento, espacio o puntuación."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 525,
+      "last_frame_exclusive": 640,
+      "lines": [
+        "Partimos de Electrónica digital,",
+        "con punto."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 640,
+      "last_frame_exclusive": 737,
+      "lines": [
+        "Mostramos el espacio explícitamente."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 737,
+      "last_frame_exclusive": 867,
+      "lines": [
+        "Los identificadores son inventados",
+        "y dependen del tokenizador;"
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 867,
+      "last_frame_exclusive": 986,
+      "lines": [
+        "la siguiente tabla representa",
+        "otro vocabulario didáctico."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 986,
+      "last_frame_exclusive": 1088,
+      "lines": [
+        "En otro vocabulario ilustrativo,",
+        "la tabla de embeddings"
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 1088,
+      "last_frame_exclusive": 1200,
+      "lines": [
+        "asigna un vector aprendido a",
+        "cada índice, entre cero y tres."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 1200,
+      "last_frame_exclusive": 1309,
+      "lines": [
+        "El token dos recupera",
+        "la tercera fila, destacada."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1309,
+      "last_frame_exclusive": 1447,
+      "lines": [
+        "Estos componentes no son",
+        "propiedades semánticas explícitas."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1447,
+      "last_frame_exclusive": 1622,
+      "lines": [
+        "Los embeddings pasan por capas del modelo,",
+        "que combinan información del contexto."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1622,
+      "last_frame_exclusive": 1776,
+      "lines": [
+        "Una proyección final produce logits,",
+        "una puntuación para cada posible token."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1776,
+      "last_frame_exclusive": 1934,
+      "lines": [
+        "Con estos tres logits, softmax eleva cada",
+        "puntuación como exponencial y normaliza."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 1934,
+      "last_frame_exclusive": 2060,
+      "lines": [
+        "El token sí tiene cerca del sesenta",
+        "y seis coma cinco por ciento."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 2060,
+      "last_frame_exclusive": 2139,
+      "lines": [
+        "La selección voraz elige el más probable."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 2139,
+      "last_frame_exclusive": 2244,
+      "lines": [
+        "Elegir al azar según",
+        "las probabilidades puede dar otro."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 2244,
+      "last_frame_exclusive": 2345,
+      "lines": [
+        "Podemos calcular esta",
+        "distribución con NumPy."
+      ],
+      "cue": 15
+    },
+    {
+      "first_frame": 2345,
+      "last_frame_exclusive": 2485,
+      "lines": [
+        "Si a cada puntuación le restás el máximo,",
+        "evitás exponenciales enormes."
+      ],
+      "cue": 16
+    },
+    {
+      "first_frame": 2485,
+      "last_frame_exclusive": 2550,
+      "lines": [
+        "La generación voraz elige sí."
+      ],
+      "cue": 17
+    },
+    {
+      "first_frame": 2550,
+      "last_frame_exclusive": 2656,
+      "lines": [
+        "El modelo amplía el contexto",
+        "y calcula otra distribución."
+      ],
+      "cue": 18
+    },
+    {
+      "first_frame": 2656,
+      "last_frame_exclusive": 2740,
+      "lines": [
+        "Puede terminar al emitir",
+        "el token de cierre."
+      ],
+      "cue": 19
+    }
+  ]
+}

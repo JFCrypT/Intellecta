@@ -11,3 +11,9 @@
 | 06 | Jurafsky/Martin cap.7 §7.6, generación iterativa y decodificación; código ejecutado exacto desde storyboard. | PASS: resta del máximo por invariancia a desplazamientos, token 'sí' y distribución. Ejemplo sintético, no ejecución de un LLM real. |
 
 Control numérico independiente en qa_post.py, SHA 6/6 exactos y recomposición pixel-idéntica de los PNG aprobados al estado final. Las fuentes citadas se abrieron y leyeron; no se copiaron figuras. 
+
+Retake no material de locución en escena 5 para evitar pronunciación deficiente de «muestreo». La voz ahora explicita la selección aleatoria según probabilidades, equivalente a la distinción greedy/muestreo de la lámina. Los seis PNG aprobados permanecen intactos.
+
+Escena 6: «token de cierre» conserva el significado de token de fin y evita confusión acústica. No cambia PNG ni expresión.
+
+Escena 6: retake de la instrucción de softmax estable (aplicar la resta a cada puntuación) para impedir que ASR AAC confunda la acción «restar». No se modifica fórmula ni fotograma.

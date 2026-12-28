@@ -1,0 +1,114 @@
+1
+00:00:00,000 --> 00:00:03,933
+Un modelo autorregresivo estima
+probabilidades para el siguiente token.
+
+2
+00:00:03,933 --> 00:00:07,033
+Elige uno, lo agrega al contexto y repite.
+
+3
+00:00:07,033 --> 00:00:09,267
+No es una búsqueda literal de frases,
+
+4
+00:00:09,267 --> 00:00:12,067
+aunque puede reproducir
+fragmentos memorizados.
+
+5
+00:00:12,067 --> 00:00:17,500
+Un token puede representar una palabra,
+fragmento, espacio o puntuación.
+
+6
+00:00:17,500 --> 00:00:21,333
+Partimos de Electrónica digital,
+con punto.
+
+7
+00:00:21,333 --> 00:00:24,567
+Mostramos el espacio explícitamente.
+
+8
+00:00:24,567 --> 00:00:28,900
+Los identificadores son inventados
+y dependen del tokenizador;
+
+9
+00:00:28,900 --> 00:00:32,867
+la siguiente tabla representa
+otro vocabulario didáctico.
+
+10
+00:00:32,867 --> 00:00:36,267
+En otro vocabulario ilustrativo,
+la tabla de embeddings
+
+11
+00:00:36,267 --> 00:00:40,000
+asigna un vector aprendido a
+cada índice, entre cero y tres.
+
+12
+00:00:40,000 --> 00:00:43,633
+El token dos recupera
+la tercera fila, destacada.
+
+13
+00:00:43,633 --> 00:00:48,233
+Estos componentes no son
+propiedades semánticas explícitas.
+
+14
+00:00:48,233 --> 00:00:54,067
+Los embeddings pasan por capas del modelo,
+que combinan información del contexto.
+
+15
+00:00:54,067 --> 00:00:59,200
+Una proyección final produce logits,
+una puntuación para cada posible token.
+
+16
+00:00:59,200 --> 00:01:04,467
+Con estos tres logits, softmax eleva cada
+puntuación como exponencial y normaliza.
+
+17
+00:01:04,467 --> 00:01:08,667
+El token sí tiene cerca del sesenta
+y seis coma cinco por ciento.
+
+18
+00:01:08,667 --> 00:01:11,300
+La selección voraz elige el más probable.
+
+19
+00:01:11,300 --> 00:01:14,800
+Elegir al azar según
+las probabilidades puede dar otro.
+
+20
+00:01:14,800 --> 00:01:18,167
+Podemos calcular esta
+distribución con NumPy.
+
+21
+00:01:18,167 --> 00:01:22,833
+Si a cada puntuación le restás el máximo,
+evitás exponenciales enormes.
+
+22
+00:01:22,833 --> 00:01:25,000
+La generación voraz elige sí.
+
+23
+00:01:25,000 --> 00:01:28,533
+El modelo amplía el contexto
+y calcula otra distribución.
+
+24
+00:01:28,533 --> 00:01:31,333
+Puede terminar al emitir
+el token de cierre.

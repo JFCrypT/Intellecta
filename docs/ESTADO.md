@@ -69,3 +69,5 @@
 **28/12 — ciclos prioritarios:** [v1.1 corregida y comprobada](REVISION_PRIORITARIOS_20261228_v1.1.md): 76 modificados, 132 byte-idénticos, 69 observaciones resueltas; pendiente aprobación visual. 54/134 cerradas. No producción/publicación.
 
 **28/12 00:40 AR:** v1.1 diez ciclos aprobada. Inicia EP070; 6/6 PNG exactos y verificación teórica posterior PASS, producción audiovisual en curso, aún sin publicación ni reserva. 54/134 cerradas; 40 prioritarias y 40 anteriores pendientes.
+
+**28/12 01:25 AR:** EP070 v1.1 final QA PASS, reserva privada verificada 1/8 (19/19 WAV y AAC, 6 PNG, 91,3333 s, 24 subtítulos); aún sin publicación. Próximo EP071 producción, primera ventana EP070 según horario. 54/134 cerradas, prioridad 0/40.

@@ -228,3 +228,6 @@ Cinco candidatas nuevas próximas al género, **solo metadatos** del autor y lic
 | Just Chilling | Mikael Hellman | Electrónica melódica suave para voz, alternativa de menor energía | [Autor](https://mikaelhellman.com/tracks/just-chilling/) |
 
 Retro Gamer #1 no se incorpora a la lista: su página mostraba señales contradictorias sobre reclamos de Content ID; Retro Gamer #2 se descarta para narración larga por la propia descripción del autor. Ninguna candidata es evidencia de disponibilidad de audio.
+
+## EP070 · Pulso Vectorial (reserva, no publicado)
+Original procedural Intellecta, 117 BPM, seed7071, sin muestras, intervalo 0–91,3333 s, voz:música 22 dB, mínimo cue 22,10 dB, −1,85 dBTP. SHA pista mezclada `00e3090f92fc73994b56574a5a9cf75892a93da537d823010bf2567de0fb483b`. No reutilizar.

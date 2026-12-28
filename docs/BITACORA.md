@@ -500,3 +500,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 28/12: José autorizó corregir todas las observaciones de auditoría. v1.1: 76/208 revisados y 132 idénticos; [revisión y pruebas](REVISION_PRIORITARIOS_20261228_v1.1.md). Sin producción ni publicación hasta aprobación.
 
 - 28/12 00:40 AR: aprobación visual explícita conjunta de v1.1. Inicia EP070: 6/6 PNG exactos y comprobación posterior PASS (Jurafsky/Martin, Vaswani, Carlini; softmax estable, ID2 y reconstrucción de texto). Sin publicaciones nuevas al corte.
+
+- 28/12 01:25 AR: EP070 v1.1 final QA PASS, 19/19 WAV/AAC; 6 PNG exactos, 2740 frames, voz:música 22 dB, −1,85 dBTP. Retakes fonéticos aclaratorios sin cambio visual. Música original Pulso Vectorial. Reserva privada roundtrip MP4 y ZIP exactos; no se publicó.

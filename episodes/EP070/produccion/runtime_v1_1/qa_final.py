@@ -14,6 +14,8 @@ def normalize(s):
  s=re.sub(r"\b5\s*[x×]\s*3\b","5 por 3",s)
  s=re.sub(r"\b1[., ]312\b","1312",s)
  s=re.sub(r"\b2[., ]420\b","2420",s)
+ s=re.sub(r'\b66[,.]5\s*%','sesenta y seis coma cinco por ciento',s)
+ s=re.sub(r'\b66[,.]5\b','sesenta y seis coma cinco',s)
  s=s.lower();s=''.join(c for c in unicodedata.normalize('NFD',s) if not unicodedata.combining(c))
  s=re.sub(r"\b0[,.]5\b","cero coma cinco",s);s=re.sub(r'\b(25|50|55|60|64|70|75)\s*%',r'\1 por ciento',s)
  s=re.sub(r"\b95[,.]83\s*%","noventa y cinco coma ochenta y tres por ciento",s)
@@ -84,6 +86,9 @@ def normalize(s):
  s=re.sub(r"\b(?:logits|lojits|logits|loyits)\b","logits",s)
  s=re.sub(r"\b(?:soft max|softmax|soft mas)\b","softmax",s)
  s=re.sub(r"\b66\s+5\b","sesenta y seis coma cinco",s)
+ s=re.sub(r"\b(?:autorregresivo|autoregresivo|auto regresivo)\b","autorregresivo",s)
+ s=re.sub(r"\b(?:tokenizador|toquenizador)\b","tokenizador",s)
+ s=re.sub(r"\b66\b","sesenta y seis",s)
  return s
 
 probe=json.loads(cmd(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(vid)]))
