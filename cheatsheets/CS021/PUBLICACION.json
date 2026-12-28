@@ -5,8 +5,7 @@
   "cantidad": 4,
   "qa_final": "PASS; 4/4 SHA-256 y tamaños exactos, QA teórico y visual",
   "publisher": "Meta Business Suite / TikTok Studio",
-  "fecha_ar": "2026-12-26",
-  "scheduled_at_ar": "2026-12-26T14:15:00-03:00",
+  "fecha_ar": "2026-12-28",
   "musica": false,
   "ai_generated": {
     "instagram": null,
@@ -17,23 +16,20 @@
   "instagram": {
     "status": "published",
     "verified": true,
-    "url": "https://www.instagram.com/p/Dha4UyeBiw1/",
+    "url": "https://www.instagram.com/intellecta.knowledge/p/DhghhP_h5cZ/",
     "submissions": 1,
-    "public_verified_at_ar": "2026-12-26T14:23:00-03:00 (aprox.)",
-    "verification": "Perfil 38 posts, caption exacto, navegación por las cuatro páginas. La etiqueta IA no estaba expuesta en el compositor Meta y no se comprobó en la publicación."
+    "verification": "Profile 38 posts; exact caption and four numbered images."
   },
   "tiktok": {
     "status": "published",
     "verified": true,
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723664459301932296",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/photo/7724478051941174536",
     "submissions": 1,
-    "created_at_ar": "2026-12-26T14:22:00-03:00 (precisión minuto)",
-    "public_verified_at_ar": "2026-12-26T14:24:00-03:00 (aprox.)",
-    "verification": "Studio Everyone tras revisión, 38 posts, caption espejo, cuatro fotos cargadas en orden, etiqueta IA activada, sin selección de sonido."
+    "verification": "Everyone; four original photos in order; AI label; no sound added."
   },
   "drive": {
     "estado": "archivado",
-    "verificacion": "4/4 SHA-256, bytes, carpeta privada y propietario único verificados; índice 93/93."
+    "verificacion": "4/4 original SHA-256 and bytes; private folder preserved; index updated."
   },
   "archivos": [
     {
@@ -56,5 +52,30 @@
       "sha256": "93702430228d05d030089a68f0fa6a0f1620c959b5b30be54e68432493bd73b4",
       "bytes": 119267
     }
-  ]
+  ],
+  "refactor_musical": {
+    "date": "2026-12-28",
+    "previous_publication": {
+      "fecha_ar": "2026-12-26",
+      "instagram": {
+        "status": "published",
+        "verified": true,
+        "url": "https://www.instagram.com/p/Dha4UyeBiw1/",
+        "submissions": 1,
+        "public_verified_at_ar": "2026-12-26T14:23:00-03:00 (aprox.)",
+        "verification": "Perfil 38 posts, caption exacto, navegación por las cuatro páginas. La etiqueta IA no estaba expuesta en el compositor Meta y no se comprobó en la publicación."
+      },
+      "tiktok": {
+        "status": "published",
+        "verified": true,
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723664459301932296",
+        "submissions": 1,
+        "created_at_ar": "2026-12-26T14:22:00-03:00 (precisión minuto)",
+        "public_verified_at_ar": "2026-12-26T14:24:00-03:00 (aprox.)",
+        "verification": "Studio Everyone tras revisión, 38 posts, caption espejo, cuatro fotos cargadas en orden, etiqueta IA activada, sin selección de sonido."
+      }
+    },
+    "preserved_png": true,
+    "reason": "restore original order after video music refactor"
+  }
 }
