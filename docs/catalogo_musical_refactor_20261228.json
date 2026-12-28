@@ -1,0 +1,402 @@
+[
+  {
+    "titulo": "Electric Dreams",
+    "autor": "Scott Buckley",
+    "fuente": "https://www.scottbuckley.com.au/library/electric-dreams/",
+    "licencia_declarada": "CC BY 4.0",
+    "genero_declarado": "Synthwave",
+    "estado": "Disponible; reserva agotada en cortes útiles",
+    "archivo": "SHA 7c570cd7f2d0611fca3d6e411490bc22e1c95473a93583e93888cbb0472ddcb4",
+    "observaciones": "291,631 s; tramos libres dispersos, no repetir cortes publicados"
+  },
+  {
+    "titulo": "Neon",
+    "autor": "Scott Buckley",
+    "fuente": "https://www.scottbuckley.com.au/library/neon/",
+    "licencia_declarada": "CC BY 4.0",
+    "genero_declarado": "Synthwave",
+    "estado": "Disponible; reserva agotada en cortes útiles",
+    "archivo": "SHA 3d0cb0662c74a33df9683a5650a862b4d84599affc71ccd060028f816586ff59",
+    "observaciones": "259,109 s; tramos libres dispersos"
+  },
+  {
+    "titulo": "Twilight Echo (No Synth Lead)",
+    "autor": "Scott Buckley",
+    "fuente": "https://www.scottbuckley.com.au/library/twilight-echo/",
+    "licencia_declarada": "CC BY 4.0",
+    "genero_declarado": "Synthwave",
+    "estado": "Uso histórico; fuente completa no recuperada",
+    "archivo": "No localizado original completo",
+    "observaciones": "EP021; instrumental adecuado según fuente; verificar fragmento nuevo si se aporta archivo"
+  },
+  {
+    "titulo": "Newer Wave",
+    "autor": "Kevin MacLeod",
+    "fuente": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN2000024",
+    "licencia_declarada": "CC BY 4.0",
+    "genero_declarado": "Electronica; influencias de los 80",
+    "estado": "Cuarentena; no reutilizar hasta revisión estricta",
+    "archivo": "SHA ba5ae64c93e83b66c978db7f97952e996603175832c242d51ba8f5953e761e77",
+    "observaciones": "No basta con etiqueta electronica/retro; evaluar corte y energía"
+  },
+  {
+    "titulo": "Nowhere Land",
+    "autor": "Kevin MacLeod",
+    "fuente": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600051",
+    "licencia_declarada": "CC BY 4.0",
+    "genero_declarado": "Electronica; influencias de los 80",
+    "estado": "Cuarentena; no reutilizar hasta revisión estricta",
+    "archivo": "SHA b4439b5c329f23cd9a650e59c59b0023986e84eba812002dd4509e277e55d2c9",
+    "observaciones": "No basta con etiqueta electronica/retro; evaluar corte y energía"
+  },
+  {
+    "titulo": "Voltaic",
+    "autor": "Kevin MacLeod",
+    "fuente": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600056",
+    "licencia_declarada": "CC BY 4.0",
+    "genero_declarado": "Electronica; influencias de los 80",
+    "estado": "Cuarentena; no reutilizar hasta revisión estricta",
+    "archivo": "SHA 98d6a79a8577c17648ffa533ab213f709005c3a3a51c32e2ad8bd38eb361b5df",
+    "observaciones": "No basta con etiqueta electronica/retro; evaluar corte y energía"
+  },
+  {
+    "titulo": "Exit the Premises",
+    "autor": "Kevin MacLeod",
+    "fuente": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1500029",
+    "licencia_declarada": "CC BY 4.0",
+    "genero_declarado": "Electronica; influencias de los 80",
+    "estado": "Cuarentena; no reutilizar hasta revisión estricta",
+    "archivo": "SHA 441d1b594a15b0acdac531495e9c56906e3df5d4002fc651b5a0b763f679c70b",
+    "observaciones": "No basta con etiqueta electronica/retro; evaluar corte y energía"
+  },
+  {
+    "titulo": "Brain Dance",
+    "autor": "Kevin MacLeod",
+    "fuente": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN2300006",
+    "licencia_declarada": "CC BY 4.0",
+    "genero_declarado": "Electronica con texturas synthwave",
+    "estado": "Cuarentena; no reutilizar hasta revisión estricta",
+    "archivo": "No localizado original completo",
+    "observaciones": "No basta con etiqueta electronica/retro; evaluar corte y energía"
+  },
+  {
+    "titulo": "Cloud Dancer",
+    "autor": "Kevin MacLeod",
+    "fuente": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN2300007",
+    "licencia_declarada": "CC BY 4.0",
+    "genero_declarado": "EDM moderno con texturas synthwave",
+    "estado": "Cuarentena; no reutilizar hasta revisión estricta",
+    "archivo": "No localizado original completo",
+    "observaciones": "No basta con etiqueta electronica/retro; evaluar corte y energía"
+  },
+  {
+    "titulo": "Eighties Action",
+    "autor": "Kevin MacLeod",
+    "fuente": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1100243",
+    "licencia_declarada": "CC BY 4.0",
+    "genero_declarado": "Rock; synth 80s",
+    "estado": "Cuarentena; no reutilizar hasta revisión estricta",
+    "archivo": "No localizado original completo",
+    "observaciones": "No basta con etiqueta electronica/retro; evaluar corte y energía"
+  },
+  {
+    "titulo": "Initial Commit (instrumental)",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/initial-commit/",
+    "licencia_declarada": "CC BY 4.0 declarada por autor",
+    "genero_declarado": "Synthwave / outrun, álbum Contribution Run",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara IA asistida; confirmar derechos y versión instrumental; no se descargó audio"
+  },
+  {
+    "titulo": "First Push",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/first-push/",
+    "licencia_declarada": "CC BY 4.0 declarada por autor",
+    "genero_declarado": "Synthwave / outrun, álbum Contribution Run",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara IA asistida; confirmar derechos y versión instrumental; no se descargó audio"
+  },
+  {
+    "titulo": "Push to Origin",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/push-to-origin/",
+    "licencia_declarada": "CC BY 4.0 declarada por autor",
+    "genero_declarado": "Synthwave / outrun, álbum Contribution Run",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara IA asistida; confirmar derechos y versión instrumental; no se descargó audio"
+  },
+  {
+    "titulo": "Smooth Rebase",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/smooth-rebase/",
+    "licencia_declarada": "CC BY 4.0 declarada por autor",
+    "genero_declarado": "Synthwave / outrun, álbum Contribution Run",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara IA asistida; confirmar derechos y versión instrumental; no se descargó audio"
+  },
+  {
+    "titulo": "Detached Head Pursuit",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/detached-head-pursuit/",
+    "licencia_declarada": "CC BY 4.0 declarada por autor",
+    "genero_declarado": "Synthwave / outrun, álbum Contribution Run",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara IA asistida; confirmar derechos y versión instrumental; no se descargó audio"
+  },
+  {
+    "titulo": "Upstream Drift",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/upstream-drift/",
+    "licencia_declarada": "CC BY 4.0 declarada por autor",
+    "genero_declarado": "Synthwave / outrun, álbum Contribution Run",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara IA asistida; confirmar derechos y versión instrumental; no se descargó audio"
+  },
+  {
+    "titulo": "Nightly Build Sprint",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/nightly-build-sprint/",
+    "licencia_declarada": "CC BY 4.0 declarada por autor",
+    "genero_declarado": "Synthwave / outrun, álbum Contribution Run",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara IA asistida; confirmar derechos y versión instrumental; no se descargó audio"
+  },
+  {
+    "titulo": "Merging to Main Branch",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/merging-to-main-branch/",
+    "licencia_declarada": "CC BY 4.0 declarada por autor",
+    "genero_declarado": "Synthwave / outrun, álbum Contribution Run",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara IA asistida; confirmar derechos y versión instrumental; no se descargó audio"
+  },
+  {
+    "titulo": "Clean Commit Highway",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/clean-commit-highway/",
+    "licencia_declarada": "CC BY 4.0 declarada por autor",
+    "genero_declarado": "Synthwave / outrun, álbum Contribution Run",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara IA asistida; confirmar derechos y versión instrumental; no se descargó audio"
+  },
+  {
+    "titulo": "Staging Area Sunset",
+    "autor": "Neon Husky",
+    "fuente": "https://neonhusky.dev/tracks/staging-area-sunset/",
+    "licencia_declarada": "CC BY 4.0 declarada por autor",
+    "genero_declarado": "Synthwave / outrun, álbum Contribution Run",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara IA asistida; confirmar derechos y versión instrumental; no se descargó audio"
+  },
+  {
+    "titulo": "Powers Rising",
+    "autor": "Mikael Hellman",
+    "fuente": "https://mikaelhellman.com/tracks/powers-rising/",
+    "licencia_declarada": "CC BY 4.0 declarada",
+    "genero_declarado": "Synthwave",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Épico; privilegiar segmento que deje espacio a voz; IA asistida declarada; verificar atribución"
+  },
+  {
+    "titulo": "Synthwave Love",
+    "autor": "Mikael Hellman",
+    "fuente": "https://mikaelhellman.com/tracks/true-love-synthwave/",
+    "licencia_declarada": "CC BY 4.0 declarada",
+    "genero_declarado": "Synthwave",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Percusión gated y arpegios; verificar fragmento energético; IA asistida declarada; verificar atribución"
+  },
+  {
+    "titulo": "My Story",
+    "autor": "Mikael Hellman",
+    "fuente": "https://mikaelhellman.com/tracks/my-story-synthwave/",
+    "licencia_declarada": "CC BY 4.0 declarada",
+    "genero_declarado": "Synthwave",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Synthwave suave; reserva, no prioridad energética; IA asistida declarada; verificar atribución"
+  },
+  {
+    "titulo": "Roadway",
+    "autor": "DSTechnician",
+    "fuente": "https://pixabay.com/music/synthwave-roadway-113854/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "59 s; verificar duración útil; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "On Synthwave",
+    "autor": "NverAvetyanMusic",
+    "fuente": "https://pixabay.com/music/synthwave-on-synthwave-154679/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Pulso retro; verificar Content ID; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Night Run",
+    "autor": "mrplastic",
+    "fuente": "https://pixabay.com/music/synthwave-night-run-11022/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Bajo pulsante; verificar fragmento; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Powerful Synthwave Full",
+    "autor": "catch22music",
+    "fuente": "https://pixabay.com/music/synthwave-powerful-synthwave-full-369481/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Ritmo enérgico; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Neon Drive (Synthwave 80s)",
+    "autor": "DRAGON-STUDIO",
+    "fuente": "https://pixabay.com/music/synthwave-neon-drive-synthwave-80s-584758/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Estilo retro; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Synthwave Retro 80s",
+    "autor": "DELOSound",
+    "fuente": "https://pixabay.com/music/synthwave-synthwave-retro-80s-442850/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Retro declarado; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Action-Packed Synthwave Instrumental",
+    "autor": "NickPanek",
+    "fuente": "https://pixabay.com/music/synthwave-action-packed-synthwave-instrumental-270795/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "IA asistida declarada; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Shimmering Energetic Synthwave Instrumental for Running",
+    "autor": "NickPanek",
+    "fuente": "https://pixabay.com/music/synthwave-shimmering-energetic-synthwave-instrumental-for-running-323685/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "IA asistida; energía alta; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Steady Synthwave Workout Instrumental",
+    "autor": "NickPanek",
+    "fuente": "https://pixabay.com/music/synthwave-steady-synthwave-workout-instrumental-230436/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "IA asistida; pulso estable; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Neon Drive – Retro 80s Synthwave with Gated Drums",
+    "autor": "ChrisDjYogi",
+    "fuente": "https://pixabay.com/music/synthwave-neon-drive-retro-80s-synthwave-with-gated-drums-426419/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "IA declarada, drums gated; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Synthwave – Synthwave Retro Music",
+    "autor": "HitsLab",
+    "fuente": "https://pixabay.com/music/synthwave-synthwave-synthwave-retro-music-270171/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Retro y energía; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Synthwave",
+    "autor": "Monume",
+    "fuente": "https://pixabay.com/music/synthwave-synthwave-629781/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Autor declara uso Reels y Shorts; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Synthwave Retro 80s Music",
+    "autor": "Tunetank",
+    "fuente": "https://pixabay.com/music/video-games-synthwave-retro-80s-music-349182/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Enérgica; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "80s Synthwave Retro Music",
+    "autor": "Tunetank",
+    "fuente": "https://pixabay.com/music/synthwave-80s-synthwave-retro-music-349828/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Retro instrumental; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Abstract Synthwave",
+    "autor": "GoldenSoundLabs",
+    "fuente": "https://pixabay.com/music/synthwave-abstract-synthwave-128477/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Atmósfera con pulso; verificar energía; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "80s Retro Synth Wave",
+    "autor": "BoDleasons",
+    "fuente": "https://pixabay.com/music/synth-pop-80s-retro-synth-wave-223103/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Confirmar que no predomine synth-pop; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  },
+  {
+    "titulo": "Retro Future (Synthwave Darkwave Synth Pop)",
+    "autor": "Musinova",
+    "fuente": "https://pixabay.com/music/synthwave-retro-future-synthwave-darkwave-synth-pop-366359/",
+    "licencia_declarada": "Pixabay Content License declarada",
+    "genero_declarado": "Synthwave (ficha de plataforma)",
+    "estado": "Candidata; requiere archivo y QA",
+    "archivo": "Pendiente de archivo autorizado",
+    "observaciones": "Confirmar ajuste estricto; no asumir por etiquetas; revisar términos, Content ID y corte antes de uso; no se descargó audio"
+  }
+]

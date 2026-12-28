@@ -1,5 +1,7 @@
 # Catálogo musical synthwave
 
+**VIGENTE 28/12 14:28 AR: itinerario suspendido por refactor musical.** Solo synthwave instrumental estricta; retirar y reponer las piezas con error musical en el orden previo, recolocar fichas intercaladas sin música, espejo exacto. 18 videos afectados identificados, 22 anteriores en auditoría. No publicar nada nuevo ni eliminar sin reemplazo QA/backup verificado. Base pendiente de incorporar archivos autorizados: solo pistas existentes, jamás música inventada por el agente (14:32 AR). Ver [refactor musical](REFACTOR_MUSICAL_20261228.md) y [catálogo actualizado](catalogo_musical_refactor_20261228.json). Las fechas anteriores son históricas hasta finalizar refactor.
+
 **Ámbito:** exclusivamente videos. Los carruseles fotográficos se publican sin música. Ampliar la reserva autorizada cada cinco videos nuevos o semanalmente, con tandas de unas diez pistas. Pistas publicadas detalladas en el ledger (incluidas las siete originales de cuántica/PQC y las de EP025/EP026/EP027), y 26 candidatas de metadatos sin archivos de audio nuevos comprobados; consultar ledger y no confundir candidatas con pistas disponibles.
 
 **Histórico 25/12/2026, 18:00 AR:** se verificó el inventario de 10 fichas, 20 enlaces y 61 PNG privados y se documentó la limitación de Meta. Esta investigación se cerró a las 18:40 sin cambios en los originales; no bloquea CS008. Ver `docs/REGULARIZACION_MUSICAL_CS.md`.

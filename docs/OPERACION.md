@@ -1,5 +1,7 @@
 # Operación y validación remotas
 
+**VIGENTE 28/12 14:28 AR: itinerario suspendido por refactor musical.** Solo synthwave instrumental estricta; retirar y reponer las piezas con error musical en el orden previo, recolocar fichas intercaladas sin música, espejo exacto. 18 videos afectados identificados, 22 anteriores en auditoría. No publicar nada nuevo ni eliminar sin reemplazo QA/backup verificado. Base pendiente de incorporar archivos autorizados. Ver [refactor musical](REFACTOR_MUSICAL_20261228.md) y [catálogo actualizado](catalogo_musical_refactor_20261228.json). Las fechas anteriores son históricas hasta finalizar refactor.
+
 Este archivo define el procedimiento reproducible y sus límites. Consultar [estado](ESTADO.md) y [orden](CATALOGO.md) antes de cada ejecución. [Prompt Maestro](Intellecta_Prompt_Maestro_v3.0.md) y [AGENTS](../AGENTS.md) fijan la política.
 
 ## 1. Inicio del ciclo
