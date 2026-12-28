@@ -17,6 +17,8 @@
 | 9 | EP94–96 / CS35 | 19 | `32524cada501c553cfb762b2ef974ccf880be87651fe7bd29813b73cfc1c1f76` |
 | 10 | EP97–99 / CS36 | 19 | `d95160bb97d26f79c0b3c87e99a42536041184bf017ae1e38227a0f160ead128` |
 
+**Auditoría consciente previa posterior a la entrega (23:54 AR): [dictamen completo](AUDITORIA_TEORICA_PRIORITARIOS_20261227.md).** No recomendar v1.0, preservar originales y esperar corrección/aprobación expresa. QA inicial no equivale al dictamen.
+
 ## Validación previa y límites
 - LLM: cálculos NumPy de softmax y atención, error de cuantización y memoria nominal; rendimiento GPTQ atribuido a paper, no benchmark propio.
 - Embebidos: ADC/ISR host C++ 1024 casos PASS, sin compilación AVR o medición física; PCB conceptual, no ERC/DRC efectuado.

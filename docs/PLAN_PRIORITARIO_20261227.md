@@ -17,6 +17,8 @@ Mandato expreso de José: prioridad absoluta de los ciclos seleccionados, flujo 
 
 40 piezas nuevas (EP070–099 y CS027–036), 10 ciclos 3+1, 0/40 cerradas al inicio. [Preproducción v1.0](PREPRODUCCION_PRIORITARIOS_20261227.md): 208 PNG y diez PDF entregados 23:28 AR, aprobación conjunta pendiente. Aprobación temática y prioridad por mandato de José; no confundir con aprobación visual. Preproducción secuencial y presentación de fotogramas, aprobación visual por versión, revisión teórica posterior, QA final, reserva privada, publicación espejo y archivo individual en Drive. Sin intercalar piezas de la cola anterior. Mantener horarios y escalonamiento según capacidad; no anticipar ni compensar retraso con envíos en bloque.
 
+**27/12 23:54 AR:** [auditoría teórica previa](AUDITORIA_TEORICA_PRIORITARIOS_20261227.md) concluyó: v1.0 no recomendable; 139 PASS, 44 matices, 21 correcciones materiales y 4 visuales adicionales. Pendiente decisión del propietario sobre versión corregida. No producir ni publicar antes de aprobación posterior explícita.
+
 ## Cola anterior suspendida
 Conservar todos los materiales y aprobaciones anteriores, incluido GPU v1.1. Retomar exclusivamente después de cerrar CS036: EP028/EP002/EP003/CS010 → EP067/068/069/CS026 → EP004/005/006/CS011 → EP007/010/011/CS012 → EP015/016/017/CS013 → EP018/031/034/CS014 → EP033/043/044/CS015 → EP045/046/047/CS016 → EP048/049/050/CS020 → EP054/055/056/CS022. EP046 retenido hasta definir reemplazo; EP029 descartado.
 
