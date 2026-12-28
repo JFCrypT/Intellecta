@@ -65,3 +65,5 @@
 - Métricas: comprobaciones periódicas nativas, sin inventar datos ausentes. Ticket de discrepancia en analítica de TikTok abierto y confirmado en progreso; respuesta pendiente, no bloquea producción. Dashboard reservado, migración local futura, no desplegado.
 - Repositorio: PR #154 incorporó la decisión de mantener CS sin música; PR #155 reorganizó 19 documentos, verificados en main. 
 [Recibos](PUBLICACIONES.md) · [Catálogo](CATALOGO.md) · [Operación](OPERACION.md) · [Bitácora](BITACORA.md).
+
+**28/12 — ciclos prioritarios:** [v1.1 corregida y comprobada](REVISION_PRIORITARIOS_20261228_v1.1.md): 76 modificados, 132 byte-idénticos, 69 observaciones resueltas; pendiente aprobación visual. 54/134 cerradas. No producción/publicación.

@@ -496,3 +496,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 27/12 20:39 AR: EP027 v3.1 Modbus y OPC UA publicado espejo, Drive 119/119 exactos, teoría posterior y QA final PASS. 53/94 cerradas, reserva1/8; siguiente CS009 v3.1 21:30 AR.
 
 - 27/12 21:30 AR: CS009 v3.1 seis láminas publicadas espejo, sin música, Drive 125/125 exactos, teoría posterior/cátedra y QA final PASS. Cierre 13/13 del día y tres ciclos; 54/94 cerradas, reserva0/8. Próxima producción 28/12 00:30; EP028 09:00, luego itinerario y GPU en orden.
+
+- 28/12: José autorizó corregir todas las observaciones de auditoría. v1.1: 76/208 revisados y 132 idénticos; [revisión y pruebas](REVISION_PRIORITARIOS_20261228_v1.1.md). Sin producción ni publicación hasta aprobación.
