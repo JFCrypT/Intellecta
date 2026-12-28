@@ -1,0 +1,3 @@
+¿Cómo funciona la atención de un Transformer? Consultas, claves y valores, softmax, máscara causal y un cálculo reproducible en Python. ¿Qué cambia con varias cabezas?
+#Intellecta #IA #Transformer #LLM #Python #MachineLearning
+Música: Atención de Neón — Intellecta.

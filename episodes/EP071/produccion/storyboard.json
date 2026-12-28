@@ -1,0 +1,196 @@
+{
+  "episode": "EP071",
+  "title": "TRANSFORMER: ATENCIÓN Q, K, V",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "La atención conecta posiciones",
+      "definition": "La atención combina representaciones en función de su compatibilidad con una consulta.",
+      "formula": "",
+      "application": "La consulta decide qué tan relevante es cada clave; los valores aportan información.",
+      "voiceover": "La atención permite que una representación incorpore información de otras posiciones. Consultas y claves determinan la afinidad. La salida es una suma ponderada de valores.",
+      "visual": [
+        "cards",
+        [
+          [
+            "REPRESENTACIONES",
+            "Cada token aporta una fila de X"
+          ],
+          [
+            "CONSULTAS Y CLAVES",
+            "Q y K determinan afinidad"
+          ],
+          [
+            "PESOS DE ATENCIÓN",
+            "Softmax normaliza por fila"
+          ],
+          [
+            "VALORES",
+            "Combinación ponderada de V"
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Q, K y V son proyecciones",
+      "definition": "Tres matrices entrenables transforman la misma entrada en self-attention.",
+      "formula": "Q=XW_Q,\\quad K=XW_K,\\quad V=XW_V",
+      "application": "Ejemplo mínimo: dos tokens y una cabeza con dₖ = 2.",
+      "voiceover": "En la atención sobre la misma entrada, se aplican tres matrices de pesos entrenables. Consultas y claves comparten dimensión por cabeza. Los valores pueden tener otra dimensión.",
+      "visual": [
+        "table",
+        [
+          "Objeto",
+          "Forma",
+          "Rol"
+        ],
+        [
+          [
+            "X",
+            "2 × 2",
+            "Entrada"
+          ],
+          [
+            "Q",
+            "2 × 2",
+            "Consulta"
+          ],
+          [
+            "K",
+            "2 × 2",
+            "Clave"
+          ],
+          [
+            "V",
+            "2 × 2",
+            "Valor"
+          ]
+        ],
+        "Las matrices W se aprenden. Aquí usamos formas pequeñas."
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Paso 1: similitud y escala",
+      "definition": "El producto interno mide afinidad antes de normalizar los pesos.",
+      "formula": "S=\\frac{QK^T}{\\sqrt{d_k}}",
+      "application": "Para q = [1,0], k₁ = [1,0] y k₂ = [0,1], S = [0,707; 0].",
+      "voiceover": "La consulta uno, cero tiene producto interno uno con la primera clave y cero con la segunda. Dividimos por raíz de dos. Obtenemos cero coma siete cero siete y cero.",
+      "visual": [
+        "table",
+        [
+          "Clave",
+          "q·k",
+          "Escalado"
+        ],
+        [
+          [
+            "[1, 0]",
+            "1",
+            "0,707"
+          ],
+          [
+            "[0, 1]",
+            "0",
+            "0"
+          ]
+        ],
+        "q = [1,0] · dₖ = 2 · ejemplo matemático"
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Paso 2: softmax y suma",
+      "definition": "Los pesos normalizados se aplican a los vectores de valores.",
+      "formula": "A=\\operatorname{softmax}(S)V",
+      "application": "Con V₁ = [2,0] y V₂ = [0,4], la salida es [1,340; 1,321].",
+      "voiceover": "Softmax convierte las puntuaciones en pesos: cerca de sesenta y siete y treinta y tres por ciento. Multiplicamos cada vector de valores por su peso y sumamos. Sin redondear antes, obtenemos uno coma tres cuatro cero y uno coma tres dos uno.",
+      "visual": [
+        "table",
+        [
+          "Clave",
+          "Peso",
+          "Valor"
+        ],
+        [
+          [
+            "k₁",
+            "0,670",
+            "[2, 0]"
+          ],
+          [
+            "k₂",
+            "0,330",
+            "[0, 4]"
+          ]
+        ],
+        "Salida ≈ 0,670 [2,0] + 0,330 [0,4]"
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "Paso 3: máscara causal",
+      "definition": "En un decoder autorregresivo, cada posición solo atiende hasta sí misma.",
+      "formula": "M_{ij}=0\\ (j\\leq i),\\quad -\\infty\\ (j>i)",
+      "application": "Se suma M a los logits de atención antes de softmax.",
+      "voiceover": "La máscara causal suma menos infinito a las puntuaciones de las posiciones futuras. Después de normalizar, su peso es cero. La última consulta puede atender ambas claves.",
+      "visual": [
+        "table",
+        [
+          "Consulta",
+          "Clave 1",
+          "Clave 2",
+          "Clave 3"
+        ],
+        [
+          [
+            "1",
+            "0",
+            "−∞",
+            "−∞"
+          ],
+          [
+            "2",
+            "0",
+            "0",
+            "−∞"
+          ],
+          [
+            "3",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "Máscara: bloquea posiciones futuras, no impide usar el prefijo."
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Atención completa y código",
+      "definition": "En atención multicabeza se combinan salidas de varias proyecciones.",
+      "formula": "\\operatorname{softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}+M\\right)V",
+      "application": "Un bloque suele incluir atención, MLP, normalización y conexiones residuales.",
+      "voiceover": "El código en NumPy reproduce la última consulta, con las dos claves permitidas. No hace falta agregar máscara en este ejemplo. Con múltiples cabezas, se usan distintas proyecciones, se concatenan las salidas y se proyectan otra vez.",
+      "visual": [
+        "code",
+        [
+          "import numpy as np",
+          "q = np.array([[1., 0.]])",
+          "k = np.eye(2)",
+          "v = np.array([[2.,0.],[0.,4.]])",
+          "s = q @ k.T / np.sqrt(2)",
+          "a = np.exp(s - s.max())",
+          "a /= a.sum()",
+          "print((a @ v).round(3))"
+        ],
+        "Una cabeza / última consulta",
+        "[[1.340 1.321]] · sin posiciones futuras"
+      ]
+    }
+  ]
+}

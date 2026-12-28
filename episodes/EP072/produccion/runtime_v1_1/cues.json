@@ -1,0 +1,77 @@
+[
+  {
+    "scene": 1,
+    "text": "Los pesos ocupan memoria. Multiplicá el número de parámetros por los bits por peso y dividí por ocho.",
+    "spoken": "Los pesos ocupan memoria. Multiplicá el número de parámetros por los bits por peso y dividí por ocho."
+  },
+  {
+    "scene": 1,
+    "text": "El resultado está en bytes y no incluye la memoria auxiliar.",
+    "spoken": "El resultado está en bytes y no incluye la memoria auxiliar."
+  },
+  {
+    "scene": 2,
+    "text": "Con siete mil millones de pesos, dieciséis bits por peso ocupan catorce gigabytes ideales.",
+    "spoken": "Con siete mil millones de pesos, dieciséis bits por peso ocupan catorce gigabytes ideales."
+  },
+  {
+    "scene": 2,
+    "text": "Ocho bits ocupan siete gigabytes. Cuatro bits ocupan tres coma cinco gigabytes.",
+    "spoken": "Ocho bits ocupan siete gigabytes. Cuatro bits ocupan tres coma cinco gigabytes."
+  },
+  {
+    "scene": 2,
+    "text": "La memoria total incluye escalas, metadatos, caché y activaciones.",
+    "spoken": "La memoria total incluye escalas, metadatos, caché y activaciones."
+  },
+  {
+    "scene": 3,
+    "text": "En este ejemplo simétrico dividimos cada peso por una escala de cero coma uno.",
+    "spoken": "En este ejemplo simétrico dividimos cada peso por una escala de cero coma uno."
+  },
+  {
+    "scene": 3,
+    "text": "Redondeamos y saturamos entre menos siete y siete. Multiplicando por la escala reconstruimos el peso.",
+    "spoken": "Redondeamos y saturamos entre menos siete y siete. Multiplicando por la escala reconstruimos el peso."
+  },
+  {
+    "scene": 4,
+    "text": "Con el código calculamos los errores de cuatro pesos de ejemplo.",
+    "spoken": "Con el código calculamos los errores de cuatro pesos de ejemplo."
+  },
+  {
+    "scene": 4,
+    "text": "Sin saturación el error de redondeo no supera media escala. El último peso satura.",
+    "spoken": "Sin saturación el error de redondeo no supera media escala. El último peso satura."
+  },
+  {
+    "scene": 5,
+    "text": "El estudio GPTQ midió latencia por token en el modelo OPT de ciento setenta y cinco mil millones de pesos.",
+    "spoken": "El estudio ge pe te cu midió latencia por token en el modelo o pe te de ciento setenta y cinco mil millones de pesos."
+  },
+  {
+    "scene": 5,
+    "text": "Con cinco GPU A100 de ochenta gigabytes, FP16 tardó doscientos treinta milisegundos por token.",
+    "spoken": "Con cinco ge pe u a cien de ochenta gigabytes, efe pe dieciséis tardó doscientos treinta milisegundos por token."
+  },
+  {
+    "scene": 5,
+    "text": "Con una GPU A100 y pesos de tres bits, tardó setenta y uno. Cociente: tres coma veinticuatro.",
+    "spoken": "Con una ge pe u a cien y pesos de tres bits, tardó setenta y uno. Cociente: tres coma veinticuatro."
+  },
+  {
+    "scene": 5,
+    "text": "Es un dato publicado, con configuraciones distintas, lote de uno y ciento veintiocho tokens generados.",
+    "spoken": "Es un dato publicado, con configuraciones distintas, lote de uno y ciento veintiocho tokens generados."
+  },
+  {
+    "scene": 6,
+    "text": "Medí memoria, latencia, velocidad y calidad bajo condiciones comparables; no extrapoles el estudio a cuatro bits.",
+    "spoken": "Medí memoria, latencia, velocidad y calidad bajo condiciones comparables; no extrapoles el estudio a cuatro bits."
+  },
+  {
+    "scene": 6,
+    "text": "La cuantización no garantiza aceleración ni preserva toda la calidad.",
+    "spoken": "La cuantización no garantiza aceleración ni preserva toda la calidad."
+  }
+]

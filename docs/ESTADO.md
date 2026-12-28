@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Último cierre verificado: **27/12/2026, 21:30 AR**; planificación actualizada **23:14 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Último cierre verificado: **27/12/2026, 21:30 AR**; planificación actualizada **28/12/2026, 08:52 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -9,10 +9,12 @@
 | Total | 54 (40,3 %) | 134 | 80 |
 
 ## Producción y distribución vigente
+- **28/12 08:52 AR — incidencia EP070:** TikTok público verificado, [EP070](https://www.tiktok.com/@intellecta.knowledge/video/7724316029333130503); Instagram rechazó el envío y cerró sesión. EP070 QA final PASS y respaldo privado recuperable, sin cierre espejo ni archivo Drive definitivo. 54/134 cerradas; 0/40 prioritarias cerradas en ambos perfiles. El propietario pidió detener nuevos intentos de acceso; continuar producción privada, no publicar más hasta conciliar EP070. Posteriormente, IG público verificado primero, TT después, detener envíos ante cualquier diferencia.
+- **28/12 08:26–08:29 AR:** 40 piezas prioritarias en flujo continuo sin horarios; objetivo hoy, no sacrificar calidad/rigor. Las 39 piezas restantes cuentan con comprobación teórica posterior y 202 PNG aprobados exactos; runtimes y guiones preparados. QA audiovisual de videos aún pendiente; no equiparar preparación con finalización.
 - **27/12 23:54 AR: auditoría previa solicitada por José completada.** [Dictamen](AUDITORIA_TEORICA_PRIORITARIOS_20261227.md): 208/208 entradas, 139 PASS, 44 matices, 21 correcciones materiales y 4 visuales. v1.0 NO recomendable; pendiente decisión de corrección y aprobación explícita de revisión. No producir ni publicar prioritaria/original hasta entonces. PNG v1.0 intactos.
 - **Mandato 27/12 23:14 AR:** [10 ciclos prioritarios](PLAN_PRIORITARIO_20261227.md) EP070–099/CS027–036, 40 nuevas piezas en flujo continuo antes de TODA la cola previa (40 pendientes). Prioritarios 0/40, antiguos 54/94; reserva 0/8. Diez ciclos preproducidos: 208 PNG y 10 PDF entregados v1.0 el 27/12 23:28 AR, verificados 208/208 píxel a píxel. [Informe](PREPRODUCCION_PRIORITARIOS_20261227.md); pendiente aprobación conjunta explícita antes de producción final de LLM EP070–072/CS027. No publicar EP028 ni GPU hasta cerrar CS036; conservar aprobaciones, QA y materiales anteriores.
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. 13/13 piezas publicadas y archivadas, con aprobación visual, revisión teórica posterior y QA final PASS.
-- Reserva publicable actual **0/8**. Próxima ventana 28/12 00:30 AR para preproducción prioritaria LLM; sin producción final hasta aprobación visual. EP046 lugar futuro retenido por posible duplicado ML-KEM.
+- Reserva publicable actual EP070 con QA PASS y reserva privada; EP071 en producción. Aprobación visual v1.1 conjunta ya registrada 28/12 00:40 AR. Publicación bloqueada por acceso IG. EP046 lugar futuro retenido por posible duplicado ML-KEM.
 - Drive 125/125, 38 MP4 +87 PNG de 16 fichas, privacidad confirmada. Ciclos FEM, linealización, cuántica, PQC e ICS cerrados.
 
 - **Plan anterior del 28/12, suspendido por mandato 23:14:** excepción 8 piezas aprobada, primero EP028/EP002/EP003/CS010, luego EP067 v1.0 y EP068/EP069/CS026 v1.1, aprobados visualmente 27/12 17:07 AR. [Auditoría posterior](REVISION_POST_APROBACION_GPU_20261227.md) PASS: 25/25 exactos, 370 productos, 370 geometrías/bordes, 40 tolerancias, 4 tamaños CPU, kernel simulador CPU error 0. No GPU física propia; benchmark externo publicado identificado. QA final y reserva privada pendientes; no producir audiovisual extra hoy. Total confirmado 94.

@@ -1,0 +1,42 @@
+{
+  "status": "APPROVED_EXACT",
+  "frames": [
+    {
+      "scene": 1,
+      "file": "EP071_v1.0_01.png",
+      "sha256": "e8f0126aa52e63373e41c679964abee92da8d165304c659dac2ea590dfb4f57b",
+      "version": "v1.0"
+    },
+    {
+      "scene": 2,
+      "file": "EP071_v1.0_02.png",
+      "sha256": "d3d188e360e7b790dd3ad62b1bd43b335c418c3d9f132d0eb9ef277bc8d959fc",
+      "version": "v1.0"
+    },
+    {
+      "scene": 3,
+      "file": "EP071_v1.0_03.png",
+      "sha256": "db5366ea860c1c41fd0caeadc055fea7b5492f445ad7a3efeff264404d1c6b62",
+      "version": "v1.0"
+    },
+    {
+      "scene": 4,
+      "file": "EP071_v1.0_04.png",
+      "sha256": "5137386000850a760acf552abc2458f423712d299602b06847972ab0c628ed11",
+      "version": "v1.0"
+    },
+    {
+      "scene": 5,
+      "file": "EP071_v1.0_05.png",
+      "sha256": "62de1c66413277104abd1efeb3fc407bb9b69d7595b65674215150a6dfe80011",
+      "version": "v1.0"
+    },
+    {
+      "scene": 6,
+      "file": "EP071_v1.0_06.png",
+      "sha256": "c13ca96f63bc593fefc2ba34589118ca06be6df379d684cd26e2e0fe0c2de326",
+      "version": "v1.0"
+    }
+  ],
+  "approval": "28/12/2026 00:40 AR. Aprobación explícita de los diez ciclos v1.1."
+}

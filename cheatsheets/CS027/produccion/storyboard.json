@@ -1,0 +1,96 @@
+{
+  "id": "CS027",
+  "category": "LLM POR DENTRO",
+  "version": "v1.1",
+  "status": "PENDING_VISUAL_APPROVAL_V1_1",
+  "pages": [
+    [
+      "Del texto a los vectores",
+      "01 / Tokenización e embeddings",
+      [
+        [
+          "TOKEN",
+          "\\mathrm{texto}\\to[t_1,\\ldots,t_n]",
+          "Cada ID pertenece al vocabulario; el corte depende del tokenizador."
+        ],
+        [
+          "EMBEDDING",
+          "\\mathbf{x}_i=E[t_i,:]",
+          "Una fila de E es el vector aprendido de un token."
+        ],
+        [
+          "PREDICCIÓN",
+          "p(t_i\\mid t_{<i})",
+          "El modelo autorregresivo estima probabilidades del siguiente token."
+        ]
+      ],
+      "Los IDs y vectores del ejemplo de video son didácticos."
+    ],
+    [
+      "La predicción siguiente",
+      "02 / Logits y decodificación",
+      [
+        [
+          "LOGITS",
+          "\\mathbf{z}=W\\mathbf{h}+\\mathbf{b}",
+          "Puntuaciones antes de normalizar."
+        ],
+        [
+          "SOFTMAX",
+          "p_j=\\frac{e^{z_j}}{\\sum_k e^{z_k}}",
+          "z=[2,1,0] → p≈[0,665; 0,245; 0,090]."
+        ],
+        [
+          "DECODIFICACIÓN",
+          "\\hat t=\\arg\\max_j p_j",
+          "Greedy: máximo; muestreo: según la distribución."
+        ]
+      ],
+      "Agregar el token elegido al contexto hasta la condición de fin."
+    ],
+    [
+      "Atención del Transformer",
+      "03 / Q, K y V",
+      [
+        [
+          "PROYECCIONES",
+          "Q=XW_Q,\\ K=XW_K,\\ V=XW_V",
+          "En self-attention, consultas, claves y valores parten de X."
+        ],
+        [
+          "COMPATIBILIDAD",
+          "S=QK^T/\\sqrt{d_k}",
+          "dₖ es la dimensión de las claves por cabeza."
+        ],
+        [
+          "SALIDA",
+          "A=\\operatorname{softmax}(S+M)V",
+          "Softmax por fila; M bloquea posiciones futuras en el decoder."
+        ]
+      ],
+      "Ejemplo q=[1,0], K=I₂: pesos ≈ [0,670; 0,330]."
+    ],
+    [
+      "Cuantización y memoria",
+      "04 / Bits, escala y latencia",
+      [
+        [
+          "PESOS NOMINALES",
+          "M=Nb/8",
+          "N=7×10⁹: FP16=14 GB, INT8=7 GB, INT4=3,5 GB."
+        ],
+        [
+          "EJEMPLO SIMÉTRICO",
+          "q=\\operatorname{clip}(\\operatorname{round}(w/s),-7,7)",
+          "Con s=0,1, w=0,23: q=2 y w reconstruido = 0,2."
+        ],
+        [
+          "RENDIMIENTO",
+          "S=t_{FP16}/t_q",
+          "GPTQ T6, OPT-175B: 230 ms/token FP16, 5×A100 80 GB; 71 ms GPTQ 3 bits, 1×A100 80 GB. Batch 1, secuencia 128 tokens: 3,24×."
+        ]
+      ],
+      "Configuraciones distintas; datos publicados. Memoria real incluye escalas, KV cache y otras reservas."
+    ]
+  ]
+}
