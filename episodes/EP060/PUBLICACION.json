@@ -2,36 +2,33 @@
   "episode": "EP060",
   "version": "v1.3",
   "status": "closed",
-  "published_date_ar": "2026-12-27",
+  "published_date_ar": "2026-12-28",
   "scheduled_at_ar": "2026-12-27T09:00:00-03:00",
   "instagram": {
-    "url": "https://www.instagram.com/reel/Dhc4tjLvoLk/",
-    "id": "Dhc4tjLvoLk",
+    "url": "https://www.instagram.com/intellecta.knowledge/reel/DhglajGpPgh/",
+    "id": "DhglajGpPgh",
     "verified": true,
-    "ai_label": true,
+    "ai_label": null,
     "account": "@intellecta.knowledge",
-    "submissions": 1,
-    "public_verified_at_ar": "2026-12-27T09:05:00-03:00 (aprox.)"
+    "submissions": 1
   },
   "tiktok": {
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723953513704770834",
-    "id": "7723953513704770834",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724487335273975047",
+    "id": "7724487335273975047",
     "verified": true,
     "visibility": "Everyone",
     "ai_label": true,
     "account": "@intellecta.knowledge",
     "submissions": 1,
     "music_copyright": "No issues found",
-    "content_check": "No issues found after one retry; Everyone verified after review",
-    "created_at_ar": "2026-12-27T09:04:00-03:00 (precisión minuto)",
-    "public_verified_at_ar": "2026-12-27T09:05:00-03:00 (aprox.)"
+    "content_check": "Everyone verified after review"
   },
   "post_count_each_including_welcome": 43,
   "media": {
     "filename": "EP060_Bit_y_Qubit_Bloch_v1.3.mp4",
-    "sha256": "b5fd601dd2d9631be1a92ea52e6b1286417d0c951f1879ffa68261c2eb2afc89",
-    "bytes": 2381306,
-    "duration_s": 72.0,
+    "sha256": "6944b6452ddbea23de59e6ffb0f6b35581e60de75d721442ac931a635fa42cea",
+    "bytes": 2386072,
+    "duration_s": 72,
     "dimensions": [
       1080,
       1920
@@ -44,17 +41,70 @@
     "private": true,
     "size_sha256_match": true,
     "individual_archive": true,
-    "index_count": 101
+    "updated_in_place": true
   },
   "buffer": false,
   "music": {
-    "title": "Fase de Luz",
-    "author": "Intellecta",
-    "source": "original procedural",
-    "offset_s": 0,
-    "end_s": 72.0,
-    "sha256_mixed_bed": "51869d31133351fb5896970480b5a05f2b4d95bdb483d02dea066ae501e925d7"
+    "title": "Cyber March",
+    "author": "iamoneabe",
+    "source": "https://opengameart.org/content/cyber-march",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "offset_s": 60,
+    "end_s": 132
   },
   "theoretical_post_approval": "PASS",
-  "caption": "¿Qué diferencia a un qubit de un bit clásico? Repasá amplitudes complejas, superposición, esfera de Bloch, regla de Born y fase relativa. ¿Qué información no aparece al medir solamente en Z? Música: Fase de Luz, Intellecta. #Intellecta #ComputaciónCuántica #Qubits #Física #Informática"
+  "caption": "¿Qué diferencia a un qubit de un bit clásico? Repasá amplitudes complejas, superposición, esfera de Bloch, regla de Born y fase relativa. ¿Qué información no aparece al medir solamente en Z? Música: Cyber March, iamoneabe. #Intellecta #ComputaciónCuántica #Qubits #Física #Informática",
+  "cover": "first video frame PNG explicitly uploaded and public covers verified on both",
+  "refactor_musical": {
+    "date": "2026-12-28",
+    "video_packets_preserved": true,
+    "original_voice_preserved": true,
+    "previous_publication": {
+      "published_date_ar": "2026-12-27",
+      "instagram": {
+        "url": "https://www.instagram.com/reel/Dhc4tjLvoLk/",
+        "id": "Dhc4tjLvoLk",
+        "verified": true,
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "submissions": 1,
+        "public_verified_at_ar": "2026-12-27T09:05:00-03:00 (aprox.)"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7723953513704770834",
+        "id": "7723953513704770834",
+        "verified": true,
+        "visibility": "Everyone",
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "submissions": 1,
+        "music_copyright": "No issues found",
+        "content_check": "No issues found after one retry; Everyone verified after review",
+        "created_at_ar": "2026-12-27T09:04:00-03:00 (precisión minuto)",
+        "public_verified_at_ar": "2026-12-27T09:05:00-03:00 (aprox.)"
+      },
+      "media": {
+        "filename": "EP060_Bit_y_Qubit_Bloch_v1.3.mp4",
+        "sha256": "b5fd601dd2d9631be1a92ea52e6b1286417d0c951f1879ffa68261c2eb2afc89",
+        "bytes": 2381306,
+        "duration_s": 72,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "fps": 30,
+        "frames": 2160
+      },
+      "music": {
+        "title": "Fase de Luz",
+        "author": "Intellecta",
+        "source": "original procedural",
+        "offset_s": 0,
+        "end_s": 72,
+        "sha256_mixed_bed": "51869d31133351fb5896970480b5a05f2b4d95bdb483d02dea066ae501e925d7"
+      },
+      "status": "retired during authorized musical refactor"
+    },
+    "qa": "PASS; same exact corrected master uploaded to both native platforms and private Drive"
+  }
 }
