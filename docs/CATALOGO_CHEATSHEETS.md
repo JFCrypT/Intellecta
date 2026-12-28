@@ -33,16 +33,16 @@
 | [CS025](../cheatsheets/CS025/) | Criptografía poscuántica | FIPS 203/204/205, roles, parámetros y migración | Cuatro láminas v1.1 publicadas y archivadas sin música; teoría posterior y QA final PASS, [recibo](../cheatsheets/CS025/PUBLICACION.json) |
 | [CS026](../cheatsheets/CS026/) | Programación GPU | CUDA, Python, fórmulas, tiempos y comandos reproducibles | Cinco láminas v1.1 aprobadas, teoría posterior PASS, QA final pendiente |
 
-| CS027 | LLM | Tokenización, predicción de tokens, atención y memoria de pesos | Ciclo prioritario 1; v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| CS028 | Embebidos | MCU/SBC, periféricos, ADC, código y flujo PCB | Ciclo prioritario 2; v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| CS029 | Agentes | Objetivos, estado, llamadas, coordinación y evaluación | Ciclo prioritario 3; v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| CS030 | CAD–impresión | Modelado, slicing, tolerancias y QA | Ciclo prioritario 4; v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| CS031 | Microchips | Proceso, escalas, resolución y estructuras | Ciclo prioritario 5; v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| CS032 | Robótica | Transformaciones, cinemática y Jacobiano | Ciclo prioritario 6; v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| CS033 | RAG | Pipeline, recuperación, citas y evaluación | Ciclo prioritario 7; v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| CS034 | Señales | Fasores, Lissajous y relaciones de frecuencia | Ciclo prioritario 8; v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| CS035 | Autenticación | Contraseñas, autenticación, certificados y handshake | Ciclo prioritario 9; v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| CS036 | Modulaciones | Modulación, constelaciones, bits/símbolo y errores | Ciclo prioritario 10; v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| CS027 | LLM | Tokenización, predicción de tokens, atención y memoria de pesos | Ciclo prioritario 1; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS028 | Embebidos | MCU/SBC, periféricos, ADC, código y flujo PCB | Ciclo prioritario 2; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS029 | Agentes | Objetivos, estado, llamadas, coordinación y evaluación | Ciclo prioritario 3; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS030 | CAD–impresión | Modelado, slicing, tolerancias y QA | Ciclo prioritario 4; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS031 | Microchips | Proceso, escalas, resolución y estructuras | Ciclo prioritario 5; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS032 | Robótica | Transformaciones, cinemática y Jacobiano | Ciclo prioritario 6; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS033 | RAG | Pipeline, recuperación, citas y evaluación | Ciclo prioritario 7; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS034 | Señales | Fasores, Lissajous y relaciones de frecuencia | Ciclo prioritario 8; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS035 | Autenticación | Contraseñas, autenticación, certificados y handshake | Ciclo prioritario 9; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS036 | Modulaciones | Modulación, constelaciones, bits/símbolo y errores | Ciclo prioritario 10; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
 
 ## Orden pendiente
 CS027 → CS028 → CS029 → CS030 → CS031 → CS032 → CS033 → CS034 → CS035 → CS036; después retomar CS010 → CS026 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.
