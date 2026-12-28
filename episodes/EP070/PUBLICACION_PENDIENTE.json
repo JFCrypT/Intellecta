@@ -1,0 +1,25 @@
+{
+  "id": "EP070",
+  "version": "v1.1",
+  "sha256": "512333640bc9c13a8025b1a0de7c7793ffe904c5a22ce345f39cf76acb09c0cf",
+  "bytes": 2891821,
+  "qa": "PASS",
+  "status": "PARTIAL_MIRROR_HOLD",
+  "tiktok": {
+    "status": "PUBLIC_VERIFIED",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724316029333130503",
+    "published_at_ar": "2026-12-28T08:31:00-03:00",
+    "precision": "minute"
+  },
+  "instagram": {
+    "status": "NOT_VERIFIED_PUBLIC",
+    "url": null,
+    "details": "Envío informó error; sesión cerrada tras intento de conciliación. Antes de otro envío comprobar si la pieza ya es pública."
+  },
+  "drive": {
+    "status": "PENDING_BOTH_PUBLIC",
+    "url": null
+  },
+  "next": "No nuevos envíos ni intentos de acceso hasta reanudación expresa. Sólo conciliar Instagram EP070; verificar ambos destinos, archivar y cerrar. No duplicar TikTok.",
+  "closure": false
+}

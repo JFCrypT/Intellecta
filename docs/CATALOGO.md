@@ -6,7 +6,7 @@
 
 ## Orden vigente: prioridad absoluta desde 27/12 23:14 AR
 
-El [plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099 / CS027–036 precede a todas las piezas pendientes del itinerario anterior, incluido GPU. Diez ciclos consecutivos, cada uno 3+1; ninguna pieza anterior antes de CS036 cerrada. Todos los fotogramas nuevos v1.0 entregados; aprobación visual conjunta pendiente. [Preproducción](PREPRODUCCION_PRIORITARIOS_20261227.md). Mantener aprobaciones anteriores y reanudar luego desde EP028.
+El [plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099 / CS027–036 precede a todas las piezas pendientes del itinerario anterior, incluido GPU. Diez ciclos consecutivos, cada uno 3+1; ninguna pieza anterior antes de CS036 cerrada. Todos los fotogramas v1.1 aprobados 28/12 00:40 AR; revisión teórica posterior PASS, producción/QA final por pieza. Publicación sin horario, sin romper espejo. [Preproducción](PREPRODUCCION_PRIORITARIOS_20261227.md). Mantener aprobaciones anteriores y reanudar luego desde EP028.
 
 ## Itinerario anterior (historial cerrado y cola suspendida)
 
@@ -110,35 +110,35 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP068](../episodes/EP068/) | Computación paralela | CUDA con Python | CuPy, Numba-CUDA, transferencia y kernel suma vectorial | v1.1 aprobado, teoría posterior PASS, QA final pendiente |
 | [EP069](../episodes/EP069/) | Computación paralela | Benchmark CPU y GPU | Producto matricial, sincronización, medidas externas y código reproducible | v1.1 aprobado, teoría posterior PASS con limitación GPU física, QA final pendiente |
 
-| EP070 | IA | Tokens y embeddings | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP071 | IA | Transformer y atención Q/K/V | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP072 | IA | Cuantización e inferencia | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP073 | Electrónica / embebidos | Arduino vs. ESP32 vs. Raspberry Pi | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP074 | Electrónica / embebidos | ADC, GPIO e interrupciones | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP075 | Electrónica / embebidos | Diseño PCB en KiCad | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP076 | IA | LLM vs. agente | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP077 | IA | Herramientas y ejecución | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP078 | IA | Agentes cooperativos y verificación | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP079 | Diseño / fabricación digital | FreeCAD y diseño paramétrico asistido por IA | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP080 | Diseño / fabricación digital | Slicing en OrcaSlicer | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP081 | Diseño / fabricación digital | Impresión, ajuste y tolerancias | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP082 | Electrónica | Silicio, oblea y fabricación | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP083 | Electrónica | Litografía DUV/EUV | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP084 | Electrónica | MOSFET planar, FinFET y GAAFET | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP085 | Control / robótica educativa | Cinemática directa | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP086 | Control / robótica educativa | Cinemática inversa | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP087 | Control / robótica educativa | Jacobiano y singularidades | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP088 | IA | Fragmentación, embeddings e indexación | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP089 | IA | Recuperación vectorial y similitud coseno | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP090 | IA | Agente RAG con fuentes y evaluación | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP091 | Matemática / señales | Complejos, Euler y fasores | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP092 | Matemática / señales | Figuras de Lissajous | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP093 | Matemática / señales | Pulsaciones y sonificación de sensores | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP094 | Criptografía / seguridad | Hashing, salt y Argon2id | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP095 | Criptografía / seguridad | Passkeys y WebAuthn | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP096 | Criptografía / seguridad | PKI, X.509 y TLS 1.3 | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP097 | Telecomunicaciones | ASK, FSK y PSK | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP098 | Telecomunicaciones | QPSK y 16-QAM | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | v1.0 fotogramas entregados; pendiente aprobación conjunta |
-| EP099 | Telecomunicaciones | BER: simulación con ruido | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | v1.0 fotogramas entregados; pendiente aprobación conjunta |
+| EP070 | IA | Tokens y embeddings | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 QA final PASS; TikTok público, Instagram pendiente; no cerrado |
+| EP071 | IA | Transformer y atención Q/K/V | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 aprobada; QA teórica PASS, voz verificada, montaje y QA audiovisual en curso |
+| EP072 | IA | Cuantización e inferencia | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP073 | Electrónica / embebidos | Arduino vs. ESP32 vs. Raspberry Pi | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP074 | Electrónica / embebidos | ADC, GPIO e interrupciones | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP075 | Electrónica / embebidos | Diseño PCB en KiCad | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP076 | IA | LLM vs. agente | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP077 | IA | Herramientas y ejecución | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP078 | IA | Agentes cooperativos y verificación | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP079 | Diseño / fabricación digital | FreeCAD y diseño paramétrico asistido por IA | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP080 | Diseño / fabricación digital | Slicing en OrcaSlicer | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP081 | Diseño / fabricación digital | Impresión, ajuste y tolerancias | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP082 | Electrónica | Silicio, oblea y fabricación | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP083 | Electrónica | Litografía DUV/EUV | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP084 | Electrónica | MOSFET planar, FinFET y GAAFET | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP085 | Control / robótica educativa | Cinemática directa | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP086 | Control / robótica educativa | Cinemática inversa | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP087 | Control / robótica educativa | Jacobiano y singularidades | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP088 | IA | Fragmentación, embeddings e indexación | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP089 | IA | Recuperación vectorial y similitud coseno | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP090 | IA | Agente RAG con fuentes y evaluación | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP091 | Matemática / señales | Complejos, Euler y fasores | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP092 | Matemática / señales | Figuras de Lissajous | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP093 | Matemática / señales | Pulsaciones y sonificación de sensores | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP094 | Criptografía / seguridad | Hashing, salt y Argon2id | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP095 | Criptografía / seguridad | Passkeys y WebAuthn | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP096 | Criptografía / seguridad | PKI, X.509 y TLS 1.3 | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP097 | Telecomunicaciones | ASK, FSK y PSK | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP098 | Telecomunicaciones | QPSK y 16-QAM | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
+| EP099 | Telecomunicaciones | BER: simulación con ruido | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
 
 Los ciclos v3.0, FEM v1.0, autovalores/cónicas v1.1 y linealización v1.0 se producen en su turno con QA final. Para modificaciones materiales de la versión aprobada, volver a presentar fotogramas. [Catálogo gráfico](CATALOGO_CHEATSHEETS.md), [publicaciones](PUBLICACIONES.md), [estado](ESTADO.md). No usar secuencias antiguas de la bitácora como cola.
