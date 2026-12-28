@@ -1,0 +1,43 @@
+{
+  "gradient_component_checks": 240,
+  "max_finite_difference_error": 2.9950438743698697e-15,
+  "rms_random_vectors": 500,
+  "max_rms_error": 4.440892098500626e-16,
+  "train_steps": 1000,
+  "w32": [
+    6.2446722984313965,
+    -6.2446722984313965
+  ],
+  "x": [
+    0.813,
+    0.237
+  ],
+  "qx": [
+    81,
+    24
+  ],
+  "qw": [
+    127,
+    -127
+  ],
+  "acc": 7239,
+  "z": 3.5969312438964844,
+  "zq": 3.559463210105896,
+  "p": 0.9733234420496649,
+  "pq": 0.9723331409360775,
+  "acc_bound": 32258,
+  "exhaustive_integer_cases": 65025,
+  "quantization_boundary_counterexample": {
+    "x": [
+      0.501,
+      0.504
+    ],
+    "q": [
+      50,
+      50
+    ],
+    "fp": "Y",
+    "quantized_tie": "X"
+  },
+  "manifest_frames": 7
+}

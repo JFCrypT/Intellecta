@@ -1,6 +1,6 @@
 # Catálogo de videos e itinerario de producción
 
-**Plan:** 98 lugares de video (39 publicados, 59 pendientes; EP046 retenido por duplicación potencial al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
+**Plan:** 98 lugares de video (39 publicados, 59 pendientes; EP046 reemplazado por TinyML v1.1 aprobado al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
 **Ciclo GPU aprobado, ahora suspendido hasta cerrar los diez prioritarios:** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. EP067 v1.0, EP068/EP069/CS026 v1.1 aprobados 27/12 17:07 AR; [auditoría teórica posterior PASS](REVISION_POST_APROBACION_GPU_20261227.md) con limitación GPU física. QA final pendiente. No usar anteriores.
 
@@ -10,7 +10,7 @@ El [plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099 / CS027–036 pr
 
 ## Itinerario anterior (historial cerrado y cola suspendida)
 
-[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. Orden actualizado expresamente por José: ciclo de linealización después de FEM y antes de ICS; computación cuántica antes de ICS según actualización del 27/12 a las 01:14 AR. Desde 27/12 08:35 AR: EP063 dentro de cuántica, luego poscuántica y después ICS. El orden histórico se conserva para retomarlo tras el bloque prioritario; EP046 retenido para evitar repetir ML-KEM.
+[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. Orden actualizado expresamente por José: ciclo de linealización después de FEM y antes de ICS; computación cuántica antes de ICS según actualización del 27/12 a las 01:14 AR. Desde 27/12 08:35 AR: EP063 dentro de cuántica, luego poscuántica y después ICS. El orden histórico se conserva para retomarlo tras el bloque prioritario; EP046 sustituido por TinyML, sin repetir ML-KEM.
 
 Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013, EP037, EP012 y los CS ya archivados. Los ciclos posteriores son:
 
@@ -32,7 +32,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 12 | EP015 P vs. NP → EP016 Conjetura de Hodge → EP017 Yang–Mills y salto de masa | CS013 | En espera de turno |
 | 13 | EP018 Conjetura de Poincaré → EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda → EP034 Álgebra de bloques y reducción de diagramas | CS014 | En espera de turno |
 | 14 | EP033 Modelos de sistemas de primer y segundo orden → EP043 Bode y márgenes de estabilidad → EP044 BJT: modelos de pequeña señal | CS015 | En espera de turno |
-| 15 | EP045 Transformada Z y control digital → EP046 lugar retenido (ML-KEM duplicado por EP064; reemplazo a definir) → EP047 MOSFET: modelos de pequeña señal | CS016 | En espera de turno |
+| 15 | EP045 Transformada Z y control digital → EP046 TinyML: IA sin Internet en un ESP32-S3 → EP047 MOSFET: modelos de pequeña señal | CS016 | En espera de turno |
 | 16 | EP048 Rectángulos vs trapecios → EP049 Regla de Simpson 1/3 → EP050 Integración digital en Arduino | CS020 | En espera de turno |
 | 17 | EP054 Autovalores y autovectores: interpretación geométrica → EP055 Cálculo de autovalores y autovectores → EP056 Rotación de cónicas por autovectores | CS022 | En espera de turno |
 
@@ -85,7 +85,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP043](../episodes/EP043/) | Control | Bode y márgenes de estabilidad | Frecuencia, ganancia y fase, cruce, márgenes, ejemplo con respuesta dinámica | Fotogramas aprobados; producción final y QA pendientes |
 | [EP044](../episodes/EP044/) | Electrónica | BJT: modelos de pequeña señal | Polarización DC, punto Q, equivalente incremental, emisor/base/colector común, parámetros; ejemplos complementarios a CS015 | Fotogramas aprobados; producción final y QA pendientes |
 | [EP045](../episodes/EP045/) | Control / matemática | Transformada Z y control digital | Señales discretas, dominio z, polos y ejemplo de sistema muestreado | Fotogramas aprobados; producción final y QA pendientes |
-| [EP046](../episodes/EP046/) | Criptografía | ML-KEM | Tema duplicado por nuevo EP064 prioritario | Retenido; reemplazo temático futuro a definir, no producir ni publicar duplicado |
+| [EP046](../episodes/EP046/produccion/tinyml_v1_1/) | IA embebida | TinyML: IA sin Internet en un ESP32-S3 | IMU externa conceptual, RMS, entrenamiento sintético, cuantización INT8, C++ y límites | v1.1 aprobada 28/12 11:46 AR; auditoría posterior PASS, QA final pendiente; turno 14/01 12:30 |
 | [EP047](../episodes/EP047/) | Electrónica | MOSFET: modelos de pequeña señal | Punto Q, modelo incremental Norton/Thévenin, fuente/puerta/drenador común y parámetros; complemento a CS016 | Fotogramas aprobados; producción final y QA pendientes |
 | [EP048](../episodes/EP048/) | Cálculo numérico | Rectángulos vs trapecios | Misma función, paso y valor exacto; áreas, error simple/compuesto y costo | Fotogramas aprobados; producción final y QA pendientes |
 | [EP049](../episodes/EP049/) | Cálculo numérico | Regla de Simpson 1/3 | Interpolación cuadrática, pesos 1-4-1, n par/equidistante, comparación de precisión | Fotogramas aprobados; producción final y QA pendientes |

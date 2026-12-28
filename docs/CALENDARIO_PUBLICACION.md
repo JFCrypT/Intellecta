@@ -19,7 +19,7 @@ Un ciclo completo por día: videos a las 09:00, 12:30 y 18:30 AR; ficha a las 21
 
 ## Cola original reprogramada tras cierre prioritario
 
-Mismos horarios, objetivo 07/01–16/01. EP046 en propuesta de reemplazo TinyML, no aprobación visual ni producción final todavía.
+Mismos horarios, objetivo 07/01–16/01. EP046 reemplazado por TinyML v1.1, aprobado 28/12 11:46 AR, auditoría posterior PASS; QA final pendiente.
 
 | Fecha AR | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Mismos horarios, objetivo 07/01–16/01. EP046 en propuesta de reemplazo TinyML,
 | 11/01 | Problemas abiertos | EP015 | EP016 | EP017 | CS013 |
 | 12/01 | Matemática y circuitos | EP018 | EP031 | EP034 | CS014 |
 | 13/01 | Control y electrónica | EP033 | EP043 | EP044 | CS015 |
-| 14/01 | Control digital y electrónica | EP045 | EP046 (retenido, TinyML en propuesta visual) | EP047 | CS016 |
+| 14/01 | Control digital y electrónica | EP045 | EP046 TinyML (v1.1 aprobada) | EP047 | CS016 |
 | 15/01 | Integración numérica | EP048 | EP049 | EP050 | CS020 |
 | 16/01 | Autovalores y autovectores | EP054 | EP055 | EP056 | CS022 |
 
@@ -104,7 +104,7 @@ Temas y versiones: [videos](CATALOGO.md) · [fichas](CATALOGO_CHEATSHEETS.md). L
 - Revisar datos nativos a las 24 y 72 horas por pieza (vistas, retención, guardados, compartidos, seguidores cuando estén disponibles); ajustar horario común cada tres días si evidencia suficiente, registrar cambios sin alterar secuencia. Si se atrasa, comunicar revisión de fecha; no sacrificar rigor ni superar tres publicaciones diarias por red, salvo autorización explícita de José para 26, 27 y 28/12.
 - Mantener QA y aprobaciones vigentes, música synthwave para videos y carruseles silenciosos. No alterar publicaciones anteriores.
 
-Al finalizar los 134 lugares del plan (incluido el reemplazo de EP046 una vez definido y aprobado), informar al propietario, enlaces y bloque de comandos pull. Continuar con nueva etapa solo después de aprobar los fotogramas correspondientes.
+Al finalizar los 134 lugares del plan (incluido EP046 TinyML v1.1 aprobado), informar al propietario, enlaces y bloque de comandos pull. Continuar con nueva etapa solo después de aprobar los fotogramas correspondientes.
 
 **27/12 08:23 AR:** EP060 v1.1 retenido por solicitud de incorporación de esfera de Bloch. No publicar hasta aprobación visual y QA final de la revisión. Se conserva orden cuántica→ICS y horarios objetivo condicionados al cierre anterior, sin saltos ni publicaciones duplicadas.
 

@@ -1,0 +1,534 @@
+{
+  "episode": "EP046",
+  "version": "TinyML-v1.1-propuesta",
+  "status": "PENDING_VISUAL_APPROVAL",
+  "scenes": [
+    {
+      "title": "¿IA sin Internet en un ESP32?",
+      "definition": "TinyML lleva la inferencia de modelos pequeños a microcontroladores.",
+      "formula": "",
+      "application": "Ejemplo: clasificar una ventana de gesto ya segmentada en X o Y usando una IMU externa.",
+      "voice": "¿Puede un ESP32 detectar un gesto sin conectarse a Internet? TinyML ejecuta modelos entrenados directamente en microcontroladores. En este ejemplo didáctico, una ventana de gesto ya segmentada llega desde una unidad inercial externa al ESP treinta y dos S tres. Solo clasificamos el eje predominante X o Y."
+    },
+    {
+      "title": "Del gesto a los números",
+      "definition": "Restamos la media y usamos el valor RMS de cada eje, normalizado por g₀.",
+      "formula": "x_j=\\frac{1}{g_0}\\sqrt{\\frac{1}{N}\\sum_{k=1}^{N}(a_{j,k}-\\bar a_j)^2}",
+      "application": "Datos sintéticos: x=(0,813; 0,237). Ventana ya segmentada; no identifica reposo.",
+      "voice": "Para distinguir el eje predominante calculamos el valor eficaz de la aceleración de cada eje después de retirar su media y normalizamos por la gravedad estándar. Con cuatro muestras sintéticas de una ventana ya delimitada obtenemos cero coma ochocientos trece y cero coma doscientos treinta y siete. No intentamos distinguir reposo ni otros gestos."
+    },
+    {
+      "title": "Entrenar fuera del dispositivo",
+      "definition": "Una neurona logística aprende a separar dos clases con muestras etiquetadas.",
+      "formula": "p_X=\\sigma(\\mathbf{w}^{\\mathsf{T}}\\mathbf{x}),\\quad \\sigma(z)=\\frac{1}{1+e^{-z}}",
+      "application": "8 ejemplos separables; 1.000 pasos de gradiente. No implica un óptimo finito.",
+      "voice": "El entrenamiento ocurre en una computadora. Usamos ocho muestras sintéticas y una neurona logística sin sesgo. Con mil iteraciones de descenso por gradiente aprendemos los pesos. La línea divisoria separa ambas clases. En datos separables sin regularización estos pasos no representan un óptimo finito."
+    },
+    {
+      "title": "Cuantizar a enteros INT8",
+      "definition": "Representamos pesos y entradas mediante enteros y escalas positivas.",
+      "formula": "q=\\operatorname{clip}(\\operatorname{round}(r/s),-127,127)",
+      "application": "Caso simétrico didáctico con punto cero igual a 0. Pesos: 8 bytes FP32 frente a 2 en INT8.",
+      "voice": "Para desplegar el modelo cuantizamos pesos y entradas con escalas positivas. En este caso simétrico el punto cero vale cero. Los dos pesos ocupan ocho bytes en flotante de treinta y dos bits y dos bytes en enteros de ocho bits. Las escalas también ocupan memoria."
+    },
+    {
+      "title": "Inferencia entera en la MCU",
+      "definition": "Los productos INT8 se acumulan en INT32; el signo decide la clase.",
+      "formula": "A=\\sum_i q_{w,i}q_{x,i}=127\\cdot81-127\\cdot24=7239",
+      "application": "Logit reconstruido: s_w·s_x·A ≈ 3,559. Con umbral 0 corresponde a X.",
+      "voice": "Multiplicamos los pesos enteros por las entradas enteras y acumulamos en treinta y dos bits. El resultado es siete mil doscientos treinta y nueve. Como las escalas son positivas y el sesgo cero, basta el signo del acumulador para elegir el eje X."
+    },
+    {
+      "title": "Lo programamos en C++",
+      "definition": "El núcleo de clasificación usa dos multiplicaciones, resta y comparación.",
+      "formula": "A\\geq 0\\Rightarrow X,\\quad A<0\\Rightarrow Y",
+      "application": "Entrada ya cuantizada. Núcleo probado en CPU con 65.025 combinaciones; no firmware probado en placa.",
+      "voice": "Este fragmento de C más más implementa la inferencia para las características ya cuantizadas. No hace falta ejecutar la sigmoide para decidir entre las dos clases. El núcleo fue comprobado en la computadora, no en una placa física."
+    },
+    {
+      "title": "¿Qué cambia al cuantizar?",
+      "definition": "Comparamos un ejemplo no incluido en las ocho muestras de entrenamiento.",
+      "formula": "z_{\\mathrm{FP32}}\\approx3{,}597,\\quad z_{\\mathrm{INT8}}\\approx3{,}559",
+      "application": "Ambos clasifican X. Cerca del umbral puede cambiar la clase. Sin validación real en placa.",
+      "voice": "En la muestra no usada para entrenar, la puntuación sigmoide pasa de noventa y siete coma treinta y dos a noventa y siete coma veintitrés por ciento. Ambos predicen X. Cerca del umbral puede cambiar la clase. Es una demostración matemática, no una medición de exactitud, consumo o latencia en placa."
+    }
+  ],
+  "frames": [
+    {
+      "scene": 1,
+      "file": "EP046_TinyML_v1.1_01.png",
+      "sha256": "cf8dca2ab1915e99527fcc575af1e98edb291e8046aea04501a7a10ea8aea6d4",
+      "report": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "application": {
+          "font_px": 43,
+          "lines": 3,
+          "box": [
+            90,
+            1470,
+            934,
+            1698
+          ]
+        }
+      }
+    },
+    {
+      "scene": 2,
+      "file": "EP046_TinyML_v1.1_02.png",
+      "sha256": "ae5ec0d83432e2c5278a9a7dc4141dfe37c917995180e9ad7c2b94d371698c0f",
+      "report": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.578,
+          "size": [
+            434,
+            115
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "scene": 3,
+      "file": "EP046_TinyML_v1.1_03.png",
+      "sha256": "1a8ac834c7e582d698bea394a7ffc542168dd2e646c62bb1376e0826562056ff",
+      "report": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            843,
+            90
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "scene": 4,
+      "file": "EP046_TinyML_v1.1_04.png",
+      "sha256": "f7cddae969ea50ff1ce6182daa3d0adc2ea31dc17cab0a72821d0ca4144d8ee4",
+      "report": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.858,
+          "size": [
+            853,
+            55
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "scene": 5,
+      "file": "EP046_TinyML_v1.1_05.png",
+      "sha256": "3c3774fa126d6b671d70f115575e01f3a69c79b3b494de3ce5f8907087f86205",
+      "report": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.649,
+          "size": [
+            853,
+            84
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "scene": 6,
+      "file": "EP046_TinyML_v1.1_06.png",
+      "sha256": "0b6a5196fc7dcedc7140a0e8ab863a85e58f66119e61fee0e0a817d1c759a031",
+      "report": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            673,
+            56
+          ]
+        },
+        "application": {
+          "font_px": 32,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    },
+    {
+      "scene": 7,
+      "file": "EP046_TinyML_v1.1_07.png",
+      "sha256": "cd5981c3cf7ffd7112750afb9282750a63a9d052b8b2a46adbc6623990d7e06c",
+      "report": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.943,
+          "size": [
+            853,
+            56
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      }
+    }
+  ]
+}

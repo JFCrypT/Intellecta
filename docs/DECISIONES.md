@@ -1,6 +1,6 @@
 # Decisiones vigentes del propietario
 
-Corte: 27/12/2026, 23:14 AR. Este archivo resume únicamente decisiones en vigor. [Bitácora](BITACORA.md) contiene acontecimientos e investigación histórica.
+Corte: 28/12/2026, 11:46 AR. Este archivo resume únicamente decisiones en vigor. [Bitácora](BITACORA.md) contiene acontecimientos e investigación histórica.
 
 | Ámbito | Decisión actual |
 |---|---|
@@ -15,6 +15,7 @@ Corte: 27/12/2026, 23:14 AR. Este archivo resume únicamente decisiones en vigor
 | QA | Aprobación visual previa por versión; QA final autónomo con fuentes fiables, material estudiado cuando aplica, pruebas teóricas/prácticas y audiovisuales. No pedir aprobación rutinaria después de la visual. |
 | Diseño didáctico | Títulos, definiciones, fórmulas, ejemplos y código central donde corresponde; diferencias precisas, esquemas legibles, hook/rehook sin engaño y estructura adaptable gancho → problema/definición → solución/ejemplo → cierre útil; respetar piezas y aprobaciones previas; no mencionar cátedra o institución. |
 | Prioridad absoluta | 27/12 23:14 AR: [10 ciclos prioritarios](PLAN_PRIORITARIO_20261227.md) EP070–099/CS027–036, 40 piezas consecutivas sin intercalar cola anterior, incluido GPU. Tras CS036 retomar EP028 y orden previo. Aprobación temática no visual. |
+| Reemplazo EP046 | TinyML: IA sin Internet en un ESP32-S3, v1.1 aprobada por José 28/12 11:46 AR. Auditoría posterior PASS. Preservar ML-KEM histórico, no publicar duplicado de EP064; usar fuente activa en episodes/EP046/produccion/tinyml_v1_1. Turno 14/01 12:30 AR tras cierre de prioritarios. |
 | Cadencia y orden | Tres videos + una ficha; linealización después de FEM y computación cuántica antes de ICS por indicación del propietario del 27/12, 01:14 AR; resto en orden. Producción final secuencial hasta QA y respaldo privado; distribución desacoplada con reserva móvil ordinaria de 4–8 piezas; durante prioritarios producción continua, reserva privada si publicación bloqueada. Plan 98 videos/36 CS (134 lugares); EP029 descartado temporalmente. |
 | Calendario | Fechas anteriores desplazadas. Prioritarios EP070–099/CS027–036: Un ciclo completo por día: videos a las 09:00, 12:30 y 18:30 AR; ficha a las 21:30 AR, del 28/12/2026 al 06/01/2027. Publicar en orden tras QA PASS y respaldo, con espejo precedente verificado y archivado; si hay bloqueo, desplazar calendario sin agrupar. Luego retomar cola anterior desde el 07/01, condicionado al cierre. Mandato 28/12 11:16. Revisar cada tres días; [calendario](CALENDARIO_PUBLICACION.md). |
 | Aprobaciones pendientes | V3.0, FEM v1.0 y autovalores/cónicas v1.1 aprobados para su turno; no reinterpretar versiones descartadas como vigentes. Linealización v1.0 (EP057–059, CS023) aprobada visualmente 26/12 09:24 AR. Cuántica v1.1 (EP060–062, CS024) aprobada a las 09:43 AR, con corrección de gancho EP060 y resto intacto. |
