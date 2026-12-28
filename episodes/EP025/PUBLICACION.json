@@ -2,34 +2,31 @@
   "episode": "EP025",
   "version": "v3.1",
   "status": "closed",
-  "published_date_ar": "2026-12-27",
+  "published_date_ar": "2026-12-28",
   "scheduled_at_ar": "2026-12-27T18:30:00-03:00",
   "instagram": {
-    "url": "https://www.instagram.com/reel/Dhd5x49PEES/",
-    "id": "Dhd5x49PEES",
+    "url": "https://www.instagram.com/intellecta.knowledge/reel/Dhgpa1cgZ1H/",
+    "id": "Dhgpa1cgZ1H",
     "verified": true,
-    "ai_label": true,
+    "ai_label": null,
     "account": "@intellecta.knowledge",
-    "submissions": 1,
-    "public_verified_at_ar": "2026-12-27T18:35:00-03:00 (aprox.)"
+    "submissions": 1
   },
   "tiktok": {
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724100087684615431",
-    "id": "7724100087684615431",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724495815896550662",
+    "id": "7724495815896550662",
     "verified": true,
     "visibility": "Everyone",
     "ai_label": true,
     "account": "@intellecta.knowledge",
     "submissions": 1,
     "music_copyright": "No issues found",
-    "content_check": "No issues found after one Retry; Everyone verified after review",
-    "created_at_ar": "2026-12-27T18:33:00-03:00 (precisión minuto)",
-    "public_verified_at_ar": "2026-12-27T18:35:00-03:00 (aprox.)"
+    "content_check": "Everyone verified after review"
   },
   "media": {
     "filename": "EP025_FINAL_v3.1.mp4",
-    "sha256": "d810b7861d5456d3e7198f7428fbcae1cd4a7fddcd53f63643c8a2cbd9aa05d7",
-    "bytes": 2350729,
+    "sha256": "1821d3ceb62105d38a730fb41df91f01fb29967b8f51073eb8dae74f9fde5853",
+    "bytes": 2364766,
     "duration_s": 68.06666666666666,
     "dimensions": [
       1080,
@@ -43,19 +40,72 @@
     "private": true,
     "size_sha256_match": true,
     "individual_archive": true,
-    "index_count": 117,
-    "url": "https://drive.google.com/file/d/1gSsqGNFyvc51h6pfgXuUvD8RPpVVVPpj/view",
-    "folder_id": "1jzDQ9UdH7sXlxkcpx6X6d8yOY2qf0sx5"
+    "updated_in_place": true
   },
   "buffer": false,
   "music": {
-    "title": "Señal de Horizonte",
-    "author": "Intellecta",
-    "source": "original procedural",
-    "offset_s": 0,
-    "end_s": 68.06666666666666,
-    "sha256_mixed_bed": "778292043bf9127a907b700e5fde24f43d02dc7aa3bdc2c22c5a3d36ec90fe10"
+    "title": "Drama",
+    "author": "HoliznaCC0",
+    "source": "https://opengameart.org/content/retro-wave-collection",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "offset_s": 112,
+    "end_s": 180.06666666666666
   },
   "theoretical_post_approval": "PASS",
-  "caption": "¿Cómo se controla un proceso industrial sin intervención constante?\n\nUn ICS mide, controla y supervisa procesos físicos. Del sensor al PLC, la válvula y el tanque: mirá cómo se cierra el lazo, qué distingue PLC, RTU, DCS, SCADA y HMI, y cómo el modelo Purdue organiza las funciones desde campo hasta empresa.\n\n¿Cuál de estas capas conocés mejor? Guardalo para repasar automatización industrial.\n\nMúsica: Señal de Horizonte, Intellecta\n\n#Intellecta #AutomatizaciónIndustrial #ICS #PLC #SistemasDeControl"
+  "caption": "¿Cómo se controla un proceso industrial sin intervención constante?\n\nUn ICS mide, controla y supervisa procesos físicos. Del sensor al PLC, la válvula y el tanque: mirá cómo se cierra el lazo, qué distingue PLC, RTU, DCS, SCADA y HMI, y cómo el modelo Purdue organiza las funciones desde campo hasta empresa.\n\n¿Cuál de estas capas conocés mejor? Guardalo para repasar automatización industrial.\n\nMúsica: Drama, HoliznaCC0.\n\n#Intellecta #AutomatizaciónIndustrial #ICS #PLC #SistemasDeControl",
+  "cover": "first video frame PNG explicitly uploaded and public covers verified on both",
+  "refactor_musical": {
+    "date": "2026-12-28",
+    "video_packets_preserved": true,
+    "original_voice_preserved": true,
+    "previous_publication": {
+      "published_date_ar": "2026-12-27",
+      "instagram": {
+        "url": "https://www.instagram.com/reel/Dhd5x49PEES/",
+        "id": "Dhd5x49PEES",
+        "verified": true,
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "submissions": 1,
+        "public_verified_at_ar": "2026-12-27T18:35:00-03:00 (aprox.)"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724100087684615431",
+        "id": "7724100087684615431",
+        "verified": true,
+        "visibility": "Everyone",
+        "ai_label": true,
+        "account": "@intellecta.knowledge",
+        "submissions": 1,
+        "music_copyright": "No issues found",
+        "content_check": "No issues found after one Retry; Everyone verified after review",
+        "created_at_ar": "2026-12-27T18:33:00-03:00 (precisión minuto)",
+        "public_verified_at_ar": "2026-12-27T18:35:00-03:00 (aprox.)"
+      },
+      "media": {
+        "filename": "EP025_FINAL_v3.1.mp4",
+        "sha256": "d810b7861d5456d3e7198f7428fbcae1cd4a7fddcd53f63643c8a2cbd9aa05d7",
+        "bytes": 2350729,
+        "duration_s": 68.06666666666666,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "fps": 30,
+        "frames": 2042
+      },
+      "music": {
+        "title": "Señal de Horizonte",
+        "author": "Intellecta",
+        "source": "original procedural",
+        "offset_s": 0,
+        "end_s": 68.06666666666666,
+        "sha256_mixed_bed": "778292043bf9127a907b700e5fde24f43d02dc7aa3bdc2c22c5a3d36ec90fe10"
+      },
+      "status": "retired during authorized musical refactor"
+    },
+    "user_music_approval": "Drama explicitly approved for EP052 and EP025 on 28/12",
+    "qa": "PASS; same exact corrected master uploaded to both native platforms and private Drive"
+  },
+  "post_count_each_including_welcome": 52
 }

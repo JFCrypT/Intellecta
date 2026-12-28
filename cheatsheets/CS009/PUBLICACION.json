@@ -5,7 +5,7 @@
   "cantidad": 6,
   "qa_final": "PASS; 6/6 SHA-256 y tamaños exactos, 411 verificaciones independientes, teoría post-aprobación PASS y concordancia directa de cátedra documentada",
   "publisher": "Meta Business Suite / TikTok Studio",
-  "fecha_ar": "2026-12-27",
+  "fecha_ar": "2026-12-28",
   "scheduled_at_ar": "2026-12-27T21:30:00-03:00",
   "musica": false,
   "ai_generated": {
@@ -17,25 +17,20 @@
   "instagram": {
     "status": "published",
     "verified": true,
-    "url": "https://www.instagram.com/p/DheNtnyRahu/",
+    "url": "https://www.instagram.com/intellecta.knowledge/p/DhgqdKYB04-/",
     "submissions": 1,
-    "public_verified_at_ar": "2026-12-27T21:29:00-03:00 (aprox.)",
-    "verification": "MBS Publish una vez, perfil nativo 55 posts incl. bienvenida, caption espejo y seis páginas verificadas por img_index 1–6. Etiqueta IA no expuesta; no Boost ni música."
+    "verification": "Profile 55 posts; exact caption and six numbered images."
   },
   "tiktok": {
     "status": "published",
     "verified": true,
-    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724144979790138625",
+    "url": "https://www.tiktok.com/@intellecta.knowledge/photo/7724498068674071826",
     "submissions": 1,
-    "created_at_ar": "2026-12-27T21:27:00-03:00 (precisión minuto del sitio)",
-    "public_verified_at_ar": "2026-12-27T21:29:00-03:00 (aprox.)",
-    "verification": "Studio Everyone tras revisión, 55 posts incl. bienvenida, seis fotos cargadas en orden, etiqueta IA activada, sin selección de sonido, caption espejo."
+    "verification": "Everyone; six original photos in order; AI label; no sound added."
   },
   "drive": {
     "estado": "archivado",
-    "folder_id": "15_fdTZGzPIBPeYWB-6jwU9yTJXgNfI_R",
-    "url": "https://drive.google.com/drive/folders/15_fdTZGzPIBPeYWB-6jwU9yTJXgNfI_R",
-    "verificacion": "6/6 SHA-256, bytes, carpeta privada y propietario único verificados; índice 125/125."
+    "verificacion": "6/6 original SHA-256 and bytes; private folder preserved; index updated."
   },
   "archivos": [
     {
@@ -80,5 +75,30 @@
       "drive_id": "1Haxt98dfa7EuogVSj-kdc3OHg42yq9v9",
       "drive_url": "https://drive.google.com/file/d/1Haxt98dfa7EuogVSj-kdc3OHg42yq9v9/view?usp=drivesdk"
     }
-  ]
+  ],
+  "refactor_musical": {
+    "date": "2026-12-28",
+    "previous_publication": {
+      "fecha_ar": "2026-12-27",
+      "instagram": {
+        "status": "published",
+        "verified": true,
+        "url": "https://www.instagram.com/p/DheNtnyRahu/",
+        "submissions": 1,
+        "public_verified_at_ar": "2026-12-27T21:29:00-03:00 (aprox.)",
+        "verification": "MBS Publish una vez, perfil nativo 55 posts incl. bienvenida, caption espejo y seis páginas verificadas por img_index 1–6. Etiqueta IA no expuesta; no Boost ni música."
+      },
+      "tiktok": {
+        "status": "published",
+        "verified": true,
+        "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724144979790138625",
+        "submissions": 1,
+        "created_at_ar": "2026-12-27T21:27:00-03:00 (precisión minuto del sitio)",
+        "public_verified_at_ar": "2026-12-27T21:29:00-03:00 (aprox.)",
+        "verification": "Studio Everyone tras revisión, 55 posts incl. bienvenida, seis fotos cargadas en orden, etiqueta IA activada, sin selección de sonido, caption espejo."
+      }
+    },
+    "preserved_png": true,
+    "reason": "restore original order after video music refactor"
+  }
 }
