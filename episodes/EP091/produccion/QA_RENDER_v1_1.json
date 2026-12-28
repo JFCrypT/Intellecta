@@ -1,0 +1,411 @@
+{
+  "status": "APPROVED_EXACT",
+  "episode": "EP091",
+  "frames": [
+    {
+      "id": "EP091",
+      "scene": 1,
+      "title": "Un número, dos componentes",
+      "file": "EP091_v1.0_01.png",
+      "sha256": "d0e39b7c4edede66f4c7bedbd7530b0dd77c352857873d723f302ab9dc8df280",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            614,
+            73
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP091_v1.0_01.png",
+      "original_sha256": "d0e39b7c4edede66f4c7bedbd7530b0dd77c352857873d723f302ab9dc8df280",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "EP091",
+      "scene": 2,
+      "title": "La forma polar",
+      "file": "EP091_v1.1_02.png",
+      "sha256": "3455faeab3b85aa15ae57436e59c21d604a1918a9f11c4877ac99252ced23451",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            725,
+            88
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP091_v1.0_02.png",
+      "original_sha256": "83563ae5f3ea97907c6e654aba0ec641f95ba366d540d76d781febe7610cb692",
+      "changed": true,
+      "frame_version": "v1.1",
+      "audit": "MATIZ",
+      "resolution": "Añadir en definición «Para z≠0, la fase es el ángulo desde el eje real»."
+    },
+    {
+      "id": "EP091",
+      "scene": 3,
+      "title": "La identidad de Euler",
+      "file": "EP091_v1.0_03.png",
+      "sha256": "80b7cf59027240a973d734d8db98eaa08be75f5e9fb255c7b9210120beb174bd",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            562,
+            73
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP091_v1.0_03.png",
+      "original_sha256": "80b7cf59027240a973d734d8db98eaa08be75f5e9fb255c7b9210120beb174bd",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "EP091",
+      "scene": 4,
+      "title": "De rotación a sinusoide",
+      "file": "EP091_v1.0_04.png",
+      "sha256": "9fd820627c783c08dfb5768202024c6f87244b122ea8d625fc59b8f019a7f9bc",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            598,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 1,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP091_v1.0_04.png",
+      "original_sha256": "9fd820627c783c08dfb5768202024c6f87244b122ea8d625fc59b8f019a7f9bc",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "EP091",
+      "scene": 5,
+      "title": "El fasor simplifica el cálculo",
+      "file": "EP091_v1.1_05.png",
+      "sha256": "8704047684033051e0d929da8f96648a06f6fb05a02c7afe494ec077e0b7f8fe",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            256,
+            65
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP091_v1.0_05.png",
+      "original_sha256": "872cd66439984cd72fa93be78f2af713e26aba4ff91db0e730587d2816fd441e",
+      "changed": true,
+      "frame_version": "v1.1",
+      "audit": "CORRECCION_MATERIAL",
+      "resolution": "Pie gráfico «3 + 4j: módulo 5, fase 53,13°»; aplicación «Amplitud pico: 3 con fase 0° + 4 con fase 90° → módulo 5, fase 53,13°»."
+    }
+  ]
+}

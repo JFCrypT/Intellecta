@@ -1,0 +1,2 @@
+¿Cómo consulta una IA documentos sin reentrenarse? RAG, fragmentación, embeddings e índices, con un ejemplo reproducible. ¿Qué documentos organizarías primero? #Intellecta #RAG #IA #Embeddings #Python
+Música: Memoria Indexada — Intellecta.

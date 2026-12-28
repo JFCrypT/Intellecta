@@ -1,0 +1,15 @@
+{
+  "status": "PASS_POST_APROBACION_TEORICA",
+  "ep": "EP090",
+  "approved_png_sha_pixel_exact": 5,
+  "scene_content_dynamic": 5,
+  "scope": "QA teórica; no audio/video final ni publicación.",
+  "fact_table_cases": 5,
+  "code_exact_executed": true,
+  "correct_citations": [
+    "D1",
+    "D2",
+    "D3"
+  ],
+  "limit": "Regla de decisión sintética; no retrieval real, generación ni benchmark LLM."
+}

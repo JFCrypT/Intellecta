@@ -1,0 +1,87 @@
+{
+  "episode": "EP080",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Cómo entiende una pieza la impresora?",
+      "definition": "Un slicer convierte el modelo en capas y trayectorias de fabricación.",
+      "formula": "",
+      "application": "La malla describe la forma; el G-code da instrucciones al equipo compatible.",
+      "diagram": "pipeline",
+      "voiceover": "OrcaSlicer convierte la malla en capas y trayectorias de extrusión. Seleccioná el perfil de máquina, el filamento y el proceso.",
+      "file": "EP080_v1.0_01.png",
+      "version": "v1.0",
+      "sha256": "b9de1c98d53f61e95b65afc277e27f0165cd85af3add667af51406e0c51a93b5",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 2,
+      "title": "Importá y orientá la malla",
+      "definition": "La orientación afecta soportes, acabado y resistencia entre capas.",
+      "formula": "",
+      "application": "Para este bloque con orificio vertical, la base de 40 × 30 mm es una opción simple.",
+      "diagram": "orient",
+      "voiceover": "Importá el STL y verificá sus dimensiones en milímetros. Apoyá la base de cuarenta por treinta. El agujero vertical no necesita un techo horizontal.",
+      "file": "EP080_v1.0_02.png",
+      "version": "v1.0",
+      "sha256": "49cac50fde017b53363b6d083bb92c8f2f38d4336f3cf0ff195e67f1253243ab",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 3,
+      "title": "Elegí altura de capa",
+      "definition": "La altura de capa fija la separación vertical nominal de trayectorias.",
+      "formula": "N=H/h=10/0.2=50",
+      "application": "50 capas nominales con altura constante, primera capa incluida.",
+      "diagram": "layers",
+      "voiceover": "Para diez milímetros de alto, con capas de cero coma dos, resultan cincuenta capas. Esto supone una primera capa igual a las demás y altura constante.",
+      "file": "EP080_v1.0_03.png",
+      "version": "v1.0",
+      "sha256": "0535b9e837fab3ff11347160490c388d2371464f0415fd46da5d574340b32a42",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 4,
+      "title": "Paredes y relleno",
+      "definition": "Las paredes delimitan el contorno; el relleno ocupa parte del interior.",
+      "formula": "",
+      "application": "Ejemplo inicial: boquilla 0,4 mm, ancho 0,45 mm, 3 paredes, relleno 20 %.",
+      "diagram": "infill",
+      "voiceover": "Ejemplo inicial: boquilla de cero coma cuatro; ancho de línea de cero coma cuarenta y cinco. Tres paredes y veinte por ciento de relleno. No son ajustes universales.",
+      "file": "EP080_v1.0_04.png",
+      "version": "v1.0",
+      "sha256": "61657f1ba7aedfc1e0ff51fc9fc48ae955c59d2943447c7356c019245919116c",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 5,
+      "title": "Revisá la vista previa",
+      "definition": "El slicer calcula recorridos, desplazamientos y ajustes por capa.",
+      "formula": "",
+      "application": "Inspeccioná perímetros del orificio, ausencia de huecos y soportes si hacen falta.",
+      "diagram": "preview",
+      "voiceover": "Revisá cada capa: contorno exterior y perímetros del orificio. El tiempo, el material y los soportes dependen del perfil. Estos dibujos son esquemas.",
+      "file": "EP080_v1.0_05.png",
+      "version": "v1.0",
+      "sha256": "7e04bc890ba385abbe7370811423a2e97623b79acbeea8b692dc3bc3a2c8f92a",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 6,
+      "title": "Exportá instrucciones de fabricación",
+      "definition": "El G-code contiene comandos interpretados por el firmware de la impresora.",
+      "formula": "",
+      "application": "G1 mueve los ejes y puede extruir. Fragmento ilustrativo, no archivo listo para imprimir.",
+      "diagram": "gcode",
+      "voiceover": "El código G contiene instrucciones interpretadas por el firmware de la impresora. El comando G uno mueve ejes y puede extruir. Este fragmento no es un archivo listo para imprimir.",
+      "file": "EP080_v1.0_06.png",
+      "version": "v1.0",
+      "sha256": "20fbcc7529aaa3f1648794d09cf7a1dcc717e571fdbb1aa58ae4733cfcc61940",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    }
+  ],
+  "title": "SLICING EN ORCASLICER"
+}

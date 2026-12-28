@@ -1,0 +1,82 @@
+[
+  {
+    "scene": 1,
+    "text": "Un MOSFET utiliza una compuerta aislada para controlar el canal.",
+    "spoken": "Un mos fet utiliza una compuerta aislada para controlar el canal."
+  },
+  {
+    "scene": 1,
+    "text": "En un transistor de canal N de enriquecimiento, la tensión de compuerta supera el umbral.",
+    "spoken": "En un transistor de canal N de enriquecimiento, la tensión de compuerta supera el umbral."
+  },
+  {
+    "scene": 1,
+    "text": "Para el canal continuo dibujado, usamos la región lineal.",
+    "spoken": "Para el canal continuo dibujado, usamos la región lineal."
+  },
+  {
+    "scene": 1,
+    "text": "La tensión de drenador a fuente es positiva, menor que la tensión de compuerta menos el umbral.",
+    "spoken": "La tensión de drenador a fuente es positiva, menor que la tensión de compuerta menos el umbral."
+  },
+  {
+    "scene": 1,
+    "text": "Los electrones se desplazan de fuente a drenador. La corriente convencional va al revés.",
+    "spoken": "Los electrones se desplazan de fuente a drenador. La corriente convencional va al revés."
+  },
+  {
+    "scene": 1,
+    "text": "Sin diferencia de tensión entre fuente y drenador, no hay corriente neta en este modelo.",
+    "spoken": "Sin diferencia de tensión entre fuente y drenador, no hay corriente neta en este modelo."
+  },
+  {
+    "scene": 2,
+    "text": "El MOSFET planar controla el canal desde su superficie superior.",
+    "spoken": "El mos fet planar controla el canal desde su superficie superior."
+  },
+  {
+    "scene": 2,
+    "text": "Al acortar el canal, el drenador afecta más su potencial y complica el control electrostático.",
+    "spoken": "Al acortar el canal, el drenador afecta más su potencial y complica el control electrostático."
+  },
+  {
+    "scene": 3,
+    "text": "El FinFET dispone el canal en una aleta de silicio.",
+    "spoken": "El fin fet dispone el canal en una aleta de silicio."
+  },
+  {
+    "scene": 3,
+    "text": "La compuerta aislada controla tres caras, mejorando el control electrostático.",
+    "spoken": "La compuerta aislada controla tres caras, mejorando el control electrostático."
+  },
+  {
+    "scene": 4,
+    "text": "En un GAAFET, la compuerta rodea la sección completa del canal.",
+    "spoken": "En un ga a fet, la compuerta rodea la sección completa del canal."
+  },
+  {
+    "scene": 4,
+    "text": "Por ejemplo, varias láminas horizontales de silicio apiladas forman canales en paralelo.",
+    "spoken": "Por ejemplo, varias láminas horizontales de silicio apiladas forman canales en paralelo."
+  },
+  {
+    "scene": 5,
+    "text": "Planar: control superior. FinFET: tres caras. GAAFET: todo el perímetro.",
+    "spoken": "Planar: control superior. fin fet: tres caras. ga a fet: todo el perímetro."
+  },
+  {
+    "scene": 5,
+    "text": "No podemos deducir velocidad ni consumo sin conocer materiales, polarización y circuito.",
+    "spoken": "No podemos deducir velocidad ni consumo sin conocer materiales, polarización y circuito."
+  },
+  {
+    "scene": 6,
+    "text": "Un nodo de fabricación identifica una generación tecnológica. No es una medida física única.",
+    "spoken": "Un nodo de fabricación identifica una generación tecnológica. No es una medida física única."
+  },
+  {
+    "scene": 6,
+    "text": "Compará distancia entre compuertas, longitud de canal, interconexiones y densidad en condiciones comparables.",
+    "spoken": "Compará distancia entre compuertas, longitud de canal, interconexiones y densidad en condiciones comparables."
+  }
+]

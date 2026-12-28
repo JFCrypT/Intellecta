@@ -1,0 +1,59 @@
+{
+  "episode": "EP091",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "title": "Un número, dos componentes",
+      "definition": "Un complejo tiene parte real e imaginaria; j es la unidad imaginaria.",
+      "formula": "z=a+jb,\\quad j^2=-1",
+      "application": "Para z=3+j4, el módulo vale 5.",
+      "kind": "complex",
+      "voiceover": "Un número complejo tiene una parte real y una imaginaria. La unidad imaginaria al cuadrado vale menos uno. Tres más cuatro unidades imaginarias forma un triángulo. Su módulo es la raíz de nueve más dieciséis: cinco.",
+      "visual": "complex",
+      "scene": 1
+    },
+    {
+      "title": "La forma polar",
+      "definition": "El módulo es la distancia al origen. Para z≠0, la fase es el ángulo desde el eje real.",
+      "formula": "z=r e^{j\\phi},\\quad r=\\sqrt{a^2+b^2}",
+      "application": "Para 3+j4: fase = atan2(4,3) = 53,13°.",
+      "kind": "polar",
+      "voiceover": "El módulo es la distancia al origen. Si no estamos en el origen, podemos definir una fase. Usamos arco tangente de dos argumentos para distinguir cuadrantes. El ángulo es aproximadamente cincuenta y tres grados.",
+      "visual": "polar",
+      "scene": 2
+    },
+    {
+      "title": "La identidad de Euler",
+      "definition": "La exponencial compleja unitaria recorre la circunferencia al variar el ángulo.",
+      "formula": "e^{j\\theta}=\\cos\\theta+j\\sin\\theta",
+      "application": "A 90°, la exponencial vale j. Su parte real vale cero.",
+      "kind": "euler",
+      "voiceover": "La identidad de Euler conecta exponenciales complejas con seno y coseno. Al girar noventa grados, el vector unitario queda sobre el eje imaginario. Su parte real vale cero.",
+      "visual": "euler",
+      "scene": 3
+    },
+    {
+      "title": "De rotación a sinusoide",
+      "definition": "La proyección real del vector giratorio produce una señal cosenoidal.",
+      "formula": "x(t)=A\\cos(\\omega t+\\phi)",
+      "application": "Si f=50 Hz, T=20 ms y ω=100π rad/s.",
+      "kind": "rotate",
+      "voiceover": "La proyección horizontal de un vector giratorio genera una señal cosenoidal. Con cincuenta hertz, un período dura veinte milisegundos. La frecuencia angular es cien veces pi radianes por segundo.",
+      "visual": "rotate",
+      "scene": 4
+    },
+    {
+      "title": "El fasor simplifica el cálculo",
+      "definition": "El fasor omite la rotación común cuando las señales tienen la misma frecuencia.",
+      "formula": "\\tilde{X}=Ae^{j\\phi}",
+      "application": "Amplitud pico: 3 a 0° + 4 a 90° → módulo 5, fase 53,13°. No RMS.",
+      "kind": "sum",
+      "voiceover": "Un fasor representa amplitud y fase, omitiendo la rotación común. Solo sumamos fasores de igual frecuencia. Sumá tres a fase cero y cuatro a noventa grados: el módulo vale cinco. La fase es aproximadamente cincuenta y tres grados. Estamos usando amplitudes pico, no valores eficaces.",
+      "visual": "sum",
+      "scene": 5
+    }
+  ],
+  "title": "COMPLEJOS, EULER Y FASORES"
+}

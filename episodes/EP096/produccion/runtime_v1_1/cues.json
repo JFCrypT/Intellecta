@@ -1,0 +1,62 @@
+[
+  {
+    "scene": 1,
+    "text": "TLS permite construir un canal seguro. En HTTPS habitual se autentica el servidor.",
+    "spoken": "te ele ese permite construir un canal seguro. En ache te te pe ese habitual se autentica el servidor."
+  },
+  {
+    "scene": 1,
+    "text": "El certificado vincula identidad y clave pública, no garantiza que el sitio sea honesto.",
+    "spoken": "El certificado vincula identidad y clave pública, no garantiza que el sitio sea honesto."
+  },
+  {
+    "scene": 2,
+    "text": "La cadena se valida hasta un ancla de confianza, por ejemplo una autoridad raíz.",
+    "spoken": "La cadena se valida hasta un ancla de confianza, por ejemplo una autoridad raíz."
+  },
+  {
+    "scene": 2,
+    "text": "Se comprueba vigencia, restricciones, políticas, revocación según corresponda e identidad del servicio.",
+    "spoken": "Se comprueba vigencia, restricciones, políticas, revocación según corresponda e identidad del servicio."
+  },
+  {
+    "scene": 3,
+    "text": "En un acuerdo efímero cada extremo aporta su clave pública y obtiene el mismo secreto.",
+    "spoken": "En un acuerdo efímero cada extremo aporta su clave pública y obtiene el mismo secreto."
+  },
+  {
+    "scene": 3,
+    "text": "TLS deriva claves con HKDF. El secreto compartido no se transmite.",
+    "spoken": "te ele ese deriva claves con ache ka de efe. El secreto compartido no se transmite."
+  },
+  {
+    "scene": 4,
+    "text": "Tras los saludos iniciales se cifran los mensajes de negociación siguientes.",
+    "spoken": "Tras los saludos iniciales se cifran los mensajes de negociación siguientes."
+  },
+  {
+    "scene": 4,
+    "text": "El servidor firma datos con prefijo, contexto TLS y hash del transcript.",
+    "spoken": "El servidor firma datos con prefijo, contexto te ele ese y hash del transcript."
+  },
+  {
+    "scene": 4,
+    "text": "Finished usa un HMAC sobre ese hash con la clave derivada de finalización.",
+    "spoken": "finisht usa un ache mac sobre ese hash con la clave derivada de finalización."
+  },
+  {
+    "scene": 4,
+    "text": "El cliente envía su mensaje Finished. No mostramos reanudación.",
+    "spoken": "El cliente envía su mensaje finisht. No mostramos reanudación."
+  },
+  {
+    "scene": 5,
+    "text": "Separamos la firma con la clave del certificado y el acuerdo efímero de secreto.",
+    "spoken": "Separamos la firma con la clave del certificado y el acuerdo efímero de secreto."
+  },
+  {
+    "scene": 5,
+    "text": "Las claves simétricas derivadas por dirección protegen registros con cifrado autenticado.",
+    "spoken": "Las claves simétricas derivadas por dirección protegen registros con cifrado autenticado."
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "episode": "EP077",
+  "title": "AGENTES IA: HERRAMIENTAS Y EJECUCIÓN",
+  "version": "v1.1",
+  "status": "PENDING_VISUAL_APPROVAL_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Cómo usa herramientas un agente?",
+      "definition": "Una herramienta es una capacidad externa que el entorno pone a disposición del agente.",
+      "formula": "",
+      "application": "Ejemplo sin Internet: leer muestras simuladas y calcular su media.",
+      "voiceover": "Las herramientas permiten que un sistema interactúe con funciones externas. El modelo genera una solicitud estructurada; la aplicación, no el modelo de lenguaje por sí mismo, valida y ejecuta esa función.",
+      "visual": [
+        "cards",
+        [
+          [
+            "SOLICITUD",
+            "Calculá la temperatura media"
+          ],
+          [
+            "LLM",
+            "Propone una llamada estructurada"
+          ],
+          [
+            "APLICACIÓN",
+            "Valida y ejecuta la función"
+          ],
+          [
+            "RESULTADO",
+            "Devuelve observación al agente"
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Solicitud de función y contrato",
+      "definition": "Un esquema define nombre, argumentos esperados y restricciones.",
+      "formula": "",
+      "application": "El entorno valida herramienta, argumentos y permisos antes de ejecutar.",
+      "voiceover": "Mostramos una instancia de llamada JSON, no el esquema. Su contrato define que sensor ID es una cadena requerida, restringida a S uno; no acepta argumentos extra. La aplicación valida contrato y permisos antes de ejecutar.",
+      "visual": [
+        "code",
+        [
+          "{",
+          "  \"name\": \"leer_sensor\",",
+          "  \"arguments\": {",
+          "    \"sensor_id\": \"S1\"",
+          "  }",
+          "}"
+        ],
+        "Llamada JSON / ejemplo, no esquema",
+        "Contrato: sensor_id string, requerido, enum S1; no permite argumentos extra."
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Ejecutar: no es lo mismo que hablar",
+      "definition": "El runtime puede verificar tipos y resolver el nombre contra una lista permitida.",
+      "formula": "",
+      "application": "En un sistema real, dispatcher, permisos y esquema se validan antes.",
+      "voiceover": "Este código local simula leer un sensor y comprueba el valor del identificador. Si no es S uno, devuelve un error. El dispatcher, el esquema y los permisos deben validarse antes, en el runtime real.",
+      "visual": [
+        "code",
+        [
+          "def leer_sensor(sensor_id):",
+          "    if sensor_id != 'S1':",
+          "        raise ValueError('ID')",
+          "    return [22, 24, 26]",
+          "datos = leer_sensor('S1')",
+          "print(datos)"
+        ],
+        "Python / simulación: valida ID",
+        "[22, 24, 26] °C · ejemplo local"
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Observación y segunda herramienta",
+      "definition": "El sistema pasa el resultado obtenido a la siguiente acción autorizada.",
+      "formula": "\\bar T=\\frac{1}{N}\\sum_{i=1}^N T_i",
+      "application": "La función media calcula sobre las muestras realmente retornadas.",
+      "voiceover": "Después de leer los datos, ejecutamos una segunda operación de cálculo. Si faltan muestras, la función devuelve un error, no un valor inventado. Con veintidós, veinticuatro y veintiséis, la media es exactamente veinticuatro.",
+      "visual": [
+        "code",
+        [
+          "def media(xs):",
+          "    if not xs:",
+          "        raise ValueError('vacío')",
+          "    return sum(xs) / len(xs)",
+          "datos = leer_sensor('S1')",
+          "print(media(datos))"
+        ],
+        "Python / cálculo reproducible",
+        "24.0 °C"
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "Errores y reintentos acotados",
+      "definition": "Las observaciones pueden ser resultados o errores; ambos deben actualizar el estado.",
+      "formula": "",
+      "application": "No repetir ciegamente: corregir parámetros o devolver un bloqueo comprobado.",
+      "voiceover": "Si una llamada falla, el agente recibe el error como observación. Puede corregir el identificador y reintentar dentro de los límites permitidos. La aplicación debe impedir que el modelo ejecute operaciones fuera de sus permisos.",
+      "visual": [
+        "table",
+        [
+          "Solicitud",
+          "Observación"
+        ],
+        [
+          [
+            "S2",
+            "Error: ID"
+          ],
+          [
+            "S1",
+            "[22,24,26]"
+          ],
+          [
+            "media([])",
+            "Error: vacío"
+          ],
+          [
+            "media(datos)",
+            "24 °C"
+          ]
+        ],
+        "Resultados de las funciones locales de muestra."
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Registro y resultado final",
+      "definition": "Cada llamada tiene argumentos, resultado o error y vínculo con su solicitud.",
+      "formula": "",
+      "application": "Conservar comprobaciones reproducibles y separar propuesta de acción y ejecución.",
+      "voiceover": "El registro vincula cada llamada con su resultado. Esto permite revisar qué pasos realmente ocurrieron. Un texto que diga ejecuté la función no prueba ejecución: el resultado del entorno y la verificación son esenciales.",
+      "visual": [
+        "cards",
+        [
+          [
+            "LLAMADA 1",
+            "leer_sensor: S1"
+          ],
+          [
+            "RESULTADO 1",
+            "[22, 24, 26] °C"
+          ],
+          [
+            "LLAMADA 2",
+            "media(datos)"
+          ],
+          [
+            "RESULTADO 2",
+            "24 °C verificado"
+          ]
+        ]
+      ]
+    }
+  ]
+}

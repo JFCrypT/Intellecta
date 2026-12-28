@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "La litografía proyecta un patrón de máscara sobre un material fotosensible.",
+    "spoken": "La litografía proyecta un patrón de máscara sobre un material fotosensible."
+  },
+  {
+    "scene": 1,
+    "text": "Este esquema corresponde a DUV por transmisión. EUV usa óptica reflectiva.",
+    "spoken": "Este esquema corresponde a de u ve por transmisión. e u ve usa óptica reflectiva."
+  },
+  {
+    "scene": 2,
+    "text": "Con resist positivo, las zonas expuestas pueden eliminarse mediante el revelado.",
+    "spoken": "Con resist positivo, las zonas expuestas pueden eliminarse mediante el revelado."
+  },
+  {
+    "scene": 2,
+    "text": "Se graba la película por las aberturas y se retira el resist restante.",
+    "spoken": "Se graba la película por las aberturas y se retira el resist restante."
+  },
+  {
+    "scene": 3,
+    "text": "En DUV, la fuente de fluoruro de argón usa ciento noventa y tres nanómetros.",
+    "spoken": "En de u ve, la fuente de fluoruro de argón usa ciento noventa y tres nanómetros."
+  },
+  {
+    "scene": 3,
+    "text": "La inmersión en agua permite una apertura numérica de hasta uno coma treinta y cinco.",
+    "spoken": "La inmersión en agua permite una apertura numérica de hasta uno coma treinta y cinco."
+  },
+  {
+    "scene": 4,
+    "text": "EUV emplea trece coma cinco nanómetros de longitud de onda.",
+    "spoken": "e u ve emplea trece coma cinco nanómetros de longitud de onda."
+  },
+  {
+    "scene": 4,
+    "text": "Usa vacío, una máscara reflectiva y espejos multicapa.",
+    "spoken": "Usa vacío, una máscara reflectiva y espejos multicapa."
+  },
+  {
+    "scene": 5,
+    "text": "Rayleigh relaciona la dimensión crítica con longitud de onda, apertura numérica y un factor de proceso.",
+    "spoken": "Rayleigh relaciona la dimensión crítica con longitud de onda, apertura numérica y un factor de proceso."
+  },
+  {
+    "scene": 5,
+    "text": "Con un factor ilustrativo de cero coma treinta y tres, DUV da cuarenta y siete coma dieciocho nanómetros.",
+    "spoken": "Con un factor ilustrativo de cero coma treinta y tres, de u ve da cuarenta y siete coma dieciocho nanómetros."
+  },
+  {
+    "scene": 5,
+    "text": "EUV, con apertura cero coma treinta y tres, da trece coma cinco nanómetros.",
+    "spoken": "e u ve, con apertura cero coma treinta y tres, da trece coma cinco nanómetros."
+  },
+  {
+    "scene": 6,
+    "text": "Al subir la apertura a cero coma cincuenta y cinco, el ejemplo da ocho coma uno nanómetros.",
+    "spoken": "Al subir la apertura a cero coma cincuenta y cinco, el ejemplo da ocho coma uno nanómetros."
+  },
+  {
+    "scene": 6,
+    "text": "ASML declara ocho nanómetros de resolución nominal en sus equipos de alta apertura.",
+    "spoken": "a ese eme ele declara ocho nanómetros de resolución nominal en sus equipos de alta apertura."
+  },
+  {
+    "scene": 6,
+    "text": "Esta resolución no equivale al nombre comercial del nodo de fabricación.",
+    "spoken": "Esta resolución no equivale al nombre comercial del nodo de fabricación."
+  }
+]

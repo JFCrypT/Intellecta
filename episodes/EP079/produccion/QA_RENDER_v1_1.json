@@ -1,0 +1,127 @@
+{
+  "status": "APPROVED_EXACT",
+  "version": "v1.1",
+  "approval": "28/12/2026 00:40 AR. Aprobación explícita de los diez ciclos v1.1.",
+  "frames": [
+    {
+      "id": "EP079",
+      "scene": 1,
+      "title": "De una idea a una pieza",
+      "file": "EP079_v1.1_01.png",
+      "version": "v1.1",
+      "changed": true,
+      "original_file": "EP079_v1.0_01.png",
+      "original_sha256": "76bb270a14ad9376d9b0d116578e75da795ae16c54d5d821f3e6f906e675230a",
+      "sha256": "2346b0461ef984fd97624e9839929620c672b8b77a605cc06c233cf52f018621",
+      "revised_sha256": "2346b0461ef984fd97624e9839929620c672b8b77a605cc06c233cf52f018621",
+      "bytes": 151407,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "MATIZ",
+      "resolution": "Definición limita relaciones editables al CAD paramétrico; voz distingue CAD general y script paramétrico.",
+      "source_sections": "Gibson, Rosen, Stucker y Khorasani, Additive Manufacturing Technologies, 3.ª ed. (2021), cap. 3 pp. 53–76, resumen editorial consultado; libro completo no disponible sin suscripción — https://link.springer.com/chapter/10.1007/978-3-030-56127-7_3 | FreeCAD Documentation, Topological data scripting, Introduction, Geometry/Topology, Boolean operations/Subtraction — https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Topological_data_scripting.md"
+    },
+    {
+      "id": "EP079",
+      "scene": 2,
+      "title": "Definí los parámetros",
+      "file": "EP079_v1.0_02.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP079_v1.0_02.png",
+      "original_sha256": "2e2a30e27ec8c7f46b7b633dcc52e75e107c41166709accd5e03cd302c002fdb",
+      "sha256": "2e2a30e27ec8c7f46b7b633dcc52e75e107c41166709accd5e03cd302c002fdb",
+      "revised_sha256": "2e2a30e27ec8c7f46b7b633dcc52e75e107c41166709accd5e03cd302c002fdb",
+      "bytes": 123117,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "FreeCAD Documentation, Topological data scripting, Introduction, Geometry/Topology, Boolean operations/Subtraction — https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Topological_data_scripting.md | Gibson, Rosen, Stucker y Khorasani, Additive Manufacturing Technologies, 3.ª ed. (2021), cap. 3 pp. 53–76, resumen editorial consultado; libro completo no disponible sin suscripción — https://link.springer.com/chapter/10.1007/978-3-030-56127-7_3"
+    },
+    {
+      "id": "EP079",
+      "scene": 3,
+      "title": "Código paramétrico en Python",
+      "file": "EP079_v1.0_03.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP079_v1.0_03.png",
+      "original_sha256": "ee2c164a19420c207f12dba3a0bdbfbed10dac1348f63377ead3d552e22ca9f9",
+      "sha256": "ee2c164a19420c207f12dba3a0bdbfbed10dac1348f63377ead3d552e22ca9f9",
+      "revised_sha256": "ee2c164a19420c207f12dba3a0bdbfbed10dac1348f63377ead3d552e22ca9f9",
+      "bytes": 188587,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "FreeCAD Documentation, Topological data scripting, Introduction, Geometry/Topology, Boolean operations/Subtraction — https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Topological_data_scripting.md"
+    },
+    {
+      "id": "EP079",
+      "scene": 4,
+      "title": "Restá el cilindro al bloque",
+      "file": "EP079_v1.0_04.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP079_v1.0_04.png",
+      "original_sha256": "72f624849f28d1332849c64fb83e5539e10398d76e112b6244527c5c61874a3a",
+      "sha256": "72f624849f28d1332849c64fb83e5539e10398d76e112b6244527c5c61874a3a",
+      "revised_sha256": "72f624849f28d1332849c64fb83e5539e10398d76e112b6244527c5c61874a3a",
+      "bytes": 138762,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "FreeCAD Documentation, Topological data scripting, Introduction, Geometry/Topology, Boolean operations/Subtraction — https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Topological_data_scripting.md"
+    },
+    {
+      "id": "EP079",
+      "scene": 5,
+      "title": "Verificá antes de exportar",
+      "file": "EP079_v1.0_05.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP079_v1.0_05.png",
+      "original_sha256": "b1829c79babccf6cdd9f4e02970c49d835291b639f4d42cd351d70b7081a21be",
+      "sha256": "b1829c79babccf6cdd9f4e02970c49d835291b639f4d42cd351d70b7081a21be",
+      "revised_sha256": "b1829c79babccf6cdd9f4e02970c49d835291b639f4d42cd351d70b7081a21be",
+      "bytes": 221388,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "FreeCAD Documentation, Topological data scripting, Introduction, Geometry/Topology, Boolean operations/Subtraction — https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Topological_data_scripting.md | Gibson, Rosen, Stucker y Khorasani, Additive Manufacturing Technologies, 3.ª ed. (2021), cap. 3 pp. 53–76, resumen editorial consultado; libro completo no disponible sin suscripción — https://link.springer.com/chapter/10.1007/978-3-030-56127-7_3"
+    },
+    {
+      "id": "EP079",
+      "scene": 6,
+      "title": "Cambiá una medida y regenerá",
+      "file": "EP079_v1.1_06.png",
+      "version": "v1.1",
+      "changed": true,
+      "original_file": "EP079_v1.0_06.png",
+      "original_sha256": "56dfc549452f7b5b28748981e7bd84e0e7fc3c4e12256f3e595f8ab0c18b114b",
+      "sha256": "48e9c18243da7aed1ba18c4f923865c140c0e9a248f0de7f6319366be09032ee",
+      "revised_sha256": "48e9c18243da7aed1ba18c4f923865c140c0e9a248f0de7f6319366be09032ee",
+      "bytes": 135663,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "MATIZ",
+      "resolution": "Aplicación y voz explicitan parámetros del script, reejecución y ausencia de objeto paramétrico persistente/autoactualizable.",
+      "source_sections": "FreeCAD Documentation, Topological data scripting, Introduction, Geometry/Topology, Boolean operations/Subtraction — https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Topological_data_scripting.md"
+    }
+  ]
+}

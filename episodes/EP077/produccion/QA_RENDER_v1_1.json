@@ -1,0 +1,42 @@
+{
+  "status": "APPROVED_EXACT",
+  "frames": [
+    {
+      "scene": 1,
+      "file": "EP077_v1.0_01.png",
+      "sha256": "bb5d4ac714990149c29345448b763a60355c99ce4cf181dd8b6dd3df8f4ab55f",
+      "version": "v1.0"
+    },
+    {
+      "scene": 2,
+      "file": "EP077_v1.1_02.png",
+      "sha256": "bc0abec33a417b508c007e95e659c03190212c222fbe6aebd8c51489dc17306f",
+      "version": "v1.1"
+    },
+    {
+      "scene": 3,
+      "file": "EP077_v1.1_03.png",
+      "sha256": "ce3629e23725dde4eecd9f4cc9ad487eeb63ba649b871fe41a3eae362562cedd",
+      "version": "v1.1"
+    },
+    {
+      "scene": 4,
+      "file": "EP077_v1.0_04.png",
+      "sha256": "4726b785490f7ea93a4461bc15fa753a643b0974f5ad826f32aeabce8724112e",
+      "version": "v1.0"
+    },
+    {
+      "scene": 5,
+      "file": "EP077_v1.0_05.png",
+      "sha256": "74f3eae359b3e24836914182a7903bf4b78137af126b9296849b954c5ba3f9f9",
+      "version": "v1.0"
+    },
+    {
+      "scene": 6,
+      "file": "EP077_v1.0_06.png",
+      "sha256": "e2d4580dbc0a8c07a7e641783f82bf6cef06258d5c3ceb2a86510dcff0e3f26b",
+      "version": "v1.0"
+    }
+  ],
+  "approval": "28/12/2026 00:40 AR; conjunto v1.1."
+}

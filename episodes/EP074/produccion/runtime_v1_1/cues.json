@@ -1,0 +1,62 @@
+[
+  {
+    "scene": 1,
+    "text": "Conectá un potenciómetro de diez kiloohms entre cinco volts y tierra, con cursor a A cero.",
+    "spoken": "Conectá un potenciómetro de diez kiloohms entre cinco volts y tierra, con cursor a A cero."
+  },
+  {
+    "scene": 1,
+    "text": "El ADC entrega un código. El firmware decide si enciende el LED integrado en D trece.",
+    "spoken": "El a de ce entrega un código. El firmware decide si enciende el led integrado en D trece."
+  },
+  {
+    "scene": 2,
+    "text": "Un GPIO es una entrada o salida de propósito general. Configurá su modo.",
+    "spoken": "Un ge pe i o es una entrada o salida de propósito general. Configurá su modo."
+  },
+  {
+    "scene": 2,
+    "text": "Con resistencia interna pull-up, la entrada está alta en reposo y baja al cerrar el pulsador a tierra.",
+    "spoken": "Con resistencia interna pul ap, la entrada está alta en reposo y baja al cerrar el pulsador a tierra."
+  },
+  {
+    "scene": 3,
+    "text": "Un ADC de diez bits tiene mil veinticuatro códigos. Con cinco volts ideales, cada paso mide cuatro coma ochocientos ochenta y tres milivolts.",
+    "spoken": "Un a de ce de diez bits tiene mil veinticuatro códigos. Con cinco volts ideales, cada paso mide cuatro coma ochocientos ochenta y tres milivolts."
+  },
+  {
+    "scene": 3,
+    "text": "La primera transición ideal está a medio paso. Resolución no equivale a exactitud.",
+    "spoken": "La primera transición ideal está a medio paso. Resolución no equivale a exactitud."
+  },
+  {
+    "scene": 4,
+    "text": "Leemos analogRead y multiplicamos por cinco dividido mil veinticuatro.",
+    "spoken": "Leemos analog rid y multiplicamos por cinco dividido mil veinticuatro."
+  },
+  {
+    "scene": 4,
+    "text": "Una lectura de quinientos doce corresponde a dos coma cinco volts ideales. Calibrá la referencia real.",
+    "spoken": "Una lectura de quinientos doce corresponde a dos coma cinco volts ideales. Calibrá la referencia real."
+  },
+  {
+    "scene": 5,
+    "text": "Una interrupción externa en D dos atiende el flanco descendente. La rutina breve incrementa un contador volatile.",
+    "spoken": "Una interrupción externa en D dos atiende el flanco descendente. La rutina breve incrementa un contador volátil."
+  },
+  {
+    "scene": 5,
+    "text": "El bucle lo copia atómicamente. Se desborda a dos elevado a treinta y dos; puede perder flancos demasiado rápidos.",
+    "spoken": "El bucle lo copia atómicamente. Se desborda a dos elevado a treinta y dos; puede perder flancos demasiado rápidos."
+  },
+  {
+    "scene": 6,
+    "text": "Leemos el ADC, comparamos con quinientos doce, controlamos el LED e informamos el contador.",
+    "spoken": "Leemos el a de ce, comparamos con quinientos doce, controlamos el led e informamos el contador."
+  },
+  {
+    "scene": 6,
+    "text": "Pausa de cien milisegundos, además del tiempo de ejecución. Usá señal digital compatible y antirrebote si hay pulsador.",
+    "spoken": "Pausa de cien milisegundos, además del tiempo de ejecución. Usá señal digital compatible y antirrebote si hay pulsador."
+  }
+]

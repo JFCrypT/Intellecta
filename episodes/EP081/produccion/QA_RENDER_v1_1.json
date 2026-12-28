@@ -1,0 +1,127 @@
+{
+  "status": "APPROVED_EXACT",
+  "version": "v1.1",
+  "approval": "28/12/2026 00:40 AR. Aprobación explícita de los diez ciclos v1.1.",
+  "frames": [
+    {
+      "id": "EP081",
+      "scene": 1,
+      "title": "Nominal no significa medido",
+      "file": "EP081_v1.0_01.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP081_v1.0_01.png",
+      "original_sha256": "8270366fd99292390c961253ea8656f91e74fed5e71a8e8024a22cc18d905315",
+      "sha256": "8270366fd99292390c961253ea8656f91e74fed5e71a8e8024a22cc18d905315",
+      "revised_sha256": "8270366fd99292390c961253ea8656f91e74fed5e71a8e8024a22cc18d905315",
+      "bytes": 133861,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "ISO 286-1:2010 y 286-2:2010, alcance/introducción pública. Conceptos de límites y ajustes; no se emplean clases normalizadas — https://www.iso.org/standard/45975.html | OrcaSlicer wiki oficial, Filament Tolerance Calibration, Handy Models / Orca Tolerance Test — https://github.com/OrcaSlicer/OrcaSlicer/wiki/tolerance_calib"
+    },
+    {
+      "id": "EP081",
+      "scene": 2,
+      "title": "Diseñá la holgura",
+      "file": "EP081_v1.0_02.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP081_v1.0_02.png",
+      "original_sha256": "830e1b855c1bdd1af09159092be1bbbd86e87dce4228c98f818f20087407bdd7",
+      "sha256": "830e1b855c1bdd1af09159092be1bbbd86e87dce4228c98f818f20087407bdd7",
+      "revised_sha256": "830e1b855c1bdd1af09159092be1bbbd86e87dce4228c98f818f20087407bdd7",
+      "bytes": 197091,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "ISO 286-1:2010 y 286-2:2010, alcance/introducción pública. Conceptos de límites y ajustes; no se emplean clases normalizadas — https://www.iso.org/standard/45975.html | OrcaSlicer wiki oficial, Filament Tolerance Calibration, Handy Models / Orca Tolerance Test — https://github.com/OrcaSlicer/OrcaSlicer/wiki/tolerance_calib"
+    },
+    {
+      "id": "EP081",
+      "scene": 3,
+      "title": "Considerá la variación",
+      "file": "EP081_v1.1_03.png",
+      "version": "v1.1",
+      "changed": true,
+      "original_file": "EP081_v1.0_03.png",
+      "original_sha256": "1a079207cc821784ee2cb2abca20bfc00601ab1cc6febe84fb14b679df4bbf8d",
+      "sha256": "843687d9ad2ae2cddfb8033453cfc03e4888fe17db3cd175b75e94e4833057b6",
+      "revised_sha256": "843687d9ad2ae2cddfb8033453cfc03e4888fe17db3cd175b75e94e4833057b6",
+      "bytes": 137268,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "MATIZ",
+      "resolution": "Cmin=0 explícitamente no garantiza ajuste deslizante; guion explica contacto nominal extremo.",
+      "source_sections": "ISO 286-1:2010 y 286-2:2010, alcance/introducción pública. Conceptos de límites y ajustes; no se emplean clases normalizadas — https://www.iso.org/standard/45975.html"
+    },
+    {
+      "id": "EP081",
+      "scene": 4,
+      "title": "Probá una placa de calibración",
+      "file": "EP081_v1.0_04.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP081_v1.0_04.png",
+      "original_sha256": "960d65f3d30c629730b64fe9ec2e3aea799cb9946e087a5a81efe1a25e04de51",
+      "sha256": "960d65f3d30c629730b64fe9ec2e3aea799cb9946e087a5a81efe1a25e04de51",
+      "revised_sha256": "960d65f3d30c629730b64fe9ec2e3aea799cb9946e087a5a81efe1a25e04de51",
+      "bytes": 143996,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "OrcaSlicer wiki oficial, Filament Tolerance Calibration, Handy Models / Orca Tolerance Test — https://github.com/OrcaSlicer/OrcaSlicer/wiki/tolerance_calib"
+    },
+    {
+      "id": "EP081",
+      "scene": 5,
+      "title": "Corregí con mediciones reales",
+      "file": "EP081_v1.0_05.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP081_v1.0_05.png",
+      "original_sha256": "bcddc8ffe5265bee3fb14f1249f4e8adef93138965e66a9ad25a3cf2911268df",
+      "sha256": "bcddc8ffe5265bee3fb14f1249f4e8adef93138965e66a9ad25a3cf2911268df",
+      "revised_sha256": "bcddc8ffe5265bee3fb14f1249f4e8adef93138965e66a9ad25a3cf2911268df",
+      "bytes": 143203,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "OrcaSlicer wiki oficial, Filament Tolerance Calibration, Handy Models / Orca Tolerance Test — https://github.com/OrcaSlicer/OrcaSlicer/wiki/tolerance_calib"
+    },
+    {
+      "id": "EP081",
+      "scene": 6,
+      "title": "Cerrá el ciclo de ingeniería",
+      "file": "EP081_v1.0_06.png",
+      "version": "v1.0",
+      "changed": false,
+      "original_file": "EP081_v1.0_06.png",
+      "original_sha256": "77cce5536a4e87bb1cc7008c67c3d5bfd3ff651cb0b332ff61116cdf520842cf",
+      "sha256": "77cce5536a4e87bb1cc7008c67c3d5bfd3ff651cb0b332ff61116cdf520842cf",
+      "revised_sha256": "77cce5536a4e87bb1cc7008c67c3d5bfd3ff651cb0b332ff61116cdf520842cf",
+      "bytes": 144670,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audit_status": "PASS",
+      "resolution": "PASS: preservado byte idéntico.",
+      "source_sections": "Gibson, Rosen, Stucker y Khorasani, Additive Manufacturing Technologies, 3.ª ed. (2021), cap. 3 pp. 53–76, resumen editorial consultado; libro completo no disponible sin suscripción — https://link.springer.com/chapter/10.1007/978-3-030-56127-7_3 | OrcaSlicer wiki oficial, Filament Tolerance Calibration, Handy Models / Orca Tolerance Test — https://github.com/OrcaSlicer/OrcaSlicer/wiki/tolerance_calib"
+    }
+  ]
+}

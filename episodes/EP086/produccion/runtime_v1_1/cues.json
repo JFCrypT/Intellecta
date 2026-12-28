@@ -1,0 +1,57 @@
+[
+  {
+    "scene": 1,
+    "text": "La cinemática inversa busca los ángulos que ubican la punta en el punto deseado. Puede haber varias soluciones.",
+    "spoken": "La cinemática inversa busca los ángulos que ubican la punta en el punto deseado. Puede haber varias soluciones."
+  },
+  {
+    "scene": 2,
+    "text": "El radio mínimo es la diferencia absoluta de longitudes y el máximo, su suma.",
+    "spoken": "El radio mínimo es la diferencia absoluta de longitudes y el máximo, su suma."
+  },
+  {
+    "scene": 2,
+    "text": "Sin topes ni obstáculos, el alcance es una corona entre cinco y treinta y cinco centímetros.",
+    "spoken": "Sin topes ni obstáculos, el alcance es una corona entre cinco y treinta y cinco centímetros."
+  },
+  {
+    "scene": 3,
+    "text": "Por ley del coseno obtenemos el coseno del segundo ángulo. Debe estar entre menos uno y uno.",
+    "spoken": "Por ley del coseno obtenemos el coseno del segundo ángulo. Debe estar entre menos uno y uno."
+  },
+  {
+    "scene": 3,
+    "text": "Aquí vale cero: las ramas son noventa y menos noventa grados.",
+    "spoken": "Aquí vale cero: las ramas son noventa y menos noventa grados."
+  },
+  {
+    "scene": 4,
+    "text": "Para el primer ángulo, restamos al ángulo del objetivo el ángulo interno formado por los eslabones.",
+    "spoken": "Para el primer ángulo, restamos al ángulo del objetivo el ángulo interno formado por los eslabones."
+  },
+  {
+    "scene": 4,
+    "text": "Usamos atan dos para distinguir cuadrantes. La rama condiciona ese primer ángulo.",
+    "spoken": "Usamos atan dos para distinguir cuadrantes. La rama condiciona ese primer ángulo."
+  },
+  {
+    "scene": 5,
+    "text": "Una solución es cero y noventa grados; la otra, setenta y tres coma setenta y cuatro y menos noventa.",
+    "spoken": "Una solución es cero y noventa grados; la otra, setenta y tres coma setenta y cuatro y menos noventa."
+  },
+  {
+    "scene": 5,
+    "text": "La posición de la punta coincide, pero cambia la orientación final.",
+    "spoken": "La posición de la punta coincide, pero cambia la orientación final."
+  },
+  {
+    "scene": 6,
+    "text": "El código NumPy valida el alcance y el signo, más uno o menos uno, de cada rama.",
+    "spoken": "El código num pai valida el alcance y el signo, más uno o menos uno, de cada rama."
+  },
+  {
+    "scene": 6,
+    "text": "Verificamos ambas soluciones por cinemática directa. Las restricciones mecánicas reales se comprueban aparte.",
+    "spoken": "Verificamos ambas soluciones por cinemática directa. Las restricciones mecánicas reales se comprueban aparte."
+  }
+]

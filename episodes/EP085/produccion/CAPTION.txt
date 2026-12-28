@@ -1,0 +1,1 @@
+Cinemática directa de un brazo plano 2R: dos ángulos, proyecciones y posición de la punta. Ejemplo NumPy, modelo geométrico ideal de mesa. #Intellecta #Robotica #Matematica #Python

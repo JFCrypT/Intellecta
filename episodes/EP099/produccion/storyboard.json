@@ -1,0 +1,59 @@
+{
+  "episode": "EP099",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "title": "Medir el error de bit",
+      "definition": "La BER experimental es la cantidad de bits erróneos dividida por el total transmitido.",
+      "formula": "\\widehat{P_b}=N_{err}/N_b",
+      "application": "Ejemplo: 25 errores en 10.000 bits → BER=0,0025.",
+      "kind": "ber",
+      "voiceover": "La tasa de error de bit es el cociente entre bits incorrectos y total transmitido. Veinticinco errores en diez mil bits equivalen a cero coma veinticinco por ciento.",
+      "visual": "ber",
+      "scene": 1
+    },
+    {
+      "title": "Un canal con ruido gaussiano",
+      "definition": "AWGN suma ruido gaussiano blanco complejo en la muestra de decisión.",
+      "formula": "r=s+n,\\quad n_I,n_Q\\sim\\mathcal{N}(0,N_0/2)",
+      "application": "Ruido independiente por eje; recepción coherente, sin codificación.",
+      "kind": "noise",
+      "voiceover": "En nuestro modelo, al símbolo enviado le sumamos ruido gaussiano blanco complejo. Las dos componentes del ruido son independientes. Cada una tiene varianza igual a la mitad de la densidad de ruido. Suponemos recepción coherente, sincronización ideal y ausencia de codificación correctora.",
+      "visual": "noise",
+      "scene": 2
+    },
+    {
+      "title": "Igual relación energía de bit / ruido",
+      "definition": "Normalizá energía media por símbolo a uno en cada modulación.",
+      "formula": "E_b=1/k,\\quad N_0=1/(k\\gamma_b)",
+      "application": "Para comparar BER por bit fijá E_b/N₀, no E_s/N₀. k=log₂M.",
+      "kind": "norm",
+      "voiceover": "Normalizamos la energía media por símbolo a uno. La energía por bit depende de cuántos bits lleva cada símbolo. Fijamos la relación energía de bit a densidad de ruido. No la energía por símbolo respecto al ruido. Por eso la varianza de ruido depende del esquema que estamos comparando.",
+      "visual": "norm",
+      "scene": 3
+    },
+    {
+      "title": "Simulá y decidí por distancia",
+      "definition": "El receptor selecciona el punto de constelación más cercano al recibido.",
+      "formula": "\\hat s=\\arg\\min_{c\\in\\mathcal{C}}|r-c|^2",
+      "application": "Código completo adjunto. Semilla 20261227; 200.000 símbolos por punto.",
+      "kind": "bercode",
+      "voiceover": "El código genera ruido, recibe símbolos y decide por mínima distancia euclídea. Después compara las etiquetas Gray enviadas y recibidas. Simulamos doscientos mil símbolos por esquema y punto.",
+      "visual": "bercode",
+      "scene": 4
+    },
+    {
+      "title": "Resultados Monte Carlo",
+      "definition": "Comparación numérica propia: BER estimada en AWGN, sin FEC, símbolos equiprobables.",
+      "formula": "P_b^{QPSK}=Q(\\sqrt{2\\gamma_b})",
+      "application": "16-QAM tiene más BER a igual Eb/N₀ en este intervalo. No es garantía de enlace real.",
+      "kind": "berplot",
+      "voiceover": "En este intervalo, la constelación de cuatro puntos tiene menor tasa de error. A seis decibeles estimamos cerca de cero coma veinticinco por ciento. La otra opción da dos coma ocho por ciento. Son resultados de una simulación controlada, no una medición de un enlace físico.",
+      "visual": "berplot",
+      "scene": 5
+    }
+  ],
+  "title": "BER: SIMULACIÓN QPSK VS 16-QAM"
+}

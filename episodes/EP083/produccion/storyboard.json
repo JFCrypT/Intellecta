@@ -1,0 +1,87 @@
+{
+  "episode": "EP083",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Imprimir a escala nanométrica",
+      "definition": "La litografía transfiere un patrón óptico a un material fotosensible.",
+      "formula": "",
+      "application": "Máscara → óptica → fotoresist sobre la oblea; después se revela.",
+      "diagram": "expose",
+      "voiceover": "La litografía proyecta un patrón de máscara sobre un material fotosensible. Este esquema corresponde a DUV por transmisión. EUV usa óptica reflectiva.",
+      "file": "EP083_v1.1_01.png",
+      "version": "v1.1",
+      "sha256": "69e012cba68db4cb15b232fd523ba5dbe5fcf08a211b5e515d90e27537382682",
+      "audit_resolution": "Rótulo DUV por transmisión; guion distingue óptica reflectiva EUV."
+    },
+    {
+      "scene": 2,
+      "title": "De la máscara al material",
+      "definition": "El patrón del resist permite modificar las zonas que quedaron abiertas.",
+      "formula": "",
+      "application": "Ejemplo de resist positivo: se eliminan zonas expuestas y se graba el material.",
+      "diagram": "etch",
+      "voiceover": "Con resist positivo, las zonas expuestas pueden eliminarse mediante el revelado. Se graba la película por las aberturas y se retira el resist restante.",
+      "file": "EP083_v1.0_02.png",
+      "version": "v1.0",
+      "sha256": "bd289551ee470df5cba67c20608094a9da96fcab5ab2b62d2daddae41bbb4605",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 3,
+      "title": "DUV: ultravioleta profundo",
+      "definition": "DUV usa fuentes UV; en litografía ArF la longitud de onda es 193 nm.",
+      "formula": "\\lambda_{ArF}=193\\;\\mathrm{nm}",
+      "application": "Lentes refractivas; inmersión óptica permite NA de hasta 1,35 en sistemas ASML.",
+      "diagram": "duv",
+      "voiceover": "En DUV, la fuente de fluoruro de argón usa ciento noventa y tres nanómetros. La inmersión en agua permite una apertura numérica de hasta uno coma treinta y cinco.",
+      "file": "EP083_v1.0_03.png",
+      "version": "v1.0",
+      "sha256": "8c0f34de7faa9ed088fbd9b3a36671d0df15542a9b191740e45b5c439478aac9",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 4,
+      "title": "EUV: ultravioleta extremo",
+      "definition": "EUV usa luz de 13,5 nm y óptica reflectiva en vacío.",
+      "formula": "\\lambda_{EUV}=13.5\\;\\mathrm{nm}",
+      "application": "ASML: NA 0,33 en NXE y 0,55 en High-NA EUV.",
+      "diagram": "euv",
+      "voiceover": "EUV emplea trece coma cinco nanómetros de longitud de onda. Usa vacío, una máscara reflectiva y espejos multicapa.",
+      "file": "EP083_v1.0_04.png",
+      "version": "v1.0",
+      "sha256": "8f9022354ccd21769fea43074c2597486a10e3200a2e0b1d7384bd222fc65160",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 5,
+      "title": "Resolución: criterio de Rayleigh",
+      "definition": "El tamaño crítico depende de la longitud de onda, la apertura y el proceso.",
+      "formula": "CD=k_1\\frac{\\lambda}{NA}",
+      "application": "Ejemplo ilustrativo k₁=0,33: DUV ≈47,18 nm; EUV NA 0,33 ≈13,50 nm.",
+      "diagram": "rayleigh",
+      "voiceover": "Rayleigh relaciona la dimensión crítica con longitud de onda, apertura numérica y un factor de proceso. Con un factor ilustrativo de cero coma treinta y tres, DUV da cuarenta y siete coma dieciocho nanómetros. EUV, con apertura cero coma treinta y tres, da trece coma cinco nanómetros.",
+      "file": "EP083_v1.0_05.png",
+      "version": "v1.0",
+      "sha256": "8e0873b86ea23d27aefdb4292b7b7d1ae327d44b722223df4984f0affc84638a",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    },
+    {
+      "scene": 6,
+      "title": "Mayor apertura, menor CD",
+      "definition": "Con λ y k₁ constantes, incrementar NA reduce la dimensión crítica calculada.",
+      "formula": "CD=0.33\\cdot\\frac{13.5}{0.55}=8.1\\;\\mathrm{nm}",
+      "application": "Ejemplo nominal; ASML anuncia resolución 8 nm para High-NA. No equivale al nodo.",
+      "diagram": "highna",
+      "voiceover": "Al subir la apertura a cero coma cincuenta y cinco, el ejemplo da ocho coma uno nanómetros. ASML declara ocho nanómetros de resolución nominal en sus equipos de alta apertura. Esta resolución no equivale al nombre comercial del nodo de fabricación.",
+      "file": "EP083_v1.0_06.png",
+      "version": "v1.0",
+      "sha256": "313b48d6c2eea30a24ab8ba5fb1db66016d058d7eec91ac45c1648bb44bffe36",
+      "audit_resolution": "PASS: preservado byte idéntico."
+    }
+  ],
+  "title": "LITOGRAFÍA DUV Y EUV"
+}

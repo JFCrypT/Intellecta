@@ -1,0 +1,62 @@
+{
+  "episode": "EP074",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 80,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Cómo mide una MCU?",
+      "definition": "Los periféricos conectan el programa con señales del entorno.",
+      "formula": "",
+      "application": "UNO R3: potenciómetro 10 kΩ entre 5 V y GND, cursor A0, LED integrado D13.",
+      "voiceover": "Conectá un potenciómetro de diez kiloohms entre cinco volts y tierra, con cursor a A cero. El ADC entrega un código. El firmware decide si enciende el LED integrado en D trece.",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 2,
+      "title": "GPIO: leer y escribir",
+      "definition": "Una entrada digital interpreta niveles; una salida establece un nivel lógico.",
+      "formula": "",
+      "application": "En UNO R3: botón activo bajo con INPUT_PULLUP y salida D13.",
+      "voiceover": "Un GPIO es una entrada o salida de propósito general. Configurá su modo. Con resistencia interna pull-up, la entrada está alta en reposo y baja al cerrar el pulsador a tierra.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 3,
+      "title": "ADC: resolución",
+      "definition": "Un ADC de N bits genera 2^N códigos, de 0 a 2^N - 1.",
+      "formula": "\\Delta V=V_{ref}/2^N",
+      "application": "UNO R3, N=10, Vref=5 V ideal: 4,883 mV por LSB.",
+      "voiceover": "Un ADC de diez bits tiene mil veinticuatro códigos. Con cinco volts ideales, cada paso mide cuatro coma ochocientos ochenta y tres milivolts. La primera transición ideal está a medio paso. Resolución no equivale a exactitud.",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 4,
+      "title": "Medí A0 con Arduino",
+      "definition": "Leé el código ADC y estimá V con la referencia usada.",
+      "formula": "\\widehat{V}=k\\,V_{ref}/1024",
+      "application": "Ejemplo ideal: lectura 512 → 2,50 V. Calibrá la referencia real.",
+      "voiceover": "Leemos analogRead y multiplicamos por cinco dividido mil veinticuatro. Una lectura de quinientos doce corresponde a dos coma cinco volts ideales. Calibrá la referencia real.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 5,
+      "title": "Eventos con interrupciones",
+      "definition": "Una ISR atiende un evento sin sondear continuamente el pin.",
+      "formula": "",
+      "application": "UNO R3: D2/D3. ISR breve; contador volatile de 32 bits, copia atómica. Se desborda.",
+      "voiceover": "Una interrupción externa en D dos atiende el flanco descendente. La rutina breve incrementa un contador volatile. El bucle lo copia atómicamente. Se desborda a dos elevado a treinta y dos; puede perder flancos demasiado rápidos.",
+      "frame_version": "v1.1"
+    },
+    {
+      "scene": 6,
+      "title": "Leer, calcular y actuar",
+      "definition": "El bucle de firmware organiza adquisición, decisión y salida.",
+      "formula": "",
+      "application": "Demo: encender D13 con ADC ≥512; informar pulsos de sensor digital en D2.",
+      "voiceover": "Leemos el ADC, comparamos con quinientos doce, controlamos el LED e informamos el contador. Pausa de cien milisegundos, además del tiempo de ejecución. Usá señal digital compatible y antirrebote si hay pulsador.",
+      "frame_version": "v1.0"
+    }
+  ]
+}

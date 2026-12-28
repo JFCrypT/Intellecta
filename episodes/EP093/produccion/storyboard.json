@@ -1,0 +1,59 @@
+{
+  "episode": "EP093",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "title": "Dos tonos casi iguales",
+      "definition": "Al sumar dos sinusoides de igual amplitud y frecuencia cercana, aparecen pulsaciones.",
+      "formula": "x(t)=\\cos(2\\pi f_1t)+\\cos(2\\pi f_2t)",
+      "application": "440 y 444 Hz generan variaciones periódicas de amplitud.",
+      "kind": "beats",
+      "voiceover": "Sumemos dos sinusoides de igual amplitud con frecuencias muy próximas. Sumamos cuatrocientos cuarenta y cuatrocientos cuarenta y cuatro hertz. La amplitud resultante oscila.",
+      "visual": "beats",
+      "scene": 1
+    },
+    {
+      "title": "¿De dónde sale la envolvente?",
+      "definition": "La identidad suma a producto separa una oscilación rápida y un factor lento.",
+      "formula": "x(t)=2\\cos(\\pi\\Delta f t)\\cos(2\\pi\\bar f t)",
+      "application": "Δf=|f₂−f₁|=4 Hz; f media=442 Hz. Envolvente en módulo: 4 máximos/s.",
+      "kind": "envelope",
+      "voiceover": "La identidad trigonométrica separa una oscilación rápida y una envolvente. La frecuencia media es cuatrocientos cuarenta y dos hertz. La diferencia es cuatro hertz. La envolvente en módulo presenta cuatro máximos por segundo.",
+      "visual": "envelope",
+      "scene": 2
+    },
+    {
+      "title": "Escuchar datos de un sensor",
+      "definition": "Sonificar es representar datos mediante sonido; la asignación se elige explícitamente.",
+      "formula": "f(T)=400+20(T-20)",
+      "application": "Ejemplo simulado: T de 20 a 30 °C → 400 a 600 Hz.",
+      "kind": "mapping",
+      "voiceover": "Sonificar datos es representarlos mediante sonidos usando una regla elegida. Simulamos un sensor de temperatura. Cada grado adicional aumenta la frecuencia en veinte hertz. De veinte a treinta grados, el mapa va de cuatrocientos a seiscientos hertz.",
+      "visual": "mapping",
+      "scene": 3
+    },
+    {
+      "title": "De frecuencia a fase instantánea",
+      "definition": "Para un tono de frecuencia variable, acumulá la fase en cada muestra.",
+      "formula": "\\theta[n]=\\theta[n-1]+2\\pi f[n]/f_s",
+      "application": "fₛ=8000 Hz; el mapeo llega a ≈600 Hz. Fase inicial θ[-1]=0.",
+      "kind": "phasecode",
+      "voiceover": "Para construir una señal de frecuencia variable, acumulamos fase muestra a muestra. Partimos de fase cero antes de la primera muestra. El programa calcula ocho mil muestras en un segundo. El último valor es apenas menor que seiscientos hertz.",
+      "visual": "phasecode",
+      "scene": 4
+    },
+    {
+      "title": "No es sonido físico del sensor",
+      "definition": "La señal acústica nace de una convención, no de una emisión térmica audible.",
+      "formula": "y[n]=0.2\\sin\\theta[n]",
+      "application": "Conservá las unidades, el rango y la ley de mapeo para interpretar.",
+      "kind": "sonify",
+      "voiceover": "La señal numérica usa una amplitud de cero coma dos y el seno de la fase acumulada. El sensor no está emitiendo ese sonido. Es una convención elegida para interpretar sus datos.",
+      "visual": "sonify",
+      "scene": 5
+    }
+  ],
+  "title": "PULSACIONES Y SONIFICACIÓN"
+}

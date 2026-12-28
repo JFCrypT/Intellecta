@@ -1,0 +1,62 @@
+[
+  {
+    "scene": 1,
+    "text": "Un sistema embebido cumple una función específica dentro de otro equipo, como un termómetro o un controlador.",
+    "spoken": "Un sistema embebido cumple una función específica dentro de otro equipo, como un termómetro o un controlador."
+  },
+  {
+    "scene": 1,
+    "text": "La alimentación suministra energía; no es la salida del flujo de datos.",
+    "spoken": "La alimentación suministra energía; no es la salida del flujo de datos."
+  },
+  {
+    "scene": 2,
+    "text": "La CPU ejecuta instrucciones. Un microcontrolador integra CPU, memoria y periféricos.",
+    "spoken": "La ce pe u ejecuta instrucciones. Un microcontrolador integra ce pe u, memoria y periféricos."
+  },
+  {
+    "scene": 2,
+    "text": "Una computadora de placa única reúne un sistema capaz de ejecutar un sistema operativo.",
+    "spoken": "Una computadora de placa única reúne un sistema capaz de ejecutar un sistema operativo."
+  },
+  {
+    "scene": 3,
+    "text": "Arduino UNO R3 usa un ATmega trescientos veintiocho P, de ocho bits y dieciséis megahertz.",
+    "spoken": "Arduino uno erre tres usa un at mega trescientos veintiocho P, de ocho bits y dieciséis megahertz."
+  },
+  {
+    "scene": 3,
+    "text": "Catorce pines digitales, seis analógicos, treinta y dos kilobytes de Flash y dos de SRAM.",
+    "spoken": "Catorce pines digitales, seis analógicos, treinta y dos kilobytes de flash y dos de ese ram."
+  },
+  {
+    "scene": 4,
+    "text": "ESP32 DevKitC clásico incorpora dos núcleos, conectividad inalámbrica y lógica de tres coma tres volts.",
+    "spoken": "e ese pe treinta y dos dev kit ce clásico incorpora dos núcleos, conectividad inalámbrica y lógica de tres coma tres volts."
+  },
+  {
+    "scene": 4,
+    "text": "El módulo WROOM treinta y dos no se recomienda para diseños nuevos. No extrapoles a toda la familia.",
+    "spoken": "El módulo rum treinta y dos no se recomienda para diseños nuevos. No extrapoles a toda la familia."
+  },
+  {
+    "scene": 5,
+    "text": "Raspberry Pi cinco tiene cuatro núcleos de sesenta y cuatro bits, a dos coma cuatro gigahertz.",
+    "spoken": "Raspberry Pi cinco tiene cuatro núcleos de sesenta y cuatro bits, a dos coma cuatro gigahertz."
+  },
+  {
+    "scene": 5,
+    "text": "Ejecuta Linux, usa lógica de tres coma tres volts y necesita un ADC externo para medir tensión.",
+    "spoken": "Ejecuta Linux, usa lógica de tres coma tres volts y necesita un a de ce externo para medir tensión."
+  },
+  {
+    "scene": 6,
+    "text": "UNO para un lazo simple; ESP32 para un nodo conectado; Raspberry Pi para interfaz y procesamiento.",
+    "spoken": "UNO para un lazo simple; e ese pe treinta y dos para un nodo conectado; Raspberry Pi para interfaz y procesamiento."
+  },
+  {
+    "scene": 6,
+    "text": "Elegí por tus requisitos, no solo frecuencia. Linux general no garantiza tiempo real estricto.",
+    "spoken": "Elegí por tus requisitos, no solo frecuencia. Linux general no garantiza tiempo real estricto."
+  }
+]

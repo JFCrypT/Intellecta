@@ -1,0 +1,57 @@
+[
+  {
+    "scene": 1,
+    "text": "La cinemática directa relaciona los ángulos de un brazo de mesa con la posición de su extremo.",
+    "spoken": "La cinemática directa relaciona los ángulos de un brazo de mesa con la posición de su extremo."
+  },
+  {
+    "scene": 2,
+    "text": "Dos eslabones rígidos, de veinte y quince centímetros. El primer ángulo se mide desde el eje horizontal.",
+    "spoken": "Dos eslabones rígidos, de veinte y quince centímetros. El primer ángulo se mide desde el eje horizontal."
+  },
+  {
+    "scene": 2,
+    "text": "El segundo es relativo al primer eslabón. Su orientación absoluta es la suma de ambos.",
+    "spoken": "El segundo es relativo al primer eslabón. Su orientación absoluta es la suma de ambos."
+  },
+  {
+    "scene": 3,
+    "text": "La coordenada horizontal suma las proyecciones con coseno; la vertical, con seno.",
+    "spoken": "La coordenada horizontal suma las proyecciones con coseno; la vertical, con seno."
+  },
+  {
+    "scene": 3,
+    "text": "Es un brazo ideal plano, con origen en la primera articulación.",
+    "spoken": "Es un brazo ideal plano, con origen en la primera articulación."
+  },
+  {
+    "scene": 4,
+    "text": "Con cero y noventa grados, el primer eslabón aporta veinte centímetros horizontales y el otro quince verticales.",
+    "spoken": "Con cero y noventa grados, el primer eslabón aporta veinte centímetros horizontales y el otro quince verticales."
+  },
+  {
+    "scene": 4,
+    "text": "La punta queda en cero coma veinte y cero coma quince metros.",
+    "spoken": "La punta queda en cero coma veinte y cero coma quince metros."
+  },
+  {
+    "scene": 5,
+    "text": "Pasamos de grados a radianes y calculamos las dos componentes con NumPy.",
+    "spoken": "Pasamos de grados a radianes y calculamos las dos componentes con num pai."
+  },
+  {
+    "scene": 5,
+    "text": "Podemos repetir el cálculo para muchos pares de ángulos. La inversa busca los ángulos para una posición.",
+    "spoken": "Podemos repetir el cálculo para muchos pares de ángulos. La inversa busca los ángulos para una posición."
+  },
+  {
+    "scene": 6,
+    "text": "Si variamos los ángulos, la punta recorre una trayectoria geométrica.",
+    "spoken": "Si variamos los ángulos, la punta recorre una trayectoria geométrica."
+  },
+  {
+    "scene": 6,
+    "text": "Esta simulación no predice fuerzas, motores, precisión mecánica ni seguimiento real.",
+    "spoken": "Esta simulación no predice fuerzas, motores, precisión mecánica ni seguimiento real."
+  }
+]

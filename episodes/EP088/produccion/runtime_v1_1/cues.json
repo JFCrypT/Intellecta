@@ -1,0 +1,62 @@
+[
+  {
+    "scene": 1,
+    "text": "RAG combina recuperación de información externa con generación.",
+    "spoken": "rag combina recuperación de información externa con generación."
+  },
+  {
+    "scene": 1,
+    "text": "Los fragmentos condicionan la respuesta, pero no garantizan su verdad.",
+    "spoken": "Los fragmentos condicionan la respuesta, pero no garantizan su verdad."
+  },
+  {
+    "scene": 1,
+    "text": "Podemos actualizar el índice sin reentrenar el modelo.",
+    "spoken": "Podemos actualizar el índice sin reentrenar el modelo."
+  },
+  {
+    "scene": 2,
+    "text": "Dividimos documentos en fragmentos y conservamos su origen y versión.",
+    "spoken": "Dividimos documentos en fragmentos y conservamos su origen y versión."
+  },
+  {
+    "scene": 2,
+    "text": "Con cien tokens por ventana y veinte de solapamiento, avanzamos ochenta.",
+    "spoken": "Con cien tokens por ventana y veinte de solapamiento, avanzamos ochenta."
+  },
+  {
+    "scene": 2,
+    "text": "El solapamiento debe ser menor que la ventana. El corpus es inventado.",
+    "spoken": "El solapamiento debe ser menor que la ventana. El corpus es inventado."
+  },
+  {
+    "scene": 3,
+    "text": "Un embedding representa texto mediante un vector numérico.",
+    "spoken": "Un embeding representa texto mediante un vector numérico."
+  },
+  {
+    "scene": 3,
+    "text": "Estos tres componentes son ejemplos manuales, no salidas de un modelo.",
+    "spoken": "Estos tres componentes son ejemplos manuales, no salidas de un modelo."
+  },
+  {
+    "scene": 4,
+    "text": "Cada fila del índice reúne un vector con su identificador y fragmento.",
+    "spoken": "Cada fila del índice reúne un vector con su identificador y fragmento."
+  },
+  {
+    "scene": 4,
+    "text": "Podemos comparar todos los vectores o usar búsqueda aproximada, con sus límites.",
+    "spoken": "Podemos comparar todos los vectores o usar búsqueda aproximada, con sus límites."
+  },
+  {
+    "scene": 5,
+    "text": "El código construye un índice con tres vectores de tres componentes.",
+    "spoken": "El código construye un índice con tres vectores de tres componentes."
+  },
+  {
+    "scene": 5,
+    "text": "Consultas y documentos requieren representaciones compatibles, no solo igual dimensión.",
+    "spoken": "Consultas y documentos requieren representaciones compatibles, no solo igual dimensión."
+  }
+]

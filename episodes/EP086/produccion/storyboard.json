@@ -1,0 +1,62 @@
+{
+  "episode": "EP086",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "target_seconds": 80,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Qué ángulos alcanzan un punto?",
+      "definition": "La cinemática inversa obtiene coordenadas articulares desde una posición deseada.",
+      "formula": "f(\\mathbf{q})=\\mathbf{p}_d",
+      "application": "Ejemplo: destino (0,20; 0,15) m con L₁=0,20 m y L₂=0,15 m.",
+      "voiceover": "La cinemática inversa busca los ángulos que ubican la punta en el punto deseado. Puede haber varias soluciones.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 2,
+      "title": "¿Existe una solución?",
+      "definition": "Con giro libre ideal, la punta alcanza una corona circular alrededor del origen.",
+      "formula": "|L_1-L_2|\\leq\\sqrt{x_d^2+y_d^2}\\leq L_1+L_2",
+      "application": "Alcance geométrico del ejemplo: 0,05 m ≤ r ≤ 0,35 m.",
+      "voiceover": "El radio mínimo es la diferencia absoluta de longitudes y el máximo, su suma. Sin topes ni obstáculos, el alcance es una corona entre cinco y treinta y cinco centímetros.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 3,
+      "title": "Resolvé el segundo ángulo",
+      "definition": "La ley de cosenos relaciona la distancia al origen con las longitudes.",
+      "formula": "c_2=\\frac{x_d^2+y_d^2-L_1^2-L_2^2}{2L_1L_2}",
+      "application": "q₂=±arccos(c₂), si |c₂|≤1. En el destino de ejemplo c₂=0.",
+      "voiceover": "Por ley del coseno obtenemos el coseno del segundo ángulo. Debe estar entre menos uno y uno. Aquí vale cero: las ramas son noventa y menos noventa grados.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 4,
+      "title": "Resolvé el primer ángulo",
+      "definition": "La orientación del vector al destino menos el ángulo del triángulo da q₁.",
+      "formula": "q_1=\\mathrm{atan2}(y_d,x_d)-\\mathrm{atan2}(L_2\\sin q_2,L_1+L_2\\cos q_2)",
+      "application": "Usá la misma rama de q₂ en la expresión de q₁.",
+      "voiceover": "Para el primer ángulo, restamos al ángulo del objetivo el ángulo interno formado por los eslabones. Usamos atan dos para distinguir cuadrantes. La rama condiciona ese primer ángulo.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 5,
+      "title": "Dos configuraciones posibles",
+      "definition": "En el interior del alcance suelen existir dos ramas para el mismo destino.",
+      "formula": "",
+      "application": "Ejemplo: (0°, 90°) o (73,74°, −90°). Misma punta, distinta orientación.",
+      "voiceover": "Una solución es cero y noventa grados; la otra, setenta y tres coma setenta y cuatro y menos noventa. La posición de la punta coincide, pero cambia la orientación final.",
+      "frame_version": "v1.0"
+    },
+    {
+      "scene": 6,
+      "title": "Verificá ambas ramas",
+      "definition": "Aplicá cinemática directa a los ángulos calculados y compará con el objetivo.",
+      "formula": "",
+      "application": "Código Python: sign debe ser +1 o -1. Ambas ramas se validan con fk.",
+      "voiceover": "El código NumPy valida el alcance y el signo, más uno o menos uno, de cada rama. Verificamos ambas soluciones por cinemática directa. Las restricciones mecánicas reales se comprueban aparte.",
+      "frame_version": "v1.1"
+    }
+  ]
+}

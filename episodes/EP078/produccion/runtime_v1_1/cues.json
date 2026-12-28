@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "Un esquema multiagente distribuye roles. Un componente planifica y otro ejecuta.",
+    "spoken": "Un esquema multiagente distribuye roles. Un componente planifica y otro ejecuta."
+  },
+  {
+    "scene": 1,
+    "text": "Otro comprueba la salida. Los roles se ilustran mediante funciones; no son una garantía de calidad.",
+    "spoken": "Otro comprueba la salida. Los roles se ilustran mediante funciones; no son una garantía de calidad."
+  },
+  {
+    "scene": 2,
+    "text": "Para tres temperaturas el plan indica calcular media, máximo y aviso.",
+    "spoken": "Para tres temperaturas el plan indica calcular media, máximo y aviso."
+  },
+  {
+    "scene": 2,
+    "text": "El verificador recalcula todo desde las muestras originales, independientemente del informe.",
+    "spoken": "El verificador recalcula todo desde las muestras originales, independientemente del informe."
+  },
+  {
+    "scene": 3,
+    "text": "Supongamos que la media propuesta es veinticinco, pero la referencia es veinticuatro.",
+    "spoken": "Supongamos que la media propuesta es veinticinco, pero la referencia es veinticuatro."
+  },
+  {
+    "scene": 3,
+    "text": "El error de un grado excede la tolerancia, aunque el máximo y el aviso coincidan.",
+    "spoken": "El error de un grado excede la tolerancia, aunque el máximo y el aviso coincidan."
+  },
+  {
+    "scene": 4,
+    "text": "La función valida muestras numéricas finitas y no vacías, y una tupla de tres campos.",
+    "spoken": "La función valida muestras numéricas finitas y no vacías, y una tupla de tres campos."
+  },
+  {
+    "scene": 4,
+    "text": "Rechaza entradas malformadas, campos no numéricos y aviso que no sea estrictamente booleano.",
+    "spoken": "Rechaza entradas malformadas, campos no numéricos y aviso que no sea estrictamente booleano."
+  },
+  {
+    "scene": 4,
+    "text": "Si las entradas son válidas recalcula media, máximo y regla de aviso.",
+    "spoken": "Si las entradas son válidas recalcula media, máximo y regla de aviso."
+  },
+  {
+    "scene": 5,
+    "text": "Simulamos dos propuestas predefinidas. La primera falla y la segunda es aceptada.",
+    "spoken": "Simulamos dos propuestas predefinidas. La primera falla y la segunda es aceptada."
+  },
+  {
+    "scene": 5,
+    "text": "Si ambas fallaran, el coordinador informaría el fallo. No ejecutamos modelos de lenguaje reales.",
+    "spoken": "Si ambas fallaran, el coordinador informaría el fallo. No ejecutamos modelos de lenguaje reales."
+  },
+  {
+    "scene": 6,
+    "text": "Definimos la tasa de tareas aceptadas tras verificar sobre tareas evaluadas. El denominador es positivo.",
+    "spoken": "Definimos la tasa de tareas aceptadas tras verificar sobre tareas evaluadas. El denominador es positivo."
+  },
+  {
+    "scene": 6,
+    "text": "Compará calidad, coste y latencia contra una referencia bajo idénticas condiciones.",
+    "spoken": "Compará calidad, coste y latencia contra una referencia bajo idénticas condiciones."
+  },
+  {
+    "scene": 6,
+    "text": "La simulación no prueba que varios agentes sean mejores en general.",
+    "spoken": "La simulación no prueba que varios agentes sean mejores en general."
+  }
+]

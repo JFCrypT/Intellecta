@@ -1,0 +1,198 @@
+{
+  "episode": "EP076",
+  "title": "AGENTES IA: LLM, ESTADO Y OBJETIVO",
+  "version": "v1.1",
+  "status": "PENDING_VISUAL_APPROVAL_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Cuándo una IA es un agente?",
+      "definition": "Un agente basado en LLM añade objetivo, estado y acciones; una política decide.",
+      "formula": "",
+      "application": "Un agente puede interactuar con un entorno y usar resultados para decidir el siguiente paso.",
+      "voiceover": "Un modelo de lenguaje por sí solo genera tokens. Un agente es un sistema que usa capacidades del modelo para avanzar hacia un objetivo mediante acciones, observaciones y seguimiento de estado. No todo agente depende de un LLM.",
+      "visual": [
+        "cards",
+        [
+          [
+            "LLM",
+            "Entrada → salida de texto"
+          ],
+          [
+            "AGENTE",
+            "Objetivo + política de acción"
+          ],
+          [
+            "ENTORNO",
+            "Herramientas y observaciones"
+          ],
+          [
+            "ESTADO",
+            "Registra progreso"
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Objetivo y criterio de cierre",
+      "definition": "Una tarea necesita una finalidad comprobable y una condición de finalización.",
+      "formula": "",
+      "application": "Ejemplo: calcular media de tres temperaturas y reportar máximo si supera 25 °C.",
+      "voiceover": "Un objetivo debe ser concreto. En este entorno simulado queremos calcular la temperatura media y comprobar si el máximo supera veinticinco grados Celsius. La condición de cierre exige verificar ambos resultados.",
+      "visual": [
+        "cards",
+        [
+          [
+            "OBJETIVO",
+            "Media de tres temperaturas"
+          ],
+          [
+            "ENTRADA",
+            "Sensor simulado"
+          ],
+          [
+            "REGLA",
+            "Avisar si máxima > 25 °C"
+          ],
+          [
+            "CIERRE",
+            "Resultados verificados"
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Estado: qué sabe el sistema",
+      "definition": "El estado guarda información de la tarea, sus resultados y pasos completados.",
+      "formula": "s_t=(\\mathrm{objetivo},\\mathrm{datos},\\mathrm{paso})",
+      "application": "Estado inicial sin muestras; se actualiza cuando llega una observación.",
+      "voiceover": "El estado contiene la meta, datos obtenidos y progreso. Al iniciar todavía no tenemos muestras. Luego registra la lectura, el cálculo de la media y la comprobación del máximo. No implica que la memoria sea infinita ni que el modelo aprenda nuevos pesos.",
+      "visual": [
+        "table",
+        [
+          "Paso",
+          "Nueva información",
+          "Estado"
+        ],
+        [
+          [
+            "0",
+            "—",
+            "Inicio"
+          ],
+          [
+            "1",
+            "22, 24, 26",
+            "Leído"
+          ],
+          [
+            "2",
+            "Media = 24",
+            "Calculado"
+          ],
+          [
+            "3",
+            "Máx. = 26",
+            "Verificado"
+          ]
+        ],
+        "Estado acumulado; datos en grados Celsius."
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Bucle: ejemplo simplificado",
+      "definition": "Un bucle de control selecciona acciones y actualiza el estado con sus resultados.",
+      "formula": "a_t=\\pi(s_t),\\quad s_{t+1}=U(s_t,a_t,o_t)",
+      "application": "Notación didáctica: π decide; a es la acción y o la observación.",
+      "voiceover": "Como ejemplo didáctico de bucle, una política selecciona una acción según el estado. La observación y esa acción actualizan el estado, luego se comprueba si cerrar o seguir. ReAct intercala razonamiento y acciones cuando corresponde; nuestro esquema no es una ecuación del artículo ni obliga alternancia rígida.",
+      "visual": [
+        "loop",
+        [
+          [
+            "PLANIFICAR",
+            "¿Qué dato falta?"
+          ],
+          [
+            "ACTUAR",
+            "Consultar sensor simulado"
+          ],
+          [
+            "OBSERVAR",
+            "[22, 24, 26] °C"
+          ],
+          [
+            "ACTUALIZAR",
+            "Actualizar estado y comprobar"
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "La solución debe comprobarse",
+      "definition": "El agente no debe informar un cálculo sin contrastar su resultado.",
+      "formula": "\\bar T=\\frac{22+24+26}{3}=24\\,^\\circ\\mathrm{C}",
+      "application": "Máximo = 26 °C > 25 °C, entonces el informe incluye aviso.",
+      "voiceover": "El promedio de las tres muestras es veinticuatro grados Celsius. El máximo es veintiséis; supera el umbral y corresponde un aviso. Se comprueba el resultado antes de cerrar el objetivo.",
+      "visual": [
+        "table",
+        [
+          "Métrica",
+          "Resultado"
+        ],
+        [
+          [
+            "Media",
+            "24 °C"
+          ],
+          [
+            "Máximo",
+            "26 °C"
+          ],
+          [
+            "Umbral",
+            "25 °C"
+          ],
+          [
+            "Aviso",
+            "Sí"
+          ]
+        ],
+        "Ejemplo simulado, no datos de un sensor físico."
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Límites de autonomía",
+      "definition": "El agente debe limitar recursos y tener reglas de parada y permisos.",
+      "formula": "",
+      "application": "Pedir supervisión cuando falta autorización; un resultado no verificado no es éxito.",
+      "voiceover": "Un agente no puede actuar sin límites. El sistema controla las herramientas autorizadas, el presupuesto y las reglas de parada. Ante un error puede revisar su plan. Si no consigue evidencia suficiente, informa el bloqueo sin afirmar éxito.",
+      "visual": [
+        "cards",
+        [
+          [
+            "PERMISOS",
+            "Solo herramientas autorizadas"
+          ],
+          [
+            "PRESUPUESTO",
+            "Límite de pasos y tiempo"
+          ],
+          [
+            "ERROR",
+            "Registrar y evaluar alternativa"
+          ],
+          [
+            "FINALIZACIÓN",
+            "Éxito comprobado o bloqueo"
+          ]
+        ]
+      ]
+    }
+  ]
+}

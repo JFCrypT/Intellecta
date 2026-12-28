@@ -1,0 +1,411 @@
+{
+  "status": "APPROVED_EXACT",
+  "episode": "EP093",
+  "frames": [
+    {
+      "id": "EP093",
+      "scene": 1,
+      "title": "Dos tonos casi iguales",
+      "file": "EP093_v1.0_01.png",
+      "sha256": "4d9225130c87598025761638f4970fc559af55c755864773b1ae0e887d971c1e",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 0.937,
+          "size": [
+            853,
+            56
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP093_v1.0_01.png",
+      "original_sha256": "4d9225130c87598025761638f4970fc559af55c755864773b1ae0e887d971c1e",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "EP093",
+      "scene": 2,
+      "title": "¿De dónde sale la envolvente?",
+      "file": "EP093_v1.1_02.png",
+      "sha256": "79ee27e95bb50e74a542e5039a7d3c93c77d14dee1a80b5aa09c5a89bbe067e4",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            818,
+            71
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP093_v1.0_02.png",
+      "original_sha256": "c7faf0e050b1501654f602404288d574b27c12489ef83ac080e6d2f2beb96270",
+      "changed": true,
+      "frame_version": "v1.1",
+      "audit": "MATIZ",
+      "resolution": "Rotular en escena Δf=|f₂−f₁| y f̄=(f₁+f₂)/2; ya definido en CS."
+    },
+    {
+      "id": "EP093",
+      "scene": 3,
+      "title": "Escuchar datos de un sensor",
+      "file": "EP093_v1.0_03.png",
+      "sha256": "20488494f6e8e9e043c7d00bbc64dba2b7ee107945c30e2bfd54631252c68aea",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            723,
+            59
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP093_v1.0_03.png",
+      "original_sha256": "20488494f6e8e9e043c7d00bbc64dba2b7ee107945c30e2bfd54631252c68aea",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    },
+    {
+      "id": "EP093",
+      "scene": 4,
+      "title": "De frecuencia a fase instantánea",
+      "file": "EP093_v1.1_04.png",
+      "sha256": "8cd4b168d4b6c20527c7a05da0fff87e1379102c037261ff850a01c969bec13c",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 55,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            805,
+            60
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP093_v1.0_04.png",
+      "original_sha256": "3c0b0308a0d8ad7464fb47763fa4599635f7ecd964a840f84126f4898eb27f9b",
+      "changed": true,
+      "frame_version": "v1.1",
+      "audit": "MATIZ",
+      "resolution": "Cambiar «frecuencia instantánea máxima es 600 Hz» por «frecuencia del mapeo llega a ≈600 Hz»; indicar θ[-1]=0 en guion/código."
+    },
+    {
+      "id": "EP093",
+      "scene": 5,
+      "title": "No es sonido físico del sensor",
+      "file": "EP093_v1.0_05.png",
+      "sha256": "099abc99d492a6e8e8602716be1770a9f3c14e5d439d83a55e8d4700954e63d5",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "layout": {
+        "topic": {
+          "font_px": 42,
+          "lines": 1,
+          "box": [
+            70,
+            172,
+            952,
+            257
+          ]
+        },
+        "title": {
+          "font_px": 57,
+          "lines": 1,
+          "box": [
+            70,
+            260,
+            952,
+            382
+          ]
+        },
+        "definition": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            70,
+            383,
+            952,
+            478
+          ]
+        },
+        "visual": {
+          "source_box": [
+            55,
+            465,
+            970,
+            1495
+          ],
+          "destination_box": [
+            118,
+            489,
+            901,
+            1370
+          ],
+          "scale": 0.855
+        },
+        "formula": {
+          "scale": 1.0,
+          "size": [
+            542,
+            64
+          ]
+        },
+        "application": {
+          "font_px": 35,
+          "lines": 2,
+          "box": [
+            90,
+            1620,
+            934,
+            1708
+          ]
+        }
+      },
+      "original_file": "EP093_v1.0_05.png",
+      "original_sha256": "099abc99d492a6e8e8602716be1770a9f3c14e5d439d83a55e8d4700954e63d5",
+      "changed": false,
+      "frame_version": "v1.0",
+      "audit": "PASS",
+      "resolution": "Conservado byte a byte; PASS."
+    }
+  ]
+}

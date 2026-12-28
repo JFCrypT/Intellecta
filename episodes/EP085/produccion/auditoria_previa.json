@@ -1,0 +1,44 @@
+[
+  {
+    "id": "EP085/01",
+    "claim": "Posición p=f(q) de brazo 2R plano",
+    "source": "LR cap.4, cap.5 ejemplo 2R",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Modelo de dos eslabones rotacionales, no orientación completa ni dinámica."
+  },
+  {
+    "id": "EP085/02",
+    "claim": "q1 desde x, q2 relativo, phi=q1+q2",
+    "source": "LR cap.3–4,6",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Dibujo de ángulos coherente, longitudes 0,20 y 0,15 m."
+  },
+  {
+    "id": "EP085/03",
+    "claim": "x=L1 cos q1 + L2 cos(q1+q2)",
+    "source": "LR cap.5 2R",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Proyección correcta, y análoga en siguiente escena."
+  },
+  {
+    "id": "EP085/04",
+    "claim": "y=L1 sin q1 + L2 sin(q1+q2)",
+    "source": "LR cap.5; referencia compleja",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "(0°,90°) -> (0,20;0,15) m y orientación 90°."
+  },
+  {
+    "id": "EP085/05",
+    "claim": "Código NumPy fk; grados→radianes",
+    "source": "LR cap.4–5; prueba 1024",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Algoritmo correcto, salida [0.20 0.15] m. Es código de modelo geométrico."
+  },
+  {
+    "id": "EP085/06",
+    "claim": "Trayectoria de punta desde q(t), no dinámica",
+    "source": "LR cap.4 y cap.8",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "No promete control ni fuerzas; gráfico geométrico sin duración física."
+  }
+]

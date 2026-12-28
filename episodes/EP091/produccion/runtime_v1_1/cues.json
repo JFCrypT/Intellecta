@@ -1,0 +1,97 @@
+[
+  {
+    "scene": 1,
+    "text": "Un número complejo tiene una parte real y una imaginaria.",
+    "spoken": "Un número complejo tiene una parte real y una imaginaria."
+  },
+  {
+    "scene": 1,
+    "text": "La unidad imaginaria al cuadrado vale menos uno.",
+    "spoken": "La unidad imaginaria al cuadrado vale menos uno."
+  },
+  {
+    "scene": 1,
+    "text": "Tres más cuatro unidades imaginarias forma un triángulo.",
+    "spoken": "Tres más cuatro unidades imaginarias forma un triángulo."
+  },
+  {
+    "scene": 1,
+    "text": "Su módulo es la raíz de nueve más dieciséis: cinco.",
+    "spoken": "Su módulo es la raíz de nueve más dieciséis: cinco."
+  },
+  {
+    "scene": 2,
+    "text": "El módulo es la distancia al origen.",
+    "spoken": "El módulo es la distancia al origen."
+  },
+  {
+    "scene": 2,
+    "text": "Si no estamos en el origen, podemos definir una fase.",
+    "spoken": "Si no estamos en el origen, podemos definir una fase."
+  },
+  {
+    "scene": 2,
+    "text": "Usamos arco tangente de dos argumentos para distinguir cuadrantes.",
+    "spoken": "Usamos arco tangente de dos argumentos para distinguir cuadrantes."
+  },
+  {
+    "scene": 2,
+    "text": "El ángulo es aproximadamente cincuenta y tres grados.",
+    "spoken": "El ángulo es aproximadamente cincuenta y tres grados."
+  },
+  {
+    "scene": 3,
+    "text": "La identidad de Euler conecta exponenciales complejas con seno y coseno.",
+    "spoken": "La identidad de Euler conecta exponenciales complejas con seno y coseno."
+  },
+  {
+    "scene": 3,
+    "text": "Al girar noventa grados, el vector unitario queda sobre el eje imaginario.",
+    "spoken": "Al girar noventa grados, el vector unitario queda sobre el eje imaginario."
+  },
+  {
+    "scene": 3,
+    "text": "Su parte real vale cero.",
+    "spoken": "Su parte real vale cero."
+  },
+  {
+    "scene": 4,
+    "text": "La proyección horizontal de un vector giratorio genera una señal cosenoidal.",
+    "spoken": "La proyección horizontal de un vector giratorio genera una señal cosenoidal."
+  },
+  {
+    "scene": 4,
+    "text": "Con cincuenta hertz, un período dura veinte milisegundos.",
+    "spoken": "Con cincuenta hertz, un período dura veinte milisegundos."
+  },
+  {
+    "scene": 4,
+    "text": "La frecuencia angular es cien veces pi radianes por segundo.",
+    "spoken": "La frecuencia angular es cien veces pi radianes por segundo."
+  },
+  {
+    "scene": 5,
+    "text": "Un fasor representa amplitud y fase, omitiendo la rotación común.",
+    "spoken": "Un fasor representa amplitud y fase, omitiendo la rotación común."
+  },
+  {
+    "scene": 5,
+    "text": "Solo sumamos fasores de igual frecuencia.",
+    "spoken": "Solo sumamos fasores de igual frecuencia."
+  },
+  {
+    "scene": 5,
+    "text": "Sumá tres a fase cero y cuatro a noventa grados: el módulo vale cinco.",
+    "spoken": "Sumá tres a fase cero y cuatro a noventa grados: el módulo vale cinco."
+  },
+  {
+    "scene": 5,
+    "text": "La fase es aproximadamente cincuenta y tres grados.",
+    "spoken": "La fase es aproximadamente cincuenta y tres grados."
+  },
+  {
+    "scene": 5,
+    "text": "Estamos usando amplitudes pico, no valores eficaces.",
+    "spoken": "Estamos usando amplitudes pico, no valores eficaces."
+  }
+]

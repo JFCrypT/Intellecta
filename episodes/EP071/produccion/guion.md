@@ -18,8 +18,10 @@ Softmax convierte las puntuaciones en pesos: cerca de sesenta y siete y treinta 
 
 ## Escena 5: Paso 3: máscara causal
 
-La máscara causal suma menos infinito a las puntuaciones de las posiciones futuras. Después de normalizar, su peso es cero. La última consulta puede atender ambas claves.
+La máscara causal suma menos infinito a las puntuaciones de las posiciones futuras. Después de normalizar, su peso es cero. La última consulta puede atender a ambas claves.
 
 ## Escena 6: Atención completa y código
 
 El código en NumPy reproduce la última consulta, con las dos claves permitidas. No hace falta agregar máscara en este ejemplo. Con múltiples cabezas, se usan distintas proyecciones, se concatenan las salidas y se proyectan otra vez.
+
+**Ajuste de producción no material:** cue 11: ambos modelos ASR transcriben “atender a ambas claves”. Se conserva la locución con la preposición, sin modificar el fotograma, las fórmulas ni el significado. La instrucción textual original de síntesis queda en cues.json.

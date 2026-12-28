@@ -1,0 +1,3 @@
+PASS imágenes hash y pixel exactos: 6
+PASS capas uniformes = 50; ancho/boquilla 1.125; ejemplo G1 avance 20 mm con E relativa 0.70
+Límite: no ejecución de OrcaSlicer ni firmware/máquina.

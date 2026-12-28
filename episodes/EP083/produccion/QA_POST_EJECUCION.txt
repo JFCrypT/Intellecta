@@ -1,0 +1,2 @@
+PASS imágenes hash y pixel exactos: 6
+PASS Rayleigh caso didáctico [Decimal('47.17777777777777777777777778'), Decimal('13.5'), Decimal('8.1')] nm. No medida propia; 8 nm nominal según ASML no un nodo.

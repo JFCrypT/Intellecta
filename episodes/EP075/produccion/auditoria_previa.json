@@ -1,0 +1,44 @@
+[
+  {
+    "id": "EP075/01",
+    "claim": "Esquema, footprints, PCB, comprobación",
+    "source": "K workflow",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Flujo conceptual, no afirma fabricación."
+  },
+  {
+    "id": "EP075/02",
+    "claim": "Resistencia y LED serie, 5 V, Vf=2 V, 330 Ω",
+    "source": "K schematic; ley de Ohm V=IR",
+    "verdict": "MATIZ",
+    "evidence_and_exact_correction": "9,09 mA válido, 27,27 mW en R. Mostrar J1 con pines 1(+5V) / 2(GND) en lugar de solo símbolos de alimentación; identificar A/K y elegir resistor/potencia según datasheet LED real. Sin modelo LED, Vf supuesto."
+  },
+  {
+    "id": "EP075/03",
+    "claim": "Símbolo vs footprint; J1 2,54 mm y LED THT 5 mm",
+    "source": "K annotation & footprints",
+    "verdict": "MATIZ",
+    "evidence_and_exact_correction": "Asignación normalmente desde Eeschema (herramienta Assign Footprints), no en PCB como dice voz. Cambiar «asignamos footprints desde el esquemático antes de actualizar PCB»; diagrama conceptual sin paso LED/ficha de componente."
+  },
+  {
+    "id": "EP075/04",
+    "claim": "Ruteo cobre y tres nets",
+    "source": "K board editor Routing Tracks",
+    "verdict": "MATIZ",
+    "evidence_and_exact_correction": "Imagen cobre conceptual y continuidad correcta; etiquetar pads J1 1/2, LED A/K y nets, no tratar como diseño ejecutable. No DRC real."
+  },
+  {
+    "id": "EP075/05",
+    "claim": "ERC y DRC, sin garantía de funcionamiento eléctrico",
+    "source": "K ERC/DRC",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Distinción y límites correctos; sin informe real."
+  },
+  {
+    "id": "EP075/06",
+    "claim": "Gerber, taladros y GerbView",
+    "source": "K Fabrication Outputs",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Secuencia correcta, no se prometió fabricación ni archivo real."
+  }
+]

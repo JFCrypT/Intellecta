@@ -1,0 +1,1 @@
+Cinemática inversa de un brazo plano 2R: alcance, dos ramas, atan2 y validación por cinemática directa. Modelo ideal sin obstáculos ni topes. #Intellecta #Robotica #Matematica #Python

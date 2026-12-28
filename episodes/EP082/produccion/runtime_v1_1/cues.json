@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "El silicio es un semiconductor. En el modelo de deriva de bajo campo, la conductividad depende de la carga elemental.",
+    "spoken": "El silicio es un semiconductor. En el modelo de deriva de bajo campo, la conductividad depende de la carga elemental."
+  },
+  {
+    "scene": 1,
+    "text": "También depende de las densidades de electrones y huecos, y sus movilidades.",
+    "spoken": "También depende de las densidades de electrones y huecos, y sus movilidades."
+  },
+  {
+    "scene": 2,
+    "text": "En silicio, el fósforo dona electrones. El boro favorece los huecos.",
+    "spoken": "En silicio, el fósforo dona electrones. El boro favorece los huecos."
+  },
+  {
+    "scene": 2,
+    "text": "Los iones fijos compensan las cargas de los portadores en regiones homogéneas.",
+    "spoken": "Los iones fijos compensan las cargas de los portadores en regiones homogéneas."
+  },
+  {
+    "scene": 3,
+    "text": "En CMOS de silicio, se obtienen lingotes monocristalinos. Se cortan y pulen las obleas.",
+    "spoken": "En ce mos de silicio, se obtienen lingotes monocristalinos. Se cortan y pulen las obleas."
+  },
+  {
+    "scene": 3,
+    "text": "El diámetro de esta oblea es trescientos milímetros.",
+    "spoken": "El diámetro de esta oblea es trescientos milímetros."
+  },
+  {
+    "scene": 3,
+    "text": "El área ideal es cercana a setenta mil seiscientos ochenta y seis milímetros cuadrados.",
+    "spoken": "El área ideal es cercana a setenta mil seiscientos ochenta y seis milímetros cuadrados."
+  },
+  {
+    "scene": 3,
+    "text": "El área útil es menor. Existen obleas de otros materiales y estructuras.",
+    "spoken": "El área útil es menor. Existen obleas de otros materiales y estructuras."
+  },
+  {
+    "scene": 4,
+    "text": "Se depositan películas, se transfiere un patrón con litografía y se graba o modifica el material.",
+    "spoken": "Se depositan películas, se transfiere un patrón con litografía y se graba o modifica el material."
+  },
+  {
+    "scene": 4,
+    "text": "Según la etapa se implantan dopantes. El proceso se repite y se mide.",
+    "spoken": "Según la etapa se implantan dopantes. El proceso se repite y se mide."
+  },
+  {
+    "scene": 5,
+    "text": "Las capas metálicas se separan por aislantes y se conectan mediante vías verticales.",
+    "spoken": "Las capas metálicas se separan por aislantes y se conectan mediante vías verticales."
+  },
+  {
+    "scene": 5,
+    "text": "Este corte de interconexiones es simplificado. No detalla los contactos a transistores.",
+    "spoken": "Este corte de interconexiones es simplificado. No detalla los contactos a transistores."
+  },
+  {
+    "scene": 6,
+    "text": "Se prueban los circuitos en la oblea, se separan y encapsulan. Hay pruebas posteriores.",
+    "spoken": "Se prueban los circuitos en la oblea, se separan y encapsulan. Hay pruebas posteriores."
+  },
+  {
+    "scene": 6,
+    "text": "Si noventa de cien circuitos evaluados son válidos, el rendimiento de esa etapa es noventa por ciento.",
+    "spoken": "Si noventa de cien circuitos evaluados son válidos, el rendimiento de esa etapa es noventa por ciento."
+  }
+]

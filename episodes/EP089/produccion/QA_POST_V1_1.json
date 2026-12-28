@@ -1,0 +1,21 @@
+{
+  "status": "PASS_POST_APROBACION_TEORICA",
+  "ep": "EP089",
+  "approved_png_sha_pixel_exact": 5,
+  "scene_content_dynamic": 5,
+  "scope": "QA teórica; no audio/video final ni publicación.",
+  "scores": [
+    0.9486832980505137,
+    0.3162277660168379,
+    0.0
+  ],
+  "rank": [
+    0,
+    1
+  ],
+  "precision_at2": 0.5,
+  "recall_at2": 1,
+  "independent_vectors": 500,
+  "code_exact_executed": true,
+  "limit": "Coseno no probabilidad; ejemplo sintético no benchmark ni ANN."
+}

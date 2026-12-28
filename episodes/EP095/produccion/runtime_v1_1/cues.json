@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 1,
+    "text": "Una passkey es una credencial de clave pública, vinculada al sitio autorizado.",
+    "spoken": "Una pas qui es una credencial de clave pública, vinculada al sitio autorizado."
+  },
+  {
+    "scene": 1,
+    "text": "El servidor registra la clave pública, nunca recibe la privada.",
+    "spoken": "El servidor registra la clave pública, nunca recibe la privada."
+  },
+  {
+    "scene": 1,
+    "text": "El autenticador puede gestionarla localmente o sincronizarla.",
+    "spoken": "El autenticador puede gestionarla localmente o sincronizarla."
+  },
+  {
+    "scene": 2,
+    "text": "Al registrar la credencial, el servidor emite un desafío aleatorio.",
+    "spoken": "Al registrar la credencial, el servidor emite un desafío aleatorio."
+  },
+  {
+    "scene": 2,
+    "text": "El autenticador crea la credencial; el servidor valida los datos y guarda la clave pública.",
+    "spoken": "El autenticador crea la credencial; el servidor valida los datos y guarda la clave pública."
+  },
+  {
+    "scene": 3,
+    "text": "En el inicio de sesión, se emite un desafío nuevo.",
+    "spoken": "En el inicio de sesión, se emite un desafío nuevo."
+  },
+  {
+    "scene": 3,
+    "text": "El autenticador firma sus datos junto al hash SHA-256 del JSON del cliente.",
+    "spoken": "El autenticador firma sus datos junto al hash ese ache a doscientos cincuenta y seis del yeison del cliente."
+  },
+  {
+    "scene": 3,
+    "text": "Ese JSON incluye desafío, origen y tipo de ceremonia.",
+    "spoken": "Ese yeison incluye desafío, origen y tipo de ceremonia."
+  },
+  {
+    "scene": 4,
+    "text": "El sitio verifica desafío, tipo, origen, hash del RP, credencial y firma.",
+    "spoken": "El sitio verifica desafío, tipo, origen, hash del erre pe, credencial y firma."
+  },
+  {
+    "scene": 4,
+    "text": "La presencia de usuario es obligatoria en la aserción; la verificación si se exige.",
+    "spoken": "La presencia de usuario es obligatoria en la aserción; la verificación si se exige."
+  },
+  {
+    "scene": 4,
+    "text": "Controla la coherencia de los indicadores de respaldo, el contador y otros campos aplicables.",
+    "spoken": "Controla la coherencia de los indicadores de respaldo, el contador y otros campos aplicables."
+  },
+  {
+    "scene": 5,
+    "text": "La credencial está vinculada al sitio; así resiste la suplantación del verificador.",
+    "spoken": "La credencial está vinculada al sitio; así resiste la suplantación del verificador."
+  },
+  {
+    "scene": 5,
+    "text": "No elimina el riesgo de una sesión robada, un dispositivo o recuperación comprometidos.",
+    "spoken": "No elimina el riesgo de una sesión robada, un dispositivo o recuperación comprometidos."
+  }
+]

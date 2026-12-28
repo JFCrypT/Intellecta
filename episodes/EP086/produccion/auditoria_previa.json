@@ -1,0 +1,44 @@
+[
+  {
+    "id": "EP086/01",
+    "claim": "IK de posición con ejemplo p=(.20,.15)",
+    "source": "LR cap.6",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Problema posicional, no pose completa."
+  },
+  {
+    "id": "EP086/02",
+    "claim": "Corona alcanzable 0,05≤r≤0,35",
+    "source": "LR cap.6",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Correcto giro libre y sin colisiones, dibujo ideal."
+  },
+  {
+    "id": "EP086/03",
+    "claim": "Ley de cosenos y c2, ±arccos",
+    "source": "LR cap.6",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "c2=0 para r=.25; ±90°, ambos límites de alcance incluidos."
+  },
+  {
+    "id": "EP086/04",
+    "claim": "q1 resta atan2 objetivo y vector eslabones",
+    "source": "LR cap.6",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Fórmula coincide con geometría y cuadrantes; ancha pero legible en PNG."
+  },
+  {
+    "id": "EP086/05",
+    "claim": "Dos ramas (0,90) y (73,74,-90)",
+    "source": "LR cap.6; prueba independiente",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Arcos / posiciones consistentes; distinta orientación final."
+  },
+  {
+    "id": "EP086/06",
+    "claim": "Código IK y verificación fk",
+    "source": "LR cap.6 + prueba 2048",
+    "verdict": "MATIZ",
+    "evidence_and_exact_correction": "Función compila/ejecuta; expresión visual «fk(ik([.20,.15], ±1))» no es Python ejecutable. Sustituir por dos líneas reales «print(fk(ik([.20,.15], 1)))» y «print(fk(ik([.20,.15], -1)))». Parámetro sign limitado a ±1 en uso, declarar contrato o validarlo."
+  }
+]

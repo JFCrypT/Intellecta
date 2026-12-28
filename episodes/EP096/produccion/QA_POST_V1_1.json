@@ -1,0 +1,13 @@
+{
+  "status": "PASS_POST_APROBACION_TEORICA",
+  "ep": "EP096",
+  "approved_png_sha_pixel_exact": 5,
+  "scene_content_dynamic": 5,
+  "scope": "QA teórica; no audio/video final ni publicación.",
+  "ECDHE_P256_pairs": 24,
+  "shared_secret_bytes": 32,
+  "CertificateVerify_structure_verified": true,
+  "wrong_signature_context_tests": 3,
+  "Finished_HMAC_primitive": true,
+  "limit": "Primitivas aisladas. Sin prueba integral de PKI, handshake TLS, HKDF de tráfico ni interoperabilidad."
+}

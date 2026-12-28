@@ -1,0 +1,2 @@
+PASS imágenes hash y pixel exactos: 6
+PASS deriva y contribuciones de corriente; oblea 70685.83470577035 yield hipotético 90%.

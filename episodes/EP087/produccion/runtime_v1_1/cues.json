@@ -1,0 +1,62 @@
+[
+  {
+    "scene": 1,
+    "text": "El Jacobiano de posición contiene las derivadas parciales horizontal y vertical respecto a los ángulos.",
+    "spoken": "El Jacobiano de posición contiene las derivadas parciales horizontal y vertical respecto a los ángulos."
+  },
+  {
+    "scene": 1,
+    "text": "Al multiplicarlo por las velocidades articulares obtenemos la velocidad de la punta.",
+    "spoken": "Al multiplicarlo por las velocidades articulares obtenemos la velocidad de la punta."
+  },
+  {
+    "scene": 2,
+    "text": "La primera fila contiene derivadas de equis; la segunda, de ye.",
+    "spoken": "La primera fila contiene derivadas de equis; la segunda, de ye."
+  },
+  {
+    "scene": 2,
+    "text": "Cada columna indica el aporte de una articulación al movimiento de la punta.",
+    "spoken": "Cada columna indica el aporte de una articulación al movimiento de la punta."
+  },
+  {
+    "scene": 3,
+    "text": "Con velocidades de cero coma uno y cero coma dos radianes por segundo, el ejemplo da dos componentes.",
+    "spoken": "Con velocidades de cero coma uno y cero coma dos radianes por segundo, el ejemplo da dos componentes."
+  },
+  {
+    "scene": 3,
+    "text": "Menos cero coma cero cuarenta y cinco en equis y cero coma cero veinte en ye, metros por segundo.",
+    "spoken": "Menos cero coma cero cuarenta y cinco en equis y cero coma cero veinte en ye, metros por segundo."
+  },
+  {
+    "scene": 4,
+    "text": "El determinante es el producto de longitudes por el seno del segundo ángulo.",
+    "spoken": "El determinante es el producto de longitudes por el seno del segundo ángulo."
+  },
+  {
+    "scene": 4,
+    "text": "Vale cero si el brazo está extendido o plegado. Se pierde una dirección instantánea de movimiento.",
+    "spoken": "Vale cero si el brazo está extendido o plegado. Se pierde una dirección instantánea de movimiento."
+  },
+  {
+    "scene": 5,
+    "text": "Elegimos un segmento interior al alcance de un brazo de mesa. El parámetro ese, de cero a uno, no es un tiempo físico.",
+    "spoken": "Elegimos un segmento interior al alcance de un brazo de mesa. El parámetro ese, de cero a uno, no es un tiempo físico."
+  },
+  {
+    "scene": 5,
+    "text": "Usamos una misma rama y revisamos que ninguna de cien muestras sea singular.",
+    "spoken": "Usamos una misma rama y revisamos que ninguna de cien muestras sea singular."
+  },
+  {
+    "scene": 6,
+    "text": "Aplicamos la inversa y luego la directa a cien puntos del segmento. El error es la distancia entre punto pedido y calculado.",
+    "spoken": "Aplicamos la inversa y luego la directa a cien puntos del segmento. El error es la distancia entre punto pedido y calculado."
+  },
+  {
+    "scene": 6,
+    "text": "Es error geométrico numérico, no una medida de seguimiento ni restricciones físicas.",
+    "spoken": "Es error geométrico numérico, no una medida de seguimiento ni restricciones físicas."
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 1,
+    "text": "El esquemático define las conexiones. La PCB las materializa en pistas de cobre.",
+    "spoken": "El esquemático define las conexiones. La pe ce be las materializa en pistas de cobre."
+  },
+  {
+    "scene": 1,
+    "text": "Seguimos un indicador LED alimentado a cinco volts. El esquema es conceptual; no fabricamos una placa.",
+    "spoken": "Seguimos un indicador led alimentado a cinco volts. El esquema es conceptual; no fabricamos una placa."
+  },
+  {
+    "scene": 2,
+    "text": "El pin uno alimenta la resistencia de trescientos treinta ohms y el LED vuelve a tierra.",
+    "spoken": "El pin uno alimenta la resistencia de trescientos treinta ohms y el led vuelve a tierra."
+  },
+  {
+    "scene": 2,
+    "text": "Con caída supuesta de dos volts, estimamos nueve coma cero nueve miliamperes y veintisiete coma veintisiete miliwatts de disipación.",
+    "spoken": "Con caída supuesta de dos volts, estimamos nueve coma cero nueve miliamperes y veintisiete coma veintisiete miliwatts de disipación."
+  },
+  {
+    "scene": 2,
+    "text": "Verificá las fichas técnicas reales.",
+    "spoken": "Verificá las fichas técnicas reales."
+  },
+  {
+    "scene": 3,
+    "text": "El símbolo representa la función y los pines. El footprint define huellas físicas y dimensiones.",
+    "spoken": "El símbolo representa la función y los pines. El futprint define huellas físicas y dimensiones."
+  },
+  {
+    "scene": 3,
+    "text": "Asigná los encapsulados desde el esquemático y controlá las reglas eléctricas antes de actualizar la PCB.",
+    "spoken": "Asigná los encapsulados desde el esquemático y controlá las reglas eléctricas antes de actualizar la pe ce be."
+  },
+  {
+    "scene": 4,
+    "text": "Ubicamos los componentes y el contorno; unimos las redes correspondientes.",
+    "spoken": "Ubicamos los componentes y el contorno; unimos las redes correspondientes."
+  },
+  {
+    "scene": 4,
+    "text": "Anchos y aislamiento dependen de la corriente y capacidad de fabricación.",
+    "spoken": "Anchos y aislamiento dependen de la corriente y capacidad de fabricación."
+  },
+  {
+    "scene": 5,
+    "text": "ERC revisa conexiones eléctricas. DRC revisa reglas físicas, distancias, cortos y conexiones faltantes.",
+    "spoken": "e erre ce revisa conexiones eléctricas. de erre ce revisa reglas físicas, distancias, cortos y conexiones faltantes."
+  },
+  {
+    "scene": 5,
+    "text": "Ninguno garantiza por sí solo el funcionamiento del circuito.",
+    "spoken": "Ninguno garantiza por sí solo el funcionamiento del circuito."
+  },
+  {
+    "scene": 6,
+    "text": "Generá Gerber de cobre, máscara, serigrafía y contorno según las capas necesarias.",
+    "spoken": "Generá guerber de cobre, máscara, serigrafía y contorno según las capas necesarias."
+  },
+  {
+    "scene": 6,
+    "text": "Generá los archivos de perforación e inspeccionalos. Fabricar es una etapa posterior.",
+    "spoken": "Generá los archivos de perforación e inspeccionalos. Fabricar es una etapa posterior."
+  }
+]

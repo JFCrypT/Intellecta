@@ -1,0 +1,13 @@
+{
+  "status": "PASS_POST_APROBACION_TEORICA",
+  "ep": "EP095",
+  "approved_png_sha_pixel_exact": 5,
+  "scene_content_dynamic": 5,
+  "scope": "QA teórica; no audio/video final ni publicación.",
+  "primitive_signed": true,
+  "field_rejections": 7,
+  "tampered_and_wrong_key_rejected": true,
+  "UP_mandatory": true,
+  "UV_if_required": true,
+  "limit": "Simulación de predicados y firmas locales. Sin ceremonia WebAuthn, RP, navegador ni autenticador real."
+}

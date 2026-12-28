@@ -1,0 +1,1 @@
+Del esquema al cobre: resistencia de LED, conexiones, footprints, ruteo, ERC/DRC y archivos Gerber. Ejemplo conceptual, sin fabricación. #Intellecta #PCB #KiCad #Electronica
