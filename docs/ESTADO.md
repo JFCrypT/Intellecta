@@ -1,6 +1,6 @@
 # Estado operativo de Intellecta
 
-Último cierre verificado: **27/12/2026, 21:30 AR**; planificación actualizada **28/12/2026, 09:24 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Último cierre verificado: **27/12/2026, 21:30 AR**; planificación actualizada **28/12/2026, 09:48 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
@@ -9,6 +9,7 @@
 | Total | 54 (40,3 %) | 134 | 80 |
 
 ## Producción y distribución vigente
+- **28/12 09:48 AR — Instagram en revisión:** tras restablecer sesión, el segundo envío de EP070 informó error; visibilidad final no comprobada. Meta confirmó recepción de apelación y perfil temporalmente no visible. No repetir apelación, acceso ni publicación; revisar sólo estado oficial y notificar resolución. Mantener producción privada con QA, 54/134 cierres y EP070 pendiente de espejo.
 - **28/12 09:24 AR — EP071 v1.1 QA final PASS, reserva:** 70,5667 s, 14/14 WAV y AAC, 21 subtítulos exactos, 6/6 PNG aprobados exactos y 13 cuadros examinados. Música original Atención de Neón. Respaldo MP4/ZIP recuperado 2/2 byte-idéntico; no publicación. [QA final](../episodes/EP071/produccion/QA_FINAL_EP071_v1.1.md). Próxima producción EP072. Mantener bloqueo de distribución hasta conciliar EP070.
 - **28/12 08:59 AR — diez cheat sheets en reserva privada:** CS027–036, 40/40 PNG RGB 1080×1350 exactos con manifiesto aprobado, manifiestos posteriores y copia privada recuperada. Sin música. Auditoría teórica y QA final PASS. Pendientes de publicación en el orden de los diez ciclos.
 - **28/12 08:52 AR — incidencia EP070:** TikTok público verificado, [EP070](https://www.tiktok.com/@intellecta.knowledge/video/7724316029333130503); Instagram rechazó el envío y cerró sesión. EP070 QA final PASS y respaldo privado recuperable, sin cierre espejo ni archivo Drive definitivo. 54/134 cerradas; 0/40 prioritarias cerradas en ambos perfiles. El propietario pidió detener nuevos intentos de acceso; continuar producción privada, no publicar más hasta conciliar EP070. Posteriormente, IG público verificado primero, TT después, detener envíos ante cualquier diferencia.
