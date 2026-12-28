@@ -6,7 +6,7 @@
 
 ## Orden vigente: prioridad absoluta desde 27/12 23:14 AR
 
-El [plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099 / CS027–036 precede a todas las piezas pendientes del itinerario anterior, incluido GPU. Diez ciclos consecutivos, cada uno 3+1; ninguna pieza anterior antes de CS036 cerrada. Todos los fotogramas v1.1 aprobados 28/12 00:40 AR; revisión teórica posterior PASS, producción/QA final por pieza. Publicación sin horario, sin romper espejo. [Preproducción](PREPRODUCCION_PRIORITARIOS_20261227.md). Mantener aprobaciones anteriores y reanudar luego desde EP028.
+El [plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099 / CS027–036 precede a todas las piezas pendientes del itinerario anterior, incluido GPU. Diez ciclos consecutivos, cada uno 3+1; ninguna pieza anterior antes de CS036 cerrada. Todos los fotogramas v1.1 aprobados 28/12 00:40 AR; revisión teórica posterior PASS, producción/QA final por pieza. Publicación de un ciclo por día en horarios 09:00, 12:30, 18:30 y 21:30 AR, sin romper espejo. [Preproducción](PREPRODUCCION_PRIORITARIOS_20261227.md). Mantener aprobaciones anteriores y reanudar luego desde EP028.
 
 ## Itinerario anterior (historial cerrado y cola suspendida)
 
@@ -110,7 +110,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP068](../episodes/EP068/) | Computación paralela | CUDA con Python | CuPy, Numba-CUDA, transferencia y kernel suma vectorial | v1.1 aprobado, teoría posterior PASS, QA final pendiente |
 | [EP069](../episodes/EP069/) | Computación paralela | Benchmark CPU y GPU | Producto matricial, sincronización, medidas externas y código reproducible | v1.1 aprobado, teoría posterior PASS con limitación GPU física, QA final pendiente |
 
-| EP070 | IA | Tokens y embeddings | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 QA final PASS; TikTok público, Instagram pendiente; no cerrado |
+| EP070 | IA | Tokens y embeddings | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 QA final PASS, ajuste 89,5 s; Instagram público, reemplazo TikTok en revisión; no cerrado |
 | EP071 | IA | Transformer y atención Q/K/V | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 QA teórica y final PASS; reserva privada, publicación pendiente |
 | EP072 | IA | Cuantización e inferencia | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 QA teórica y final PASS; reserva privada, publicación pendiente |
 | EP073 | Electrónica / embebidos | Arduino vs. ESP32 vs. Raspberry Pi | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |

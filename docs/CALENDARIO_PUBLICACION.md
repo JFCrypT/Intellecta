@@ -1,7 +1,21 @@
 # Calendario de publicación y reserva
 
-## Mandato vigente desde 28/12 08:26 AR
-**Prioridad absoluta del [bloque de diez ciclos](PLAN_PRIORITARIO_20261227.md)**, desde EP070 hasta CS036, 40 nuevas piezas. Ninguna pieza del plan anterior (incluido GPU) se produce ni publica mientras quede alguna prioritaria sin cerrar. Preproducción y aprobación visual por versión, auditoría posterior y QA final; sin horarios fijos, publicar inmediatamente al terminar cada pieza con QA PASS y respaldo, verificar espejo y archivar antes de enviar la siguiente. Objetivo: 40 piezas prioritarias el 28/12 sin sacrificar calidad ni rigor. Si una red falla, continuar producción privada, detener envíos hasta conciliar la diferencia; Instagram primero verificado público, luego TikTok. No intentar acceso nuevamente hasta que el propietario indique que puede reanudarlo. Tras cerrar CS036, reanudar cola antigua EP028 → EP002 → EP003 → CS010, luego GPU y resto en orden. Fechas del plan previo desde 28/12 quedan obsoletas; NO ejecutar sus horarios de publicación. Total 134 lugares, 54 cerrados y 80 pendientes. El calendario siguiente se preserva como registro histórico del plan previo.
+## Mandato vigente desde 28/12 11:16 AR
+
+Un ciclo completo por día: videos a las 09:00, 12:30 y 18:30 AR; ficha a las 21:30 AR, del 28/12/2026 al 06/01/2027. Publicar en orden tras QA PASS y respaldo, con espejo precedente verificado y archivado; si hay bloqueo, desplazar calendario sin agrupar. Todos los diez ciclos v1.1 aprobados. Sin Buffer ni gastos. EP070 se concilia hoy primero; no publicar siguiente pieza hasta confirmar ambas redes públicas y archivo individual Drive. Tras CS036 cerrar prioridades y reanudar desde 07/01 según orden EP028/EP002/EP003/CS010, luego GPU y resto; no intercalar.
+
+| Fecha AR | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
+|---|---|---|---|---|---|
+| 28/12 | LLM por dentro | EP070 | EP071 | EP072 | CS027 |
+| 29/12 | Sistemas embebidos | EP073 | EP074 | EP075 | CS028 |
+| 30/12 | Agentes de IA por dentro | EP076 | EP077 | EP078 | CS029 |
+| 31/12 | Diseño CAD, IA e impresión 3D | EP079 | EP080 | EP081 | CS030 |
+| 01/01 | Semiconductores y microchips | EP082 | EP083 | EP084 | CS031 |
+| 02/01 | Robótica matemática | EP085 | EP086 | EP087 | CS032 |
+| 03/01 | Agentes de IA y RAG | EP088 | EP089 | EP090 | CS033 |
+| 04/01 | Matemática de señales y osciloscopio | EP091 | EP092 | EP093 | CS034 |
+| 05/01 | Autenticación y criptografía en Internet | EP094 | EP095 | EP096 | CS035 |
+| 06/01 | Comunicaciones digitales | EP097 | EP098 | EP099 | CS036 |
 
 ## Calendario anterior (histórico)
 

@@ -1,0 +1,360 @@
+{
+  "source_sha256": "512333640bc9c13a8025b1a0de7c7793ffe904c5a22ce345f39cf76acb09c0cf",
+  "output_sha256": "7e9b8975ba840ab8850915e45db1a71f4ad827fac58a0bd865fd23816609ff2d",
+  "duration_s": 89.5,
+  "tempo": 1.0204841713221602,
+  "audio_cues": [
+    {
+      "cue": 1,
+      "start": 0.058791666666666666,
+      "end": 3.7432916666666665,
+      "correlation": 0.9999692026256458
+    },
+    {
+      "cue": 2,
+      "start": 3.9131666666666667,
+      "end": 6.794125,
+      "correlation": 0.9999519423491335
+    },
+    {
+      "cue": 3,
+      "start": 6.950916666666667,
+      "end": 11.595791666666667,
+      "correlation": 0.9999333375039433
+    },
+    {
+      "cue": 4,
+      "start": 11.883208333333334,
+      "end": 17.037625,
+      "correlation": 0.9999621206453836
+    },
+    {
+      "cue": 5,
+      "start": 17.2075,
+      "end": 23.969,
+      "correlation": 0.999907536779294
+    },
+    {
+      "cue": 6,
+      "start": 24.13233333333333,
+      "end": 31.97175,
+      "correlation": 0.9999463997637796
+    },
+    {
+      "cue": 7,
+      "start": 32.265708333333336,
+      "end": 39.086,
+      "correlation": 0.9999624885952392
+    },
+    {
+      "cue": 8,
+      "start": 39.255875,
+      "end": 42.64641666666667,
+      "correlation": 0.9999548940121276
+    },
+    {
+      "cue": 9,
+      "start": 42.81625,
+      "end": 47.04954166666667,
+      "correlation": 0.9999451402886589
+    },
+    {
+      "cue": 10,
+      "start": 47.32391666666667,
+      "end": 52.87029166666667,
+      "correlation": 0.9999396817341585
+    },
+    {
+      "cue": 11,
+      "start": 53.040166666666664,
+      "end": 57.783,
+      "correlation": 0.9999476930754466
+    },
+    {
+      "cue": 12,
+      "start": 58.070458333333335,
+      "end": 63.068083333333334,
+      "correlation": 0.9999283272014933
+    },
+    {
+      "cue": 13,
+      "start": 63.23141666666667,
+      "end": 67.17070833333334,
+      "correlation": 0.999917905528029
+    },
+    {
+      "cue": 14,
+      "start": 67.34708333333333,
+      "end": 73.069875,
+      "correlation": 0.9999034343546536
+    },
+    {
+      "cue": 15,
+      "start": 73.35733333333333,
+      "end": 76.4735,
+      "correlation": 0.9999222940930128
+    },
+    {
+      "cue": 16,
+      "start": 76.65641666666667,
+      "end": 81.04645833333333,
+      "correlation": 0.9999332679696353
+    },
+    {
+      "cue": 17,
+      "start": 81.229375,
+      "end": 83.18925,
+      "correlation": 0.9999209742277207
+    },
+    {
+      "cue": 18,
+      "start": 83.35258333333333,
+      "end": 86.645125,
+      "correlation": 0.9999282920221222
+    },
+    {
+      "cue": 19,
+      "start": 86.815,
+      "end": 89.26479166666667,
+      "correlation": 0.999958843250154
+    }
+  ],
+  "visual_captions": [
+    {
+      "caption": 1,
+      "cue": 1,
+      "lines": [
+        "Un modelo autorregresivo estima",
+        "probabilidades para el siguiente token."
+      ],
+      "mean_absolute_rgb_error": 0.18866319444444443,
+      "cps": 18.420604109459333
+    },
+    {
+      "caption": 2,
+      "cue": 2,
+      "lines": [
+        "Elige uno, lo agrega al contexto y repite."
+      ],
+      "mean_absolute_rgb_error": 0.17938175154320987,
+      "cps": 13.82591457920346
+    },
+    {
+      "caption": 3,
+      "cue": 3,
+      "lines": [
+        "No es una búsqueda literal de frases,"
+      ],
+      "mean_absolute_rgb_error": 0.17834812242798354,
+      "cps": 16.906528808471606
+    },
+    {
+      "caption": 4,
+      "cue": 3,
+      "lines": [
+        "aunque puede reproducir",
+        "fragmentos memorizados."
+      ],
+      "mean_absolute_rgb_error": 0.13440152391975307,
+      "cps": 17.12955573290769
+    },
+    {
+      "caption": 5,
+      "cue": 4,
+      "lines": [
+        "Un token puede representar una palabra,",
+        "fragmento, espacio o puntuación."
+      ],
+      "mean_absolute_rgb_error": 0.17263567386831274,
+      "cps": 13.522980429790588
+    },
+    {
+      "caption": 6,
+      "cue": 5,
+      "lines": [
+        "Partimos de Electrónica digital,",
+        "con punto."
+      ],
+      "mean_absolute_rgb_error": 0.11910268775720165,
+      "cps": 11.447170269613796
+    },
+    {
+      "caption": 7,
+      "cue": 5,
+      "lines": [
+        "Mostramos el espacio explícitamente."
+      ],
+      "mean_absolute_rgb_error": 0.12188946759259259,
+      "cps": 11.36209180441168
+    },
+    {
+      "caption": 8,
+      "cue": 6,
+      "lines": [
+        "Los identificadores son inventados",
+        "y dependen del tokenizador;"
+      ],
+      "mean_absolute_rgb_error": 0.12352253729423868,
+      "cps": 14.60077352814783
+    },
+    {
+      "caption": 9,
+      "cue": 6,
+      "lines": [
+        "la siguiente tabla representa",
+        "otro vocabulario didáctico."
+      ],
+      "mean_absolute_rgb_error": 0.1275585133744856,
+      "cps": 14.6641002769823
+    },
+    {
+      "caption": 10,
+      "cue": 7,
+      "lines": [
+        "En otro vocabulario ilustrativo,",
+        "la tabla de embeddings"
+      ],
+      "mean_absolute_rgb_error": 0.10825135030864197,
+      "cps": 16.50783218315259
+    },
+    {
+      "caption": 11,
+      "cue": 7,
+      "lines": [
+        "asigna un vector aprendido a",
+        "cada índice, entre cero y tres."
+      ],
+      "mean_absolute_rgb_error": 0.11552903163580247,
+      "cps": 16.400638467677574
+    },
+    {
+      "caption": 12,
+      "cue": 8,
+      "lines": [
+        "El token dos recupera",
+        "la tercera fila, destacada."
+      ],
+      "mean_absolute_rgb_error": 0.10890833976337448,
+      "cps": 13.762492952693352
+    },
+    {
+      "caption": 13,
+      "cue": 9,
+      "lines": [
+        "Estos componentes no son",
+        "propiedades semánticas explícitas."
+      ],
+      "mean_absolute_rgb_error": 0.11942772633744855,
+      "cps": 13.088818719132055
+    },
+    {
+      "caption": 14,
+      "cue": 10,
+      "lines": [
+        "Los embeddings pasan por capas del modelo,",
+        "que combinan información del contexto."
+      ],
+      "mean_absolute_rgb_error": 0.12782970036008232,
+      "cps": 14.170151636073424
+    },
+    {
+      "caption": 15,
+      "cue": 11,
+      "lines": [
+        "Una proyección final produce logits,",
+        "una puntuación para cada posible token."
+      ],
+      "mean_absolute_rgb_error": 0.20354552469135803,
+      "cps": 15.10846695204237
+    },
+    {
+      "caption": 16,
+      "cue": 12,
+      "lines": [
+        "Con estos tres logits, softmax eleva cada",
+        "puntuación como exponencial y normaliza."
+      ],
+      "mean_absolute_rgb_error": 0.15046183770576133,
+      "cps": 15.888551021851354
+    },
+    {
+      "caption": 17,
+      "cue": 13,
+      "lines": [
+        "El token sí tiene cerca del sesenta",
+        "y seis coma cinco por ciento."
+      ],
+      "mean_absolute_rgb_error": 0.11134307484567901,
+      "cps": 15.793207413319145
+    },
+    {
+      "caption": 18,
+      "cue": 14,
+      "lines": [
+        "La selección voraz elige el más probable."
+      ],
+      "mean_absolute_rgb_error": 0.10902166923868313,
+      "cps": 15.888551021851354
+    },
+    {
+      "caption": 19,
+      "cue": 14,
+      "lines": [
+        "Elegir al azar según",
+        "las probabilidades puede dar otro."
+      ],
+      "mean_absolute_rgb_error": 0.11523533950617285,
+      "cps": 16.03617983506252
+    },
+    {
+      "caption": 20,
+      "cue": 15,
+      "lines": [
+        "Podemos calcular esta",
+        "distribución con NumPy."
+      ],
+      "mean_absolute_rgb_error": 0.15349086934156378,
+      "cps": 13.640134963216992
+    },
+    {
+      "caption": 21,
+      "cue": 16,
+      "lines": [
+        "Si a cada puntuación le restás el máximo,",
+        "evitás exponenciales enormes."
+      ],
+      "mean_absolute_rgb_error": 0.16477864583333332,
+      "cps": 15.525937749401434
+    },
+    {
+      "caption": 22,
+      "cue": 17,
+      "lines": [
+        "La generación voraz elige sí."
+      ],
+      "mean_absolute_rgb_error": 0.11655462319958848,
+      "cps": 13.658788139235067
+    },
+    {
+      "caption": 23,
+      "cue": 18,
+      "lines": [
+        "El modelo amplía el contexto",
+        "y calcula otra distribución."
+      ],
+      "mean_absolute_rgb_error": 0.130551858281893,
+      "cps": 16.462527669442395
+    },
+    {
+      "caption": 24,
+      "cue": 19,
+      "lines": [
+        "Puede terminar al emitir",
+        "el token de cierre."
+      ],
+      "mean_absolute_rgb_error": 0.14417904449588478,
+      "cps": 16.036179835062516
+    }
+  ],
+  "method": "time stretch of original reference PCM with pitch-preserving atempo, output verified per cue against transformed source; original source ASR validated 19/19. No independent new ASR claimed."
+}
