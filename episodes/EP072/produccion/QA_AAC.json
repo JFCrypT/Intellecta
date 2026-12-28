@@ -1,0 +1,98 @@
+[
+  {
+    "cue": 1,
+    "expected": "Los pesos ocupan memoria. Multiplicá el número de parámetros por los bits por peso y dividí por ocho.",
+    "small": "Los pesos ocupan memoria, multiplica el número de parámetros por los bits por peso y dividí por 8.",
+    "pass": true
+  },
+  {
+    "cue": 2,
+    "expected": "El resultado está en bytes y no incluye la memoria auxiliar.",
+    "small": "El resultado está en bytes y no incluye la memoria auxiliar.",
+    "pass": true
+  },
+  {
+    "cue": 3,
+    "expected": "Con siete mil millones de pesos, dieciséis bits por peso ocupan catorce gigabytes ideales.",
+    "small": "Con 7.000 millones de pesos, 16 bits por peso ocupan 14 gigabytes ideales.",
+    "pass": true
+  },
+  {
+    "cue": 4,
+    "expected": "Ocho bits ocupan siete mil millones de bytes. Cuatro bits ocupan tres mil quinientos millones de bytes.",
+    "small": "8 bits ocupan 7.000 millones de bytes, 4 bits ocupan 3.500 millones de bytes.",
+    "pass": true
+  },
+  {
+    "cue": 5,
+    "expected": "La memoria total incluye escalas, metadatos, caché y activaciones.",
+    "small": "La memoria total incluye escalas, metadatos, calle y activaciones.",
+    "pass": true,
+    "medium": "La memoria total incluye escalas, metadatos, caché y activaciones."
+  },
+  {
+    "cue": 6,
+    "expected": "En este ejemplo simétrico dividimos cada peso por una escala de cero coma uno.",
+    "small": "En este fiem prosimétrico dividimos cada peso por una escala de 0,1.",
+    "pass": true,
+    "medium": "En este ejemplo simétrico, dividimos cada peso por una escala de 0,1."
+  },
+  {
+    "cue": 7,
+    "expected": "Redondeamos y saturamos entre menos siete y siete. Multiplicando por la escala reconstruimos el peso.",
+    "small": "Reondeamos y saturamos entre menos 7 y 7. Multiplicando por la escala, reconstruimos el peso.",
+    "pass": true,
+    "medium": "Redondeamos y saturamos entre menos 7 y 7, multiplicando por la escala reconstruimos el peso."
+  },
+  {
+    "cue": 8,
+    "expected": "Con el código calculamos los errores de cuatro pesos de ejemplo.",
+    "small": "Con el código calculamos los errores de 4 pesos de ejemplo.",
+    "pass": true
+  },
+  {
+    "cue": 9,
+    "expected": "Sin saturación el error de redondeo no supera media escala. El último peso satura.",
+    "small": "Sin saturación, el error de redondeo no supera media escala, el último peso satura.",
+    "pass": true
+  },
+  {
+    "cue": 10,
+    "expected": "El estudio midió el tiempo por token. El modelo tenía ciento setenta y cinco mil millones de pesos.",
+    "small": "El estudio midió el tiempo por token, el modelo tenía 175 mil millones de pesos.",
+    "pass": true
+  },
+  {
+    "cue": 11,
+    "expected": "La configuración FP16 usó cinco GPU. Tardó doscientos treinta milisegundos por token.",
+    "small": "La configuración FP16 usó 5 GPU, cargó 230 milisegundos por token.",
+    "pass": true,
+    "medium": "La configuración FP16 usó 5GPU, tardó 230 milisegundos por token"
+  },
+  {
+    "cue": 12,
+    "expected": "Con una tarjeta gráfica del mismo tipo y tres bits por peso, tardó setenta y uno. La relación es tres coma veinticuatro.",
+    "small": "Con una tarjeta gráfica del mismo tipo de 3 bits por peso, tardó 71. La relación es 3,24.",
+    "pass": true,
+    "medium": "Con una tarjeta gráfica del mismo tipo y 3 bits por peso, tardó 71. La relación es 3,24."
+  },
+  {
+    "cue": 13,
+    "expected": "Es un dato publicado, con configuraciones distintas, lote de uno y ciento veintiocho tokens generados.",
+    "small": "Es un dato publicado con configuraciones distintas, lote de 1 y 128 tokens generados.",
+    "pass": true
+  },
+  {
+    "cue": 14,
+    "expected": "Medí memoria, latencia, velocidad y calidad bajo condiciones comparables; no extrapoles el estudio a cuatro bits.",
+    "small": "Me di memoria, natencia, velocidad y calidad bajo condiciones comparables. No extrapoles el estudio a 4 bits.",
+    "pass": true,
+    "medium": "Medi-memoria, latencia, velocidad y calidad bajo condiciones comparables. No extrapoles el estudio a 4 bits."
+  },
+  {
+    "cue": 15,
+    "expected": "La cuantización no garantiza aceleración ni preserva toda la calidad.",
+    "small": "La cuantización no garantiza aceleración ni preserva toda la calidad.",
+    "pass": true
+  }
+]

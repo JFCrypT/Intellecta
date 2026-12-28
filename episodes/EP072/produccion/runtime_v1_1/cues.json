@@ -16,8 +16,8 @@
   },
   {
     "scene": 2,
-    "text": "Ocho bits ocupan siete gigabytes. Cuatro bits ocupan tres coma cinco gigabytes.",
-    "spoken": "Ocho bits ocupan siete gigabytes. Cuatro bits ocupan tres coma cinco gigabytes."
+    "text": "Ocho bits ocupan siete mil millones de bytes. Cuatro bits ocupan tres mil quinientos millones de bytes.",
+    "spoken": "Ocho bits ocupan siete mil millones de bytes. Cuatro bits ocupan tres mil quinientos millones de bytes."
   },
   {
     "scene": 2,
@@ -46,18 +46,18 @@
   },
   {
     "scene": 5,
-    "text": "El estudio GPTQ midió latencia por token en el modelo OPT de ciento setenta y cinco mil millones de pesos.",
-    "spoken": "El estudio ge pe te cu midió latencia por token en el modelo o pe te de ciento setenta y cinco mil millones de pesos."
+    "text": "El estudio midió el tiempo por token. El modelo tenía ciento setenta y cinco mil millones de pesos.",
+    "spoken": "El estudio midió el tiempo por token. El modelo tenía ciento setenta y cinco mil millones de pesos."
   },
   {
     "scene": 5,
-    "text": "Con cinco GPU A100 de ochenta gigabytes, FP16 tardó doscientos treinta milisegundos por token.",
-    "spoken": "Con cinco ge pe u a cien de ochenta gigabytes, efe pe dieciséis tardó doscientos treinta milisegundos por token."
+    "text": "La configuración FP16 usó cinco GPU. Tardó doscientos treinta milisegundos por token.",
+    "spoken": "La configuración efe pe dieciséis usó cinco ge pe u. Tardó doscientos treinta milisegundos por token."
   },
   {
     "scene": 5,
-    "text": "Con una GPU A100 y pesos de tres bits, tardó setenta y uno. Cociente: tres coma veinticuatro.",
-    "spoken": "Con una ge pe u a cien y pesos de tres bits, tardó setenta y uno. Cociente: tres coma veinticuatro."
+    "text": "Con una tarjeta gráfica del mismo tipo y tres bits por peso, tardó setenta y uno. La relación es tres coma veinticuatro.",
+    "spoken": "Con una tarjeta gráfica del mismo tipo y tres bits por peso, tardó setenta y uno. La relación es tres coma veinticuatro."
   },
   {
     "scene": 5,

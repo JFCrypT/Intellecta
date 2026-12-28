@@ -1,0 +1,7 @@
+# EP072 — Cuantización e inferencia v1.1
+**QA final PASS.** 28/12/2026, 10:54 AR; no publicado. Reserva privada, no cierre.
+- Teoría posterior a aprobación: [fuentes y pruebas](QA_FUENTES.md). Frantar et al. GPTQ (ICLR 2023, tabla 6), Jacob et al. CVPR 2018, Jurafsky/Martin; 14.001 puntos comprobados, ejemplo NumPy, pesos y memoria nominal, latencias publicadas de OPT-175B a 230/71 ms/token, 5/1 A100–80GB, no benchmark propio.
+- MP4 H.264/AAC, 1080×1920, 30 fps, 89,7 s, 2691 cuadros, 2871254 bytes, SHA-256 `a58a4f16282b2aab566f9bb0062914b19d54fe230e5de58635a87027159d822d`.
+- 6/6 PNG exactos por SHA, 14 cuadros decodificados inspeccionados, 24 subtítulos exactos, max 18,64 caracteres/s; 15/15 WAV y AAC ASR. Retomas no materiales: unidades de bytes decimales inequívocas, siglas hardware en visual y narración equivalente, razón 3,24; no se aceptó GB/Gb ambiguo ni GPU/CPU confundido. No se alteraron fotogramas.
+- Voz Orpheus Rioplatense 1795 male, sin clonación. Música original Memoria de Cristal, Intellecta, 114 BPM, semilla 72721; SHA-256 de la pista `515e4b0d565ab015edfbdece1312105670ea6d997d25bf6524652132af4a3665`. Voz:música 22 dB, mínimo 22,36 dB por cue, −1,86 dBTP; F0 mediano 102,92–130,02 Hz. Revisión visual y acústica objetiva, no escucha humana.
+- [QA técnica](QA_TECH.json) · [ASR AAC](QA_AAC.json) · [pitch](QA_F0.json) · [ratio](QA_RATIO.json). Publicación pendiente de espejo activo y horario acordado.

@@ -1,0 +1,116 @@
+1
+00:00:00,000 --> 00:00:03,267
+Los pesos ocupan memoria.
+Multiplicá el número
+
+2
+00:00:03,267 --> 00:00:07,133
+de parámetros por los bits
+por peso y dividí por ocho.
+
+3
+00:00:07,133 --> 00:00:10,733
+El resultado está en bytes y no
+incluye la memoria auxiliar.
+
+4
+00:00:10,733 --> 00:00:12,733
+Con siete mil millones de pesos,
+
+5
+00:00:12,733 --> 00:00:16,333
+dieciséis bits por peso ocupan
+catorce gigabytes ideales.
+
+6
+00:00:16,333 --> 00:00:19,067
+Ocho bits ocupan siete
+mil millones de bytes.
+
+7
+00:00:19,067 --> 00:00:22,500
+Cuatro bits ocupan tres mil
+quinientos millones de bytes.
+
+8
+00:00:22,500 --> 00:00:27,367
+La memoria total incluye escalas,
+metadatos, caché y activaciones.
+
+9
+00:00:27,367 --> 00:00:32,533
+En este ejemplo simétrico dividimos cada
+peso por una escala de cero coma uno.
+
+10
+00:00:32,533 --> 00:00:36,067
+Redondeamos y saturamos
+entre menos siete y siete.
+
+11
+00:00:36,067 --> 00:00:39,600
+Multiplicando por la escala
+reconstruimos el peso.
+
+12
+00:00:39,600 --> 00:00:43,033
+Con el código calculamos los errores
+de cuatro pesos de ejemplo.
+
+13
+00:00:43,033 --> 00:00:45,967
+Sin saturación el error de redondeo no
+
+14
+00:00:45,967 --> 00:00:49,267
+supera media escala.
+El último peso satura.
+
+15
+00:00:49,267 --> 00:00:51,667
+El estudio midió el tiempo por token.
+
+16
+00:00:51,667 --> 00:00:55,633
+El modelo tenía ciento setenta
+y cinco mil millones de pesos.
+
+17
+00:00:55,633 --> 00:01:03,133
+La configuración FP16 usó cinco GPU. Tardó
+doscientos treinta milisegundos por token.
+
+18
+00:01:03,133 --> 00:01:06,800
+Con una tarjeta gráfica del mismo
+tipo y tres bits por peso,
+
+19
+00:01:06,800 --> 00:01:10,433
+tardó setenta y uno.
+La relación es tres coma veinticuatro.
+
+20
+00:01:10,433 --> 00:01:14,233
+Es un dato publicado,
+con configuraciones distintas,
+
+21
+00:01:14,233 --> 00:01:17,800
+lote de uno y ciento
+veintiocho tokens generados.
+
+22
+00:01:17,800 --> 00:01:21,800
+Medí memoria, latencia,
+velocidad y calidad bajo condiciones
+
+23
+00:01:21,800 --> 00:01:25,267
+comparables; no extrapoles
+el estudio a cuatro bits.
+
+24
+00:01:25,267 --> 00:01:29,700
+La cuantización no garantiza
+aceleración ni preserva toda la calidad.
