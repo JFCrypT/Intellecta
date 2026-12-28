@@ -1,0 +1,3 @@
+¿Cómo reduce memoria un LLM? FP16, INT8, INT4, error de cuantización y una comparación publicada de GPTQ con hardware declarado. ¿Qué medirías en tu equipo?
+#Intellecta #LLM #IA #GPU #Cuantización #Python
+Música: Memoria de Cristal — Intellecta.

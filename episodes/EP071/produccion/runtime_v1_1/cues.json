@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "text": "La atención permite que una representación incorpore información de otras posiciones.",
+    "spoken": "La atención permite que una representación incorpore información de otras posiciones."
+  },
+  {
+    "scene": 1,
+    "text": "Consultas y claves determinan la afinidad. La salida es una suma ponderada de valores.",
+    "spoken": "Consultas y claves determinan la afinidad. La salida es una suma ponderada de valores."
+  },
+  {
+    "scene": 2,
+    "text": "En la atención sobre la misma entrada, se aplican tres matrices de pesos entrenables.",
+    "spoken": "En la atención sobre la misma entrada, se aplican tres matrices de pesos entrenables."
+  },
+  {
+    "scene": 2,
+    "text": "Consultas y claves comparten dimensión por cabeza. Los valores pueden tener otra dimensión.",
+    "spoken": "Consultas y claves comparten dimensión por cabeza. Los valores pueden tener otra dimensión."
+  },
+  {
+    "scene": 3,
+    "text": "La consulta uno, cero tiene producto interno uno con la primera clave y cero con la segunda.",
+    "spoken": "La consulta uno, cero tiene producto interno uno con la primera clave y cero con la segunda."
+  },
+  {
+    "scene": 3,
+    "text": "Dividimos por raíz de dos. Obtenemos cero coma siete cero siete y cero.",
+    "spoken": "Dividimos por raíz de dos. Obtenemos cero coma siete cero siete y cero."
+  },
+  {
+    "scene": 4,
+    "text": "Softmax convierte las puntuaciones en pesos: cerca de sesenta y siete y treinta y tres por ciento.",
+    "spoken": "Soft máx convierte las puntuaciones en pesos: cerca de sesenta y siete y treinta y tres por ciento."
+  },
+  {
+    "scene": 4,
+    "text": "Multiplicamos cada vector de valores por su peso y sumamos.",
+    "spoken": "Multiplicamos cada vector de valores por su peso y sumamos."
+  },
+  {
+    "scene": 4,
+    "text": "Sin redondear antes, obtenemos uno coma tres cuatro cero y uno coma tres dos uno.",
+    "spoken": "Sin redondear antes, obtenemos uno coma tres cuatro cero y uno coma tres dos uno."
+  },
+  {
+    "scene": 5,
+    "text": "La máscara causal suma menos infinito a las puntuaciones de las posiciones futuras.",
+    "spoken": "La máscara causal suma menos infinito a las puntuaciones de las posiciones futuras."
+  },
+  {
+    "scene": 5,
+    "text": "Después de normalizar, su peso es cero. La última consulta puede atender ambas claves.",
+    "spoken": "Después de normalizar, su peso es cero. La última consulta puede atender ambas claves."
+  },
+  {
+    "scene": 6,
+    "text": "El código en NumPy reproduce la última consulta, con las dos claves permitidas.",
+    "spoken": "El código en Núm pai reproduce la última consulta, con las dos claves permitidas."
+  },
+  {
+    "scene": 6,
+    "text": "No hace falta agregar máscara en este ejemplo.",
+    "spoken": "No hace falta agregar máscara en este ejemplo."
+  },
+  {
+    "scene": 6,
+    "text": "Con múltiples cabezas, se usan distintas proyecciones, se concatenan las salidas y se proyectan otra vez.",
+    "spoken": "Con múltiples cabezas, se usan distintas proyecciones, se concatenan las salidas y se proyectan otra vez."
+  }
+]

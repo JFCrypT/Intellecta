@@ -1,0 +1,2 @@
+LLM por dentro: tokenización, embeddings, logits, atención causal y cuantización. Fórmulas y referencia rápida para estudiar.
+#Intellecta #LLM #IA #Transformer #Cuantización #CheatSheet

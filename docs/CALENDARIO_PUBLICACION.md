@@ -1,7 +1,7 @@
 # Calendario de publicación y reserva
 
-## Mandato vigente desde 27/12 23:14 AR
-**Prioridad absoluta del [bloque de diez ciclos](PLAN_PRIORITARIO_20261227.md)**, desde EP070 hasta CS036, 40 nuevas piezas. Ninguna pieza del plan anterior (incluido GPU) se produce ni publica mientras quede alguna prioritaria sin cerrar. Preproducción y aprobación visual por versión, auditoría posterior y QA final; aprovechar ventanas operativas, no prometer horarios sin aprobación/QA. Tras cerrar CS036, reanudar cola antigua EP028 → EP002 → EP003 → CS010, luego GPU y resto en orden. Fechas del plan previo desde 28/12 quedan obsoletas; NO ejecutar sus horarios de publicación. Total 134 lugares, 54 cerrados y 80 pendientes. El calendario siguiente se preserva como registro histórico del plan previo.
+## Mandato vigente desde 28/12 08:26 AR
+**Prioridad absoluta del [bloque de diez ciclos](PLAN_PRIORITARIO_20261227.md)**, desde EP070 hasta CS036, 40 nuevas piezas. Ninguna pieza del plan anterior (incluido GPU) se produce ni publica mientras quede alguna prioritaria sin cerrar. Preproducción y aprobación visual por versión, auditoría posterior y QA final; sin horarios fijos, publicar inmediatamente al terminar cada pieza con QA PASS y respaldo, verificar espejo y archivar antes de enviar la siguiente. Objetivo: 40 piezas prioritarias el 28/12 sin sacrificar calidad ni rigor. Si una red falla, continuar producción privada, detener envíos hasta conciliar la diferencia; Instagram primero verificado público, luego TikTok. No intentar acceso nuevamente hasta que el propietario indique que puede reanudarlo. Tras cerrar CS036, reanudar cola antigua EP028 → EP002 → EP003 → CS010, luego GPU y resto en orden. Fechas del plan previo desde 28/12 quedan obsoletas; NO ejecutar sus horarios de publicación. Total 134 lugares, 54 cerrados y 80 pendientes. El calendario siguiente se preserva como registro histórico del plan previo.
 
 ## Calendario anterior (histórico)
 

@@ -1,0 +1,55 @@
+{
+  "id": "CS027",
+  "version": "v1.1",
+  "approved": "28/12/2026 00:40 AR",
+  "status": "PASS",
+  "theoretical_post_approval": "PASS",
+  "music": false,
+  "plates": [
+    {
+      "file": "CS027_v1.0_01.png",
+      "sha256": "3e8016adacfe90a17400e27e8b1e5a153a64872c3e8466fb5e625ac764b6bbbb",
+      "bytes": 77306,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 1
+    },
+    {
+      "file": "CS027_v1.0_02.png",
+      "sha256": "ee8f98f388d4138f165408ce11962d11de314c76f56671c0afe6f4d427ff6f1f",
+      "bytes": 86979,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 2
+    },
+    {
+      "file": "CS027_v1.0_03.png",
+      "sha256": "b03bb2d2939ce4dbd3f7600f4680751d65ba46e0a20d51d41d714234c8ae2f0a",
+      "bytes": 119854,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 3
+    },
+    {
+      "file": "CS027_v1.1_04.png",
+      "sha256": "b3a78c1120754ee86aeb1841e9578928cd7e6d60c6de9f0ba5982b10af38e7bb",
+      "bytes": 108505,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 4
+    }
+  ],
+  "scope": "Control final independiente: SHA-256 y bytes exactos con manifiesto aprobado y manifiesto de auditoría posterior; PNG RGB 1080×1350 legible, orden exacto, copia privada recuperada byte-idéntica; sin audio. Publicación pendiente."
+}

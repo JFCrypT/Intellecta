@@ -1,0 +1,177 @@
+{
+  "episode": "EP072",
+  "title": "LLM: CUANTIZACIÓN Y RENDIMIENTO",
+  "version": "v1.1",
+  "status": "PENDING_VISUAL_APPROVAL_V1_1",
+  "target_seconds": 85,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "¿Qué ocupa un modelo?",
+      "definition": "Los parámetros son pesos numéricos; su formato determina buena parte de la memoria.",
+      "formula": "M_{pesos}=\\frac{Nb}{8}",
+      "application": "N = 7 mil millones de pesos. b es el número nominal de bits por peso.",
+      "voiceover": "Almacenar un modelo requiere memoria. Si tiene ene parámetros y cada peso ocupa be bits, dividimos su producto por ocho para obtener bytes de pesos. La memoria total también depende de estructuras auxiliares.",
+      "visual": [
+        "cards",
+        [
+          [
+            "PESOS",
+            "Parámetros del modelo"
+          ],
+          [
+            "PRECISIÓN",
+            "Número de bits por peso"
+          ],
+          [
+            "MEMORIA",
+            "Tamaño ideal de pesos"
+          ],
+          [
+            "INFERENCIA",
+            "Pesos + KV cache + activaciones"
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "FP16, INT8 e INT4",
+      "definition": "Una cuantización de pesos reduce la cantidad nominal de bits por parámetro.",
+      "formula": "7\\times10^9\\times\\frac{b}{8}",
+      "application": "Pesos ideales, en GB decimales: 14 GB FP16; 7 GB INT8; 3,5 GB INT4.",
+      "voiceover": "En un modelo de siete mil millones de pesos, FP dieciséis necesita catorce gigabytes ideales. INT ocho necesita siete e INT cuatro tres coma cinco. Estos valores son mínimos nominales, no un presupuesto total de VRAM.",
+      "visual": [
+        "bars",
+        [
+          [
+            "FP16 · 16 bits",
+            14
+          ],
+          [
+            "INT8 · 8 bits",
+            7
+          ],
+          [
+            "INT4 · 4 bits",
+            3.5
+          ]
+        ],
+        "GB",
+        "No incluye escalas, metadatos, empaquetado ni KV cache."
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "De un real a un entero",
+      "definition": "El ejemplo usa cuantización simétrica uniforme con una escala positiva.",
+      "formula": "q=\\operatorname{clip}(\\operatorname{round}(w/s),-7,7)",
+      "application": "INT4 simétrico ilustrativo: −7 a 7; una escala s = 0,1.",
+      "voiceover": "Con una escala de cero coma uno, dividimos cada peso por la escala, redondeamos y saturamos entre menos siete y siete. Al deshacer la cuantización recuperamos valores aproximados. Una escala debe elegirse según el grupo de pesos y el método.",
+      "visual": [
+        "table",
+        [
+          "w",
+          "q",
+          "w reconstruido"
+        ],
+        [
+          [
+            "0,23",
+            "2",
+            "0,2"
+          ],
+          [
+            "−0,64",
+            "−6",
+            "−0,6"
+          ],
+          [
+            "0,70",
+            "7",
+            "0,7"
+          ],
+          [
+            "−0,82",
+            "−7",
+            "−0,7"
+          ]
+        ],
+        "Se redondea y satura. La reconstrucción es ŵ = s·q."
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "¿Cuánto error agrega?",
+      "definition": "La reconstrucción se compara con el valor original, no solo con los bits.",
+      "formula": "e=w-\\hat w,\\quad |e|=|w-sq|",
+      "application": "Sin saturación, el error absoluto del redondeo es como máximo s/2.",
+      "voiceover": "Este código calcula el error de cuatro pesos. Para el cuarto, la saturación hace que el error sea mayor a media escala. En modelos reales se estudia también el error del modelo completo y se evalúa la calidad.",
+      "visual": [
+        "code",
+        [
+          "import numpy as np",
+          "w = np.array([.23,-.64,.7,-.82])",
+          "s = .1",
+          "q = np.clip(np.rint(w/s),-7,7)",
+          "wh = s*q",
+          "print(np.abs(w-wh).round(2))"
+        ],
+        "Cuantización simétrica / juguete",
+        "[0.03 0.04 0.00 0.12] · el último satura"
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "Una comparación publicada",
+      "definition": "GPTQ midió latencia por token del OPT-175B con FP16 y pesos de 3 bits.",
+      "formula": "S=\\frac{230}{71}\\approx3,24",
+      "application": "A100 de 80 GB: 230 ms FP16 (5 GPU) frente a 71 ms GPTQ (1 GPU).",
+      "voiceover": "GPTQ reporta en su tabla seis doscientos treinta milisegundos por token con cinco A cien y setenta y uno con una A cien y pesos de tres bits. El cociente es tres coma veinticuatro. Es un resultado de autores, con hardware distinto en cada configuración; no lo extrapolamos a INT cuatro.",
+      "visual": [
+        "bars",
+        [
+          [
+            "FP16 · 5 × A100",
+            230
+          ],
+          [
+            "GPTQ 3 bits · 1 × A100",
+            71
+          ]
+        ],
+        "ms/token",
+        "GPTQ, ICLR 2023, tabla 6. Batch 1 · secuencia de 128 · dato publicado."
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Qué comparar en tu equipo",
+      "definition": "El rendimiento depende de kernels, tipo de carga, memoria y hardware.",
+      "formula": "",
+      "application": "Medí memoria real, latencia por token y calidad con el mismo modelo y condiciones.",
+      "voiceover": "Para comparar formatos, conservá el mismo modelo y los mismos datos de evaluación. Registrá hardware, método de cuantización y carga. La cuantización puede degradar calidad y no garantiza velocidad. No presentamos mediciones físicas propias.",
+      "visual": [
+        "cards",
+        [
+          [
+            "MISMO MODELO",
+            "Mismo prompt y longitud"
+          ],
+          [
+            "RECURSOS",
+            "GPU/CPU y pico de memoria"
+          ],
+          [
+            "RENDIMIENTO",
+            "Tokens/s y tiempo al primer token"
+          ],
+          [
+            "CALIDAD",
+            "Perplejidad o evaluación por tarea"
+          ]
+        ]
+      ]
+    }
+  ]
+}
