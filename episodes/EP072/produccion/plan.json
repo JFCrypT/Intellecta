@@ -1,0 +1,383 @@
+{
+  "duration_s": 89.7,
+  "frame_count": 2691,
+  "music_source_sections": [
+    {
+      "title": "Memoria de Cristal",
+      "author": "Intellecta",
+      "source": "composición original procedural",
+      "seed": 72721,
+      "source_start_s": 0,
+      "source_end_s": 89.7
+    }
+  ],
+  "active_ratio_dB": 22.0,
+  "peak": 0.800000011920929,
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 214,
+      "voice_start_s": 0.06,
+      "voice_end_s": 7.02,
+      "text": "Los pesos ocupan memoria. Multiplicá el número de parámetros por los bits por peso y dividí por ocho.",
+      "sha256": "f6214003c8ce802178e19c77a6e7fcbe6b653f1b7f53ff93ae45f93ed986b8b4"
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "first_frame": 214,
+      "last_frame_exclusive": 322,
+      "voice_start_s": 7.193333333333333,
+      "voice_end_s": 10.513333333333334,
+      "text": "El resultado está en bytes y no incluye la memoria auxiliar.",
+      "sha256": "d5c9a6eb20613192d0d437639cdc27b58c9f9d94957a2c1ba4d9a1fa599ee8ac"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 322,
+      "last_frame_exclusive": 490,
+      "voice_start_s": 10.793333333333333,
+      "voice_end_s": 16.233333333333334,
+      "text": "Con siete mil millones de pesos, dieciséis bits por peso ocupan catorce gigabytes ideales.",
+      "sha256": "c7d3cf8af02eb6b8c3e0f261876c27acd65ae2869bb8283baa6298779547b963"
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "first_frame": 490,
+      "last_frame_exclusive": 675,
+      "voice_start_s": 16.39333333333333,
+      "voice_end_s": 22.37333333333333,
+      "text": "Ocho bits ocupan siete mil millones de bytes. Cuatro bits ocupan tres mil quinientos millones de bytes.",
+      "sha256": "33fc93292e89f9a2139f964fafb27c5fff69709fadfb3fbe0731ba94882e44fd"
+    },
+    {
+      "cue": 5,
+      "scene": 2,
+      "first_frame": 675,
+      "last_frame_exclusive": 821,
+      "voice_start_s": 22.56,
+      "voice_end_s": 27.14,
+      "text": "La memoria total incluye escalas, metadatos, caché y activaciones.",
+      "sha256": "02c67b9a4612c493409a666aa02497d6fc1b7370a3ea79b840fe9e84a1d2d8f7"
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "first_frame": 821,
+      "last_frame_exclusive": 976,
+      "voice_start_s": 27.426666666666666,
+      "voice_end_s": 32.406666666666666,
+      "text": "En este ejemplo simétrico dividimos cada peso por una escala de cero coma uno.",
+      "sha256": "8dc8a3d0a243747d255ee0b88d65e1f7b51e07464cb33ee674a525fa9758a00f"
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "first_frame": 976,
+      "last_frame_exclusive": 1188,
+      "voice_start_s": 32.593333333333334,
+      "voice_end_s": 39.35333333333333,
+      "text": "Redondeamos y saturamos entre menos siete y siete. Multiplicando por la escala reconstruimos el peso.",
+      "sha256": "95492c5f0a6c0dd3a2a80082a5bd5e3fd591eb1e396ae31027127a95e2e832d6"
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "first_frame": 1188,
+      "last_frame_exclusive": 1291,
+      "voice_start_s": 39.660000000000004,
+      "voice_end_s": 42.84,
+      "text": "Con el código calculamos los errores de cuatro pesos de ejemplo.",
+      "sha256": "9ef74912ba3f27b177444481b85e7692cf4b3446960249d1d58b0f94ad27deb0"
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "first_frame": 1291,
+      "last_frame_exclusive": 1478,
+      "voice_start_s": 43.093333333333334,
+      "voice_end_s": 49.03333333333333,
+      "text": "Sin saturación el error de redondeo no supera media escala. El último peso satura.",
+      "sha256": "bc60202afee3021d4dc122c2736404b96d301488a67f450289468106ee7ede2c"
+    },
+    {
+      "cue": 10,
+      "scene": 5,
+      "first_frame": 1478,
+      "last_frame_exclusive": 1669,
+      "voice_start_s": 49.32666666666667,
+      "voice_end_s": 55.526666666666664,
+      "text": "El estudio midió el tiempo por token. El modelo tenía ciento setenta y cinco mil millones de pesos.",
+      "sha256": "237f0ac3ad192ab7a4d70e8509f2143a98064f523bbaaffdc2386ee17eebc98a"
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "first_frame": 1669,
+      "last_frame_exclusive": 1894,
+      "voice_start_s": 55.693333333333335,
+      "voice_end_s": 63.03333333333333,
+      "text": "La configuración FP16 usó cinco GPU. Tardó doscientos treinta milisegundos por token.",
+      "sha256": "c176b27b7d9336da1eb555dfd36c1fcc14833d8f75aa245af3aa120d61d4804d"
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "first_frame": 1894,
+      "last_frame_exclusive": 2113,
+      "voice_start_s": 63.193333333333335,
+      "voice_end_s": 70.31333333333333,
+      "text": "Con una tarjeta gráfica del mismo tipo y tres bits por peso, tardó setenta y uno. La relación es tres coma veinticuatro.",
+      "sha256": "58306b551f6ceee5c7648f597e7e6b45dcfd1d8583747b39037ed492065ad2fd"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "first_frame": 2113,
+      "last_frame_exclusive": 2334,
+      "voice_start_s": 70.49333333333334,
+      "voice_end_s": 77.57333333333334,
+      "text": "Es un dato publicado, con configuraciones distintas, lote de uno y ciento veintiocho tokens generados.",
+      "sha256": "25fdaa7b82b9727a45391470555db101036ac99ef06a901ac80ea2381039d902"
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "first_frame": 2334,
+      "last_frame_exclusive": 2558,
+      "voice_start_s": 77.86,
+      "voice_end_s": 85.14,
+      "text": "Medí memoria, latencia, velocidad y calidad bajo condiciones comparables; no extrapoles el estudio a cuatro bits.",
+      "sha256": "77c3712a24419c4cdca5ec2678d143c4fe7ab6f49f8a2a4ab61f0516c5536ded"
+    },
+    {
+      "cue": 15,
+      "scene": 6,
+      "first_frame": 2558,
+      "last_frame_exclusive": 2691,
+      "voice_start_s": 85.32666666666667,
+      "voice_end_s": 89.46666666666667,
+      "text": "La cuantización no garantiza aceleración ni preserva toda la calidad.",
+      "sha256": "2a10816fe5d4d952d990546aa0e5d19523b786154a025a38163e7dcaff836629"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 0,
+      "last_frame_exclusive": 98,
+      "lines": [
+        "Los pesos ocupan memoria.",
+        "Multiplicá el número"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 98,
+      "last_frame_exclusive": 214,
+      "lines": [
+        "de parámetros por los bits",
+        "por peso y dividí por ocho."
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 214,
+      "last_frame_exclusive": 322,
+      "lines": [
+        "El resultado está en bytes y no",
+        "incluye la memoria auxiliar."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 322,
+      "last_frame_exclusive": 382,
+      "lines": [
+        "Con siete mil millones de pesos,"
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 382,
+      "last_frame_exclusive": 490,
+      "lines": [
+        "dieciséis bits por peso ocupan",
+        "catorce gigabytes ideales."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 490,
+      "last_frame_exclusive": 572,
+      "lines": [
+        "Ocho bits ocupan siete",
+        "mil millones de bytes."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 572,
+      "last_frame_exclusive": 675,
+      "lines": [
+        "Cuatro bits ocupan tres mil",
+        "quinientos millones de bytes."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 675,
+      "last_frame_exclusive": 821,
+      "lines": [
+        "La memoria total incluye escalas,",
+        "metadatos, caché y activaciones."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 821,
+      "last_frame_exclusive": 976,
+      "lines": [
+        "En este ejemplo simétrico dividimos cada",
+        "peso por una escala de cero coma uno."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 976,
+      "last_frame_exclusive": 1082,
+      "lines": [
+        "Redondeamos y saturamos",
+        "entre menos siete y siete."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 1082,
+      "last_frame_exclusive": 1188,
+      "lines": [
+        "Multiplicando por la escala",
+        "reconstruimos el peso."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 1188,
+      "last_frame_exclusive": 1291,
+      "lines": [
+        "Con el código calculamos los errores",
+        "de cuatro pesos de ejemplo."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1291,
+      "last_frame_exclusive": 1379,
+      "lines": [
+        "Sin saturación el error de redondeo no"
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1379,
+      "last_frame_exclusive": 1478,
+      "lines": [
+        "supera media escala.",
+        "El último peso satura."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1478,
+      "last_frame_exclusive": 1550,
+      "lines": [
+        "El estudio midió el tiempo por token."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1550,
+      "last_frame_exclusive": 1669,
+      "lines": [
+        "El modelo tenía ciento setenta",
+        "y cinco mil millones de pesos."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1669,
+      "last_frame_exclusive": 1894,
+      "lines": [
+        "La configuración FP16 usó cinco GPU. Tardó",
+        "doscientos treinta milisegundos por token."
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1894,
+      "last_frame_exclusive": 2004,
+      "lines": [
+        "Con una tarjeta gráfica del mismo",
+        "tipo y tres bits por peso,"
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 2004,
+      "last_frame_exclusive": 2113,
+      "lines": [
+        "tardó setenta y uno.",
+        "La relación es tres coma veinticuatro."
+      ],
+      "cue": 12
+    },
+    {
+      "first_frame": 2113,
+      "last_frame_exclusive": 2227,
+      "lines": [
+        "Es un dato publicado,",
+        "con configuraciones distintas,"
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 2227,
+      "last_frame_exclusive": 2334,
+      "lines": [
+        "lote de uno y ciento",
+        "veintiocho tokens generados."
+      ],
+      "cue": 13
+    },
+    {
+      "first_frame": 2334,
+      "last_frame_exclusive": 2454,
+      "lines": [
+        "Medí memoria, latencia,",
+        "velocidad y calidad bajo condiciones"
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 2454,
+      "last_frame_exclusive": 2558,
+      "lines": [
+        "comparables; no extrapoles",
+        "el estudio a cuatro bits."
+      ],
+      "cue": 14
+    },
+    {
+      "first_frame": 2558,
+      "last_frame_exclusive": 2691,
+      "lines": [
+        "La cuantización no garantiza",
+        "aceleración ni preserva toda la calidad."
+      ],
+      "cue": 15
+    }
+  ]
+}

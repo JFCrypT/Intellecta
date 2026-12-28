@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**28/12 10:54 AR — EP072 Cuantización RESERVA:** v1.1 QA posterior y final PASS, 89,7 s, 2691 cuadros, 15/15 WAV/AAC exactos, 24 subtítulos, 6/6 PNG exactos, 14 cuadros examinados. Memoria de Cristal original; respaldo 2/2 recuperable. C01 completo en producción privada y EP073 en síntesis siguiente. Acceso IG sin restricciones comunicado; MBS exige <90s para EP070 (91,3), no nuevo envío. José pide retomar calendario escalonado y no publicar en bloque. 54/134 cierres, 13/40 prioritarias terminadas, 0/40 cerradas en ambas redes.
+
 **28/12 09:48 AR — Revisión de Instagram:** segundo envío EP070 rechazado; Meta informó revisión de perfil y visibilidad temporalmente restringida. No confirmar publicación ni estado definitivo. Sólo seguimiento oficial de la revisión, ninguna nueva publicación hasta resolver y acordar vía de distribución. Producción privada continúa.
 
 **28/12 09:24 AR — EP071 Transformer RESERVA:** v1.1, QA teórica y final PASS, 70,5667 s, 14/14 WAV/AAC, 21 subtítulos, 6/6 PNG exactos, 13 cuadros examinados. Atención de Neón synthwave original. Respaldo MP4/ZIP 2/2 exactos. La retoma de cue10 confirmó la formulación no material en AAC; cue11 ajuste gramatical. No se publica: espejo EP070 pendiente. 54/134 cerradas, 0/40 prioritarias cerradas; 2 videos y 10 fichas terminados (EP070 parcial). Inicia EP072.

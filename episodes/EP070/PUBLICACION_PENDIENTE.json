@@ -14,14 +14,14 @@
   "instagram": {
     "status": "NOT_VERIFIED_PUBLIC",
     "url": null,
-    "details": "Segundo envío tras reautenticación informada el 28/12 09:36 AR devolvió error. Visibilidad final no comprobable porque Meta confirmó revisión del perfil y que está temporalmente no visible.",
-    "account_state": "APPEAL_IN_REVIEW",
-    "account_state_observed_at_ar": "2026-12-28T09:48:00-03:00"
+    "details": "Perfil propio accesible tras recarga, Profile status y Features you can use todas disponibles, 55 posts y EP070 ausente. MBS editor exacto 91,3333 s; copyright sin problemas, exige <90 s; no submit.",
+    "account_state": "ACCESS_RESTORED_ALL_FEATURES",
+    "account_state_observed_at_ar": "2026-12-28T10:49:00-03:00"
   },
   "drive": {
     "status": "PENDING_BOTH_PUBLIC",
     "url": null
   },
-  "next": "Sólo verificar estado de revisión por vía oficial; ningún nuevo envío ni intento de autenticación hasta resolución y acuerdo de método. Al recuperar acceso conciliar si EP070 existe en Instagram antes de cualquier envío; no duplicar TikTok. Cerrar sólo tras verificar ambas redes y archivo.",
+  "next": "Acuerdo de ajuste no material de duración o vía oficial apropiada pendiente; no duplicar TikTok. Verificar Instagram tras publicar, archivar y cerrar sólo si ambos públicos.",
   "closure": false
 }

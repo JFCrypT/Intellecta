@@ -234,3 +234,6 @@ Original procedural Intellecta, 117 BPM, seed7071, sin muestras, intervalo 0–9
 
 ## EP071 · Atención de Neón (reserva privada, no publicado)
 Original procedural Intellecta, 120 BPM, semilla 7173, sin muestras, intervalo 0–70,5667 s; voz:música 22 dB, mínimo por cue 23,07 dB, −1,94 dBTP. SHA-256 pista mezclada `c3ab724ff97b3f4252ad8424f58cba6f00547875c142692a64c6da3d742a1eb4`. No reutilizar.
+
+## EP072 · Memoria de Cristal (reserva privada, no publicado)
+Original procedural Intellecta, 114 BPM, semilla 72721, sin muestras, intervalo 0–89,7 s; voz:música 22 dB, mínimo por cue 22,36 dB, −1,86 dBTP. SHA-256 pista mezclada `515e4b0d565ab015edfbdece1312105670ea6d997d25bf6524652132af4a3665`. No reutilizar.

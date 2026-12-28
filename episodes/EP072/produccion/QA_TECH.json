@@ -1,0 +1,129 @@
+{
+  "duration_s": 89.7,
+  "frame_count": 2691,
+  "bytes": 2871254,
+  "sha256": "a58a4f16282b2aab566f9bb0062914b19d54fe230e5de58635a87027159d822d",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22.0,
+  "loudness": {
+    "input_i": "-20.54",
+    "input_tp": "-1.86",
+    "input_lra": "4.40",
+    "input_thresh": "-30.98",
+    "output_i": "-16.85",
+    "output_tp": "-1.50",
+    "output_lra": "4.00",
+    "output_thresh": "-27.26",
+    "normalization_type": "dynamic",
+    "target_offset": "0.85"
+  },
+  "max_cps": 18.64077669902913,
+  "min_cue_sec": 2.0,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999493697398233
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999483639855165
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999693335981966
+    },
+    {
+      "cue": 4,
+      "correlation": 0.9999306064933465
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999297386688129
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999460345463084
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999415234152955
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999702026724636
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999132211853123
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999409944748523
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999677804322349
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999310009940582
+    },
+    {
+      "cue": 13,
+      "correlation": 0.9999594662209901
+    },
+    {
+      "cue": 14,
+      "correlation": 0.999929361621492
+    },
+    {
+      "cue": 15,
+      "correlation": 0.9999164723681987
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "f8a0e2b2c04f1e5d361b5d71e7691e3730d442b6a9afa73ef8de899a3608fd6f",
+      "decoded_mae": 1.298356294631958
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "71b2abf40d0ad2ab483152fc62fd041a607cd1e0026661174c156fb95d8d76b6",
+      "decoded_mae": 1.0761557817459106
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "825413f6f9574324db41a2c50e774f4013ed21d1f0fb952e68dc053299925f92",
+      "decoded_mae": 1.331446647644043
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "996092ebc743daaef911df35b43886cbe4cc45fce95253890fb3a961cb612927",
+      "decoded_mae": 1.188975214958191
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "cd0d5f255afa8cd4a158e60c3d74f2d48e8bd42b9c3c257ab06ae42d1d975a85",
+      "decoded_mae": 1.0513782501220703
+    },
+    {
+      "scene": 6,
+      "approved_sha256": "e217f3402f75d494211cd30559f4eb589c5ed1bf4acfe1b8d282fe3f682975b1",
+      "decoded_mae": 1.3159072399139404
+    }
+  ],
+  "asr_verified": 15,
+  "asr_total": 15,
+  "status": "PASS",
+  "visual_review": "14 cuadros decodificados examinados (dos por escena y retomas cue4/cue12), subtítulos/figuras legibles sin superposición; 6/6 fuentes aprobadas exactas",
+  "subtitle_segments": 24,
+  "subtitle_exact": true,
+  "voice_wav_verified": 15,
+  "music_title": "Memoria de Cristal",
+  "music_bpm": 114,
+  "music_seed": 72721,
+  "music_sha256": "515e4b0d565ab015edfbdece1312105670ea6d997d25bf6524652132af4a3665",
+  "perceptual_scope": "Revisión visual directa de cuadros decodificados y análisis acústico objetivo; no se afirma escucha humana.",
+  "publication": "PENDING_MIRROR_HOLD"
+}
