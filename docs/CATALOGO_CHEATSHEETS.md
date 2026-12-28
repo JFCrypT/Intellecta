@@ -1,8 +1,8 @@
 # Catálogo de cheat sheets
 
-**CS026 — Programación GPU, cinco láminas v1.1:** aprobación visual 27/12 17:07 AR y auditoría posterior PASS; QA final pendiente. Incluida en plan confirmado.
+**CS026 — Programación GPU, cinco láminas v1.1:** aprobación visual 27/12 17:07 AR y auditoría posterior PASS; QA final pendiente. Incluida en plan previo, suspendido hasta cierre de CS036.
 
-26 fichas de consulta (16 publicadas, 10 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
+36 fichas de consulta (16 publicadas, 20 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
 
 | ID | Tema | Alcance | Estado |
 |---|---|---|---|
@@ -33,5 +33,16 @@
 | [CS025](../cheatsheets/CS025/) | Criptografía poscuántica | FIPS 203/204/205, roles, parámetros y migración | Cuatro láminas v1.1 publicadas y archivadas sin música; teoría posterior y QA final PASS, [recibo](../cheatsheets/CS025/PUBLICACION.json) |
 | [CS026](../cheatsheets/CS026/) | Programación GPU | CUDA, Python, fórmulas, tiempos y comandos reproducibles | Cinco láminas v1.1 aprobadas, teoría posterior PASS, QA final pendiente |
 
+| CS027 | LLM | Tokenización, predicción de tokens, atención y memoria de pesos | Ciclo prioritario 1; pendiente fotogramas/aprobación |
+| CS028 | Embebidos | MCU/SBC, periféricos, ADC, código y flujo PCB | Ciclo prioritario 2; pendiente fotogramas/aprobación |
+| CS029 | Agentes | Objetivos, estado, llamadas, coordinación y evaluación | Ciclo prioritario 3; pendiente fotogramas/aprobación |
+| CS030 | CAD–impresión | Modelado, slicing, tolerancias y QA | Ciclo prioritario 4; pendiente fotogramas/aprobación |
+| CS031 | Microchips | Proceso, escalas, resolución y estructuras | Ciclo prioritario 5; pendiente fotogramas/aprobación |
+| CS032 | Robótica | Transformaciones, cinemática y Jacobiano | Ciclo prioritario 6; pendiente fotogramas/aprobación |
+| CS033 | RAG | Pipeline, recuperación, citas y evaluación | Ciclo prioritario 7; pendiente fotogramas/aprobación |
+| CS034 | Señales | Fasores, Lissajous y relaciones de frecuencia | Ciclo prioritario 8; pendiente fotogramas/aprobación |
+| CS035 | Autenticación | Contraseñas, autenticación, certificados y handshake | Ciclo prioritario 9; pendiente fotogramas/aprobación |
+| CS036 | Modulaciones | Modulación, constelaciones, bits/símbolo y errores | Ciclo prioritario 10; pendiente fotogramas/aprobación |
+
 ## Orden pendiente
-CS010 → CS026 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.
+CS027 → CS028 → CS029 → CS030 → CS031 → CS032 → CS033 → CS034 → CS035 → CS036; después retomar CS010 → CS026 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.

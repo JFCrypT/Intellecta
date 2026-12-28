@@ -3,6 +3,7 @@
 Este archivo define el procedimiento reproducible y sus límites. Consultar [estado](ESTADO.md) y [orden](CATALOGO.md) antes de cada ejecución. [Prompt Maestro](Intellecta_Prompt_Maestro_v3.0.md) y [AGENTS](../AGENTS.md) fijan la política.
 
 ## 1. Inicio del ciclo
+**Prioridad vigente:** consultar [bloque prioritario](PLAN_PRIORITARIO_20261227.md) antes de cualquier producción o envío. No intercalar ni producir piezas de la cola anterior (incluido GPU) hasta cerrar CS036; preservar aprobaciones y reserva. Si falta aprobación visual de LLM u otro ciclo prioritario, preparar fotogramas o esperar aprobación, sin publicar otra pieza para llenar el turno.
 1. Leer HEAD y los documentos vigentes; identificar la pieza activa de producción, la reserva QA PASS y la siguiente publicación calendario, versión aprobada y último recibo de ambos destinos. No duplicar publicaciones ya confirmadas.
 2. Comprobar acceso y recursos online, rutas privadas y disponibilidad real de modelos. No requerir equipo del propietario, no contratar nada.
 3. Verificar manifiestos, bibliografía y cátedra cuando corresponda. Hacer pruebas numéricas independientes y corregir. La aprobación visual de la versión precede a síntesis, montaje y QA final; las aprobadas por tandas se utilizan en su turno. No confundir preparación con producción final.

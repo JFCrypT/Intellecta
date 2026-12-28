@@ -1,5 +1,7 @@
 # Bitácora operativa de Intellecta
 
+**27/12/2026 23:14 AR — Prioridad absoluta:** José seleccionó diez ciclos nuevos (diez distintos tras eliminar repetición exacta de sistemas embebidos y separar agentes generales de RAG). [Plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099/CS027–036. 40 nuevas piezas pendientes de fotogramas y aprobación visual; no intercalar el itinerario anterior ni GPU hasta cerrar CS036. Se mantienen aprobaciones de piezas previas. 54/134 cerradas, 80 pendientes (40 prioritarias +40 anteriores); Drive125/125, reserva0/8. Próximo LLM por dentro.
+
 **27/12 13:17 AR — EP066 v1.1 SLH-DSA y CS025 v1.1 RESERVA:** EP066 70,0333 s, 18/18 WAV/AAC y 5/5 escenas, FIPS205 teoría posterior PASS; tamaños 7856/17088/32 B exactos; Raíz Luminosa original, copias 2/2 exactas. CS025 cuatro PNG RGB 1080×1350 exactos, teoría posterior y QA final PASS, sin música, copias 4/4 recuperadas. Turnos 16:30 y 17:30 tras cierre previo. 45/90 cerradas, reserva 7/8. Próximo envío CS024 13:30.
 
 **27/12 12:48 AR — EP065 v1.1 ML-DSA RESERVA:** 70,6667 s, 17/17 WAV/AAC y 5/5 escenas; cotejo FIPS204/ePrint, teoría posterior PASS; tamaños ML-DSA-44 1312 y 2420 B exactos. Pista Firma de Neón original; copia privada 2/2 exacta. Turno 15:30 después EP064 cerrado. 45/90 cerradas, reserva 5/8. Próxima producción EP066.

@@ -1,12 +1,16 @@
 # Catálogo de videos e itinerario de producción
 
-**Plan:** 68 lugares de video (38 publicados, 30 pendientes; EP046 retenido por duplicación potencial al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
+**Plan:** 98 lugares de video (38 publicados, 60 pendientes; EP046 retenido por duplicación potencial al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
-**Ciclo extraordinario 28/12 aprobado (no sustituye itinerario):** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. EP067 v1.0, EP068/EP069/CS026 v1.1 aprobados 27/12 17:07 AR; [auditoría teórica posterior PASS](REVISION_POST_APROBACION_GPU_20261227.md) con limitación GPU física. QA final pendiente. No usar anteriores.
+**Ciclo GPU aprobado, ahora suspendido hasta cerrar los diez prioritarios:** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. EP067 v1.0, EP068/EP069/CS026 v1.1 aprobados 27/12 17:07 AR; [auditoría teórica posterior PASS](REVISION_POST_APROBACION_GPU_20261227.md) con limitación GPU física. QA final pendiente. No usar anteriores.
 
-## Orden vigente (3 videos + 1 ficha; cuántica excepcional 4+1)
+## Orden vigente: prioridad absoluta desde 27/12 23:14 AR
 
-[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. Orden actualizado expresamente por José: ciclo de linealización después de FEM y antes de ICS; computación cuántica antes de ICS según actualización del 27/12 a las 01:14 AR. Desde 27/12 08:35 AR: EP063 dentro de cuántica, luego poscuántica y después ICS. El resto no cambia salvo EP046 retenido para evitar repetir ML-KEM.
+El [plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099 / CS027–036 precede a todas las piezas pendientes del itinerario anterior, incluido GPU. Diez ciclos consecutivos, cada uno 3+1; ninguna pieza anterior antes de CS036 cerrada. Todos los fotogramas nuevos pendientes aprobación visual. Mantener aprobaciones anteriores y reanudar luego desde EP028.
+
+## Itinerario anterior (historial cerrado y cola suspendida)
+
+[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. Orden actualizado expresamente por José: ciclo de linealización después de FEM y antes de ICS; computación cuántica antes de ICS según actualización del 27/12 a las 01:14 AR. Desde 27/12 08:35 AR: EP063 dentro de cuántica, luego poscuántica y después ICS. El orden histórico se conserva para retomarlo tras el bloque prioritario; EP046 retenido para evitar repetir ML-KEM.
 
 Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013, EP037, EP012 y los CS ya archivados. Los ciclos posteriores son:
 
@@ -22,7 +26,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | 7b | EP064 ML-KEM → EP065 ML-DSA → EP066 SLH-DSA | CS025 | Cerrado: EP064/065/066 y CS025 publicados en ambas redes y archivados, QA final/post-teoría PASS |
 | 8 | EP025 ICS → EP026 Segmentación industrial → EP027 Protocolos industriales | CS009 | Cerrado: EP025 v3.1, EP026 v3.0, EP027 v3.1 y CS009 v3.1 publicados espejo y archivados; QA final y auditoría teórica posterior PASS. |
 | 9 | EP028 Safety vs. Security → EP002 Circuitos RC, RL y RLC → EP003 Atractor de Lorenz | CS010 | En espera de turno |
-| 9b (28/12) | EP067 CPU y GPU → EP068 CUDA Python → EP069 Benchmark CPU/GPU | CS026 | Aprobado visual y teóricamente; QA final pendiente |
+| 9b (GPU suspendido) | EP067 CPU y GPU → EP068 CUDA Python → EP069 Benchmark CPU/GPU | CS026 | Aprobado visual y teóricamente; QA final pendiente |
 | 10 | EP004 Filtro de Kalman → EP005 Muestreo y aliasing → EP006 Búsqueda binaria | CS011 | En espera de turno |
 | 11 | EP007 Descenso por gradiente → EP010 Método de Newton → EP011 Transformada de Laplace | CS012 | En espera de turno |
 | 12 | EP015 P vs. NP → EP016 Conjetura de Hodge → EP017 Yang–Mills y salto de masa | CS013 | En espera de turno |
@@ -105,5 +109,36 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | [EP067](../episodes/EP067/) | Computación paralela | CPU y GPU | Hilos, bloques, grilla, SM, warp, RAM/VRAM | v1.0 aprobado, teoría posterior PASS, QA final pendiente |
 | [EP068](../episodes/EP068/) | Computación paralela | CUDA con Python | CuPy, Numba-CUDA, transferencia y kernel suma vectorial | v1.1 aprobado, teoría posterior PASS, QA final pendiente |
 | [EP069](../episodes/EP069/) | Computación paralela | Benchmark CPU y GPU | Producto matricial, sincronización, medidas externas y código reproducible | v1.1 aprobado, teoría posterior PASS con limitación GPU física, QA final pendiente |
+
+| EP070 | IA | Tokens y embeddings | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | Plan temático; pendiente fotogramas/aprobación |
+| EP071 | IA | Transformer y atención Q/K/V | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | Plan temático; pendiente fotogramas/aprobación |
+| EP072 | IA | Cuantización e inferencia | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | Plan temático; pendiente fotogramas/aprobación |
+| EP073 | Electrónica / embebidos | Arduino vs. ESP32 vs. Raspberry Pi | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | Plan temático; pendiente fotogramas/aprobación |
+| EP074 | Electrónica / embebidos | ADC, GPIO e interrupciones | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | Plan temático; pendiente fotogramas/aprobación |
+| EP075 | Electrónica / embebidos | Diseño PCB en KiCad | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | Plan temático; pendiente fotogramas/aprobación |
+| EP076 | IA | LLM vs. agente | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | Plan temático; pendiente fotogramas/aprobación |
+| EP077 | IA | Herramientas y ejecución | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | Plan temático; pendiente fotogramas/aprobación |
+| EP078 | IA | Agentes cooperativos y verificación | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | Plan temático; pendiente fotogramas/aprobación |
+| EP079 | Diseño / fabricación digital | FreeCAD y diseño paramétrico asistido por IA | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | Plan temático; pendiente fotogramas/aprobación |
+| EP080 | Diseño / fabricación digital | Slicing en OrcaSlicer | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | Plan temático; pendiente fotogramas/aprobación |
+| EP081 | Diseño / fabricación digital | Impresión, ajuste y tolerancias | Ciclo prioritario 4; Modelado, slicing, tolerancias y QA | Plan temático; pendiente fotogramas/aprobación |
+| EP082 | Electrónica | Silicio, oblea y fabricación | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | Plan temático; pendiente fotogramas/aprobación |
+| EP083 | Electrónica | Litografía DUV/EUV | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | Plan temático; pendiente fotogramas/aprobación |
+| EP084 | Electrónica | MOSFET planar, FinFET y GAAFET | Ciclo prioritario 5; Proceso, escalas, resolución y estructuras | Plan temático; pendiente fotogramas/aprobación |
+| EP085 | Control / robótica educativa | Cinemática directa | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | Plan temático; pendiente fotogramas/aprobación |
+| EP086 | Control / robótica educativa | Cinemática inversa | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | Plan temático; pendiente fotogramas/aprobación |
+| EP087 | Control / robótica educativa | Jacobiano y singularidades | Ciclo prioritario 6; Transformaciones, cinemática y Jacobiano | Plan temático; pendiente fotogramas/aprobación |
+| EP088 | IA | Fragmentación, embeddings e indexación | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | Plan temático; pendiente fotogramas/aprobación |
+| EP089 | IA | Recuperación vectorial y similitud coseno | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | Plan temático; pendiente fotogramas/aprobación |
+| EP090 | IA | Agente RAG con fuentes y evaluación | Ciclo prioritario 7; Pipeline, recuperación, citas y evaluación | Plan temático; pendiente fotogramas/aprobación |
+| EP091 | Matemática / señales | Complejos, Euler y fasores | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | Plan temático; pendiente fotogramas/aprobación |
+| EP092 | Matemática / señales | Figuras de Lissajous | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | Plan temático; pendiente fotogramas/aprobación |
+| EP093 | Matemática / señales | Pulsaciones y sonificación de sensores | Ciclo prioritario 8; Fasores, Lissajous y relaciones de frecuencia | Plan temático; pendiente fotogramas/aprobación |
+| EP094 | Criptografía / seguridad | Hashing, salt y Argon2id | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | Plan temático; pendiente fotogramas/aprobación |
+| EP095 | Criptografía / seguridad | Passkeys y WebAuthn | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | Plan temático; pendiente fotogramas/aprobación |
+| EP096 | Criptografía / seguridad | PKI, X.509 y TLS 1.3 | Ciclo prioritario 9; Contraseñas, autenticación, certificados y handshake | Plan temático; pendiente fotogramas/aprobación |
+| EP097 | Telecomunicaciones | ASK, FSK y PSK | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | Plan temático; pendiente fotogramas/aprobación |
+| EP098 | Telecomunicaciones | QPSK y 16-QAM | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | Plan temático; pendiente fotogramas/aprobación |
+| EP099 | Telecomunicaciones | BER: simulación con ruido | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | Plan temático; pendiente fotogramas/aprobación |
 
 Los ciclos v3.0, FEM v1.0, autovalores/cónicas v1.1 y linealización v1.0 se producen en su turno con QA final. Para modificaciones materiales de la versión aprobada, volver a presentar fotogramas. [Catálogo gráfico](CATALOGO_CHEATSHEETS.md), [publicaciones](PUBLICACIONES.md), [estado](ESTADO.md). No usar secuencias antiguas de la bitácora como cola.
