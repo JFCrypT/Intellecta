@@ -1,14 +1,15 @@
 # Estado operativo de Intellecta
 
-Último cierre verificado: **28/12/2026, 11:34 AR**; planificación actualizada **28/12/2026, 11:48 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
+Último cierre verificado: **28/12/2026, 12:34 AR**; planificación actualizada **28/12/2026, 11:48 AR**. El lanzamiento inaugural ya está realizado. No contar inaugurar cuentas como episodio ni ficha.
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
-| Videos | 39 | 98 | 59 |
+| Videos | 40 | 98 | 58 |
 | Cheat sheets | 16 | 36 | 20 |
-| Total | 55 (41,0 %) | 134 | 79 |
+| Total | 56 (41,8 %) | 134 | 78 |
 
 ## Producción y distribución vigente
+- **28/12/2026 12:34 AR — EP071 Transformer y atención Q/K/V CERRADO:** v1.1, 70,5667 s (2117 frames), 14/14 WAV/AAC, 21 subtítulos, 6/6 PNG exactos, QA teórica y final PASS. [Instagram](https://www.instagram.com/reel/Dhf0_OGPh4S/) público MBS 12:30 y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724378117887905032) Everyone tras revisión, creación 12:32. Mismo MP4 y caption en ambas cargas, un envío por red, sin Buffer. [Drive privado](https://drive.google.com/file/d/1nggMqzXyraltyDpGp4cU5ydJmFL6OF5C/view?usp=drivesdk) tamaño/SHA exactos, índice 127/127 (40 MP4 +87 PNG), 56/134 cierres y 2/40 prioritarios. Próximo EP072 18:30 AR. [Recibo](../episodes/EP071/PUBLICACION.json).
 - **28/12 11:46 AR — EP046 TinyML v1.1 aprobado visualmente:** reemplaza ML-KEM duplicado. 7/7 PNG del ZIP privado recuperado exactos, PDF 7/7 RGB; 240 gradientes, 500 ventanas RMS, 65.025 combinaciones INT8 C++17 host, 1.000 pasos de entrenamiento y contraejemplo cuantización PASS. No datos reales ni hardware. [Aprobación y auditoría](../episodes/EP046/produccion/tinyml_v1_1/README.md). Reservado para 14/01 12:30 AR, producción audiovisual aún pendiente, nunca intercalar prioridades.
 - **28/12/2026 11:34 AR — EP070 CERRADO:** ajuste autorizado a 89,5 s (2685 frames), 6 escenas, 24/24 subtítulos comparados, 19/19 cues correlación >0,9999 frente a referencia retimada, -1,83 dBTP. [Instagram](https://www.instagram.com/reel/DhftKBNQwRP/) público MBS y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724360739514748181) Everyone tras revisión; anterior TikTok eliminado con autorización y ausente comprobado. Mismo MP4 en ambas cargas, sin Buffer. [Drive privado](https://drive.google.com/file/d/1l7M6UvIui3ETZqoqElzz696xBfvpAUrA/view?usp=drivesdk), SHA/tamaño exactos, índice 126/126 (39 MP4 +87 PNG), 55/134 cierres; prioridad 1/40. Próximo EP071 12:30 AR. [Recibo](../episodes/EP070/PUBLICACION.json).
 - **28/12 11:26 AR — EP070 ajuste autorizado y distribución parcial:** 89,5 s, 2685 frames, 19/19 cues correlación >0,9999 contra mezcla retimada, 24/24 subtítulos comparados y 6 escenas íntegras, -1,83 dBTP. [Instagram](https://www.instagram.com/reel/DhftKBNQwRP/) público por Meta Business Suite. [TikTok reemplazo](https://www.tiktok.com/@intellecta.knowledge/video/7724360739514748181) en revisión (Only me temporal); original 7724316029333130503 eliminado por autorización de José, sin duplicados. Mismo MP4 exacto en ambas cargas; falta visibilidad pública TT y Drive. No enviar EP071 hasta conciliación. Un ciclo diario, 28/12–06/01, horarios 09:00/12:30/18:30/21:30 AR. [Recibo pendiente](../episodes/EP070/PUBLICACION_PENDIENTE.json).
@@ -22,8 +23,8 @@
 - **27/12 23:54 AR: auditoría previa solicitada por José completada.** [Dictamen](AUDITORIA_TEORICA_PRIORITARIOS_20261227.md): 208/208 entradas, 139 PASS, 44 matices, 21 correcciones materiales y 4 visuales. v1.0 NO recomendable; pendiente decisión de corrección y aprobación explícita de revisión. No producir ni publicar prioritaria/original hasta entonces. PNG v1.0 intactos.
 - **Mandato 27/12 23:14 AR:** [10 ciclos prioritarios](PLAN_PRIORITARIO_20261227.md) EP070–099/CS027–036, 40 nuevas piezas en flujo continuo antes de TODA la cola previa (40 pendientes). Prioritarios 0/40, antiguos 54/94; reserva 0/8. Diez ciclos preproducidos: 208 PNG y 10 PDF entregados v1.0 el 27/12 23:28 AR, verificados 208/208 píxel a píxel. [Informe](PREPRODUCCION_PRIORITARIOS_20261227.md); pendiente aprobación conjunta explícita antes de producción final de LLM EP070–072/CS027. No publicar EP028 ni GPU hasta cerrar CS036; conservar aprobaciones, QA y materiales anteriores.
 - 27/12: cuántica excepcional 4+1 → PQC 3+1 → ICS 3+1, según calendario 09:00–21:30 AR. 13/13 piezas publicadas y archivadas, con aprobación visual, revisión teórica posterior y QA final PASS.
-- Reserva actual: EP070–072 y CS027–036 QA PASS; aprobación visual conjunta v1.1 registrada. EP070 cerrado en ambas redes y Drive; EP071/072 y 10 fichas en reserva. EP046 reemplazado por TinyML v1.1 aprobado; QA audiovisual final pendiente.
-- Drive 126/126, 39 MP4 +87 PNG de 16 fichas, privacidad confirmada. Ciclos FEM, linealización, cuántica, PQC e ICS cerrados.
+- Reserva actual: EP070–072 y CS027–036 QA PASS; aprobación visual conjunta v1.1 registrada. EP070 y EP071 cerrados en ambas redes y Drive; EP072 y 10 fichas en reserva. EP046 reemplazado por TinyML v1.1 aprobado; QA audiovisual final pendiente.
+- Drive 127/127, 40 MP4 +87 PNG de 16 fichas, privacidad confirmada. Ciclos FEM, linealización, cuántica, PQC e ICS cerrados.
 
 - **Plan anterior del 28/12, suspendido por mandato 23:14:** excepción 8 piezas aprobada, primero EP028/EP002/EP003/CS010, luego EP067 v1.0 y EP068/EP069/CS026 v1.1, aprobados visualmente 27/12 17:07 AR. [Auditoría posterior](REVISION_POST_APROBACION_GPU_20261227.md) PASS: 25/25 exactos, 370 productos, 370 geometrías/bordes, 40 tolerancias, 4 tamaños CPU, kernel simulador CPU error 0. No GPU física propia; benchmark externo publicado identificado. QA final y reserva privada pendientes; no producir audiovisual extra hoy. Total confirmado 94.
 
