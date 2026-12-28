@@ -1,0 +1,101 @@
+{
+  "id": "CS033",
+  "version": "v1.1",
+  "status": "APPROVED_V1_1",
+  "cards": [
+    [
+      "RAG: indexación",
+      "01 / Preparar conocimiento",
+      [
+        [
+          "FRAGMENTACIÓN",
+          "s=L-O",
+          "L: tamaño de ventana. O: solapamiento; 0 ≤ O < L."
+        ],
+        [
+          "EMBEDDING",
+          "e=f_\\theta(x)\\in\\mathbb{R}^d",
+          "Mismo espacio compatible para consulta y documentos."
+        ],
+        [
+          "ÍNDICE",
+          "E\\in\\mathbb{R}^{N\\times d}",
+          "Guardar vector, ID, contenido, origen y versión."
+        ]
+      ],
+      "No equivale a entrenar el LLM con nuevos datos."
+    ],
+    [
+      "Recuperación vectorial",
+      "02 / Similitud y selección",
+      [
+        [
+          "COSENO",
+          "\\frac{q\\cdot e}{\\|q\\|\\,\\|e\\|}",
+          "Definido para vectores no nulos; no es una probabilidad."
+        ],
+        [
+          "TOP-K",
+          "\\mathrm{top}_k(s_i)",
+          "Orden descendente; distinguir exacta y aproximada."
+        ],
+        [
+          "EJEMPLO",
+          "3/\\sqrt{10}\\simeq 0.949",
+          "q=(1,1,0), e=(2,1,0); vectores ilustrativos."
+        ]
+      ],
+      "Un fragmento cercano puede ser irrelevante."
+    ],
+    [
+      "Agente RAG",
+      "03 / Generación fundamentada",
+      [
+        [
+          "RECUPERAR",
+          "",
+          "Consulta → índice → contexto. Conservar IDs y fuente."
+        ],
+        [
+          "GENERAR",
+          "",
+          "Pregunta + fragmentos → respuesta con citas concretas."
+        ],
+        [
+          "VERIFICAR",
+          "",
+          "Comprobar respaldo; reformular, consultar otra fuente o abstenerse."
+        ]
+      ],
+      "Las citas no garantizan por sí solas que la afirmación sea verdadera."
+    ],
+    [
+      "Evaluación de RAG",
+      "04 / Medir por etapas",
+      [
+        [
+          "RECALL@K",
+          "\\frac{|T_k\\cap R|}{|R|}",
+          "Fracción de relevantes recuperados; R no vacío."
+        ],
+        [
+          "PRECISION@K",
+          "\\frac{|T_k\\cap R|}{k}",
+          "k>0; T_k son los k mejores resultados. Si faltan, declarar convención."
+        ],
+        [
+          "RESPUESTA Y ABSTENCIÓN",
+          "",
+          "Evaluar factualidad, respaldo, citas válidas y abstención correcta por separado."
+        ]
+      ],
+      "Separar pruebas sintéticas de benchmarks sobre datos representativos."
+    ]
+  ],
+  "frames": [
+    "CS033_v1.0_01.png",
+    "CS033_v1.0_02.png",
+    "CS033_v1.0_03.png",
+    "CS033_v1.1_04.png"
+  ]
+}

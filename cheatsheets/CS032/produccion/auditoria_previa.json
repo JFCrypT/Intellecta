@@ -1,0 +1,30 @@
+[
+  {
+    "id": "CS032/01",
+    "claim": "Coordenadas, dos ecuaciones cinemática directa",
+    "source": "LR cap.4–5",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Fórmulas/ejemplo correctos, no dinámica."
+  },
+  {
+    "id": "CS032/02",
+    "claim": "Alcance, dos ramas, c2 y atan2",
+    "source": "LR cap.6",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Correcto y restricciones por separado."
+  },
+  {
+    "id": "CS032/03",
+    "claim": "Jacobiano, determinante y velocidad",
+    "source": "LR cap.5 §5.3",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Fórmula y ejemplo válidos; condición de inversión y condicionamiento advertidos."
+  },
+  {
+    "id": "CS032/04",
+    "claim": "Camino e inversa, error geométrico",
+    "source": "LR cap.6/9",
+    "verdict": "CORRECCIÓN VISUAL",
+    "evidence_and_exact_correction": "Tofu ∈ en primera caja. Reemplazar por «0 <= s <= 1; parámetro adimensional» y p(s), q(s). Error de muestreo: e=max_i norm₂(FK(q(s_i))−p(s_i)) (no max continuo de toda trayectoria)."
+  }
+]

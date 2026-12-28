@@ -1,0 +1,30 @@
+[
+  {
+    "id": "CS028/01",
+    "claim": "Tres plataformas y niveles lógica",
+    "source": "A,M,E,R",
+    "verdict": "MATIZ",
+    "evidence_and_exact_correction": "Specs correctas y aviso no 5 V a 3,3 V. Señalar WROOM-32 clásico NRND, no recomendación de nuevo diseño."
+  },
+  {
+    "id": "CS028/02",
+    "claim": "ADC M=2^N, k rango; ΔV y estimación",
+    "source": "M §23.6.3–23.7; E ADC",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Fórmulas en placa legibles. 4,883 mV y 2,5 V verificados. ESP32 calibración/atenuación declaradas."
+  },
+  {
+    "id": "CS028/03",
+    "claim": "GPIO, ISR breve, volatile y acceso atómico, rebotes",
+    "source": "A attachInterrupt, M external interrupts",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "Correcto y alerta rebotes. No promete tasa máxima."
+  },
+  {
+    "id": "CS028/04",
+    "claim": "Esquemático/PCB/outputs y validación",
+    "source": "K workflow, fabrication outputs",
+    "verdict": "PASS",
+    "evidence_and_exact_correction": "ERC/DRC no sustituyen pruebas; placa de consulta fiel."
+  }
+]

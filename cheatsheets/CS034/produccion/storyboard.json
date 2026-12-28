@@ -1,0 +1,90 @@
+[
+  [
+    "Complejos y fasores",
+    "01 / Representación",
+    [
+      [
+        "RECTANGULAR",
+        "z=a+jb,\\quad j^2=-1",
+        "Módulo sqrt(a²+b²). Para z≠0, fase con atan2(b,a)."
+      ],
+      [
+        "EULER",
+        "e^{j\\theta}=\\cos\\theta+j\\sin\\theta",
+        "La parte real es coseno; la imaginaria es seno."
+      ],
+      [
+        "FASOR PICO",
+        "x(t)=\\Re\\{\\tilde{X}e^{j\\omega t}\\}",
+        "X=A exp(jφ); sumar fasores solo a frecuencia común."
+      ]
+    ],
+    "3+j4: módulo 5, fase 53,13°."
+  ],
+  [
+    "Modo XY y Lissajous",
+    "02 / Medición",
+    [
+      [
+        "MODELO",
+        "x=A\\cos(2\\pi f_xt)",
+        "y=B cos(2π f_y t+φ). Ejes X, Y con escala declarada."
+      ],
+      [
+        "FASE",
+        "|\\sin\\phi|=|y_0|/B",
+        "Traza centrada; f_x=f_y. Cociente |y₀|/B del corte x=0. Signo/cuadrante ambiguos."
+      ],
+      [
+        "PERÍODO COMÚN",
+        "f_x/f_y=p/q,\\quad T_0=p/f_x",
+        "p y q enteros coprimos. Si 100/150=2/3, T₀=20 ms."
+      ]
+    ],
+    "Círculo ideal: misma frecuencia, misma amplitud/escala y fase ±90°."
+  ],
+  [
+    "Pulsaciones",
+    "03 / Dos frecuencias",
+    [
+      [
+        "SUMA",
+        "x(t)=\\cos(2\\pi f_1t)+\\cos(2\\pi f_2t)",
+        "Ambas ondas con igual amplitud y fase inicial cero."
+      ],
+      [
+        "PRODUCTO",
+        "x(t)=2\\cos(\\pi\\Delta f t)\\cos(2\\pi\\bar f t)",
+        "Δf=|f₂−f₁|; frecuencia media (f₁+f₂)/2."
+      ],
+      [
+        "PULSACIÓN",
+        "f_{pulso}=|f_2-f_1|",
+        "440 y 444 Hz → 4 pulsaciones por segundo."
+      ]
+    ],
+    "La envolvente acústica en módulo es 2|cos(πΔf t)|."
+  ],
+  [
+    "Sonificación de sensores",
+    "04 / Mapeo reproducible",
+    [
+      [
+        "MAPEO EJEMPLO",
+        "f(T)=400+20(T-20)",
+        "T en °C (20 a 30), mapeo ideal f en Hz (400 a 600)."
+      ],
+      [
+        "FASE ACUMULADA",
+        "\\theta[n]=\\theta[n-1]+2\\pi f[n]/f_s",
+        "fₛ=8000 Hz. Fase inicial θ[-1]=0. No usar 2π f(t)t."
+      ],
+      [
+        "SEÑAL NUMÉRICA",
+        "y[n]=0.2\\sin\\theta[n]",
+        "Amplitud normalizada; la relación sensor-sonido es elegida."
+      ]
+    ],
+    "Declarar rango, unidades y mapeo. No confundir con medición acústica real."
+  ]
+]

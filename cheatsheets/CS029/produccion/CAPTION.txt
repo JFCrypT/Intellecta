@@ -1,0 +1,2 @@
+Guía de agentes de IA: objetivo y estado, bucle de acción, contratos de herramientas, cooperación y control de calidad. Ejemplo simulado.
+#Intellecta #AgentesIA #IA #Python #CheatSheet

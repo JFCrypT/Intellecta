@@ -1,0 +1,1 @@
+Cheat sheet: CAD paramétrico, slicing, capas, holguras, tolerancias y calibración. Guardá esta guía para estudiar y diseñar. #Intellecta #FreeCAD #OrcaSlicer #Impresión3D #CAD
