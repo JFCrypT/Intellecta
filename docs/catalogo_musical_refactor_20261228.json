@@ -664,7 +664,7 @@
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
     "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA 5c36241db12e49600052588321851625a7678affebce3bd0763b0739ae789cf1",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.627, diferencia similitud referencial vs rechazada 0.273; Duración 192.144 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP062: 25.00–73.47s",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.627, diferencia similitud referencial vs rechazada 0.273; Duración 192.144 s; SHA exacto; autor dedica grabación al dominio público; EP062 publicado 103.00–151.4667 s según uso_refactor y recibo; tramo 25.00–73.47 s mencionado en prose es hold no confirmado, no liberar hasta cotejo privado.",
     "uso_refactor": [
       {
         "episodio": "EP062",
@@ -681,12 +681,20 @@
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
     "estado": "Fragmento publicado y verificado en refactor 28/12; otros cortes requieren QA musical",
     "archivo": "SHA d498390c9cb4ec54b6e9f9744800bab4d2d2346e3210b0f120b8b4b8a46a38d0",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.512, diferencia similitud referencial vs rechazada 0.350; Duración 243.618 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP060: 60.00–132.00s",
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -1.512, diferencia similitud referencial vs rechazada 0.350; Duración 243.618 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP060: 60.00–132.00s; después del refactor, EP072 publicado 133.00–222.70 s; contar ambos campos de uso para no solapar.",
     "uso_refactor": [
       {
         "episodio": "EP060",
         "inicio_s": 60,
         "fin_s": 132
+      }
+    ],
+    "uso_regular": [
+      {
+        "episodio": "EP072",
+        "inicio_s": 133,
+        "fin_s": 222.7,
+        "estado": "publicado y verificado 28/12/2026"
       }
     ]
   },
@@ -754,7 +762,7 @@
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
     "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
     "archivo": "SHA edd41877a1b3a4fd4f4afbc1b6d9ad483b210178ec52d2c533b6d0969efe9d3a",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.277, diferencia similitud referencial vs rechazada 0.193; Duración 98.000 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP059: 12.00–86.07s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.277, diferencia similitud referencial vs rechazada 0.193; Duración 98.000 s; SHA exacto; autor dedica grabación al dominio público; Tramo 12.00–86.07 s fue candidato EP059 no publicado; mantener hold hasta cotejo privado. EP059 final usa Synth Wave de Pro Sensory."
   },
   {
     "titulo": "Slipstream",
@@ -781,7 +789,7 @@
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
     "estado": "Archivo CC0 recuperado; recorte asignado a candidato técnico; QA final pendiente",
     "archivo": "SHA 15281c6009faf208c3a5aa0ac80fddc27346528f7d1e5bf2efc5025b29ab591d",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.283, diferencia similitud referencial vs rechazada 0.193; Duración 134.339 s; SHA exacto; autor dedica grabación al dominio público; Recortes reservados: EP026: 30.00–91.60s"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos -0.283, diferencia similitud referencial vs rechazada 0.193; Duración 134.339 s; SHA exacto; autor dedica grabación al dominio público; Tramo 30.00–91.60 s fue candidato EP026 no publicado; mantener hold hasta cotejo privado. EP026 final usa Synth Wave de Pro Sensory."
   },
   {
     "titulo": "Futility Belt",
