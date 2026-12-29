@@ -32,3 +32,5 @@ El detalle de intervalos utilizados, validaciones y archivos autorizados se cons
 ## Primer cierre después del refactor
 - EP072, Cyber March (iamoneabe), pista existente CC0, 133.00–222.70 s, no solapa EP060 60.00–132.00 s. QA del segmento y AAC 15/15. [Recibo](../episodes/EP072/PUBLICACION.json).
 - Contabilizar intervalos efectivamente publicados y las reservas privadas pendientes, no cantidad de registros del catálogo. `uso_refactor` y `uso_regular` son acumulativos. Preparar un ciclo completo de cortes no solapados de duración suficiente, con hash/estado/QA. Tres candidatos históricos se mantienen en hold hasta conciliación privada; no se consideran publicados.
+
+- EP073, Ganymede (congusbongus), grabación CC0 existente, 25–104.1667 s usado, no repetir. [Recibo](../episodes/EP073/PUBLICACION.json). QA AAC 12/12; portada pendiente, no implica fallo de audio.

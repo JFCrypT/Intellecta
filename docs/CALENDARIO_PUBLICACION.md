@@ -1,8 +1,8 @@
 # Calendario de publicación y reserva
 
-**VIGENTE 28/12/2026 22:05 AR: C01 LLM cerrado, refactor musical anterior completo.** 59 publicaciones públicas por red en orden espejo; 58/134 piezas educativas publicadas, 76 pendientes. 132 archivos privados Drive verificados (41 MP4 y 91 PNG). El 29/12 comienza C02 Sistemas embebidos a las 09:00 AR. Solo synthwave instrumental existente, autorizado y validado, portada exacta del primer fotograma en ambas redes y carruseles silenciosos. Conservan vigencia aprobaciones, QA y orden prioritario. [Calendario](CALENDARIO_PUBLICACION.md) · [Refactor](REFACTOR_MUSICAL_20261228.md) · [Base musical](catalogo_musical_refactor_20261228.json).
+**VIGENTE 29/12/2026 09:04 AR:** C01 LLM cerrado, EP073 público en ambas redes y archivado. 60 publicaciones por red; 59/134 educativas publicadas (58 cerradas, EP073 portada pendiente), 75 todavía sin publicar. Drive 133 archivos (42 MP4 y 91 PNG). No duplicar ni borrar, no avanzar publicación hasta decisión sobre portada EP073: IG muestra escena 2 pese a cargar frame 00:00, TT Everyone pero cotejo público de miniatura impedido por CAPTCHA. El próximo EP074 se mantiene en preparación privada, con horario 12:30 AR condicionado a resolución. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
 
-Plan: 134 lugares (98 videos + 36 fichas), 58 cerrados y 76 pendientes. C01 completo el 28/12 por autorización expresa de adelantar EP072/CS027 a la noche; C02–C10 29/12–06/01, originales 07–16/01. 09:00/12:30/18:30/21:30 AR; QA PASS, espejo y Drive antes de avanzar.
+Plan: 134 lugares (98 videos + 36 fichas), 58 cerrados, EP073 publicado con incidencia de portada y 75 sin publicar. C01 completo el 28/12 por autorización expresa de adelantar EP072/CS027 a la noche; C02–C10 29/12–06/01, originales 07–16/01. 09:00/12:30/18:30/21:30 AR; QA PASS, espejo y Drive antes de avanzar.
 
 ## Reposición completada
 | Ciclo restaurado 28/12 | Videos | Cheat sheet |
@@ -17,7 +17,7 @@ Plan: 134 lugares (98 videos + 36 fichas), 58 cerrados y 76 pendientes. C01 comp
 ## Publicación pendiente: horarios de Argentina
 | Fecha | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|---|---|
-| 29/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi | EP074 ADC, GPIO e interrupciones | EP075 Diseño PCB en KiCad | CS028 Embebidos |
+| 29/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi (publicado, portada pendiente) | EP074 ADC, GPIO e interrupciones | EP075 Diseño PCB en KiCad | CS028 Embebidos |
 | 30/12 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
 | 31/12 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
 | 01/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |

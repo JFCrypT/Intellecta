@@ -1,0 +1,116 @@
+{
+  "duration_s": 79.16666666666667,
+  "frame_count": 2375,
+  "bytes": 2513511,
+  "sha256": "45606e6c3ad2cab5a36ebef710bed8c42a0523e1de5e8f2036b7d805a84c11ad",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 22,
+  "loudness": {
+    "input_i": "-20.36",
+    "input_tp": "-1.90",
+    "input_lra": "3.20",
+    "input_thresh": "-30.98",
+    "output_i": "-17.23",
+    "output_tp": "-1.50",
+    "output_lra": "2.60",
+    "output_thresh": "-27.81",
+    "normalization_type": "dynamic",
+    "target_offset": "1.23"
+  },
+  "max_cps": 17.57142857142857,
+  "min_cue_sec": 2.3333333333333335,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999526575243146
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999035084733586
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999663876932752
+    },
+    {
+      "cue": 4,
+      "correlation": 0.9999335543553947
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999416466383637
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999223935853956
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999351479648325
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999085087847023
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999716517083269
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999302862750262
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999116482897118
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999288566051653
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "af8a78dbf4e792b02a7a7fe719be4ebb16e827d09963c0ae6df21e86cb9c96a7",
+      "decoded_mae": 1.2607418298721313
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "87449a0cdd22805cb2de0be8a4d5007a985c9ae837290a8c4456f94cc4bb8c34",
+      "decoded_mae": 1.3854773044586182
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "661c15ccb2aa4e3998df1be20e70af347a7bb15703b213d7d6223f982360e779",
+      "decoded_mae": 1.2488816976547241
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "267ab4019896ead7d02e4e8a81cdbc02e2a97c40e2b06798e0ac5299a3d99a05",
+      "decoded_mae": 1.288011074066162
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "dbe8922775507ab8b982cf306ab412b8d2da9528df2cf51bf407ab56f92cabc6",
+      "decoded_mae": 1.253732442855835
+    },
+    {
+      "scene": 6,
+      "approved_sha256": "ccffa226c2fc264a0a481065a2d63b5e0c37e566a4ede05ab70d0fcdf7ae13e9",
+      "decoded_mae": 1.3564505577087402
+    }
+  ],
+  "asr_verified": 12,
+  "asr_total": 12,
+  "status": "PASS",
+  "original_asr_verified": 9,
+  "asr_resolution": "cue 7 decoded contextual ASR, cues 9 and 10 digits/units; raw results retained",
+  "cover_sha256": "744ed8aeb6214d115fb98862431a233281ca121f36bfda959d796ab4d80d877a",
+  "visual_endpoint_exact": true,
+  "visual_decoded_mosaic_review": true,
+  "voice_sha_all_12": true,
+  "captions_reconstruction_exact": true,
+  "min_voice_music_ratio_dB": 22.807337898334023,
+  "music_scope": "CC0 source bytes match manifest, 25–104.1667 s no prior use, 3 sampled CLAP windows positive, RMS continuity measured, source tag synthwave. No human listening; model-based and technical inspection."
+}

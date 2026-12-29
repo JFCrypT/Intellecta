@@ -202,3 +202,6 @@ Un envío por destino; Buffer Free Sent34, Queue0, Drafts0. [Recibos](../episode
 ## EP041 Tensores · 24/12/2026
 
 MP4 de 80,37 s QA final PASS, entregado. Envío único 14:17 AR; [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7722920844413963572) Studio Everyone y [Instagram](https://www.instagram.com/reel/DhVurMrKfAW/) Sent 14:23 AR y verificación nativa. Archivo Drive individual confirmado, SHA exacto, 14:25 AR, índice actualizado. No duplicar. [Registro](../episodes/EP041/produccion/PUBLICACION.json).
+
+
+**29/12/2026 09:04 AR — EP073 publicado y archivado, incidencia de portada pendiente:** [Instagram](https://www.instagram.com/intellecta.knowledge/reel/DhiB4FkwbHH/) 09:02, [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724695301692394760) 09:03, Everyone tras revisión. Mismo maestro de 79,1667 s, mismo caption, QA final PASS, 6 escenas y 12/12 frases. Drive privado SHA/tamaño verificados (133/133). MBS ignoró cubierta explícita 00:00, muestra escena 2; TT cargó cubierta inicial y preview correcto, cotejo público bloqueado por CAPTCHA. José informado; no borrar ni renumerar, siguiente publicación condicionada a resolución. [Recibo](../episodes/EP073/PUBLICACION.json).
