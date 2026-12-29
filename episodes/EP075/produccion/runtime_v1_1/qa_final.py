@@ -11,6 +11,9 @@ def cmd(a):return subprocess.check_output(a)
 def audio(f,sr=24000):
  return np.frombuffer(cmd(['ffmpeg','-v','error','-i',str(f),'-vn','-ar',str(sr),'-ac','1','-f','f32le','-']),dtype='<f4').copy()
 def normalize(s):
+ s=re.sub(r'\b9[,.]09\s*mA\b','nueve coma cero nueve miliamperes',s,flags=re.I)
+ s=re.sub(r'\b27[,.]27\s*mW\b','veintisiete coma veintisiete miliwatts',s,flags=re.I)
+ s=re.sub(r'\b5\s*[vV]\b','cinco volts',s)
  s=re.sub(r"\b5\s*[x×]\s*3\b","5 por 3",s)
  s=re.sub(r"\b1[., ]312\b","1312",s)
  s=re.sub(r"\b2[., ]420\b","2420",s)
@@ -31,7 +34,7 @@ def normalize(s):
  for a,b in [('25','veinticinco'),('50','cincuenta'),('75','setenta y cinco')]:s=re.sub(r'\b'+a+r'\b',b,s)
  s=re.sub(r'\b(iti|i te|ai ti)\b','it',s);s=re.sub(r'\b(o te|ou ti)\b','ot',s);s=re.sub(r'\b(pe ele ce|p l c)\b','plc',s);s=re.sub(r'\b70\b','setenta',s);s=re.sub(r'\b55\b','cincuenta y cinco',s);s=re.sub(r'\b15\b','quince',s)
  s=re.sub(r'\b20\b','veinte',s);s=re.sub(r'\b10\b','diez',s);s=re.sub(r'\b35\b','treinta y cinco',s);s=re.sub(r'\b40\b','cuarenta',s);s=re.sub(r'\bms\b','milisegundos',s)
- s=re.sub(r"\b60\b","sesenta",s);s=re.sub(r"\b64\b","sesenta y cuatro",s)
+ s=re.sub(r"\b(60)\b","sesenta",s);s=re.sub(r"\b(64)\b","sesenta y cuatro",s);s=re.sub(r"\b(pp)\b","puntos porcentuales",s)
  s=re.sub(r"\bescada\b","scada",s)
  s=re.sub(r"\b(?:lin|leen)\b","lean",s);s=re.sub(r"\bsori\b","sorry",s)
  s=re.sub(r"\b(?:poason|poison|poisson|poasonn)\b","poisson",s)

@@ -38,14 +38,23 @@ for i,(c,x,j) in enumerate(voice,1):
 narr=np.concatenate(parts);total=len(narr)/SR
 assert 45<=total<=120,total
 # Use only existing authorized recordings and unused source intervals; never reconstruct.
-from musica_original import track
-music=track(total)
-used=[{'title':'Ruta de Cobre','author':'Intellecta','source':'composición original procedural','seed':8075,'source_start_s':0,'source_end_s':total}]
+source=ROOT.parent/'music/tracks/13 HoliznaCC0 - Dear Mr Super Computer.mp3'
+sha=hashlib.sha256(source.read_bytes()).hexdigest()
+assert sha=='ea56caa66bd6c7ae35e07da2ee3912588e4934970d887f6cc1427716c30ef66b'
+offset=60.0
+assert offset+total<=138.0,(offset,total)
+raw=subprocess.check_output(['ffmpeg','-v','error','-i',str(source),'-ar','24000','-ac','1','-f','f32le','-'])
+src=np.frombuffer(raw,dtype='<f4')
+music=src[round(offset*SR):round(offset*SR)+len(narr)].copy()
+assert len(music)==len(narr) and np.isfinite(music).all()
+# Only fade the endpoints of the actual source excerpt, not synthesize any audio.
+fade=round(.12*SR);music[:fade]*=np.linspace(0,1,fade);music[-fade:]*=np.linspace(1,0,fade)
+used=[{'title':'Dear Mr Super Computer','author':'HoliznaCC0','source':'https://opengameart.org/content/retro-wave-collection','license':'CC0 1.0 Universal','sha256':sha,'source_start_s':offset,'source_end_s':offset+total}]
 assert len(music)==len(narr)
 win=SR//10
 mask=np.array([np.sqrt(np.mean(narr[j:j+win]**2))>.025 for j in range(0,len(narr)-win+1,win)])
 idx=np.repeat(mask,win);idx=np.pad(idx,(0,len(narr)-len(idx)),constant_values=False)
-ratio=np.sqrt(np.mean(narr[idx]**2))/np.sqrt(np.mean(music[idx]**2));music*=ratio/10**(22/20)
+ratio=np.sqrt(np.mean(narr[idx]**2))/np.sqrt(np.mean(music[idx]**2));music*=ratio/10**(24/20)
 mix=narr+music;gain=min(1,.80/np.max(abs(mix)));mix*=gain;music*=gain;narr*=gain
 for name,x in [('narracion',narr),('musica',music),('mezcla',mix)]:writewav(out/(name+'.wav'),x)
 # Captions: exact approved words; safe lower text band, away from mathematical panel.

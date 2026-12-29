@@ -512,3 +512,5 @@ Ver [guía de migración local](MIGRACION_LOCAL.md), comprobación de dependenci
 - 28/12 00:40 AR: aprobación visual explícita conjunta de v1.1. Inicia EP070: 6/6 PNG exactos y comprobación posterior PASS (Jurafsky/Martin, Vaswani, Carlini; softmax estable, ID2 y reconstrucción de texto). Sin publicaciones nuevas al corte.
 
 - 28/12 01:25 AR: EP070 v1.1 final QA PASS, 19/19 WAV/AAC; 6 PNG exactos, 2740 frames, voz:música 22 dB, −1,85 dBTP. Retakes fonéticos aclaratorios sin cambio visual. Música original Pulso Vectorial. Reserva privada roundtrip MP4 y ZIP exactos; no se publicó.
+
+- 29/12 18:36 AR: EP075 v1.1 publicado espejo y Drive exacto, QA teórica y audiovisual PASS; 6 escenas, 13/13 voz, pista existente Dear Mr Super Computer CC0, 10 hashtags por red. 61/134 cerradas, próxima CS028 a 21:30. Revisión de métricas nativas: carruseles de control y electrónica aplicada mantienen señal útil; sin causalidad atribuible a cambio de hashtags ni ajustes de calendario. Ticket TikTok sin novedad.
