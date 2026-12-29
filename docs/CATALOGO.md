@@ -1,6 +1,6 @@
 # Catálogo de videos e itinerario de producción
 
-**VIGENTE 29/12/2026 12:37 AR:** C01 cerrado, EP073 cerrado por excepción de portada expresamente aceptada por José a las 10:29. EP074 público IG y TT Everyone, 61 publicaciones por red; 60/134 educativas públicas (59 cerradas, EP074 cotejo de perfil TT pendiente por CAPTCHA), 74 sin publicar. Drive 134 archivos (43 MP4 y 91 PNG), índice actualizado e íntegro. Portada inicial EP074 verificada en perfil IG y compositor/miniatura Studio TT; perfil público TT bloqueado. No duplicar ni borrar. Próximo EP075 18:30 AR condicionado a cierre de verificación. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
+**VIGENTE 29/12/2026 13:00 AR:** EP073 y EP074 cerrados, 61 publicaciones por red; 60/134 educativas cerradas, 74 pendientes; Drive 134 archivos exactos (43 MP4 y 91 PNG). EP074 portada inicial IG y Studio TT correcta, Everyone; José autoriza verificar desde Studio cuando perfil público presenta CAPTCHA. EP075 a las 18:30 AR tras QA. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
 
 **Plan:** 98 lugares de video (41 publicados, 57 pendientes; EP046 reemplazado por TinyML v1.1 aprobado al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
@@ -116,7 +116,7 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | EP071 | IA | Transformer y atención Q/K/V | Ciclo prioritario 1; Tokenización, predicción de tokens, atención y memoria de pesos | v1.1 QA teórica y final PASS; publicado espejo y archivado; cerrado |
 | EP072 | IA | Cuantización e inferencia | Ciclo prioritario 1; cuantización, error y benchmark GPTQ publicado | [Publicado y verificado 28/12](../episodes/EP072/PUBLICACION.json); QA final PASS, música existente CC0 |
 | EP073 | Electrónica / embebidos | Arduino vs. ESP32 vs. Raspberry Pi | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | [EP073 público 29/12 y Drive verificado](../episodes/EP073/PUBLICACION.json); QA final PASS; excepción de portada aceptada, cerrado |
-| EP074 | Electrónica / embebidos | ADC, GPIO e interrupciones | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | [EP074 público 29/12, Drive exacto](../episodes/EP074/PUBLICACION.json); QA PASS, cotejo perfil TT pendiente |
+| EP074 | Electrónica / embebidos | ADC, GPIO e interrupciones | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | [EP074 público 29/12, Drive exacto](../episodes/EP074/PUBLICACION.json); QA PASS, cerrado con cotejo Studio autorizado |
 | EP075 | Electrónica / embebidos | Diseño PCB en KiCad | Ciclo prioritario 2; MCU/SBC, periféricos, ADC, código y flujo PCB | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
 | EP076 | IA | LLM vs. agente | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
 | EP077 | IA | Herramientas y ejecución | Ciclo prioritario 3; Objetivos, estado, llamadas, coordinación y evaluación | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
