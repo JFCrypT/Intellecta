@@ -1,7 +1,7 @@
 {
   "episode": "EP073",
   "version": "v1.1",
-  "status": "published_archive_verified_cover_pending",
+  "status": "closed_owner_approved_cover_exception",
   "published_date_ar": "2026-12-29",
   "instagram": {
     "url": "https://www.instagram.com/intellecta.knowledge/reel/DhiB4FkwbHH/",
@@ -59,8 +59,9 @@
     "initial_decoded_sha256": "744ed8aeb6214d115fb98862431a233281ca121f36bfda959d796ab4d80d877a",
     "instagram": false,
     "tiktok_public_verified": false,
-    "owner_decision_pending": true,
-    "not_reposting_without_authorization": true
+    "owner_decision_pending": false,
+    "not_reposting_without_authorization": true,
+    "owner_exception": "29/12/2026 10:29 ART: Conservar EP073 y continuar; no borrar ni modificar."
   },
   "theoretical_post_approval": "PASS; approved v1.1 visual exact, source docs and qa_post.py rerun",
   "qa": "PASS private master; 12/12 WAV and AAC, 6/6 approved PNG, ratio 22.0 dB, -1.90 dBTP, no human listening claimed",

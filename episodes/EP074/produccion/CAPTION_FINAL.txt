@@ -1,0 +1,3 @@
+¿Cómo mide y actúa un microcontrolador? ADC, GPIO e interrupciones: medir una entrada analógica, actuar sobre el LED integrado y copiar un contador de forma atómica. Ejemplo ideal UNO R3, código comprobado en host, no hardware. ¿Qué periférico usás más?
+Música: Arion, congusbongus.
+#Intellecta #Arduino #ADC #GPIO #Firmware

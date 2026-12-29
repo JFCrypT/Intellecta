@@ -33,4 +33,6 @@ El detalle de intervalos utilizados, validaciones y archivos autorizados se cons
 - EP072, Cyber March (iamoneabe), pista existente CC0, 133.00–222.70 s, no solapa EP060 60.00–132.00 s. QA del segmento y AAC 15/15. [Recibo](../episodes/EP072/PUBLICACION.json).
 - Contabilizar intervalos efectivamente publicados y las reservas privadas pendientes, no cantidad de registros del catálogo. `uso_refactor` y `uso_regular` son acumulativos. Preparar un ciclo completo de cortes no solapados de duración suficiente, con hash/estado/QA. Tres candidatos históricos se mantienen en hold hasta conciliación privada; no se consideran publicados.
 
-- EP073, Ganymede (congusbongus), grabación CC0 existente, 25–104.1667 s usado, no repetir. [Recibo](../episodes/EP073/PUBLICACION.json). QA AAC 12/12; portada pendiente, no implica fallo de audio.
+- EP073, Ganymede (congusbongus), grabación CC0 existente, 25–104.1667 s usado, no repetir. [Recibo](../episodes/EP073/PUBLICACION.json). QA AAC 12/12; excepción portada aceptada por propietario, sin fallo de audio.
+
+- EP074, Arion (congusbongus), grabación CC0 existente, 30–113.6667 s usado; no repetir. [Recibo](../episodes/EP074/PUBLICACION.json). QA 12/12 AAC y 3 ventanas positivas de géneros en corte, sin afirmación de escucha humana.

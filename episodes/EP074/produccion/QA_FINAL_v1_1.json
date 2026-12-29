@@ -1,0 +1,116 @@
+{
+  "duration_s": 83.66666666666667,
+  "frame_count": 2510,
+  "bytes": 2609625,
+  "sha256": "f5fd789da6aebdc042a0044c5d9f96ed7858a8efdc2c3069de32d76b54b447b4",
+  "decoded_full": true,
+  "voice_music_ratio_dB": 24,
+  "loudness": {
+    "input_i": "-20.23",
+    "input_tp": "-1.90",
+    "input_lra": "3.90",
+    "input_thresh": "-30.77",
+    "output_i": "-16.82",
+    "output_tp": "-1.50",
+    "output_lra": "3.50",
+    "output_thresh": "-27.35",
+    "normalization_type": "dynamic",
+    "target_offset": "0.82"
+  },
+  "max_cps": 17.282608695652172,
+  "min_cue_sec": 1.8666666666666667,
+  "codec": [
+    {
+      "cue": 1,
+      "correlation": 0.9999347175918887
+    },
+    {
+      "cue": 2,
+      "correlation": 0.9999386222460086
+    },
+    {
+      "cue": 3,
+      "correlation": 0.9999374755911509
+    },
+    {
+      "cue": 4,
+      "correlation": 0.9999355376395604
+    },
+    {
+      "cue": 5,
+      "correlation": 0.9999367147337876
+    },
+    {
+      "cue": 6,
+      "correlation": 0.9999491846818216
+    },
+    {
+      "cue": 7,
+      "correlation": 0.9999456181166866
+    },
+    {
+      "cue": 8,
+      "correlation": 0.9999406735565035
+    },
+    {
+      "cue": 9,
+      "correlation": 0.9999617253487842
+    },
+    {
+      "cue": 10,
+      "correlation": 0.9999497114508757
+    },
+    {
+      "cue": 11,
+      "correlation": 0.9999279058683952
+    },
+    {
+      "cue": 12,
+      "correlation": 0.9999319831996687
+    }
+  ],
+  "visual": [
+    {
+      "scene": 1,
+      "approved_sha256": "9eb80d41bb907d80252e93d9b39e55f4b2a9c291b7aec52b79e4c5deb5e75c6d",
+      "decoded_mae": 1.162723422050476
+    },
+    {
+      "scene": 2,
+      "approved_sha256": "f2cac898b76c77dfecc6f8f6c45578b8801414a0da352565bd833eb53b063ee8",
+      "decoded_mae": 0.9577662944793701
+    },
+    {
+      "scene": 3,
+      "approved_sha256": "28f0ce69306689281e15a05e0cfbe6a761ec860174c4e945ae1f28d8c9ae1373",
+      "decoded_mae": 0.9456068873405457
+    },
+    {
+      "scene": 4,
+      "approved_sha256": "dcf5635c70e569d30e5972380423f9c043134809b8b8452a73b7856eace43930",
+      "decoded_mae": 1.2420741319656372
+    },
+    {
+      "scene": 5,
+      "approved_sha256": "18582e223d0c94a53339b5fcabbbc3f008ea7f52d65ff180563c4f6a449e90a5",
+      "decoded_mae": 1.2936394214630127
+    },
+    {
+      "scene": 6,
+      "approved_sha256": "700e373ce337279985b159820fcef836553d8d5d4a9324289b96c2e2e5b5ce77",
+      "decoded_mae": 1.2534476518630981
+    }
+  ],
+  "asr_verified": 12,
+  "asr_total": 12,
+  "status": "PASS",
+  "cover_sha256": "8a75e7df7301bf7ac56a1ddc0b9d1370a425d1fac209d15fdd8373158a11b8e9",
+  "visual_endpoint_exact": true,
+  "visual_decoded_mosaic_review": true,
+  "voice_sha_all_12": true,
+  "captions_reconstruction_exact": true,
+  "min_voice_music_ratio_dB": 24.339768354559542,
+  "music_scope": "CC0 source SHA, source tag synthwave, 30–113.6666667 s no overlap, 3 positive prior classifier windows in actual cut, RMS continuity; no human listening; model/technical review",
+  "post_approval_theory": "PASS: 6/6 approved PNG and renderer endpoints, 1024 ADC codes host mock, ISR counter and safe copy tested, no physical board",
+  "retakes": "Cues 2/10/11 re-recorded after mixed AAC mismatches, rest original verified; 4.9 mV approximate actual 5/1024=4.8828125mV on frame, no change to theoretical or approved visuals."
+}
