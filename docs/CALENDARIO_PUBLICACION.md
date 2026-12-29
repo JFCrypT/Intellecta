@@ -1,8 +1,8 @@
 # Calendario de publicación y reserva
 
-**VIGENTE 29/12/2026 12:37 AR:** C01 cerrado, EP073 cerrado por excepción de portada expresamente aceptada por José a las 10:29. EP074 público IG y TT Everyone, 61 publicaciones por red; 60/134 educativas públicas (59 cerradas, EP074 cotejo de perfil TT pendiente por CAPTCHA), 74 sin publicar. Drive 134 archivos (43 MP4 y 91 PNG), índice actualizado e íntegro. Portada inicial EP074 verificada en perfil IG y compositor/miniatura Studio TT; perfil público TT bloqueado. No duplicar ni borrar. Próximo EP075 18:30 AR condicionado a cierre de verificación. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
+**VIGENTE 29/12/2026 13:00 AR:** EP073 y EP074 cerrados, 61 publicaciones por red; 60/134 educativas cerradas, 74 pendientes; Drive 134 archivos exactos (43 MP4 y 91 PNG). EP074 portada inicial IG y Studio TT correcta, Everyone; José autoriza verificar desde Studio cuando perfil público presenta CAPTCHA. EP075 a las 18:30 AR tras QA. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
 
-Plan: 134 lugares (98 videos + 36 fichas), 59 cerrados, EP074 público con cotejo de portada pública TT pendiente y 74 sin publicar. C01 completo el 28/12 por autorización expresa de adelantar EP072/CS027 a la noche; C02–C10 29/12–06/01, originales 07–16/01. 09:00/12:30/18:30/21:30 AR; QA PASS, espejo y Drive antes de avanzar.
+Plan: 134 lugares (98 videos + 36 fichas), 60 cerrados y 74 sin publicar. C01 completo el 28/12 por autorización expresa de adelantar EP072/CS027 a la noche; C02–C10 29/12–06/01, originales 07–16/01. 09:00/12:30/18:30/21:30 AR; QA PASS, espejo y Drive antes de avanzar.
 
 ## Reposición completada
 | Ciclo restaurado 28/12 | Videos | Cheat sheet |
@@ -17,7 +17,7 @@ Plan: 134 lugares (98 videos + 36 fichas), 59 cerrados, EP074 público con cotej
 ## Publicación pendiente: horarios de Argentina
 | Fecha | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|---|---|
-| 29/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi (cerrado) | EP074 ADC, GPIO e interrupciones (público, cotejo TT pendiente) | EP075 Diseño PCB en KiCad | CS028 Embebidos |
+| 29/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi (cerrado) | EP074 ADC, GPIO e interrupciones (cerrado) | EP075 Diseño PCB en KiCad | CS028 Embebidos |
 | 30/12 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
 | 31/12 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
 | 01/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |
