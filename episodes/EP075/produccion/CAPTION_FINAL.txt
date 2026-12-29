@@ -1,0 +1,3 @@
+¿Cómo pasa un circuito a PCB? Del esquemático a las pistas de cobre: calculamos la resistencia de un indicador LED, vemos símbolos y footprints, ruteo, ERC/DRC y archivos Gerber. Ejemplo conceptual; no se fabricó una placa. ¿Qué etapa del diseño te resulta más difícil?
+Música: Dear Mr Super Computer, HoliznaCC0.
+#Intellecta #KiCad #PCBDesign #DiseñoPCB #IngenieriaElectronica #PrintedCircuitBoard #Electrónica #Circuitos #ElectronicsEngineering #GerberFiles

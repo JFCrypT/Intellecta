@@ -556,9 +556,17 @@
     "fuente": "https://opengameart.org/content/retro-wave-collection",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "estado": "Fragmento publicado EP075",
     "archivo": "SHA ea56caa66bd6c7ae35e07da2ee3912588e4934970d887f6cc1427716c30ef66b",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.337, diferencia similitud referencial vs rechazada 0.087; Duración 140.280 s; SHA exacto; autor dedica grabación al dominio público"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.337, diferencia similitud referencial vs rechazada 0.087; Duración 140.280 s; SHA exacto; autor dedica grabación al dominio público; EP075 60–133.2667 s utilizado, no repetir; CLAP cuatro ventanas positivas, RMS mínimo de corte 0.07584, sin escucha humana.",
+    "uso_regular": [
+      {
+        "episodio": "EP075",
+        "inicio_s": 60,
+        "fin_s": 133.26666666666668,
+        "estado": "publicado 29/12, no repetir"
+      }
+    ]
   },
   {
     "titulo": "Long Road",

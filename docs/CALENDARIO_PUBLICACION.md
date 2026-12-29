@@ -1,8 +1,8 @@
 # Calendario de publicación y reserva
 
-**VIGENTE 29/12/2026 13:00 AR:** EP073 y EP074 cerrados, 61 publicaciones por red; 60/134 educativas cerradas, 74 pendientes; Drive 134 archivos exactos (43 MP4 y 91 PNG). EP074 portada inicial IG y Studio TT correcta, Everyone; José autoriza verificar desde Studio cuando perfil público presenta CAPTCHA. EP075 a las 18:30 AR tras QA. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
+**VIGENTE 29/12/2026 18:36 AR:** EP073–EP075 cerrados, 62 publicaciones por red; 61/134 educativas cerradas, 73 pendientes; Drive 135 archivos exactos (44 MP4 y 91 PNG). EP075 conserva portada inicial IG y Studio TT, Everyone y diez hashtags espejo. Próxima CS028 21:30 AR tras QA. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
 
-Plan: 134 lugares (98 videos + 36 fichas), 60 cerrados y 74 sin publicar. C01 completo el 28/12 por autorización expresa de adelantar EP072/CS027 a la noche; C02–C10 29/12–06/01, originales 07–16/01. 09:00/12:30/18:30/21:30 AR; QA PASS, espejo y Drive antes de avanzar.
+Plan: 134 lugares (98 videos + 36 fichas), 61 cerrados y 73 sin publicar. C01 completo el 28/12 por autorización expresa de adelantar EP072/CS027 a la noche; C02–C10 29/12–06/01, originales 07–16/01. 09:00/12:30/18:30/21:30 AR; QA PASS, espejo y Drive antes de avanzar.
 
 ## Reposición completada
 | Ciclo restaurado 28/12 | Videos | Cheat sheet |
@@ -17,7 +17,7 @@ Plan: 134 lugares (98 videos + 36 fichas), 60 cerrados y 74 sin publicar. C01 co
 ## Publicación pendiente: horarios de Argentina
 | Fecha | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|---|---|
-| 29/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi (cerrado) | EP074 ADC, GPIO e interrupciones (cerrado) | EP075 Diseño PCB en KiCad | CS028 Embebidos |
+| 29/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi (cerrado) | EP074 ADC, GPIO e interrupciones (cerrado) | EP075 Diseño PCB en KiCad (cerrado) | CS028 Embebidos |
 | 30/12 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
 | 31/12 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
 | 01/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |

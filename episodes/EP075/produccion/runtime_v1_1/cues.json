@@ -21,8 +21,8 @@
   },
   {
     "scene": 2,
-    "text": "Verificá las fichas técnicas reales.",
-    "spoken": "Verificá las fichas técnicas reales."
+    "text": "Es importante consultar las fichas técnicas.",
+    "spoken": "Es importante consultar las fichas técnicas."
   },
   {
     "scene": 3,
@@ -31,8 +31,8 @@
   },
   {
     "scene": 3,
-    "text": "Asigná los encapsulados desde el esquemático y controlá las reglas eléctricas antes de actualizar la PCB.",
-    "spoken": "Asigná los encapsulados desde el esquemático y controlá las reglas eléctricas antes de actualizar la pe ce be."
+    "text": "Cada símbolo se vincula con su encapsulado. El control eléctrico precede a la actualización de la placa.",
+    "spoken": "Cada símbolo se vincula con su encapsulado. El control eléctrico precede a la actualización de la placa."
   },
   {
     "scene": 4,
@@ -46,8 +46,8 @@
   },
   {
     "scene": 5,
-    "text": "ERC revisa conexiones eléctricas. DRC revisa reglas físicas, distancias, cortos y conexiones faltantes.",
-    "spoken": "e erre ce revisa conexiones eléctricas. de erre ce revisa reglas físicas, distancias, cortos y conexiones faltantes."
+    "text": "La verificación eléctrica comprueba conexiones. La verificación física revisa distancias, cortos y conexiones faltantes.",
+    "spoken": "La verificación eléctrica comprueba conexiones. La verificación física revisa distancias, cortos y conexiones faltantes."
   },
   {
     "scene": 5,
@@ -56,8 +56,8 @@
   },
   {
     "scene": 6,
-    "text": "Generá Gerber de cobre, máscara, serigrafía y contorno según las capas necesarias.",
-    "spoken": "Generá guerber de cobre, máscara, serigrafía y contorno según las capas necesarias."
+    "text": "Exportá los archivos de fabricación para cobre, máscara, serigrafía y contorno.",
+    "spoken": "Exportá los archivos de fabricación para cobre, máscara, serigrafía y contorno."
   },
   {
     "scene": 6,

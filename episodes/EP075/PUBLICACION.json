@@ -1,0 +1,77 @@
+{
+  "episode": "EP075",
+  "version": "v1.1",
+  "status": "closed_owner_approved_studio_cover_verification",
+  "published_date_ar": "2026-12-29",
+  "instagram": {
+    "url": "https://www.instagram.com/intellecta.knowledge/reel/DhjDMJcPpoj/",
+    "id": "DhjDMJcPpoj",
+    "verified": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "ai_label": true,
+    "composer": "native Instagram, original crop sound on no trim",
+    "cover": "First decoded PNG uploaded; public profile first scene verified visually."
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724842084364029192",
+    "id": "7724842084364029192",
+    "verified": true,
+    "visibility": "Everyone",
+    "created_at_ar": "2026-12-29T18:33:00-03:00 (minute precision)",
+    "submissions": 1,
+    "ai_label": true,
+    "music_copyright": "No issues found",
+    "content_check": "No issues found",
+    "cover": "Initial PNG uploaded; stored Studio first-scene thumbnail and Everyone verified using owner-approved alternate method; prior public-profile CAPTCHA, no evasion."
+  },
+  "media": {
+    "filename": "EP075_FINAL_v1.1_SYNTHWAVE.mp4",
+    "sha256": "1f64a456ac108bc2e83affdf71fb2f320d9ae2b7204227b5b4e473c1b9b0a0ca",
+    "bytes": 2342742,
+    "duration_s": 73.26666666666667,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 2198,
+    "same_uploaded_file_both_networks": true
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true,
+    "index_verified": true,
+    "index_entries": 135
+  },
+  "buffer": false,
+  "music": {
+    "title": "Dear Mr Super Computer",
+    "author": "HoliznaCC0",
+    "source": "https://opengameart.org/content/retro-wave-collection",
+    "license": "CC0 1.0",
+    "sha256": "ea56caa66bd6c7ae35e07da2ee3912588e4934970d887f6cc1427716c30ef66b",
+    "offset_s": 60,
+    "end_s": 133.26666666666668
+  },
+  "cover": {
+    "initial_decoded_sha256": "73db60bbf1a57d8369a22960c37a2b1f4a8e515826ae8017595d948b97702034",
+    "instagram": true,
+    "tiktok_studio": true,
+    "tiktok_public_verified": false,
+    "tiktok_studio_public_status": "Everyone",
+    "tiktok_public_profile_checked": false,
+    "owner_decision": "29/12/2026 13:00 ART: cuando perfil público TikTok presente CAPTCHA, cotejar miniatura almacenada y estado público Everyone desde Studio y continuar."
+  },
+  "theoretical_post_approval": "PASS: six approved PNG and exact renderer endpoints; I=9.09 mA, P=27.27 mW; conceptual, no board fabricated.",
+  "qa": "PASS private master; 13/13 WAV/AAC, six approved frames, −1.87 dBTP, active ratio 24 dB; 20 timed subtitles.",
+  "caption": "¿Cómo pasa un circuito a PCB? Del esquemático a las pistas de cobre: calculamos la resistencia de un indicador LED, vemos símbolos y footprints, ruteo, ERC/DRC y archivos Gerber. Ejemplo conceptual; no se fabricó una placa. ¿Qué etapa del diseño te resulta más difícil?\nMúsica: Dear Mr Super Computer, HoliznaCC0.\n#Intellecta #KiCad #PCBDesign #DiseñoPCB #IngenieriaElectronica #PrintedCircuitBoard #Electrónica #Circuitos #ElectronicsEngineering #GerberFiles",
+  "post_count_each_including_welcome": 62,
+  "hashtags": {
+    "instagram": 10,
+    "tiktok": 10,
+    "mirror": true
+  }
+}

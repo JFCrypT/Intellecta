@@ -19,6 +19,9 @@ o=Orpheus(model/'model.gguf',model/'snac',hilos=args.threads)
 asr=WhisperModel(str(model/'whisper-small'),device='cpu',compute_type='int8',cpu_threads=3)
 mapping={'AES':'a e ese','ECB':'e ce be','CBC':'ce be ce','CFB':'ce efe be','OFB':'o efe be','CTR':'ce te erre','GCM':'ge ce eme','XOR':'equis or'}
 def normalize(s):
+ s=re.sub(r'\b9[,.]09\s*mA\b','nueve coma cero nueve miliamperes',s,flags=re.I)
+ s=re.sub(r'\b27[,.]27\s*mW\b','veintisiete coma veintisiete miliwatts',s,flags=re.I)
+ s=re.sub(r'\b5\s*[vV]\b','cinco volts',s)
  s=re.sub(r"\b5\s*[x×]\s*3\b","5 por 3",s)
  s=re.sub(r"\b1[., ]312\b","1312",s)
  s=re.sub(r"\b2[., ]420\b","2420",s)
