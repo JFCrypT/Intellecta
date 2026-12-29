@@ -827,9 +827,17 @@
     "fuente": "https://opengameart.org/content/ganymede",
     "licencia_declarada": "CC0 1.0 Universal public domain dedication",
     "genero_declarado": "Retro wave/synthwave según fuente o etiquetas; ver evidencia CLAP",
-    "estado": "Archivo CC0 recuperado; candidato musical (no publicación)",
+    "estado": "Fragmento publicado EP073; portada pendiente",
     "archivo": "SHA 3955b1e89a5d98957cce95b70a14e92e3abb9c2f058049748413a41c4ee51d8d",
-    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.840, diferencia similitud referencial vs rechazada -0.005; Duración 183.258 s; SHA exacto; autor dedica grabación al dominio público"
+    "observaciones": "CLAP 8 ventanas; margen mediano synthwave vs alternativos 0.840, diferencia similitud referencial vs rechazada -0.005; Duración 183.258 s; SHA exacto; autor dedica grabación al dominio público; EP073 25–104.1667s usado, no reutilizar. Tres ventanas existentes con contraste synthwave positivo, RMS continuidad, no se afirmó escucha humana.",
+    "uso_regular": [
+      {
+        "episodio": "EP073",
+        "inicio_s": 25,
+        "fin_s": 104.16666666666667,
+        "estado": "publicado 29/12; portada pendiente"
+      }
+    ]
   },
   {
     "titulo": "Synth Wave",

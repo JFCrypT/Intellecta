@@ -1,0 +1,69 @@
+{
+  "episode": "EP073",
+  "version": "v1.1",
+  "status": "published_archive_verified_cover_pending",
+  "published_date_ar": "2026-12-29",
+  "instagram": {
+    "url": "https://www.instagram.com/intellecta.knowledge/reel/DhiB4FkwbHH/",
+    "id": "DhiB4FkwbHH",
+    "verified": true,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "created_at_ar": "2026-12-29T09:02:00-03:00 (minute precision)",
+    "ai_label_set": true,
+    "copyright": "No issues found",
+    "cover": "First frame PNG explicitly uploaded; profile displays second scene, not accepted as correct."
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724695301692394760",
+    "id": "7724695301692394760",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "submissions": 1,
+    "created_at_ar": "2026-12-29T09:03:00-03:00 (minute precision)",
+    "music_copyright": "No issues found",
+    "content_check": "No issues found; Everyone after review",
+    "cover": "Initial decoded PNG uploaded and preview verified; public thumbnail not checked due to CAPTCHA on profile."
+  },
+  "media": {
+    "filename": "EP073_FINAL_v1.1_SYNTHWAVE.mp4",
+    "sha256": "45606e6c3ad2cab5a36ebef710bed8c42a0523e1de5e8f2036b7d805a84c11ad",
+    "bytes": 2513511,
+    "duration_s": 79.16666666666667,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 2375,
+    "same_uploaded_file_both_networks": true
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true
+  },
+  "buffer": false,
+  "music": {
+    "title": "Ganymede",
+    "author": "congusbongus",
+    "source": "https://opengameart.org/content/ganymede",
+    "license": "CC0 1.0",
+    "sha256": "3955b1e89a5d98957cce95b70a14e92e3abb9c2f058049748413a41c4ee51d8d",
+    "offset_s": 25,
+    "end_s": 104.16666666666667
+  },
+  "cover": {
+    "initial_decoded_sha256": "744ed8aeb6214d115fb98862431a233281ca121f36bfda959d796ab4d80d877a",
+    "instagram": false,
+    "tiktok_public_verified": false,
+    "owner_decision_pending": true,
+    "not_reposting_without_authorization": true
+  },
+  "theoretical_post_approval": "PASS; approved v1.1 visual exact, source docs and qa_post.py rerun",
+  "qa": "PASS private master; 12/12 WAV and AAC, 6/6 approved PNG, ratio 22.0 dB, -1.90 dBTP, no human listening claimed",
+  "caption": "¿Qué placa elegirías para tu próximo proyecto? Arduino UNO R3, ESP32 clásico y Raspberry Pi 5: arquitectura, memoria, periféricos y criterios de elección. El módulo WROOM-32 es NRND. Comparación didáctica, no benchmark. ¿Priorizarías control, conectividad o procesamiento?\nMúsica: Ganymede, congusbongus.\n#Intellecta #SistemasEmbebidos #Arduino #ESP32 #RaspberryPi",
+  "post_count_each_including_welcome": 60
+}
