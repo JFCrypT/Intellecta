@@ -1,0 +1,237 @@
+{
+  "state": "PASS",
+  "original_mp4_sha256": "a58a4f16282b2aab566f9bb0062914b19d54fe230e5de58635a87027159d822d",
+  "original_voice_sha256": "09c8406e91df781945a0e3b694afe1a1b79bfa7a5b2fed47a668d4dd79c76792",
+  "corrected_mp4_sha256": "8fe7edeee046800647ace3a10bf21c14aa6e43f992211b9ded7c69a1ec50834b",
+  "bytes": 2865214,
+  "duration_s": 89.7,
+  "same_video_packets": 2691,
+  "packet_hashes_pts_dts_equal": true,
+  "voice_waveform_unchanged": true,
+  "subtitle_count": 24,
+  "music": {
+    "title": "Cyber March",
+    "author": "iamoneabe",
+    "source": "https://opengameart.org/content/cyber-march",
+    "download_source": "https://opengameart.org/sites/default/files/cybermarch_0.mp3",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "bytes": 5847553,
+    "sha256": "d498390c9cb4ec54b6e9f9744800bab4d2d2346e3210b0f120b8b4b8a46a38d0",
+    "duration_s": 243.617959,
+    "file": "cyber-march.mp3",
+    "status": "authorized CC0 existing recording; sampled cut evidence and final technical QA PASS",
+    "offset_s": 133,
+    "end_s": 222.7,
+    "source_description": "Cinematic Emotional Epic Synthwave kinda thing; CC Zero / Public Domain",
+    "previous_used_interval": [
+      60,
+      132
+    ],
+    "preexisting_CLAP_subset": [
+      {
+        "source_start_s": 133,
+        "positive_minus_rejected": 0.34719671724070245
+      },
+      {
+        "source_start_s": 165,
+        "positive_minus_rejected": 0.3683820850911212
+      },
+      {
+        "source_start_s": 198,
+        "positive_minus_rejected": 0.33636877866352355
+      }
+    ],
+    "limit": "Existing authorized recording, prior genre evidence sampled in the new cut; not new human listening or genre certainty"
+  },
+  "aac_mix_corr": 0.9999459289546863,
+  "aac_voice_corr": 0.997071836276207,
+  "loudness": {
+    "input_i": "-20.54",
+    "input_tp": "-1.93",
+    "input_lra": "4.30",
+    "input_thresh": "-30.99",
+    "output_i": "-16.85",
+    "output_tp": "-1.50",
+    "output_lra": "4.00",
+    "output_thresh": "-27.27",
+    "normalization_type": "dynamic",
+    "target_offset": "0.85"
+  },
+  "cue_stats": [
+    {
+      "cue": 1,
+      "voice_music_dB": 22.4,
+      "decoded_correlation_to_voice": 0.9971099551959519
+    },
+    {
+      "cue": 2,
+      "voice_music_dB": 22.4,
+      "decoded_correlation_to_voice": 0.9971174540019292
+    },
+    {
+      "cue": 3,
+      "voice_music_dB": 22.425612278439484,
+      "decoded_correlation_to_voice": 0.997147092481723
+    },
+    {
+      "cue": 4,
+      "voice_music_dB": 22.4,
+      "decoded_correlation_to_voice": 0.997110466553042
+    },
+    {
+      "cue": 5,
+      "voice_music_dB": 22.4,
+      "decoded_correlation_to_voice": 0.9970999303921892
+    },
+    {
+      "cue": 6,
+      "voice_music_dB": 22.400000000000002,
+      "decoded_correlation_to_voice": 0.9970989152859662
+    },
+    {
+      "cue": 7,
+      "voice_music_dB": 22.4,
+      "decoded_correlation_to_voice": 0.9971016656760384
+    },
+    {
+      "cue": 8,
+      "voice_music_dB": 23.131252589901706,
+      "decoded_correlation_to_voice": 0.9975729345089229
+    },
+    {
+      "cue": 9,
+      "voice_music_dB": 22.4,
+      "decoded_correlation_to_voice": 0.9970787054453119
+    },
+    {
+      "cue": 10,
+      "voice_music_dB": 22.4,
+      "decoded_correlation_to_voice": 0.9970971685900307
+    },
+    {
+      "cue": 11,
+      "voice_music_dB": 22.73840751315697,
+      "decoded_correlation_to_voice": 0.997330917124021
+    },
+    {
+      "cue": 12,
+      "voice_music_dB": 22.77892341943524,
+      "decoded_correlation_to_voice": 0.9973289751283382
+    },
+    {
+      "cue": 13,
+      "voice_music_dB": 22.4,
+      "decoded_correlation_to_voice": 0.997105796025459
+    },
+    {
+      "cue": 14,
+      "voice_music_dB": 22.4,
+      "decoded_correlation_to_voice": 0.9970704308706461
+    },
+    {
+      "cue": 15,
+      "voice_music_dB": 23.289224917248433,
+      "decoded_correlation_to_voice": 0.9976214020191608
+    }
+  ],
+  "cover_sha256": "e4ffba196f977044eb18b0e76cb69b9a87686a52b55f35c7430c6e40c66520b0",
+  "aac_asr": [
+    {
+      "cue": 1,
+      "expected": "Los pesos ocupan memoria. Multiplicá el número de parámetros por los bits por peso y dividí por ocho.",
+      "small": "Los pesos ocupan memoria, multiplica el número de parámetros por los bits por peso y dividirí por 8.",
+      "pass": true,
+      "medium": "Los pesos ocupan memoria. Multiplica el número de parámetros por los bits por peso y dividí por 8."
+    },
+    {
+      "cue": 2,
+      "expected": "El resultado está en bytes y no incluye la memoria auxiliar.",
+      "small": "El resultado está en bytes y no incluye la memoria auxiliar.",
+      "pass": true
+    },
+    {
+      "cue": 3,
+      "expected": "Con siete mil millones de pesos, dieciséis bits por peso ocupan catorce gigabytes ideales.",
+      "small": "Con 7.000 millones de pesos, 16 bits por peso ocupan 14 gigabytes ideales.",
+      "pass": true
+    },
+    {
+      "cue": 4,
+      "expected": "Ocho bits ocupan siete mil millones de bytes. Cuatro bits ocupan tres mil quinientos millones de bytes.",
+      "small": "8 bits ocupan 7.000 millones de bytes, 4 bits ocupan 3.500 millones de bytes.",
+      "pass": true
+    },
+    {
+      "cue": 5,
+      "expected": "La memoria total incluye escalas, metadatos, caché y activaciones.",
+      "small": "La memoria total incluye escalas, metadatos, calle y activaciones.",
+      "pass": true,
+      "medium": "La memoria total incluye escalas, metadatos, caché y activaciones."
+    },
+    {
+      "cue": 6,
+      "expected": "En este ejemplo simétrico dividimos cada peso por una escala de cero coma uno.",
+      "small": "En este fiel prosimétrico dividimos cada peso por una escala de 0,1.",
+      "pass": true,
+      "medium": "En este ejemplo simétrico, dividimos cada peso por una escala de 0,1."
+    },
+    {
+      "cue": 7,
+      "expected": "Redondeamos y saturamos entre menos siete y siete. Multiplicando por la escala reconstruimos el peso.",
+      "small": "redondeamos y saturamos entre menos 7 y 7, multiplicando por la escala recontruimos el peso.",
+      "pass": true,
+      "medium": "Redondeamos y saturamos entre menos 7 y 7 Multiplicando por la escala, reconstruimos el peso"
+    },
+    {
+      "cue": 8,
+      "expected": "Con el código calculamos los errores de cuatro pesos de ejemplo.",
+      "small": "Con el código calculamos los errores de 4 pesos de ejemplo.",
+      "pass": true
+    },
+    {
+      "cue": 9,
+      "expected": "Sin saturación el error de redondeo no supera media escala. El último peso satura.",
+      "small": "Sin saturación, el error de redondeo no supera media escala, el último peso satura.",
+      "pass": true
+    },
+    {
+      "cue": 10,
+      "expected": "El estudio midió el tiempo por token. El modelo tenía ciento setenta y cinco mil millones de pesos.",
+      "small": "El estudio midió el tiempo por token, el modelo tenía 175 mil millones de pesos.",
+      "pass": true
+    },
+    {
+      "cue": 11,
+      "expected": "La configuración FP16 usó cinco GPU. Tardó doscientos treinta milisegundos por token.",
+      "small": "La configuración FP16 usó 5 GPU, cargó 230 milisegundos por token.",
+      "pass": true,
+      "medium": "La configuración FP16 usó 5 GPU, tardó 230 milisegundos por token"
+    },
+    {
+      "cue": 12,
+      "expected": "Con una tarjeta gráfica del mismo tipo y tres bits por peso, tardó setenta y uno. La relación es tres coma veinticuatro.",
+      "small": "con una tarjeta gráfica del mismo tipo de 3 bits por peso, tardó 71, la relación es 3,24",
+      "pass": true,
+      "medium": "Con una tarjeta gráfica del mismo tipo y 3 bits por peso, tardó 71. La relación es 3,24."
+    },
+    {
+      "cue": 13,
+      "expected": "Es un dato publicado, con configuraciones distintas, lote de uno y ciento veintiocho tokens generados.",
+      "small": "Es un dato publicado con configuraciones distintas, lote de 1 y 128 tokens generados.",
+      "pass": true
+    },
+    {
+      "cue": 14,
+      "expected": "Medí memoria, latencia, velocidad y calidad bajo condiciones comparables; no extrapoles el estudio a cuatro bits.",
+      "small": "Medi-memoria, natencia, velocidad y calidad bajo condiciones comparables. No extrapoles el estudio a 4 bits.",
+      "pass": true,
+      "medium": "Medi-memoria, latencia, velocidad y calidad bajo condiciones comparables. No extrapoles el estudio a 4 bits."
+    },
+    {
+      "cue": 15,
+      "expected": "La cuantización no garantiza aceleración ni preserva toda la calidad.",
+      "small": "La cuantización no garantiza aceleración ni preserva toda la calidad.",
+      "pass": true
+    }
+  ]
+}

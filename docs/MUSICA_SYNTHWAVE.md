@@ -28,3 +28,7 @@ La reserva autorizada se amplió a 34 grabaciones CC0 de autores existentes; 74 
 | EP026 | Synth Wave | Pro Sensory | https://opengameart.org/content/synth-wave | CC0 1.0 Universal public domain dedication |
 
 El detalle de intervalos utilizados, validaciones y archivos autorizados se conserva de manera privada. El [catálogo](catalogo_musical_refactor_20261228.json) registra la procedencia editorial. No publicar material musical que incumpla derechos o género; ampliar la reserva cada cinco videos nuevos o semanalmente y no considerar candidato sin revisión como pista aprobada. [Refactor](REFACTOR_MUSICAL_20261228.md).
+
+## Primer cierre después del refactor
+- EP072, Cyber March (iamoneabe), pista existente CC0, 133.00–222.70 s, no solapa EP060 60.00–132.00 s. QA del segmento y AAC 15/15. [Recibo](../episodes/EP072/PUBLICACION.json).
+- Contabilizar intervalos efectivamente publicados y las reservas privadas pendientes, no cantidad de registros del catálogo. `uso_refactor` y `uso_regular` son acumulativos. Preparar un ciclo completo de cortes no solapados de duración suficiente, con hash/estado/QA. Tres candidatos históricos se mantienen en hold hasta conciliación privada; no se consideran publicados.

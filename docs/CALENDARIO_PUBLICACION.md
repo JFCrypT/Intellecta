@@ -1,8 +1,8 @@
 # Calendario de publicación y reserva
 
-**VIGENTE 28/12/2026 20:28 AR: refactor musical completado.** Repuestas y verificadas 23/23 piezas (18 videos, 5 fichas). 57 publicaciones públicas por red, orden espejo exacto; 127 archivos privados Drive coinciden SHA-256/tamaño. El calendario regular se reanuda el 29/12 con EP072 a las 18:30 y CS027 a las 21:30; ver [calendario](CALENDARIO_PUBLICACION.md). Solo synthwave instrumental existente, autorizado y validado (nunca música inventada), portada exacta del primer frame en ambas redes y carruseles silenciosos. Conservan vigencia aprobaciones/QAs y orden prioritario. [Refactor](REFACTOR_MUSICAL_20261228.md) · [base musical](catalogo_musical_refactor_20261228.json).
+**VIGENTE 28/12/2026 22:05 AR: C01 LLM cerrado, refactor musical anterior completo.** 59 publicaciones públicas por red en orden espejo; 58/134 piezas educativas publicadas, 76 pendientes. 132 archivos privados Drive verificados (41 MP4 y 91 PNG). El 29/12 comienza C02 Sistemas embebidos a las 09:00 AR. Solo synthwave instrumental existente, autorizado y validado, portada exacta del primer fotograma en ambas redes y carruseles silenciosos. Conservan vigencia aprobaciones, QA y orden prioritario. [Calendario](CALENDARIO_PUBLICACION.md) · [Refactor](REFACTOR_MUSICAL_20261228.md) · [Base musical](catalogo_musical_refactor_20261228.json).
 
-Plan: 134 lugares (98 videos +36 fichas), 56 cerrados y 78 pendientes. C01 se termina 29/12 sin repetir EP070/071, C02–C10 30/12–07/01, originales 08–17/01. 09:00/12:30/18:30/21:30 AR; QA PASS, espejo y Drive antes de avanzar.
+Plan: 134 lugares (98 videos + 36 fichas), 58 cerrados y 76 pendientes. C01 completo el 28/12 por autorización expresa de adelantar EP072/CS027 a la noche; C02–C10 29/12–06/01, originales 07–16/01. 09:00/12:30/18:30/21:30 AR; QA PASS, espejo y Drive antes de avanzar.
 
 ## Reposición completada
 | Ciclo restaurado 28/12 | Videos | Cheat sheet |
@@ -12,33 +12,32 @@ Plan: 134 lugares (98 videos +36 fichas), 56 cerrados y 78 pendientes. C01 se te
 | Computación cuántica | EP060, EP061, EP062, EP063 | CS024 |
 | Criptografía poscuántica | EP064, EP065, EP066 | CS025 |
 | ICS | EP025, EP026, EP027 | CS009 |
-| LLM por dentro | EP070, EP071 | Pendiente CS027 |
+| LLM por dentro — cerrado tras dos publicaciones nuevas | EP070, EP071, EP072 | CS027 |
 
 ## Publicación pendiente: horarios de Argentina
 | Fecha | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|---|---|
-| 29/12 | LLM por dentro | — (repuesto 28/12) | — (repuesto 28/12) | EP072 Cuantización e inferencia | CS027 LLM |
-| 30/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi | EP074 ADC, GPIO e interrupciones | EP075 Diseño PCB en KiCad | CS028 Embebidos |
-| 31/12 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
-| 01/01 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
-| 02/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |
-| 03/01 | Robótica matemática | EP085 Cinemática directa | EP086 Cinemática inversa | EP087 Jacobiano y singularidades | CS032 Robótica |
-| 04/01 | Agentes de IA y RAG | EP088 Fragmentación, embeddings e indexación | EP089 Recuperación vectorial y similitud coseno | EP090 Agente RAG con fuentes y evaluación | CS033 RAG |
-| 05/01 | Matemática de señales y osciloscopio | EP091 Complejos, Euler y fasores | EP092 Figuras de Lissajous | EP093 Pulsaciones y sonificación de sensores | CS034 Señales |
-| 06/01 | Autenticación y criptografía en Internet | EP094 Hashing, salt y Argon2id | EP095 Passkeys y WebAuthn | EP096 PKI, X.509 y TLS 1.3 | CS035 Autenticación |
-| 07/01 | Comunicaciones digitales | EP097 ASK, FSK y PSK | EP098 QPSK y 16-QAM | EP099 BER: simulación con ruido | CS036 Modulaciones |
-| 08/01 | Ingeniería y sistemas | EP028 Safety vs. Security | EP002 Circuitos RC, RL y RLC | EP003 Atractor de Lorenz | CS010 PWM |
-| 09/01 | GPU | EP067 CPU y GPU | EP068 CUDA con Python | EP069 Benchmark CPU y GPU | CS026 Programación GPU |
-| 10/01 | Estimación y algoritmos | EP004 Filtro de Kalman | EP005 Muestreo y aliasing | EP006 Búsqueda binaria | CS011 UART, SPI, I²C y CAN |
-| 11/01 | Métodos matemáticos | EP007 Descenso por gradiente | EP010 Método de Newton | EP011 Transformada de Laplace | CS012 Criptografía |
-| 12/01 | Problemas abiertos | EP015 P vs. NP | EP016 Conjetura de Hodge | EP017 Yang–Mills y salto de masa | CS013 TCP/IP |
-| 13/01 | Matemática y circuitos | EP018 Conjetura de Poincaré | EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | EP034 Álgebra de bloques y reducción de diagramas | CS014 Activaciones en redes neuronales |
-| 14/01 | Control y electrónica | EP033 Modelos de sistemas de primer y segundo orden | EP043 Bode y márgenes de estabilidad | EP044 BJT: modelos de pequeña señal | CS015 Modelo de pequeña señal BJT |
-| 15/01 | Control digital y electrónica | EP045 Transformada Z y control digital | EP046 TinyML: IA sin Internet en un ESP32-S3 | EP047 MOSFET: modelos de pequeña señal | CS016 Modelo de pequeña señal MOSFET |
-| 16/01 | Integración numérica | EP048 Rectángulos vs trapecios | EP049 Regla de Simpson 1/3 | EP050 Integración digital en Arduino | CS020 Integración numérica |
-| 17/01 | Autovalores y autovectores | EP054 Autovalores y autovectores: interpretación geométrica | EP055 Cálculo de autovalores y autovectores | EP056 Rotación de cónicas por autovectores | CS022 Autovalores, autovectores y rotación de cónicas |
+| 29/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi | EP074 ADC, GPIO e interrupciones | EP075 Diseño PCB en KiCad | CS028 Embebidos |
+| 30/12 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
+| 31/12 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
+| 01/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |
+| 02/01 | Robótica matemática | EP085 Cinemática directa | EP086 Cinemática inversa | EP087 Jacobiano y singularidades | CS032 Robótica |
+| 03/01 | Agentes de IA y RAG | EP088 Fragmentación, embeddings e indexación | EP089 Recuperación vectorial y similitud coseno | EP090 Agente RAG con fuentes y evaluación | CS033 RAG |
+| 04/01 | Matemática de señales y osciloscopio | EP091 Complejos, Euler y fasores | EP092 Figuras de Lissajous | EP093 Pulsaciones y sonificación de sensores | CS034 Señales |
+| 05/01 | Autenticación y criptografía en Internet | EP094 Hashing, salt y Argon2id | EP095 Passkeys y WebAuthn | EP096 PKI, X.509 y TLS 1.3 | CS035 Autenticación |
+| 06/01 | Comunicaciones digitales | EP097 ASK, FSK y PSK | EP098 QPSK y 16-QAM | EP099 BER: simulación con ruido | CS036 Modulaciones |
+| 07/01 | Ingeniería y sistemas | EP028 Safety vs. Security | EP002 Circuitos RC, RL y RLC | EP003 Atractor de Lorenz | CS010 PWM |
+| 08/01 | GPU | EP067 CPU y GPU | EP068 CUDA con Python | EP069 Benchmark CPU y GPU | CS026 Programación GPU |
+| 09/01 | Estimación y algoritmos | EP004 Filtro de Kalman | EP005 Muestreo y aliasing | EP006 Búsqueda binaria | CS011 UART, SPI, I²C y CAN |
+| 10/01 | Métodos matemáticos | EP007 Descenso por gradiente | EP010 Método de Newton | EP011 Transformada de Laplace | CS012 Criptografía |
+| 11/01 | Problemas abiertos | EP015 P vs. NP | EP016 Conjetura de Hodge | EP017 Yang–Mills y salto de masa | CS013 TCP/IP |
+| 12/01 | Matemática y circuitos | EP018 Conjetura de Poincaré | EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | EP034 Álgebra de bloques y reducción de diagramas | CS014 Activaciones en redes neuronales |
+| 13/01 | Control y electrónica | EP033 Modelos de sistemas de primer y segundo orden | EP043 Bode y márgenes de estabilidad | EP044 BJT: modelos de pequeña señal | CS015 Modelo de pequeña señal BJT |
+| 14/01 | Control digital y electrónica | EP045 Transformada Z y control digital | EP046 TinyML: IA sin Internet en un ESP32-S3 | EP047 MOSFET: modelos de pequeña señal | CS016 Modelo de pequeña señal MOSFET |
+| 15/01 | Integración numérica | EP048 Rectángulos vs trapecios | EP049 Regla de Simpson 1/3 | EP050 Integración digital en Arduino | CS020 Integración numérica |
+| 16/01 | Autovalores y autovectores | EP054 Autovalores y autovectores: interpretación geométrica | EP055 Cálculo de autovalores y autovectores | EP056 Rotación de cónicas por autovectores | CS022 Autovalores, autovectores y rotación de cónicas |
 
-Fechas 29–31/12/2026 y 01–17/01/2027. El 29/12 se termina solamente C01, EP072 18:30 y CS027 21:30; EP070 y EP071 ya repuestos. El 30/12 comienza C02. Si alguna pieza no pasa QA o falla una red, detener secuencia y desplazar fechas; no comprimir ni sacrificar calidad. Solo pistas synthwave existentes, autorizadas y verificadas; portadas frame inicial; fichas silenciosas; ninguna pieza nueva sin QA final y publicación espejo previa conciliada.
+Fechas 29–31/12/2026 y 01–16/01/2027. C01 EP070–072 y CS027 cerró 28/12; 29/12 comienza C02 a las 09:00. Si alguna pieza no pasa QA o falla una red, detener secuencia y desplazar fechas; no comprimir ni sacrificar calidad. Solo pistas synthwave existentes, autorizadas y verificadas; portadas frame inicial; fichas silenciosas; ninguna pieza nueva sin QA final y publicación espejo previa conciliada.
 
 
 ## Calendario anterior (histórico)

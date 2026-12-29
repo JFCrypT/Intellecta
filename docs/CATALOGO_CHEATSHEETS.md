@@ -2,7 +2,7 @@
 
 **CS026 — Programación GPU, cinco láminas v1.1:** aprobación visual 27/12 17:07 AR y auditoría posterior PASS; QA final pendiente. Incluida en plan previo, suspendido hasta cierre de CS036.
 
-36 fichas de consulta (16 publicadas, 20 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
+36 fichas de consulta (17 publicadas, 19 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
 
 | ID | Tema | Alcance | Estado |
 |---|---|---|---|
@@ -33,7 +33,7 @@
 | [CS025](../cheatsheets/CS025/) | Criptografía poscuántica | FIPS 203/204/205, roles, parámetros y migración | Cuatro láminas v1.1 publicadas y archivadas sin música; teoría posterior y QA final PASS, [recibo](../cheatsheets/CS025/PUBLICACION.json) |
 | [CS026](../cheatsheets/CS026/) | Programación GPU | CUDA, Python, fórmulas, tiempos y comandos reproducibles | Cinco láminas v1.1 aprobadas, teoría posterior PASS, QA final pendiente |
 
-| CS027 | LLM | Tokenización, predicción de tokens, atención y memoria de pesos | Ciclo prioritario 1; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS027 | LLM | Tokenización, predicción de tokens, atención y memoria de pesos | [Publicado y verificado 28/12](../cheatsheets/CS027/PUBLICACION.json); v1.1, cuatro placas exactas, QA PASS |
 | CS028 | Embebidos | MCU/SBC, periféricos, ADC, código y flujo PCB | Ciclo prioritario 2; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
 | CS029 | Agentes | Objetivos, estado, llamadas, coordinación y evaluación | Ciclo prioritario 3; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
 | CS030 | CAD–impresión | Modelado, slicing, tolerancias y QA | Ciclo prioritario 4; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |

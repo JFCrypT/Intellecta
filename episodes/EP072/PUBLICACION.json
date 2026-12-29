@@ -1,0 +1,60 @@
+{
+  "episode": "EP072",
+  "version": "v1.1",
+  "status": "closed",
+  "published_date_ar": "2026-12-28",
+  "exception": "28/12 21:53 AR owner authorized closing C01 that night",
+  "instagram": {
+    "url": "https://www.instagram.com/intellecta.knowledge/reel/Dhg2IWjBH3B/",
+    "id": "Dhg2IWjBH3B",
+    "verified": true,
+    "ai_label": null,
+    "account": "@intellecta.knowledge",
+    "submissions": 1,
+    "public_verified_at_ar": "2026-12-28T22:00:00-03:00 (approx.)"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7724524527690059028",
+    "id": "7724524527690059028",
+    "verified": true,
+    "visibility": "Everyone",
+    "ai_label": true,
+    "submissions": 1,
+    "created_at_ar": "2026-12-28T22:00:00-03:00 (minute precision)",
+    "music_copyright": "No issues found",
+    "content_check": "No issues found; Everyone after review"
+  },
+  "media": {
+    "filename": "EP072_FINAL_v1.1_SYNTHWAVE.mp4",
+    "sha256": "8fe7edeee046800647ace3a10bf21c14aa6e43f992211b9ded7c69a1ec50834b",
+    "bytes": 2865214,
+    "duration_s": 89.7,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 2691,
+    "same_uploaded_file_both_networks": true
+  },
+  "drive": {
+    "verified": true,
+    "private": true,
+    "size_sha256_match": true,
+    "individual_archive": true
+  },
+  "buffer": false,
+  "music": {
+    "title": "Cyber March",
+    "author": "iamoneabe",
+    "source": "https://opengameart.org/content/cyber-march",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "offset_s": 133,
+    "end_s": 222.7
+  },
+  "cover": "initial decoded video frame explicitly uploaded, public covers verified",
+  "theoretical_post_approval": "PASS; approved v1.1 visual unchanged; 14,001 checks prior",
+  "qa": "PASS; video packet hashes, PTS/DTS exact; original narration preserved; fresh AAC ASR 15/15, 24 subtitles intact",
+  "caption": "¿Cómo reduce memoria un LLM? FP16, INT8, INT4, error de cuantización y una comparación publicada de GPTQ con hardware declarado. ¿Qué medirías en tu equipo?\n#Intellecta #LLM #IA #GPU #Cuantización #Python\nMúsica: Cyber March, iamoneabe.",
+  "post_count_each_including_welcome": 58
+}
