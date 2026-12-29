@@ -1,7 +1,7 @@
 {
   "episode": "EP074",
   "version": "v1.1",
-  "status": "published_archive_verified_tiktok_public_profile_cover_pending",
+  "status": "closed_owner_approved_studio_cover_verification",
   "published_date_ar": "2026-12-29",
   "instagram": {
     "url": "https://www.instagram.com/intellecta.knowledge/reel/DhiaPq6PfeW/",
@@ -60,7 +60,10 @@
     "initial_decoded_sha256": "8a75e7df7301bf7ac56a1ddc0b9d1370a425d1fac209d15fdd8373158a11b8e9",
     "instagram": true,
     "tiktok_studio": true,
-    "tiktok_public_verified": false
+    "tiktok_public_verified": false,
+    "tiktok_studio_public_status": "Everyone",
+    "tiktok_public_profile_checked": false,
+    "owner_decision": "29/12/2026 13:00 ART: cuando perfil público TikTok presente CAPTCHA, cotejar miniatura almacenada y estado público Everyone desde Studio y continuar."
   },
   "theoretical_post_approval": "PASS: 6/6 approved PNG and renderer endpoints, 1024 ADC codes host mock, ISR counter and safe copy tested, no physical board",
   "qa": "PASS private master; 12/12 WAV/AAC, 6/6 PNG, -1.90 dBTP, min ratio 24.34 dB",
