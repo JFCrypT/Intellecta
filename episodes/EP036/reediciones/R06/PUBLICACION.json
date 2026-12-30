@@ -1,0 +1,56 @@
+{
+  "id": "EP036-R06",
+  "original": "EP036",
+  "title": "Convolución de funciones y señales",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "published_verified",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/DhlLg1vvN9z/",
+      "verified_ART": "2026-12-30 14:24",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado y miniatura de perfil cotejada",
+      "ai_label": true
+    },
+    "tiktok": {
+      "status": "not_targeted"
+    }
+  },
+  "qa": {
+    "theory": "PASS: convolución 1D, 601 solapamientos, 501 respuestas RC, suma discreta [1,3,3,1]. Referencias Oppenheim MIT, Ogata y Utah ECE; sin procesamiento de imágenes.",
+    "visual": "PASS: 1760 cuadros 1080×1920 30fps, cuatro capítulos, sin blancos ni mismatch interior, 20 muestras y fuentes aprobadas verificadas",
+    "audio": "PASS ASR de 12/12 locuciones finales AAC, voz Orpheus male, mezcla 24 dB, subtítulos máximo 17.41 cps",
+    "editorial": "PASS: pregunta, reenganche, respuesta, nuevo caption coherente, original intacto",
+    "duration_s": 58.666667,
+    "sha256": "dbae671bc7dba8a46f73ea7251420b594eeaa9b688e47fb6b53e06c3d320168d",
+    "bytes": 3131715,
+    "cover_sha256": "b8d19fe7ead4000d2f57191a3b36a6487b2f4e1e11a881f9d6524b4ce98bdcf7"
+  },
+  "music": {
+    "title": "Retro Synths",
+    "author": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/retro-wave-collection",
+    "interval_s": [
+      112,
+      170.666667
+    ],
+    "verified": "6/6 ventanas CLAP categoría synthwave/retrowave, margen mínimo 1.745; grabación local autorizada"
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 3131715,
+    "sha256": "dbae671bc7dba8a46f73ea7251420b594eeaa9b688e47fb6b53e06c3d320168d",
+    "index_count": 141,
+    "index_sha256": "a2b8563c37ebdc99cfc3f23cbe0346b5b94a4144e623a648142735ce2f1828bd"
+  },
+  "counts": {
+    "originals": 62,
+    "original_target": 134,
+    "instagram_posts": 64,
+    "tiktok_posts": 63,
+    "instagram_reediciones": 1,
+    "tiktok_reediciones": 0
+  }
+}
