@@ -1,0 +1,59 @@
+{
+  "id": "EP012-R06",
+  "original": "EP012",
+  "title": "Birch–Swinnerton-Dyer: puntos racionales, rango y función L",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "selected_pending_independent_ranking"
+    },
+    "tiktok": {
+      "status": "published_verified",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725205625776377096",
+      "verified_ART": "2026-12-30 18:05",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; miniatura Studio cotejada",
+      "ai_label": true,
+      "caption": "¿Por qué una curva elíptica tiene cuatro puntos racionales y otra infinitos? Explorá los rangos 0 y 1, la suma de puntos, los conteos sobre cuerpos finitos y la relación con el orden de anulación de L en s=1. OpenAI presentó una propuesta el 19/12/2026; Andrew Sutherland (MIT) reportó verificaciones formales de la versión débil, repetidas el 24/12. Clay conserva el estado activo; la fórmula refinada general y la aceptación definitiva no se dan por resueltas. ¿Conocías esta relación entre geometría y análisis?\n\nMúsica: Mutant Club — HoliznaCC0 (CC0).\n\n#Intellecta #BirchSwinnertonDyer #CurvasElipticas #TeoriaDeNumeros #Matemáticas #GeometriaAlgebraica #Lean #MillenniumProblems #InvestigacionMatematica #MatematicaPura"
+    }
+  },
+  "qa": {
+    "theory": "PASS: curvas LMFDB 32.a3 (rango 0, cuatro puntos con O) y 37.a1 (rango 1); múltiplos racionales y conteos finitos verificados independientemente. Se distingue BSD débil de refinada, propuesta 19/12, formalización reportada 20 y 24/12 y estado activo CMI; no se afirma resolución definitiva.",
+    "visual": "PASS 2448 cuadros 1080x1920@30fps, 7 escenas, 51 animaciones, 35 muestras; cero blancos y discrepancias interiores de título.",
+    "audio": "PASS 17/17 locuciones AAC Orpheus male, mezcla 24dB, subtítulos 18.37838 cps máximo.",
+    "editorial": "PASS enfoque original, nuevo gancho, pregunta y CTA, 10 hashtags temáticos y crédito.",
+    "duration_s": 81.6,
+    "sha256": "bdd58d72c64ce7ffa2602ff9d68a5280c85cc1fbc55b64494e45c824e192df67",
+    "bytes": 3958355,
+    "cover_sha256": "91d9d0cc434a731249b1859b83730dffb66aa06c9d6d2a89776f3b733b1cbb8a"
+  },
+  "music": {
+    "title": "Mutant Club",
+    "author": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/retro-wave-collection",
+    "interval_s": [
+      10,
+      91.6
+    ],
+    "verified": "9/9 ventanas CLAP positivas (mín. 0.222387), fuente retro-wave local autorizada; no equivale a escucha humana."
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 3958355,
+    "sha256": "bdd58d72c64ce7ffa2602ff9d68a5280c85cc1fbc55b64494e45c824e192df67",
+    "index_count": 146,
+    "index_bytes": 99388,
+    "index_sha256": "91b86765086120bb586fb1c8fded691a9733c6a62891aaaf07d662c2473f4a16"
+  },
+  "counts": {
+    "instagram_public": 66,
+    "tiktok_public": 66,
+    "instagram_reeditions": 3,
+    "tiktok_reeditions": 3,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "Instagram EP040-R06 Euler vs. Runge–Kutta 4"
+}
