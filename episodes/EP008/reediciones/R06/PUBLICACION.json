@@ -1,0 +1,62 @@
+{
+  "id": "EP008-R06",
+  "original": "EP008",
+  "title": "Diffie–Hellman",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "not_selected_independent_ranking"
+    },
+    "tiktok": {
+      "status": "published_verified",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725190570288631058",
+      "sent_ART": "2026-12-30 17:05",
+      "verified_ART": "2026-12-30 17:06",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG y miniatura Studio cotejada",
+      "ai_label": true,
+      "privacy": "Everyone",
+      "checks": "Music copyright y Content check lite sin problemas; revisión final completada.",
+      "caption": "¿Podés acordar un secreto sin mandarlo por Internet? Seguí las potencias modulares en movimiento: dos valores públicos, dos exponentes privados y un mismo resultado. El ejemplo usa p=23 y g=5 para visualizar la aritmética; no es seguro en la práctica. ¿Por qué un intercambio real también necesita autenticación? Guardalo para repasar.\n\nMúsica: Lost In The Jungle — HoliznaCC0 (CC0).\n\n#Intellecta #DiffieHellman #Criptografía #IntercambioDeClaves #Ciberseguridad #AritmeticaModular #SeguridadInformatica #Cryptography #Matemáticas #IngenieriaInformatica"
+    }
+  },
+  "qa": {
+    "theory": "PASS: p=23, g=5, a=6, b=15, A=8, B=19, Z=2. 68 puntos modulares independientes; Diffie y Hellman IEEE 1976 §III y NIST SP800-56A r3/56C r2. Ejemplo didáctico inseguro, autenticación y KDF preservadas.",
+    "visual": "PASS 2456 cuadros 1080x1920@30fps, 7 escenas, 33 animaciones Manim; 35 muestras y cuadros críticos inspeccionados, cero blancos/títulos discrepantes.",
+    "audio": "PASS 17/17 locuciones AAC finales, voz Orpheus masculina rioplatense, mezcla 24dB, subtítulos máx 18.485 cps; dos retomas de precisión matemática antes de publicación.",
+    "editorial": "PASS pregunta conductora, gancho, regancho, CTA, 10 hashtags temáticos, descripción nueva; ejemplo original exacto.",
+    "duration_s": 81.866667,
+    "sha256": "29a781c802eba2d7e6fc0bd27745a30652ea597e8260a6c912ce16f4b8f9a860",
+    "bytes": 4274037,
+    "cover_sha256": "ebc49f79760d0c1c57d6f5ab6a790867b96ad33d506293d844857c39b9e03b0d"
+  },
+  "music": {
+    "title": "Lost In The Jungle",
+    "author": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/retro-wave-collection",
+    "interval_s": [
+      10,
+      91.866667
+    ],
+    "verified": "9/9 ventanas CLAP positivas, margen mínimo 0.797; fuente local autorizada."
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 4274037,
+    "sha256": "29a781c802eba2d7e6fc0bd27745a30652ea597e8260a6c912ce16f4b8f9a860",
+    "index_count": 144,
+    "index_bytes": 95833,
+    "index_sha256": "0c24a3b72f6bb01da3273d50e8c0b650bb909d40ae43a7087ab9d9929b964ae7"
+  },
+  "counts": {
+    "instagram_public": 65,
+    "tiktok_public": 65,
+    "instagram_reeditions": 2,
+    "tiktok_reeditions": 2,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "Instagram EP009-R06 PWM"
+}
