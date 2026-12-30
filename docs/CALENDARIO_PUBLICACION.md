@@ -1,10 +1,12 @@
 # Calendario de publicación y reserva
 
-**VIGENTE 29/12/2026 23:33 AR:** C01 y C02 cerrados; 63 publicaciones por red (62 educativas), 139 archivos Drive privados verificados. José reordenó los 18 ciclos pendientes (54 videos + 18 fichas) de mayor a menor potencial visual en Manim, integrando los ocho prioritarios pendientes y diez originales. Robótica matemática comienza el 30/12 a las 09:00 AR con EP085; fecha objetivo 16/01/2027. Los videos nuevos (desde el siguiente, cualquiera sea su ID) usan Manim real; contenido publicado intacto, ningún refactor histórico. [Calendario](CALENDARIO_PUBLICACION.md).
+**VIGENTE 29/12/2026 23:33 AR:** C01 y C02 cerrados; 63 publicaciones por red (62 educativas), 139 archivos Drive privados verificados. José reordenó los 18 ciclos pendientes (54 videos + 18 fichas) de mayor a menor potencial visual en Manim, integrando los ocho prioritarios pendientes y diez originales. Robótica matemática queda prevista provisionalmente para el 31/12 a las 09:00 AR con EP085; objetivo provisional 17/01/2027, ambos condicionados a aprobación conjunta v2.0 y QA posterior. Si no se completa a tiempo, desplazar el ciclo entero sin agrupar. Los videos nuevos (desde el siguiente, cualquiera sea su ID) usan Manim real; contenido publicado intacto, ningún refactor histórico. [Calendario](CALENDARIO_PUBLICACION.md).
 
-Plan: 134 lugares (98 videos + 36 fichas), 62 cerrados y 72 sin publicar. C01 completo 28/12; C02 completo 29/12. Desde 30/12, la totalidad de los ciclos pendientes se ordena por potencial visual, sustituyendo la anterior separación de prioritarios y originales; misma cadencia 09:00/12:30/18:30/21:30 AR, QA PASS, espejo y Drive antes de avanzar.
+Plan: 134 lugares (98 videos + 36 fichas), 62 cerrados y 72 sin publicar. C01 completo 28/12; C02 completo 29/12. Desde el próximo ciclo, la totalidad de los ciclos pendientes se ordena por potencial visual, sustituyendo la anterior separación de prioritarios y originales; misma cadencia 09:00/12:30/18:30/21:30 AR, QA PASS, espejo y Drive antes de avanzar.
 
 **30/12 01:41 AR:** todos los fotogramas de los 18 ciclos pendientes, incluidos los CS, requieren nueva aprobación explícita de José. Mostrar fotogramas clave reales de Manim y todas las láminas de fichas; producir máster y realizar QA independiente luego de aprobación. Horarios objetivo condicionados a aprobación y QA final. Si no llega aprobación a tiempo, desplazar ciclo completo; no publicar ni agrupar.
+
+**30/12 08:56 AR:** el paquete de 18 ciclos Manim v2.0 se entregó completo a las 02:57 AR y sigue pendiente de aprobación explícita. No se inicia producción de máster ni se publica hoy. Se desplazan provisionalmente todos los ciclos un día; las fechas de esta tabla son objetivos, no autorizaciones de publicación. Reprogramar íntegramente si la aprobación o QA posterior requieren más tiempo.
 
 ## Reposición completada
 | Ciclo restaurado 28/12 | Videos | Cheat sheet |
@@ -20,26 +22,26 @@ Plan: 134 lugares (98 videos + 36 fichas), 62 cerrados y 72 sin publicar. C01 co
 | Fecha | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|---|---|
 | 29/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi (cerrado) | EP074 ADC, GPIO e interrupciones (cerrado) | EP075 Diseño PCB en KiCad (cerrado) | CS028 Embebidos (cerrado) |
-| 30/12 | Robótica matemática | EP085 Cinemática directa | EP086 Cinemática inversa | EP087 Jacobiano y singularidades | CS032 Robótica |
-| 31/12 | Autovalores y autovectores | EP054 Autovalores y autovectores: interpretación geométrica | EP055 Cálculo de autovalores y autovectores | EP056 Rotación de cónicas por autovectores | CS022 Autovalores, autovectores y rotación de cónicas |
-| 01/01 | Matemática de señales y osciloscopio | EP091 Complejos, Euler y fasores | EP092 Figuras de Lissajous | EP093 Pulsaciones y sonificación de sensores | CS034 Señales |
-| 02/01 | Comunicaciones digitales | EP097 ASK, FSK y PSK | EP098 QPSK y 16-QAM | EP099 BER: simulación con ruido | CS036 Modulaciones |
-| 03/01 | Métodos matemáticos | EP007 Descenso por gradiente | EP010 Método de Newton | EP011 Transformada de Laplace | CS012 Criptografía |
-| 04/01 | Integración numérica | EP048 Rectángulos vs trapecios | EP049 Regla de Simpson 1/3 | EP050 Integración digital en Arduino | CS020 Integración numérica |
-| 05/01 | Estimación y algoritmos | EP004 Filtro de Kalman | EP005 Muestreo y aliasing | EP006 Búsqueda binaria | CS011 UART, SPI, I²C y CAN |
-| 06/01 | Ingeniería y sistemas | EP028 Safety vs. Security | EP002 Circuitos RC, RL y RLC | EP003 Atractor de Lorenz | CS010 PWM |
-| 07/01 | Control y electrónica | EP033 Modelos de sistemas de primer y segundo orden | EP043 Bode y márgenes de estabilidad | EP044 BJT: modelos de pequeña señal | CS015 Modelo de pequeña señal BJT |
-| 08/01 | Matemática y circuitos | EP018 Conjetura de Poincaré | EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | EP034 Álgebra de bloques y reducción de diagramas | CS014 Activaciones en redes neuronales |
-| 09/01 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
-| 10/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |
-| 11/01 | Control digital y electrónica | EP045 Transformada Z y control digital | EP046 TinyML: IA sin Internet en un ESP32-S3 | EP047 MOSFET: modelos de pequeña señal | CS016 Modelo de pequeña señal MOSFET |
-| 12/01 | GPU | EP067 CPU y GPU | EP068 CUDA con Python | EP069 Benchmark CPU y GPU | CS026 Programación GPU |
-| 13/01 | Agentes de IA y RAG | EP088 Fragmentación, embeddings e indexación | EP089 Recuperación vectorial y similitud coseno | EP090 Agente RAG con fuentes y evaluación | CS033 RAG |
-| 14/01 | Problemas abiertos | EP015 P vs. NP | EP016 Conjetura de Hodge | EP017 Yang–Mills y salto de masa | CS013 TCP/IP |
-| 15/01 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
-| 16/01 | Autenticación y criptografía en Internet | EP094 Hashing, salt y Argon2id | EP095 Passkeys y WebAuthn | EP096 PKI, X.509 y TLS 1.3 | CS035 Autenticación |
+| 31/12 | Robótica matemática | EP085 Cinemática directa | EP086 Cinemática inversa | EP087 Jacobiano y singularidades | CS032 Robótica |
+| 01/01 | Autovalores y autovectores | EP054 Autovalores y autovectores: interpretación geométrica | EP055 Cálculo de autovalores y autovectores | EP056 Rotación de cónicas por autovectores | CS022 Autovalores, autovectores y rotación de cónicas |
+| 02/01 | Matemática de señales y osciloscopio | EP091 Complejos, Euler y fasores | EP092 Figuras de Lissajous | EP093 Pulsaciones y sonificación de sensores | CS034 Señales |
+| 03/01 | Comunicaciones digitales | EP097 ASK, FSK y PSK | EP098 QPSK y 16-QAM | EP099 BER: simulación con ruido | CS036 Modulaciones |
+| 04/01 | Métodos matemáticos | EP007 Descenso por gradiente | EP010 Método de Newton | EP011 Transformada de Laplace | CS012 Criptografía |
+| 05/01 | Integración numérica | EP048 Rectángulos vs trapecios | EP049 Regla de Simpson 1/3 | EP050 Integración digital en Arduino | CS020 Integración numérica |
+| 06/01 | Estimación y algoritmos | EP004 Filtro de Kalman | EP005 Muestreo y aliasing | EP006 Búsqueda binaria | CS011 UART, SPI, I²C y CAN |
+| 07/01 | Ingeniería y sistemas | EP028 Safety vs. Security | EP002 Circuitos RC, RL y RLC | EP003 Atractor de Lorenz | CS010 PWM |
+| 08/01 | Control y electrónica | EP033 Modelos de sistemas de primer y segundo orden | EP043 Bode y márgenes de estabilidad | EP044 BJT: modelos de pequeña señal | CS015 Modelo de pequeña señal BJT |
+| 09/01 | Matemática y circuitos | EP018 Conjetura de Poincaré | EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | EP034 Álgebra de bloques y reducción de diagramas | CS014 Activaciones en redes neuronales |
+| 10/01 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
+| 11/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |
+| 12/01 | Control digital y electrónica | EP045 Transformada Z y control digital | EP046 TinyML: IA sin Internet en un ESP32-S3 | EP047 MOSFET: modelos de pequeña señal | CS016 Modelo de pequeña señal MOSFET |
+| 13/01 | GPU | EP067 CPU y GPU | EP068 CUDA con Python | EP069 Benchmark CPU y GPU | CS026 Programación GPU |
+| 14/01 | Agentes de IA y RAG | EP088 Fragmentación, embeddings e indexación | EP089 Recuperación vectorial y similitud coseno | EP090 Agente RAG con fuentes y evaluación | CS033 RAG |
+| 15/01 | Problemas abiertos | EP015 P vs. NP | EP016 Conjetura de Hodge | EP017 Yang–Mills y salto de masa | CS013 TCP/IP |
+| 16/01 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
+| 17/01 | Autenticación y criptografía en Internet | EP094 Hashing, salt y Argon2id | EP095 Passkeys y WebAuthn | EP096 PKI, X.509 y TLS 1.3 | CS035 Autenticación |
 
-Fechas 29–31/12/2026 y 01–16/01/2027. C01 y C02 cerrados; próximo EP085 el 30/12 a las 09:00. Si una pieza no pasa QA o falla una red, detener secuencia y desplazar fechas; no comprimir ni sacrificar calidad. Solo pistas synthwave existentes, autorizadas y verificadas; portadas frame inicial; fichas silenciosas; ninguna pieza nueva sin QA final y espejo previo conciliado.
+Fechas provisionales 31/12/2026–17/01/2027 para los ciclos pendientes; C01 y C02 cerrados, próxima pieza EP085 a las 09:00 del primer día completo viable. Si una pieza no pasa QA o falla una red, detener secuencia y desplazar fechas; no comprimir ni sacrificar calidad. Solo pistas synthwave existentes, autorizadas y verificadas; portadas frame inicial; fichas silenciosas; ninguna pieza nueva sin QA final y espejo previo conciliado.
 
 
 ## Calendario anterior (histórico)
