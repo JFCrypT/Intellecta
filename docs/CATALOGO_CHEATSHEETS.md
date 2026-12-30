@@ -2,7 +2,7 @@
 
 **CS026 — Programación GPU, cinco láminas v1.1:** aprobación visual 27/12 17:07 AR y auditoría posterior PASS; QA final pendiente. Incluida en plan previo, suspendido hasta cierre de CS036.
 
-36 fichas de consulta (17 publicadas, 19 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
+36 fichas de consulta (18 publicadas, 18 pendientes al corte del [estado](ESTADO.md)). Formato: carrusel de fotos, **sin música** en Instagram y TikTok, sin convertir a video; misma versión, orden, descripción y diseño. No republicar las fichas existentes por audio, no repetir exposición de un video: complementar con fórmulas, esquema, definiciones, ejemplos, tablas y procedimiento.
 
 | ID | Tema | Alcance | Estado |
 |---|---|---|---|
@@ -34,7 +34,7 @@
 | [CS026](../cheatsheets/CS026/) | Programación GPU | CUDA, Python, fórmulas, tiempos y comandos reproducibles | Cinco láminas v1.1 aprobadas, teoría posterior PASS, QA final pendiente |
 
 | CS027 | LLM | Tokenización, predicción de tokens, atención y memoria de pesos | [Publicado y verificado 28/12](../cheatsheets/CS027/PUBLICACION.json); v1.1, cuatro placas exactas, QA PASS |
-| CS028 | Embebidos | MCU/SBC, periféricos, ADC, código y flujo PCB | Ciclo prioritario 2; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
+| CS028 | Embebidos | MCU/SBC, periféricos, ADC, código y flujo PCB | [Publicado y verificado 29/12](../cheatsheets/CS028/PUBLICACION.json); v1.1, 4/4 originales, silencioso, QA PASS |
 | CS029 | Agentes | Objetivos, estado, llamadas, coordinación y evaluación | Ciclo prioritario 3; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
 | CS030 | CAD–impresión | Modelado, slicing, tolerancias y QA | Ciclo prioritario 4; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
 | CS031 | Microchips | Proceso, escalas, resolución y estructuras | Ciclo prioritario 5; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
@@ -45,4 +45,4 @@
 | CS036 | Modulaciones | Modulación, constelaciones, bits/símbolo y errores | Ciclo prioritario 10; v1.1 aprobada; QA final PASS y respaldo; publicación pendiente |
 
 ## Orden pendiente
-CS027 → CS028 → CS029 → CS030 → CS031 → CS032 → CS033 → CS034 → CS035 → CS036; después retomar CS010 → CS026 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.
+CS029 → CS030 → CS031 → CS032 → CS033 → CS034 → CS035 → CS036; después retomar CS010 → CS026 → CS011 → CS012 → CS013 → CS014 → CS015 → CS016 → CS020 → CS022. Consultar [itinerario 3+1](CATALOGO.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar `cheatsheets/APROBACION_VISUAL.json` y manifiestos específicos como evidencia (CS019, CS020, CS021, CS022); no deducir publicación de la aprobación. Verificar ambas cuentas y archivo Drive antes de cerrar.
