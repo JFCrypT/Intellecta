@@ -1,5 +1,8 @@
 # Manim — estándar audiovisual de Intellecta
 
+
+**Mandato 30/12 01:58 AR:** entregar los fotogramas de los 18 ciclos pendientes juntos, incluidos Robótica ya entregado y los 18 CS. Cotejar antes de presentar contenido, cálculos, expresiones y gráficos animados con bibliografía y documentación técnica oficial fiable; conservar la información ya verificada y registrar cualquier corrección. Solo tras finalizar revisión visual y teórica del paquete completo, presentarlo y pedir aprobación conjunta. Tras aprobación repetir QA posterior prevista. No enviar nuevas tandas parciales, no sintetizar voz ni producir/publicar máster antes de aprobación. No tocar material publicado. Mantener calendario por potencial visual y desplazar si es necesario, sin agrupar publicaciones.
+
 **Vigente desde 29/12/2026 23:00 AR; actualizado 23:33 AR.** El propietario eligió Manim después de la comparación privada EP076. Aplica a TODOS los videos nuevos desde el próximo (EP085 según nuevo orden), no por numeración. Fichas PNG silenciosas y cadencia diaria se conservan.
 
 ## Aprobación visual previa (30/12/2026 01:41 AR)

@@ -1,5 +1,8 @@
 # AGENTS.md — reglas de operación de Intellecta
 
+
+**Mandato 30/12 01:58 AR:** entregar los fotogramas de los 18 ciclos pendientes juntos, incluidos Robótica ya entregado y los 18 CS. Cotejar antes de presentar contenido, cálculos, expresiones y gráficos animados con bibliografía y documentación técnica oficial fiable; conservar la información ya verificada y registrar cualquier corrección. Solo tras finalizar revisión visual y teórica del paquete completo, presentarlo y pedir aprobación conjunta. Tras aprobación repetir QA posterior prevista. No enviar nuevas tandas parciales, no sintetizar voz ni producir/publicar máster antes de aprobación. No tocar material publicado. Mantener calendario por potencial visual y desplazar si es necesario, sin agrupar publicaciones.
+
 Este archivo contiene **solo las instrucciones activas para cualquier agente**. La especificación editorial y técnica está en [Prompt Maestro](docs/Intellecta_Prompt_Maestro_v3.0.md); ante una nueva indicación explícita del propietario, actualizar la fuente correspondiente, no duplicar la bitácora en este archivo.
 
 ## Mandato y alcance
