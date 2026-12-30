@@ -1,5 +1,8 @@
 # Publicaciones verificadas de Intellecta
 
+**PAUSA TOTAL 30/12/2026 12:14 AR (orden expresa de José, prevalece):** no publicar ninguna reedición ni ciclo original hasta revisar toda la estrategia y recibir nueva autorización. EP036-R01 de imágenes retirado de Instagram a petición del propietario, confirmación `Post deleted` y perfil volvió a 63. TikTok no recibió esa reedición. Originales y CS intactos. Se conserva copia privada como descartada, no publicable. Cero reediciones activas; 62/134 piezas originales. La revisión debe cotejar cada nuevo guion con el contenido, modelos y ejemplos esenciales del episodio original; no basta QA teórico/técnico. El calendario siguiente es histórico, suspendido.
+
+
 **30/12/2026 12:07 AR — EP036-R01 Convolución de imágenes:** Manim, enfoque nuevo, QA teórica/visual/audiovisual PASS, 55,933 s, 1678 cuadros, 12/12 AAC, portada inicial y diez hashtags. [Instagram](https://www.instagram.com/intellecta.knowledge/reel/Dhk7wbDvSEM/) verificado; TT no es destino por ranking independiente. Drive privado exacto e índice 140/140. Original intacto. [Recibo](../episodes/EP036/reediciones/R01/PUBLICACION.json).
 
 Índice de publicaciones con enlaces/recibos verificables, incluyendo reemplazos históricos diferenciados. Para orden y avance actual consultar [ESTADO.md](ESTADO.md). Los CS se conservan sin música.
