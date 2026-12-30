@@ -4,7 +4,7 @@
 
 | Fecha | Hora | Instagram (ranking propio) | TikTok (ranking propio) |
 |---|---|---|---|
-| 30/12 | 12:00 | EP036-R01 Convolución | — |
+| 30/12 | 12:00 | EP036-R01 Convolución — PUBLICADO, verificado 12:07 | — |
 | 30/12 | 13:00 | EP030-R01 Ziegler–Nichols | — |
 | 30/12 | 13:30 | — | EP041-R01 Tensores |
 | 30/12 | 14:00 | EP009-R01 PWM | — |
