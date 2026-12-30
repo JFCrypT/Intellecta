@@ -1,0 +1,59 @@
+{
+  "id": "EP030-R06",
+  "original": "EP030",
+  "title": "Ziegler–Nichols",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "published_verified",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/DhlZRbuPIRt/",
+      "verified_ART": "2026-12-30 16:24",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; miniatura perfil cotejada",
+      "ai_label": true,
+      "caption": "¿Qué tienen en común una tangente y una oscilación? Compará los dos ensayos clásicos de Ziegler–Nichols: curva de reacción en lazo abierto, ganancia crítica en lazo cerrado y conversión de parámetros a un PID paralelo. Incluye un cálculo didáctico para Arduino con datos simulados. ¿En qué condiciones aplicarías cada método? Guardalo para practicar.\n\nMúsica: Midnight Drive — congusbongus (CC0).\n\n#Intellecta #ZieglerNichols #ControlPID #TeoriaDeControl #SistemasDeControl #ControlAutomatico #AutomatizacionIndustrial #Arduino #IngenieriaElectronica #ControlEngineering"
+    },
+    "tiktok": {
+      "status": "not_selected_independent_ranking"
+    }
+  },
+  "qa": {
+    "theory": "PASS ambos métodos clásicos, tangente, condiciones de aplicación, oscilación sostenida, PID en forma paralela, picos simulados Arduino; cálculo independiente, Ogata 5e §8-2 y curso de KU Leuven.",
+    "visual": "PASS 3157 cuadros, 1080x1920@30fps, 7 escenas, 35 muestras y cuadros críticos inspeccionados; cero blancos y títulos erróneos.",
+    "audio": "PASS 20/20 locuciones finales AAC, voz Orpheus masculina rioplatense, mezcla 24 dB por encima de música, subtítulos máx 18 cps.",
+    "editorial": "PASS nuevo gancho, regancho y CTA; 10 hashtags dirigidos, enfoque original preservado.",
+    "duration_s": 105.233333,
+    "sha256": "2e64a0c2264f651883aac952e2da614daed427dbff42c60e3c20194c452a2a52",
+    "bytes": 5483545,
+    "cover_sha256": "fe49b90e48dc4ad3318ed5fb73f0f34bdf4974854dea7b50083b9ca4fe07047a"
+  },
+  "music": {
+    "title": "Midnight Drive",
+    "author": "congusbongus",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/midnight-drive",
+    "interval_s": [
+      86,
+      191.233333
+    ],
+    "verified": "11/11 ventanas CLAP positivas; mínimo 0.18896; fuente local autorizada, diagnóstico no equivalente a escucha humana."
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 5483545,
+    "sha256": "2e64a0c2264f651883aac952e2da614daed427dbff42c60e3c20194c452a2a52",
+    "index_count": 143,
+    "index_bytes": 94002,
+    "index_sha256": "de472cecd7e3e106f09715d9104d5e0b2bb38bfebba8bbf39cf4ef87a01e55cf"
+  },
+  "counts": {
+    "instagram_public": 65,
+    "tiktok_public": 64,
+    "instagram_reeditions": 2,
+    "tiktok_reeditions": 1,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "TikTok EP008-R06"
+}
