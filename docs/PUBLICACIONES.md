@@ -1,5 +1,7 @@
 # Publicaciones verificadas de Intellecta
 
+**30/12/2026 14:24 ART — EP036-R06 CERRADO:** [Convolución de señales publicada en Instagram](https://www.instagram.com/intellecta.knowledge/reel/DhlLg1vvN9z/), primer fotograma cargado y miniatura pública cotejada, 10 hashtags nuevos dirigidos, crédito Retro Synths (HoliznaCC0), etiqueta IA. QA teoría/animación/1080×1920 30 fps, 1760 cuadros, 12/12 ASR AAC y subtítulos PASS. Máster privado Drive exacto e índice 141 archivos (139 originales, 1 descartado R01, 1 R06 activo). 64 publicaciones IG, 63 TT; 1/10 IG y 0/10 TT reediciones. Originales 62/134 intactos. Siguiente TT EP041 Tensores; flujo continuo aprobado, sin horario fijo.
+
 **PAUSA TOTAL 30/12/2026 12:14 AR (orden expresa de José, prevalece):** no publicar ninguna reedición ni ciclo original hasta revisar toda la estrategia y recibir nueva autorización. EP036-R01 de imágenes retirado de Instagram a petición del propietario, confirmación `Post deleted` y perfil volvió a 63. TikTok no recibió esa reedición. Originales y CS intactos. Se conserva copia privada como descartada, no publicable. Cero reediciones activas; 62/134 piezas originales. La revisión debe cotejar cada nuevo guion con el contenido, modelos y ejemplos esenciales del episodio original; no basta QA teórico/técnico. El calendario siguiente es histórico, suspendido.
 
 
