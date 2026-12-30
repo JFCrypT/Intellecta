@@ -1,0 +1,59 @@
+{
+  "id": "EP009-R06",
+  "original": "EP009",
+  "title": "PWM: pulsos y control de cargas",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "published_verified",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/DhlhHBSvmBZ/",
+      "verified_ART": "2026-12-30 17:33",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; miniatura perfil cotejada",
+      "ai_label": true,
+      "caption": "¿Cómo cambia la potencia si la señal conserva siempre los mismos niveles? Seguí el ciclo de trabajo, el contador del temporizador, el filtrado RC y la diferencia entre tensión media y eficaz. En Arduino, analogWrite(9,128) requiere un pin compatible; la frecuencia depende de la placa. El ejemplo es ideal: cinco voltios, un kilohertz y una resistencia de cien ohmios. ¿Qué cambia si conectás una carga inductiva? Guardalo para repasar.\n\nMúsica: Retro Soundtrack — HoliznaCC0 (CC0).\n\n#Intellecta #PWM #ModulacionPorAnchoDePulso #Arduino #Microcontroladores #Electronica #IngenieriaElectronica #ControlAutomatico #SistemasEmbebidos #Circuitos"
+    },
+    "tiktok": {
+      "status": "not_selected_independent_ranking"
+    }
+  },
+  "qa": {
+    "theory": "PASS: 0–5 V, 1 kHz ideal, D=.25–.75, Vmedia=5D, VRMS=5√D, R=100Ω, P=25D/R; RC periódico tau=10ms, T=1ms, D=.5, ripple≈.124974Vpp; solve_ivp independiente. Arduino analogWrite pin compatible, frecuencia/resolución dependen de placa.",
+    "visual": "PASS 1999 cuadros 1080x1920@30fps, 4 capítulos, 17 animaciones Manim, 20 muestras, RC y RMS críticos inspeccionados; cero blancos y discrepancias de título.",
+    "audio": "PASS 13/13 locuciones AAC, Orpheus male, mezcla 24dB, subtítulos máximo 18.3333 cps, equivalencia ortográfica de unidades y rizado verificada.",
+    "editorial": "PASS enfoque original, nuevo gancho, pregunta y CTA, 10 hashtags temáticos; crédito música.",
+    "duration_s": 66.633333,
+    "sha256": "0fd70cb69cde7b908228db890787053c2daee483917c1bf71f31f8be0b7a6081",
+    "bytes": 5295610,
+    "cover_sha256": "8cab799d3ab50c7a983bdc6377078be597d2ce80656517f725aeb13f0b66692c"
+  },
+  "music": {
+    "title": "Retro Soundtrack",
+    "author": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/retro-wave-collection",
+    "interval_s": [
+      10,
+      76.633333
+    ],
+    "verified": "7/7 ventanas CLAP positivas (mín. 0.04067), fuente retro-wave local autorizada; no equivale a escucha humana."
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 5295610,
+    "sha256": "0fd70cb69cde7b908228db890787053c2daee483917c1bf71f31f8be0b7a6081",
+    "index_count": 145,
+    "index_bytes": 97502,
+    "index_sha256": "6b48165c29c53a3c434d2c86d95c43ce9b6fc95d2f84fff1bbc4d5e2438af927"
+  },
+  "counts": {
+    "instagram_public": 66,
+    "tiktok_public": 65,
+    "instagram_reeditions": 3,
+    "tiktok_reeditions": 2,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "TikTok EP012-R06 Birch–Swinnerton-Dyer"
+}
