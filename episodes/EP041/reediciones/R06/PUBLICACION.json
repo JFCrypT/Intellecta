@@ -1,0 +1,59 @@
+{
+  "id": "EP041-R06",
+  "original": "EP041",
+  "title": "Tensores",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "pending_rank_10",
+      "note": "Reutilizar exactamente este maestro cuando corresponda al ranking IG."
+    },
+    "tiktok": {
+      "status": "published_verified",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725159414113570100",
+      "verified_ART": "2026-12-30 15:05",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG y miniatura Studio cotejada",
+      "ai_label": true,
+      "privacy": "Everyone",
+      "checks": "Music copyright y Content check lite: sin problemas; revisión final completada."
+    }
+  },
+  "qa": {
+    "theory": "PASS producto diádico exacto, capas T_ijk, contracción [15,20;30,40], cambio de base 45°, tracción y código NumPy/Octave; fuente y cotejo original preservados.",
+    "visual": "PASS 2495 cuadros 1080x1920@30fps, 7 escenas, 70 animaciones; 0 blancos o título erróneo, 35 muestras y cuadros críticos 3D inspeccionados.",
+    "audio": "PASS 17/17 locuciones finales AAC, voz Orpheus male, mezcla 24 dB, subtítulos máx. 18.358 cps; correcciones de dicción y precisión antes de publicar.",
+    "editorial": "PASS nuevo gancho, texto explicativo, CTA y 10 hashtags distintos del original; tema original preservado.",
+    "duration_s": 83.166667,
+    "sha256": "be6dbbc694439e5855edf8f2996e610f1b1f19f75a98aed8ebf6d9225af83820",
+    "bytes": 5234849,
+    "cover_sha256": "bbe9b7e4bc3f7fcc6d856ca688c2ce2f0693059149f594edad6eabe65e824375"
+  },
+  "music": {
+    "title": "Futility Belt",
+    "author": "iamoneabe",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/futility-belt",
+    "interval_s": [
+      145,
+      228.166667
+    ],
+    "verified": "9/9 ventanas CLAP positivas, margen mínimo 2.545; fuente local autorizada, intervalo no superpuesto."
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 5234849,
+    "sha256": "be6dbbc694439e5855edf8f2996e610f1b1f19f75a98aed8ebf6d9225af83820",
+    "index_count": 142,
+    "index_sha256": "7038ef1c908539efb4457e7f6c75ef2e89ee4d531729b6da8d53f5a012d30e82"
+  },
+  "counts": {
+    "originals": 62,
+    "original_target": 134,
+    "instagram_posts": 64,
+    "tiktok_posts": 64,
+    "instagram_reediciones": 1,
+    "tiktok_reediciones": 1
+  }
+}
