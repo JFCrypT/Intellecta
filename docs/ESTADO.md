@@ -1,8 +1,8 @@
 # Estado operativo de Intellecta
 
-**Corte vigente 29/12/2026, 21:37 AR:** C02 Sistemas embebidos cerrado 4/4 (EP073–EP075 y CS028); 63 publicaciones por red (62 educativas y bienvenida). CS028 cuatro placas originales en orden, portada 01 y diez hashtags confirmados por red. Próximo C03 EP076 a las 09:00 AR del 30/12 tras QA.
+**Corte operativo 29/12/2026 21:37 AR:** C02 Sistemas embebidos cerrado 4/4 (EP073–EP075 y CS028); 63 publicaciones por red (62 educativas y bienvenida); CS028 cuatro placas originales en orden, portada 01, diez hashtags. Próximo EP085 30/12 09:00 según nueva planificación, tras QA.
 
-**Actualización editorial 29/12 23:00 AR:** el propietario elige Manim como estándar para todos los videos nuevos desde EP076. Prueba A/B privada 82,25 s, 720×1280, 24 FPS, sin audio; Manim 0.19.0 probado (114 animaciones). No es máster. 44 videos existentes y 18 fichas permanecen públicos; propuesta de 12 reemplazos selectivos pendiente de confirmación. No se ha retirado ninguna pieza; calendario y cifras de publicación intactos. Ver [procedimiento Manim](MANIM.md).
+**Actualización editorial 29/12 23:33 AR:** Manim real obligatorio desde el próximo video (EP085), sin excepción según ID. Prueba A/B EP076 privada 82,25 s, 720×1280, 24 FPS, muda; Manim 0.19.0 probado (114 animaciones), no es máster. José descartó refactor de los 44 videos y 18 fichas publicados; permanecen intactos. Reordenó los 18 ciclos pendientes por potencial visual; 72 piezas conservadas, un ciclo por día. [Calendario](CALENDARIO_PUBLICACION.md) · [procedimiento Manim](MANIM.md).
 
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|

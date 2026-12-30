@@ -1,18 +1,18 @@
 # Catálogo de videos e itinerario de producción
 
-**VIGENTE 29/12/2026 21:37 AR:** C02 Sistemas embebidos cerrado: EP073–EP075 y CS028, 63 publicaciones por red; 62/134 educativas cerradas, 72 pendientes; Drive 139 archivos exactos (44 MP4 y 95 PNG). CS028 cuatro láminas originales en orden, portada 01, sin música, diez hashtags espejo. Próximo C03 Agentes de IA, 30/12 09:00 AR. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
+**VIGENTE 29/12/2026 23:33 AR:** C01 y C02 cerrados; 63 publicaciones por red (62 educativas), 139 archivos Drive privados verificados. José reordenó los 18 ciclos pendientes (54 videos + 18 fichas) de mayor a menor potencial visual en Manim, integrando los ocho prioritarios pendientes y diez originales. Robótica matemática comienza el 30/12 a las 09:00 AR con EP085; fecha objetivo 16/01/2027. Los videos nuevos (desde el siguiente, cualquiera sea su ID) usan Manim real; contenido publicado intacto, ningún refactor histórico. [Calendario](CALENDARIO_PUBLICACION.md).
 
 **Plan:** 98 lugares de video (44 publicados, 54 pendientes; EP046 reemplazado por TinyML v1.1 aprobado al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 
-**Ciclo GPU aprobado, ahora suspendido hasta cerrar los diez prioritarios:** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. EP067 v1.0, EP068/EP069/CS026 v1.1 aprobados 27/12 17:07 AR; [auditoría teórica posterior PASS](REVISION_POST_APROBACION_GPU_20261227.md) con limitación GPU física. QA final pendiente. No usar anteriores.
+**Ciclo GPU aprobado, pendiente según nuevo calendario:** EP067 CPU/GPU, EP068 CUDA Python, EP069 benchmark CPU/GPU, CS026. EP067 v1.0, EP068/EP069/CS026 v1.1 aprobados 27/12 17:07 AR; [auditoría teórica posterior PASS](REVISION_POST_APROBACION_GPU_20261227.md) con limitación GPU física. QA final pendiente. No usar anteriores.
 
-## Orden vigente: prioridad absoluta desde 27/12 23:14 AR
+## Orden vigente: potencial visual Manim desde 29/12 23:33 AR
 
-El [plan prioritario](PLAN_PRIORITARIO_20261227.md) EP070–099 / CS027–036 precede a todas las piezas pendientes del itinerario anterior, incluido GPU. Diez ciclos consecutivos, cada uno 3+1; ninguna pieza anterior antes de CS036 cerrada. Todos los fotogramas v1.1 aprobados 28/12 00:40 AR; revisión teórica posterior PASS, producción/QA final por pieza. Publicación de un ciclo por día en horarios 09:00, 12:30, 18:30 y 21:30 AR, sin romper espejo. [Preproducción](PREPRODUCCION_PRIORITARIOS_20261227.md). Mantener aprobaciones anteriores y reanudar luego desde EP028.
+El [plan prioritario histórico](PLAN_PRIORITARIO_20261227.md) conserva aprobaciones v1.1 y contenido; su orden anterior ha sido sustituido por el [calendario único vigente](CALENDARIO_PUBLICACION.md). Los 18 ciclos pendientes se ordenan desde Robótica matemática por potencial visual, sin perder piezas, con tres videos y ficha a las 09:00, 12:30, 18:30 y 21:30 AR. No alterar las versiones aprobadas.
 
 ## Itinerario anterior (historial cerrado y cola suspendida)
 
-[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. Orden actualizado expresamente por José: ciclo de linealización después de FEM y antes de ICS; computación cuántica antes de ICS según actualización del 27/12 a las 01:14 AR. Desde 27/12 08:35 AR: EP063 dentro de cuántica, luego poscuántica y después ICS. El orden histórico se conserva para retomarlo tras el bloque prioritario; EP046 sustituido por TinyML, sin repetir ML-KEM.
+[Calendario de publicación escalonada y reserva](CALENDARIO_PUBLICACION.md), aprobado el 26/12/2026. Orden actualizado expresamente por José: ciclo de linealización después de FEM y antes de ICS; computación cuántica antes de ICS según actualización del 27/12 a las 01:14 AR. Desde 27/12 08:35 AR: EP063 dentro de cuántica, luego poscuántica y después ICS. El orden histórico se conserva como referencia, no gobierna el nuevo calendario; EP046 sustituido por TinyML, sin repetir ML-KEM.
 
 Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP035, EP036, EP014, EP013, EP037, EP012 y los CS ya archivados. Los ciclos posteriores son:
 
