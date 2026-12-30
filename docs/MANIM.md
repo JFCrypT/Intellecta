@@ -2,6 +2,9 @@
 
 **Vigente desde 29/12/2026 23:00 AR; actualizado 23:33 AR.** El propietario eligió Manim después de la comparación privada EP076. Aplica a TODOS los videos nuevos desde el próximo (EP085 según nuevo orden), no por numeración. Fichas PNG silenciosas y cadencia diaria se conservan.
 
+## Aprobación visual previa (30/12/2026 01:41 AR)
+José requiere nueva aprobación de **todos los fotogramas de las 72 piezas pendientes, incluidas las fichas**. Entregar por ciclo y por versión fotogramas clave extraídos de una previsualización real Manim: portada inicial, escenas y estados/transiciones explicativos, numerados e identificados. Incluir cada lámina de la ficha, aunque no se modifique. Una previsualización puede ser muda, no es máster. Preservar los contenidos aprobados anteriormente como referencia. No montar máster final, sintetizar voz ni publicar hasta aprobación explícita del ciclo/versión; después auditar teoría y QA final, y volver a pedir aprobación si hay cambio material. La prueba A/B EP076 no implica aprobación de todo el ciclo.
+
 ## Producción
 1. Usar los contenidos y guiones aprobados. Preparar animación nativa Manim (objetos vectoriales, curvas, transformaciones, flujos, simulación verificable) con una secuencia explicativa, no movimiento decorativo. Los marcos tipográficos de identidad y recursos de marca pueden componerse con PNG propios; el gráfico central debe utilizar Manim realmente.
 2. Mantener fórmulas, unidades, subtítulos, identidad y navegación visual; ninguna modificación material de la teoría o contenido se incorpora sin revisión y aprobación correspondiente. Revisar las escenas dinámicas especialmente inicio, transiciones, datos, ejes y resultados, no únicamente fotogramas finales. Sin pérdida de información.
