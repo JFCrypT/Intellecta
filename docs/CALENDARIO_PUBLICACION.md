@@ -1,5 +1,32 @@
 # Calendario de publicación y reserva
 
+**ORDEN VIGENTE 30/12/2026 10:54 ART (prevalece):** José autorizó diez reediciones en Manim en el orden del ranking de éxito (70% visualizaciones, 15% guardados y 15% compartidos, likes excluidos; métricas nativas IG verificadas, TikTok parcial no combinado). Aprobación visual delegada: revisión de cada fotograma y animación, control teórico con fuentes bibliográficas y técnicas, numérico cuando corresponda, QA audiovisual final; si pasan, publicación directa en espejo IG/TikTok sin otra aprobación del propietario. Originales, CS existentes y 134 lugares base intactos. Horarios objetivo sujetos a QA, no saltar ni publicar en bloque; nueva música únicamente existente, synthwave autorizada, portada primer frame. Robótica 31/12 y resto del calendario sin cambios; cierre objetivo 17/01.
+
+| Fecha | Ciclo | Publicaciones y horarios (ART) |
+|---|---|---|
+| **30/12** | **10 reediciones prioritarias Manim** | 12:00 EP036-R01 Convolución; 13:00 EP030-R01 Ziegler–Nichols; 14:00 EP009-R01 PWM; 15:00 EP040-R01 Euler vs. Runge–Kutta; 16:00 EP001-R01 Péndulo invertido PID; 17:00 EP035-R01 Tres cuerpos; 18:00 EP051-R01 FEM; 19:00 EP012-R01 Birch–Swinnerton-Dyer; 20:00 EP059-R01 Linealización del péndulo; 21:30 EP041-R01 Tensores |
+| 31/12 | Robótica matemática | 09:00 EP085 Cinemática directa; 12:30 EP086 Cinemática inversa; 18:30 EP087 Jacobiano y singularidades; 21:30 CS032 Robótica |
+| 01/01 | Autovalores y autovectores | 09:00 EP054 Autovalores y autovectores: interpretación geométrica; 12:30 EP055 Cálculo de autovalores y autovectores; 18:30 EP056 Rotación de cónicas por autovectores; 21:30 CS022 Autovalores, autovectores y rotación de cónicas |
+| 02/01 | Matemática de señales y osciloscopio | 09:00 EP091 Complejos, Euler y fasores; 12:30 EP092 Figuras de Lissajous; 18:30 EP093 Pulsaciones y sonificación de sensores; 21:30 CS034 Señales |
+| 03/01 | Comunicaciones digitales | 09:00 EP097 ASK, FSK y PSK; 12:30 EP098 QPSK y 16-QAM; 18:30 EP099 BER: simulación con ruido; 21:30 CS036 Modulaciones |
+| 04/01 | Métodos matemáticos | 09:00 EP007 Descenso por gradiente; 12:30 EP010 Método de Newton; 18:30 EP011 Transformada de Laplace; 21:30 CS012 Criptografía |
+| 05/01 | Integración numérica | 09:00 EP048 Rectángulos vs trapecios; 12:30 EP049 Regla de Simpson 1/3; 18:30 EP050 Integración digital en Arduino; 21:30 CS020 Integración numérica |
+| 06/01 | Estimación y algoritmos | 09:00 EP004 Filtro de Kalman; 12:30 EP005 Muestreo y aliasing; 18:30 EP006 Búsqueda binaria; 21:30 CS011 UART, SPI, I²C y CAN |
+| 07/01 | Ingeniería y sistemas | 09:00 EP028 Safety vs. Security; 12:30 EP002 Circuitos RC, RL y RLC; 18:30 EP003 Atractor de Lorenz; 21:30 CS010 PWM |
+| 08/01 | Control y electrónica | 09:00 EP033 Modelos de sistemas de primer y segundo orden; 12:30 EP043 Bode y márgenes de estabilidad; 18:30 EP044 BJT: modelos de pequeña señal; 21:30 CS015 Modelo de pequeña señal BJT |
+| 09/01 | Matemática y circuitos | 09:00 EP018 Conjetura de Poincaré; 12:30 EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda; 18:30 EP034 Álgebra de bloques y reducción de diagramas; 21:30 CS014 Activaciones en redes neuronales |
+| 10/01 | Diseño CAD, IA e impresión 3D | 09:00 EP079 FreeCAD y diseño paramétrico asistido por IA; 12:30 EP080 Slicing en OrcaSlicer; 18:30 EP081 Impresión, ajuste y tolerancias; 21:30 CS030 CAD–impresión |
+| 11/01 | Semiconductores y fabricación de microchips | 09:00 EP082 Silicio, oblea y fabricación; 12:30 EP083 Litografía DUV/EUV; 18:30 EP084 MOSFET planar, FinFET y GAAFET; 21:30 CS031 Microchips |
+| 12/01 | Control digital y electrónica | 09:00 EP045 Transformada Z y control digital; 12:30 EP046 TinyML: IA sin Internet en un ESP32-S3; 18:30 EP047 MOSFET: modelos de pequeña señal; 21:30 CS016 Modelo de pequeña señal MOSFET |
+| 13/01 | GPU | 09:00 EP067 CPU y GPU; 12:30 EP068 CUDA con Python; 18:30 EP069 Benchmark CPU y GPU; 21:30 CS026 Programación GPU |
+| 14/01 | Agentes de IA y RAG | 09:00 EP088 Fragmentación, embeddings e indexación; 12:30 EP089 Recuperación vectorial y similitud coseno; 18:30 EP090 Agente RAG con fuentes y evaluación; 21:30 CS033 RAG |
+| 15/01 | Problemas abiertos | 09:00 EP015 P vs. NP; 12:30 EP016 Conjetura de Hodge; 18:30 EP017 Yang–Mills y salto de masa; 21:30 CS013 TCP/IP |
+| 16/01 | Agentes de IA por dentro | 09:00 EP076 LLM vs. agente; 12:30 EP077 Herramientas y ejecución; 18:30 EP078 Agentes cooperativos y verificación; 21:30 CS029 Agentes |
+| 17/01 | Autenticación y criptografía en Internet | 09:00 EP094 Hashing, salt y Argon2id; 12:30 EP095 Passkeys y WebAuthn; 18:30 EP096 PKI, X.509 y TLS 1.3; 21:30 CS035 Autenticación |
+
+
+## Versiones anteriores del calendario (histórico)
+
 **ORDEN VIGENTE 30/12/2026 10:42 AR (prevalece sobre anteriores):** José autoriza siete nuevas reediciones durante hoy con prioridad absoluta; Robótica se mueve al 31/12, y se desplaza un día todo el calendario pendiente. Nada de Robótica se publica el 30/12. Originales y CS ya públicos se conservan. Las reediciones son nuevos IDs, guiones y enfoques, Manim real, métricas nativas, QA teórica/visual y audiovisual, música synthwave existente autorizada, portada inicial, espejo y archivo. Horarios objetivos, no saltar orden, ni publicar en bloque para recuperar retrasos. Las siete no consumen lugares del plan base de 134. 
 
 | Hora ART 30/12 | Pieza extra |
