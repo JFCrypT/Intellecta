@@ -1,5 +1,57 @@
 # Calendario de publicación y reserva
 
+**MANDATO VIGENTE 30/12/2026 11:08–11:13 AR (prevalece sobre instrucciones de espejo anteriores):** original de ciclos diarios = espejo estricto IG/TikTok. Las reediciones son nuevas publicaciones derivadas de rendimiento por plataforma: rankings independientes, sin mezclar métricas ni exigir espejo a este subconjunto. IG: índice 70% visualizaciones, 15% guardados, 15% compartidos, valores normalizados por máximo observado; likes excluidos; retención/seguidores diagnóstico, comparar antigüedad. TT: ranking propio por vistas mientras datos granulares guardados/compartidos falten; no inventar faltantes. Temas comunes reutilizan máster idéntico, publicando según ranking/destino de cada red. Originales y cheat sheets históricos intactos. José autoriza QA integral autónoma sin reconsulta rutinaria: enfoque didáctico, guion y ejemplos nuevos (no simple cambio de animación), Manim real, bibliografía oficial/fiable y cálculo independiente, revisión de cada escena y animación, voz, audio, sonido, sincronización, subtítulos, portada, derechos/synthwave existente, verificación final antes de publicar. Sólo PASS se publica en red autorizada; no sacrificar calidad. 30/12 y madrugada 31/12: 10 IG+10 TT, 17 maestros distintos; Robótica y ciclos originales retoman el 31/12. Contar originales espejo por separado de reediciones por red y Drive por ID, no forzar posts duplicados.
+
+| Fecha | Hora | Instagram (ranking propio) | TikTok (ranking propio) |
+|---|---|---|---|
+| 30/12 | 12:00 | EP036-R01 Convolución | — |
+| 30/12 | 13:00 | EP030-R01 Ziegler–Nichols | — |
+| 30/12 | 13:30 | — | EP041-R01 Tensores |
+| 30/12 | 14:00 | EP009-R01 PWM | — |
+| 30/12 | 14:30 | — | EP008-R01 Diffie–Hellman |
+| 30/12 | 15:00 | EP040-R01 Euler vs. Runge–Kutta | — |
+| 30/12 | 15:30 | — | EP012-R01 Birch–Swinnerton-Dyer |
+| 30/12 | 16:00 | EP001-R01 Péndulo invertido PID | — |
+| 30/12 | 16:30 | — | EP052-R01 FEM estructural: barra |
+| 30/12 | 17:00 | EP035-R01 Tres cuerpos | — |
+| 30/12 | 17:30 | — | EP057-R01 Linealización Taylor |
+| 30/12 | 18:00 | EP051-R01 FEM general | — |
+| 30/12 | 18:30 | — | EP053-R01 FEM térmico |
+| 30/12 | 19:00 | EP012-R01 Birch–Swinnerton-Dyer | — |
+| 30/12 | 19:30 | — | EP058-R01 Linealización: Jacobiano |
+| 30/12 | 20:00 | EP059-R01 Linealización del péndulo | — |
+| 30/12 | 20:30 | — | EP051-R01 FEM general |
+| 30/12 | 21:30 | EP041-R01 Tensores | — |
+| 30/12 | 22:00 | — | EP026-R01 ICS: zonas y conductos |
+| 30/12 | 23:30 | — | EP013-R01 Hipótesis de Riemann |
+| 31/12 | 00:30–06:30 | Recuperación si hubo demoras | Recuperación si hubo demoras |
+
+Desde mañana, ciclos originales: 
+
+| Fecha | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
+|---|---|---|---|---|---|
+| 31/12 | Robótica matemática | EP085 Cinemática directa | EP086 Cinemática inversa | EP087 Jacobiano y singularidades | CS032 Robótica |
+| 01/01 | Autovalores y autovectores | EP054 Autovalores y autovectores: interpretación geométrica | EP055 Cálculo de autovalores y autovectores | EP056 Rotación de cónicas por autovectores | CS022 Autovalores, autovectores y rotación de cónicas |
+| 02/01 | Matemática de señales y osciloscopio | EP091 Complejos, Euler y fasores | EP092 Figuras de Lissajous | EP093 Pulsaciones y sonificación de sensores | CS034 Señales |
+| 03/01 | Comunicaciones digitales | EP097 ASK, FSK y PSK | EP098 QPSK y 16-QAM | EP099 BER: simulación con ruido | CS036 Modulaciones |
+| 04/01 | Métodos matemáticos | EP007 Descenso por gradiente | EP010 Método de Newton | EP011 Transformada de Laplace | CS012 Criptografía |
+| 05/01 | Integración numérica | EP048 Rectángulos vs trapecios | EP049 Regla de Simpson 1/3 | EP050 Integración digital en Arduino | CS020 Integración numérica |
+| 06/01 | Estimación y algoritmos | EP004 Filtro de Kalman | EP005 Muestreo y aliasing | EP006 Búsqueda binaria | CS011 UART, SPI, I²C y CAN |
+| 07/01 | Ingeniería y sistemas | EP028 Safety vs. Security | EP002 Circuitos RC, RL y RLC | EP003 Atractor de Lorenz | CS010 PWM |
+| 08/01 | Control y electrónica | EP033 Modelos de sistemas de primer y segundo orden | EP043 Bode y márgenes de estabilidad | EP044 BJT: modelos de pequeña señal | CS015 Modelo de pequeña señal BJT |
+| 09/01 | Matemática y circuitos | EP018 Conjetura de Poincaré | EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | EP034 Álgebra de bloques y reducción de diagramas | CS014 Activaciones en redes neuronales |
+| 10/01 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
+| 11/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |
+| 12/01 | Control digital y electrónica | EP045 Transformada Z y control digital | EP046 TinyML: IA sin Internet en un ESP32-S3 | EP047 MOSFET: modelos de pequeña señal | CS016 Modelo de pequeña señal MOSFET |
+| 13/01 | GPU | EP067 CPU y GPU | EP068 CUDA con Python | EP069 Benchmark CPU y GPU | CS026 Programación GPU |
+| 14/01 | Agentes de IA y RAG | EP088 Fragmentación, embeddings e indexación | EP089 Recuperación vectorial y similitud coseno | EP090 Agente RAG con fuentes y evaluación | CS033 RAG |
+| 15/01 | Problemas abiertos | EP015 P vs. NP | EP016 Conjetura de Hodge | EP017 Yang–Mills y salto de masa | CS013 TCP/IP |
+| 16/01 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
+| 17/01 | Autenticación y criptografía en Internet | EP094 Hashing, salt y Argon2id | EP095 Passkeys y WebAuthn | EP096 PKI, X.509 y TLS 1.3 | CS035 Autenticación |
+
+Las versiones previas debajo son históricas, no vigentes.
+
+
 **ORDEN VIGENTE 30/12/2026 10:54 ART (prevalece):** José autorizó diez reediciones en Manim en el orden del ranking de éxito (70% visualizaciones, 15% guardados y 15% compartidos, likes excluidos; métricas nativas IG verificadas, TikTok parcial no combinado). Aprobación visual delegada: revisión de cada fotograma y animación, control teórico con fuentes bibliográficas y técnicas, numérico cuando corresponda, QA audiovisual final; si pasan, publicación directa en espejo IG/TikTok sin otra aprobación del propietario. Originales, CS existentes y 134 lugares base intactos. Horarios objetivo sujetos a QA, no saltar ni publicar en bloque; nueva música únicamente existente, synthwave autorizada, portada primer frame. Robótica 31/12 y resto del calendario sin cambios; cierre objetivo 17/01.
 
 | Fecha | Ciclo | Publicaciones y horarios (ART) |
