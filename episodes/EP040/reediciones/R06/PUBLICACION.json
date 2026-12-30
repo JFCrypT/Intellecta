@@ -1,0 +1,59 @@
+{
+  "id": "EP040-R06",
+  "original": "EP040",
+  "title": "Euler vs. Runge–Kutta de cuarto orden",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "published_verified",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/DhloSi5Pz3G/",
+      "verified_ART": "2026-12-30 18:36",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; miniatura perfil cotejada",
+      "ai_label": true,
+      "caption": "¿Una pendiente o cuatro? Compará Euler explícito y Runge–Kutta de cuarto orden resolviendo y′=−y, con y(0)=1. Para h=0,5 s, ambos recorren cuatro pasos hasta t=2 s: Euler evalúa cuatro veces la función y RK4 dieciséis. La animación muestra las pendientes y los errores respecto de la solución exacta e^(−t). El costo se expresa en evaluaciones, no en tiempo de ejecución. ¿Qué método elegirías si necesitás mayor precisión? Guardalo para repasar.\n\nMúsica: Futility Belt — iamoneabe (CC0).\n\n#Intellecta #Euler #RungeKutta #RK4 #CalculoNumerico #EcuacionesDiferenciales #Matematicas #MatematicaAplicada #MetodosNumericos #Ingenieria"
+    },
+    "tiktok": {
+      "status": "not_selected_independent_ranking"
+    }
+  },
+  "qa": {
+    "theory": "PASS: ejemplo original y'=-y, y(0)=1, solución exp(-t); k1=-1, k2=-3/4, k3=-13/16, k4=-19/32, y1=233/384; 8 errores globales Fraction/Decimal y tasas 1/4 verificadas; 4 vs16 evaluaciones, sin benchmark. Brown, Berkeley, Purdue y MIT.",
+    "visual": "PASS 2151 cuadros 1080x1920@30fps, 4 escenas, 23 animaciones, 20 muestras, sin blancos ni discrepancias interiores.",
+    "audio": "PASS 14/14 locuciones AAC retomas de cues 4 y 14 verificadas, Orpheus male, mezcla 24dB, máximo 18.29268 cps.",
+    "editorial": "PASS mismo enfoque, nuevo gancho/regancho, pregunta, CTA, 10 hashtags y crédito.",
+    "duration_s": 71.7,
+    "sha256": "2e30da97c1f5c9b5bbf7b8fe86ac86c9db6a57067652bc931a79baf3b5c9ad1b",
+    "bytes": 4994846,
+    "cover_sha256": "055de32071f7abd5e318edf675e3b6c6e075d7d708c431562d8af5dcf5093e8b"
+  },
+  "music": {
+    "title": "Futility Belt",
+    "author": "iamoneabe",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/futility-belt",
+    "interval_s": [
+      10,
+      81.7
+    ],
+    "verified": "8/8 ventanas CLAP positivas (mín. 2.1279), fragmento CC0 local autorizado, no solapa EP041; sin claim de escucha humana."
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 4994846,
+    "sha256": "2e30da97c1f5c9b5bbf7b8fe86ac86c9db6a57067652bc931a79baf3b5c9ad1b",
+    "index_count": 147,
+    "index_bytes": 101094,
+    "index_sha256": "6bac9004c199f0fb6f68185eb7677e40c5d9df2d0ab8c5db6ed97ff8362d1f82"
+  },
+  "counts": {
+    "instagram_public": 67,
+    "tiktok_public": 66,
+    "instagram_reeditions": 4,
+    "tiktok_reeditions": 3,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "TikTok EP052-R06 FEM estructural"
+}
