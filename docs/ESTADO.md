@@ -2,6 +2,8 @@
 
 **Corte vigente 29/12/2026, 21:37 AR:** C02 Sistemas embebidos cerrado 4/4 (EP073–EP075 y CS028); 63 publicaciones por red (62 educativas y bienvenida). CS028 cuatro placas originales en orden, portada 01 y diez hashtags confirmados por red. Próximo C03 EP076 a las 09:00 AR del 30/12 tras QA.
 
+**Actualización editorial 29/12 23:00 AR:** el propietario elige Manim como estándar para todos los videos nuevos desde EP076. Prueba A/B privada 82,25 s, 720×1280, 24 FPS, sin audio; Manim 0.19.0 probado (114 animaciones). No es máster. 44 videos existentes y 18 fichas permanecen públicos; propuesta de 12 reemplazos selectivos pendiente de confirmación. No se ha retirado ninguna pieza; calendario y cifras de publicación intactos. Ver [procedimiento Manim](MANIM.md).
+
 | Formato | Publicado y verificado | Total plan | Pendiente |
 |---|---:|---:|---:|
 | Videos | 44 cerrados | 98 | 54 sin publicar |

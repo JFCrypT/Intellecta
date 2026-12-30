@@ -1,6 +1,10 @@
 # Identidad audiovisual y duración
 
-**Formatos vigentes:** videos con voz masculina Orpheus, música synthwave variada, subtítulos y animaciones; cheat sheets en carrusel de PNG sin música. La selección musical y su ledger están en [MUSICA_SYNTHWAVE.md](MUSICA_SYNTHWAVE.md).
+**Formatos vigentes:** videos con voz masculina Orpheus, música synthwave variada, subtítulos y animaciones reales Manim Community desde EP076 (29/12/2026 23:00 AR); cheat sheets en carrusel de PNG sin música. La selección musical y su ledger están en [MUSICA_SYNTHWAVE.md](MUSICA_SYNTHWAVE.md).
+
+## Animación — Manim Community
+
+El propietario eligió Manim para todos los videos nuevos tras comparar el EP076. Se conservan guion, definiciones, fórmulas, voz, música y subtítulos, con dinámica que explique cada fenómeno. Las piezas de referencia y pruebas privadas no habilitan publicación sin QA audiovisual y bibliográfico posterior. Mantener portada inicial legible, no un frame negro ni una transición incompleta. Ver [pipeline Manim](MANIM.md).
 
 ## Marca vigente: doble L
 
