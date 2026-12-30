@@ -10,6 +10,7 @@ Corte: 28/12/2026, 22:05 AR. Este archivo resume únicamente decisiones en vigor
 | Presupuesto | Cero servicios pagos; no equipo del propietario. |
 | Distribución | Publicación oficial en Instagram (editor nativo o Meta Business Suite autorizada) y TikTok Studio, sin Buffer ni gastos. Espejo de contenido, sin duplicados; cuentas @intellecta.knowledge. Comprobar ambos destinos operativos antes del primer envío. No publicar deliberadamente en una sola red. IG público verificado antes de enviar TT; ante fallo, detener nuevos envíos, conciliar solo faltante y no duplicar. |
 | Cheat sheets | **Sin música**, tanto publicados como futuros. Cancelada la regularización musical; no editar, borrar ni republicar por esa causa. Carrusel de fotos, no video. |
+| Render de videos | Desde EP076, todos los videos nuevos con Manim Community (29/12 23:00 AR); animaciones reales, rigor, misma identidad y controles. Refactor de existentes solo selección autorizada; ver [Manim](MANIM.md). |
 | Videos | Solo grabaciones synthwave existentes autorizadas, nunca música inventada por el agente; variedad de título/autor, sin repetir recortes; ampliación del catálogo aproximadamente diez pistas cada cinco videos o semanalmente. |
 | Portadas | Frame inicial 00:00 de MP4 definitivo cargado explícitamente y verificado en cada red. Primera lámina en fichas; EP052 queda intacto por decisión expresa. |
 | Voz | Orpheus Rioplatense 1795 masculino `male`; no cambiar motor ni clonar. |
