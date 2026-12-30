@@ -1,0 +1,59 @@
+{
+  "id": "EP001-R06",
+  "original": "EP001",
+  "title": "Péndulo invertido PID",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "published_verified",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/DhlvdIzPwkK/",
+      "verified_ART": "2026-12-30 19:38",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; cuadrícula perfil cotejada",
+      "ai_label": true,
+      "caption": "¿Cómo evita un PID que se caiga un péndulo invertido? Compará la misma inclinación inicial de 8° sin control y con las acciones proporcional, integral y derivativa aplicadas a la fuerza horizontal. Animación del modelo no lineal de carro-péndulo: al cabo de 12 s el ángulo se aproxima a cero mientras el carro se desplaza unos 1,8 m. Se controla el ángulo, no la posición; no es una prueba de estabilidad global ni un ensayo físico. ¿Qué agregarías para regular también el desplazamiento? Guardalo para repasar.\n\nMúsica: Futility Belt — iamoneabe (CC0).\n\n#Intellecta #PenduloInvertido #PID #TeoriaDeControl #SistemasDeControl #ControlAutomatico #ControlEngineering #Ingenieria #Mecatronica #Simulacion"
+    },
+    "tiktok": {
+      "status": "not_selected_independent_ranking"
+    }
+  },
+  "qa": {
+    "theory": "PASS modelo original no lineal carro-péndulo M=1kg m=.2kg l=.65m g=9.81, theta0=8deg, PID 40,8,10 con e=theta. MIT Tedrake; 802 muestras DOP853 vs RK45, max diferencia 2.12e-9, theta(.7)=71.465° sin control, theta(12)=-.024798° y x=1.801582m con control angular; no control de posición ni estabilidad global.",
+    "visual": "PASS 1930 cuadros 1080x1920@30fps, 4 capítulos, 8 animaciones, 20 muestras, 2 críticas a resolución completa, cero blancos o discrepancias de título interior; física plana, geometría volumétrica proyectada.",
+    "audio": "PASS 15/15 locuciones AAC después de retoma de gancho, Orpheus male, mezcla 24dB, máximo 18.48 cps.",
+    "editorial": "PASS mismo ejemplo, nuevo guion con pregunta y regancho, CTA, 10 hashtags y crédito.",
+    "duration_s": 64.333333,
+    "sha256": "79ee021f8a4f568d14a111e8434fb680e5cd7445a5a932ad403efbe1c627f7bd",
+    "bytes": 3694677,
+    "cover_sha256": "b458c7e3f32a7c906b450f4593636d48964b44b829b09174d3dd45a5c1e25bc9"
+  },
+  "music": {
+    "title": "Futility Belt",
+    "author": "iamoneabe",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/futility-belt",
+    "interval_s": [
+      290,
+      354.333333
+    ],
+    "verified": "7/7 ventanas CLAP positivas (mín. 0.15647), fragmento local CC0 autorizado no solapa EP040/041; sin claim de escucha humana."
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 3694677,
+    "sha256": "79ee021f8a4f568d14a111e8434fb680e5cd7445a5a932ad403efbe1c627f7bd",
+    "index_count": 149,
+    "index_bytes": 104631,
+    "index_sha256": "a979d0b839f62cfe4943bb49e4ed4d3a210128c1087af8771283231b273912da"
+  },
+  "counts": {
+    "instagram_public": 68,
+    "tiktok_public": 67,
+    "instagram_reeditions": 5,
+    "tiktok_reeditions": 4,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "TikTok EP057-R06 Taylor y recta tangente"
+}
