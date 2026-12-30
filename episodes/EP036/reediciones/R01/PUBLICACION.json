@@ -1,0 +1,57 @@
+{
+  "id": "EP036-R01",
+  "original": "EP036",
+  "title": "Convolución bidimensional: media local de imágenes",
+  "version": "R01",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "published_verified",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/Dhk7wbDvSEM/",
+      "schedule_ART": "2026-12-30 12:00",
+      "verified_ART": "2026-12-30 12:07",
+      "hashtags": 10,
+      "cover": "primer fotograma cargado y cotejado",
+      "ai_label": true
+    },
+    "tiktok": {
+      "status": "not_targeted"
+    }
+  },
+  "qa": {
+    "theory": "PASS, 16/16 salidas válidas comparadas con SciPy; kernel simétrico normalizado",
+    "visual": "PASS 5 escenas, 1678 fotogramas decodificados, sin mismatch interior ni blancos; revisión manual de animación",
+    "audio": "PASS 12/12 locuciones ASR AAC final; mezcla 24 dB",
+    "editorial": "pregunta conductora, ejemplo, regancho, respuesta; nuevo enfoque",
+    "duration_s": 55.933333,
+    "format": "1080x1920 H264/AAC 30fps",
+    "sha256": "4ba722cc71436c0a9fb4f1bd74578315ffaee82d2ffe299416b07b9052fddf70",
+    "bytes": 2160481,
+    "cover_sha256": "5575cdadebb92816367cb78f59e35dfb9018a904efd42edd68c30d17f9e93068"
+  },
+  "music": {
+    "title": "Ganymede",
+    "author": "congusbongus",
+    "license": "CC0 1.0",
+    "interval_s": [
+      105,
+      160.933333
+    ],
+    "verified": "CLAP diagnostic: 6 windows positive; min margin 3.989; no overlap previously published interval"
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 2160481,
+    "sha256": "4ba722cc71436c0a9fb4f1bd74578315ffaee82d2ffe299416b07b9052fddf70",
+    "index_count": 140,
+    "index_sha256": "00236273d25b9ea85c99917f599b87f7dcf99314e9e6200526b507a0b22bd97d"
+  },
+  "counts": {
+    "originals": 62,
+    "original_target": 134,
+    "instagram_posts": 64,
+    "tiktok_posts": 63,
+    "instagram_reediciones": 1,
+    "tiktok_reediciones": 0
+  }
+}

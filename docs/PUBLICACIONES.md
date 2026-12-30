@@ -1,5 +1,7 @@
 # Publicaciones verificadas de Intellecta
 
+**30/12/2026 12:07 AR — EP036-R01 Convolución de imágenes:** Manim, enfoque nuevo, QA teórica/visual/audiovisual PASS, 55,933 s, 1678 cuadros, 12/12 AAC, portada inicial y diez hashtags. [Instagram](https://www.instagram.com/intellecta.knowledge/reel/Dhk7wbDvSEM/) verificado; TT no es destino por ranking independiente. Drive privado exacto e índice 140/140. Original intacto. [Recibo](../episodes/EP036/reediciones/R01/PUBLICACION.json).
+
 Índice de publicaciones con enlaces/recibos verificables, incluyendo reemplazos históricos diferenciados. Para orden y avance actual consultar [ESTADO.md](ESTADO.md). Los CS se conservan sin música.
 
 **29/12/2026 18:36 AR — EP075 Diseño PCB en KiCad:** v1.1, 73,2667 s, 6 escenas, 13/13 AAC, QA PASS; [Instagram](https://www.instagram.com/intellecta.knowledge/reel/DhjDMJcPpoj/) público y portada inicial correcta; [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724842084364029192) Everyone 18:33, miniatura Studio inicial cotejada por método alternativo autorizado. Mismo archivo y diez hashtags idénticos; Drive privado exacto, índice 135/135. [Recibo](../episodes/EP075/PUBLICACION.json).
