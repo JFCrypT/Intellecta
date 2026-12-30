@@ -1,5 +1,7 @@
 # Bloque prioritario de Intellecta — 27/12/2026 23:14 AR
 
+> **Histórico de selección y aprobación.** Desde 29/12 23:33 AR, José sustituyó este orden por el [calendario único por potencial visual](CALENDARIO_PUBLICACION.md), preservando todos los ciclos, IDs y aprobaciones. Las fechas y restricciones de prioridad citadas a continuación no son la programación vigente.
+
 **VIGENTE 29/12/2026 13:00 AR:** EP073 y EP074 cerrados, 61 publicaciones por red; 60/134 educativas cerradas, 74 pendientes; Drive 134 archivos exactos (43 MP4 y 91 PNG). EP074 portada inicial IG y Studio TT correcta, Everyone; José autoriza verificar desde Studio cuando perfil público presenta CAPTCHA. EP075 a las 18:30 AR tras QA. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
 
 Mandato expreso de José: prioridad absoluta de los ciclos seleccionados, flujo continuo hasta concluir todos, luego retomar la planificación previa. Se eliminó el duplicado exacto de sistemas embebidos; agentes generales (planificación, herramientas y coordinación) y RAG (recuperación y respuestas fundamentadas) son ciclos distintos. Orden por potencial estimado, no garantía de vistas.
