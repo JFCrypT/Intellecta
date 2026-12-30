@@ -1,10 +1,13 @@
 # Calendario de publicación y reserva
 
+**PAUSA TOTAL 30/12/2026 12:14 AR (orden expresa de José, prevalece):** no publicar ninguna reedición ni ciclo original hasta revisar toda la estrategia y recibir nueva autorización. EP036-R01 de imágenes retirado de Instagram a petición del propietario, confirmación `Post deleted` y perfil volvió a 63. TikTok no recibió esa reedición. Originales y CS intactos. Se conserva copia privada como descartada, no publicable. Cero reediciones activas; 62/134 piezas originales. La revisión debe cotejar cada nuevo guion con el contenido, modelos y ejemplos esenciales del episodio original; no basta QA teórico/técnico. El calendario siguiente es histórico, suspendido.
+
+
 **MANDATO VIGENTE 30/12/2026 11:08–11:13 AR (prevalece sobre instrucciones de espejo anteriores):** original de ciclos diarios = espejo estricto IG/TikTok. Las reediciones son nuevas publicaciones derivadas de rendimiento por plataforma: rankings independientes, sin mezclar métricas ni exigir espejo a este subconjunto. IG: índice 70% visualizaciones, 15% guardados, 15% compartidos, valores normalizados por máximo observado; likes excluidos; retención/seguidores diagnóstico, comparar antigüedad. TT: ranking propio por vistas mientras datos granulares guardados/compartidos falten; no inventar faltantes. Temas comunes reutilizan máster idéntico, publicando según ranking/destino de cada red. Originales y cheat sheets históricos intactos. José autoriza QA integral autónoma sin reconsulta rutinaria: enfoque didáctico, guion y ejemplos nuevos (no simple cambio de animación), Manim real, bibliografía oficial/fiable y cálculo independiente, revisión de cada escena y animación, voz, audio, sonido, sincronización, subtítulos, portada, derechos/synthwave existente, verificación final antes de publicar. Sólo PASS se publica en red autorizada; no sacrificar calidad. 30/12 y madrugada 31/12: 10 IG+10 TT, 17 maestros distintos; Robótica y ciclos originales retoman el 31/12. Contar originales espejo por separado de reediciones por red y Drive por ID, no forzar posts duplicados.
 
 | Fecha | Hora | Instagram (ranking propio) | TikTok (ranking propio) |
 |---|---|---|---|
-| 30/12 | 12:00 | EP036-R01 Convolución — PUBLICADO, verificado 12:07 | — |
+| 30/12 | 12:00 | EP036-R01 Convolución — RETIRADO 12:14 | — |
 | 30/12 | 13:00 | EP030-R01 Ziegler–Nichols | — |
 | 30/12 | 13:30 | — | EP041-R01 Tensores |
 | 30/12 | 14:00 | EP009-R01 PWM | — |
