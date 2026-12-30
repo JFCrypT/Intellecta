@@ -6,13 +6,15 @@
   "plan_base": false,
   "platforms": {
     "instagram": {
-      "status": "published_verified",
+      "status": "deleted_verified",
       "url": "https://www.instagram.com/intellecta.knowledge/reel/Dhk7wbDvSEM/",
       "schedule_ART": "2026-12-30 12:00",
       "verified_ART": "2026-12-30 12:07",
       "hashtags": 10,
       "cover": "primer fotograma cargado y cotejado",
-      "ai_label": true
+      "ai_label": true,
+      "deleted_ART": "2026-12-30 12:14",
+      "reason": "José solicitó retirar la reedición porque desviaba el enfoque de convolución de señales al procesamiento de imágenes"
     },
     "tiktok": {
       "status": "not_targeted"
@@ -27,7 +29,8 @@
     "format": "1080x1920 H264/AAC 30fps",
     "sha256": "4ba722cc71436c0a9fb4f1bd74578315ffaee82d2ffe299416b07b9052fddf70",
     "bytes": 2160481,
-    "cover_sha256": "5575cdadebb92816367cb78f59e35dfb9018a904efd42edd68c30d17f9e93068"
+    "cover_sha256": "5575cdadebb92816367cb78f59e35dfb9018a904efd42edd68c30d17f9e93068",
+    "editorial_status": "FAIL: fidelidad al contenido central del original"
   },
   "music": {
     "title": "Ganymede",
@@ -44,14 +47,15 @@
     "bytes": 2160481,
     "sha256": "4ba722cc71436c0a9fb4f1bd74578315ffaee82d2ffe299416b07b9052fddf70",
     "index_count": 140,
-    "index_sha256": "00236273d25b9ea85c99917f599b87f7dcf99314e9e6200526b507a0b22bd97d"
+    "index_sha256": "66419988767b0718108c5a6b919e432b01609f34014820755a91f4d290c53053",
+    "disposition": "copia privada descartada; no publicar"
   },
   "counts": {
     "originals": 62,
     "original_target": 134,
-    "instagram_posts": 64,
+    "instagram_posts": 63,
     "tiktok_posts": 63,
-    "instagram_reediciones": 1,
+    "instagram_reediciones": 0,
     "tiktok_reediciones": 0
   }
 }
