@@ -1,8 +1,10 @@
 # Estado operativo de Intellecta
 
-**Corte operativo 29/12/2026 21:37 AR:** C02 Sistemas embebidos cerrado 4/4 (EP073–EP075 y CS028); 63 publicaciones por red (62 educativas y bienvenida); CS028 cuatro placas originales en orden, portada 01, diez hashtags. Próximo EP085 30/12 09:00 como objetivo, condicionado a nueva aprobación visual explícita y QA final.
+**Corte operativo 29/12/2026 21:37 AR:** C02 Sistemas embebidos cerrado 4/4 (EP073–EP075 y CS028); 63 publicaciones por red (62 educativas y bienvenida); CS028 cuatro placas originales en orden, portada 01, diez hashtags. Próximo EP085 provisionalmente 31/12 09:00, condicionado a nueva aprobación visual conjunta v2.0 y QA final.
 
 **Actualización editorial 29/12 23:33 AR:** Manim real obligatorio desde el próximo video (EP085), sin excepción según ID. Prueba A/B EP076 privada 82,25 s, 720×1280, 24 FPS, muda; Manim 0.19.0 probado (114 animaciones), no es máster. José descartó refactor de los 44 videos y 18 fichas publicados; permanecen intactos. Reordenó los 18 ciclos pendientes por potencial visual; 72 piezas conservadas, un ciclo por día. [Calendario](CALENDARIO_PUBLICACION.md) · [procedimiento Manim](MANIM.md).
+
+**30/12 08:56 AR:** paquete Manim v2.0 de los 18 ciclos entregado íntegramente a José a las 02:57 AR (54 videos, 18 fichas, 319 escenas, 957 fotogramas clave, 54 portadas y 85 placas; 431 páginas; QA previa documentada). Pendiente aprobación explícita al corte; no se inició máster ni publicación. Se omiten los cuatro horarios del 30/12; Robótica provisional 31/12, un ciclo diario, objetivo 17/01 sujeto a aprobación y QA. Sin cambios en publicaciones históricas.
 
 **30/12 01:41 AR:** nueva aprobación visual requerida para las 72 piezas pendientes, incluidas fichas. Presentar fotogramas clave de Manim y todas las láminas CS por ciclo; primero Robótica EP085–087 + CS032. No publicar ni producir máster hasta aprobación. Mantener fechas objetivo si es viable, sin agrupar ni sacrificar rigor.
 
