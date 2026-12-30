@@ -1,6 +1,6 @@
 # Catálogo de videos e itinerario de producción
 
-**VIGENTE 29/12/2026 18:36 AR:** EP073–EP075 cerrados, 62 publicaciones por red; 61/134 educativas cerradas, 73 pendientes; Drive 135 archivos exactos (44 MP4 y 91 PNG). EP075 conserva portada inicial IG y Studio TT, Everyone y diez hashtags espejo. Próxima CS028 21:30 AR tras QA. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
+**VIGENTE 29/12/2026 21:37 AR:** C02 Sistemas embebidos cerrado: EP073–EP075 y CS028, 63 publicaciones por red; 62/134 educativas cerradas, 72 pendientes; Drive 139 archivos exactos (44 MP4 y 95 PNG). CS028 cuatro láminas originales en orden, portada 01, sin música, diez hashtags espejo. Próximo C03 Agentes de IA, 30/12 09:00 AR. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
 
 **Plan:** 98 lugares de video (44 publicados, 54 pendientes; EP046 reemplazado por TinyML v1.1 aprobado al corte del [estado](ESTADO.md)), IDs estables. EP029 descartado temporalmente y fuera del total. Los demás IDs no se renumeran. La tabla contiene temática y enfoque; para versión, evidencia y publicación consultar el manifiesto y recibo por pieza.
 

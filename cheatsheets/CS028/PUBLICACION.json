@@ -1,0 +1,88 @@
+{
+  "id": "CS028",
+  "version": "v1.1",
+  "status": "closed",
+  "formato": "carrusel de fotos",
+  "cantidad": 4,
+  "qa_final": "PASS: theoretical post-approval, ADC ideal 1024 host cases, GPIO/ISR host checks; 4/4 approved PNG SHA-256 and bytes exact. No physical hardware test.",
+  "publisher": "Meta Business Suite / TikTok Studio",
+  "fecha_ar": "2026-12-29",
+  "musica": false,
+  "ai_generated": {
+    "instagram": null,
+    "tiktok": null
+  },
+  "caption": "Sistemas embebidos: Arduino, ESP32 y Raspberry Pi; ADC, GPIO, interrupciones y el flujo de diseño de PCB. Fórmulas, criterios de selección y ejemplos didácticos para volver a consultar. ¿Qué plataforma usarías en tu próximo proyecto?\n#Intellecta #SistemasEmbebidos #EmbeddedSystems #Arduino #ESP32 #RaspberryPi #Microcontroladores #Firmware #IngenieriaElectronica #Estudiantes",
+  "instagram": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.instagram.com/intellecta.knowledge/p/DhjXweMBtdF/",
+    "submissions": 1,
+    "verification": "63 posts; all four numbered plates inspected in order, ten linked hashtags, first plate cover. Meta generic error during publishing resolved by live profile confirmation without retry."
+  },
+  "tiktok": {
+    "status": "published",
+    "verified": true,
+    "url": "https://www.tiktok.com/@intellecta.knowledge/photo/7724888424943242516",
+    "submissions": 1,
+    "created_at_ar": "2026-12-29T21:32:00-03:00 (minute precision)",
+    "verification": "Everyone after temporary review; four numbered photos public and in order, ten exact hashtags, first-plate Studio thumbnail, no sound added"
+  },
+  "drive": {
+    "estado": "archivado",
+    "verificacion": "4/4 original SHA-256 and sizes; private folder, index updated",
+    "index_entries": 139
+  },
+  "archivos": [
+    {
+      "file": "CS028_v1.1_01.png",
+      "sha256": "49ed53ffc45a0374bc18e7ade53c131fac3901cd868189a2905122fe457d73bb",
+      "bytes": 109211,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 1
+    },
+    {
+      "file": "CS028_v1.0_02.png",
+      "sha256": "d53afc82c7c97269ae39745ffdb1a9ce9eca88ecdcccc97c0fa84f3214ebeb39",
+      "bytes": 96857,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 2
+    },
+    {
+      "file": "CS028_v1.0_03.png",
+      "sha256": "28b3b340a807840fc0c0b47f4526b3396bf3d4b7dd1a0e83f06c6aa7ee5fab3a",
+      "bytes": 94639,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 3
+    },
+    {
+      "file": "CS028_v1.0_04.png",
+      "sha256": "0e259c8cd26b41b8210d4af7f1d6e71a6e0143ac10ca8acc467a64e876b5e8a6",
+      "bytes": 89752,
+      "mode": "RGB",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "order": 4
+    }
+  ],
+  "post_count_each_including_welcome": 63,
+  "hashtags": {
+    "instagram": 10,
+    "tiktok": 10,
+    "mirror": true
+  }
+}

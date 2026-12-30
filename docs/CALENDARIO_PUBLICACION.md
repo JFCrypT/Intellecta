@@ -1,8 +1,8 @@
 # Calendario de publicación y reserva
 
-**VIGENTE 29/12/2026 18:36 AR:** EP073–EP075 cerrados, 62 publicaciones por red; 61/134 educativas cerradas, 73 pendientes; Drive 135 archivos exactos (44 MP4 y 91 PNG). EP075 conserva portada inicial IG y Studio TT, Everyone y diez hashtags espejo. Próxima CS028 21:30 AR tras QA. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
+**VIGENTE 29/12/2026 21:37 AR:** C02 Sistemas embebidos cerrado: EP073–EP075 y CS028, 63 publicaciones por red; 62/134 educativas cerradas, 72 pendientes; Drive 139 archivos exactos (44 MP4 y 95 PNG). CS028 cuatro láminas originales en orden, portada 01, sin música, diez hashtags espejo. Próximo C03 Agentes de IA, 30/12 09:00 AR. [Estado](ESTADO.md) · [Calendario](CALENDARIO_PUBLICACION.md).
 
-Plan: 134 lugares (98 videos + 36 fichas), 61 cerrados y 73 sin publicar. C01 completo el 28/12 por autorización expresa de adelantar EP072/CS027 a la noche; C02–C10 29/12–06/01, originales 07–16/01. 09:00/12:30/18:30/21:30 AR; QA PASS, espejo y Drive antes de avanzar.
+Plan: 134 lugares (98 videos + 36 fichas), 62 cerrados y 72 sin publicar. C01 completo el 28/12 por autorización expresa de adelantar EP072/CS027 a la noche; C02–C10 29/12–06/01, originales 07–16/01. 09:00/12:30/18:30/21:30 AR; QA PASS, espejo y Drive antes de avanzar.
 
 ## Reposición completada
 | Ciclo restaurado 28/12 | Videos | Cheat sheet |
@@ -17,7 +17,7 @@ Plan: 134 lugares (98 videos + 36 fichas), 61 cerrados y 73 sin publicar. C01 co
 ## Publicación pendiente: horarios de Argentina
 | Fecha | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|---|---|
-| 29/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi (cerrado) | EP074 ADC, GPIO e interrupciones (cerrado) | EP075 Diseño PCB en KiCad (cerrado) | CS028 Embebidos |
+| 29/12 | Sistemas embebidos | EP073 Arduino vs. ESP32 vs. Raspberry Pi (cerrado) | EP074 ADC, GPIO e interrupciones (cerrado) | EP075 Diseño PCB en KiCad (cerrado) | CS028 Embebidos (cerrado) |
 | 30/12 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
 | 31/12 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
 | 01/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |
@@ -37,7 +37,7 @@ Plan: 134 lugares (98 videos + 36 fichas), 61 cerrados y 73 sin publicar. C01 co
 | 15/01 | Integración numérica | EP048 Rectángulos vs trapecios | EP049 Regla de Simpson 1/3 | EP050 Integración digital en Arduino | CS020 Integración numérica |
 | 16/01 | Autovalores y autovectores | EP054 Autovalores y autovectores: interpretación geométrica | EP055 Cálculo de autovalores y autovectores | EP056 Rotación de cónicas por autovectores | CS022 Autovalores, autovectores y rotación de cónicas |
 
-Fechas 29–31/12/2026 y 01–16/01/2027. C01 EP070–072 y CS027 cerró 28/12; 29/12 comienza C02 a las 09:00. Si alguna pieza no pasa QA o falla una red, detener secuencia y desplazar fechas; no comprimir ni sacrificar calidad. Solo pistas synthwave existentes, autorizadas y verificadas; portadas frame inicial; fichas silenciosas; ninguna pieza nueva sin QA final y publicación espejo previa conciliada.
+Fechas 29–31/12/2026 y 01–16/01/2027. C01 EP070–072 y CS027 cerró 28/12; C02 cerró 29/12; C03 comienza 30/12 a las 09:00. Si alguna pieza no pasa QA o falla una red, detener secuencia y desplazar fechas; no comprimir ni sacrificar calidad. Solo pistas synthwave existentes, autorizadas y verificadas; portadas frame inicial; fichas silenciosas; ninguna pieza nueva sin QA final y publicación espejo previa conciliada.
 
 
 ## Calendario anterior (histórico)
