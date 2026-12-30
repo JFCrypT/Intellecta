@@ -4,6 +4,8 @@
 
 Plan: 134 lugares (98 videos + 36 fichas), 62 cerrados y 72 sin publicar. C01 completo 28/12; C02 completo 29/12. Desde 30/12, la totalidad de los ciclos pendientes se ordena por potencial visual, sustituyendo la anterior separación de prioritarios y originales; misma cadencia 09:00/12:30/18:30/21:30 AR, QA PASS, espejo y Drive antes de avanzar.
 
+**30/12 01:41 AR:** todos los fotogramas de los 18 ciclos pendientes, incluidos los CS, requieren nueva aprobación explícita de José. Mostrar fotogramas clave reales de Manim y todas las láminas de fichas; producir máster y realizar QA independiente luego de aprobación. Horarios objetivo condicionados a aprobación y QA final. Si no llega aprobación a tiempo, desplazar ciclo completo; no publicar ni agrupar.
+
 ## Reposición completada
 | Ciclo restaurado 28/12 | Videos | Cheat sheet |
 |---|---|---|
