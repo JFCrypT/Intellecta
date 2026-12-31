@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "366 exact formula comparisons n=0..365": "PASS",
+    "pigeonhole n=366..1000": "PASS",
+    "strict less than 100% for 365": "PASS",
+    "threshold 23": "PASS",
+    "display 22": "PASS",
+    "display 23": "PASS",
+    "display 57": "PASS",
+    "display conditional complement": "PASS",
+    "fixed 23": "PASS",
+    "pair count": "PASS",
+    "n/365": "PASS",
+    "hypothetical exactly one matching pair": "PASS",
+    "brute force sample spaces 34637": "PASS",
+    "pairwise but not mutual independence verified": "PASS",
+    "conditional factor sequence": "PASS",
+    "calendar cells": "PASS",
+    "date index nonleap 14 May": "PASS"
+  },
+  "p22": 0.4756953076625501,
+  "p23": 0.5072972343239854,
+  "p57": 0.9901224593411699,
+  "p_fixed23": 0.058571325264343346,
+  "pair_count": 253
+}

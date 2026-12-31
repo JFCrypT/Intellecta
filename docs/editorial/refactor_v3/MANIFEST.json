@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T12:40:00-03:00",
+  "updated_art": "2026-12-31T12:50:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1472,17 +1472,29 @@
   "specials": [
     {
       "id": "ES001",
-      "status": "preview_in_progress",
+      "status": "preview_delivered_wait_exact_approval",
+      "qa": "theory_and_visual_pass",
+      "preview_sha256": "0a27b785ad5c63044a5d2dd53c6c11065880f5ad3dc5c7eff15864d7b98f9447",
+      "checkpoint_sha256": "bd939ac2e528a817523056c04e9b9405464f7b7f9daf2082a313eaa0464c331d",
+      "duration_s": 68.416667,
       "publication": "not_authorized_until_visual_approval_and_final_QA"
     },
     {
       "id": "ES002",
-      "status": "preview_in_progress",
+      "status": "preview_delivered_wait_exact_approval",
+      "qa": "theory_and_visual_pass",
+      "preview_sha256": "7ff239292c05abff71ba7a9fa3681423925fb2b4f59e5c59ae0570701d795994",
+      "checkpoint_sha256": "261a985b2fea7e2d145387546432a0f6ab76806f2c21938479c7930df007f89e",
+      "duration_s": 59.75,
       "publication": "not_authorized_until_visual_approval_and_final_QA"
     },
     {
       "id": "ES003",
-      "status": "preview_in_progress",
+      "status": "preview_delivered_wait_exact_approval",
+      "qa": "theory_and_visual_pass",
+      "preview_sha256": "b94c32d93e0dc4cc773165e5e6ddb0b8ff8d90882ef02e6a1d8b9759408efd5e",
+      "checkpoint_sha256": "328a318aebe63749695326a886ecb05ce1708cb286d077df3cc73ad8b985778b",
+      "duration_s": 62.125,
       "publication": "not_authorized_until_visual_approval_and_final_QA"
     }
   ]

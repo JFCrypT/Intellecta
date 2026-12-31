@@ -1,0 +1,5 @@
+¿Por qué TCP/IP no funciona igual en Marte? 🌍🔴
+No es una prohibición técnica. El retardo de propagación, las interrupciones y la recuperación de pérdidas exigen otra arquitectura. En un ejemplo ideal de 18 min por tramo, el RTT es 36 min y el tercer mensaje del handshake llega a Marte a los 54 min. El producto ancho de banda-retardo para 1 Mbit/s es 270 MB decimales; no se trata de una medición de misión. DTN/BPv7 permite almacenar y reenviar datos cuando vuelve el contacto, y puede usar TCP en enlaces adecuados. Esquemas 3D no a escala.
+Fuentes: NASA Mars Relay Network; NASA/JPL conjunción solar; RFC 9293, 2488, 6298, 9171 y 9174.
+#Intellecta #Marte #TCPIP #RedesDeDatos #EspacioProfundo #NASA #Telecomunicaciones #DTN #Ingenieria #ComputerScience
+Preliminar silencioso; créditos musicales y divulgación de voz pendientes de la edición final autorizada.

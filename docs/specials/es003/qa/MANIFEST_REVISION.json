@@ -1,0 +1,78 @@
+{
+  "status": "PASS independent mathematical and audiovisual checks; silent preview, owner approval pending",
+  "visual_review": "Final sample review of titles, QKV, causal mask, attention weights, residual and MLP, vocabulary, output probabilities, greedy vs sampling and appended token. No clipped or overlapping labels in reviewed key frames.",
+  "files": {
+    "es003.py": {
+      "bytes": 14494,
+      "sha256": "78c10ff7efade51ecfe4d844d726a1e38cdea0506d70cd3e9c9ebce719c59fc1"
+    },
+    "toy_llm.py": {
+      "bytes": 1607,
+      "sha256": "7e98371fa0a2fe55b7a71c483ebc23579ca37f6b7cb29a637eaaf04ffb051fd8"
+    },
+    "qa_numeric.py": {
+      "bytes": 3706,
+      "sha256": "d74269d93434630d895307c9b609c1c4a554813565e0d8dd056db0ac7d992617"
+    },
+    "verify_media.py": {
+      "bytes": 1993,
+      "sha256": "d5b4117155088f3c3f32a5f042c9e8e629fd6d8b84149d35151852ff8444b96e"
+    },
+    "STORYBOARD_ES003.md": {
+      "bytes": 6053,
+      "sha256": "207651b86aecfb6ffb08b860be73ddba9a54d7db3b381b7bbdc2fafc89cf491a"
+    },
+    "qa/qa_numeric.json": {
+      "bytes": 4105,
+      "sha256": "053d75f895bb16f9a877ef469ffa5b94b74bc0c2e989732e8bfae9b66406cf44"
+    },
+    "qa/media_QA.json": {
+      "bytes": 483,
+      "sha256": "66abe24cdf37e33e74eb855b244870ea4d92cb2ca2bc543d7e22fc51086caffe"
+    },
+    "qa/ES003_first_frame.png": {
+      "bytes": 88537,
+      "sha256": "f51d968ca17de5033582df27ebe2544b6ffe4cc2fc04c31957fc364310baad82"
+    },
+    "media_final/ES003_preliminar.mp4": {
+      "bytes": 2338921,
+      "sha256": "b94c32d93e0dc4cc773165e5e6ddb0b8ff8d90882ef02e6a1d8b9759408efd5e"
+    },
+    "qa/ES003_contact_04.jpg": {
+      "bytes": 283510,
+      "sha256": "69b7ce5d203831a0080760dce7c92869483a4192bfa7703f8e23ad6ce36ece74"
+    },
+    "qa/ES003_contact_01.jpg": {
+      "bytes": 328134,
+      "sha256": "6ed2aebf698e9020df4f708a1c03d0f6c759c76c446dbaf7abf8f6bcb2a7ae6e"
+    },
+    "qa/ES003_contact_02.jpg": {
+      "bytes": 369077,
+      "sha256": "11b0971ee16d40bfa9846ed5ee6fc8b2047402c725a04cd4ab375dd2d2738f2c"
+    },
+    "qa/ES003_contact_03.jpg": {
+      "bytes": 370248,
+      "sha256": "203f8c221ac9acb6d8f8354d8a02c326e686a05ee22da22946978097d2ae3001"
+    },
+    "qa/ES003_contact_05.jpg": {
+      "bytes": 59674,
+      "sha256": "e0ef28a46da735e0e8d458aa689b2d2ef9b1e01cf9c5a8f705466139829528e2"
+    },
+    "source_repo/blob_manifest.json": {
+      "bytes": 275,
+      "sha256": "ec202d13afc9d4a5cbfa63f0b7559ae9bfceab3cee6bb118c3eba0b05e28f9f1"
+    },
+    "source_repo/episodes/EP071/produccion/storyboard.json": {
+      "bytes": 6058,
+      "sha256": "04bdc75a3c8f79e1ecd46512c9cc9906833eb7c3246602c59a2db8fcc0929a0b"
+    },
+    "source_repo/episodes/EP072/produccion/storyboard.json": {
+      "bytes": 6061,
+      "sha256": "043dfd4b6202e8782bf36f6ffb41e413a3d6b645ed06cd7e97beb1e9eaf33c47"
+    },
+    "source_repo/episodes/EP070/produccion/storyboard.json": {
+      "bytes": 6268,
+      "sha256": "15959535dff2a4ddbb09f7c8e23dbafcf8158a650fcd130ce6552d4f7bff5803"
+    }
+  }
+}

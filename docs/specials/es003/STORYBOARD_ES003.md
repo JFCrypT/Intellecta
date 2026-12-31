@@ -1,0 +1,29 @@
+# ES003 · ¿Qué ocurre dentro de un LLM antes de generar el siguiente token?
+Preliminar Manim silenciosa para aprobación visual explícita; **no máster ni publicación**. Reedición conceptual del ciclo C01 (EP070 tokens y embeddings; EP071 Q,K,V; EP072 rendimiento/quantización). El foco es la generación del próximo token, sin desviar a cuantización, agentes ni RAG. Conservar el ejemplo de tokenización «Electrónica digital.» como en EP070: Electró=17, nica=8, [espacio]digital=23, punto=5 (IDs ficticios). Para el cálculo integral se remapea de forma explícita a índices compactos 0–3, vocabulario toy completo 6 tokens incluidos « sí» y « no». El vocabulario y todos los pesos elegidos a mano, sin entrenamiento, nunca se presentan como resultado de un tokenizador/LLM real. El toy utiliza un bloque decoder causal con post-normalización y una sola cabeza; otras arquitecturas usan pre-norm, posiciones distintas, activaciones o atención multicabeza. No confundir arquitectura original Transformer encoder-decoder con este toy decoder-only.
+
+## Secuencia visual y guion propuesto
+| Paso | Acción visual | Narración de referencia (no incluida en esta previa) |
+|---|---|---|
+| 1 | Gancho: pregunta + texto; chips, vectores y atención; resultado « sí» antes de 7 s. | ¿Qué ocurre antes de que un modelo de lenguaje escriba su próximo token? No elige una frase de golpe: calcula una distribución. Veámoslo de principio a fin con un ejemplo pequeño. |
+| 2 | Fragmentación en cuatro piezas e IDs 17,8,23,5; remapeo explícito a filas 0,1,2,3 de un vocabulario de seis. | El tokenizador transforma texto en índices. Un token puede ser parte de una palabra, o incluir un espacio. Estos índices son ficticios, y para nuestro cálculo los renumeramos. |
+| 3 | Tabla de embeddings y suma de posición, animación hacia X. | Cada ID selecciona una fila de la tabla E. Agregamos información de posición con un vector P, una opción entre varias técnicas. Obtenemos cuatro representaciones de dos componentes. |
+| 4 | Tres matrices con colores Q,K,V y dimensiones. | Tres proyecciones de X producen consultas, claves y valores. Los pesos del ejemplo son elegidos a mano; en un modelo entrenado se aprenden. |
+| 5 | Producto QKᵀ escalado, resaltar fila de la cuarta consulta. | El producto interno mide la compatibilidad entre consulta y clave. Dividimos por raíz de la dimensión de las claves; aquí raíz de dos. |
+| 6 | Celdas superiores cambian a −∞. | La máscara causal evita que una posición vea tokens futuros. Sumamos cero al pasado y a sí misma, y menos infinito al futuro, antes de normalizar. |
+| 7 | Softmax por fila, pesos cero exactos y suma ponderada de V, resultado O4=[1,718;1,710]. | Softmax convierte cada fila en pesos cuya suma es uno. Las posiciones bloqueadas pesan cero. Usamos esos pesos para combinar los valores. |
+| 8 | Residual y normalización, X4+O4, H1; MLP no lineal, segunda residual y normalización hasta H2. | La atención no termina el bloque. Se suma la entrada a la salida y se normaliza. Luego una red feed-forward no lineal transforma el vector; otra residual y normalización llega a h. Los modelos reales repiten bloques, a menudo con varias cabezas. El orden de normalización depende de la arquitectura. |
+| 9 | Proyección de último vector a los seis logits, valores originales de tres candidatos conservados aproximadamente como subparte del vocabulario: sí≈2,no≈1,punto=0. | El vector de la última posición se proyecta al vocabulario completo. Los logits son puntuaciones, no probabilidades. |
+|10| Distribución en seis barras, suma1. Greedy y muestreo sobre la misma acumulada, u=0,85 selecciona no, distinto del máximo sí. | Softmax convierte logits en probabilidades. Greedy elige el máximo; muestrear significa extraer de la distribución. En esta demostración fijamos un valor uniforme para ilustrar que puede salir otro token. |
+|11| Agregar « sí» en rama greedy; repetir predicción para quinto/sexto. | El token elegido se agrega al prefijo, y el proceso se repite hasta un criterio de parada. Un token a la vez. |
+
+El ejemplo de softmax original EP070 sobre **solo tres** clases [2,1,0] y el ejemplo original EP071 de dos claves se verificaron también en QA; no se confunden con las probabilidades del vocabulario de seis ni con la atención causal de cuatro posiciones. No se incluyen porcentajes de rendimiento/quantización porque no son el foco del especial. No se pretende que el texto generado sea significativo en este toy.
+
+## Fuentes primarias verificadas
+- Vaswani et al., Attention Is All You Need, NeurIPS 2017 https://arxiv.org/abs/1706.03762, secciones 3.1–3.5 (atención escalada, máscara, multicabeza, residual, normalización, feed-forward y posición).
+- Radford et al., Improving Language Understanding by Generative Pre-Training, OpenAI 2018 https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf (objetivo autoregresivo y decoder Transformer).
+- OpenAI GPT-2 código fuente https://github.com/openai/gpt-2/blob/master/src/model.py (bloques de decoder, máscara, normalización antes de atención/MLP y proyección). El ejemplo actual es post-norm didáctico, no implementación GPT-2 exacta.
+- OpenAI tiktoken https://github.com/openai/tiktoken para definición/ejemplo de tokenización BPE; no se ejecutó tiktoken ni se atribuyen los IDs a un tokenizador de verdad.
+- Repositorio JFCrypT/Intellecta: storyboards de EP070/071/072 recuperados con hashes de blob en source_repo/blob_manifest.json.
+
+## QA
+33 comprobaciones: remapeo y vocabulario coherente; dimensiones; matriz S, máscara exacta; productos/softmax/sumas ponderadas reproducidos mediante bucles y escalares independientes; invarianza causal de las 4 posiciones al anexar un quinto token; normalizaciones por vector y MLP contrastados independientemente; logits, distribución y CDF/greedy; ejemplos originales aparte; glifos. Se conserva el código completo toy_llm.py reproducible, fuentes, guion y QA. 

@@ -10,10 +10,13 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 
 | ID | Título | Estado | Propuesta / QA |
 |---|---|---|---|
-| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Seleccionado para rediseño 31/12 12:27; retirado previo, máster y QA privado intactos. Preliminar en producción, sin audio | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest final](mars/MANIFEST_FINAL.json), [QA final](mars/QA_FINAL_ES001.json), [recibo](mars/PUBLICACION.json) |
-| ES002 | Paradoja del cumpleaños | Seleccionado 31/12 12:27. Preliminar en producción, sin audio | Pendiente |
-| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | Seleccionado 31/12 12:27. Nueva explicación visual del ciclo LLM ya publicado (EP070–072/CS027); no forma parte de agentes ni RAG pendientes. Preliminar en producción, sin audio. | Pendiente: conectar tokenización, embeddings, atención, logits y predicción autorregresiva en visualización dinámica bajo el nuevo estándar. |
+| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Seleccionado para rediseño 31/12 12:27; retirado previo, máster y QA privado intactos. Preliminar sin audio entregado 12:50; QA PASS; espera aprobación exacta | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest final](mars/MANIFEST_FINAL.json), [QA final](mars/QA_FINAL_ES001.json), [recibo](mars/PUBLICACION.json) |
+| ES002 | Paradoja del cumpleaños | Seleccionado 31/12 12:27. Preliminar sin audio entregado 12:50; QA PASS; espera aprobación exacta | Pendiente |
+| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | Seleccionado 31/12 12:27. Nueva explicación visual del ciclo LLM ya publicado (EP070–072/CS027); no forma parte de agentes ni RAG pendientes. Preliminar sin audio entregado 12:50; QA PASS; espera aprobación exacta. | Pendiente: conectar tokenización, embeddings, atención, logits y predicción autorregresiva en visualización dinámica bajo el nuevo estándar. |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 
 El registro es fuente de estado. Mientras exista Especial activado y prioritario en espera de aprobación, producción o comprobación de publicación, el flujo regular permanece en pausa salvo instrucción expresa de José. No publicar el especial automáticamente por estar registrado.
+
+
+**12:50 ART, 31/12:** tres preliminares Manim completos, auditados y entregados juntos a José. ES001 68,42 s; ES002 59,75 s; ES003 62,125 s. Manifiesto SHA-256 en [refactor v3](../editorial/refactor_v3/MANIFEST.json). No iniciar voz ni música hasta aprobación exacta. Sin publicaciones.

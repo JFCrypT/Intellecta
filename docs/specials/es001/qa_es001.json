@@ -1,0 +1,37 @@
+{
+  "source_reported_min": [
+    3,
+    22.4
+  ],
+  "exact_from_reported_distance_min": [
+    3.035433266303184,
+    22.24872514971674
+  ],
+  "distances_km": [
+    54600000.0,
+    400200000.0
+  ],
+  "c_km_s": 299792.458,
+  "round_trip_s": 2160,
+  "handshake_seconds": [
+    1080,
+    2160,
+    3240
+  ],
+  "bdp_bits": 2160000000,
+  "bdp_bytes": 270000000,
+  "mb_decimal": 270.0,
+  "dtN_geometry": {
+    "radius": 1.15,
+    "orbit_radius": 2.05,
+    "inclination_deg": 45,
+    "xyz_span": [
+      4.1,
+      1.4495689014324225,
+      1.4495689014324222
+    ],
+    "initial_earth_path_minradius": 0.0,
+    "final_earth_path_minradius": 2.05
+  },
+  "status": "PASS"
+}

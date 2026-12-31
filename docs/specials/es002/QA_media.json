@@ -1,0 +1,22 @@
+{
+  "glyphs_checked": 18,
+  "fonts": [
+    "DejaVuSans.ttf",
+    "DejaVuSans-Bold.ttf"
+  ],
+  "missing_glyphs": 0,
+  "visual_inspection": "PASS: 22 distributed sample frames and key full-size frames",
+  "first_frame_sha256": "8fd2d4eca347eb5e67f8ea7f4d28a74aece1434b981294ed84ff323cfdb818cc",
+  "first_frame_23_people_and_question": "PASS",
+  "payoff_visible_seconds": 2,
+  "full_decode": "PASS",
+  "duration_s": 59.75,
+  "frames": 1434,
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 24,
+  "audio_streams": 0,
+  "sha256": "7ff239292c05abff71ba7a9fa3681423925fb2b4f59e5c59ae0570701d795994"
+}
