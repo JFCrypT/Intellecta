@@ -1,0 +1,62 @@
+{
+  "p29": {
+    "paths": 7,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p30": {
+    "paths": 8,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p31": {
+    "paths": 13,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p35": {
+    "paths": 7,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p37": {
+    "paths": 9,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p39": {
+    "paths": 12,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p42a": {
+    "paths": 6,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p42b": {
+    "paths": 11,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p42c": {
+    "paths": 14,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p45": {
+    "paths": 16,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p50": {
+    "paths": 12,
+    "states": 5,
+    "result": "PASS"
+  },
+  "p58": {
+    "paths": 17,
+    "states": 5,
+    "result": "PASS"
+  }
+}

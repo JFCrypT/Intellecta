@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "sources": [
+    "https://dlmf.nist.gov/3.5",
+    "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+    "https://docs.arduino.cc/language-reference/en/functions/time/micros/"
+  ],
+  "EP048": {
+    "function": "x²",
+    "left_right_trap_simpson": [
+      "7/4",
+      "15/4",
+      "11/4",
+      "8/3"
+    ],
+    "trap_error_h0.5": "1/12",
+    "trap_error_h0.25": "1/48"
+  },
+  "EP049": {
+    "function": "x⁴",
+    "exact": "32/5",
+    "trap": "113/16",
+    "simpson": "77/12",
+    "first_pair": "5/24",
+    "error_S_h0.5": "1/60",
+    "error_S_h0.25": "1/960",
+    "lagrange_independent_integral": "PASS"
+  },
+  "EP050": {
+    "function": "1+t",
+    "left": "11/8",
+    "trap": "3/2",
+    "first_trap": "9/32",
+    "ideal_t1_uI": "3 V",
+    "irregular_exact_arithmetic_to_t1": "3/2",
+    "host_harness": "regular 4 samples, integral=1.5, output=3\nirregular 4 samples, t=1.07, integral=1.64245, output=3.2849\nPASS host harness only; not compiled for actual Arduino board, not a hardware test\n",
+    "scope": "Synthetic signal, no actuators. Real measured dt may overshoot t=1; no claim actual hardware or exact scheduling. Anti-windup limitation."
+  },
+  "polynomial_bound_and_exactness_checks": 172
+}

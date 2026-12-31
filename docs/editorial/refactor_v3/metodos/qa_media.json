@@ -1,0 +1,41 @@
+{
+  "EP007": {
+    "duration_s": 28.625,
+    "decoded_frames": 687,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.4518950437317784,
+    "motion_mae_p95": 0.5730983671843887,
+    "size_bytes": 1747711
+  },
+  "EP010": {
+    "duration_s": 25.291667,
+    "decoded_frames": 607,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.36303630363036304,
+    "motion_mae_p95": 0.48423602814283817,
+    "size_bytes": 1519081
+  },
+  "EP011": {
+    "duration_s": 32.625,
+    "decoded_frames": 783,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.479539641943734,
+    "motion_mae_p95": 0.5596136997212259,
+    "size_bytes": 1827079
+  }
+}

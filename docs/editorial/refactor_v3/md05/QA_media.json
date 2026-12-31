@@ -1,0 +1,62 @@
+{
+  "EP112.mp4": {
+    "duration_s": 25.791667,
+    "frames": 619,
+    "width": 540,
+    "height": 960,
+    "fps": 24,
+    "audio_streams": 0,
+    "full_decode": "PASS",
+    "sha256": "69ccb2541061d4ae3c51842f64fa487b3f25aba169feab539f10c451c4d3122e"
+  },
+  "EP113.mp4": {
+    "duration_s": 22.541667,
+    "frames": 541,
+    "width": 540,
+    "height": 960,
+    "fps": 24,
+    "audio_streams": 0,
+    "full_decode": "PASS",
+    "sha256": "a359cf5095a2243b663347953d0759547ffb637c5ca45e6f2a452fa50121eff5"
+  },
+  "EP114.mp4": {
+    "duration_s": 42.375,
+    "frames": 1017,
+    "width": 540,
+    "height": 960,
+    "fps": 24,
+    "audio_streams": 0,
+    "full_decode": "PASS",
+    "sha256": "52828286842c748f057e590c8283d15414452df7e4ef6ba69afd965690eeea5c"
+  },
+  "CS041_01.png": {
+    "width": 1080,
+    "height": 1350,
+    "sha256": "c076e667686815d730be966e6291901f44651c8f735debd2df5616e4693012ba"
+  },
+  "CS041_02.png": {
+    "width": 1080,
+    "height": 1350,
+    "sha256": "ef8fb8e57d4e57dd85c0299ac95aa5005c61ad5bd87f254663d88b30a02273e3"
+  },
+  "CS041_03.png": {
+    "width": 1080,
+    "height": 1350,
+    "sha256": "01d2e74466e5ca296c5eda75866140e1d6073572b422601d59a2086916d84972"
+  },
+  "CS041_04.png": {
+    "width": 1080,
+    "height": 1350,
+    "sha256": "80db2320da37021cf6b1e3ef2d9ee7b6be3d22579c85a67f1a51f2d79c363e9b"
+  },
+  "CS041_05.png": {
+    "width": 1080,
+    "height": 1350,
+    "sha256": "b85bad6894e9f3f09185b0f40e8e8d16db289db1dd582630a12991240cdb2cf5"
+  },
+  "CS041_06.png": {
+    "width": 1080,
+    "height": 1350,
+    "sha256": "3f52be85db4d0c23692e970dc9c0b2ad443b3284f9cc5ac1eb2480f917894990"
+  }
+}

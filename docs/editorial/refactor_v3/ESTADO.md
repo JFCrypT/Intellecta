@@ -1,6 +1,6 @@
 # Refactor editorial v3 · estado
 
-**31/12/2026 11:38 ART:** 8/36 ciclos completos en refactor visual + QA teórica: Robótica, MD01, Autovalores, MD02, Señales, MD03, Comunicaciones y MD04, 24 videos preliminares silenciosos y 8 fichas completas. Robótica aprobada expresamente por José 11:35:37 ART; producción de máster iniciada. Los otros siete ciclos todavía requieren presentación y aprobación exacta. Auditorías independientes de cálculos, fórmulas, fuentes y visuales; artefactos respaldados en almacenamiento privado con SHA-256 cotejado. Métodos, MD05, Integración y MD06 en curso. No publicar el 31/12; mantener horarios y control audiovisual final.
+**31/12/2026 11:47 ART:** 12/36 ciclos completos de refactor visual y QA teórica, 36 videos preliminares silenciosos y 12 fichas completas. Robótica aprobada 11:35:37 ART; másteres 1080p30 en producción con locución y música existentes autorizadas. Otros once no presentados todavía, requieren aprobación exacta. Nuevos: Métodos matemáticos, MD05, Integración numérica y MD06; PASS QA matemática, fuentes, fidelidad clase y visual. Archivos respaldados en Drive privado, SHA-256 verificado. Estimación, MD07, Ingeniería, MD08 y Control en curso. No se publica hoy.
 
 | Fecha objetivo | Ciclo | IDs | Estado |
 |---|---|---|---|
@@ -12,15 +12,15 @@
 | 2027-01-06 | MD03 · Planaridad y coloración | EP106, EP107, EP108, CS039 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-07 | Comunicaciones digitales | EP097, EP098, EP099, CS036 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-08 | MD04 · Rutas óptimas | EP109, EP110, EP111, CS040 | Preliminares QA PASS; todavía no presentadas |
-| 2027-01-09 | Métodos matemáticos | EP007, EP010, EP011, CS012 | En curso |
-| 2027-01-10 | MD05 · Árboles y búsquedas | EP112, EP113, EP114, CS041 | En curso |
-| 2027-01-11 | Integración numérica | EP048, EP049, EP050, CS020 | En curso |
-| 2027-01-12 | MD06 · Optimización de redes | EP115, EP116, EP117, CS042 | En curso |
-| 2027-01-13 | Estimación y algoritmos | EP004, EP005, EP006, CS011 | Pendiente |
-| 2027-01-14 | MD07 · Aritmética entera | EP118, EP119, EP120, CS043 | Pendiente |
-| 2027-01-15 | Ingeniería y sistemas | EP028, EP002, EP003, CS010 | Pendiente |
-| 2027-01-16 | MD08 · Ecuaciones diofánticas | EP121, EP122, EP123, CS044 | Pendiente |
-| 2027-01-17 | Control y electrónica | EP033, EP043, EP044, CS015 | Pendiente |
+| 2027-01-09 | Métodos matemáticos | EP007, EP010, EP011, CS012 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-10 | MD05 · Árboles y búsquedas | EP112, EP113, EP114, CS041 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-11 | Integración numérica | EP048, EP049, EP050, CS020 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-12 | MD06 · Optimización de redes | EP115, EP116, EP117, CS042 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-13 | Estimación y algoritmos | EP004, EP005, EP006, CS011 | En curso |
+| 2027-01-14 | MD07 · Aritmética entera | EP118, EP119, EP120, CS043 | En curso |
+| 2027-01-15 | Ingeniería y sistemas | EP028, EP002, EP003, CS010 | En curso |
+| 2027-01-16 | MD08 · Ecuaciones diofánticas | EP121, EP122, EP123, CS044 | En curso |
+| 2027-01-17 | Control y electrónica | EP033, EP043, EP044, CS015 | En curso |
 | 2027-01-18 | MD09 · Aritmética modular | EP124, EP125, EP126, CS045 | Pendiente |
 | 2027-01-19 | Matemática y circuitos | EP018, EP031, EP034, CS014 | Pendiente |
 | 2027-01-20 | MD10 · Criptografía clásica | EP127, EP128, EP129, CS046 | Pendiente |
@@ -41,4 +41,4 @@
 | 2027-02-04 | Autenticación y criptografía en Internet | EP094, EP095, EP096, CS035 | Pendiente |
 | 2027-02-05 | MD18 · Autómatas finitos | EP151, EP152, EP153, CS054 | Pendiente |
 
-No confundir aprobación del estilo con aprobación de versiones ni preliminar con máster. Conservar AGENTS.md y Prompt Maestro.
+Conservar AGENTS.md y Prompt Maestro. No confundir vista preliminar con máster.

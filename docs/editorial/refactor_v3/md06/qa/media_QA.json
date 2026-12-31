@@ -1,0 +1,148 @@
+{
+  "EP115": {
+    "duration_s": 24.5,
+    "frames": 588,
+    "pixel_width": 540,
+    "pixel_height": 960,
+    "fps": 24,
+    "audio": false,
+    "bytes": 737524,
+    "sha256": "2c630de5489146d42537c6ce0fcc871c7816ab1213293016ef97931f9a879dce",
+    "samples_visual": [
+      0,
+      0.3,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.0,
+      24.32
+    ],
+    "decoded_without_error": true
+  },
+  "EP116": {
+    "duration_s": 23.833333,
+    "frames": 572,
+    "pixel_width": 540,
+    "pixel_height": 960,
+    "fps": 24,
+    "audio": false,
+    "bytes": 866772,
+    "sha256": "3a6108096ffb5911cd45f9dcc630907b022af220180ed32713cb84e113d68cb3",
+    "samples_visual": [
+      0,
+      0.3,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.653333
+    ],
+    "decoded_without_error": true
+  },
+  "EP117": {
+    "duration_s": 22.083333,
+    "frames": 530,
+    "pixel_width": 540,
+    "pixel_height": 960,
+    "fps": 24,
+    "audio": false,
+    "bytes": 937833,
+    "sha256": "f94b1669fd9aff136bcecb250d24490b2387b522fa6582fc0907346eb637d9f2",
+    "samples_visual": [
+      0,
+      0.3,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      21.903333
+    ],
+    "decoded_without_error": true
+  },
+  "CS042_01_v3": {
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "sha256": "9f7799f6eda08453854ebda14fe2e8c6317796f064f0d7e9ade39aae17e67968",
+    "bytes": 99337
+  },
+  "CS042_02_v3": {
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "sha256": "4fd87a12bbc5be12feaf930804e4ac3f74394e27150d7bba44ad338d7a718a3d",
+    "bytes": 109704
+  },
+  "CS042_03_v3": {
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "sha256": "ae72cd417eae598569a67b618f5919ac4a28db7f3a5b239b5fc1d9cb9d5387f3",
+    "bytes": 107682
+  },
+  "CS042_04_v3": {
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "sha256": "328ae8223511372496b39fadfff16c78b7e045d6d06f092e966187cd71abaa6f",
+    "bytes": 98958
+  }
+}

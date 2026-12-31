@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T11:38:00-03:00",
+  "updated_art": "2026-12-31T11:47:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -14,7 +14,7 @@
     "cycles": 36,
     "videos": 108,
     "cheat_sheets": 36,
-    "complete_cycles": 8
+    "complete_cycles": 12
   },
   "publication_31_12": false,
   "cycles": [
@@ -350,36 +350,37 @@
         {
           "id": "EP007",
           "title": "Descenso por gradiente",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP010",
           "title": "Método de Newton",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP011",
           "title": "Transformada de Laplace",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS012",
           "title": "Criptografía",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "5910fb6a445c6fbd97af985419edff06f0395ddd9da679a8f0b92117b8be728b"
     },
     {
       "order": 10,
@@ -389,36 +390,37 @@
         {
           "id": "EP112",
           "title": "Árboles, bosques y raíz",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP113",
           "title": "Árboles m-arios, binarios y balanceados",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP114",
           "title": "BFS y DFS animados",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS041",
           "title": "Árboles y recorridos",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "b46138e963c144f346e4802c376b663e7e35296a330d3ab137d1e3038be58328"
     },
     {
       "order": 11,
@@ -428,36 +430,37 @@
         {
           "id": "EP048",
           "title": "Rectángulos vs trapecios",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP049",
           "title": "Regla de Simpson 1/3",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP050",
           "title": "Integración digital en Arduino",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS020",
           "title": "Integración numérica",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "98c0e8c72e1637965fa08166a330323c3eb19ec43374da264712860152f7128e"
     },
     {
       "order": 12,
@@ -467,36 +470,37 @@
         {
           "id": "EP115",
           "title": "Árbol recubridor mínimo",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP116",
           "title": "Algoritmo de Prim",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP117",
           "title": "Algoritmo de Kruskal",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS042",
           "title": "Prim y Kruskal",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "0d80f2575c7c56171a3a3043e3a552cb3481c4b6cde6a12936ea8b92209df8f5"
     },
     {
       "order": 13,
@@ -506,7 +510,7 @@
         {
           "id": "EP004",
           "title": "Filtro de Kalman",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -514,7 +518,7 @@
         {
           "id": "EP005",
           "title": "Muestreo y aliasing",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -522,7 +526,7 @@
         {
           "id": "EP006",
           "title": "Búsqueda binaria",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -530,7 +534,7 @@
         {
           "id": "CS011",
           "title": "UART, SPI, I²C y CAN",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -545,7 +549,7 @@
         {
           "id": "EP118",
           "title": "Divisibilidad, primos y factorización",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -553,7 +557,7 @@
         {
           "id": "EP119",
           "title": "MCD y MCM",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -561,7 +565,7 @@
         {
           "id": "EP120",
           "title": "Algoritmo de Euclides",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -569,7 +573,7 @@
         {
           "id": "CS043",
           "title": "Aritmética entera",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -584,7 +588,7 @@
         {
           "id": "EP028",
           "title": "Safety vs. Security",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -592,7 +596,7 @@
         {
           "id": "EP002",
           "title": "Circuitos RC, RL y RLC",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -600,7 +604,7 @@
         {
           "id": "EP003",
           "title": "Atractor de Lorenz",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -608,7 +612,7 @@
         {
           "id": "CS010",
           "title": "PWM",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -623,7 +627,7 @@
         {
           "id": "EP121",
           "title": "Soluciones enteras y condición de existencia",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -631,7 +635,7 @@
         {
           "id": "EP122",
           "title": "Euclides extendido e identidad de Bézout",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -639,7 +643,7 @@
         {
           "id": "EP123",
           "title": "Familia general de soluciones y problema aplicado",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -647,7 +651,7 @@
         {
           "id": "CS044",
           "title": "Ecuaciones diofánticas",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -662,7 +666,7 @@
         {
           "id": "EP033",
           "title": "Modelos de sistemas de primer y segundo orden",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -670,7 +674,7 @@
         {
           "id": "EP043",
           "title": "Bode y márgenes de estabilidad",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -678,7 +682,7 @@
         {
           "id": "EP044",
           "title": "BJT: modelos de pequeña señal",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -686,7 +690,7 @@
         {
           "id": "CS015",
           "title": "Modelo de pequeña señal BJT",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
