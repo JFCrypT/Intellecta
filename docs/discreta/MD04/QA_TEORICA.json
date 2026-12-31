@@ -4,9 +4,7 @@
   "sources": [
     "Dijkstra, E. W. A note on two problems in connexion with graphs. Numerische Mathematik 1, 269–271 (1959), DOI:10.1007/BF01386390",
     "MIT OCW 6.006 Introduction to Algorithms, Dijkstra shortest paths",
-    "NetworkX shortest paths dijkstra and bellman-ford reference",
-    "https://networkx.org/documentation/stable/reference/algorithms/shortest_paths/dijkstra.html",
-    "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.shortest_paths.weighted.bellman_ford_predecessor_and_distance.html"
+    "NetworkX shortest paths dijkstra and bellman-ford reference"
   ],
   "checks": [
     "Independent networkx Dijkstra distances (0,3,1,4,7)",
@@ -15,5 +13,11 @@
     "exhaustive all simple paths from A",
     "negative weight example Bellman-Ford =1"
   ],
-  "note": "Use nonnegative weights only for Dijkstra; no false guarantee with negative edge."
+  "note": "Use nonnegative weights only for Dijkstra; no false guarantee with negative edge.",
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Nueva traza continua: A,C,B,D,E; tabla de candidatos y pred, pulsos reales sobre aristas, mejoras/rechazos. Ruta E→D→B→C→A al seguir predecesores; ida inversa, coste 7.",
+    "source": "MIT 6.006 Dijkstra, pesos no negativos https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-16-dijkstra/",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }
