@@ -1,0 +1,173 @@
+{
+  "title": "Aerobics Synth Wave",
+  "author": "Pro Sensory",
+  "license": "CC0 1.0 Universal public domain dedication",
+  "source": "https://opengameart.org/content/aerobics-synth-wave",
+  "original_sha256": "15281c6009faf208c3a5aa0ac80fddc27346528f7d1e5bf2efc5025b29ab591d",
+  "local_archive": "[archivo privado verificado]",
+  "intervals_s": [
+    [
+      10,
+      100.54166666666667
+    ]
+  ],
+  "crossfade_s": 0,
+  "no_overlap_in_verified_ledger": true,
+  "historical_scan_library": "[archivo privado verificado]",
+  "historical_CLAP_coverage_entire_interval": true,
+  "specific_historical_CLAP_windows": [
+    {
+      "time": 10.0,
+      "margin": 2.3093090057373047,
+      "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+      "rms": 0.3270694613456726
+    },
+    {
+      "time": 20.0,
+      "margin": 2.1524534225463867,
+      "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+      "rms": 0.31936606764793396
+    },
+    {
+      "time": 30.0,
+      "margin": 1.1692609786987305,
+      "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+      "rms": 0.34026432037353516
+    },
+    {
+      "time": 40.0,
+      "margin": 1.5050783157348633,
+      "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+      "rms": 0.3561228811740875
+    },
+    {
+      "time": 50.0,
+      "margin": 1.9415059089660645,
+      "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+      "rms": 0.34214451909065247
+    },
+    {
+      "time": 60.0,
+      "margin": 2.1475791931152344,
+      "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+      "rms": 0.33052051067352295
+    },
+    {
+      "time": 70.0,
+      "margin": 1.9864511489868164,
+      "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+      "rms": 0.3165123462677002
+    },
+    {
+      "time": 80.0,
+      "margin": 2.2517032623291016,
+      "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+      "rms": 0.328090101480484
+    },
+    {
+      "time": 90.0,
+      "margin": 1.7459077835083008,
+      "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+      "rms": 0.3319080173969269
+    },
+    {
+      "time": 100.0,
+      "margin": 0.9981913566589355,
+      "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+      "rms": 0.34456831216812134
+    }
+  ],
+  "min_margin": 0.9981913566589355,
+  "min_1s_rms": 0.2219659596170851,
+  "beat_autocorrelation_bpm": 133.92857142857142,
+  "cut_sha256": "2e137bcdcc16c697d4b985577e03f53792c913f5abc30a6b7dd43add07237a8b",
+  "qualification": "Original authorized local CC0 recording; exact selected interval covered by positive prior CLAP windows. Newly computed segment energy and beat diagnostic, not human audition.",
+  "shortened_same_recording": {
+    "removed_local_video_sec": [
+      [
+        15.25,
+        15.291666666666666
+      ],
+      [
+        24.125,
+        24.208333333333332
+      ],
+      [
+        31.833333333333332,
+        31.875
+      ],
+      [
+        42.291666666666664,
+        42.375
+      ],
+      [
+        53.875,
+        53.916666666666664
+      ],
+      [
+        60.541666666666664,
+        60.583333333333336
+      ],
+      [
+        65.45833333333333,
+        65.625
+      ],
+      [
+        70.54166666666667,
+        70.625
+      ],
+      [
+        73.83333333333333,
+        73.875
+      ],
+      [
+        90.375,
+        90.54166666666667
+      ]
+    ],
+    "source_cuts_sec": [
+      [
+        25.25,
+        25.291666666666664
+      ],
+      [
+        34.125,
+        34.20833333333333
+      ],
+      [
+        41.83333333333333,
+        41.875
+      ],
+      [
+        52.291666666666664,
+        52.375
+      ],
+      [
+        63.875,
+        63.916666666666664
+      ],
+      [
+        70.54166666666666,
+        70.58333333333334
+      ],
+      [
+        75.45833333333333,
+        75.625
+      ],
+      [
+        80.54166666666667,
+        80.625
+      ],
+      [
+        83.83333333333333,
+        83.875
+      ],
+      [
+        100.375,
+        100.54166666666667
+      ]
+    ],
+    "click_protection_music_only_fade_ms": 8,
+    "no_speech_acceleration": true
+  }
+}

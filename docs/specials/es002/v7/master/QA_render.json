@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "frames": 2154,
+  "duration": 89.75,
+  "approved_first_217_frames_identical": true,
+  "silence_frame_deletion_only": true,
+  "no_speech_or_motion_speed_change": true,
+  "sha256": "ece30dda60825137776951f7aa6d4e66951a6ed0b7146cdc34e0c4458eb41c3d"
+}

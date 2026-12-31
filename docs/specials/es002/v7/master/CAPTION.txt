@@ -1,0 +1,14 @@
+ES002 | La paradoja del cumpleaños
+
+¿Con cuántas personas es más probable que dos compartan cumpleaños que no encontrar ningún par?
+
+Con 23 personas, bajo el modelo ideal de 365 fechas equiprobables (sin 29 de febrero) y cumpleaños independientes, la probabilidad de que exista al menos una coincidencia es 50,73%. No equivale a preguntar si alguien comparte tu propia fecha de cumpleaños: en ese caso es 5,86%.
+
+El secreto está en los 253 pares posibles y en calcular primero el complemento. Con 366 personas, una coincidencia es segura por el principio del palomar, sin suponer independencia ni uniformidad.
+
+Fuentes: MIT 6.436J, Fundamentals of Probability, Lecture 5, Example 3; MIT 6.042J, Mathematics for Computer Science, capítulo 16.
+
+Música: Aerobics Synth Wave — Pro Sensory (CC0 1.0).
+Narración sintética: Orpheus Rioplatense 1795.
+
+#Matemática #Probabilidad #ParadojaDelCumpleaños #MatemáticaDiscreta #Combinatoria #Estadística #Ciencia #DivulgaciónCientífica #Manim #Intellecta

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T17:14:00-03:00",
+  "updated_art": "2026-12-31T17:51:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1586,12 +1586,58 @@
     },
     {
       "id": "ES002",
-      "status": "new_narrative_master_in_production",
+      "status": "narrative_master_published_verified_both",
       "qa": "theory_visual_and_opening_identity_pass",
       "preview_sha256": "984a57508cf131ccd8dfeb8865d6ad1cf4a861f9aaf81dd6a855d3960454c630",
       "checkpoint_sha256": "cee24df9cb224312727ad5d95118b1d1dccf89ac28481e7f6514f40322cc76aa",
       "duration_s": 44.958333,
-      "publication": "authorized_after_qa_specific_narrative_version",
+      "publication": {
+        "id": "ES002",
+        "revision": "v7-narrative-89s75",
+        "status": "published_verified_both",
+        "date_art": "2026-12-31",
+        "instagram_published_art": "17:49",
+        "tiktok_published_art": "17:50",
+        "verified_art": "17:51",
+        "master_sha256": "f68cab8aa64d52551756593c4cf2aa66c2de5b6c5559ca8f9c27a499ab80ac93",
+        "cover_sha256": "b4e4135f62edd0f7c8be0ef9040d1945b1db4786da6a9f000d7a93e3ae421ca8",
+        "caption_sha256": "9b0bc8f44aa452f4e63e70896250ce6d70b6d127d1667b2661452983ff43280e",
+        "archive_sha256": "43064921e4c5900cdc354ab17820b2d1744d2722f5462f150787cd77cbc0b145",
+        "drive_archive_sha256": "cbd7eb5d027490551b5c80defaa98aab7f814ab8670cbb08cf2e320014ab72f1",
+        "duration_s": 89.75,
+        "frames": 2154,
+        "resolution": "1080x1920",
+        "fps": 24,
+        "qa": "PASS",
+        "instagram": "https://www.instagram.com/intellecta.knowledge/reel/DhoHz7jBirn/",
+        "instagram_content_id": "18120078929598728",
+        "tiktok": "https://www.tiktok.com/@intellecta.knowledge/video/7725573242500435218",
+        "tiktok_post_id": "7725573242500435218",
+        "publications_observed": {
+          "instagram": 75,
+          "tiktok_header": 74,
+          "tiktok_new_rows": "ES001 and ES002 Everyone; header stale"
+        },
+        "cover": "initial frame exact uploaded both",
+        "hashtags": 10,
+        "storage": "private archive SHA verified",
+        "audio": {
+          "voice": "Orpheus Rioplatense 1795",
+          "music": "Aerobics Synth Wave",
+          "author": "Pro Sensory",
+          "license": "CC0 1.0",
+          "source_range_s": [
+            10,
+            100.54166666666667
+          ],
+          "shortened_silence_only_s": 0.7916666666666666
+        },
+        "previous_master": {
+          "sha256": "7ee204d2677a10dfa5e0040e706b4623b1951e28662d7ca53be9a0a877466836",
+          "duration_s": 90.54166666666667,
+          "status": "historical not published; MBS duration limit"
+        }
+      },
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1628,11 +1674,17 @@
       "visual_samples": 43,
       "approval": "visual_prelim_approved_only_narrative_review_required",
       "silent": true,
-      "published": false,
+      "published": true,
       "delivered_art": "2026-12-31T15:15:15-03:00",
       "portrait": "540x960@24",
       "narrative_approval": "approved_2026-12-31T16:30:21-03:00",
-      "narrative_revision": "v7"
+      "narrative_revision": "v7-narrative-89s75",
+      "master_sha256": "f68cab8aa64d52551756593c4cf2aa66c2de5b6c5559ca8f9c27a499ab80ac93",
+      "master_archive_sha256": "43064921e4c5900cdc354ab17820b2d1744d2722f5462f150787cd77cbc0b145",
+      "master_duration_s": 89.75,
+      "master_frames": 2154,
+      "receipt": "docs/specials/es002/v7/master/PUBLICACION.json",
+      "master_qa": "PASS"
     },
     {
       "id": "ES003",
