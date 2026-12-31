@@ -1,4 +1,5 @@
 from src.logic import *
+from src.gate_symbols import gate_live, gallery, nand_circuit
 def minmax(s,kind='min'):
     vals=BITS;rows=[['ABC','f','término']]
     for a,b,c in vals:
@@ -33,11 +34,12 @@ EPISODES={
 ('Forma conjuntiva canónica','Multiplicar maxitérminos de filas f=0.','f=ΠM(0,2,4)','(A+B+C)(A+¬B+C)(¬A+B+C).\nProducto de sumas, no suma.',lambda s:minmax(s,'max')),
 ('Misma función','Comparar las ocho entradas.','Σm(1,3,5,6,7)=ΠM(0,2,4)=AB+C','La forma canónica no es necesariamente mínima.\nSOP y POS no siempre son únicas si no canónicas.',table)]},
 'EP146':{'title':'NAND y NOR: completitud funcional','hook':'¿Podemos construir cualquier circuito lógico con una sola clase de compuerta?','question':'¿Por qué NAND y NOR son funcionalmente completas?','rehook':'Conectar juntas las entradas de NAND o NOR produce NOT.','scenes':[
-('NAND','Salida complemento de AND.','A NAND B=¬(AB)','Solo da cero si A=B=1.\nEs una operación de dos entradas.',lambda s:gate(s,'NAND')),
-('NOR','Salida complemento de OR.','A NOR B=¬(A+B)','Solo da uno si A=B=0.\nTambién es funcionalmente completa.',lambda s:gate(s,'NOR')),
+('NAND','Salida complemento de AND.','A NAND B=¬(AB)','Solo da cero si A=B=1.\nEs una operación de dos entradas.',lambda s:gate_live(s,'NAND')),
+('NOR','Salida complemento de OR.','A NOR B=¬(A+B)','Solo da uno si A=B=0.\nTambién es funcionalmente completa.',lambda s:gate_live(s,'NOR')),
 ('Construir con NAND','Expresar NOT, AND y OR.','¬A=A NAND A','AND=NAND(NAND(A,B),NAND(A,B)).\nOR=NAND(NAND(A,A),NAND(B,B)).',lambda s:steps(s,['¬A=NAND(A,A)','t=NAND(A,B)','AB=NAND(t,t)','A+B=NAND(¬A,¬B)'])),
 ('Construir con NOR','Expresar NOT, OR y AND.','¬A=A NOR A','OR=NOR(NOR(A,B),NOR(A,B)).\nAND=NOR(NOR(A,A),NOR(B,B)).',lambda s:steps(s,['¬A=NOR(A,A)','t=NOR(A,B)','A+B=NOR(t,t)','AB=NOR(¬A,¬B)'])),
-('Red NAND para AB+C','Tres NAND de dos entradas.','Y=NAND(NAND(A,B),NAND(C,C))','C alimenta ambas entradas de la segunda NAND.\nPor De Morgan, Y=AB+C.',nandnet)]},
+('Red NAND para AB+C','Tres NAND de dos entradas.','Y=NAND(NAND(A,B),NAND(C,C))','C alimenta ambas entradas de la segunda NAND.\nPor De Morgan, Y=AB+C.',nand_circuit),
+('Comparar los símbolos','NAND y NOR son diferentes funciones.','¬(AB) ≠ ¬(A+B)','Círculo de inversión en salida.\nEl contorno distingue AND de OR.',lambda s:gallery(s,('NAND','NOR')))]},
 'EP147':{'title':'Mapas de Karnaugh','hook':'¿Por qué el orden 00,01,11,10 puede reducir un circuito?','question':'¿Cómo detectamos términos que se pueden eliminar?','rehook':'Los bordes opuestos son adyacentes: la tabla se comporta cíclicamente.','scenes':[
 ('Orden Gray','Tabla en dos filas A y cuatro columnas BC.','BC: 00,01,11,10','Cada celda es un minitérmino.\nAdyacentes difieren exactamente en un bit.',kmap),
 ('Agrupaciones potencias de 2','En SOP agrupamos los unos, con solapamiento.','Grupo 1, 2, 4, 8, …','Un grupo elimina variables que cambian.\nNo se incluyen ceros al agrupar unos.',kmap),
@@ -46,6 +48,7 @@ EPISODES={
 ('Verificación','Reevaluar expresión y mapa.','f=AB+C','Cinco combinaciones dan uno.\nLos grupos máximos ayudan a reducir términos.',table)]}}
 CHEAT={'id':'CS052','title':'Formas normales, NAND/NOR y Karnaugh','plates':[
 {'title':'Formas normales canónicas','frame':'EP145_02_C.png','rows':[('SOP','OR de minitérminos de filas f=1. Cada minitérmino incluye todas las variables.'),('POS','AND de maxitérminos de filas f=0. Cada maxitérmino incluye todas las variables.'),('Ejemplo','f=Σm(1,3,5,6,7)=ΠM(0,2,4).'),('Validez','Canónica ≠ mínima; para constantes usar 0 o 1.')]},
+{'title':'Símbolos NAND y NOR','frame':'EP146_06_C.png','rows':[('NAND','Y=¬(AB). Símbolo AND con círculo de negación.'),('NOR','Y=¬(A+B). Símbolo OR con círculo de negación.'),('NAND','00,01,10→1; 11→0.'),('NOR','00→1; 01,10,11→0.')]},
 {'title':'Completitud funcional','frame':'EP146_05_C.png','rows':[('NAND','¬(AB); NOT=NAND(A,A); AND=NAND(t,t), t=NAND(A,B).'),('OR con NAND','NAND(NAND(A,A),NAND(B,B)).'),('NOR','¬(A+B); NOT=NOR(A,A); OR=NOR(t,t), t=NOR(A,B).'),('AND con NOR','NOR(NOR(A,A),NOR(B,B)).')]},
 {'title':'Karnaugh','frame':'EP147_03_C.png','rows':[('Gray','Columnas 00,01,11,10; filas A=0,1.'),('Agrupar','Uno, dos, cuatro, etc. celdas adyacentes. Se permite superposición y envoltura.'),('Ejemplo','Σm(1,3,5,6,7): grupo C y grupo AB → C+AB.'),('POS','Agrupar ceros para simplificar producto de sumas.')]},
 {'title':'Comprobación y construcción','frame':'EP147_04_C.png','rows':[('Borde','m₀+m₂=¬A¬C; cambia B.'),('Equivalencia','Comparar tabla completa antes y después.'),('Red','f=AB+C=NAND(NAND(A,B),NAND(C,C)).'),('Precisión','Menos términos no garantiza menor retardo; considerar tecnología y riesgos.')]},
