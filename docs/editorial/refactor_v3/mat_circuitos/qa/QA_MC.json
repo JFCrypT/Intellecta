@@ -1,0 +1,212 @@
+{
+  "status": "PASS theory and media",
+  "source_sha256": "7ec79712589d8e75c916cf944c01bbab0ecd8c70ee9008e9732132571778ba9c",
+  "original_CS014_sha256": {
+    "CS014_04.png": "7d72724855584a72030bb6b56fe7afa23ec7025623d26439e5c43faef6da80aa",
+    "CS014_02.png": "e3f4b5e8f70454e4980a78b1405c841884f0064dd48c119ae538f628f64897f9",
+    "CS014_03.png": "49cf6a495d13aa532ede37a81626559ac451901623e6b57abf9d3c829661d553",
+    "CS014_01.png": "0b1ca9a3dd2aa3c1f062684b0db5fbda999da3ad2423cde5a1b94342c29c27ed"
+  },
+  "references": [
+    "https://www.claymath.org/millennium/poincare-conjecture/",
+    "https://www.claymath.org/wp-content/uploads/2022/06/poincare.pdf",
+    "https://arxiv.org/abs/math/0211159",
+    "https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/",
+    "https://www.ti.com/lit/an/sloa024b/sloa024b.pdf",
+    "https://www.ti.com/lit/an/sloa049d/sloa049d.pdf",
+    "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/0c48cd5c5cfc2f01a74ae06ade449411_MIT16_06F12_Lecture_4.pdf",
+    "https://docs.pytorch.org/cppdocs/api/nn/activation.html",
+    "https://docs.pytorch.org/docs/main/generated/torch.nn.SiLU.html",
+    "https://docs.pytorch.org/docs/main/generated/torch.nn.modules.activation.GELU.html"
+  ],
+  "EP018": {
+    "sphere_residual": 4.440892098500626e-16,
+    "torus_residual": 9.43689570931383e-16,
+    "31_loops_winding": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "scope": "S2/T2 are actual 3D embedded two-dimensional surfaces; S3 in R4 is the conclusion about a closed connected simply connected 3-manifold, no animation proof. Ricci flow equation and historical dates sources Clay."
+  },
+  "EP031": {
+    "gains": {
+      "PB": [
+        0.9874406319167054,
+        0.2425356250363329,
+        0.009999500037496877
+      ],
+      "PA": [
+        0.009999500037496873,
+        0.2425356250363329,
+        0.9874406319167053
+      ],
+      "PBand": [
+        0.15798260217403248,
+        0.941176470588235,
+        0.15798260217403254
+      ],
+      "RB": [
+        0.9784497217527202,
+        0.35294117647058815,
+        0.9784497217527202
+      ]
+    },
+    "KCL_unity_gain": "PASS symbolic exact PB and PA",
+    "Chebyshev_pairs": [
+      [
+        2.185263766663207,
+        5.533892993822762
+      ],
+      [
+        0.1964311882423792,
+        1.2009170793719695
+      ]
+    ],
+    "relative_DC_half_power_over_edge": 1.0414088232384984,
+    "scope": "each branch normalized independently; complex sum not magnitudes; nominal ideal filters"
+  },
+  "EP034": {
+    "poles": [
+      -7,
+      5
+    ],
+    "negative_response_max_error": 1.7049917033773454e-11,
+    "positive_response_max_error": 1.6555560478082043e-08
+  },
+  "CS014": {
+    "derivative_errors": [
+      6.543127151203976e-12,
+      2.228783824165248e-11,
+      1.565336749109747e-11,
+      1.565336749109747e-11,
+      6.825207066185612e-12,
+      2.1565194074923966e-11
+    ],
+    "softmax": [
+      0.6652409557748218,
+      0.24472847105479764,
+      0.09003057317038046
+    ],
+    "Jacobian_error": 6.103749450314666e-12,
+    "non_differentiability_at_zero": "ReLU and Leaky ReLU (alpha as stated), finite differences evaluated away from zero"
+  },
+  "media": {
+    "EP018.mp4": {
+      "sha": "ead272107c938303688bd64ea6f5cef2deefa0503793baf098633b5f59cf3901",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "398"
+          }
+        ],
+        "format": {
+          "duration": "16.583333"
+        }
+      },
+      "decode": "PASS"
+    },
+    "EP031.mp4": {
+      "sha": "96eb7bd4dbd4eefa7f9e8d55030077de52aaf74e84cd87de34e85340ae02e1f0",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "684"
+          }
+        ],
+        "format": {
+          "duration": "28.500000"
+        }
+      },
+      "decode": "PASS"
+    },
+    "EP034.mp4": {
+      "sha": "651a61e1673430607affd52c30c65bb888285a69c867177302a9bf891ca2bb10",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "475"
+          }
+        ],
+        "format": {
+          "duration": "19.791667"
+        }
+      },
+      "decode": "PASS"
+    },
+    "CS014_01.png": {
+      "sha": "ad5a1d50cc482fed953b41cf1edb70838d491c7dc9a8b7fc0f2b463c56d7f12b",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS014_02.png": {
+      "sha": "e50b22e37be019ff4dd95611457b37d4121e36fb83998e3d6e02a146201fd01a",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS014_03.png": {
+      "sha": "c50448c12ad2ddfad5dba72ceaad732e876023130a78fb5262f946f9aae24bee",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS014_04.png": {
+      "sha": "79d0ac1d571ac9db0a415774ff1cdfaf3a310a184c35c7a84c0ec2e66fd336c3",
+      "size": [
+        1080,
+        1350
+      ]
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "status": "PASS",
+  "count": 22,
+  "checks": [
+    {
+      "test": "Exact alphabet class p37",
+      "status": "PASS",
+      "detail": "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ"
+    },
+    {
+      "test": "Class Caesar CALCO k16",
+      "status": "PASS",
+      "detail": [
+        "RPARE",
+        "CALCO"
+      ]
+    },
+    {
+      "test": "Class individual Caesar residues",
+      "status": "PASS",
+      "detail": [
+        [
+          2,
+          18
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          15,
+          4
+        ]
+      ]
+    },
+    {
+      "test": "Dossier Caesar HOLA k3",
+      "status": "PASS",
+      "detail": "KRÑD"
+    },
+    {
+      "test": "Dossier Caesar HOLA k1",
+      "status": "PASS",
+      "detail": "IPMB"
+    },
+    {
+      "test": "Wrap Z k3",
+      "status": "PASS",
+      "detail": "C"
+    },
+    {
+      "test": "Class uses 27, Sage default 26 differs",
+      "status": "PASS",
+      "detail": "CALCO→SQBSE in A–Z; CALCO→RPARE in A–Z+Ñ"
+    },
+    {
+      "test": "All 27 Caesar mappings are permutations and reversibility",
+      "status": "PASS",
+      "detail": {
+        "keys": 27,
+        "symbols_per_key": 27,
+        "tested": 729
+      }
+    },
+    {
+      "test": "Vigenere exact class key",
+      "status": "PASS",
+      "detail": "DOSDO"
+    },
+    {
+      "test": "Vigenere exact class CALCO DOS",
+      "status": "PASS",
+      "detail": "FODFD"
+    },
+    {
+      "test": "Vigenere class residues",
+      "status": "PASS",
+      "detail": [
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          15,
+          15
+        ],
+        [
+          11,
+          19,
+          3
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          15,
+          15,
+          3
+        ]
+      ]
+    },
+    {
+      "test": "Dossier Vigenere HOLA SOLS",
+      "status": "PASS",
+      "detail": "ZDVS"
+    },
+    {
+      "test": "All single-letter Vigenere modular additions and inverse",
+      "status": "PASS",
+      "detail": 729
+    },
+    {
+      "test": "Vigenere two-letter periodic keys exercise",
+      "status": "PASS",
+      "detail": 729
+    },
+    {
+      "test": "Period SOL repeated",
+      "status": "PASS",
+      "detail": "SOLSOLSOL"
+    },
+    {
+      "test": "Reject empty key",
+      "status": "PASS",
+      "detail": "must nonempty"
+    },
+    {
+      "test": "Exact class Polybius square 25 cells",
+      "status": "PASS",
+      "detail": [
+        "ABCDE",
+        "FGHIK",
+        "LMNOP",
+        "QRSTU",
+        "VWXYZ"
+      ]
+    },
+    {
+      "test": "I/J ambiguity only",
+      "status": "PASS",
+      "detail": {
+        "24": "I/J",
+        "codes": 25
+      }
+    },
+    {
+      "test": "All 25 Polybius cell pairs valid",
+      "status": "PASS",
+      "detail": {
+        "11": "A",
+        "12": "B",
+        "13": "C",
+        "14": "D",
+        "15": "E",
+        "21": "F",
+        "22": "G",
+        "23": "H",
+        "24": "I/J",
+        "25": "K",
+        "31": "L",
+        "32": "M",
+        "33": "N",
+        "34": "O",
+        "35": "P",
+        "41": "Q",
+        "42": "R",
+        "43": "S",
+        "44": "T",
+        "45": "U",
+        "51": "V",
+        "52": "W",
+        "53": "X",
+        "54": "Y",
+        "55": "Z"
+      }
+    },
+    {
+      "test": "Exact p49 Polybius message",
+      "status": "PASS",
+      "detail": [
+        [
+          "43",
+          "15"
+        ],
+        [
+          "11",
+          "13",
+          "15",
+          "42",
+          "13",
+          "11"
+        ],
+        [
+          "15",
+          "31"
+        ],
+        [
+          "15",
+          "33",
+          "15",
+          "32",
+          "24",
+          "22",
+          "34"
+        ]
+      ]
+    },
+    {
+      "test": "Dossier HOLA Polybius encode/decode",
+      "status": "PASS",
+      "detail": [
+        [
+          "23",
+          "34",
+          "31",
+          "11"
+        ]
+      ]
+    },
+    {
+      "test": "p49 ambiguity not hidden",
+      "status": "PASS",
+      "detail": [
+        "SE",
+        "ACERCA",
+        "EL",
+        "ENEMI/JGO"
+      ]
+    }
+  ]
+}

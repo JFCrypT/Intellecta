@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T12:02:00-03:00",
+  "updated_art": "2026-12-31T12:07:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -14,7 +14,7 @@
     "cycles": 36,
     "videos": 108,
     "cheat_sheets": 36,
-    "complete_cycles": 18
+    "complete_cycles": 20
   },
   "publication_31_12": false,
   "cycles": [
@@ -750,36 +750,37 @@
         {
           "id": "EP018",
           "title": "Conjetura de Poincaré",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP031",
           "title": "Filtros pasa bajos, pasa altos, pasa banda y rechaza banda",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP034",
           "title": "Álgebra de bloques y reducción de diagramas",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS014",
           "title": "Activaciones en redes neuronales",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "1c504d1f4799e978f3e14111ce2f88feac320f4db66c619776c866a34d16cc15"
     },
     {
       "order": 20,
@@ -789,36 +790,37 @@
         {
           "id": "EP127",
           "title": "César y desplazamientos modulares",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP128",
           "title": "Vigenère y claves periódicas",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP129",
           "title": "Cuadrado de Polybius y límites de seguridad",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS046",
           "title": "Cifradores clásicos",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "5b494c7f262bc71a939865d135a423edce90d993e03b4abf468ef8bef1157c77"
     },
     {
       "order": 21,
@@ -945,7 +947,7 @@
         {
           "id": "EP133",
           "title": "Cifradores de bloque vs. flujo",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -953,7 +955,7 @@
         {
           "id": "EP134",
           "title": "Vernam, XOR y secreto perfecto (OTP)",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -961,7 +963,7 @@
         {
           "id": "EP135",
           "title": "LFSR: realimentación, período y límites criptográficos",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -969,7 +971,7 @@
         {
           "id": "CS048",
           "title": "Vernam y LFSR",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1023,7 +1025,7 @@
         {
           "id": "EP136",
           "title": "Sucesiones: de la regla recursiva a la fórmula explícita",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1031,7 +1033,7 @@
         {
           "id": "EP137",
           "title": "Recurrencias homogéneas de primer orden",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1039,7 +1041,7 @@
         {
           "id": "EP138",
           "title": "Recurrencias de segundo orden y ecuación característica",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1047,7 +1049,7 @@
         {
           "id": "CS049",
           "title": "Sucesiones y recurrencias",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false

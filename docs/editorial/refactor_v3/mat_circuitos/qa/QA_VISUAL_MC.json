@@ -1,0 +1,16 @@
+{
+  "status": "PASS revisión visual de muestras; no inspección humana exhaustiva fotograma a fotograma",
+  "samples": "18 por video, 54 en total, 4 láminas completas",
+  "notes": [
+    "EP018: esfera y toro parametrizados tridimensionales, anillo se contrae o conserva winding, conclusiones y analogía separadas.",
+    "EP031: espectro, ondas entrada/salida, fórmulas, conexión cascada/paralelo y 4 células, suma de órdenes explícita.",
+    "EP034: curva positiva y negativa, signos del sumador, equivalencia de respuesta, rótulos sin recortes.",
+    "CS014: gráficos y fórmulas, leyendas separadas del eje, Softmax porcentajes y Jacobiano."
+  ],
+  "sha256": {
+    "EP034_contact.jpg": "965f914587fbb1de4bc99bf89041d52032d14c902f5528cb4c83dfe7d735b6cf",
+    "CS014_contact.jpg": "f25598916321d5446e1b41786138097437ac2b7909c4b55893341d77c3c92ba9",
+    "EP018_contact.jpg": "68b8ab6f5c471ca67d720fc742fcb11de33ab3664743aa85506e6c6a6bac617a",
+    "EP031_contact.jpg": "610e2e73edf923fa2537737c492817cc19e99ba5359cc85d76a6fc348a5f5d10"
+  }
+}
