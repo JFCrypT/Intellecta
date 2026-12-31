@@ -1,3 +1,5 @@
+**31/12/2026 12:50 ART:** ES001, ES002 y ES003 preliminares silenciosos completos, QA teórica/visual PASS, entregados juntos para aprobación explícita. Másteres de Robótica 3/3 completos; no publicación regular hoy. [Especiales](specials/README.md).
+
 **31/12/2026 12:40 ART:** Robótica v3 3/3 másteres QA PASS; 36/36 refactor visual y teórico cerrado. Iniciados tres Especiales autorizados en modo preliminar, sin audio, sujetos a aprobación exacta antes de máster y publicación. [Estado](editorial/refactor_v3/ESTADO.md) · [Especiales](specials/README.md).
 
 **31/12/2026 12:32 ART:** rediseño v3 36/36 ciclos completo (108 MP4 preliminares, 36 CS), QA teórica/visual PASS y respaldo exacto privado. EP085/086 máster final QA PASS, EP087 pendiente; luego tres Especiales seleccionados por José, presentación conjunta de preliminares silenciosos antes del máster y publicación de Especiales solamente hoy. Robótica mañana. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md) · [Especiales](specials/README.md).
