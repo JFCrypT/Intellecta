@@ -1,0 +1,59 @@
+{
+  "id": "EP059-R06",
+  "original": "EP059",
+  "title": "Linealización del péndulo invertido",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "published_verified",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/DhmG55wPq1_/",
+      "verified_ART": "2026-12-30 23:02",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; cuadrícula cotejada",
+      "ai_label": true,
+      "caption": "¿Por qué el modelo lineal de un péndulo invertido deja de ser preciso cuando crece el ángulo? Comparamos la dinámica no lineal de pivote fijo con la aproximación de Taylor, para 5° y 30° iniciales. A 0,6 s los errores son 0,041332° y 7,932343°. Sin carro ni ensayo físico; equilibrio superior inestable en lazo abierto. ¿Qué condición inicial elegirías para comprobar la validez del modelo? Guardalo para repasar.\n\nMúsica: Lost In The Jungle — HoliznaCC0 (CC0 1.0).\n\n#Intellecta #PenduloInvertido #Linealizacion #Taylor #TeoriaDeControl #SistemasDinamicos #ControlAutomatico #MatematicaAplicada #Ingenieria #Manim"
+    },
+    "tiktok": {
+      "status": "not_selected_independent_ranking"
+    }
+  },
+  "qa": {
+    "theory": "PASS pivote fijo, sin carro, masa puntual, sin rozamiento; θ″=(g/l)sinθ+τ/(ml²), linealización local. g=9.81,l=1,τ=0, reposo, RK45 independiente y solución cosh. 5°→16.711990677° no lineal,16.753323112° lineal; error 0.041332434°. 30°→92.587595951°,100.519938669°, error 7.932342718°. Ambos t=0.6s, autovalores ±3.132091953 s⁻¹, equilibrio superior inestable. Soporte volumétrico ilustrativo, giro plano real; modelo intacto.",
+    "visual": "PASS 1712 cuadros decodificados, cinco escenas Manim, 25 muestras y 4 críticas, cero blancos o desacuerdo interior de título, exacta fuente aprobada R06.",
+    "audio": "PASS 10/10 AAC, 24 dB, pico 0.796825, máximo 18.318584 cps.",
+    "editorial": "PASS pregunta conductora, regancho, CTA, tema exacto, 10 hashtags, crédito y etiqueta IA.",
+    "duration_s": 57.066667,
+    "sha256": "339a5968ba574abb1cc68e531f6e017da01625ffc7a1dc13e2b59cde7c84362a",
+    "bytes": 3835589,
+    "cover_sha256": "bd5c1532822a1013c84c5b098d7556fc9e2f80cfe7865f83e740ff9015c3d115"
+  },
+  "music": {
+    "title": "Lost In The Jungle",
+    "author": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/retro-wave-collection",
+    "interval_s": [
+      95,
+      152.066667
+    ],
+    "verified": "6/6 ventanas CLAP positivas mínimo 0.472266; corte autorizado local no solapado, diagnóstico automático, no escucha humana."
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 3835589,
+    "sha256": "339a5968ba574abb1cc68e531f6e017da01625ffc7a1dc13e2b59cde7c84362a",
+    "index_count": 155,
+    "index_bytes": 116121,
+    "index_sha256": "a038308e362e48804d181c2ef196e61879023a05d0c893cd872b1a2a08703e09"
+  },
+  "counts": {
+    "instagram_public": 72,
+    "tiktok_public": 71,
+    "instagram_reeditions": 9,
+    "tiktok_reeditions": 8,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "TikTok EP026-R06 Segmentación industrial: zonas y conductos"
+}
