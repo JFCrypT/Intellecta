@@ -1,0 +1,258 @@
+{
+  "cycle": "MD18",
+  "episodes": {
+    "EP151": {
+      "video_sha256": "3bcdf5751ea35782bd612a786dea487413c4679239abbdf9befafce39c5ba1d2",
+      "frames": 258,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Definición formal",
+          "frames": [
+            14,
+            37,
+            64
+          ],
+          "hashes": [
+            "1dffcade8b8dad4b615b1b63498301df0c488472de79c05ffb93ca30fca1ccd7",
+            "32a051f19bf8093a3629cc1b05812f764e0582090c0271b11c4638bfd0219233",
+            "04f90456aaf466e8de60433823880cf8bf53656dacfce6efe6c7272c6c12e504"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Paridad de unos",
+          "frames": [
+            80,
+            95,
+            113
+          ],
+          "hashes": [
+            "b3afd5dd2cb9bd21f9d7499afbec75cf311fb6c2cb035eab4bf7ec037cc53def",
+            "f93bbefa2d4a4ccb752e7ea4988313093f72e14444d88341c2e231b40606a195",
+            "c54e179be9fe3ab894ea8d70eac9ca1e16ddfcc0f61834f89edabc20913e3cf1"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Cadena aceptada",
+          "frames": [
+            127,
+            142,
+            160
+          ],
+          "hashes": [
+            "6a68085d9a93f3082f44b4d7ee807bd66f6f67d5c79fbdb5be47b8f400273e78",
+            "4472b2a0232219f3f3f33f22fea5a1437544d4f52469428adee39768fe00f1ca",
+            "5ff955cd5c1d4585fc069684c439e75eca16875557f243b7a504077f9111fda5"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Cadena rechazada",
+          "frames": [
+            177,
+            196,
+            219
+          ],
+          "hashes": [
+            "bf6a6d9848b83254dee404be4ed0bb488deef44f8de0840b630026d67552fac7",
+            "473ee319e23c9e17c3cf087c1253e6eb134ca8bcb4a5db369e96f8f8c09e330d",
+            "8f839aee91b37a7c5a1649e886193f8ab3f59a1b96859576ebcff6cb16eefd3a"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Tabla de transición",
+          "frames": [
+            232,
+            242,
+            255
+          ],
+          "hashes": [
+            "691df0ca4017691c9ec08516016b5a989862d1eff1faeec15a3eab964564cea4",
+            "45f21d32d6c70009dfab8d9a7df1ef5ce1866ac34df3545c8e0d38f45de99bca",
+            "08f04fbc1fb89364864905595dbc5a95642f2d5ce80c1068e4b260c157d20bb3"
+          ]
+        }
+      ],
+      "hook": "¿Cómo decide una máquina con solo dos estados si una cadena es válida?",
+      "question": "¿Cómo procesa y acepta una cadena un AFD?",
+      "rehook": "Un AFD no necesita memorizar toda la cadena.",
+      "cover_sha256": "4ec3c941d8eaf3be3e95579a92c6c66a10a94d81e68283aa5fc1b556031f753d"
+    },
+    "EP152": {
+      "video_sha256": "c93ab3d6c0f70876011e15f76eaf24949c1e44d7dfa455c2846140e18f9332ff",
+      "frames": 301,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Transición a conjuntos",
+          "frames": [
+            15,
+            39,
+            68
+          ],
+          "hashes": [
+            "49b10c3aa2114be7e553a728d2876cb817a20d13e443d005ca7d44aaa58ebb8f",
+            "6b957dc192ccfdbd15259c252b12f68eb88c20bac0b987f5b20d81c2dd262ec3",
+            "bce378c1d17d03f295b18ced7baead6496c3581fa5782e07c60a0257a22a28ab"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Reconocer sufijo 01",
+          "frames": [
+            88,
+            108,
+            133
+          ],
+          "hashes": [
+            "caa5c151958f8c508df8543ac2781f41cd14f61298f3341f84fe88d0bcb65193",
+            "59075371619a93eb2ba450938df73ddf4c89729b9c02dc06d628ff90533bc7ec",
+            "fc742271df01c9ec51e50b4f572e0dd1163c48182fe09dbc95d2ca74a385578f"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Aceptación existencial",
+          "frames": [
+            152,
+            172,
+            197
+          ],
+          "hashes": [
+            "33236e6ba76dac04b01ee6ecf6bea761e588d741687bc2ec5b0a4860c02d74fd",
+            "143db9bed69989dd7f1442478be5bf73c234d988b10d0a248fe0be7f05b31045",
+            "19ef5494c5e2d35eee2c7b1c3b482f03e8c99580e560ef050db1c09e5640c429"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Rechazo",
+          "frames": [
+            216,
+            236,
+            261
+          ],
+          "hashes": [
+            "a65ebe302ab48f3b5a6bc62860afa3e9dd7e61ce482d1f52cc1ed23d3647ac5c",
+            "c087c60fb5fd71aa0050b153a1155a4da440d3d2ca620ce28ad8904f241b45f4",
+            "1d4522b915b874ee30e5cef84876328db599f9ab52688e20b873ef7b31338108"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Conversión AFN→AFD",
+          "frames": [
+            274,
+            285,
+            298
+          ],
+          "hashes": [
+            "da49a1f228405ba76dab8bd19e4712baa1c6c40ba61925ac689245d9107535c1",
+            "55309dd63fb8707db321cfa8a15ec7721ad4e927afa7ca27c716d502a9c1be84",
+            "c3867a47c95c444b05b4045b9461beb45f0673a65628b4a01dcdc43b83483b47"
+          ]
+        }
+      ],
+      "hook": "¿Qué ocurre si la máquina puede seguir dos caminos a la vez?",
+      "question": "¿Cómo acepta una cadena un AFN?",
+      "rehook": "No hace falta que todos los caminos acepten: basta uno.",
+      "cover_sha256": "c3c04eda0004617ab023bb381345fbd3fdc56f7535525013d497633ea9ada2d9"
+    },
+    "EP153": {
+      "video_sha256": "a0d269f75fb90f364d51480e1cbbc7e90e63938ec3dee7bfeb24d936a727ec5e",
+      "frames": 232,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Estado y salida",
+          "frames": [
+            9,
+            23,
+            40
+          ],
+          "hashes": [
+            "648dff54395ed3e3ad14ce6c04073ee306922487e262747837416003c7b634a3",
+            "841748e4b6208b763e5dbffc391af153a7d4e536403a350da1ec0f34975ad7b7",
+            "b7655717fb816e6b2d63cc4d88b450fb3307a715f91889796586adfd03fa7639"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Moore",
+          "frames": [
+            56,
+            75,
+            98
+          ],
+          "hashes": [
+            "311d163460b9087afde7f30906a5ca1212f93bdf74fd222241ff0fdf5e33d7c9",
+            "2d270d7c77d9786adc88ea85dc722fe810f380edac5d3af7bd8bc399df0035ee",
+            "576c685c383f6f929888bd93b3ed1356cb7f6be3e0176549b924ae1a1494b9f0"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Mealy",
+          "frames": [
+            116,
+            135,
+            158
+          ],
+          "hashes": [
+            "de289e47cada2f7727c5cb97fea122185fc0170a85aa94e52818f16d120c5cca",
+            "093c77529216c944d5c88d6a6cb618e368f588632c57896c1a65ef07faaae8e0",
+            "0a2e2b7a49e438091e4e5cb382d05be9749abf182f4fb8baaaa520460cf182a4"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Comparar secuencias",
+          "frames": [
+            171,
+            182,
+            196
+          ],
+          "hashes": [
+            "6b067a3bf7e83c77b375c58353905cb9bad00645d822a4942094c1f7f7dbba18",
+            "9795adf3bd44d390492983b4cae7d0aee40c3981ac40b13f5e4ec0fa960e04ee",
+            "7cc8a3363cb5f5d83a8b838231ccf7a7a80f33d0eba0e7773dc68501709d627c"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Cuándo usar cada modelo",
+          "frames": [
+            206,
+            216,
+            229
+          ],
+          "hashes": [
+            "bef73a42ecac8880079cdabb288d13ae1215c7a9b8938e77818a11b6583ae37f",
+            "27ef79ba06e336461fafffcbce55116a04dae46db9d64585f38a60df2a174463",
+            "6f4df9067f6417eb0cb7ba5cece98b707491fcddfc5674ece9c373883e9b07e8"
+          ]
+        }
+      ],
+      "hook": "¿La salida depende del estado o también de lo que acaba de entrar?",
+      "question": "¿Qué diferencia Mealy de Moore?",
+      "rehook": "La misma función de paridad puede generar salidas con convenciones temporales distintas.",
+      "cover_sha256": "0fb29643cd17460769c3305c7dde8a9d060dded86908de3873fbf9af9c61f313"
+    }
+  },
+  "cheat": {
+    "CS054_01.png": "5c3ba1b5023623e9d5e03872eda0d0a554788ad5a77e780444ea37c899484129",
+    "CS054_02.png": "d245758f00a9eec75804126ec0848c115b6d914d0915d8fc7ea251519213ec36",
+    "CS054_03.png": "3cbb3afb55b075007682e23fc44d133b2154920b1b0b98cb3c3212f15d4375d5",
+    "CS054_04.png": "4751818deed3ab1f46537997440b380899c12e60ae4ec7080ebe375828113ed1"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "e256e257ed008ba54f2beddff3f5ad512b3ed6fed98c583ce8ab7d01c3f06822",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "Montaje 15 escenas y cuatro placas; recorridos AFD y AFN, estados activos exactos, tabla de subconjuntos y salidas 1101/01101 verificados y legibles.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}
