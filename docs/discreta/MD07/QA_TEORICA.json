@@ -14,5 +14,11 @@
     "Euclid exact rows with invariant",
     "primality 7,6,1"
   ],
-  "note": "Division Euclidean takes b positive, gcd generalized with absolute values. Fermat not efficient universally; RSA examples small insecure."
+  "note": "Division Euclidean takes b positive, gcd generalized with absolute values. Fermat not efficient universally; RSA examples small insecure.",
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Euclides se representa por teselado de escala común: 84×60 = 60² + 2·24² + 2·12². Se conserva MCD por equivalencia d|a,b ⇔ d|b,r. Comprobados 6400 rectángulos. No se atribuye el dibujo exacto a Euclides.",
+    "source": "Euclides, Elementos VII.1 y VII.2, ed. D.E. Joyce (Clark University) https://mathcs.clarku.edu/~djoyce/elements/bookVII/propVII2.html",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }
