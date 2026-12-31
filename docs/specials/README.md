@@ -1,5 +1,7 @@
 # Especiales Intellecta
 
+**31/12/2026 16:30 ART:** aprobada la reconstrucción narrativa de los tres Especiales y su publicación tras verificación. Excepción puntual a la revisión previa del máster: se evaluarán los resultados ya publicados. Mantener el calendario regular pausado, y detener siguientes publicaciones si hay rechazo editorial. ES001 retirado v6r3 permanece como histórico; producir ES001 v7, ES002 v7 y ES003 v8 con voz narrativa continua primero, montaje Manim después. [Guiones](narrativa_20261231.md).
+
 **31/12/2026 16:17 ART — PAUSA EDITORIAL:** Se retiró ES001 v6r3 de Instagram y TikTok por rechazo de la narración fragmentada, pese a la mejora visual. 73 publicaciones en cada red, históricos y máster privado intactos. ES002 y ES003 no publicados; producción pausada. No reanudar publicación regular ni Especiales hasta revisar guion narrativo continuo y obtener aprobación explícita del máster narrado completo. La aprobación visual no autoriza un guion diferente o una locución fragmentada.
 
 **16:12 ART — ES001 v6r3 publicado y verificado en ambas redes.** Master QA PASS, 53,96 s, voz Orpheus, Eyeless CC0, portada inicial, diez hashtags; 74/74 publicaciones. [Recibo](es001/v6/master/PUBLICACION.json). ES002 y ES003 siguen en producción.
