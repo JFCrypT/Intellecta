@@ -1,0 +1,47 @@
+# MD07 — Aritmética entera · refactor Manim
+Tres preliminares visuales silenciosas, 540×960/24 fps/9:16 y seis placas estáticas 1080×1350. No es el montaje locutado musicalizado definitivo; no se realizaron publicaciones.
+
+## Fuentes de trabajo exactas
+- `Intellecta_MD07_v1.1_checkpoint.zip` (SHA256 982f27bac3efd9de56c8dc748541aa3f03f4c7c7c06de93f60d3a7200eb1bac2; extraído en `source/`). Preservamos contenido conceptual y ejemplos aprobados: 84=2²·3·7; 60=2²·3·5; MCD=12, MCM=420; Fermat 35; representación geométrica de Euclides, sin atribuir el diseño a Euclides.
+- `Clase 5 - Aritmética entera(2).pdf`, 62 páginas (SHA256 fea43213746268075545366554206c3a672ebf502d13a39c79a975677445d8db). Material privado de referencia, no se reproducen diapositivas ni se identifica institución en contenido público.
+
+| Pieza | Páginas del material | Fidelidad |
+|---|---|---|
+| EP118 | 7–8, 13–14 | Ejemplo original 5\|35 y 21\|−84; 13 primo, 28 compuesto. Conserva también 7 primo, 6 compuesto y 1 no primo del dossier. |
+| EP118 | 20–23 | Factorización única. 84 del dossier y original de clase 126=2·3²·7: 12 divisores; visualización de los árboles de factores. |
+| EP118 | 33,37–43 | Fermat35 del dossier se explica por conservación de área del 6×6 menos 1; caso de clase 836.407.971=3³·7·4.425.439, con búsqueda exacta a=2104,2105,2106,2107,2108, b=135, factores 1973 y 2243 comprobados primos. Distinción de separación de factores y factorización prima; no se afirma eficacia universal. |
+| EP119 | 24–31 | Factorización 84/60 aprobada, mínimo y máximo exponente, MCD12, MCM420, igualdad 5040; también caso exacto p25 MCD(45,20)=5 y MCM(45,20)=180 con divisores positivos originales. |
+| EP120 | 46–54 | División con resto, a=bq+r; ejemplo aprobado 84/60 teselado y divisiones; caso p47 −100=−15·7+5; ejemplo p50 84/30 → MCD6. |
+| EP120 | 55–58 | Ejemplo exacto 1820/231: MCD7 y Bézout 7=8·1820−63·231, x=8, y=−63. |
+| CS043 | 7–58 | Seis placas, definiciones, fórmulas, ejemplos, teselado exacto y Euclides extendido. |
+
+## Correcciones y límites matemáticos
+- El material p9 dice a|b ⇒ |a|≤|b| sin añadir b≠0. Contraejemplo 5|0; la desigualdad necesita b≠0. Clase p7 explícitamente excluye divisor cero. Se mantiene la convención a≠0. Todos los enteros a≠0 dividen a 0, de modo que enumerar los divisores positivos de 0 no es tarea finita. Para negativos, enumerar divisores positivos de |n|; como hace el código corregido p19.
+- Primos positivos p>1 con exactamente dos divisores positivos. En ℤ se puede hablar de primos asociados ±p; el video adopta explícitamente la convención positiva. El 1 no es primo; el teorema de factorización única se aplica para n>1. Los divisores generados en una factorización n=∏pᵢʳⁱ permiten exponente 0 a rᵢ; número ∏(rᵢ+1). p23 presenta una errata tipográfica “(r2+2)” pero resultado correcto 15; se usa (r2+1).
+- Fermat requiere n impar positivo, comenzar en a=ceil(sqrt(n)), no el valor real √n. El pseudocódigo p37–38 es ambiguo pero p43 utiliza ceil. Si n es primo o factores lejanos, puede terminar con factor trivial 1; no asegura que ambos resultados sean primos. Se verifica la primalidad de 1973 y 2243 por ensayos hasta la raíz, separados del algoritmo de Fermat. El ejemplo RSA es didáctico, no un tamaño seguro ni demostración de equivalencia entre inversión RSA y factorización.
+- Para MCD/MCM ≥0 se trabajan valores absolutos. Para enteros a,b no nulos: MCD·MCM=|ab| y MCM=|ab|/MCD. MCD(a,0)=|a| para a≠0; la definición del MCM positivo requiere a,b≠0. 
+- División euclídea para a∈ℤ,b>0: **0≤r<b**, no ≤b como errata p46/p49. La estricta desigualdad, también correcta en p47, asegura unicidad y descenso. Para negativos q=floor(a/b) y r≥0. No usar punto flotante para calcular restos, aun cuando la clase ilustra decimales (p50–52).
+- El método geométrico NO es una técnica distinta ni se afirma que este dibujo sea histórico. Un rectángulo de lados a≥b>0 se divide retirando q=floor(a/b) cuadrados de lado b. El resto es de lados b y r=a−bq. Es una representación a escala común de las restas repetidas del método antiguo, agrupadas por cociente y resto del algoritmo actual. Alterna orientación al subdividir, sin reescalar. Se verifica 84·60=60²+2·24²+2·12²=5040. Al quedar resto cero, último divisor no nulo 12. La conservación se demuestra en ambos sentidos: si d divide a y b divide r=a−bq; si divide b y r divide a=bq+r. Por ello MCD(a,b)=MCD(b,r). Los restos estrictamente decrecientes hasta cero garantizan terminación. 
+- Euclides extendido proporciona x,y tales que a·x+b·y=MCD(a,b); se verificó la identidad original 1820·8−231·63=7. Si MCD(a,m)=1, Bezout da inverso de a módulo m; no se confunde con división real.
+
+## Bibliografía y publicaciones técnicas confiables
+1. E. Lehman, F. T. Leighton y A. R. Meyer, *Mathematics for Computer Science*, MIT OpenCourseWare, 2015, cap.8 “Number Theory”, Division Theorem 8.1.4 y Lemma 8.2.1 (Euclidean algorithm), [texto oficial](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf). Corrobora divisibilidad, primos, combinaciones lineales, cociente/resto único e invariante.
+2. Euclides, *Elementos*, libro VII, proposiciones 1–2, [edición académica de D. E. Joyce, Clark University](https://mathcs.clarku.edu/~djoyce/elements/bookVII/propVII2.html): máximo común divisor mediante sustracción repetida y conservación de medida común. El teselado es elaboración didáctica moderna, no se atribuye la figura exacta a Euclides.
+3. A. Menezes, P. van Oorschot y S. Vanstone, *Handbook of Applied Cryptography*, CRC Press, cap.3 §3.2, [PDF oficial, University of Waterloo](https://cacr.uwaterloo.ca/hac/about/chap3.pdf): diferencia entre descomponer en un par de factores y factorizar completamente en primos; importancia computacional.
+4. D. Cartwright, *Primality and Factoring*, University of Tennessee, [material académico](https://web.math.utk.edu/~dcartwr1/iaawa/crypt-exercises-additional.html): método de Fermat para entero impar positivo y ceiling(sqrt(n)). También [Number Theory in Context, Karl-Dieter Crisman, Gordon College](https://math.gordon.edu/ntic/ntic/section-intro-factor.html), diferencia de cuadrados y cercanía de los factores.
+5. David Vogan, *Beginning Number Theory*, [MIT](https://math.mit.edu/~dav/euclidC.pdf); [SageMath Arith Misc documentation](https://doc.sagemath.org/html/en/reference/rings_standard/sage/arith/misc.html) para contrastar las rutinas originales de la clase.
+
+## Storyboard y guía de narración
+- EP118 “¿Cuándo una cantidad se divide exactamente?” Las 35 unidades están completas desde el frame 0; se colorean cinco filas. Regancho: 13 no puede agruparse ni de 2 ni de 3; 28 sí. Descomponer 84 y 126, transformar 6²−1² en 5×7 con piezas sin escalar. Luego el ejemplo exacto de clase con cinco iteraciones de Fermat. Cierra con la condición de factores cercanos y seguridad de RSA sin equiparar primalidad y factorización.
+- EP119 “¿Qué tamaño divide dos cantidades sin sobrantes?” Dos barras 84/60 visibles con segmentos 12; se iluminan. Regancho: comparar exponentes y resaltar mínimos/máximos; el MCM aparece como dos barras del mismo total (420), comprobación 5040. Caso exacto 45/20. Cierra con igualdad de productos para valores absolutos.
+- EP120 “¿Por qué el resto conserva el MCD?” Rectángulo original 84×60 a escala fija con primera división indicada desde frame 0; se colocan los cuadrados de tamaño 60, 24 y 12 a ritmo de divisiones 84=60·1+24, 60=24·2+12, 24=12·2+0. Regancho: restas repetidas condensadas en división, prueba de equivalencia, caso negativo en recta, caso 84/30 y extensión de Bézout 1820/231. La última igualdad y los coeficientes son exactamente los de clase.
+
+## Pruebas y revisión
+- `python new_source/checks.py` genera QA numérica y matemática: 56 pruebas agrupadas, entre ellas 6400 rectángulos de 1≤lados≤80, 7260 divisiones positivas/negativas y resto estricto y unicidad, 25920 identidades Bézout firmadas, y ejemplos exactos de clase. Validación de área, no superposición, límites y correspondencia de cada paso de teselado con división entera.
+- `new_source/check_media.py`: resolución, fps, ausencia de audio, decodificación integral, hashes y cuadros de contacto. `QA_media.json`.
+- `new_source/check_first_frame.py`: comprueba visualmente y mediante muestreo de contornos las 35 celdas, las dos barras completas y el rectángulo inicial con partición. 
+- Tipografías DejaVu Sans normal/negrita verificadas por mapa de caracteres en FontTools: todos los caracteres Unicode usados tienen glifos. Transiciones de texto por fundidos cortos, no transformaciones entre glifos; figuras intencionalmente vectoriales 2D porque estas áreas y divisiones no requieren 3D.
+- Se revisaron contactos y cuadros críticos ampliados, incluyendo deformaciones de las 35 piezas, árboles de factores, los mínimos/máximos, y las etapas del teselado exacto. No se generan pistas musicales nuevas. Para publicación definitiva: voz rioplatense y música synthwave autorizada de base de Intellecta, QA de montaje.
+
+### QA de la reconfiguración geométrica de Fermat
+La tira de cinco cuadrados no atraviesa el rectángulo de 30 cuadrados: se desliza horizontalmente por encima, se rota en una zona lateral que no se superpone (cota izquierda de la rotación 0,9163 > 0,89 del borde derecho de la base), desciende y se traslada hasta el borde; entonces la figura 7×5 se centra. Se agregó una prueba independiente de esta cota durante toda rotación.

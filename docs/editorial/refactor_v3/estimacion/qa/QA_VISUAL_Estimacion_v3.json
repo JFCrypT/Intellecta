@@ -1,0 +1,92 @@
+{
+  "version": "Estimacion v3.0",
+  "CS011": {
+    "placas": 4,
+    "contacto": "qa/CS011_contact.jpg"
+  },
+  "videos": {
+    "EP004": {
+      "duration_s": 25.666667,
+      "muestras": [
+        0,
+        0.7,
+        2,
+        4.5,
+        6.5,
+        8.4,
+        9.79,
+        11.19,
+        12.59,
+        13.99,
+        15.38,
+        16.78,
+        18.18,
+        19.58,
+        20.97,
+        22.37,
+        23.77,
+        25.17
+      ],
+      "contacto": "qa/EP004_contact.jpg",
+      "sha256_contacto": "152c84b54f285ca79b8187ffb6919763720bc2b2eb7e2cd06cf172826dfa4d66"
+    },
+    "EP005": {
+      "duration_s": 24.208333,
+      "muestras": [
+        0,
+        0.7,
+        2,
+        4.5,
+        6.5,
+        8.29,
+        9.57,
+        10.86,
+        12.14,
+        13.43,
+        14.71,
+        16.0,
+        17.28,
+        18.57,
+        19.85,
+        21.14,
+        22.42,
+        23.71
+      ],
+      "contacto": "qa/EP005_contact.jpg",
+      "sha256_contacto": "5a4e9ee249284a84c9a77d04ee1010f8db99af4ff71617c80692e342f5d75c00"
+    },
+    "EP006": {
+      "duration_s": 20.166667,
+      "muestras": [
+        0,
+        0.7,
+        2,
+        4.5,
+        6.5,
+        7.97,
+        8.95,
+        9.92,
+        10.9,
+        11.87,
+        12.85,
+        13.82,
+        14.79,
+        15.77,
+        16.74,
+        17.72,
+        18.69,
+        19.67
+      ],
+      "contacto": "qa/EP006_contact.jpg",
+      "sha256_contacto": "02337a1b694fcc770b9244689bb85dd89a80c01fcb1a0ee549c9ae58321deda5"
+    }
+  },
+  "estado": "PASS revisión visual de muestra temporal; no afirma inspección humana exhaustiva fotograma a fotograma",
+  "muestra": "18 fotogramas distribuidos por video, 54 en total, y las cuatro láminas completas",
+  "observaciones": [
+    "EP004: gráfico y recompensa, banda ±√P, predicción antes de lectura, actualización y convergencia visibles; sin recortes aparentes en muestras.",
+    "EP005: ejes corregidos y leyendas separadas, simulación de alias y respuesta RC visibles; sin recortes aparentes en muestras.",
+    "EP006: índices y celdas resaltados, diagrama de decisiones y conteo comparativo legibles en muestras.",
+    "CS011: cableado, flancos, bus y terminaciones visibles; etiquetas CAN_L y 120Ω separadas."
+  ]
+}

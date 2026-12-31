@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T11:47:00-03:00",
+  "updated_art": "2026-12-31T11:50:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -14,7 +14,7 @@
     "cycles": 36,
     "videos": 108,
     "cheat_sheets": 36,
-    "complete_cycles": 12
+    "complete_cycles": 14
   },
   "publication_31_12": false,
   "cycles": [
@@ -510,36 +510,37 @@
         {
           "id": "EP004",
           "title": "Filtro de Kalman",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP005",
           "title": "Muestreo y aliasing",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP006",
           "title": "Búsqueda binaria",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS011",
           "title": "UART, SPI, I²C y CAN",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "2146acf368bba99b68ec9bf5bc97c3575ab6543b02273a03506e5c478a464611"
     },
     {
       "order": 14,
@@ -549,36 +550,37 @@
         {
           "id": "EP118",
           "title": "Divisibilidad, primos y factorización",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP119",
           "title": "MCD y MCM",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP120",
           "title": "Algoritmo de Euclides",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS043",
           "title": "Aritmética entera",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "8d9812ba401412eadd62ac412ad0eecd2d0e5906c892a3d94cdbbfe363938e70"
     },
     {
       "order": 15,
@@ -705,7 +707,7 @@
         {
           "id": "EP124",
           "title": "Semigrupos, grupos, anillos y ℤₙ",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -713,7 +715,7 @@
         {
           "id": "EP125",
           "title": "Congruencias, inversos y ecuaciones modulares",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -721,7 +723,7 @@
         {
           "id": "EP126",
           "title": "Teorema chino del resto",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -729,7 +731,7 @@
         {
           "id": "CS045",
           "title": "Aritmética modular",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -783,7 +785,7 @@
         {
           "id": "EP127",
           "title": "César y desplazamientos modulares",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -791,7 +793,7 @@
         {
           "id": "EP128",
           "title": "Vigenère y claves periódicas",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -799,7 +801,7 @@
         {
           "id": "EP129",
           "title": "Cuadrado de Polybius y límites de seguridad",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -807,7 +809,7 @@
         {
           "id": "CS046",
           "title": "Cifradores clásicos",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false

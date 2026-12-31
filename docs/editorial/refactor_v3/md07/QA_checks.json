@@ -1,0 +1,662 @@
+{
+  "status": "PASS",
+  "count": 56,
+  "checks": [
+    {
+      "test": "p8 divisibility 5|35",
+      "status": "PASS",
+      "detail": {
+        "a": 5,
+        "b": 35,
+        "k": 7
+      }
+    },
+    {
+      "test": "p8 signed divisibility 21|-84",
+      "status": "PASS",
+      "detail": {
+        "a": 21,
+        "b": -84,
+        "k": -4
+      }
+    },
+    {
+      "test": "p9 zero counterexample requires condition",
+      "status": "PASS",
+      "detail": "5|0 but 5>0"
+    },
+    {
+      "test": "p13 primality 13",
+      "status": "PASS",
+      "detail": [
+        1,
+        13
+      ]
+    },
+    {
+      "test": "p14 composite 28",
+      "status": "PASS",
+      "detail": [
+        1,
+        2,
+        4,
+        7,
+        14,
+        28
+      ]
+    },
+    {
+      "test": "1,6,7 prime distinctions",
+      "status": "PASS",
+      "detail": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "test": "prime factor 84",
+      "status": "PASS",
+      "detail": [
+        2,
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "test": "prime factor 60",
+      "status": "PASS",
+      "detail": [
+        2,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "test": "prime factor 126",
+      "status": "PASS",
+      "detail": [
+        2,
+        3,
+        3,
+        7
+      ]
+    },
+    {
+      "test": "prime factor 400",
+      "status": "PASS",
+      "detail": [
+        2,
+        2,
+        2,
+        2,
+        5,
+        5
+      ]
+    },
+    {
+      "test": "prime factor 4425439",
+      "status": "PASS",
+      "detail": [
+        1973,
+        2243
+      ]
+    },
+    {
+      "test": "prime factor 836407971",
+      "status": "PASS",
+      "detail": [
+        3,
+        3,
+        3,
+        7,
+        1973,
+        2243
+      ]
+    },
+    {
+      "test": "prime factor 45",
+      "status": "PASS",
+      "detail": [
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "test": "prime factor 20",
+      "status": "PASS",
+      "detail": [
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "test": "126 count by exponents",
+      "status": "PASS",
+      "detail": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        9,
+        14,
+        18,
+        21,
+        42,
+        63,
+        126
+      ]
+    },
+    {
+      "test": "p17 exact divisors of 36",
+      "status": "PASS",
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        12,
+        18,
+        36
+      ]
+    },
+    {
+      "test": "p23 count 400",
+      "status": "PASS",
+      "detail": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        10,
+        16,
+        20,
+        25,
+        40,
+        50,
+        80,
+        100,
+        200,
+        400
+      ]
+    },
+    {
+      "test": "negative divisor positive list",
+      "status": "PASS",
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        12,
+        14,
+        21,
+        28,
+        42,
+        84
+      ]
+    },
+    {
+      "test": "zero infinitely many positive divisors",
+      "status": "PASS",
+      "detail": "reject enumerate zero"
+    },
+    {
+      "test": "Fermat 35",
+      "status": "PASS",
+      "detail": [
+        [
+          6,
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "test": "Fermat35 square area rearrangement",
+      "status": "PASS",
+      "detail": 35
+    },
+    {
+      "test": "Fermat animation clear rotation without any base overlap",
+      "status": "PASS",
+      "detail": {
+        "base_right": 0.8900000000000001,
+        "rotation_left_bound": 0.9163333653784529,
+        "rotation_right_bound": 4.383666634621547
+      }
+    },
+    {
+      "test": "p40/41 Fermat exact five candidates",
+      "status": "PASS",
+      "detail": [
+        [
+          2104,
+          1377,
+          false
+        ],
+        [
+          2105,
+          5586,
+          false
+        ],
+        [
+          2106,
+          9797,
+          false
+        ],
+        [
+          2107,
+          14010,
+          false
+        ],
+        [
+          2108,
+          18225,
+          true
+        ]
+      ]
+    },
+    {
+      "test": "p41 factors",
+      "status": "PASS",
+      "detail": [
+        1973,
+        2243
+      ]
+    },
+    {
+      "test": "p39–42 complete factorization",
+      "status": "PASS",
+      "detail": 836407971
+    },
+    {
+      "test": "MCD/MCM 84,60",
+      "status": "PASS",
+      "detail": {
+        "min": 12,
+        "max": 420,
+        "product": 5040
+      }
+    },
+    {
+      "test": "MCD/MCM 45,20",
+      "status": "PASS",
+      "detail": {
+        "min": 5,
+        "max": 180,
+        "product": 900
+      }
+    },
+    {
+      "test": "MCD/MCM 45,28",
+      "status": "PASS",
+      "detail": {
+        "min": 1,
+        "max": 1260,
+        "product": 1260
+      }
+    },
+    {
+      "test": "MCD/MCM 40,150",
+      "status": "PASS",
+      "detail": {
+        "min": 10,
+        "max": 600,
+        "product": 6000
+      }
+    },
+    {
+      "test": "MCD/MCM -8624,252",
+      "status": "PASS",
+      "detail": {
+        "min": 28,
+        "max": 77616,
+        "product": 2173248
+      }
+    },
+    {
+      "test": "p47 -100/7",
+      "status": "PASS",
+      "detail": [
+        -15,
+        5
+      ]
+    },
+    {
+      "test": "p47 invalid negative remainder",
+      "status": "PASS",
+      "detail": -2
+    },
+    {
+      "test": "Euclid exact rows 84,60",
+      "status": "PASS",
+      "detail": [
+        12,
+        [
+          [
+            84,
+            60,
+            1,
+            24
+          ],
+          [
+            60,
+            24,
+            2,
+            12
+          ],
+          [
+            24,
+            12,
+            2,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 84,60",
+      "status": "PASS",
+      "detail": [
+        84,
+        60,
+        1,
+        24
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 60,24",
+      "status": "PASS",
+      "detail": [
+        60,
+        24,
+        2,
+        12
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 24,12",
+      "status": "PASS",
+      "detail": [
+        24,
+        12,
+        2,
+        0
+      ]
+    },
+    {
+      "test": "Euclid exact rows 84,30",
+      "status": "PASS",
+      "detail": [
+        6,
+        [
+          [
+            84,
+            30,
+            2,
+            24
+          ],
+          [
+            30,
+            24,
+            1,
+            6
+          ],
+          [
+            24,
+            6,
+            4,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 84,30",
+      "status": "PASS",
+      "detail": [
+        84,
+        30,
+        2,
+        24
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 30,24",
+      "status": "PASS",
+      "detail": [
+        30,
+        24,
+        1,
+        6
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 24,6",
+      "status": "PASS",
+      "detail": [
+        24,
+        6,
+        4,
+        0
+      ]
+    },
+    {
+      "test": "Euclid exact rows 1820,231",
+      "status": "PASS",
+      "detail": [
+        7,
+        [
+          [
+            1820,
+            231,
+            7,
+            203
+          ],
+          [
+            231,
+            203,
+            1,
+            28
+          ],
+          [
+            203,
+            28,
+            7,
+            7
+          ],
+          [
+            28,
+            7,
+            4,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 1820,231",
+      "status": "PASS",
+      "detail": [
+        1820,
+        231,
+        7,
+        203
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 231,203",
+      "status": "PASS",
+      "detail": [
+        231,
+        203,
+        1,
+        28
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 203,28",
+      "status": "PASS",
+      "detail": [
+        203,
+        28,
+        7,
+        7
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 28,7",
+      "status": "PASS",
+      "detail": [
+        28,
+        7,
+        4,
+        0
+      ]
+    },
+    {
+      "test": "Euclid exact rows 116,40",
+      "status": "PASS",
+      "detail": [
+        4,
+        [
+          [
+            116,
+            40,
+            2,
+            36
+          ],
+          [
+            40,
+            36,
+            1,
+            4
+          ],
+          [
+            36,
+            4,
+            9,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 116,40",
+      "status": "PASS",
+      "detail": [
+        116,
+        40,
+        2,
+        36
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 40,36",
+      "status": "PASS",
+      "detail": [
+        40,
+        36,
+        1,
+        4
+      ]
+    },
+    {
+      "test": "invariant and strict remainder 36,4",
+      "status": "PASS",
+      "detail": [
+        36,
+        4,
+        9,
+        0
+      ]
+    },
+    {
+      "test": "p31 gcd(a,0)",
+      "status": "PASS",
+      "detail": 304
+    },
+    {
+      "test": "p57 exact Bézout coefficients",
+      "status": "PASS",
+      "detail": [
+        7,
+        8,
+        -63
+      ]
+    },
+    {
+      "test": "class Sage xgcd sample valid",
+      "status": "PASS",
+      "detail": [
+        12,
+        -11,
+        3
+      ]
+    },
+    {
+      "test": "approved exact tiling 84×60",
+      "status": "PASS",
+      "detail": [
+        [
+          0,
+          0,
+          60
+        ],
+        [
+          60,
+          0,
+          24
+        ],
+        [
+          60,
+          24,
+          24
+        ],
+        [
+          60,
+          48,
+          12
+        ],
+        [
+          72,
+          48,
+          12
+        ]
+      ]
+    },
+    {
+      "test": "tiling exhaustive rectangle family",
+      "status": "PASS",
+      "detail": {
+        "rectangles": 6400,
+        "nonoverlap": true,
+        "bounds": true,
+        "area exact": true,
+        "minimum tile equals gcd": true,
+        "division steps match algorithm": true
+      }
+    },
+    {
+      "test": "division exact negative/positive, uniqueness sweep",
+      "status": "PASS",
+      "detail": 7260
+    },
+    {
+      "test": "Bézout signed input independent family",
+      "status": "PASS",
+      "detail": 25920
+    }
+  ]
+}

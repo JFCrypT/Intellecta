@@ -1,0 +1,327 @@
+{
+  "estado": "PASS teoría, fidelidad checkpoint, ejemplos numéricos y decodificación; no prueba de hardware y no garantía universal.",
+  "version": "Estimacion v3.0",
+  "fuentes": [
+    {
+      "ref": "Checkpoint autorizado exacto",
+      "library_id": "libfile_ab007d0db7bc8191809187e8f72bb2ad",
+      "sha256_zip": "6e70cd23db43a09e55c169a6bd54994e1412e19abb62176a37b081981a97ed42",
+      "note": "ZIP completo idéntico y 4 PNG extraídos cotejados byte a byte con miembros ZIP. No incluye manifest de aprobación externo; QA histórico informa v1.1 exacto. Se preserva contenido de los cuatro diagramas, nueva composición.",
+      "cs011_source_sha256": {
+        "CS011_01.png": "81f9a7acfd3d193ea6ad413da7d8983689fe181638c5ab20933f81e2589423a2",
+        "CS011_02.png": "0306d3075efbfac978c9e60aafd2be4b4ea1ab06458c03a3cf4ed7b48cfa1d4a",
+        "CS011_03.png": "ca8b9491ac177da6cb3c79bba14c5d174c1aac67b57b4711c3a98f773e794a35",
+        "CS011_04.png": "ca7932a100e91786214910cb764226c8d1ac55316d83ab71c166796a1ec2e04c"
+      }
+    },
+    {
+      "ref": "Welch & Bishop, An Introduction to the Kalman Filter",
+      "url": "https://www.cs.unc.edu/~welch/media/pdf/kalman_intro.pdf"
+    },
+    {
+      "ref": "MIT 6.003 Signals and Systems, Lecture 21 Sampling",
+      "url": "https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/resources/lecture-21-sampling/"
+    },
+    {
+      "ref": "MIT 6-101 Low-pass RC filter",
+      "url": "https://ocw.mit.edu/courses/6-101-introductory-analog-electronics-laboratory-spring-2007/974637ab09f4d067eecbf603434c49b0_lpass_filter.pdf"
+    },
+    {
+      "ref": "Princeton, Sedgewick & Wayne, Algorithms 4e BinarySearch",
+      "url": "https://algs4.cs.princeton.edu/code/edu/princeton/cs/algs4/BinarySearch.java.html"
+    },
+    {
+      "ref": "Microchip EUSART/AUSART UART 8N1",
+      "url": "https://developerhelp.microchip.com/xwiki/bin/view/products/mcu-mpu/8-bit-pic/peripherals/eusart-ausart/"
+    },
+    {
+      "ref": "Microchip SPI Introduction",
+      "url": "https://developerhelp.microchip.com/xwiki/bin/view/applications/SPI/"
+    },
+    {
+      "ref": "NXP UM10204 I2C-bus specification",
+      "url": "https://www.nxp.com/docs/en/user-guide/UM10204.pdf"
+    },
+    {
+      "ref": "CiA CAN CC arbitration",
+      "url": "https://can-cia.org/can-knowledge/can-cc"
+    },
+    {
+      "ref": "CiA high-speed CAN transmission",
+      "url": "https://www.can-cia.org/can-knowledge/can-hs-transmission"
+    }
+  ],
+  "checks": {
+    "EP004": {
+      "seed": 21,
+      "samples": 61,
+      "61 estimates and covariances independent information form": "PASS",
+      "gain_first": 0.7372262773722628,
+      "z_first": 5.215264044802349,
+      "state_first": 4.633150865146257,
+      "cov_first": 0.2654014598540146,
+      "rmse_sensor": 0.5794308856164687,
+      "rmse_filter": 0.1482349989298052,
+      "P_steady": 0.055207972893961475,
+      "scope": "Synthetic constant truth=5 m; filtered with random-walk model Q=.01; no hardware."
+    },
+    "EP005": {
+      "fs_hz": 12.0,
+      "Nyquist_hz": 6.0,
+      "13_samples_alias_max_abs_error": 1.0044579675554649e-14,
+      "alias_15_hz": 3.0,
+      "fold_grid_721": "PASS",
+      "RC_f_c_hz": 4.0,
+      "RC_gain": 0.7071067811865476,
+      "phase_deg": -45.0,
+      "RC_gain_15_hz": 0.25766265056033233,
+      "scope": "phase-zero sines; ideal sampling vs nonideal real RC response; impedance divider check."
+    },
+    "EP006": {
+      "index": 14,
+      "history": [
+        [
+          0,
+          15,
+          7
+        ],
+        [
+          8,
+          15,
+          11
+        ],
+        [
+          12,
+          15,
+          13
+        ],
+        [
+          14,
+          15,
+          14
+        ]
+      ],
+      "exhaustive_cases": 17028,
+      "worstcase_inspections": [
+        5,
+        11,
+        20
+      ]
+    },
+    "CS011": {
+      "UART": {
+        "LSB_data": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "frame": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "rate_bytes_per_second": 960
+      },
+      "SPI": {
+        "sampled_bits": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "rises": [
+          321,
+          474,
+          627,
+          780
+        ],
+        "falls": [
+          397,
+          550,
+          703,
+          856
+        ],
+        "CS_release": 898,
+        "CPOL": 0,
+        "CPHA": 0,
+        "last_fall_before_CS_release": "PASS"
+      },
+      "I2C": {
+        "source_topology": "SDA/SCL, pull-up each to VDD; 3 devices; SENSOR0x48,EEPROM0x50; no bridge at crossing without dot; ground omitted per diagram. Framing START, 7-bit address,W=0,ACK,data+ACK,STOP; SDA stable high SCL except START/STOP. Visual check, not hardware test."
+      },
+      "CAN": {
+        "IDs": [
+          "0x120",
+          "0x128"
+        ],
+        "bits": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "first_diff_index_MSB": 7,
+        "bit": 3,
+        "winner": "0x120",
+        "termination": "120Ω each of two physical ends of high-speed pair; 3 transceiver nodes; no hardware test"
+      }
+    }
+  },
+  "files": {
+    "videos/EP004.mp4": {
+      "sha256": "dea33f922c776e2c1195ed44a886e6ee43c993d4c8ad97b152f15c8f27060360",
+      "bytes": 807797,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "616"
+          }
+        ],
+        "format": {
+          "duration": "25.666667",
+          "size": "807797"
+        }
+      },
+      "decode": "PASS"
+    },
+    "videos/EP005.mp4": {
+      "sha256": "d76d2036849512913b522a6c5a29aabee97db52c4cb55e58b9d4edd95ef09420",
+      "bytes": 992399,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "581"
+          }
+        ],
+        "format": {
+          "duration": "24.208333",
+          "size": "992399"
+        }
+      },
+      "decode": "PASS"
+    },
+    "videos/EP006.mp4": {
+      "sha256": "4d602c3cda0611105707a413de993327bf5d76369bc4601f03c52f0a2c465e28",
+      "bytes": 1091202,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "484"
+          }
+        ],
+        "format": {
+          "duration": "20.166667",
+          "size": "1091202"
+        }
+      },
+      "decode": "PASS"
+    },
+    "CS011/CS011_01.png": {
+      "sha256": "43dce2a43f06ad27630609470e84da885b1af44a5516ba019ee099fee19c0354",
+      "bytes": 96006,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS011/CS011_02.png": {
+      "sha256": "8899dcb8e16f352ba71c28c8a13fdbb2045d6f3395d30ae5bf69f905405d4141",
+      "bytes": 88772,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS011/CS011_03.png": {
+      "sha256": "329b75cc04591b4d4878f67d0f2082c73b8133e2a671399851db09bb334f52ed",
+      "bytes": 115778,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS011/CS011_04.png": {
+      "sha256": "981c5c52d04fd90f240114a8a5e307786fdbd0076c46c9c76b2dc2111bcab27a",
+      "bytes": 101993,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "models.py": {
+      "sha256": "96f2b3f9ba6834150d477594aaa879d436d7c8a179c73655d6f28083f36f2af9",
+      "bytes": 1303
+    },
+    "estimacion_v3.py": {
+      "sha256": "d3a7c0852fb7c9d012038926e5d6758bd38b6e301895e74e7b4b8b224c033a0a",
+      "bytes": 16270
+    },
+    "cs011.py": {
+      "sha256": "f2262a4d83cd174d919120522a9449b779d74c7e562296967c094d0167509d5e",
+      "bytes": 9863
+    },
+    "qa_estimacion_v3.py": {
+      "sha256": "4846e12b24d623d100aef7ad0e92a9f20ec02f0ca502a8cfdb174ac0b26202b5",
+      "bytes": 9466
+    }
+  }
+}

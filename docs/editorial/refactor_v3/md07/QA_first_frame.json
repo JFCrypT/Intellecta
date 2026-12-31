@@ -1,0 +1,31 @@
+{
+  "EP118": {
+    "visible_grid_cells": 35,
+    "expected": 35,
+    "status": "PASS"
+  },
+  "EP119": {
+    "bars": [
+      {
+        "total": 84,
+        "groups": 7,
+        "vertical_boundaries": 8,
+        "expected": 8
+      },
+      {
+        "total": 60,
+        "groups": 5,
+        "vertical_boundaries": 6,
+        "expected": 6
+      }
+    ],
+    "status": "PASS"
+  },
+  "EP120": {
+    "outline_sides": 4,
+    "first_quotient_cut_visible": true,
+    "dashed_line_samples": 29,
+    "total_samples": 29,
+    "status": "PASS"
+  }
+}
