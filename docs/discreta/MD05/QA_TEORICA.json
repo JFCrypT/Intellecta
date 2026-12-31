@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "course": "Clase 3 pp. 28–62, nomenclatura de árbores completos/balanceados explicitada",
+  "sources": [
+    "Diestel Graph Theory 6e, §1.5 https://www.math.uni-hamburg.de/home/diestel/books/graph.theory/preview/Ch1.pdf",
+    "MIT Mathematics for CS §12.11",
+    "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.traversal.breadth_first_search.bfs_edges.html",
+    "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.traversal.depth_first_search.dfs_edges.html"
+  ],
+  "checks": [
+    "connected acyclic n−1",
+    "forest after cut",
+    "unique cycle after edge",
+    "root height2 leaves4",
+    "m-ary formulas",
+    "BFS DFS independent traversal",
+    "binary pre/in/post-order exact"
+  ],
+  "notes": [
+    "Curso denomina completo al árbol lleno (m o 0 hijos); no confundir con definiciones de complete binary tree en ingeniería de software.",
+    "Balanceado hojas en h,h−1 es convención de clase; no equivale a condición AVL.",
+    "BFS/DFS graph order depends adjacency. Complexity excludes sorting."
+  ]
+}
