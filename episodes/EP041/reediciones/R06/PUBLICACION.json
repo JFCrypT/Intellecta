@@ -6,8 +6,13 @@
   "plan_base": false,
   "platforms": {
     "instagram": {
-      "status": "pending_rank_10",
-      "note": "Reutilizar exactamente este maestro cuando corresponda al ranking IG."
+      "status": "published_verified",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/DhmJWpnPVyn/",
+      "verified_ART": "2026-12-30 23:24",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; cuadrícula perfil cotejada",
+      "ai_label": true,
+      "caption": "¿Una matriz es necesariamente un tensor? Del escalar al arreglo de tres índices: producto diádico, contracción por capas y cambio de base de las componentes en mecánica. Dos ejemplos reproducibles en Python y Octave. ¿Dónde te encontraste con tensores por primera vez? Guardalo para repasar.\n\nMúsica: Futility Belt — iamoneabe (CC0).\n\n#Intellecta #Tensores #TensorAlgebra #AlgebraLineal #Matemáticas #MatematicaAplicada #Ingeniería #Python #NumPy #Octave"
     },
     "tiktok": {
       "status": "published_verified",
@@ -45,15 +50,17 @@
     "verified": true,
     "bytes": 5234849,
     "sha256": "be6dbbc694439e5855edf8f2996e610f1b1f19f75a98aed8ebf6d9225af83820",
-    "index_count": 142,
-    "index_sha256": "7038ef1c908539efb4457e7f6c75ef2e89ee4d531729b6da8d53f5a012d30e82"
+    "index_count": 156,
+    "index_sha256": "26a7db5c7c6d77cf4431142185541492e3b404e4afc33b9c2a4addb0e5ed9dd7",
+    "index_bytes": 118039
   },
   "counts": {
     "originals": 62,
     "original_target": 134,
-    "instagram_posts": 64,
-    "tiktok_posts": 64,
-    "instagram_reediciones": 1,
-    "tiktok_reediciones": 1
-  }
+    "instagram_posts": 73,
+    "tiktok_posts": 72,
+    "instagram_reediciones": 10,
+    "tiktok_reediciones": 9
+  },
+  "next": "TikTok EP013-R06 Hipótesis de Riemann, último destino"
 }
