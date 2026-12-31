@@ -1,0 +1,258 @@
+{
+  "cycle": "MD04",
+  "episodes": {
+    "EP109": {
+      "video_sha256": "51f8b9dcfb55c4dae3360d33f64d6db66d97bea61eabdb6d5b450bd138a72672",
+      "frames": 207,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Cada conexión tiene un costo",
+          "frames": [
+            9,
+            22,
+            39
+          ],
+          "hashes": [
+            "2febd89929bf4bb7476b0cb596fb64854b7bd28373968e006d637f0dc61fbcec",
+            "4c3b18da6003cf1407e11d3187d27591f10c943fac4086ae6a71081d9aaeb994",
+            "e7e3c2f47c0be7350da2081e6b82faa1c2eac04bdffcbaa3b13a1c4f9c26440f"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Sumar los pesos",
+          "frames": [
+            49,
+            60,
+            72
+          ],
+          "hashes": [
+            "7c08eea5e8c7c8c61739296b3b3e65c054e4cbad6854cfbdcdeb9470e5155c9b",
+            "37a3d05d7afef7d6d3dcb5ce2d6ed1a9e1456d9323c162bde182caae198bebaf",
+            "37757705e9fe4f7edc8c2f07097d73d497ba60fc6aad7fc98874207aebd50deb"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Dos rutas, costos diferentes",
+          "frames": [
+            87,
+            106,
+            129
+          ],
+          "hashes": [
+            "046fb9011a359d38456e5401f29cfb06af9e3af8aacc095c1f7347569ab2dd3d",
+            "88a51106c8bc02a4c61d90f1f43931d607df15b3c8aa63e420c99b54e1951c24",
+            "223ad9fa12d344bf4c5b282b047b130d5c7a08afb7a4a3e3e67a33c4f5e2c3e7"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "¿Qué respuesta buscamos?",
+          "frames": [
+            143,
+            156,
+            171
+          ],
+          "hashes": [
+            "4a2cd8aef89972c4382bc94b8ac5ed90a8c1252a7c853687f94961cb7c21a175",
+            "b1721dc71b3087abaa90097d4d395dfcf529b8329b0be29c84adccb7c9440f6f",
+            "e89d103e871da9dad0fe0421893af630cb5655ca7ab0428f79cbc35902a6a5e0"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "La condición importante",
+          "frames": [
+            181,
+            192,
+            204
+          ],
+          "hashes": [
+            "7bda28458fc446b25777f2b3a3039ae5ea2efbd9a16fe061c9044d5ce22ab55e",
+            "a592d9c5d38dc17dfd6b6c37d75a506350ca208af5062f13ac68249cc3e33cf2",
+            "a6921d214487782af6136717ee9b2d471eb7636f327e9a856cc6d7a1e6b3c848"
+          ]
+        }
+      ],
+      "hook": "¿El camino con menos conexiones siempre es el más barato?",
+      "question": "¿Cómo cambia la búsqueda cuando cada arista cuesta algo?",
+      "rehook": "Dos saltos cuestan más que cuatro: veamos los números.",
+      "cover_sha256": "e0651c11c7b9f0c849083b9fe6eac243442a6d64787e0d6168a1850690ba2f06"
+    },
+    "EP110": {
+      "video_sha256": "d75f4457f1a470b4d78058466eb7e10ea15bcb0b3e3087fb27ffcf7a2c6b3437",
+      "frames": 466,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Inicializar distancias",
+          "frames": [
+            12,
+            30,
+            52
+          ],
+          "hashes": [
+            "28034dda7a5aa4e9d2eba8b4d6676ad0b1779772f11fbe0fa023482ee8304949",
+            "a74b48bdb5163614dbae73add2543fba382bbe370d127f062b5ee5332f73e019",
+            "52f14e297c2bd16dc04c14d846f5fc59f4db7bcdf8d4cc8e82ed6ed5dfc1ed8e"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Relajación",
+          "frames": [
+            74,
+            101,
+            132
+          ],
+          "hashes": [
+            "2c1836ac0c9026fc0de401b63fc1cf6a76cf4a551b0fea992dbcc1523d5e9dc7",
+            "00b93138630c3143464b936c902edb648ae8cf910772798ddd9761c0baf37b12",
+            "ba963b785c5b9de3df83c0f99c6cec240af3436bb813226d057a2091c2528d65"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Una mejora real",
+          "frames": [
+            159,
+            190,
+            227
+          ],
+          "hashes": [
+            "d4acb03c4e72fae4a7e7cf8338e26d90a76155c24d845e49b9b0a7d284aede53",
+            "825ecd6697b3d24cc40a58a4aee8b4ebb64233e1c802978fb334b6a854c7e5e5",
+            "a2616da0e311b63f35f32630a3be6bd1e81fa58f9e4a258c985cc343a9331c3b"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "El algoritmo sigue",
+          "frames": [
+            259,
+            295,
+            338
+          ],
+          "hashes": [
+            "ca5b2d6360ca788e23d3428724784b7ec0a7579ada2317e8f463c22b77890b06",
+            "72a82bc20786f4bb65522c529fb0e9a8f104315643629db1fae91255b75d3358",
+            "2cc149d1db47064015140fb428f0a0f9d65279cb42feca13dd3597577ffa596b"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Distancias mínimas",
+          "frames": [
+            372,
+            410,
+            454
+          ],
+          "hashes": [
+            "60125fa52dd28503943ffa9a41fc09c29674629a616dab03ce5c6558283810a7",
+            "cd36944c0dd5603ee19d231cf3b8d81a5b2b0b1d0863a7f74338201cdf1552ba",
+            "cb8b2eb6a2d35883d2e3310ba94f6f499ec2b2376032c65883adc1bb6dabe3e3"
+          ]
+        }
+      ],
+      "hook": "¿Cómo encuentra un algoritmo la ruta más barata sin probarlas todas?",
+      "question": "¿Cómo se actualiza la distancia tentativa en Dijkstra?",
+      "rehook": "El vecino más barato se confirma y puede mejorar todos los demás.",
+      "cover_sha256": "79393db12d148c965c8be23623d1591dd18acc9b0d82c9b7dda9209e202d5b4d"
+    },
+    "EP111": {
+      "video_sha256": "2e771151a0c6d7fde063c61ae47cd2790c06acd912fa8d3ff40af48b0c7919b3",
+      "frames": 366,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Distancias y predecesores",
+          "frames": [
+            19,
+            48,
+            84
+          ],
+          "hashes": [
+            "e4c582d27c2ecf4fe60dc3843b9eb6db316f9773c1407deef61c084129153ded",
+            "146f63c91517d5ad72c07120fcf3e15f9d3bfa743db0f27b761f11414fd4a444",
+            "c9c09ac8d680877730fa82666c1e249b49e11eafce0fa0c44e7afd0c90bbdbc1"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Seguimos E hacia atrás",
+          "frames": [
+            103,
+            118,
+            136
+          ],
+          "hashes": [
+            "49de7cf73dabcc0940dfe088daf5072dd6805b92066ff1940f066e7c88a81cbf",
+            "df085bc86b3d42cfd8353fc76af140f3c6221c80fa88b0c95cb98a13e7e4798c",
+            "e996f6ca82cf7018417229be7e7a262cfe0b756b27ed95b6231678917f0ee3d9"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Invertimos la secuencia",
+          "frames": [
+            151,
+            166,
+            184
+          ],
+          "hashes": [
+            "a70d8ceb7609f5cca2d20c6f33a192e781b34d9751f48a68cf2382cb74895766",
+            "ce37d5ab256cacab2095a67d0d633a1524da7157537936af0b52aebff4eac114",
+            "07303e3966b7b37d7f44e73b8aa8554fb969fc68ef8c34250b4bc1646821b6e7"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Comprobación del camino",
+          "frames": [
+            201,
+            220,
+            243
+          ],
+          "hashes": [
+            "94d2c8cfa6be057ffc364d6ada7c0cff15cbbf10eb947be4b5f4613b2b874b14",
+            "bae844779b33c305437bf1c817147f0a68710dcf75a6e8bd8716ed9b2749030f",
+            "3a41d8168df391c48f342eef8decc84f2924291e9b65f1f925c8b2d06153dee3"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "No confundir con árbol mínimo",
+          "frames": [
+            272,
+            310,
+            354
+          ],
+          "hashes": [
+            "35487d615b208875bc1394bbf7bd8271d3e73e08fb4bccb84f2234530cd54162",
+            "d88305e0d958779c653fe4cb627f682476f36332a2b4e86669e3d764ca273911",
+            "63c3b7bd6a9e73b778bdd58a83042ca82aa025d0a7066dd2906ffd3cbea71fef"
+          ]
+        }
+      ],
+      "hook": "Saber que el costo es siete no te dice por dónde ir.",
+      "question": "¿Cómo reconstruimos el camino óptimo?",
+      "rehook": "Leé los predecesores al revés y aparece la ruta completa.",
+      "cover_sha256": "379e178dc7556d73b797defbc8eb7d2394db29193f296a40977ad26b80d523a2"
+    }
+  },
+  "cheat": {
+    "CS040_01.png": "84c07815a862c3f40d82ac12d574e1ae606525d52b005e4a851853dcda446c7f",
+    "CS040_02.png": "3ed83bcc6d3f88bbe36fb8cb894b19842b90958ca52ce2321ceb909831f42ac3",
+    "CS040_03.png": "4ddc251cf14119e3e6d7609937c8e80c03725059083b41816f2b27b1166821f8",
+    "CS040_04.png": "0c8263c732f4d7687a6bcc4461f119ea97da9f2ea92594170c912ffa5288350d"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "18927c8566649b41d0dbb094ebc39f1cdada703ae86ef57362bad13c18ddda77",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "15 completed scene frames and four cheat sheets, weights and labels, staged relaxations and distances match independent algorithm, actual negative edge counterexample and predecessor traversal.",
+    "caution": "Final audiovisual QA pending approval."
+  }
+}
