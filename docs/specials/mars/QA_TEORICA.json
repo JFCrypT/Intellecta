@@ -1,0 +1,40 @@
+{
+  "status": "PASS theory and independent numerical checks; preliminary only",
+  "distance_minutes": [
+    3.035433266303184,
+    22.24872514971674
+  ],
+  "one_way_min": 18,
+  "RTT_min": 36,
+  "final_ACK_arrival_min": 54,
+  "bdp_bits": 2160000000,
+  "bdp_decimal_MB": 270,
+  "orbit_coordinates": [
+    [
+      -0.05109916402725543,
+      1.124398672258419,
+      1.3400061571721302
+    ],
+    [
+      1.703916191259406,
+      0.2564469729770209,
+      0.30562160135527494
+    ]
+  ],
+  "checks": [
+    "NASA distance/light-time bounds",
+    "TCP ideal handshake times",
+    "BDP and decimal units",
+    "inclined circular 3D orbit radius and variation in X,Y,Z"
+  ],
+  "sources": [
+    "https://science.nasa.gov/mars/mars-relay-network/",
+    "https://www.nasa.gov/solar-system/whats-mars-solar-conjunction-and-why-does-it-matter/",
+    "https://www.rfc-editor.org/rfc/rfc9293.html",
+    "https://www.rfc-editor.org/rfc/rfc2488.html",
+    "https://www.rfc-editor.org/rfc/rfc6298.html",
+    "https://www.rfc-editor.org/rfc/rfc9171.html",
+    "https://www.rfc-editor.org/rfc/rfc9174.html",
+    "https://www.nasa.gov/communicating-with-missions/delay-disruption-tolerant-networking/"
+  ]
+}

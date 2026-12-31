@@ -44,3 +44,8 @@ Este archivo contiene **solo las instrucciones activas para cualquier agente**. 
 ## Documentos
 [README](README.md): proyecto · [Decisiones vigentes](docs/DECISIONES.md): reglas del propietario · [Operación](docs/OPERACION.md): ejecución/QA · [Arquitectura](docs/ARQUITECTURA.md): diseño · [Estado](docs/ESTADO.md): corte actual · [Bitácora](docs/BITACORA.md): historia · [Publicaciones](docs/PUBLICACIONES.md): recibos · [Catálogo musical](docs/MUSICA_SYNTHWAVE.md): inventario y offsets.
 El historial previo se preserva en [Git](https://github.com/JFCrypT/Intellecta/tree/8827ebce3caeedecdf13cb4aa21d465ce337e313) y Bitácora; no copiarlo aquí ni aplicarlo en conflicto con una decisión posterior.
+
+
+## Especiales espontáneos (mandato 31/12/2026)
+
+Cuando José propone un Especial, tiene prioridad inmediata sobre producción y publicaciones regulares, que se pausan de forma reversible. IDs ES independientes. El Especial pasa por guion, Manim dinámico 3D cuando aporte, QA teórica y visual, aprobación explícita, QA audiovisual final, publicación espejo verificada y archivo en Drive; luego retomar secuencia regular sin perder piezas. Estado, reglas y registro en [Especiales](docs/specials/README.md).

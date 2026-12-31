@@ -327,3 +327,9 @@ Al finalizar los 134 lugares del plan (incluido EP046 TinyML v1.1 aprobado), inf
 **27/12 08:23 AR:** EP060 v1.1 retenido por solicitud de incorporación de esfera de Bloch. No publicar hasta aprobación visual y QA final de la revisión. Se conserva orden cuántica→ICS y horarios objetivo condicionados al cierre anterior, sin saltos ni publicaciones duplicadas.
 
 **27/12 08:41 AR:** José solicitó revisión de subíndices de claves en PQC y pirámide Purdue triangular tradicional en EP025. No publicar EP025 v3.0 mientras se prepara y aprueba revisión. EP063 pendiente aprobación; horarios objetivos sujetos a QA.
+
+
+## Especiales espontáneos (mandato 31/12/2026)
+
+Cuando José propone un Especial, tiene prioridad inmediata sobre producción y publicaciones regulares, que se pausan de forma reversible. IDs ES independientes. El Especial pasa por guion, Manim dinámico 3D cuando aporte, QA teórica y visual, aprobación explícita, QA audiovisual final, publicación espejo verificada y archivo en Drive; luego retomar secuencia regular sin perder piezas. Estado, reglas y registro en [Especiales](specials/README.md).
+ES001 Marte: propuesta v1.0 entregada 31/12, pendiente de aprobación. El itinerario regular conserva sus piezas; pausa temporal hasta cierre del Especial o instrucción expresa.

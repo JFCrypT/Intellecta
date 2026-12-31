@@ -78,3 +78,9 @@
 - Prioritarios v1.1 aprobados el 28/12 00:40 AR; revisión posterior por pieza. CS029–036 reserva validada, EP074 QA audiovisual PASS, respaldo privado íntegro y cierre autorizado. EP046 TinyML v1.1 aprobada, QA teórica PASS, audiovisual pendiente.
 
 Solo grabaciones synthwave instrumentales existentes y autorizadas; comprobar corte, título, autor, licencia, archivo y reserva. No música inventada, no Buffer ni servicios pagos. Fichas silenciosas, portada inicial exacta; EP052 preservado por decisión expresa. [Operación](OPERACION.md) · [Música](MUSICA_SYNTHWAVE.md) · [Catálogo](CATALOGO.md).
+
+
+## Especiales espontáneos (mandato 31/12/2026)
+
+Cuando José propone un Especial, tiene prioridad inmediata sobre producción y publicaciones regulares, que se pausan de forma reversible. IDs ES independientes. El Especial pasa por guion, Manim dinámico 3D cuando aporte, QA teórica y visual, aprobación explícita, QA audiovisual final, publicación espejo verificada y archivo en Drive; luego retomar secuencia regular sin perder piezas. Estado, reglas y registro en [Especiales](specials/README.md).
+ES001 Marte: propuesta v1.0 entregada 31/12, pendiente de aprobación. El itinerario regular conserva sus piezas; pausa temporal hasta cierre del Especial o instrucción expresa.
