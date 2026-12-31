@@ -1,7 +1,7 @@
 {
   "id": "ES001",
   "version": "v1.0",
-  "status": "QA PASS, upload to Instagram submitted, TikTok composer ready; public confirmation outstanding",
+  "status": "QA PASS; published on Instagram and TikTok, verified; archived in owner private Drive; see PUBLICACION.json",
   "video": {
     "sha256": "23cc8d12241c54f25fcca3d357525a1840de5751068ec1dacf5e514150472a1e",
     "bytes": 4999676,
@@ -18,5 +18,6 @@
     "first_frame": true
   },
   "QA": "QA_FINAL_ES001.json",
-  "caption": "CAPTION.txt"
+  "caption": "CAPTION.txt",
+  "publication": "PUBLICACION.json"
 }
