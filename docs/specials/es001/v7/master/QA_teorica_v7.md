@@ -1,0 +1,8 @@
+# ES001 v7, fidelidad teórica
+Guion íntegro 212 palabras aprobado 31/12/2026 16:30:21 ART. La voz determina la duración, no al revés. Se mantiene el encadenamiento causal dado y se vuelve al mensaje inicial.
+- NASA https://science.nasa.gov/mars/mars-relay-network/: aproximadamente 3–22,4 min por tramo, distancia variable. 18 min supone distancia 323775854,64 km a c=299792,458 km/s. Es ejemplo, no valor fijo o medido. Modelo visual y tiempo esquemáticos.
+- RFC 9293 §3.5 https://www.rfc-editor.org/rfc/rfc9293.html: SYN, SYN-ACK, ACK. 18/36/54 min ideales suponiendo propagación simétrica y despreciando otros retardos y pérdidas. Tierra ESTABLISHED a 36, Marte a 54.
+- RFC 2488 §2 https://www.rfc-editor.org/rfc/rfc2488.html: tasa distinta no altera tiempo propagación primer bit; BDP 1000000×2160÷8=270000000 bytes (MB decimales), ideal cantidad sin confirmar para aprovechar capacidad. No tamaño universal de ventana.
+- NASA DTN https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/ y RFC 9171 https://www.rfc-editor.org/rfc/rfc9171.html: almacenar y reenviar cuando contacto disponible. El caso es oclusión orbital local de Marte, no eliminar conjunción solar; inclinación 45°, trayecto XYZ y línea directa bloqueada/despejada según posición, modelo ilustrativo.
+- RFC 9174 https://www.rfc-editor.org/rfc/rfc9174.html: BPv7 puede utilizar TCPCLv4 sobre TCP en tramos adecuados. TCP no prohibido; DTN no garantiza entrega ni reduce retardo físico.
+Fuente primaria y auditoría v6 archivadas. Calculo independiente reejecutado en QA_calculos.json. Ninguna nueva afirmación no verificada.
