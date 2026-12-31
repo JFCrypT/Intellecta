@@ -1,5 +1,7 @@
 # Especiales Intellecta
 
+**31/12/2026 16:17 ART — PAUSA EDITORIAL:** Se retiró ES001 v6r3 de Instagram y TikTok por rechazo de la narración fragmentada, pese a la mejora visual. 73 publicaciones en cada red, históricos y máster privado intactos. ES002 y ES003 no publicados; producción pausada. No reanudar publicación regular ni Especiales hasta revisar guion narrativo continuo y obtener aprobación explícita del máster narrado completo. La aprobación visual no autoriza un guion diferente o una locución fragmentada.
+
 **16:12 ART — ES001 v6r3 publicado y verificado en ambas redes.** Master QA PASS, 53,96 s, voz Orpheus, Eyeless CC0, portada inicial, diez hashtags; 74/74 publicaciones. [Recibo](es001/v6/master/PUBLICACION.json). ES002 y ES003 siguen en producción.
 
 **31/12/2026 15:42 ART — aprobación conjunta exacta.** Las tres versiones completas (ES001 v6r3, ES002 v6 y ES003 v7) quedaron aprobadas para cerrar másteres con voz, synthwave existente autorizada, subtítulos y QA audiovisual. Publicación espejo inmediata tras QA PASS, sin publicaciones regulares hoy.
@@ -22,9 +24,9 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 
 | ID | Título | Estado | Propuesta / QA |
 |---|---|---|---|
-| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | v6r3 máster QA PASS, 53,96 s; publicado y verificado en espejo | [Guion](es001/v6/GUION.md), [QA](es001/v6/QA_teorica.md) |
-| ES002 | Paradoja del cumpleaños | v6 completo, 44,96 s; QA y apertura exacta PASS, aprobado; máster en producción | [Guion y QA](es002/v6/GUION_QA_ES002_v6.md) |
-| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v7 completo, 51,04 s; ejemplo familiar, 53 controles PASS, aprobado; máster en producción | [Guion](es003/v7/GUION_ES003_v7.md), [QA visual](es003/v7/qa/QA_VISUAL.md) |
+| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | v6r3 retirado de ambas redes; revisión narrativa pendiente | [Guion](es001/v6/GUION.md), [QA](es001/v6/QA_teorica.md) |
+| ES002 | Paradoja del cumpleaños | v6 completo, 44,96 s; QA y apertura exacta PASS, aprobado visualmente; producción pausada, nuevo guion pendiente | [Guion y QA](es002/v6/GUION_QA_ES002_v6.md) |
+| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v7 completo, 51,04 s; ejemplo familiar, 53 controles PASS, aprobado visualmente; producción pausada, nuevo guion pendiente | [Guion](es003/v7/GUION_ES003_v7.md), [QA visual](es003/v7/qa/QA_VISUAL.md) |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 

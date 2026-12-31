@@ -1,3 +1,5 @@
+**31/12/2026 16:17 ART — ES001 v6r3 retirado por decisión editorial:** eliminado de Instagram Dhn8rZSC0lk y TikTok 7725547771968703751; 73/73 verificadas tras recarga. Máster, QA y respaldo privado conservados. No reenviar; [recibo histórico actualizado](specials/es001/v6/master/PUBLICACION.json).
+
 **31/12/2026 16:12 ART — ES001 v6r3, TCP/IP en Marte:** [Instagram](https://www.instagram.com/intellecta.knowledge/reel/Dhn8rZSC0lk/) · [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7725547771968703751) · [recibo de publicación](specials/es001/v6/master/PUBLICACION.json). Máster QA PASS, 53,96 s, portada fotograma inicial, diez hashtags, 74/74 publicaciones verificadas. No reenviar ni confundir con versión retirada anterior.
 
 # Publicaciones verificadas de Intellecta

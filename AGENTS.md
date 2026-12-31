@@ -63,3 +63,8 @@ El historial previo se preserva en [Git](https://github.com/JFCrypT/Intellecta/t
 ## Especiales espontáneos (mandato 31/12/2026)
 
 Cuando José propone un Especial, tiene prioridad inmediata sobre producción y publicaciones regulares, que se pausan de forma reversible. IDs ES independientes. El Especial pasa por guion, Manim dinámico 3D cuando aporte, QA teórica y visual, aprobación explícita, QA audiovisual final, publicación espejo verificada y archivo en Drive; luego retomar secuencia regular sin perder piezas. Estado, reglas y registro en [Especiales](docs/specials/README.md).
+
+
+## Filtro editorial de continuidad narrativa — 31/12/2026 16:15 ART
+
+Pausa vigente por rechazo de guion narrado ES001 v6r3. No publicar ni completar una locución o un máster sin resolver el hilo conductor. Diseñar y leer primero el guion completo en voz alta como relato único: una pregunta conductora real, premisa, transición causal entre cada idea, regancho que surge de la misma pregunta y cierre que la responde. Los límites de escenas se ajustan al guion; no trocear una explicación en frases aisladas para encajar unos segundos. El recorte de voz no puede eliminar conectores, supuestos ni definiciones esenciales. El QA de transcripción y teoría no sustituye la evaluación narrativa, prosodia, sincronización semántica ni comprensión del conjunto. Mostrar guion narrativo y luego máster narrado audiovisual íntegro; exigir aprobación explícita de esa versión antes de publicar. Mantener rigor teórico, visual dinámico/3D cuando corresponda, Manim, voz Orpheus y música synthwave existente autorizada. Conservar archivos privados; ES001 v6r3 retirado de ambas plataformas y no republicable. ES002/003 no publicados, pausa también para ciclos regulares hasta nueva instrucción.
