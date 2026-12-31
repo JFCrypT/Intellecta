@@ -1,0 +1,79 @@
+{
+  "id": "EP058-R06",
+  "original": "EP058",
+  "title": "Jacobiano y espacio de estados",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "not_selected_independent_ranking"
+    },
+    "tiktok": {
+      "status": "published_verified",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725277473004342548",
+      "verified_ART": "2026-12-30 22:43",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; miniatura Studio cotejada",
+      "ai_label": true,
+      "caption": "¿Cómo podemos aproximar una dinámica no lineal con un modelo en espacio de estados? Calculamos los jacobianos cerca del equilibrio, construimos A, B, C y D y comparamos el plano tangente con la superficie no lineal. El residuo de la segunda ecuación es −(Δx₁)². Es una aproximación local, no una identidad global. ¿Qué pasa con el error si duplicás la perturbación del primer estado? Guardalo para practicar.\n\nMúsica: Eyeless (Retrowave) — Never Sleep (CC0 1.0); Good Ending - Diamond Dust — NBJDLukasAbsolute (CC0 1.0).\n\n#Intellecta #Linealizacion #Jacobiano #EspacioDeEstados #TeoriaDeControl #SistemasDinamicos #AlgebraLineal #MatematicaAplicada #Ingenieria #Manim"
+    }
+  },
+  "qa": {
+    "theory": "PASS 603 identidades perturbacionales exactas y 601 muestras RK45/DOP853 en cada dinámica; ẋ₁=x₂, ẋ₂=−x₁²−2x₂+u; x₀=(1,0), u₀=1, A=[[0,1],[-2,-2]], B=[0,1]ᵀ, C=[1,0], D=0; residuo exacto −(Δx₁)². Berkeley EE221A, Ogata 5ª ed., Caltech Biomolecular Feedback Systems. Se conserva el modelo original.",
+    "visual": "PASS 2160 fotogramas decodificados, cinco escenas Manim, 25 muestras y cuatro cuadros críticos; superficie real 3D, plano tangente y trayectorias. Sin blancos o títulos erróneos.",
+    "audio": "PASS 14/14 locuciones AAC finales tras retoma, pico 0.8023, máximo 17.66 cps; mezcla 24 dB.",
+    "editorial": "PASS tema original, pregunta conductora y regancho, CTA, diez etiquetas, créditos, IA activa.",
+    "duration_s": 72,
+    "sha256": "3e31244ff9cdf884860466d242a42b8f441b33baab1b222590e166fef85bd93d",
+    "bytes": 4268882,
+    "cover_sha256": "d60856e5857e242cf215edbbc5f6ab0fd7be2cd8814e35962f04b4af001ac3d8"
+  },
+  "music": {
+    "mode": "dos grabaciones existentes CC0 locales, sin composición",
+    "tracks": [
+      {
+        "title": "Eyeless (Retrowave)",
+        "author": "Never Sleep",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/eyeless-retrowave",
+        "interval_s": [
+          160,
+          192.083333
+        ],
+        "verified": "4/4 ventanas CLAP positivas mínimo 3.69658"
+      },
+      {
+        "title": "Good Ending - Diamond Dust",
+        "author": "NBJDLukasAbsolute",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/good-ending-diamond-dust",
+        "interval_s": [
+          20,
+          60.416667
+        ],
+        "verified": "5/5 ventanas CLAP positivas mínimo 0.420722"
+      }
+    ],
+    "crossfade_s": 0.5,
+    "transition_center_s": 31.833333,
+    "mix_db": 24,
+    "verified": "cortes autorizados locales sin solapamiento con otros episodios; diagnóstico automático, no escucha humana"
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 4268882,
+    "sha256": "3e31244ff9cdf884860466d242a42b8f441b33baab1b222590e166fef85bd93d",
+    "index_count": 154,
+    "index_bytes": 113552,
+    "index_sha256": "fe3e920d83f177d33e8e439bd1a224f7de2ab677bf7fa249df9c0cecbb20f23c"
+  },
+  "counts": {
+    "instagram_public": 70,
+    "tiktok_public": 70,
+    "instagram_reeditions": 7,
+    "tiktok_reeditions": 7,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "Instagram EP012-R06 Birch–Swinnerton-Dyer (mismo máster ya verificado en TikTok)"
+}
