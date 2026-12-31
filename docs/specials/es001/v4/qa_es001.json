@@ -1,0 +1,48 @@
+{
+  "source_reported_min": [
+    3,
+    22.4
+  ],
+  "exact_from_reported_distance_min": [
+    3.035433266303184,
+    22.24872514971674
+  ],
+  "distances_km": [
+    54600000.0,
+    400200000.0
+  ],
+  "c_km_s": 299792.458,
+  "round_trip_s": 2160,
+  "handshake_seconds": [
+    1080,
+    2160,
+    3240
+  ],
+  "bdp_bits": 2160000000,
+  "bdp_bytes": 270000000,
+  "mb_decimal": 270.0,
+  "dtN_geometry": {
+    "radius": 1.45,
+    "orbit_radius": 2.32,
+    "inclination_deg": 45,
+    "xyz_span": [
+      4.64,
+      1.6404877323527902,
+      1.64048773235279
+    ],
+    "initial_earth_path_minradius": 2.220446049250313e-16,
+    "final_earth_path_minradius": 2.32
+  },
+  "status": "PASS",
+  "earth_example_rtt_s": 0.02,
+  "mars_example_rtt_s": 2160,
+  "mars_to_earth_rtt_ratio": 108000,
+  "bdp_visual_cells": 27,
+  "mb_per_cell": 10,
+  "solar_schema": {
+    "min_radius": 1.1641915199702308,
+    "sun_radius": 0.92,
+    "outer_ring_radius": 1.99,
+    "line_clear_of_disk": true
+  }
+}

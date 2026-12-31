@@ -1,0 +1,9 @@
+¿Mismo texto, dos respuestas distintas? ¿Cómo puede una red elegir «no» si «sí» tenía mayor probabilidad?
+
+Un recorrido visual por tokenización, embeddings, atención causal, conexiones residuales, LayerNorm, MLP y la distribución del siguiente token. La diferencia final no está en la entrada ni en los pesos: greedy elige el máximo y el muestreo puede elegir otro candidato.
+
+El cálculo es un modelo didáctico de seis tokens, una sola cabeza y un bloque post-norm; los pesos e IDs se eligieron a mano y no pertenecen a un LLM entrenado. Referencia conceptual: Vaswani et al., Attention Is All You Need (2017).
+
+#Intellecta #InteligenciaArtificial #LLM #Transformers #MachineLearning #DeepLearning #Atencion #Tokenizacion #Matematica #DivulgacionCientifica
+
+[Créditos de música: pendientes de aprobación y máster; no publicar esta marca.]
