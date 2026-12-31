@@ -84,3 +84,6 @@ Solo grabaciones synthwave instrumentales existentes y autorizadas; comprobar co
 
 Cuando José propone un Especial, tiene prioridad inmediata sobre producción y publicaciones regulares, que se pausan de forma reversible. IDs ES independientes. El Especial pasa por guion, Manim dinámico 3D cuando aporte, QA teórica y visual, aprobación explícita, QA audiovisual final, publicación espejo verificada y archivo en Drive; luego retomar secuencia regular sin perder piezas. Estado, reglas y registro en [Especiales](specials/README.md).
 ES001 Marte: propuesta v1.0 entregada 31/12, pendiente de aprobación. El itinerario regular conserva sus piezas; pausa temporal hasta cierre del Especial o instrucción expresa.
+
+
+**31/12/2026 01:58 ART — ES001 Especial Marte cerrado:** [registro](specials/README.md) · [QA](specials/mars/QA_FINAL_ES001.json) · [recibo](specials/mars/PUBLICACION.json). Publicación espejo confirmada IG 01:54 y TT 01:56, 74 publicaciones cada plataforma; 85,033 s, 2551 cuadros, 18/18 AAC y hash exacto en Drive privado (158 archivos, anteriores intactos). Se retoma Robótica aprobada y preproducción MD11–18; ES002 Paradoja del cumpleaños permanece exclusivamente en cola sin producir. Se mantiene calendario regular y no se comprimen ciclos.

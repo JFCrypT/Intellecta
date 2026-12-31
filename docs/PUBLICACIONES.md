@@ -254,3 +254,6 @@ MP4 de 80,37 s QA final PASS, entregado. Envío único 14:17 AR; [TikTok](https:
 
 
 **29/12/2026 09:04 AR — EP073 publicado y archivado, incidencia de portada pendiente:** [Instagram](https://www.instagram.com/intellecta.knowledge/reel/DhiB4FkwbHH/) 09:02, [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7724695301692394760) 09:03, Everyone tras revisión. Mismo maestro de 79,1667 s, mismo caption, QA final PASS, 6 escenas y 12/12 frases. Drive privado SHA/tamaño verificados (133/133). MBS ignoró cubierta explícita 00:00, muestra escena 2; TT cargó cubierta inicial y preview correcto, cotejo público bloqueado por CAPTCHA. José informado; no borrar ni renumerar, siguiente publicación condicionada a resolución. [Recibo](../episodes/EP073/PUBLICACION.json).
+
+
+**31/12/2026 01:58 ART — ES001 Especial Marte cerrado:** [registro](specials/README.md) · [QA](specials/mars/QA_FINAL_ES001.json) · [recibo](specials/mars/PUBLICACION.json). Publicación espejo confirmada IG 01:54 y TT 01:56, 74 publicaciones cada plataforma; 85,033 s, 2551 cuadros, 18/18 AAC y hash exacto en Drive privado (158 archivos, anteriores intactos). Se retoma Robótica aprobada y preproducción MD11–18; ES002 Paradoja del cumpleaños permanece exclusivamente en cola sin producir. Se mantiene calendario regular y no se comprimen ciclos.

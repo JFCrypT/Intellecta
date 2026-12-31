@@ -1,0 +1,16 @@
+{
+  "decoded_sha256_f32_mono": "01bdc7c871f10fbcd29b8087f138b0622938d997a442700fa461c51877228ed4",
+  "cc_decoded_mix": 0.9995717381163746,
+  "offset_samples_48khz": 0,
+  "duration_decoded_s": 85.03466666666667,
+  "target_duration_s": 85.03333333333333,
+  "peak_normalized_mono": 0.7966800332069397,
+  "decoded_stereo_peak": [
+    0.7944311499595642,
+    0.7989289164543152
+  ],
+  "downmix_note": "Arithmetic mean of stereo channels avoids +3 dB unnormalized FFmpeg mono downmix; measured stereo true peak -1.95 dBTP.",
+  "subtitle_max_cps": 17.704918032786903,
+  "cue_count": 18,
+  "status": "Technical PASS; transcript and perceptual adjudication separately required."
+}

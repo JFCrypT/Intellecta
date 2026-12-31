@@ -1,0 +1,149 @@
+{
+  "status": "PASS 18/18 selected WAV; semantic match, not literal WER; final AAC verification pending",
+  "cues": [
+    {
+      "cue": 1,
+      "expected": "Imaginá enviar un paquete a Marte y esperar casi cuarenta y cinco minutos para confirmar que llegó.",
+      "selected_ASR": "Imagina enviar un paquete a Marte y esperar casi 45 minutos para confirmar que llegó.",
+      "method": "small",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 2,
+      "expected": "¿Por qué el Internet terrestre no funciona igual allá?",
+      "selected_ASR": "¿Por qué el internet terrestre no funciona igual allá?",
+      "method": "small",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 3,
+      "expected": "La información viaja como máximo a la velocidad de la luz en el vacío.",
+      "selected_ASR": "La información viaja como máximo a la velocidad de la luz en el vacío.",
+      "method": "medium",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 4,
+      "expected": "Según la posición orbital, la señal tarda entre tres y veintidós minutos por tramo.",
+      "selected_ASR": "Según la posición orbital, la señal tarda entre 3 y 22 minutos por tramo.",
+      "method": "retake seed 1337, small",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 5,
+      "expected": "Te ce pe establece una conexión con tres mensajes: sin, sin ac, y ac.",
+      "selected_ASR": "TCP establece una conexión con tres mensajes, sin, sin AC y AC.",
+      "method": "medium",
+      "semantic_pass": true,
+      "note": "ACK is pronounced /ak/ and can be transcribed hack; numbers written as digits are equivalent."
+    },
+    {
+      "cue": 6,
+      "expected": "Si un tramo tarda dieciocho minutos, la Tierra recibe el segundo mensaje a los treinta y seis.",
+      "selected_ASR": "Si un tramo tarda 18 minutos, la Tierra recibe el segundo mensaje a los 36.",
+      "method": "medium",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 7,
+      "expected": "Marte recibe el último ac a los cincuenta y cuatro. Eso sin pérdidas ni procesamiento.",
+      "selected_ASR": "Marte recibe el último hack a los 54. Eso sin pérdidas ni procesamiento.",
+      "method": "medium",
+      "semantic_pass": true,
+      "note": "ACK is pronounced /ak/ and can be transcribed hack; numbers written as digits are equivalent."
+    },
+    {
+      "cue": 8,
+      "expected": "Y la distancia no es lo peor.",
+      "selected_ASR": "y la distancia no es lo peor.",
+      "method": "small",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 9,
+      "expected": "Durante la conjunción solar, el plasma del Sol puede degradar o interrumpir la comunicación.",
+      "selected_ASR": "Durante la conjunción solar, el plasma del Sol puede degradar o interrumpir la comunicación.",
+      "method": "medium",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 10,
+      "expected": "Los temporizadores, los reintentos y el control de congestión se vuelven problemáticos.",
+      "selected_ASR": "Los temporizadores, los reintentos y el control de congestión se vuelven problemáticos.",
+      "method": "retake seed 1337, small",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 11,
+      "expected": "Aunque aumentes el ancho de banda, no reducís la propagación.",
+      "selected_ASR": "Aunque aumentes el ancho de banda, no reducís la propagación.",
+      "method": "small",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 12,
+      "expected": "Con un megabit por segundo y treinta y seis minutos de ida y vuelta,",
+      "selected_ASR": "con un megabit por segundo y 36 minutos de ida y vuelta.",
+      "method": "small",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 13,
+      "expected": "El producto equivale a doscientos setenta millones de bytes.",
+      "selected_ASR": "el producto equivale a 270 millones de bytes.",
+      "method": "retake seed 42, small",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 14,
+      "expected": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones: de te ene.",
+      "selected_ASR": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones. DTN.",
+      "method": "medium",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 15,
+      "expected": "Un nodo puede almacenar un bándel hasta que haya otro contacto y reenviarlo.",
+      "selected_ASR": "Un nodo puede almacenar un bundle hasta que haya otro contacto y reenviarlo.",
+      "method": "medium",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 16,
+      "expected": "Mirá cómo un repetidor orbital conserva los datos y los transmite después.",
+      "selected_ASR": "Mira como un repetidor orbital conserva los datos y los transmite después.",
+      "method": "small",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 17,
+      "expected": "Te ce pe e i pe no están prohibidos en Marte: pueden servir en enlaces adecuados.",
+      "selected_ASR": "TCP e IP no están prohibidos en Marte, pueden servir en enlaces adecuados.",
+      "method": "medium",
+      "semantic_pass": true,
+      "note": ""
+    },
+    {
+      "cue": 18,
+      "expected": "Lo que cambia es la arquitectura para conectar planetas.",
+      "selected_ASR": "Lo que cambia es la arquitectura para conectar planetas.",
+      "method": "medium",
+      "semantic_pass": true,
+      "note": ""
+    }
+  ]
+}

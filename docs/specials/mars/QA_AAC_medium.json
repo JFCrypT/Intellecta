@@ -1,0 +1,46 @@
+{
+  "3": {
+    "expected": "La información viaja como máximo a la velocidad de la luz en el vacío.",
+    "actual": "la información viaja como máximo a la velocidad de la luz en el vacío."
+  },
+  "5": {
+    "expected": "Te ce pe establece una conexión con tres mensajes: sin, sin ac, y ac.",
+    "actual": "TCP establece una conexión con tres mensajes, sin, sin AC y AC."
+  },
+  "6": {
+    "expected": "Si un tramo tarda dieciocho minutos, la Tierra recibe el segundo mensaje a los treinta y seis.",
+    "actual": "Si un tema tarda 18 minutos, la Tierra recibe el segundo mensaje a los 36."
+  },
+  "7": {
+    "expected": "Marte recibe el último ac a los cincuenta y cuatro. Eso sin pérdidas ni procesamiento.",
+    "actual": "Marte recibe el último AK a los 54. Eso sin pérdidas ni procesamiento."
+  },
+  "9": {
+    "expected": "Durante la conjunción solar, el plasma del Sol puede degradar o interrumpir la comunicación.",
+    "actual": "Durante la conjunción solar, el plasma del Sol puede degradar o interrumpir la comunicación."
+  },
+  "13": {
+    "expected": "El producto equivale a doscientos setenta millones de bytes.",
+    "actual": "el producto equivale a 270 millones de bytes."
+  },
+  "14": {
+    "expected": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones: de te ene.",
+    "actual": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones. DTN."
+  },
+  "15": {
+    "expected": "Un nodo puede almacenar un bándel hasta que haya otro contacto y reenviarlo.",
+    "actual": "Un nodo puede almacenar un bundle hasta que haya otro contacto y reenviarlo."
+  },
+  "17": {
+    "expected": "Te ce pe e i pe no están prohibidos en Marte: pueden servir en enlaces adecuados.",
+    "actual": "TCP e IP no están prohibidos en Marte, pueden servir en enlaces adecuados."
+  },
+  "18": {
+    "expected": "Lo que cambia es la arquitectura para conectar planetas.",
+    "actual": "lo que cambia es la arquitectura para conectar planetas."
+  },
+  "16": {
+    "expected": "Mirá cómo un repetidor orbital conserva los datos y los transmite después.",
+    "actual": "Mirá cómo un reperidor orbital conserva los datos y los transmite después."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ES001",
+  "version": "v1.0",
+  "status": "QA PASS; published on Instagram and TikTok, verified; archived in owner private Drive; see PUBLICACION.json",
+  "video": {
+    "sha256": "23cc8d12241c54f25fcca3d357525a1840de5751068ec1dacf5e514150472a1e",
+    "bytes": 4999676,
+    "duration_s": 85.03333333333333,
+    "frames": 2551,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30
+  },
+  "cover": {
+    "sha256": "21cf81b5eab5b4dfb457bd3042ba4bce40ed20ecafcd384aa7289186bd13b1d5",
+    "first_frame": true
+  },
+  "QA": "QA_FINAL_ES001.json",
+  "caption": "CAPTION.txt",
+  "publication": "PUBLICACION.json"
+}

@@ -1,0 +1,323 @@
+{
+  "id": "ES001",
+  "version": "v1.0",
+  "status": "PASS QA final; verified subsequently in mirror publication",
+  "approval_ART": "2026-12-31T01:22:40-03:00",
+  "theory": "PASS NASA / IETF sources and independently calculated 18/36/54 min, 270 MB BDP; schematic 3D; no impossibility claim TCP/IP; DTN store-and-forward",
+  "visual": {
+    "codec": "h264",
+    "audio_codec": "aac",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "duration_s": 85.03333333333333,
+    "decoded_frames": 2551,
+    "blank_frames": 0,
+    "unchanged_thumbnail_frames": 247,
+    "video_sha256": "23cc8d12241c54f25fcca3d357525a1840de5751068ec1dacf5e514150472a1e",
+    "bytes": 4999676,
+    "cover_sha256": "21cf81b5eab5b4dfb457bd3042ba4bce40ed20ecafcd384aa7289186bd13b1d5",
+    "status": "PASS technical and manual visual inspection of 18 chronological samples, three per scene",
+    "visual_note": "Cover initial frame and all 6 scenes inspected; subtitle safe region, no text/diagram overlaps, continuity/actual 3D geometry, all critical numbers/labels and question/rehooks."
+  },
+  "audio": {
+    "decoded_sha256_f32_mono": "01bdc7c871f10fbcd29b8087f138b0622938d997a442700fa461c51877228ed4",
+    "cc_decoded_mix": 0.9995717381163746,
+    "offset_samples_48khz": 0,
+    "duration_decoded_s": 85.03466666666667,
+    "target_duration_s": 85.03333333333333,
+    "peak_normalized_mono": 0.7966800332069397,
+    "decoded_stereo_peak": [
+      0.7944311499595642,
+      0.7989289164543152
+    ],
+    "downmix_note": "Arithmetic mean of stereo channels avoids +3 dB unnormalized FFmpeg mono downmix; measured stereo true peak -1.95 dBTP.",
+    "subtitle_max_cps": 17.704918032786903,
+    "cue_count": 18,
+    "status": "Technical PASS; transcript and perceptual adjudication separately required.",
+    "loudness_LUFS_I": -18.92,
+    "decoded_true_peak_dBTP": -1.95,
+    "corr_min_per_cue": 0.9993647158704345,
+    "voice_model": "Orpheus Rioplatense 1795 Q4_K_M male",
+    "voice_model_sha256": "21f2e560a03a4ced4465b35aeb17ce79213ed0877eaf7b9e3999e8293153a63e",
+    "ASR_pass_semantic": 18,
+    "ASR_cues": [
+      {
+        "cue": 1,
+        "expected": "Imaginá enviar un paquete a Marte y esperar casi cuarenta y cinco minutos para confirmar que llegó.",
+        "ASR_small": "Imagina enviar un paquete a Marte y esperar casi 45 minutos para confirmar que llegó.",
+        "ASR_medium": null,
+        "adjudication": "semantic exact, punctuation/numeral rendering variants accepted",
+        "pass": true
+      },
+      {
+        "cue": 2,
+        "expected": "¿Por qué el Internet terrestre no funciona igual allá?",
+        "ASR_small": "¿Por qué el internet terrestre no funciona igual allá?",
+        "ASR_medium": null,
+        "adjudication": "semantic exact, punctuation/numeral rendering variants accepted",
+        "pass": true
+      },
+      {
+        "cue": 3,
+        "expected": "La información viaja como máximo a la velocidad de la luz en el vacío.",
+        "ASR_small": "la información viaja con máximo a la velocidad de la luz en el vacío.",
+        "ASR_medium": "la información viaja como máximo a la velocidad de la luz en el vacío.",
+        "adjudication": "medium exact",
+        "pass": true
+      },
+      {
+        "cue": 4,
+        "expected": "Según la posición orbital, la señal tarda entre tres y veintidós minutos por tramo.",
+        "ASR_small": "Según la posición orbital, la señal tarda entre 3 y 22 minutos por tramo.",
+        "ASR_medium": null,
+        "adjudication": "semantic exact, punctuation/numeral rendering variants accepted",
+        "pass": true
+      },
+      {
+        "cue": 5,
+        "expected": "Te ce pe establece una conexión con tres mensajes: sin, sin ac, y ac.",
+        "ASR_small": "PC establece una conexión con tres mensajes, SIN, SINAC y AC.",
+        "ASR_medium": "TCP establece una conexión con tres mensajes, sin, sin AC y AC.",
+        "adjudication": "medium recognizes TCP and SYN/SYN-ACK/ACK phonetic equivalents",
+        "pass": true
+      },
+      {
+        "cue": 6,
+        "expected": "Si un tramo tarda dieciocho minutos, la Tierra recibe el segundo mensaje a los treinta y seis.",
+        "ASR_small": "Si unte a votar a las 18 minutos, la tierra recibe el segundo mensaje a los 36.",
+        "ASR_medium": "Si un tema tarda 18 minutos, la Tierra recibe el segundo mensaje a los 36.",
+        "adjudication": "medium decoded AAC interpreted tramo as tema; accepted original WAV medium exact and per-cue waveform correlation > .999, both delays correctly recognized; visual label tramo",
+        "pass": true
+      },
+      {
+        "cue": 7,
+        "expected": "Marte recibe el último ac a los cincuenta y cuatro. Eso sin pérdidas ni procesamiento.",
+        "ASR_small": "Marte recibe el último hack a los 54, esos sin pérdidas ni procesamiento.",
+        "ASR_medium": "Marte recibe el último AK a los 54. Eso sin pérdidas ni procesamiento.",
+        "adjudication": "medium AK /ak/ = ACK; 54 minutes exact",
+        "pass": true
+      },
+      {
+        "cue": 8,
+        "expected": "Y la distancia no es lo peor.",
+        "ASR_small": "y la distancia no es lo peor.",
+        "ASR_medium": null,
+        "adjudication": "semantic exact, punctuation/numeral rendering variants accepted",
+        "pass": true
+      },
+      {
+        "cue": 9,
+        "expected": "Durante la conjunción solar, el plasma del Sol puede degradar o interrumpir la comunicación.",
+        "ASR_small": "durante la conjunción solar en plasma del sol puede degradar o interrumpir la comunicación.",
+        "ASR_medium": "Durante la conjunción solar, el plasma del Sol puede degradar o interrumpir la comunicación.",
+        "adjudication": "medium exact",
+        "pass": true
+      },
+      {
+        "cue": 10,
+        "expected": "Los temporizadores, los reintentos y el control de congestión se vuelven problemáticos.",
+        "ASR_small": "Los temporizadores, los reintentos y el control de congestión se vuelven problemáticos.",
+        "ASR_medium": null,
+        "adjudication": "semantic exact, punctuation/numeral rendering variants accepted",
+        "pass": true
+      },
+      {
+        "cue": 11,
+        "expected": "Aunque aumentes el ancho de banda, no reducís la propagación.",
+        "ASR_small": "Aunque aumentes el ancho de banda, no reducís la propagación.",
+        "ASR_medium": null,
+        "adjudication": "semantic exact, punctuation/numeral rendering variants accepted",
+        "pass": true
+      },
+      {
+        "cue": 12,
+        "expected": "Con un megabit por segundo y treinta y seis minutos de ida y vuelta,",
+        "ASR_small": "con un megabit por segundo y 36 minutos de ida y vuelta.",
+        "ASR_medium": null,
+        "adjudication": "semantic exact, punctuation/numeral rendering variants accepted",
+        "pass": true
+      },
+      {
+        "cue": 13,
+        "expected": "El producto equivale a doscientos setenta millones de bytes.",
+        "ASR_small": "el producto equivale a 270 millones de bytes.",
+        "ASR_medium": "el producto equivale a 270 millones de bytes.",
+        "adjudication": "actual AAC recognizes 270 millones de bytes directly",
+        "pass": true
+      },
+      {
+        "cue": 14,
+        "expected": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones: de te ene.",
+        "ASR_small": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones. Detén.",
+        "ASR_medium": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones. DTN.",
+        "adjudication": "medium DTN exact",
+        "pass": true
+      },
+      {
+        "cue": 15,
+        "expected": "Un nodo puede almacenar un bándel hasta que haya otro contacto y reenviarlo.",
+        "ASR_small": "o en un lado puede almacenar un bundle hasta que haya otro contacto y reenviarlo.",
+        "ASR_medium": "Un nodo puede almacenar un bundle hasta que haya otro contacto y reenviarlo.",
+        "adjudication": "medium un nodo and bundle exact",
+        "pass": true
+      },
+      {
+        "cue": 16,
+        "expected": "Mirá cómo un repetidor orbital conserva los datos y los transmite después.",
+        "ASR_small": "Mira como un referidor orbital conserva los datos y los transmite después.",
+        "ASR_medium": "Mirá cómo un reperidor orbital conserva los datos y los transmite después.",
+        "adjudication": "medium reperidor vs repetidor phonetic misrecognition; selected original WAV small exact and waveform correspondence per cue; remainder exact",
+        "pass": true
+      },
+      {
+        "cue": 17,
+        "expected": "Te ce pe e i pe no están prohibidos en Marte: pueden servir en enlaces adecuados.",
+        "ASR_small": "que CPE y P no están prohibidos en Marte, pueden servir en enlaces adecuados.",
+        "ASR_medium": "TCP e IP no están prohibidos en Marte, pueden servir en enlaces adecuados.",
+        "adjudication": "medium TCP e IP exact",
+        "pass": true
+      },
+      {
+        "cue": 18,
+        "expected": "Lo que cambia es la arquitectura para conectar planetas.",
+        "ASR_small": "Lo que cambia es la arquitectura para conectar a planetas.",
+        "ASR_medium": "lo que cambia es la arquitectura para conectar planetas.",
+        "adjudication": "medium exact",
+        "pass": true
+      }
+    ]
+  },
+  "music": {
+    "tracks": [
+      {
+        "title": "Eyeless (Retrowave)",
+        "author": "Never Sleep",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/eyeless-retrowave",
+        "source_sha256": "6288dc70d26af0a07900a1fbc721cd1f2146773869990cff19d2351952656cca",
+        "interval_s": [
+          95,
+          131.41666666666666
+        ]
+      },
+      {
+        "title": "Futility Belt",
+        "author": "iamoneabe",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/futility-belt",
+        "source_sha256": "aa083d32aff1fdcfd5867cdbb5e040bd90420a92a339d59b912cc7169c375393",
+        "interval_s": [
+          355,
+          404.1166666666667
+        ]
+      }
+    ],
+    "mix_db_target": 24,
+    "crossfade_s": 0.5,
+    "transition_center_s": 36.166666666666664,
+    "duration_s": 85.03333333333333,
+    "voice_music_per_cue": [
+      {
+        "cue": 1,
+        "actual_voice_music_rms_db": 23.974609583841797
+      },
+      {
+        "cue": 2,
+        "actual_voice_music_rms_db": 24.02806372504546
+      },
+      {
+        "cue": 3,
+        "actual_voice_music_rms_db": 23.876741681677256
+      },
+      {
+        "cue": 4,
+        "actual_voice_music_rms_db": 24.250522191707084
+      },
+      {
+        "cue": 5,
+        "actual_voice_music_rms_db": 23.719585667595197
+      },
+      {
+        "cue": 6,
+        "actual_voice_music_rms_db": 24.262343050192854
+      },
+      {
+        "cue": 7,
+        "actual_voice_music_rms_db": 23.695506138744953
+      },
+      {
+        "cue": 8,
+        "actual_voice_music_rms_db": 24.052569725917916
+      },
+      {
+        "cue": 9,
+        "actual_voice_music_rms_db": 23.780652931334348
+      },
+      {
+        "cue": 10,
+        "actual_voice_music_rms_db": 23.904715610621274
+      },
+      {
+        "cue": 11,
+        "actual_voice_music_rms_db": 24.061184231110346
+      },
+      {
+        "cue": 12,
+        "actual_voice_music_rms_db": 24.136639851792978
+      },
+      {
+        "cue": 13,
+        "actual_voice_music_rms_db": 23.956268682614738
+      },
+      {
+        "cue": 14,
+        "actual_voice_music_rms_db": 23.58317739512177
+      },
+      {
+        "cue": 15,
+        "actual_voice_music_rms_db": 23.965710775277884
+      },
+      {
+        "cue": 16,
+        "actual_voice_music_rms_db": 24.037812002194183
+      },
+      {
+        "cue": 17,
+        "actual_voice_music_rms_db": 23.861851373808154
+      },
+      {
+        "cue": 18,
+        "actual_voice_music_rms_db": 24.402767750620296
+      }
+    ],
+    "peak": 0.8001634478569031,
+    "limitations": "Existing authorized local CC0 recordings, no generation or composition; automated audio evaluation."
+  },
+  "CLAP": {
+    "music": {
+      "windows": 9,
+      "minimum_margin": 0.25501155853271484
+    },
+    "voice": {
+      "windows": 9,
+      "minimum_margin": 2.377852201461792
+    },
+    "mix": {
+      "windows": 9,
+      "minimum_margin": 3.448853015899658
+    }
+  },
+  "limitations": "Automated perceptual diagnosis on actual audio, no human listening claim; no accent inference from classifier. The prior authorized model/preset preserved. Manual model visual inspection of decoded images, technical and ASR QA. Music input level matched for CLAP only; published audio unchanged. No music generated.",
+  "editorial": {
+    "gancho": true,
+    "regancho": true,
+    "pregunta": true,
+    "subtitles_max_cps": 17.704918032786903,
+    "hashtags": 10,
+    "cover": "exact first frame PNG, video hash tied",
+    "publication": "verified, see PUBLICACION.json"
+  }
+}

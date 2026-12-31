@@ -1,0 +1,18 @@
+{
+  "codec": "h264",
+  "audio_codec": "aac",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": "30/1",
+  "duration_s": 85.03333333333333,
+  "decoded_frames": 2551,
+  "blank_frames": 0,
+  "unchanged_thumbnail_frames": 247,
+  "video_sha256": "23cc8d12241c54f25fcca3d357525a1840de5751068ec1dacf5e514150472a1e",
+  "bytes": 4999676,
+  "cover_sha256": "21cf81b5eab5b4dfb457bd3042ba4bce40ed20ecafcd384aa7289186bd13b1d5",
+  "status": "PASS technical and manual visual inspection of 18 chronological samples, three per scene",
+  "visual_note": "Cover initial frame and all 6 scenes inspected; subtitle safe region, no text/diagram overlaps, continuity/actual 3D geometry, all critical numbers/labels and question/rehooks."
+}

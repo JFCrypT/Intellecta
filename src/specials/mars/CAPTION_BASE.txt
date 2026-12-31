@@ -1,0 +1,13 @@
+¿Sabías que confirmar la llegada de un paquete a Marte puede llevar casi 45 minutos? 🚀
+
+En este primer ESPECIAL de Intellecta, exploramos cómo la distancia Tierra–Marte y la velocidad de la luz afectan a TCP: el three-way handshake, el RTT, el producto ancho de banda–retardo y las interrupciones durante la conjunción solar. La arquitectura DTN (Delay/Disruption Tolerant Networking) permite almacenar y reenviar datos cuando hay un nuevo contacto.
+
+TCP/IP no está prohibido en Marte: el problema es una conexión convencional extremo a extremo en el espacio profundo. La animación es esquemática y los valores son ejemplos ideales, no mediciones de un enlace real.
+
+¿Te imaginás hacer una videollamada entre planetas? Guardalo para repasar.
+
+Fuentes: NASA Mars Relay Network, NASA DTN, IETF RFC 9293, RFC 9171 y RFC 9174.
+Música: {MUSIC_CREDIT}.
+Voz sintética: Orpheus Rioplatense 1795.
+
+#Intellecta #TCPIP #RedesDeDatos #Marte #ComunicacionesEspaciales #DTN #BundleProtocol #NASA #Telecomunicaciones #Ingenieria
