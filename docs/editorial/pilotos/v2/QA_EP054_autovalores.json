@@ -1,0 +1,47 @@
+{
+  "matrix_A": [
+    [
+      3.0,
+      1.0
+    ],
+    [
+      1.0,
+      3.0
+    ]
+  ],
+  "Av1": [
+    4.0,
+    4.0
+  ],
+  "Av2": [
+    -2.0,
+    2.0
+  ],
+  "Aw": [
+    3.0,
+    1.0
+  ],
+  "eigenvalues": [
+    4,
+    2
+  ],
+  "generic_angle_deg": 18.43494882292201,
+  "semiaxes": [
+    4,
+    2
+  ],
+  "ellipse_samples": 10001,
+  "ellipse_implicit_max_abs_error": 4.263256414560601e-14,
+  "interpolation_samples": 10001,
+  "interpolation_max_abs_error": 4.440892098500626e-16,
+  "M_eigenvalues": [
+    -2,
+    0
+  ],
+  "R_real_perpendicular_dot_max_abs_error": 0.0,
+  "R_eigenvalues_complex": [
+    "i",
+    "\u2212i"
+  ],
+  "status": "PASS"
+}

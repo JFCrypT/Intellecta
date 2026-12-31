@@ -12,6 +12,7 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 |---|---|---|---|
 | ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Retirado de ambas redes por José 31/12 09:29–09:30 ART; máster y QA privado intactos; revisión de estrategia pendiente | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest final](mars/MANIFEST_FINAL.json), [QA final](mars/QA_FINAL_ES001.json), [recibo](mars/PUBLICACION.json) |
 | ES002 | Paradoja del cumpleaños | Reservado en cola por José 31/12 01:28 ART; no producir hasta expresa selección | Pendiente |
+| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | Reservado por José 31/12 11:11 ART. Nueva explicación visual del ciclo LLM ya publicado (EP070–072/CS027); no forma parte de agentes ni RAG pendientes. No producir ni publicar hasta selección explícita. | Pendiente: conectar tokenización, embeddings, atención, logits y predicción autorregresiva en visualización dinámica bajo el nuevo estándar. |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 

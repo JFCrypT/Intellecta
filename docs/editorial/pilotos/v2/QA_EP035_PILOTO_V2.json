@@ -1,0 +1,94 @@
+{
+  "approved_trajectory_sha256": "4fdee082c0ec3d3f36ef2da8021ae754ca3ef45e2af52547e28f405bbf17c529",
+  "samples": 1201,
+  "force_normalization": "G=m1=m2=m3=1; adimensional; point masses",
+  "A_initial": [
+    1.0,
+    0.0,
+    0.0,
+    -0.4999999999999998,
+    0.8660254037844387,
+    0.0,
+    -0.5000000000000004,
+    -0.8660254037844384,
+    0.0,
+    -0.06,
+    0.73,
+    0.4066666666666666,
+    -0.69,
+    -0.37,
+    -0.2533333333333333,
+    0.75,
+    -0.36,
+    -0.15333333333333332
+  ],
+  "B_initial": [
+    1.0001,
+    0.0,
+    0.0,
+    -0.5000999999999998,
+    0.8660254037844387,
+    0.0,
+    -0.5000000000000004,
+    -0.8660254037844384,
+    0.0,
+    -0.06,
+    0.73,
+    0.4066666666666666,
+    -0.69,
+    -0.37,
+    -0.2533333333333333,
+    0.75,
+    -0.36,
+    -0.15333333333333332
+  ],
+  "A": {
+    "min_distance": 0.3266141649730267,
+    "energy_relative_drift": 2.1942518941000316e-11,
+    "momentum_max": 9.036560719766055e-16,
+    "com_max": 1.9727296928262816e-15,
+    "angular_momentum_drift": 1.7325286089784064e-11,
+    "z_ranges": [
+      1.316090429146635,
+      0.7881179710464803,
+      0.7511033292776914
+    ],
+    "xyz_singular_values": [
+      64.92383175616438,
+      53.837753198021744,
+      12.576280344388588
+    ],
+    "rhs_pairwise_max_error": 1.7763568394002505e-15,
+    "independent_RK45_max_error": 1.6903346999885827e-08
+  },
+  "B": {
+    "min_distance": 0.23846129449796907,
+    "energy_relative_drift": 2.97820192296059e-11,
+    "momentum_max": 1.8444410139024814e-15,
+    "com_max": 7.036888431143147e-15,
+    "angular_momentum_drift": 2.021334481035753e-11,
+    "z_ranges": [
+      1.316211348570699,
+      0.8007943833501452,
+      0.7363771498932702
+    ],
+    "xyz_singular_values": [
+      65.55365582260117,
+      53.79896298973891,
+      12.683843608591
+    ],
+    "rhs_pairwise_max_error": 5.329070518200751e-15,
+    "independent_RK45_max_error": 2.5846396578543818e-08
+  },
+  "D0": 0.00014142135623729392,
+  "D24": 0.33107176922506604,
+  "D24_D0": 2341.030930784977,
+  "eight_z_abs": 0.0,
+  "eight_period": 6.32591398,
+  "eight_closure": 7.538692654618538e-08,
+  "source_refs": [
+    "MIT 16.346 Astrodynamics lecture 01: https://ocw.mit.edu/courses/16-346-astrodynamics-fall-2008/resources/lec_01/",
+    "Chenciner & Montgomery Annals of Mathematics 152 (2000): https://annals.math.princeton.edu/articles/12364"
+  ],
+  "verdict": "PASS; example demonstrates sensitivity, not general chaos proof"
+}
