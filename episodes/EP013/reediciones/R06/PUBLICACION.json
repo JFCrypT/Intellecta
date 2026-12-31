@@ -1,0 +1,84 @@
+{
+  "id": "EP013-R06",
+  "original": "EP013",
+  "title": "Hipótesis de Riemann",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "not_selected_independent_ranking"
+    },
+    "tiktok": {
+      "status": "published_verified",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725304864959499540",
+      "verified_ART": "2026-12-31 00:30",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado PNG; miniatura Studio cotejada",
+      "ai_label": true,
+      "caption": "¿Qué tienen que ver los números primos con los ceros de la función zeta? Visualizamos el producto de Euler, la franja crítica y el módulo de zeta sobre una superficie 3D, con tres ceros de ejemplo. La verificación numérica de tres raíces no prueba una hipótesis universal. El estado formal y el reconocimiento de Clay se distinguen de la aceptación matemática definitiva.\n\nEl 20/11/2026 Levent Alpöge anunció una demostración asistida por Claude y formalizada en Lean. Lean FRO y Mathlib informaron el 21/11 la verificación independiente del enunciado y de la prueba. Clay reconoció el anuncio el 23/12 y mantenía el problema activo al 30/12. No afirmamos aceptación definitiva ni premio.\n\n¿Qué parte de la función zeta te gustaría explorar?\n\nMúsica: Retro Soundtrack — HoliznaCC0 (CC0 1.0); Futility Belt — iamoneabe (CC0 1.0).\n\n#Intellecta #HipotesisDeRiemann #Matematicas #NumerosPrimos #FuncionZeta #TeoriaDeNumeros #AnalisisComplejo #Lean #ProblemasDelMilenio #Manim",
+      "checks": "copyright/content lite no issues; review finalizada, Everyone"
+    }
+  },
+  "qa": {
+    "theory": "PASS función zeta, producto de Euler Re(s)>1, prolongación meromórfica y ceros triviales; tres raíces verificadas con mpmath alta precisión; franja y equivalencia cota Li; distinción verificación formal externa y aceptación Clay (estado Active 30/12). Fuentes oficiales DLMF 25.2,25.10; Clay RH problem/23-12/active; Lean FRO y Mathlib 21-11; MIT Sutherland. No afirmación de premio ni prueba propia.",
+    "visual": "PASS 3013 cuadros decodificados, 9 escenas, 45 muestras inspeccionadas, superficie 3D nativa de 347 cuadros; 0 blancos ni título interior no coincidente. Separador tipográfico en factorización 12 corregido a punto y coma; contenido idéntico a versión aprobada.",
+    "audio": "PASS 21/21 AAC real, pico .797598, 24 dB y máximo 18.478261 cps. Audio final bit-equivalente decodificado a última ASR aprobada.",
+    "editorial": "PASS gancho, regancho, pregunta, foco original, CTA; 10 hashtags, créditos y etiqueta IA.",
+    "duration_s": 100.433333,
+    "sha256": "789268b60fe0dfc928b79c21a40bb698db211daffd49f3e364cf37fd5afa69c9",
+    "bytes": 7555699,
+    "cover_sha256": "90cbc5b191f910d949d6e9362f9e1a7e9ddc491bbe1eb09f2595e0acc130682c",
+    "decoded_audio_sha256": "b3e73a510c598024a0a1f8c09f274bfe6b817c783334646b34bcbe73b9c3e4b7"
+  },
+  "music": {
+    "mode": "dos grabaciones existentes autorizadas CC0, no composición",
+    "tracks": [
+      {
+        "title": "Retro Soundtrack",
+        "author": "HoliznaCC0",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/retro-wave-collection",
+        "interval_s": [
+          85.0,
+          134.216667
+        ],
+        "verified": "ventanas CLAP positivas mínimo 0.985895"
+      },
+      {
+        "title": "Futility Belt",
+        "author": "iamoneabe",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/futility-belt",
+        "interval_s": [
+          85.0,
+          136.716667
+        ],
+        "verified": "ventanas CLAP positivas mínimo 0.80696"
+      }
+    ],
+    "crossfade_s": 0.5,
+    "transition_center_s": 48.96666666666667,
+    "mix_db": 24.0,
+    "verified": "cortes locales previamente autorizados y verificados, diagnóstico automático, no afirmar escucha humana"
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 7555699,
+    "sha256": "789268b60fe0dfc928b79c21a40bb698db211daffd49f3e364cf37fd5afa69c9",
+    "index_count": 157,
+    "index_bytes": 120513,
+    "index_sha256": "5b2954a36b41cdfc431054662c2e29a05366ef8f1dc86e5ac673e3c024adedcd"
+  },
+  "counts": {
+    "instagram_public": 73,
+    "tiktok_public": 73,
+    "instagram_reeditions": 10,
+    "tiktok_reeditions": 10,
+    "active_masters": 17,
+    "originals_published": 62,
+    "originals_planned": 134,
+    "originals_pending": 72,
+    "new_discrete_pieces": 72
+  },
+  "next": "31/12 Robótica matemática EP085–087 y CS032, aprobación explícita visual 00:21 ART, QA final antes de publicación, horarios escalonados; 36 ciclos intercalados con Matemática Discreta, aprobación diaria."
+}
