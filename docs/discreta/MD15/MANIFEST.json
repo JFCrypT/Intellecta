@@ -2,8 +2,8 @@
   "cycle": "MD15",
   "episodes": {
     "EP142": {
-      "video_sha256": "77caa964144a97e24750eae7c835f283839f3ad084cb61afd5fc2844376cd87d",
-      "frames": 166,
+      "video_sha256": "b9429340162c78814100693994b16df1c96da1119d5458215abd19b80ea4438a",
+      "frames": 233,
       "scenes": [
         {
           "scene": 1,
@@ -14,72 +14,100 @@
             47
           ],
           "hashes": [
-            "aa7d6988a8446183c9828dcab7df4d9485a52b045f337a60c81d7536675fb0f6",
-            "224c76e27f279dc3c088a8e06d85ac88df92c1f3f56149d39f26b5025aca79e8",
-            "8bc09f39049d554662297c78db6805a9e52344ec578f5487e830c7885a69d325"
+            "b44fd0605ea2ecfa89e3cd5959774155c6a6dc7baedd53a9d4119faf369891c7",
+            "41133a34473a436ff9706bf8d99113df8874e71dc05ab0b0b45d3217359cfcf7",
+            "90c49953e1cfc45d622d0d71bcce5123bd09c1683875aeecfdae9d3ce20ddd0c"
           ]
         },
         {
           "scene": 2,
-          "title": "OR como unión",
+          "title": "Compuertas AND, OR y XOR",
           "frames": [
-            57,
-            64,
-            74
+            60,
+            72,
+            87
           ],
           "hashes": [
-            "62f777bfe2cd436fd2fd3862de5fcf56c6c87c56bb29b6b86f4b636dcb713db5",
-            "2530fdce41072e672fc27b842ccdba93f6148486fad5feeae70fce1784bf6e0e",
-            "6f0a720ee95bb73f82ebf1214a2cf80d35cb95ecfcc1a56e4c49f858bfe9d70b"
+            "fc3538db6e18aae5fe81c94d693404cb8fe3070e79afd440b7a50a50a8de86b3",
+            "d88d6ef80e19b74e316ad2b8b27f3ef9a32426921c30a8c26907f7ebf176b036",
+            "e23efaec77911a212f62bdcfa6dc7729723742f86f42ed24822d8b0845f2ace3"
           ]
         },
         {
           "scene": 3,
-          "title": "AND como intersección",
+          "title": "OR como unión",
           "frames": [
-            81,
-            88,
-            98
+            96,
+            103,
+            113
           ],
           "hashes": [
-            "72e25f4cced99b56ac11b4b2ba44394570aa7053eb7e5dbfcba7395ddbfbf296",
-            "950a29e5d9c5520bd2a3f472a99248ec9781e0f14894bac7b83735a5012b8a11",
-            "eb81e5c0603782e1376c97766d70924df64b674c7405aedf234075943abb2014"
+            "1ada42c9e882e4d25b33e5ce979c1a64df077f0ceeb73c57317fe95d342c2090",
+            "6cd9bf86e65f153e076d8f329f7ab758321e2ad5cd93e28dd6bc0b58cac5a527",
+            "9d80e27eb0a30fd977620295b71de79bcb154fb3066b94a3232856b3f0789e30"
           ]
         },
         {
           "scene": 4,
-          "title": "Complemento e idempotencia",
+          "title": "AND como intersección",
           "frames": [
-            107,
-            117,
-            130
+            120,
+            127,
+            137
           ],
           "hashes": [
-            "965d491ea4f46eca31b819bdb81ddb8331897b2843f8f32124e16ce98277863a",
-            "45843c12e5edf55e155dccab33bc2a337e5daf1c698d3480b7cfd69eb823a354",
-            "8515886c22182fb56925433538929352167ae2034c8fcc583270bc8eeea1bc5d"
+            "105040bb4b945896d8d92419dc4998507fab790dc404160c9ffbe09910483996",
+            "5a36a7987cfa0c1432a8a73a515f84532c9883c6be18b110163feee8b95d3b70",
+            "23713d434e57ec04757d263ac34b80ab85764706bd014d0de37ceffffc6d2b97"
           ]
         },
         {
           "scene": 5,
-          "title": "Dualidad",
+          "title": "Complemento e idempotencia",
           "frames": [
-            140,
-            150,
-            163
+            146,
+            156,
+            169
           ],
           "hashes": [
-            "e3e1cc70b21a5f5cc608f8d9be4dc32eb2b3a9c06adf4a50e6942ff6f39107cf",
-            "8b171498c4efa87fc5fe3f89e8a1db550eae7226d920fbfc25aa248c9238b426",
-            "96c175ab265213c3ec15743fc80f9cb6c9b51c1ec42a98637eedb3b2730896e7"
+            "5beb553ff8b0374370418da439f0c0368fad7bf051b9fb49c6b6db7faad353d0",
+            "79cc9249c8cd3e617984570b120b57bd077eec2cb1523fd76d59a3a7468f4a59",
+            "36d0c194abb165b61efcaa35740e003afe41876f240f8be2cb15a06126e80358"
+          ]
+        },
+        {
+          "scene": 6,
+          "title": "Negación y equivalencia",
+          "frames": [
+            178,
+            187,
+            197
+          ],
+          "hashes": [
+            "d776c2e5f12c934641ffa72c628c26ca7668d22317c19318fe91ec7a5a400ce5",
+            "3934606bfaf5acea02983610cc4bdf6b0d36967753a1784d6e5e9415fbb61db5",
+            "0af7f38cf71e1be5ac9fd6625ac5800ab002c84c0bec8913e81717aab4dc2527"
+          ]
+        },
+        {
+          "scene": 7,
+          "title": "Dualidad",
+          "frames": [
+            207,
+            217,
+            230
+          ],
+          "hashes": [
+            "1b6b9b407d6a3681676565a6a13f53a3058420dc5ba01c8627d62806bfce75b7",
+            "2a39cf26af557c2104c0a8aa40729083e97893cc927057fc1c0f72b92c1247bc",
+            "746f073ce061678621856ec2ec14ee3323c3d294e6ae211fd4a0f9fe5e5c7ad3"
           ]
         }
       ],
       "hook": "¿Por qué uno más uno puede ser uno?",
       "question": "¿Qué reglas rigen la aritmética booleana?",
       "rehook": "El mismo álgebra modela proposiciones, conjuntos y circuitos.",
-      "cover_sha256": "10e8b38ad512280ae13d8aa007a4490c08262b2c01c18433ca4d4f98e9f7d795"
+      "cover_sha256": "a7b4220d9a1236f7ab3962832c9988ba1e5c2d20eb4bdc4844072bf175cda136"
     },
     "EP143": {
       "video_sha256": "336e92d9f459ed9462219df81c1c0b2515b264aadf5fcfbdd26d49bd12e5cc0a",
@@ -162,8 +190,8 @@
       "cover_sha256": "35a6f6e490fbaa6ff81717ee3524adf6e9cf8bfd109e309e81a474142cd44dbb"
     },
     "EP144": {
-      "video_sha256": "83093ae4ad6e0a788627dcef68c63aa79f4c9945de931f57b891179b7d3d60ea",
-      "frames": 212,
+      "video_sha256": "c247836f37aec4076c02450b1923995fbc98b8c50c966157bcd70078c2a506fe",
+      "frames": 237,
       "scenes": [
         {
           "scene": 1,
@@ -183,23 +211,23 @@
           "scene": 2,
           "title": "Segunda ley",
           "frames": [
-            42,
-            54,
-            67
+            47,
+            67,
+            90
           ],
           "hashes": [
-            "44132edf8cafab25aca6c9602a2eb85f49b759eff129b5657e47676514d56cc7",
-            "5c3341b5ea20493845ff62033e7dab90897b0af78fbd1b0a812f7bc06ac28345",
-            "6275e31eafe733d5f763622b7a5b3f60ed5eee7a75705ccf21f2778f3ca780ad"
+            "a4030c28661f9c9ea3a65db5e0adae3664e311a638a4e030eacf2ee847b316b2",
+            "ce086933adf4d02ef980d3630f6e1e510ce88c8e69046f56288f2f574453dd91",
+            "68e048339197eebfd9df019f89c18bd09db9b34d87d8ff8645a965c4d9e33614"
           ]
         },
         {
           "scene": 3,
           "title": "Factorizar y absorber",
           "frames": [
-            78,
-            88,
-            101
+            103,
+            113,
+            126
           ],
           "hashes": [
             "ca204d4a9af687a770ff69344e73fb8d04f818f23c2aa081c7017aa3c05d8928",
@@ -211,9 +239,9 @@
           "scene": 4,
           "title": "Ejemplo de tres entradas",
           "frames": [
-            113,
-            127,
-            144
+            138,
+            152,
+            169
           ],
           "hashes": [
             "e6d1e3ed1e9690cc90724242d7edf9913af00b9f89ff5b913d21adc5438074a4",
@@ -225,9 +253,9 @@
           "scene": 5,
           "title": "Verificar equivalencia",
           "frames": [
-            162,
-            182,
-            206
+            187,
+            207,
+            231
           ],
           "hashes": [
             "b3519e28d91f55fbc416e06b4c8e9b555d6c52e44eb3e4b0aedef2a3293dfd1a",
@@ -243,16 +271,17 @@
     }
   },
   "cheat": {
-    "CS051_01.png": "4db119391e8d4076d1a26e30f698c6b2330e28a15a5886455f8711fb03c3aad5",
-    "CS051_02.png": "57536cc28e55a8061b60881e18fc940ccec92373498d0adf765d0b3092bbb285",
-    "CS051_03.png": "76bf0637039e19b514cfa0adf00f2f6beace464f7cd37e3e9031694bd64df423",
-    "CS051_04.png": "4b065fb6a4b3d28ce5b645616f73c33c9a5440ed995fb0208fc7ecfdb51d241e"
+    "CS051_01.png": "9b5ac8b5b972e155e5ea41721be2b800ce40e526362cf37892f907d8c596a512",
+    "CS051_02.png": "40df9485c7e4b9b96023d499bb4b1733fdf4418764ddb78bd01e2d5df37167ff",
+    "CS051_03.png": "b77146845897deb405095fe1aaa38beea2530c44a5f0533a03dec9600be7b21d",
+    "CS051_04.png": "25563af0e6487ba5782c5426fb5a08a7ec4de9e0a00e22271ef3c48909cddbd7",
+    "CS051_05.png": "75080d97c06fdbddddd496a142b1dd134cdfe31bc4695170194e9c23c7c1eb74",
+    "CS051_06.png": "afb9b9643e88f38cf4b44356b85d050272e77c224323e84adb9a29286ee4fde0"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "6259ffc21488970bc094ad5b962834315d8cd14956654bcf1fe9f412a2dd8671",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "05c427d74b08ad160ff9954bc4decd228faeee0769a14f6c3effeb14a4f6949a",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "15 escenas y 4 fichas; regiones de Venn, cubo de 8 estados con giro 3D real de coordenadas, tabla de verdad y equivalencias verificadas. Montajes sin recortes.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }
