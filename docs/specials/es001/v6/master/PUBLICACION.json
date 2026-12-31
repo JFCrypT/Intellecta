@@ -1,7 +1,7 @@
 {
   "id": "ES001",
   "revision": "v6r3/master",
-  "status": "published_verified_mirror",
+  "status": "withdrawn_verified_both",
   "date_art": "2026-12-31",
   "submitted_art": "16:11",
   "verified_art": "16:12",
@@ -16,7 +16,7 @@
   "qa": "PASS",
   "instagram": {
     "url": "https://www.instagram.com/intellecta.knowledge/reel/Dhn8rZSC0lk/",
-    "public": true,
+    "public": false,
     "cover_first_frame_verified": true,
     "hashtags": 10,
     "synthetic_voice_disclosed_in_caption": true,
@@ -24,14 +24,14 @@
   },
   "tiktok": {
     "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725547771968703751",
-    "public": true,
-    "visibility": "Everyone",
+    "public": false,
+    "visibility": "deleted",
     "cover_first_frame_verified": true,
     "hashtags": 10,
     "ai_label": true,
     "copyright_content_check": "pass"
   },
-  "publications_per_network": 74,
+  "publications_per_network": 73,
   "storage": "private archive SHA verified",
   "audio": {
     "voice": "Orpheus Rioplatense 1795",
@@ -42,5 +42,13 @@
       95,
       148.95833333333334
     ]
+  },
+  "withdrawal": {
+    "date_art": "2026-12-31T16:17:00-03:00",
+    "reason": "Rechazo editorial: falta de hilo conductor del guion narrado.",
+    "instagram": "deleted_verified",
+    "tiktok": "deleted_verified",
+    "archive": "preserved",
+    "do_not_republish": true
   }
 }

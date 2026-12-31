@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T16:12:00-03:00",
+  "updated_art": "2026-12-31T16:17:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1472,12 +1472,12 @@
   "specials": [
     {
       "id": "ES001",
-      "status": "master_qa_pass_published_verified",
+      "status": "master_withdrawn_editorial_review",
       "qa": "theory_visual_and_opening_identity_pass",
       "preview_sha256": "a74236bea7ce7422417d4ef9d4e040f1c92e3efdba6be25a79916f6b04a2be40",
       "checkpoint_sha256": "2f4ec8584304215a3c72c7aaeeb606fe47e0afe887b676e836d1a5d1dcd5bc70",
       "duration_s": 53.958333,
-      "publication": "mirror_verified",
+      "publication": "blocked_pending_new_narrative_approval",
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1512,9 +1512,9 @@
       },
       "opening_frames_identical": 233,
       "visual_samples": 32,
-      "approval": "approved_exact_2026-12-31T15:42:35-03:00",
+      "approval": "visual_prelim_approved_only_narrative_review_required",
       "silent": true,
-      "published": true,
+      "published": false,
       "delivered_art": "2026-12-31T15:15:15-03:00",
       "portrait": "540x960@24",
       "master_sha256": "72dcfd0e7845a4844ab55692be6938ed62a5d240a08097400ec6821605f1b7b9",
@@ -1523,12 +1523,12 @@
     },
     {
       "id": "ES002",
-      "status": "exact_preview_approved_master_in_production",
+      "status": "production_paused_narrative_review",
       "qa": "theory_visual_and_opening_identity_pass",
       "preview_sha256": "984a57508cf131ccd8dfeb8865d6ad1cf4a861f9aaf81dd6a855d3960454c630",
       "checkpoint_sha256": "cee24df9cb224312727ad5d95118b1d1dccf89ac28481e7f6514f40322cc76aa",
       "duration_s": 44.958333,
-      "publication": "authorized_after_final_audiovisual_qa",
+      "publication": "blocked_pending_new_narrative_approval",
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1563,7 +1563,7 @@
       },
       "opening_frames_identical": 217,
       "visual_samples": 43,
-      "approval": "approved_exact_2026-12-31T15:42:35-03:00",
+      "approval": "visual_prelim_approved_only_narrative_review_required",
       "silent": true,
       "published": false,
       "delivered_art": "2026-12-31T15:15:15-03:00",
@@ -1571,12 +1571,12 @@
     },
     {
       "id": "ES003",
-      "status": "exact_preview_approved_master_in_production",
+      "status": "production_paused_narrative_review",
       "qa": "theory_visual_numeric_invariance_pass",
       "preview_sha256": "163371101e6ff6a0ed1c7ae1b08b5921911b1c19a1676365927e1e17739623ea",
       "checkpoint_sha256": "5eb943b96b0d6a4e89e21c15f118e9dc23d11922ac906c2ca995956ed5feda19",
       "duration_s": 51.041667,
-      "publication": "authorized_after_final_audiovisual_qa",
+      "publication": "blocked_pending_new_narrative_approval",
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1611,7 +1611,7 @@
       },
       "opening_frames_identical": 210,
       "visual_samples_approx": 103,
-      "approval": "approved_exact_2026-12-31T15:42:35-03:00",
+      "approval": "visual_prelim_approved_only_narrative_review_required",
       "silent": true,
       "published": false,
       "delivered_art": "2026-12-31T15:15:15-03:00",
@@ -1637,5 +1637,12 @@
       "ES003"
     ],
     "scope": "Style only; full exact approvals required. Applies as visual floor to future work."
+  },
+  "publication_pause": {
+    "status": "paused",
+    "reason": "Narración sin hilo conductor; revisar estrategia narrativa.",
+    "scope": "Especiales y calendario regular",
+    "approval_required": "guion continuo y máster narrado completo exacto",
+    "date_art": "2026-12-31T16:15:51-03:00"
   }
 }
