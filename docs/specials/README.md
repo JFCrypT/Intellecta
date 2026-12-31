@@ -8,7 +8,7 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 
 | ID | Título | Estado | Propuesta / QA |
 |---|---|---|---|
-| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Previsualización v1.0 aprobada por José 31/12 01:22 ART; en producción, pendiente QA final y publicación espejo | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest](mars/MANIFEST.json) |
+| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Publicado y verificado en espejo 31/12 (IG 01:54; TT 01:56); QA final PASS y archivo Drive exacto | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest final](mars/MANIFEST_FINAL.json), [QA final](mars/QA_FINAL_ES001.json), [recibo](mars/PUBLICACION.json) |
 | ES002 | Paradoja del cumpleaños | Reservado en cola por José 31/12 01:28 ART; no producir hasta expresa selección | Pendiente |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
