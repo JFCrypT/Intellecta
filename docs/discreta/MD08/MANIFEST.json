@@ -1,0 +1,258 @@
+{
+  "cycle": "MD08",
+  "episodes": {
+    "EP121": {
+      "video_sha256": "c0a1d826f0dd6ecca96e5e654ceec3c74ee2c93daf19c196834fb4a764942efd",
+      "frames": 182,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Soluciones sobre una retícula",
+          "frames": [
+            11,
+            29,
+            50
+          ],
+          "hashes": [
+            "195720f0c91b3c2ecb513f58eef4d99386ea1def49112b91f5255b6c76656cf5",
+            "c5b4f9e973cdd5196005f86eb2d3654804b436429b7e3037647fae2b96265d32",
+            "037a88f495f9f3641516ded25d22abfbb1ccb551f5a5537577b46b8f0f6517de"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Ejemplo que sí tiene solución",
+          "frames": [
+            64,
+            78,
+            95
+          ],
+          "hashes": [
+            "9b412a0c3096c696bb39ff33908146d76f379a4c0f7466b8fa104d62c46518cc",
+            "c3cf0c41d478eac254475b3b1592ae73ea8fd0d798037be5d4a9d2ce207f2d9e",
+            "6c248a6b3e6bd90d1c255012b771d57d5b22037db69885371219def39804b247"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Ejemplo que no tiene solución",
+          "frames": [
+            105,
+            114,
+            125
+          ],
+          "hashes": [
+            "0f54201cb810b7a001be07b1c66b066b6c3051dbaa1379ea4bbe1a5ff3142152",
+            "33c415eff9fbccfadc54d2649fea16114cd7346febb2a260c2270bb21981b6b6",
+            "fb440c16d011f81a30c4ebb20290d1c5a2cff67c9ed75256325da02b8d2e0916"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Condición necesaria y suficiente",
+          "frames": [
+            133,
+            142,
+            152
+          ],
+          "hashes": [
+            "48fdfccf711018766da713669369a676741776fad9ed22dde6958b76441c92d0",
+            "4174637c7eb7b8bfac231a41308beb209796d66fede33528bdeca74db22f35bc",
+            "1d3225df55a7c5839c13707b2dae0ea509e9daf1cc96930863bdf4e9e7dd8a7f"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Chequeo rápido con números grandes",
+          "frames": [
+            160,
+            169,
+            179
+          ],
+          "hashes": [
+            "eeab0dea525dcd02b30bd5cec479a4c07764eb4519e7aa1fbcaf0744ea25f4e2",
+            "7b214fd7776a46d42cac587aa8607db9806a891133128a4e41f32e1abeb13c4e",
+            "a6fbed6f9579acc1b785f2f5a69827de293e051732d7836be1804e129e59893e"
+          ]
+        }
+      ],
+      "hook": "Una recta tiene infinitos puntos, ¿pero cuántos son enteros?",
+      "question": "¿Cuándo ax+by=c tiene soluciones enteras?",
+      "rehook": "No es necesario probar infinitos pares: alcanza el MCD.",
+      "cover_sha256": "68ff01d4c87db812008fde17707a9eb5812fff5519e56cebf17cddd8dd106b81"
+    },
+    "EP122": {
+      "video_sha256": "f3a6a3b10843f8f24fdd2a0c399d059b3300c0463e90634a666624ef67eaea71",
+      "frames": 224,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "El MCD como combinación",
+          "frames": [
+            6,
+            17,
+            29
+          ],
+          "hashes": [
+            "14522a4f0dc6f59e54ce9e7fa32d572b2a9a8f3166ad4366df017be13f2c28c4",
+            "be525e30305067a4cead3866efdf154c2622fc9206152d671280cf765b88b654",
+            "d84218b7ab9f62fc40ce839fccb485597e51b7074d7eb23cbadaea8b02d30b7f"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Divisiones sucesivas",
+          "frames": [
+            50,
+            78,
+            112
+          ],
+          "hashes": [
+            "3bf1d9d6fda8250eea8ec89823a2e4c49d3ffc3e16cb97b9f71efc5fb564608e",
+            "7df3611ee76279223ba8d13e06c4bd893e5e225c2af69a2954fec3ccef1a8877",
+            "63e522e43d0ee668ebb5c112745a5dd08203c8bf44c43228d6096d53b6ed904d"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Retrosustitución",
+          "frames": [
+            129,
+            141,
+            155
+          ],
+          "hashes": [
+            "6770bf1778334463ef79d2dcf560553a7e35f0b7f9f65cd06cda08793ab189c3",
+            "8054c9d25e03d4f187c1f630b0ac5f0a6ff579d70983854bd1c3d0a32f76d046",
+            "e6e6017bb4cb41c91d3dd3242602ce2f44bd58e1cb48e80a8bc4f32d97a23038"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Los coeficientes",
+          "frames": [
+            167,
+            179,
+            193
+          ],
+          "hashes": [
+            "cf6ef92106f7c3a5a2b7896e176e1e451b89ffea35744cd158539b3ff363acff",
+            "11d13b72bcae01345da54f6c1fcfdb47446ee7669d10d928646be828b3c80f36",
+            "c0f7e6c6462b16aad845394f9ab15271f48b8475690b2c55c018cf392de4cc5d"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Si el lado derecho cambia",
+          "frames": [
+            202,
+            211,
+            221
+          ],
+          "hashes": [
+            "b452f8d7617ac3d8460511faedfb6cab5930c8eadb2d88170b9b46292e8af361",
+            "0729b7e19985c788c921302c5d872222fa985aba291aa4028ed97120690c37db",
+            "dc9d6d4e763e9a7fa311d559096fcce8a9e8770e04a934c21e777381d3658e6f"
+          ]
+        }
+      ],
+      "hook": "¿Cómo encuentra Euclides las incógnitas x e y?",
+      "question": "¿Qué añade el algoritmo extendido respecto del MCD?",
+      "rehook": "Vamos hacia atrás: reemplazamos cada resto por su expresión anterior.",
+      "cover_sha256": "58401e2aa2cfe09e24f311752de70c75910d45b91edb53cc1fc5a964b1cd646a"
+    },
+    "EP123": {
+      "video_sha256": "1b69042c6a24afc7cc81623ae7c5181f671252c2bd0b5d01f6217fc792d22791",
+      "frames": 226,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Una solución particular",
+          "frames": [
+            6,
+            17,
+            29
+          ],
+          "hashes": [
+            "c2481ce01f72382c24e766b4c58bff9fd0947e4e0b2cc963c9aff26586a48193",
+            "5254756d9917ae678535021a8b5a9790ae649a941da2b9f76a50f56358290637",
+            "be8b4af96cd3f41ac10be128e4c30b12aabfa94ad1e283a74efb1b40024cb846"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "El desplazamiento permitido",
+          "frames": [
+            43,
+            60,
+            80
+          ],
+          "hashes": [
+            "c9e94aea8b049f6b9659fb99c73bc075b0b5f73f6d2b6499cbc81fb6631e7ad6",
+            "50f534e216573c126d824fde0fba85c87d7c70429efa6581d3625f1141c7fdc5",
+            "4f7e8e06419f52987329f5e8965ce1be2a356adf118af11532c2b0278703acc0"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Todas las soluciones",
+          "frames": [
+            96,
+            113,
+            133
+          ],
+          "hashes": [
+            "cbaf18b0d2adbc0ae88cde64ed60f288e3dcb51d15db4a13451cc0ef16f30af5",
+            "e913c60ebdcb93782438a7bfebcd5fd3fd315dd2d8c0124b18ac5c41596f6325",
+            "ea103ffb4df663b89d3bae062e3bc5d978c1933079f2542cee76721e6cf876c6"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Aplicación: paquetes y presupuesto",
+          "frames": [
+            148,
+            163,
+            182
+          ],
+          "hashes": [
+            "9716dfedf8e6e4c9f76d62c5c8c9a039086b96addefe0c4999456201970b98f3",
+            "265c4330309e71bbb990c7c8e777b1050f571c8c23664d4871dd730bdf5f1d4b",
+            "67c595f547f73ab2b8692a0ed86aa7716abb436c965e9d01ee10592dd3c8c780"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Filtrar por el contexto",
+          "frames": [
+            195,
+            207,
+            222
+          ],
+          "hashes": [
+            "12bdeef50472c4c41e621badd6837d2257fc8c1ea7c0fc06f9d0c72bcbd3318f",
+            "b1e6690d752e8ac38ff8a6e24b68182ab10cbf322242d83bb356d9f9a93a97e0",
+            "b02a3e4241f3f998e5f6e321d6d340d56346ff2863f59ff22dc535c98bb2b4cd"
+          ]
+        }
+      ],
+      "hook": "¿Por qué una solución diofántica genera infinitas otras?",
+      "question": "¿Cómo describimos todos los pares enteros de una ecuación lineal?",
+      "rehook": "Moverse en la retícula en una dirección específica conserva la ecuación.",
+      "cover_sha256": "6e068af1b1cb8bd7d2f1a088ae812e113dacb280530360a42127e1af751ca19b"
+    }
+  },
+  "cheat": {
+    "CS044_01.png": "0486223f2244873118f4b14752a8143bf981bcf59a41a96439ed4c94b499e4b7",
+    "CS044_02.png": "133add73a294c5be0344460b626683b5d409d9e70fa90a55375d24ae2d04d1de",
+    "CS044_03.png": "d0a5cd76ca75d9ab5ae1bb8dec2effd0df5f04932f87dd71f4110403f271dd83",
+    "CS044_04.png": "00c1f0024140d7ff2ece4add00ef1e345001dc9cdb051b23b0bf6552d07af67b"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "d56448aaff65744f077e7fb6d82a9209cb4879fdaed225e69e56923ccdbb6321",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "Revisión de composiciones y placas finales, retículas y puntos enteros, ecuaciones y rótulos; en MD09 tablas de residuos, generador e inversos; en MD10 alfabeto de 27 símbolos, desplazamientos, Vigenère y cuadrado 5×5; comprobación de legibilidad y correspondencia técnica.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}

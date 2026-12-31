@@ -5,8 +5,8 @@ from itertools import combinations,product
 def pos_circle(vs,r=2.25,xc=0,yc=.15,angle=PI/2):
     return {v:np.array([xc+r*np.cos(angle+TAU*i/len(vs)),yc+r*np.sin(angle+TAU*i/len(vs)),0])for i,v in enumerate(vs)}
 
-def graph_shapes(vs,edges,positions=None,colors=None,directed=False,weights=None,vertex_radius=.18,show_labels=True):
-    p=positions or pos_circle(vs);colors=colors or {};weights=weights or {}
+def graph_shapes(vs,edges,positions=None,colors=None,directed=False,weights=None,vertex_radius=.18,show_labels=True,weight_positions=None):
+    p=positions or pos_circle(vs);colors=colors or {};weights=weights or {};weight_positions=weight_positions or {}
     nodes={v:Circle(radius=vertex_radius,stroke_width=2.4,stroke_color=colors.get(v,CYAN),fill_color=BG,fill_opacity=1).move_to(p[v]) for v in vs}
     labs={v:label(v,*p[v][:2],size=23,c=WHITE,w=.55) for v in vs}
     lines=[];wlabs=[];counts=Counter((a,b) if directed else tuple(sorted((a,b)))for a,b in edges);seen=Counter()
@@ -26,7 +26,8 @@ def graph_shapes(vs,edges,positions=None,colors=None,directed=False,weights=None
         if key in weights or (a,b) in weights:
             w=weights.get(key,weights.get((a,b)));m=(p[a]+p[b])/2
             normal=np.array([-d[1],d[0],0]);normal/=max(np.linalg.norm(normal),.001)
-            wlabs.append(pill(str(w),*(m+normal*.23)[:2],w=.55,h=.43,c=MUTED,size=20))
+            loc=weight_positions.get(key,m+normal*.23)
+            wlabs.append(pill(str(w),*np.asarray(loc)[:2],w=.55,h=.43,c=MUTED,size=20))
     gnodes=VGroup(*nodes.values(),*(labs.values() if show_labels else []))
     return VGroup(*lines,*wlabs),gnodes,nodes,lines,p
 

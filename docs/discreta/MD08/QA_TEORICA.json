@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "course": "Clase 6 ecuaciones diofánticas pp. 4–45; Euclides extendido y solución general",
+  "sources": [
+    "https://math.mit.edu/~goemans/18310S15/modarithm-algebra-notes.pdf",
+    "https://math.mit.edu/~dav/euclidC.pdf",
+    "SageMath xgcd https://doc.sagemath.org/html/en/reference/rings_standard/sage/arith/misc.html"
+  ],
+  "checks": [
+    "existence iff gcd divides",
+    "exact Bézout and scaled solutions",
+    "201 parameter tests",
+    "exhaustive nonnegative applied pairs",
+    "inverse parameter for lattice sample"
+  ],
+  "note": "a,b not both zero. Domain restrictions added explicitly."
+}

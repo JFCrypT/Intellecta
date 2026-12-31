@@ -1,0 +1,258 @@
+{
+  "cycle": "MD06",
+  "episodes": {
+    "EP115": {
+      "video_sha256": "35d263f33939723cd70da8d369541799f7f24004d38d609eba4c930b1421b29d",
+      "frames": 203,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "La red debe seguir conectada",
+          "frames": [
+            11,
+            28,
+            48
+          ],
+          "hashes": [
+            "ab3818b4ecb23f10da9d8a71bec8d1f92e7e01da0a3748ce4c8e271122918b9c",
+            "db3921c83567c62a57c4c6b3868271ac4453b26fc7d8c626bf5c2868b46e7809",
+            "5aa795e65c9f2f77599216fd68bdaf17ed4218bc50dc20dae0e91a02942c5346"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Optimizar la suma global",
+          "frames": [
+            61,
+            75,
+            91
+          ],
+          "hashes": [
+            "82dead67a89f2e0a1f2befe0bc1fe3bc228f4aec7755295b3d11b3a6a3679ee0",
+            "14d9513f55de29f5e1ae75a238bfac9fcc27a01dcd759e731b8fe9b63ee59cf3",
+            "41705e22d436906af87afdc176850f9609839f6bf5071d793b863f62f510d08e"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "El árbol de menor peso",
+          "frames": [
+            103,
+            117,
+            133
+          ],
+          "hashes": [
+            "04a47f8cc565d65fc1de43760a4140aaa6bbd7660b34732a79b7d3f76254766e",
+            "f401ae675ed7ddbce6163e048689f93f77f7e36812e72fed6e2c66d861cf04a6",
+            "e99b371dddd187af97ec22e0c623d29fd8e5dafedecaf8fb8bf5e1fa8de5e6a6"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "No es un árbol de caminos mínimos",
+          "frames": [
+            145,
+            159,
+            175
+          ],
+          "hashes": [
+            "2c16ab769aa7afa8e353f06a1e61893032bc3276be55bafd8cbba18b09044425",
+            "3a47fbe52c722b660e277cab1226a0681f35915ef01965e8dd5750aaed8339b0",
+            "dd708336382c4894fbaaa22c9488a620a5f424d658fcd85a1107d0b06eafc3e2"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Si hay desconexión",
+          "frames": [
+            184,
+            191,
+            201
+          ],
+          "hashes": [
+            "07ad1822b69413f23e0dc317c39a4a1a22c3f1b9af6197b899b452e8614f0123",
+            "89f7a71a5cead41d0d0ac1856200580ec360ae56fd7eec9d2099542f16b7e9b8",
+            "806d3aee8f5184137400239f57f4f1ce5f591f3a63ad341db53448f9d20f6d6a"
+          ]
+        }
+      ],
+      "hook": "¿Cómo conectar cinco lugares gastando lo mínimo?",
+      "question": "¿Cuál es la diferencia entre conectar y optimizar?",
+      "rehook": "No necesitas el camino más corto desde un único origen.",
+      "cover_sha256": "064460aeb67be5da63f7f01b282a6346e9dd19860bd7ffa3a6db405d99f662c7"
+    },
+    "EP116": {
+      "video_sha256": "a77452c2daef087a76d0557d70de52bb963ac394966ea1b8559dc609c6f75e8a",
+      "frames": 281,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Empezá desde un vértice",
+          "frames": [
+            11,
+            28,
+            48
+          ],
+          "hashes": [
+            "6abdfb6d58b4c5bfdfbac1bde454526c476d42b340e72bce831bf28042004a5a",
+            "c6e39773eb452c48617a657937c44ef2e9cb1fa27082a210733b281c181a23ca",
+            "b4cd9a865a3c073692a42ceaaa02913ce3795dd1c85039de79d07f85c1c9c6be"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "El corte del árbol actual",
+          "frames": [
+            61,
+            75,
+            91
+          ],
+          "hashes": [
+            "a99f30ecc2a16fd17a236d3ed39a113f811b4304f3e04e0a8b515ef57eadaf62",
+            "6add8e73ce056986c13abb9ea9c86c3b23b004f43b066bb102bd07a9c686b6b8",
+            "b183eb1045ba13d4b87c31e0d25e1dad2e9e62b6b2b5cc93fd36fe617d7a870e"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Volver a calcular el corte",
+          "frames": [
+            106,
+            125,
+            146
+          ],
+          "hashes": [
+            "96e4200386e3df2e2782311f2096cde7c92d4a981053e5a8204efa8640f8e238",
+            "467c67fe9fd6da5c6204f87a662bd1a88899d4c2e8be0c791870905b713b7fd9",
+            "9b6af412995ce79e07adae4e7c0e71da444c33c6a279f00609ecf4867f88026c"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Crecer hasta todos los nodos",
+          "frames": [
+            169,
+            197,
+            230
+          ],
+          "hashes": [
+            "89cc6d975a989c2a6f33d0d86567d437f3a71bb0745042c4381dd61ceb6e2391",
+            "eedbbc80ac36a76381186140f47e850593a9ffa26fd98e380f5e104f56552d36",
+            "84831a6099ebb2c492b34534f2907dbab62d2527b9754e31a653213ef5114049"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Propiedad del corte",
+          "frames": [
+            247,
+            261,
+            277
+          ],
+          "hashes": [
+            "c830694daa67f7aefd01da8674e8e77ba5248ad30cde3f586357e1d69812986c",
+            "98aab10956dd0bfcdcbe8f0f238b31b6865e15c7a15b1e6715df6d6d4edbee0f",
+            "7c2e0910f5b73cae3a989a48d9d576c5b977e1079a46b8b9dd05eea436430a95"
+          ]
+        }
+      ],
+      "hook": "¿Se puede construir una red óptima una conexión a la vez?",
+      "question": "¿Qué arista elige Prim en cada paso?",
+      "rehook": "No elige la arista más barata global: exige cruzar el corte.",
+      "cover_sha256": "b050ba00ec61e6edf3f75990337c3a390b651c098e6b6e1ae7a516dc8fe7cfbb"
+    },
+    "EP117": {
+      "video_sha256": "f5c1bc9eb1aa274745807ed227a251c9506d6254b00664ef7eefd3eb4ff331e1",
+      "frames": 240,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Orden creciente por peso",
+          "frames": [
+            8,
+            21,
+            36
+          ],
+          "hashes": [
+            "168a079f7453e08bfeb92018c5f92412085b726da0dd87291b28a789d022b02c",
+            "7f5da55127ae3eb0c2bcfa58cb4b22f215c8096c7ac67c569329257eea129abf",
+            "ca4b2b71950a81a7f72cda03c67ee33726efcd6c45c4f2b68adce8b34bfd4c48"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Unir componentes",
+          "frames": [
+            49,
+            62,
+            79
+          ],
+          "hashes": [
+            "e3ae56687105fed1d3cf9b6132d3dab823b172d8c9b88fcff43a4c2e162ce711",
+            "6413bc43c3bf20d3f4bfb88fab27d3e396afb11dd591a3d638d5a05afd32fb9f",
+            "223f948218f3cfb872a08bd40263cda411d0972fc0646a83794438b060c79bf1"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Rechazar el ciclo",
+          "frames": [
+            94,
+            111,
+            132
+          ],
+          "hashes": [
+            "737045c4e2ace510a1e8849f7fb7cfb1d77454b090d683a5c102b82a03c19bb8",
+            "c4dc63af06811103531bf079e21d1fc198bf43fbf02c6a73f544e5971323617c",
+            "8647a06f981db3d9cbad2784fc80cef9cc8ecae141a59fedb439a22abc30acc6"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Última conexión válida",
+          "frames": [
+            149,
+            169,
+            192
+          ],
+          "hashes": [
+            "042840b6fd6dda29e31ebfcf193457618e58f7764999e2d8cc8a5d9a58e53130",
+            "99133fe13546a5ec37ff23a5d16559a820ae02aecf47612272753e722e48cae3",
+            "401e81fa7fb80be72af82d0023dfea9be59cb3482665e692f178003f0f92476d"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Prim y Kruskal",
+          "frames": [
+            206,
+            220,
+            236
+          ],
+          "hashes": [
+            "2c4549bc0adc72cde20a4eed44e93df2f7d0d5b6039d02de20edc3e03c2a05dc",
+            "4a375d42a55e4d9a105cd82a029fae2a13c5e30beed8aa8d43bc4ccab9687925",
+            "f620ccf588718d9064ef440788b1cda6e6758b27118bade86a5c87f322fb9688"
+          ]
+        }
+      ],
+      "hook": "¿Qué pasa si ordenamos todas las conexiones por costo?",
+      "question": "¿Cómo decide Kruskal cuándo descartar una arista?",
+      "rehook": "Una arista barata puede rechazarse si cerraría un ciclo.",
+      "cover_sha256": "37c2d6e8540f0406cffca724ad545478475b6204263e6aba34048a1d2ed8d1fc"
+    }
+  },
+  "cheat": {
+    "CS042_01.png": "670960d382339ed056e23077a715f0dfac4c5d79c738a13490257fcfda9747f1",
+    "CS042_02.png": "cab26fd2fdd59a8ca9a4eb1a7e56eb8233eb8ae5d3ae09a49a289483cbc0f295",
+    "CS042_03.png": "0c0549c2987b092e86c71dd88c887947d7f51c0e7826bd1c1372f398db33e797",
+    "CS042_04.png": "7b9c2610711c1667db3c7627428346d70f592ac26ceaf08d4d97d5be3182c241"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "2f83b7f455b42a81524d23ac4f3176f5851f32cbfa753473f04b3bb203287bf2",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "15 completed scene frames, 4 CS; weights 6 and 8 separated near respective segment to avoid ambiguity; Prim updates cut and real cost, Kruskal rejects cycle, MST total11 verified against exhaustive enumeration.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}

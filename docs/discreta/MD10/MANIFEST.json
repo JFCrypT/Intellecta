@@ -1,0 +1,258 @@
+{
+  "cycle": "MD10",
+  "episodes": {
+    "EP127": {
+      "video_sha256": "f23250a1a0aadf8fc68c3b605af25a959960b76ee6862c1a5acb4b33d1c4026b",
+      "frames": 216,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Mensaje, clave, criptograma",
+          "frames": [
+            8,
+            20,
+            34
+          ],
+          "hashes": [
+            "3ee3eb79228fe00d1f4a04e9953d087a2ad0ce35cdf4a09e03029b46f250964d",
+            "67eeffb3b1b9b53a19a6e782c182cc605497444c6af2c43534b41188bc6f28dd",
+            "884acc9bb1441edae45f2a51dee455db6cb4a075bfad729d438850e9876f5fd6"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Convertir letras en residuos",
+          "frames": [
+            47,
+            62,
+            79
+          ],
+          "hashes": [
+            "68dbb13a7f1ec94ead43e6442217bdc8b127e49529762adcccd83457d8911924",
+            "099d8ced10396db5375b5f7c125a788d2dfbeab4757e3356b8221805fef1db2e",
+            "1d7288870e203f3c2e49b9286f3a19bfae6616b7635788875f8fd7d840296445"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "El alfabeto vuelve a empezar",
+          "frames": [
+            95,
+            112,
+            132
+          ],
+          "hashes": [
+            "c517aaa9c2b0c7966692ea00d090364ec549e308f8f3bd51dd5463d45a506982",
+            "c27498bdd24f5c4750ca9977c61862b57db7b05e78e18bb8fc3cbc96c3737b99",
+            "a0b6dfd663426dcea72761e51878d955da388e5617e4f07fa2c58c15abe54d55"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Descifrar invierte la suma",
+          "frames": [
+            146,
+            161,
+            178
+          ],
+          "hashes": [
+            "a6f489775c28168cd646f1438764b118839af2779d18db2473e61ee757f55b8a",
+            "0fa65e5f349986bdd01844f9b8271e520f9d447b452de8a3977b23d5c7ba2338",
+            "454ce270fa055db32d2d5cc109b787eb8abb2532d34fa5f1a164f427881b11cf"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Un cifrado histórico, no seguro",
+          "frames": [
+            190,
+            200,
+            213
+          ],
+          "hashes": [
+            "db61aea5d832385444803c17dcb54b1d634428f3cd70ff7530eefa10eb04500b",
+            "00aa7c6db0d48e7a2852935df0a04d54b1b1d66b834de36e51deae0e91292837",
+            "65a6b395ccef4183682a43b1a63c5f58c52e8e757975c59dc325f283943c7735"
+          ]
+        }
+      ],
+      "hook": "¿Cómo convertir HOLA en KRÑD con una sola suma?",
+      "question": "¿Cómo funciona un cifrado por desplazamiento?",
+      "rehook": "La vuelta del alfabeto se explica con una congruencia.",
+      "cover_sha256": "5fbe19dc044b5884328027c270109460eac70bf72d60f3bbd4d6fa476091af07"
+    },
+    "EP128": {
+      "video_sha256": "432dc985e67cb8d7bc434a6e2005cd60517fc1b4c5940bd87eac0d4053517e81",
+      "frames": 236,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Una clave con más de una letra",
+          "frames": [
+            14,
+            35,
+            61
+          ],
+          "hashes": [
+            "799b23864188235adc9335d56987d55bae5081420381ca5316804b7fbf97112c",
+            "0e60627ca0e68a80225c6cad96dba1128564611bf2f3c4c2a4c860a10388f1a3",
+            "b4fee1cbac2042192f2714ce14648382358f859f160843aef34e470d04d3399c"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Cifrar en paralelo",
+          "frames": [
+            79,
+            98,
+            119
+          ],
+          "hashes": [
+            "d45a9de0abf962e7f8d10ec0e72107739daa93e5099b1056c09c201e8831363e",
+            "17dbfd58ec0e3f204fdb811645c6bd9d24fb30c929850a0a84305d4f399eab6a",
+            "960ed1ef01f079914e8d02fa80426aab3010c8c026a5db8dafaf5cd68f99f98f"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Descifrado modular",
+          "frames": [
+            136,
+            155,
+            176
+          ],
+          "hashes": [
+            "2ef1339ea3debc0981bb4f3d73da5da2670fd906fbba3520ff27a326f05da63a",
+            "51dd80cc07a86d23cc62067606dd6382dbe3f09a7b090ba9dd35bb31d8689dbf",
+            "1ee6a5a7a96b3ba903cced56526fe46a40e3f9e572725fe0d2247ea125e05ba3"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Repetición y regularidad",
+          "frames": [
+            187,
+            196,
+            206
+          ],
+          "hashes": [
+            "30a9fc677651253777e9834a746211718528c0d9a5e4f530975e11e79660af45",
+            "8113307fddb3d57b414fdf12937f543180bca6c4c45ce92b1cb054b42e327cf0",
+            "d207895b3f5bffa9b7f3196c668c1db93e774004a2a56c533dc03ed1d6858b17"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "No es criptografía moderna",
+          "frames": [
+            214,
+            223,
+            233
+          ],
+          "hashes": [
+            "673e7bafa9d04f72918ecd49ee5184446133868535cb2fc31cf8882479fdf24c",
+            "1671554932bf357db4f2d9329789e146566051ffa6ade3038f2cc3e4132c6fad",
+            "8cf3f2881d909eca9ea115f3163aa332665e377b6352b1a04b05636656b8f2ea"
+          ]
+        }
+      ],
+      "hook": "¿Y si cada letra tuviera un desplazamiento diferente?",
+      "question": "¿Cómo usa Vigenère una palabra clave repetida?",
+      "rehook": "La repetición de la clave deja una pista periódica.",
+      "cover_sha256": "dcb53210b2167b123a4d655b35185f77618e21b5561717d7558aa9eb75cf30e5"
+    },
+    "EP129": {
+      "video_sha256": "b41fcee71a333a488e8af64dba21c0565b6d3805dd8564047ec23a736f973169",
+      "frames": 255,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Un cuadrado de cinco por cinco",
+          "frames": [
+            13,
+            34,
+            58
+          ],
+          "hashes": [
+            "de585398686b309428be57753e925bfb8eaa286c06d1f144081af10642abe7af",
+            "e59b2dc89338c26504380e4ee9148445942771137bf1bbb4e3caf9062599e6da",
+            "2f802c7321b8548178a17b3b259d066097d713658f1915f0aa86145549c81073"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Tomar las coordenadas",
+          "frames": [
+            76,
+            93,
+            114
+          ],
+          "hashes": [
+            "86b3a60b792984b0d42c6431daaa7d91bf3ac4f50014faf487901c1eae9b5aa1",
+            "60b147b868c39072c4bc775ad696f414c8724a51071b4de11f24337dc5c65dd0",
+            "99e3c9c08f3cefef18c39afbfbfdc756e8f0b39b5e8bc20f7da1dedd97e84768"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Invertir la tabla",
+          "frames": [
+            130,
+            147,
+            168
+          ],
+          "hashes": [
+            "ad64c0b051309b1c3fd1a73beb9ff81115c5918cee13916c6e188e806e7cf6da",
+            "1d181d50265393a43e3f68cc1f39ae2bd50416676ad4874e8eea7b2365c97bc2",
+            "282e3f3b3d304b54c18c7219e3434f389398ef4d761f5db1b68c2e6d2a248e33"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "La celda I/J",
+          "frames": [
+            179,
+            188,
+            198
+          ],
+          "hashes": [
+            "2feb85ea6ad9f33869c9287afc46c58e5a700e80110edd1edd438f9ff72b0254",
+            "9e7d0d585d0d8c081ae369c6a3dcebaf572497bb354a3c514a3cc586b73246dc",
+            "523a5b2f9ca74eb4b55831fe0c3d1d02d61cd51b744a875fe210350fa451c5df"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Clasificación y límite",
+          "frames": [
+            212,
+            229,
+            250
+          ],
+          "hashes": [
+            "fda3395ca3b2e4e78e05e462a9601dcab11ed2bd018998a5f8a61a911f698436",
+            "1c86967f96f2958f944582ba68ef81d3aee4370bda6b38496ee4bf719cc7d70b",
+            "8108db7139136644e1bb96e5ce482d9523ff138d00872281b94cca6703cd6fe8"
+          ]
+        }
+      ],
+      "hook": "¿Cómo enviar letras usando únicamente dos números?",
+      "question": "¿Cómo transforma una tabla una letra en coordenadas?",
+      "rehook": "Dos letras pueden compartir una celda: mirá la ambigüedad.",
+      "cover_sha256": "4454b7b034b88f6a37c3cfcc4c6fc5f6b90aa9d38095a50455c62b32878ddd85"
+    }
+  },
+  "cheat": {
+    "CS046_01.png": "d5302bd2a0206549c0924ef8a50bdd1f278d6a14f0c63630ae0d2eeee3b6ce15",
+    "CS046_02.png": "28b15d2df30d3147ec136792cafb6cc384c05320669ade4139ac9b49f7936f5f",
+    "CS046_03.png": "5f3a889a2e2e65db8029e4faf8a2a74ad38696393e4f27fc651965c45da6eb1c",
+    "CS046_04.png": "5e1621247fb31dc30a645de29239fec27977fa49d5210ad13172dfd2727c9c96"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "77cebdce55a50e2344ff48058e4fa94085fb6b55b48cb3b19e3ea222a0af662d",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "Revisión de composiciones y placas finales, retículas y puntos enteros, ecuaciones y rótulos; en MD09 tablas de residuos, generador e inversos; en MD10 alfabeto de 27 símbolos, desplazamientos, Vigenère y cuadrado 5×5; comprobación de legibilidad y correspondencia técnica.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}
