@@ -1,0 +1,273 @@
+{
+  "cycle": "MD09",
+  "episodes": {
+    "EP124": {
+      "video_sha256": "261244624fd8ea79648ee67e0e1f23c44c573328ae39b07f555baba62d629a9f",
+      "frames": 286,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Operaciones con reglas",
+          "frames": [
+            10,
+            25,
+            44
+          ],
+          "hashes": [
+            "0af58063f9f86d43ae68e5be78f8fb75307a4a22218e40220f3ae64da19eca3b",
+            "86edd8ef0747e36162e3cf2de90f565dbd1c0f4905d8282df270de0715f9ecb9",
+            "b02de8cfa841e7108c66d661e1d2b758cb1e65ffdb7843314557b2e79ee73f6d"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Semigrupo, monoide y grupo",
+          "frames": [
+            57,
+            69,
+            83
+          ],
+          "hashes": [
+            "d09b3af731bbf96343c52c6ffd5d0d28ab88f6212239f991fb4614ac84c1d8f8",
+            "7e615069434f27688265f92b1b5f48fc43e76d5fda6ed0432c2c2c787d7baa9a",
+            "9770f3b60da392f2926b578522403a051fb046bdd893d70573c594dbaac5d620"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Suma en módulo 6",
+          "frames": [
+            99,
+            117,
+            139
+          ],
+          "hashes": [
+            "87fe74585c3ec2038357211a115311079f0e265ab0fd879e055a57db7547fb15",
+            "a2e3d45aa57aa8daf24a036ed8423fcc1aa3e6f718592c589ad15bb0e72a1184",
+            "884d3782d5323efe2dbb2ca2f4ac29a20859789280f47ef46d86a60b16d0be7e"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Producto y divisores de cero",
+          "frames": [
+            153,
+            166,
+            181
+          ],
+          "hashes": [
+            "3c24774ee141d49335036fcddc710a9c025324c3c35da1ec1e260425af286f91",
+            "7119da86b4ab438fe26320a1b7ec697e55c5bc159647d76f63d5ef5aa8654d67",
+            "ba360d045d70f991e738108e0556f841e20d1b6324c0344bb55fc0283b420b8d"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "¿Cuándo es un cuerpo?",
+          "frames": [
+            193,
+            206,
+            221
+          ],
+          "hashes": [
+            "b4d3f091df576cd5559c44e16d1bc0badbd2693f5cd114d25efc0ffb4a058e20",
+            "8334e93fdcee549c308e006f969058dedc8b351346df5a9d7e94b4bb4ed81a96",
+            "fc721569c6d9e4d1f159396d9e0b2e3a747c5b15eb1be1eb8f9f3352da76d8fc"
+          ]
+        },
+        {
+          "scene": 6,
+          "title": "El grupo multiplicativo",
+          "frames": [
+            237,
+            257,
+            280
+          ],
+          "hashes": [
+            "5ae3806e2ddcc21fe3f0baeab6a86811760e6adde326a86c9b5b10466fc818dc",
+            "ee5e65d1ba684c3577734590636c8e1d94a3a368d68f573d9034f35266af78bb",
+            "3399223ca3844052ccad541bb4d9005d0b6c8f534baaafcf6a6e1ef1c8ec94ad"
+          ]
+        }
+      ],
+      "hook": "¿Qué diferencia un conjunto de números de una estructura algebraica?",
+      "question": "¿Qué propiedades convierten una operación en grupo o anillo?",
+      "rehook": "En módulo 6, dos números no nulos pueden multiplicarse y dar cero.",
+      "cover_sha256": "987dc4b3057921aaafb8a525b6c03b5589c97422fc47ba19c75280c18d6f0367"
+    },
+    "EP125": {
+      "video_sha256": "d35b5c1ad51a2fa8daae37b5acb38e58d7e47b2e96bb08121b2924b94906ec17",
+      "frames": 257,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Congruencia módulo n",
+          "frames": [
+            17,
+            44,
+            76
+          ],
+          "hashes": [
+            "3e9d8d79b42f63fde0722eea283ce3bca9b8aea836f2f1813e382bad71f4508d",
+            "7fd9d88c52e1e6e812d8c6d0796fa56696ff9aeb054fff77dd831377a0ea5ee3",
+            "b24b9f4c1daa4045e795c699aaaf123a29cb41b971020ee418c55e82959d138c"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Sumar es avanzar en el reloj",
+          "frames": [
+            97,
+            115,
+            137
+          ],
+          "hashes": [
+            "e5d481347ba365be8a5448cf3ed1cdfe5d4ee1029d118f5384937f90a857bc0e",
+            "a2a6abb72871b11aeaa83484356ae5eec4375bcbe9bb1349218d11f8c080f9be",
+            "579401d289a36f6be504098a2a5b5689d3a1702a287162c820c0c17a8ff2ecc1"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Inverso multiplicativo",
+          "frames": [
+            151,
+            164,
+            179
+          ],
+          "hashes": [
+            "885bb9276c01c4639849ae4a1b88b60f3fecc20878150cc41f0972d853ca9102",
+            "b4e0d3acb7a5b56417eb25d5eb0c73c6fc20c8c050cc5fe96f2ee3a7007dfedf",
+            "41a2991a9acc08bbc7d6e298c6bc64739fdcf00736f3ee66355b5486d1cb70ba"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Ecuación con varias soluciones",
+          "frames": [
+            192,
+            206,
+            223
+          ],
+          "hashes": [
+            "b08eb06d6a63959ebaafbeaa89b5247e8914dd1e6624716a816d962386aaca4f",
+            "4ca48a3a95c207ad7d3e92d90b29b3ad3c62da2c3d947ebe2327ea36d359c47e",
+            "73e10800c3153123dd38ba18d52ceb3a1843a08cd204d460b3312fedf1086339"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Cuando no existe solución",
+          "frames": [
+            233,
+            243,
+            254
+          ],
+          "hashes": [
+            "adedbc73f36e11d529fecaf168461f6f9d44243ea38a41a430fba50ea027c9c4",
+            "89cbed1227d3625b61cee0608cba5bbab22a94dd9be6db7b17dac39ff5b6dce8",
+            "499e37b20508d211f4081ec72163b66093952c29935cf1bd8f9f813aa0b034bd"
+          ]
+        }
+      ],
+      "hook": "¿Qué significa que 17 y 3 sean iguales en cierto sentido?",
+      "question": "¿Cómo se resuelven ecuaciones dentro de un módulo?",
+      "rehook": "No siempre podemos dividir: el MCD decide si existe inverso.",
+      "cover_sha256": "d96b201acbeed831f7e47382a4da34459697300e0ef61b3dd0d8e5fbb6b54a3a"
+    },
+    "EP126": {
+      "video_sha256": "2f92cbca1cd707260a0929024c43fbeb2b3c24e60ca3d4ade13edd657cc02131",
+      "frames": 190,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Dos condiciones",
+          "frames": [
+            12,
+            31,
+            54
+          ],
+          "hashes": [
+            "2cfdbb47982f6706466d26093f8603f613f7171d4e378239c63b3a99c8a4f309",
+            "17d023d6096a75607a5c689154ed784d078ff9acc7aff8646ed7df97bf761324",
+            "cb1a6b08715c8c477c6a719ec8b2bf9216a831800b7bf370d8ae814ad13f2272"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "La coincidencia",
+          "frames": [
+            70,
+            85,
+            104
+          ],
+          "hashes": [
+            "d82512b45f797d5a5205090497ac67d53ec8cf4854ea874cb09de471683ddb1c",
+            "930bacf44a0645f4d101bfee061f0a8eebcecccdb3d728074c8a71a180a0d029",
+            "4f2c1c764554b5bd9f7c5f45ab94c04e9f418c6babd5e16a41919db1f9d499d0"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Construcción mediante inversos",
+          "frames": [
+            114,
+            123,
+            133
+          ],
+          "hashes": [
+            "18cfccbbab56b674fdf814dee761a0be7acebff988c27b92a32ae2701a3e2aad",
+            "b60d2cf4ff3843c4e5e84375fbcf5155e3459b39f184db86510cb2eeb50f9d8e",
+            "2db525212da6e7044244f302f69e910a01b03186fc37dd3bc11ebf05de8535b8"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Combinación final",
+          "frames": [
+            141,
+            150,
+            160
+          ],
+          "hashes": [
+            "2f4ba97d4a5886df488e346acc3778e3b4c6f65c048e5b764ec3613d893c293c",
+            "f49dc514b76d178fe54ab91dc34faccc5890a448288797dc034cb7bb89f7d9ac",
+            "28d00379249255e26255eba5bcc34bc787e3f910b836766a38569920294ad03a"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "La condición de coprimalidad",
+          "frames": [
+            168,
+            177,
+            187
+          ],
+          "hashes": [
+            "e94d77b9a688eea7f95d02e8d7efeb27eb55cd267c25a288519b4f2663d04df9",
+            "75754430c1369daea97cd870a40906b42a8f47d289b90ce141e97a7a2b9aa4c3",
+            "e4f2212399521f9bdc8fd0a21ca2413ea3376afce98b0f34f8bd76671745d7d8"
+          ]
+        }
+      ],
+      "hook": "¿Podemos recuperar un número con solo conocer dos restos?",
+      "question": "¿Cómo se combinan congruencias con módulos coprimos?",
+      "rehook": "Dos relojes diferentes identifican un único instante dentro de 15.",
+      "cover_sha256": "e96d0ccdadd053df8ca54094d7853761bb3122a5d3fdc65ac4a4d43e9e446e96"
+    }
+  },
+  "cheat": {
+    "CS045_01.png": "7c91247da30dc0196bc3c402e6430d82942ab8fd38c1bd950dda9d74041a9f10",
+    "CS045_02.png": "a568d530acb40a52b85616dfe4981c096fec5e9b5d22d1aad56c178a61c29316",
+    "CS045_03.png": "046167ecff1c38126e644adbbc625423ee1a30b76119cb3f1742db764a102598",
+    "CS045_04.png": "eff98479ab84e93867b607591bfc9d2ef4aafd1e025806b5506fb10e3de527e2",
+    "CS045_05.png": "b7b04e604e3a22e78b0162aac7abf8872b00fad61a81e3c3448939ed61de94aa"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "bb29bc1f4d9d704c31f2ca35f0179831ce98a3fe6244325fe129a7cb517f8718",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "Revisión de composiciones y placas finales, retículas y puntos enteros, ecuaciones y rótulos; en MD09 tablas de residuos, generador e inversos; en MD10 alfabeto de 27 símbolos, desplazamientos, Vigenère y cuadrado 5×5; comprobación de legibilidad y correspondencia técnica.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}
