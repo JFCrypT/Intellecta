@@ -1,0 +1,300 @@
+{
+  "cycle": "MD01",
+  "episodes": {
+    "EP100": {
+      "video_sha256": "0191c0f6c6da838967a8f0761b8cd3b1eaac0fe17150ae239eb14c404bc9d739",
+      "frames": 224,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "¿Qué tienen en común?",
+          "frames": [
+            7,
+            18,
+            32
+          ],
+          "hashes": [
+            "348a06e2ef811ec7db9bc0c45e80cfaa05bd10311b4b80f1d2a78019275fef7a",
+            "c05512a1ebc2e187c29246034432aab6526f0f6243b0d2db79264702abfb59f5",
+            "0c15906154b0ac89ca4ee6feb1eb9a70513bf0d0416701846eaa8365758b6b8e"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Así se construye un grafo",
+          "frames": [
+            40,
+            47,
+            57
+          ],
+          "hashes": [
+            "5c59b7b90d401f8420d576c31e278039a5449e05466dd3380e571efd7b71a75d",
+            "74116af2ce2295fbe892b743826f1c0296c323a27712bad0b3b51a4f6bbf5773",
+            "b934a32167bbb283817c7bf38ed4b4d61dcf9311b0e176c437d9bcd4524ed246"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "No todas las aristas son iguales",
+          "frames": [
+            69,
+            86,
+            105
+          ],
+          "hashes": [
+            "c69fb9a0d46b2824c5431ee4fce3e907075a98850d1c0bcf02aa65d995179ca8",
+            "d0a72dfa4bba0db7b63ddf143008c5145e35f00cd66729cb5a492ed584092b44",
+            "b0b8a60b712283633fdeefe12751b8e9922cdead3487d97f6d802e150b624f08"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "El truco de los grados",
+          "frames": [
+            119,
+            133,
+            150
+          ],
+          "hashes": [
+            "f0b7b6cd50cf62a6eea2fb223bc1bee38e740f23987a677ea6bcdcfe3e329f71",
+            "1cfcf926b51c9b04dafa3ce126be98eced4078fd0719a88fb621edeed4ad6e2d",
+            "47b99018bf7a53c2b74e4578c9849c77b027963054e68e72712cbc9887202a4a"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Un cubo también es un grafo",
+          "frames": [
+            163,
+            178,
+            195
+          ],
+          "hashes": [
+            "9ed9faf69999126118d332465239ffc50e87c9937ead178ee3cd96404e1dbab6",
+            "07c661d5f2b75fd383427d8eef952e6bf48cf915c7a942879eca119890ed6da3",
+            "119a94cc156d8dc3e6a859301ee0912ff977137a79fbbcd7a3e44cc23b585c9e"
+          ]
+        },
+        {
+          "scene": 6,
+          "title": "Completos y bipartitos",
+          "frames": [
+            205,
+            212,
+            222
+          ],
+          "hashes": [
+            "dcdbfd73c810f5bb14825286f469355dbc0557a42343c291f37e215b608e5254",
+            "5bd92012c64a753d24e72b3d94cfd067642a7cfabdee4ebbb02130226440425a",
+            "7825e62cc6e893f0f03ff1444cca30bbdf61846cce5dd198162136be909ecf84"
+          ]
+        }
+      ],
+      "hook": "¿Qué tienen en común Internet y un cubo?",
+      "question": "¿Cómo modelamos conexiones matemáticamente?",
+      "rehook": "Ahora contemos aristas sin enumerarlas.",
+      "cover_sha256": "161ea9b9deb64e154816d8b4589da7a0b00456e4c8eb929ceccc68d5a1cbe2d7"
+    },
+    "EP101": {
+      "video_sha256": "9a2231224ae92240977df4e8686d050a3a9c722ad0da8ef59f277685100c1ea1",
+      "frames": 216,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "El desafío del lápiz",
+          "frames": [
+            7,
+            18,
+            32
+          ],
+          "hashes": [
+            "165ee74c71a23fcd40486f0917a1f718b5929e71d66e4f56e9c6606fcbc42e47",
+            "a1804cd39e63234572511d1c79b17197f6f18e16b06dd65bb22977de5528d887",
+            "34652fa93ce871f2385e058e6ac5fd308681637b50f4511423327fa73d08a752"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Camino, recorrido, ciclo",
+          "frames": [
+            43,
+            56,
+            71
+          ],
+          "hashes": [
+            "5e626796cf4dcc47ff6ec56cec79d2bf7c944c9b0a199c6ec68a44d8b636e52f",
+            "53fc51027d285e5e1e8b677447c8ce220a120ee26097878f8d4a42c9afadbc81",
+            "5b50df5823e31dd528e7c4103656ca1c5915384c1aab19afddb90cedf2eb9a0e"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Distancia y conectividad",
+          "frames": [
+            81,
+            90,
+            100
+          ],
+          "hashes": [
+            "f61132fd847506e8df6476887d1c5c09cad91be5993345d139516c469f1ebeff",
+            "688a8d5324663754bdf6b875ba4f2cafa77b611aa3c5392fb1ea7d35ed5725b5",
+            "cb773d7c4c2bbf01e830ef1c4d7d61999330adbe8bebf2393997d78f9bc52430"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Solo dos grados impares",
+          "frames": [
+            113,
+            128,
+            147
+          ],
+          "hashes": [
+            "63c22b88ee0095876fe682f723043c1c29e273ec93b28586ec0bb14502c081a2",
+            "6381f909ef3dca9ff3d1a5bc4cc0e8283d671f67c766f4381a4b9daf06c94edf",
+            "ab0d58c5519d49916ca9efc8ca0b6165b9c41eae22f39cbfcd327281a6410bfc"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "¿Y si todos son pares?",
+          "frames": [
+            160,
+            173,
+            188
+          ],
+          "hashes": [
+            "5aed07c02d5914f043846414787853edbf54f37602c194a2aaa5b3dfe23ed643",
+            "141d9d60f8f10e9e19c4b691e9ada0d97f27a23e9b8bc2abbbc8ebf8d18da92e",
+            "a3445066bb681c6d1815ea18b4113df71a9fcc39767cd8df3f87d6870eff4963"
+          ]
+        },
+        {
+          "scene": 6,
+          "title": "No alcanza con la paridad",
+          "frames": [
+            197,
+            204,
+            214
+          ],
+          "hashes": [
+            "a1f58cd5fde813e7df5b92f471f0cdb113acf2f74743099058e34478fcb7e8e8",
+            "d4120c2c4dacb46fb97377b9be3e97aaf089fce72dd3e35e6dc574e80185dd6e",
+            "093f28c141374e97620921a5420cf4683fba46cbf7beb6a2892210020d4afdab"
+          ]
+        }
+      ],
+      "hook": "¿Podés dibujar una red sin levantar el lápiz?",
+      "question": "¿Cuándo se puede pasar por cada arista una vez?",
+      "rehook": "No hace falta ensayar todas las rutas: mirá los grados.",
+      "cover_sha256": "b14e912b2fc572ac65404504bbc05b09674bc6fd7b7d3f6f4041bcd0a8eb0384"
+    },
+    "EP102": {
+      "video_sha256": "988710439476506fc7134084da689eea1487158236aab68dd5e70700139cfd85",
+      "frames": 236,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Ahora importa el vértice",
+          "frames": [
+            9,
+            24,
+            42
+          ],
+          "hashes": [
+            "0ebc23cfda1a38656341d2f102c617a86f0fcc683c66e3694d4d61b38f365dc8",
+            "9c3704d9b3fab651557f0988a19dfe46d281825d827d8a1a0cc5db369f3ca766",
+            "6babe68bb5f73a146c36e4447d5e9a3bfa8d0fecb0b458a6d37dc2f4a19c1d67"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Cerrar la vuelta",
+          "frames": [
+            55,
+            68,
+            83
+          ],
+          "hashes": [
+            "747798890da5868240d3f5a5fa1bf258e0b3064418d7fe617387c828e7e08616",
+            "f19773822389bf4b72f18517f482519941e1ad6b0fc4397233c96d6afb6f4bae",
+            "36adf125ca50fb76143078af85bccad8854a3df54f4e5332cc1b8703fcc4ea83"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Una red puede tener ambos",
+          "frames": [
+            95,
+            108,
+            123
+          ],
+          "hashes": [
+            "473ddb6a7442b772f9336f8450225c76c94be81a0b189727f132bac8517c2601",
+            "36cd7b27aae62ac3841fb21e8125de354fbd03a6f794c424ef2bc184f05b96db",
+            "4520741e4875b5bb5d7cf744dc3ec2957e16ca03b2bb291468a752ce9481bd7a"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Un contraejemplo revelador",
+          "frames": [
+            133,
+            142,
+            153
+          ],
+          "hashes": [
+            "3ed4e5ec2cc7f6d890bcd0fa408440687e9c615e11039687f00298a9286a4e08",
+            "78bbb01c19d7e2b53ddc5738e52afd762ce5649b923c347505342d3152f9d4b4",
+            "5b8423953040eca1a5894485dc6233bb49a342a629457d4ce1d8561f2f7166f1"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "El criterio de Dirac",
+          "frames": [
+            164,
+            177,
+            192
+          ],
+          "hashes": [
+            "f96ef7f5ea599e8d5e0155b581ff7048962c5bcf92d4eb3fc056d81c5a4b9094",
+            "2f350231687b2751a5deb0ee82645ac56e61dfd86da1c295587e8467025dc9a5",
+            "6d3f3ed6f969f78b8ad6bb05e399b9a9322161d1b48b951d5a672c0c8d84f049"
+          ]
+        },
+        {
+          "scene": 6,
+          "title": "¿Cómo se verifica?",
+          "frames": [
+            204,
+            217,
+            232
+          ],
+          "hashes": [
+            "15b0c195b606e0a1dcc178962b1988cc34f1f17b60ba028fb02f4cb197b56625",
+            "47a06062ca58935778b29b60126c8b5f2e99881a534096ab4bc8ea4a6dbcd861",
+            "060e770fe86a9897a1d86249119ec2b8a4d52063cd69bf7764696aa65db545eb"
+          ]
+        }
+      ],
+      "hook": "¿Visitar todos los puntos es lo mismo que recorrer cada conexión?",
+      "question": "¿Qué cambia si debemos visitar cada vértice una vez?",
+      "rehook": "Los grados ayudan, pero no resuelven todo.",
+      "cover_sha256": "ed6337098a47d6fc0952957431a1fa5fb5467fcb8837321f6965a254612743fe"
+    }
+  },
+  "cheat": {
+    "CS037_01.png": "f87c374e7d58949d4bc70fc52ce33f5b1eed0acf46535a7c23d672f1f4c13b47",
+    "CS037_02.png": "c924ec3c74c934febf696d85fdb8bec93299db2885cde4d22ad7265f31b03965",
+    "CS037_03.png": "66ccb23aaeb6e081f8b80dcace0c0edd543cd4f931d4cae9f67dd8a7e5a813aa",
+    "CS037_04.png": "3f73772fc052342fe70e14c54ecd28f7c2972b64cf1f31f6308c890781332e39"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "a1befe75f464755b99ef6673365379770ed111c5e4a313f0656ffd0c04b493bd",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "18 scenes final-state contact sheet, critical Euler/Hamilton paths and Q3 3D frames; refined contrast, brand spacing and typography; 4 full static cards checked for bounds",
+    "caution": "Preliminary mute; final audiovisual QA and timing pending after owner approval."
+  }
+}
