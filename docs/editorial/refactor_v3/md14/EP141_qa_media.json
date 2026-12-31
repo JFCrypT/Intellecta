@@ -1,0 +1,36 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_type": "video",
+      "width": 540,
+      "height": 960,
+      "r_frame_rate": "24/1",
+      "duration": "39.958333",
+      "nb_frames": "959"
+    }
+  ],
+  "scene_boundaries_s": [
+    0,
+    2.7917,
+    24.4583,
+    29.5417,
+    35.0417,
+    39.9583
+  ],
+  "sample_times_s": [
+    0,
+    1.12,
+    2.46,
+    11.46,
+    21.86,
+    26.49,
+    28.93,
+    31.74,
+    34.38,
+    37.01,
+    39.37
+  ],
+  "ffmpeg_decode": "PASS"
+}

@@ -1,0 +1,68 @@
+{
+  "source_hashes": "PASS ZIP and approved TinyML v1.1 PDF exact",
+  "EP045": {
+    "samples": [
+      0.0,
+      0.5,
+      0.75,
+      0.875,
+      0.9375,
+      0.96875,
+      0.984375,
+      0.9921875,
+      0.99609375
+    ],
+    "arbitrary_hold_checks": 4000,
+    "pole": 0.5,
+    "ROC": "|z|>0.5"
+  },
+  "EP046": {
+    "w": [
+      6.24467228873829,
+      -6.24467228873829
+    ],
+    "qx": [
+      81,
+      24
+    ],
+    "qw": [
+      127,
+      -127
+    ],
+    "A": 7239,
+    "z_FP32": 3.596931238313255,
+    "z_INT8": 3.559463204580825,
+    "sigmoids": [
+      0.9733234419046969,
+      0.9723331407874454
+    ],
+    "exhaustive_integer_combinations": 65025,
+    "scope": "synthetic, segmented window, not physical tests, no finite unregularized optimum; custom symmetric quantizer"
+  },
+  "EP047": {
+    "gm": 0.004,
+    "rd": 50000.0,
+    "mu": 200.0,
+    "Av_FC": -20,
+    "Av_PC": 20,
+    "Av_DC": 0.8,
+    "KCL_cases": 93,
+    "RTH_ohm": 248.75621890547265,
+    "example_Av": 0.9708737864077669,
+    "BJT_Av": 0.9780898196344269,
+    "BJT_Ro": 17.314418008965077
+  },
+  "CS016": {
+    "plates": 10,
+    "dimensions": "1080x1350 RGB",
+    "scope": "same source equations and schematics, graphical examples and sign conventions."
+  },
+  "references": [
+    "MIT 6.007 Lecture 22 Z-transform https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/b3b5ec728db307c90d13c1eb330434a0_MITRES_6_007S11_lec22.pdf",
+    "MIT 6.012 Lecture 24 https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-spring-2009/ae8671dac065308b639051497096a84a_MIT6_012S09_lec24.pdf",
+    "Google AI Edge https://developers.google.com/edge/litert/quantization/quantization_spec",
+    "Google ML https://developers.google.com/machine-learning/crash-course/logistic-regression/loss-regularization",
+    "Jacob et al. CVPR 2018 https://openaccess.thecvf.com/content_cvpr_2018/papers/Jacob_Quantization_and_Training_CVPR_2018_paper.pdf"
+  ],
+  "status": "PASS independent source/math"
+}

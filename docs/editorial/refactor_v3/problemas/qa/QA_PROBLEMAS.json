@@ -1,0 +1,169 @@
+{
+  "status": "PASS theory and media",
+  "source_sha": "08799818174aad1adc1cb49c524df29cfc080882aadabe3356b1661291a57bec",
+  "original_cs_sha": {
+    "CS013_01.png": "8eabb8697d9e5cd9d8e03c210d5b45031a20a619138d8b105f9ecbd9a3c71674",
+    "CS013_02.png": "1f4118d57b028493c339cf17d101f6642cdfcd58ca2306602638d9bee1783b12",
+    "CS013_04.png": "5851e9424ae45e81552b770462dc02fbad959588432e5e83fbb7a47a85921565",
+    "CS013_03.png": "a9fcce8d2e146a8114e1fa14793dee26cb03b0335e1ec74eb8aa7303a32a78ab"
+  },
+  "references": [
+    "https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf",
+    "https://www.claymath.org/wp-content/uploads/2022/06/hodge.pdf",
+    "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf",
+    "https://www.claymath.org/millennium/p-vs-np/",
+    "https://www.claymath.org/millennium/hodge-conjecture/",
+    "https://www.claymath.org/millennium/yang-mills-the-maths-gap/",
+    "https://www.rfc-editor.org/rfc/rfc1122.html",
+    "https://www.rfc-editor.org/rfc/rfc9293.html",
+    "https://www.rfc-editor.org/rfc/rfc768.html",
+    "https://www.rfc-editor.org/rfc/rfc791.html",
+    "https://www.rfc-editor.org/rfc/rfc1812.html",
+    "https://www.rfc-editor.org/rfc/rfc826.html",
+    "https://www.rfc-editor.org/rfc/rfc5737.html"
+  ],
+  "EP015": {
+    "vertices": "ABCDEF",
+    "edges": [
+      "AB",
+      "BC",
+      "CD",
+      "DE",
+      "EF",
+      "AC",
+      "BE",
+      "CF"
+    ],
+    "oriented_valid_paths": [
+      "ABCDEF",
+      "ABCFED",
+      "ABEDCF",
+      "ABEFCD",
+      "BACDEF",
+      "BACFED",
+      "DCABEF",
+      "DCFEBA",
+      "DEBACF",
+      "DEFCAB",
+      "DEFCBA",
+      "FCABED",
+      "FCDEBA",
+      "FEBACD",
+      "FEDCAB",
+      "FEDCBA"
+    ],
+    "permutations": 720,
+    "scope": "Hamiltonian path not TSP; polynomial verifier for yes certificates; enumeration not lower bound; NP completeness; P subset NP open equality"
+  },
+  "EP016": {
+    "scope": "Deligne CP smooth projective complex variety, type (p,p) rational classes, domain rational linear combination codim p cycles; CP2 hyperplane CP1 class generates H2. Real circle analogy only, sphere depicts CP1 not CP2. Hodge general open.",
+    "sphere_inverse_samples": 961,
+    "sphere_residual": 2.220446049250313e-16
+  },
+  "EP017": {
+    "scope": "Jaffe-Witten for every compact simple gauge group G, nontrivial quantum YM R4, positive mass gap; qualitative energy spectrum, gauge-invariant observables, classical curvature transformation, lattice schematic 2D no proof; open."
+  },
+  "CS013": {
+    "encapsulation": [
+      100,
+      120,
+      140,
+      158
+    ],
+    "networks": [
+      "192.0.2.0/24",
+      "198.51.100.0/24"
+    ],
+    "scope": "4-layer model, OSI approximate; minimal TCP/IPv4, no options, Ethernet header 14,FCS4; no VLAN/preamble/IFG. UDP8 distinct, TCP no app message boundaries; documentation addresses, no actual traffic"
+  },
+  "media": {
+    "EP015.mp4": {
+      "sha": "2376a3cff64b049ae5f2f4e97dad6861e1ec78cb3aff6343548927162c661164",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "458"
+          }
+        ],
+        "format": {
+          "duration": "19.083333"
+        }
+      },
+      "decode": "PASS"
+    },
+    "EP016.mp4": {
+      "sha": "7fc58dbccc6a357e20501b4aedd3347ea5da08075928b66dca557f138e40146f",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "411"
+          }
+        ],
+        "format": {
+          "duration": "17.125000"
+        }
+      },
+      "decode": "PASS"
+    },
+    "EP017.mp4": {
+      "sha": "772dd2fe522c6cb457485ca3ed4ba529c5fdc5149e4e5be4aac999d50ebda030",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "507"
+          }
+        ],
+        "format": {
+          "duration": "21.125000"
+        }
+      },
+      "decode": "PASS"
+    },
+    "CS013_01.png": {
+      "sha": "0650717e932462b6f852b9d92c6e0f3fcf774848acfb768a319a6bd2cb0fe2b4",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS013_02.png": {
+      "sha": "9fb7f699eee09ac0ac15e62b03acd8dc6cce2319a3c14ac5ac164dcbebcbb1b2",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS013_03.png": {
+      "sha": "23f156c483bfe9317c3a16c18d9b7abe3a6d98ff0d3ef3f705f0b87ec59be4fa",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS013_04.png": {
+      "sha": "f30f936d036a6ea74e5959c3fa7dbca6a374c33400a20355123ee35b9c772fbf",
+      "size": [
+        1080,
+        1350
+      ]
+    }
+  }
+}

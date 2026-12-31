@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "assertions": 8789,
+  "chunk_cases": 8256,
+  "stride": 80,
+  "E": [
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "q": [
+    1,
+    1,
+    0
+  ],
+  "cosine_scores": [
+    0.9486832980505137,
+    0.3162277660168379,
+    0.0
+  ],
+  "independent_cosine_cases": 500,
+  "cosine_max_error": 2.220446049250313e-16,
+  "precision_at2": 0.5,
+  "recall_at2": 1.0,
+  "top2": [
+    "D1",
+    "D2"
+  ],
+  "fact_table_cases": {
+    "alarma térmica": "35 °C [D1]",
+    "muestreo": "2 s [D2]",
+    "bomba": "12 V [D3]",
+    "presión máxima": "Sin evidencia",
+    "temperatura": "Sin evidencia"
+  },
+  "assessment_correct": 3,
+  "assessment_n": 3,
+  "CS033": [
+    {
+      "file": "CS033_01_v3.png",
+      "source_sha256": "002433400f4a0db04d73a2b316601ce477bf591eb2e2ad01c764b7fcf6110ba0",
+      "unchanged_nonbackground": true
+    },
+    {
+      "file": "CS033_02_v3.png",
+      "source_sha256": "e12fa9fa07ab9a5eabd4a1e8c4724128446baf432c6ba804dff30c907c876154",
+      "unchanged_nonbackground": true
+    },
+    {
+      "file": "CS033_03_v3.png",
+      "source_sha256": "79935f86fa175b18c4dc2882d1a5d04b271bb104bcec4378b2572f236e88d5d1",
+      "unchanged_nonbackground": true
+    },
+    {
+      "file": "CS033_04_v3.png",
+      "source_sha256": "1ba16531890604512648b1f4f97ceb523acc585e149d20d3297757712134f372",
+      "unchanged_nonbackground": true
+    }
+  ],
+  "glyphs_checked": 35,
+  "scope": "Synthetic vectors and deterministic field-rule only, no actual encoder, retrieval service, LLM or API. Numerical similarity is not probability."
+}

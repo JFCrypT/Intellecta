@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T12:17:00-03:00",
+  "updated_art": "2026-12-31T12:23:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -14,7 +14,7 @@
     "cycles": 36,
     "videos": 108,
     "cheat_sheets": 36,
-    "complete_cycles": 26
+    "complete_cycles": 30
   },
   "publication_31_12": false,
   "cycles": [
@@ -992,36 +992,37 @@
         {
           "id": "EP045",
           "title": "Transformada Z y control digital",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP046",
           "title": "TinyML: IA sin Internet en un ESP32-S3",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP047",
           "title": "MOSFET: modelos de pequeña señal",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS016",
           "title": "Modelo de pequeña señal MOSFET",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "9dc75e1665c2c81ccd9a1c0e629317b7647bb4d11bfdce3a81e00564d3a159ab"
     },
     {
       "order": 26,
@@ -1111,36 +1112,37 @@
         {
           "id": "EP139",
           "title": "Orden superior y recurrencias no homogéneas",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP140",
           "title": "Crecimiento logístico y préstamos con pagos",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP141",
           "title": "Recurrencias y operaciones de ordenamiento burbuja",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS050",
           "title": "Modelos discretos",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "4c36cc7ccfeadd7c074986560db1b5615371de74d6b1572343702fb637cbd15a"
     },
     {
       "order": 29,
@@ -1150,36 +1152,37 @@
         {
           "id": "EP088",
           "title": "Fragmentación, embeddings e indexación",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP089",
           "title": "Recuperación vectorial y similitud coseno",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP090",
           "title": "Agente RAG con fuentes y evaluación",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS033",
           "title": "RAG",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "946bd41c32a5b9de7b1b74ce53601173d4db4c02548c3b1d4692e32f41f6034f"
     },
     {
       "order": 30,
@@ -1228,36 +1231,37 @@
         {
           "id": "EP015",
           "title": "P vs. NP",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP016",
           "title": "Conjetura de Hodge",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP017",
           "title": "Yang–Mills y salto de masa",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS013",
           "title": "TCP/IP",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "4f7a2fdac803cf59e1aa0fbfe0d2a56af0f5195d480d9f25881c5ed335378d46"
     },
     {
       "order": 32,
@@ -1267,7 +1271,7 @@
         {
           "id": "EP145",
           "title": "Formas normales disyuntiva y conjuntiva",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1275,7 +1279,7 @@
         {
           "id": "EP146",
           "title": "Completitud funcional, NAND/NOR y circuitos",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1283,7 +1287,7 @@
         {
           "id": "EP147",
           "title": "Mapas de Karnaugh y minimización",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1291,7 +1295,7 @@
         {
           "id": "CS052",
           "title": "Circuitos lógicos",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1306,7 +1310,7 @@
         {
           "id": "EP076",
           "title": "LLM vs. agente",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1314,7 +1318,7 @@
         {
           "id": "EP077",
           "title": "Herramientas y ejecución",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1322,7 +1326,7 @@
         {
           "id": "EP078",
           "title": "Agentes cooperativos y verificación",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1330,7 +1334,7 @@
         {
           "id": "CS029",
           "title": "Agentes",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1345,7 +1349,7 @@
         {
           "id": "EP148",
           "title": "Alfabetos, cadenas y operaciones de lenguajes",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1353,7 +1357,7 @@
         {
           "id": "EP149",
           "title": "Expresiones regulares, concatenación y clausura de Kleene",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1361,7 +1365,7 @@
         {
           "id": "EP150",
           "title": "Lenguajes regulares y no regulares",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1369,7 +1373,7 @@
         {
           "id": "CS053",
           "title": "Lenguajes y regex",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1384,7 +1388,7 @@
         {
           "id": "EP094",
           "title": "Hashing, salt y Argon2id",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1392,7 +1396,7 @@
         {
           "id": "EP095",
           "title": "Passkeys y WebAuthn",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1400,7 +1404,7 @@
         {
           "id": "EP096",
           "title": "PKI, X.509 y TLS 1.3",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1408,7 +1412,7 @@
         {
           "id": "CS035",
           "title": "Autenticación",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
