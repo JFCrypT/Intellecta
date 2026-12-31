@@ -1,0 +1,14 @@
+output/
+logs/
+media/
+checkpoint/
+cache/
+deps/
+deps_sources/
+reference/
+__pycache__/
+*.mp4
+*.png
+*.jpg
+*.pdf
+*.zip
