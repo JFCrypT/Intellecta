@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "fuente": "MIT OCW 6.006 Spring 2020 Lecture 13 — Dijkstra, https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-13-dijkstra/",
+  "hipotesis": "grafo no dirigido con pesos no negativos",
+  "orden_fijados": [
+    "A",
+    "C",
+    "D",
+    "B",
+    "E"
+  ],
+  "distancias": {
+    "A": 0,
+    "B": 8,
+    "C": 2,
+    "D": 5,
+    "E": 9
+  },
+  "predecesores": {
+    "A": null,
+    "B": "A",
+    "C": "A",
+    "D": "C",
+    "E": "D"
+  },
+  "relajaciones_validadas": 5,
+  "rutas_exhaustivas": [
+    [
+      [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      9
+    ],
+    [
+      [
+        "A",
+        "B",
+        "E"
+      ],
+      13
+    ]
+  ],
+  "camino_reconstruido": [
+    "A",
+    "C",
+    "D",
+    "E"
+  ],
+  "video": {
+    "sha256": "5491e3ffa0207f303a29998a2bfd819b2673979ad81bcccd528e87950eb2bef6",
+    "metadata": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 540,
+          "height": 960,
+          "avg_frame_rate": "24/1",
+          "nb_frames": "407"
+        }
+      ],
+      "format": {
+        "duration": "16.958333",
+        "size": "978427"
+      }
+    },
+    "fotogramas_controlados_s": [
+      0,
+      0.6,
+      2.4,
+      3.5,
+      5,
+      6.4,
+      8.5,
+      10.5,
+      12.5,
+      15.7
+    ],
+    "generador": "Manim CE 0.19.0",
+    "animaciones": 35
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "source": "Lynch & Park, Modern Robotics, Cambridge University Press, video supplement Velocity Kinematics and Statics (2R)",
+  "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/",
+  "method": "Extracted and executed actual fk() from animation source via AST, independent homogeneous transforms and invariance of link lengths",
+  "source_sha256": "307cefb31b0462b57f96483e3e5a8da473b8bc66e4c788820419a5bc5e58bb87",
+  "random_configurations": 2000,
+  "max_abs_error_m": 1.6653345369377348e-16,
+  "sample_q0_90_m": [
+    0.2,
+    0.15
+  ],
+  "rehook_q30_90_m": [
+    0.09820508075688779,
+    0.2299038105676658
+  ],
+  "checks": "PASS",
+  "scope": "Kinematic model and numerical visual positions; no forces, speed control, collisions or physical robot accuracy inferred. This silent preliminary is a style validation, not the complete lesson."
+}

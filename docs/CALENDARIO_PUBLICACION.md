@@ -1,47 +1,49 @@
 # Calendario de publicación y reserva
 
+**VIGENTE 31/12/2026 10:45 ART — rediseño editorial y reanudación condicionada:** El 31/12 es exclusivamente de rediseño/refactor, sin publicar. Se prepararon tres pilotos visuales reales (EP085, EP110, EP092); entregados para validar el estilo, NO son versiones publicables. Pendiente aprobación explícita del nuevo estándar y posteriormente de las versiones exactas modificadas. Desde 01/01/2027 se retoma la publicación únicamente con versiones aprobadas y QA teórico, visual y audiovisual PASS. Mantener orden de 36 ciclos, uno por día y cuatro horarios previos, desplazados un día; si no llega aprobación o QA, desplazar sin comprimir. ES001 y EP085 anteriores permanecen retirados; 73 publicaciones por red; ES002 reservado. Conservar el archivo histórico privado. Nuevo criterio: fenómeno grande en acción desde primer cuadro, pregunta, recompensa temprana y regancho, fórmulas progresivas, Manim dinámico, 3D donde aporta, fidelidad al modelo y bibliografía confiable. Mantener voz, música synthwave existente autorizada, portada inicial, hashtags y espejo original. [Pilotos y comprobaciones](editorial/pilotos/QA_PILOTOS_ESTILO.md).
+
 **31/12/2026 00:42–00:43 ART — aprobación conjunta MD:** El calendario y sus 36 ciclos no cambian. Las 18 propuestas visuales MD se presentan juntas con revisión teórica y visual (54 EP, 18 CS); no publicar MD antes de la aprobación conjunta y QA final. Después, presentar recordatorio nocturno de la versión aprobada, para posibles ajustes de último momento. Los otros ciclos originales mantienen aprobación diaria; Robótica ya aprobada. GitHub debe permanecer modular, con código, documentación y QA, sin medios ni archivos de clase privados.
 
 **31/12/2026 00:18–00:21 ART — calendario intercalado aprobado:** José aprobó 18 ciclos nuevos de Matemática Discreta (EP100–153 y CS037–054) basados en 15 materiales de clase, 816 páginas, intercalados uno a uno con los 18 ciclos originales sin alterarlos ni cambiar su orden relativo. 36 ciclos, 144 piezas pendientes (108 videos y 36 fichas) en espejo IG–TT; 62 originales publicados se preservan. Revisión teórica general MD y aprobación visual explícita diaria del ciclo siguiente (3 videos, todas las láminas CS), preferentemente noche previa; QA teórico y audiovisual posterior antes de publicar. Robótica EP085–087 y CS032 v2.0 aprobados expresamente 00:21 ART; no solicitar nuevo visto bueno salvo cambio sustantivo. Horarios 09:00, 12:30, 18:30, 21:30 ART; no publicar antes ni sacrificar calidad; si hay retraso, mover íntegramente el calendario sin agrupar ciclos. Cierre objetivo 04/02/2027. Los calendarios anteriores son históricos; prevalece el siguiente.
 
 | Fecha (ART) | Ciclo | 09:00 | 12:30 | 18:30 | 21:30 |
 |---|---|---|---|---|---|
-| 31/12 | Robótica matemática | EP085 Cinemática directa | EP086 Cinemática inversa | EP087 Jacobiano y singularidades | CS032 Robótica |
-| 01/01 | MD01 · Fundamentos de grafos | EP100 Vértices, aristas, grados y tipos de grafos | EP101 Caminos, distancias y recorridos eulerianos | EP102 Caminos y ciclos hamiltonianos | CS037 Fundamentos de grafos |
-| 02/01 | Autovalores y autovectores | EP054 Autovalores y autovectores: interpretación geométrica | EP055 Cálculo de autovalores y autovectores | EP056 Rotación de cónicas por autovectores | CS022 Autovalores, autovectores y rotación de cónicas |
-| 03/01 | MD02 · Representaciones y redes | EP103 Lista y matriz de adyacencia; potencias Aᵏ | EP104 Listas y matrices de incidencia | EP105 Grafos sociales: centralidad y comunidades | CS038 Representaciones de grafos |
-| 04/01 | Matemática de señales y osciloscopio | EP091 Complejos, Euler y fasores | EP092 Figuras de Lissajous | EP093 Pulsaciones y sonificación de sensores | CS034 Señales |
-| 05/01 | MD03 · Planaridad y coloración | EP106 Grafos planares: K₄, K₅ y K₃,₃ | EP107 Fórmula de Euler y teorema de Kuratowski | EP108 Número cromático y cuatro colores | CS039 Planaridad y coloración |
-| 06/01 | Comunicaciones digitales | EP097 ASK, FSK y PSK | EP098 QPSK y 16-QAM | EP099 BER: simulación con ruido | CS036 Modulaciones |
-| 07/01 | MD04 · Rutas óptimas | EP109 Grafos ponderados y costo de caminos | EP110 Dijkstra: relajación y distancias mínimas | EP111 Dijkstra: reconstrucción de una ruta | CS040 Dijkstra |
-| 08/01 | Métodos matemáticos | EP007 Descenso por gradiente | EP010 Método de Newton | EP011 Transformada de Laplace | CS012 Criptografía |
-| 09/01 | MD05 · Árboles y búsquedas | EP112 Árboles, bosques y raíz | EP113 Árboles m-arios, binarios y balanceados | EP114 BFS y DFS animados | CS041 Árboles y recorridos |
-| 10/01 | Integración numérica | EP048 Rectángulos vs trapecios | EP049 Regla de Simpson 1/3 | EP050 Integración digital en Arduino | CS020 Integración numérica |
-| 11/01 | MD06 · Optimización de redes | EP115 Árbol recubridor mínimo | EP116 Algoritmo de Prim | EP117 Algoritmo de Kruskal | CS042 Prim y Kruskal |
-| 12/01 | Estimación y algoritmos | EP004 Filtro de Kalman | EP005 Muestreo y aliasing | EP006 Búsqueda binaria | CS011 UART, SPI, I²C y CAN |
-| 13/01 | MD07 · Aritmética entera | EP118 Divisibilidad, primos y factorización | EP119 MCD y MCM | EP120 Algoritmo de Euclides | CS043 Aritmética entera |
-| 14/01 | Ingeniería y sistemas | EP028 Safety vs. Security | EP002 Circuitos RC, RL y RLC | EP003 Atractor de Lorenz | CS010 PWM |
-| 15/01 | MD08 · Ecuaciones diofánticas | EP121 Soluciones enteras y condición de existencia | EP122 Euclides extendido e identidad de Bézout | EP123 Familia general de soluciones y problema aplicado | CS044 Ecuaciones diofánticas |
-| 16/01 | Control y electrónica | EP033 Modelos de sistemas de primer y segundo orden | EP043 Bode y márgenes de estabilidad | EP044 BJT: modelos de pequeña señal | CS015 Modelo de pequeña señal BJT |
-| 17/01 | MD09 · Aritmética modular | EP124 Semigrupos, grupos, anillos y ℤₙ | EP125 Congruencias, inversos y ecuaciones modulares | EP126 Teorema chino del resto | CS045 Aritmética modular |
-| 18/01 | Matemática y circuitos | EP018 Conjetura de Poincaré | EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | EP034 Álgebra de bloques y reducción de diagramas | CS014 Activaciones en redes neuronales |
-| 19/01 | MD10 · Criptografía clásica | EP127 César y desplazamientos modulares | EP128 Vigenère y claves periódicas | EP129 Cuadrado de Polybius y límites de seguridad | CS046 Cifradores clásicos |
-| 20/01 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
-| 21/01 | MD11 · Fundamento matemático de RSA | EP130 Función φ de Euler y generación de claves | EP131 Cifrado y descifrado: ejemplo modular | EP132 Puntos fijos de RSA y seguridad del RSA moderno | CS047 RSA matemático |
-| 22/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |
-| 23/01 | MD12 · Criptografía simétrica discreta | EP133 Cifradores de bloque vs. flujo | EP134 Vernam, XOR y secreto perfecto (OTP) | EP135 LFSR: realimentación, período y límites criptográficos | CS048 Vernam y LFSR |
-| 24/01 | Control digital y electrónica | EP045 Transformada Z y control digital | EP046 TinyML: IA sin Internet en un ESP32-S3 | EP047 MOSFET: modelos de pequeña señal | CS016 Modelo de pequeña señal MOSFET |
-| 25/01 | MD13 · Sucesiones y recurrencias | EP136 Sucesiones: de la regla recursiva a la fórmula explícita | EP137 Recurrencias homogéneas de primer orden | EP138 Recurrencias de segundo orden y ecuación característica | CS049 Sucesiones y recurrencias |
-| 26/01 | GPU | EP067 CPU y GPU | EP068 CUDA con Python | EP069 Benchmark CPU y GPU | CS026 Programación GPU |
-| 27/01 | MD14 · Recurrencias y modelos dinámicos | EP139 Orden superior y recurrencias no homogéneas | EP140 Crecimiento logístico y préstamos con pagos | EP141 Recurrencias y operaciones de ordenamiento burbuja | CS050 Modelos discretos |
-| 28/01 | Agentes de IA y RAG | EP088 Fragmentación, embeddings e indexación | EP089 Recuperación vectorial y similitud coseno | EP090 Agente RAG con fuentes y evaluación | CS033 RAG |
-| 29/01 | MD15 · Álgebra de Boole | EP142 Axiomas y propiedades booleanas | EP143 Funciones booleanas y tablas de verdad | EP144 Simplificación y leyes de De Morgan | CS051 Álgebra de Boole |
-| 30/01 | Problemas abiertos | EP015 P vs. NP | EP016 Conjetura de Hodge | EP017 Yang–Mills y salto de masa | CS013 TCP/IP |
-| 31/01 | MD16 · Diseño lógico digital | EP145 Formas normales disyuntiva y conjuntiva | EP146 Completitud funcional, NAND/NOR y circuitos | EP147 Mapas de Karnaugh y minimización | CS052 Circuitos lógicos |
-| 01/02 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
-| 02/02 | MD17 · Lenguajes formales | EP148 Alfabetos, cadenas y operaciones de lenguajes | EP149 Expresiones regulares, concatenación y clausura de Kleene | EP150 Lenguajes regulares y no regulares | CS053 Lenguajes y regex |
-| 03/02 | Autenticación y criptografía en Internet | EP094 Hashing, salt y Argon2id | EP095 Passkeys y WebAuthn | EP096 PKI, X.509 y TLS 1.3 | CS035 Autenticación |
-| 04/02 | MD18 · Autómatas finitos | EP151 Autómata finito determinista (AFD) | EP152 Autómata finito no determinista (AFN) | EP153 Máquinas de Mealy y Moore | CS054 Autómatas finitos |
+| 01/01 | Robótica matemática | EP085 Cinemática directa | EP086 Cinemática inversa | EP087 Jacobiano y singularidades | CS032 Robótica |
+| 02/01 | MD01 · Fundamentos de grafos | EP100 Vértices, aristas, grados y tipos de grafos | EP101 Caminos, distancias y recorridos eulerianos | EP102 Caminos y ciclos hamiltonianos | CS037 Fundamentos de grafos |
+| 03/01 | Autovalores y autovectores | EP054 Autovalores y autovectores: interpretación geométrica | EP055 Cálculo de autovalores y autovectores | EP056 Rotación de cónicas por autovectores | CS022 Autovalores, autovectores y rotación de cónicas |
+| 04/01 | MD02 · Representaciones y redes | EP103 Lista y matriz de adyacencia; potencias Aᵏ | EP104 Listas y matrices de incidencia | EP105 Grafos sociales: centralidad y comunidades | CS038 Representaciones de grafos |
+| 05/01 | Matemática de señales y osciloscopio | EP091 Complejos, Euler y fasores | EP092 Figuras de Lissajous | EP093 Pulsaciones y sonificación de sensores | CS034 Señales |
+| 06/01 | MD03 · Planaridad y coloración | EP106 Grafos planares: K₄, K₅ y K₃,₃ | EP107 Fórmula de Euler y teorema de Kuratowski | EP108 Número cromático y cuatro colores | CS039 Planaridad y coloración |
+| 07/01 | Comunicaciones digitales | EP097 ASK, FSK y PSK | EP098 QPSK y 16-QAM | EP099 BER: simulación con ruido | CS036 Modulaciones |
+| 08/01 | MD04 · Rutas óptimas | EP109 Grafos ponderados y costo de caminos | EP110 Dijkstra: relajación y distancias mínimas | EP111 Dijkstra: reconstrucción de una ruta | CS040 Dijkstra |
+| 09/01 | Métodos matemáticos | EP007 Descenso por gradiente | EP010 Método de Newton | EP011 Transformada de Laplace | CS012 Criptografía |
+| 10/01 | MD05 · Árboles y búsquedas | EP112 Árboles, bosques y raíz | EP113 Árboles m-arios, binarios y balanceados | EP114 BFS y DFS animados | CS041 Árboles y recorridos |
+| 11/01 | Integración numérica | EP048 Rectángulos vs trapecios | EP049 Regla de Simpson 1/3 | EP050 Integración digital en Arduino | CS020 Integración numérica |
+| 12/01 | MD06 · Optimización de redes | EP115 Árbol recubridor mínimo | EP116 Algoritmo de Prim | EP117 Algoritmo de Kruskal | CS042 Prim y Kruskal |
+| 13/01 | Estimación y algoritmos | EP004 Filtro de Kalman | EP005 Muestreo y aliasing | EP006 Búsqueda binaria | CS011 UART, SPI, I²C y CAN |
+| 14/01 | MD07 · Aritmética entera | EP118 Divisibilidad, primos y factorización | EP119 MCD y MCM | EP120 Algoritmo de Euclides | CS043 Aritmética entera |
+| 15/01 | Ingeniería y sistemas | EP028 Safety vs. Security | EP002 Circuitos RC, RL y RLC | EP003 Atractor de Lorenz | CS010 PWM |
+| 16/01 | MD08 · Ecuaciones diofánticas | EP121 Soluciones enteras y condición de existencia | EP122 Euclides extendido e identidad de Bézout | EP123 Familia general de soluciones y problema aplicado | CS044 Ecuaciones diofánticas |
+| 17/01 | Control y electrónica | EP033 Modelos de sistemas de primer y segundo orden | EP043 Bode y márgenes de estabilidad | EP044 BJT: modelos de pequeña señal | CS015 Modelo de pequeña señal BJT |
+| 18/01 | MD09 · Aritmética modular | EP124 Semigrupos, grupos, anillos y ℤₙ | EP125 Congruencias, inversos y ecuaciones modulares | EP126 Teorema chino del resto | CS045 Aritmética modular |
+| 19/01 | Matemática y circuitos | EP018 Conjetura de Poincaré | EP031 Filtros pasa bajos, pasa altos, pasa banda y rechaza banda | EP034 Álgebra de bloques y reducción de diagramas | CS014 Activaciones en redes neuronales |
+| 20/01 | MD10 · Criptografía clásica | EP127 César y desplazamientos modulares | EP128 Vigenère y claves periódicas | EP129 Cuadrado de Polybius y límites de seguridad | CS046 Cifradores clásicos |
+| 21/01 | Diseño CAD, IA e impresión 3D | EP079 FreeCAD y diseño paramétrico asistido por IA | EP080 Slicing en OrcaSlicer | EP081 Impresión, ajuste y tolerancias | CS030 CAD–impresión |
+| 22/01 | MD11 · Fundamento matemático de RSA | EP130 Función φ de Euler y generación de claves | EP131 Cifrado y descifrado: ejemplo modular | EP132 Puntos fijos de RSA y seguridad del RSA moderno | CS047 RSA matemático |
+| 23/01 | Semiconductores y fabricación de microchips | EP082 Silicio, oblea y fabricación | EP083 Litografía DUV/EUV | EP084 MOSFET planar, FinFET y GAAFET | CS031 Microchips |
+| 24/01 | MD12 · Criptografía simétrica discreta | EP133 Cifradores de bloque vs. flujo | EP134 Vernam, XOR y secreto perfecto (OTP) | EP135 LFSR: realimentación, período y límites criptográficos | CS048 Vernam y LFSR |
+| 25/01 | Control digital y electrónica | EP045 Transformada Z y control digital | EP046 TinyML: IA sin Internet en un ESP32-S3 | EP047 MOSFET: modelos de pequeña señal | CS016 Modelo de pequeña señal MOSFET |
+| 26/01 | MD13 · Sucesiones y recurrencias | EP136 Sucesiones: de la regla recursiva a la fórmula explícita | EP137 Recurrencias homogéneas de primer orden | EP138 Recurrencias de segundo orden y ecuación característica | CS049 Sucesiones y recurrencias |
+| 27/01 | GPU | EP067 CPU y GPU | EP068 CUDA con Python | EP069 Benchmark CPU y GPU | CS026 Programación GPU |
+| 28/01 | MD14 · Recurrencias y modelos dinámicos | EP139 Orden superior y recurrencias no homogéneas | EP140 Crecimiento logístico y préstamos con pagos | EP141 Recurrencias y operaciones de ordenamiento burbuja | CS050 Modelos discretos |
+| 29/01 | Agentes de IA y RAG | EP088 Fragmentación, embeddings e indexación | EP089 Recuperación vectorial y similitud coseno | EP090 Agente RAG con fuentes y evaluación | CS033 RAG |
+| 30/01 | MD15 · Álgebra de Boole | EP142 Axiomas y propiedades booleanas | EP143 Funciones booleanas y tablas de verdad | EP144 Simplificación y leyes de De Morgan | CS051 Álgebra de Boole |
+| 31/01 | Problemas abiertos | EP015 P vs. NP | EP016 Conjetura de Hodge | EP017 Yang–Mills y salto de masa | CS013 TCP/IP |
+| 01/02 | MD16 · Diseño lógico digital | EP145 Formas normales disyuntiva y conjuntiva | EP146 Completitud funcional, NAND/NOR y circuitos | EP147 Mapas de Karnaugh y minimización | CS052 Circuitos lógicos |
+| 02/02 | Agentes de IA por dentro | EP076 LLM vs. agente | EP077 Herramientas y ejecución | EP078 Agentes cooperativos y verificación | CS029 Agentes |
+| 03/02 | MD17 · Lenguajes formales | EP148 Alfabetos, cadenas y operaciones de lenguajes | EP149 Expresiones regulares, concatenación y clausura de Kleene | EP150 Lenguajes regulares y no regulares | CS053 Lenguajes y regex |
+| 04/02 | Autenticación y criptografía en Internet | EP094 Hashing, salt y Argon2id | EP095 Passkeys y WebAuthn | EP096 PKI, X.509 y TLS 1.3 | CS035 Autenticación |
+| 05/02 | MD18 · Autómatas finitos | EP151 Autómata finito determinista (AFD) | EP152 Autómata finito no determinista (AFN) | EP153 Máquinas de Mealy y Moore | CS054 Autómatas finitos |
 
 **31/12/2026 00:30 ART — EP013-R06 TikTok CERRADO y lote 20/20:** [Hipótesis de Riemann](https://www.tiktok.com/@intellecta.knowledge/video/7725304864959499540), Studio Everyone, portada primer fotograma exacto, 10 hashtags, Retro Soundtrack (HoliznaCC0) y Futility Belt (iamoneabe), CC0, etiqueta IA. Manim 3D, 3013 cuadros, 45 muestras inspeccionadas, 21/21 locuciones AAC PASS. Se preservó el enfoque original; verificación formal de terceros y estado Active de Clay al 30/12, sin afirmar aceptación final. 73 publicaciones en cada red, 10/10 reediciones independientes IG y TT, 17 másteres activos (3 comunes, sin duplicar archivos), 62 originales educativos y logo por red intactos. Drive: 157 archivos privados, 139 originales sin cambios, 1 evidencia R01 descartada, 17 másteres; índice SHA verificado. [Recibo](../episodes/EP013/reediciones/R06/PUBLICACION.json).
 
