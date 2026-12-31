@@ -1,0 +1,17 @@
+{
+  "EP127": {
+    "alphabet_letters_and_indices_visible": 27,
+    "expected": 27,
+    "status": "PASS"
+  },
+  "EP128": {
+    "cards_visible": 15,
+    "expected": 15,
+    "status": "PASS"
+  },
+  "EP129": {
+    "cells_visible": 25,
+    "expected": 25,
+    "status": "PASS"
+  }
+}
