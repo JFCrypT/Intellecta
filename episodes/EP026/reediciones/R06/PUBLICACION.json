@@ -1,0 +1,80 @@
+{
+  "id": "EP026-R06",
+  "original": "EP026",
+  "title": "Segmentación industrial: zonas y conductos",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "not_selected_independent_ranking"
+    },
+    "tiktok": {
+      "status": "published_verified",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725287130481626388",
+      "verified_ART": "2026-12-30 23:20",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; miniatura Studio cotejada",
+      "ai_label": true,
+      "caption": "¿Todos los dispositivos industriales deberían poder comunicarse entre sí? Las zonas agrupan activos con requisitos de seguridad comunes; los conductos agrupan canales entre zonas. Animamos una consulta de datos mediada por servicios intermedios, no un acceso directo a los equipos de campo. Es un ejemplo conceptual, no una red desplegada ni una topología universal. ¿Qué información necesita realmente la gestión? Guardalo para repasar.\n\nMúsica: Dear Mr Super Computer y Retro Synths — HoliznaCC0 (CC0 1.0).\n\n#Intellecta #ICS #CiberseguridadIndustrial #OT #SegmentacionDeRed #IEC62443 #SCADA #RedesIndustriales #AutomatizacionIndustrial #Ingenieria",
+      "checks": "copyright/content lite no issues; review finalizada, Everyone"
+    }
+  },
+  "qa": {
+    "theory": "PASS ANSI/ISA-62443-3-2-2020 definición zonas/conductos y requisitos comunes, NIST SP800-82r3; grafo conceptual gestión/intermedio/operación, dos enlaces de información, directo no autorizado en el ejemplo. Flechas representan información no paquetes, no despliegue real ni conformidad ni garantía de seguridad. Mantener objetivos del original.",
+    "visual": "PASS 2093 cuadros completos sin blancos ni título interior incorrecto, seis escenas Manim, 30 muestras y 5 cuadros críticos inspeccionados, animaciones continuas isométricas; exacta fuente R06 aprobada.",
+    "audio": "PASS 14/14 reproducción AAC final, pico .803224, 24dB, subtítulos máximo 18.782609 cps.",
+    "editorial": "PASS nueva pregunta, regancho, CTA, ejemplos preservados; diez hashtags, créditos y etiqueta IA.",
+    "duration_s": 69.766667,
+    "sha256": "c4adc2bb46a0cf2821e7a18b328c54b742662018b878a244989d4b78ec77405d",
+    "bytes": 3681697,
+    "cover_sha256": "8d7191a4cc91133d4012941bc2d570285bcd0291943df7c20d47663fa7b1f539"
+  },
+  "music": {
+    "mode": "dos grabaciones existentes autorizadas CC0, no composición",
+    "tracks": [
+      {
+        "title": "Dear Mr Super Computer",
+        "author": "HoliznaCC0",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/retro-wave-collection",
+        "interval_s": [
+          20,
+          51.016667
+        ],
+        "verified": "ventanas CLAP positivas mínimo 3.1694"
+      },
+      {
+        "title": "Retro Synths",
+        "author": "HoliznaCC0",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/retro-wave-collection",
+        "interval_s": [
+          175,
+          214.25
+        ],
+        "verified": "ventanas CLAP positivas mínimo 1.85759"
+      }
+    ],
+    "crossfade_s": 0.5,
+    "transition_center_s": 30.766667,
+    "mix_db": 24,
+    "verified": "cortes locales autorizados sin solapamiento con otros EP, diagnóstico automático sin afirmar escucha humana"
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 3681697,
+    "sha256": "c4adc2bb46a0cf2821e7a18b328c54b742662018b878a244989d4b78ec77405d",
+    "index_count": 156,
+    "index_bytes": 117872,
+    "index_sha256": "8d3f92e5bd647cb0c3e87bb0d35409201538a800517ab9b2e83f194483dfe1ec"
+  },
+  "counts": {
+    "instagram_public": 72,
+    "tiktok_public": 72,
+    "instagram_reeditions": 9,
+    "tiktok_reeditions": 9,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "Instagram EP041-R06 Tensores, mismo máster ya verificado en TikTok"
+}
