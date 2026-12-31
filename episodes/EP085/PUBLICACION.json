@@ -1,0 +1,50 @@
+{
+  "id": "EP085",
+  "titulo": "Brazo 2R: cinemática directa",
+  "version": "Manim v2.0",
+  "ciclo": "Robótica matemática",
+  "aprobacion_visual": "2026-12-31 00:21 ART",
+  "qa": {
+    "estado": "PASS",
+    "fuentes": "Lynch y Park, Modern Robotics, capítulos 4, 6 y 9",
+    "master_sha256": "831e32261cf0870fc5568c8168611074121794987fb591761e3473f0672ed4dd",
+    "bytes": 2882701,
+    "cover_sha256": "d2d69828243afedeca30b36b5a80e9b279ad026cdc442fabdd8fd8cb3e6a6545",
+    "duration_s": 59.36666666666667,
+    "fps": 30,
+    "resolution": "1080×1920",
+    "video_frames": 1781,
+    "voice_cues": 11,
+    "decoded_AAC_pass": 11,
+    "musica": {
+      "titulo": "Midnight Drive",
+      "autor": "congusbongus",
+      "licencia": "CC0 1.0",
+      "inicio_s": 25,
+      "fin_s": 84.36666666666667,
+      "source_sha256": "0cec2b4468bd7e6ebc9ad0de21cdba7ada6260680d1c9e05bc8f5c733cf3e23f",
+      "qa_corte": "PASS"
+    }
+  },
+  "publicacion": {
+    "instagram": "https://www.instagram.com/intellecta.knowledge/reel/DhnLFGbyMtI/",
+    "instagram_content_id": "17996189391108571",
+    "tiktok": "https://www.tiktok.com/@intellecta.knowledge/video/7725436596664700167",
+    "date": "2026-12-31",
+    "instagram_publicado_ART": "2026-12-31T08:58-03:00",
+    "tiktok_publicado_ART": "2026-12-31T08:59-03:00",
+    "portada": "primer cuadro exacto PNG cargado en ambas, sin selección automática",
+    "hashtags": 10,
+    "etiqueta_IA": "TikTok activa; voz sintetizada Orpheus Rioplatense 1795",
+    "status": "publicado y verificado en espejo; 75 publicaciones en cada red"
+  },
+  "drive": {
+    "estado": "privado, SHA-256 y tamaño exactos verificados; índice 159 archivos",
+    "files_verified": 159
+  },
+  "contenido": "Mismo modelo plano 2R ideal, L1=0.20 m, L2=0.15 m; posición (0.20,0.15) m para q=(0°,90°). No simulación dinámica ni ensayo físico.",
+  "public_count_each": 75,
+  "original_educational_count_each": 63,
+  "reediciones_count_each": 10,
+  "especiales_count_each": 1
+}

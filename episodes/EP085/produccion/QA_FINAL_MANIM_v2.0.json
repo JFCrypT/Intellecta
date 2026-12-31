@@ -1,0 +1,164 @@
+{
+  "ep": "EP085",
+  "status": "PASS",
+  "duration_s": 59.36666666666667,
+  "video_frames": 1781,
+  "changed_frames": 982,
+  "max_text_mae": 2.4827949245541836,
+  "cover_sha256": "d2d69828243afedeca30b36b5a80e9b279ad026cdc442fabdd8fd8cb3e6a6545",
+  "master_sha256": "831e32261cf0870fc5568c8168611074121794987fb591761e3473f0672ed4dd",
+  "master_bytes": 2882701,
+  "wav_cues": 11,
+  "decoded_AAC": [
+    {
+      "cue": 1,
+      "small": "La cinemática directa relaciona los ángulos de un brazo de mesa con la posición de su extremo.",
+      "expected": "La cinemática directa relaciona los ángulos de un brazo de mesa con la posición de su extremo.",
+      "pass": true
+    },
+    {
+      "cue": 2,
+      "small": "2 eslabones rígidos de 20 y 15 centímetros, el primer ángulo se mide desde el eje horizontal.",
+      "expected": "Dos eslabones rígidos, de veinte y quince centímetros. El primer ángulo se mide desde el eje horizontal.",
+      "pass": true
+    },
+    {
+      "cue": 3,
+      "small": "El segundo es relativo al primer eslabón. Su orientación absoluta es la suma de ambos.",
+      "expected": "El segundo es relativo al primer eslabón. Su orientación absoluta es la suma de ambos.",
+      "pass": true
+    },
+    {
+      "cue": 4,
+      "small": "La coordenada horizontal suma las proyecciones con coseno, la vertical con seno.",
+      "expected": "La coordenada horizontal suma las proyecciones con coseno; la vertical, con seno.",
+      "pass": true
+    },
+    {
+      "cue": 5,
+      "small": "Es un brazo ideal plano con origen en la primera articulación.",
+      "expected": "Es un brazo ideal plano, con origen en la primera articulación.",
+      "pass": true
+    },
+    {
+      "cue": 6,
+      "small": "Con cero y noventa grados, el primer es la bona porta a veinte centímetros horizontales y el otro quince verticales.",
+      "expected": "Con cero y noventa grados, el primer eslabón aporta veinte centímetros horizontales y el otro quince verticales.",
+      "pass": true,
+      "medium": "Con 0 y 90 grados, el primer eslabón aporta 20 centímetros horizontales y el otro 15 verticales."
+    },
+    {
+      "cue": 7,
+      "small": "La punta queda en 0,20 y 0,15 metros.",
+      "expected": "La punta queda en cero coma veinte y cero coma quince metros.",
+      "pass": true
+    },
+    {
+      "cue": 8,
+      "small": "Pasamos de grados a Rallians y calculamos las dos componentes con NumPy.",
+      "expected": "Pasamos de grados a radianes y calculamos las dos componentes con NumPy.",
+      "pass": true,
+      "medium": "pasamos de grados a radianes y calculamos las dos componentes con numpy"
+    },
+    {
+      "cue": 9,
+      "small": "Podemos repetir el cálculo para muchos pares de ángulos. La inversa busca los ángulos para una posición.",
+      "expected": "Podemos repetir el cálculo para muchos pares de ángulos. La inversa busca los ángulos para una posición.",
+      "pass": true
+    },
+    {
+      "cue": 10,
+      "small": "Si variamos los ángulos, la punta recorre una trayectoria geométrica.",
+      "expected": "Si variamos los ángulos, la punta recorre una trayectoria geométrica.",
+      "pass": true
+    },
+    {
+      "cue": 11,
+      "small": "Esta simulación no predice fuerzas, motores, precisión mecánica ni seguimiento real.",
+      "expected": "Esta simulación no predice fuerzas, motores, precisión mecánica ni seguimiento real.",
+      "pass": true
+    }
+  ],
+  "audio_correlation": 0.9999314517972268,
+  "min_cue_corr": 0.9998741727634777,
+  "decoded_peak": 0.7998335361480713,
+  "max_subtitle_cps": 17.857142857142858,
+  "music": {
+    "title": "Midnight Drive",
+    "author": "congusbongus",
+    "source": "https://opengameart.org/content/midnight-drive",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "source_sha256": "0cec2b4468bd7e6ebc9ad0de21cdba7ada6260680d1c9e05bc8f5c733cf3e23f",
+    "source_start_s": 25,
+    "source_end_s": 84.36666666666667,
+    "model": "laion/clap-htsat-unfused",
+    "source_window_diagnostics": [
+      {
+        "time": 25,
+        "synthwave_margin": 2.651989459991455,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+      },
+      {
+        "time": 40,
+        "synthwave_margin": 2.1338672637939453,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+      },
+      {
+        "time": 55,
+        "synthwave_margin": 1.9217939376831055,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+      },
+      {
+        "time": 70,
+        "synthwave_margin": 1.5297107696533203,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+      }
+    ],
+    "min_unmixed_rms_1s": 0.2224329113960266,
+    "mix_active_ratio_dB": 24.0,
+    "mix_peak": 0.800000011920929,
+    "note": "Instrumental recording obtained from authorised local Library source. Contrastive signal diagnostic, not human listening; source genre and consent checked. No invented music.",
+    "complete_cut_genre_windows": [
+      {
+        "source_time_s": 25.0,
+        "end_s": 35.0,
+        "margin": 2.651989459991455,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+      },
+      {
+        "source_time_s": 35.0,
+        "end_s": 45.0,
+        "margin": 2.0791878700256348,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+      },
+      {
+        "source_time_s": 45.0,
+        "end_s": 55.0,
+        "margin": 1.7221131324768066,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+      },
+      {
+        "source_time_s": 55.0,
+        "end_s": 65.0,
+        "margin": 1.9217939376831055,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+      },
+      {
+        "source_time_s": 65.0,
+        "end_s": 75.0,
+        "margin": 1.8925528526306152,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+      },
+      {
+        "source_time_s": 74.36666666666667,
+        "end_s": 84.36666666666667,
+        "margin": 1.7258954048156738,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+      }
+    ],
+    "strict_cut_QA": "PASS"
+  },
+  "aac_packets_identical": 1393,
+  "decoded_audio_bit_exact": true,
+  "subtitle_refinement": "Full dark safe band, 40px Inter; no effect on source theory or audio; first frame before caption unchanged."
+}

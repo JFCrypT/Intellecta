@@ -38,3 +38,5 @@ El detalle de intervalos utilizados, validaciones y archivos autorizados se cons
 - EP074, Arion (congusbongus), grabación CC0 existente, 30–113.6667 s usado; no repetir. [Recibo](../episodes/EP074/PUBLICACION.json). QA 12/12 AAC y 3 ventanas positivas de géneros en corte, sin afirmación de escucha humana.
 
 - EP075, Dear Mr Super Computer (HoliznaCC0), grabación CC0 existente, 60–133.2667 s utilizado, no repetir. [Recibo](../episodes/EP075/PUBLICACION.json). 13/13 AAC, cuatro ventanas de género positivas dentro del corte, continuidad RMS confirmada; sin afirmación de escucha humana.
+
+- EP085, Midnight Drive (congusbongus), grabación instrumental CC0 existente; corte 25–84,3667 s utilizado y verificado sin solapamiento con la reserva previa. 6 ventanas completas positivas CLAP, voz/música 24 dB, 11/11 locuciones/AAC, sin afirmar escucha humana. [Recibo](../episodes/EP085/PUBLICACION.json).
