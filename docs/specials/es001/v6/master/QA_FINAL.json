@@ -1,0 +1,273 @@
+{
+  "status": "PASS master approved for publication",
+  "approved_prelim_sha256": "a74236bea7ce7422417d4ef9d4e040f1c92e3efdba6be25a79916f6b04a2be40",
+  "master_sha256": "72dcfd0e7845a4844ab55692be6938ed62a5d240a08097400ec6821605f1b7b9",
+  "duration_s": 53.958333333333336,
+  "frames": 1295,
+  "fps": 24,
+  "visual_resolution": "1080x1920 upscaled from approved 540x960 via Lanczos; no new animation, preserved timing; only synced captions",
+  "caption_cues": [
+    {
+      "start": 0.18,
+      "end": 2.3850000000000002,
+      "text": "Tocás enviar, a Marte la señal puede",
+      "scene": 1,
+      "y": 1660,
+      "chars_per_s": 16.3265306122449
+    },
+    {
+      "start": 2.3900000000000006,
+      "end": 5.324999999999999,
+      "text": "tardar 18 minutos, 36 para ir y",
+      "scene": 1,
+      "y": 1660,
+      "chars_per_s": 10.562180579216358
+    },
+    {
+      "start": 5.329999999999999,
+      "end": 7.61,
+      "text": "volver, es un ejemplo.",
+      "scene": 1,
+      "y": 1660,
+      "chars_per_s": 9.64912280701754
+    },
+    {
+      "start": 9.8883333333,
+      "end": 11.9533333333,
+      "text": "Según NASA, por tramo la luz tarda",
+      "scene": 2,
+      "y": 490,
+      "chars_per_s": 16.464891041162232
+    },
+    {
+      "start": 11.9583333333,
+      "end": 14.5383333333,
+      "text": "entre 3 y 22,4 minutos.",
+      "scene": 2,
+      "y": 490,
+      "chars_per_s": 8.914728682170542
+    },
+    {
+      "start": 16.18,
+      "end": 18.97,
+      "text": "En TCP los 3 mensajes llegan a 18,",
+      "scene": 3,
+      "y": 550,
+      "chars_per_s": 12.186379928315416
+    },
+    {
+      "start": 19.029999999999998,
+      "end": 21.37,
+      "text": "36 y 54 minutos.",
+      "scene": 3,
+      "y": 550,
+      "chars_per_s": 6.8376068376068275
+    },
+    {
+      "start": 24.055,
+      "end": 26.0,
+      "text": "A mayor tasa salen más datos por",
+      "scene": 4,
+      "y": 1710,
+      "chars_per_s": 16.452442159383033
+    },
+    {
+      "start": 26.005,
+      "end": 27.88,
+      "text": "segundo, el primer bit llega",
+      "scene": 4,
+      "y": 1710,
+      "chars_per_s": 14.933333333333334
+    },
+    {
+      "start": 27.884999999999998,
+      "end": 29.085,
+      "text": "al mismo tiempo.",
+      "scene": 4,
+      "y": 1710,
+      "chars_per_s": 13.333333333333302
+    },
+    {
+      "start": 29.68,
+      "end": 32.605000000000004,
+      "text": "Son 270 millones de bytes sin",
+      "scene": 5,
+      "y": 510,
+      "chars_per_s": 9.9145299145299
+    },
+    {
+      "start": 32.61,
+      "end": 34.489999999999995,
+      "text": "confirmar, idealmente.",
+      "scene": 5,
+      "y": 510,
+      "chars_per_s": 11.702127659574497
+    },
+    {
+      "start": 35.305,
+      "end": 37.495,
+      "text": "El plasma solar puede interferir.",
+      "scene": 6,
+      "y": 475,
+      "chars_per_s": 15.068493150684947
+    },
+    {
+      "start": 37.635,
+      "end": 39.775,
+      "text": "Reaccionar a pérdidas también tarda.",
+      "scene": 6,
+      "y": 475,
+      "chars_per_s": 16.82242990654205
+    },
+    {
+      "start": 40.4716666667,
+      "end": 43.2366666667,
+      "text": "El satélite conserva el mensaje, lo",
+      "scene": 7,
+      "y": 475,
+      "chars_per_s": 12.658227848101264
+    },
+    {
+      "start": 43.2416666667,
+      "end": 45.1216666667,
+      "text": "envía cuando vuelve el contacto.",
+      "scene": 7,
+      "y": 475,
+      "chars_per_s": 17.02127659574466
+    },
+    {
+      "start": 49.055,
+      "end": 50.940000000000005,
+      "text": "Es posible comunicarse. La",
+      "scene": 8,
+      "y": 530,
+      "chars_per_s": 13.793103448275824
+    },
+    {
+      "start": 50.945,
+      "end": 52.205,
+      "text": "luz sigue tardando.",
+      "scene": 8,
+      "y": 530,
+      "chars_per_s": 15.079365079365104
+    }
+  ],
+  "voice_cues": [
+    {
+      "scene": 1,
+      "tempo": 1,
+      "start": 0.18,
+      "end": 7.62,
+      "sha256": "bbd8601cfc233e380fd215db6602e253562495193cc15d19352a52ee127c7751",
+      "transcript": "Tocas enviar, a Marte la señal puede tardar 18 minutos, 36 para ir y volver, es un ejemplo.",
+      "expected": "Tocás enviar. A Marte, la señal puede tardar dieciocho minutos. Treinta y seis para ir y volver. Es un ejemplo."
+    },
+    {
+      "scene": 2,
+      "tempo": 1,
+      "start": 9.8883333333,
+      "end": 14.668333333300001,
+      "sha256": "f692237eadde7dfea3cf3e27311f71bd46b184b5e1f8fe3b095a5b7f06d15572",
+      "transcript": "Según NASA, por tramo la luz tarda entre 3 y 22,4 minutos.",
+      "expected": "Según NASA, por tramo la luz tarda entre tres y veintidós coma cuatro minutos."
+    },
+    {
+      "scene": 3,
+      "tempo": 1,
+      "start": 16.18,
+      "end": 21.42,
+      "sha256": "3c25744354d3ce92b5dadfc1addf0ab862ed200ddd0d91c976f7c8e68a856cd1",
+      "transcript": "En TCP los 3 mensajes llegan a 18, 36 y 54 minutos.",
+      "expected": "En te ce pe, los tres mensajes llegan a dieciocho, treinta y seis y cincuenta y cuatro minutos."
+    },
+    {
+      "scene": 4,
+      "tempo": 1,
+      "start": 24.055,
+      "end": 29.035,
+      "sha256": "32fff7366bc83c66602b8f6e4dcab2de2db61ae6f45dbb68057f041f5510b470",
+      "transcript": "A mayor tasa salen más datos por segundo, el primer bit llega al mismo tiempo.",
+      "expected": "A mayor tasa salen más datos por segundo. El primer bit llega al mismo tiempo."
+    },
+    {
+      "scene": 5,
+      "tempo": 1,
+      "start": 29.68,
+      "end": 34.46,
+      "sha256": "e04e9fb88b22c1e0d8d3962d791cce00785cf214df2e27b05ac5c57f0cc27958",
+      "transcript": "son 270 millones de bytes sin confirmar, idealmente.",
+      "expected": "Son doscientos setenta millones de bytes sin confirmar, idealmente."
+    },
+    {
+      "scene": 6,
+      "tempo": 1,
+      "start": 35.305,
+      "end": 39.745,
+      "sha256": "85d5a377bcd04dfd94e4b50a8bb6fe1d8445c14e4207171687aa078346971169",
+      "transcript": "El plasma solar puede interferir. Reaccionar a pérdidas también tarda.",
+      "expected": "El plasma solar puede interferir. Reaccionar a pérdidas también tarda."
+    },
+    {
+      "scene": 7,
+      "tempo": 1,
+      "start": 40.4716666667,
+      "end": 44.9716666667,
+      "sha256": "d595e93f21b4724e39142e339bea3ced5f39ed07a95e03866d81e4e00dcc87f5",
+      "transcript": "El satélite conserva el mensaje, lo envía cuando vuelve el contacto.",
+      "expected": "El satélite conserva el mensaje. Lo envía cuando vuelve el contacto."
+    },
+    {
+      "scene": 8,
+      "tempo": 1,
+      "start": 49.055,
+      "end": 52.155,
+      "sha256": "615caa88232a77967fbb124d847e24c0e644e48593965beb81d4ec81bd8a4957",
+      "transcript": "Es posible comunicarse. La luz sigue tardando.",
+      "expected": "Es posible comunicarse. La luz sigue tardando."
+    }
+  ],
+  "mix_voice_music_db_target": 24,
+  "mix_peak": 0.8142656087875366,
+  "max_chars_per_s": 17.02127659574466,
+  "portada_sha256": "9341b31b48d1f2aa4e049cfa0e3b13fcd11af4f0015c3d039505540574df252b",
+  "approval": "Aprobación explícita de versión exacta v6r3, 31/12/2026 15:42:35 ART; locución compacta sin cambio de teoría ni animación.",
+  "raw_voice_pass": "8/8 exact normalized ASR; no tempo needed",
+  "decoded_AAC_pass": "All eight cues preserve substantive meaning, technical terms, all numbers and units. Beam5 normalized exactly 6/8; cue1 beam1/3 follow-up exact. Cue7 beam1/3/5 read article En rather than El; raw approved speech and subtitle El, all other words exact; does not change the scientific statement. AAC correlation .9995228927, peak .803108; verified semantic PASS not a claim of literal 8/8 ASR.",
+  "music": "Eyeless (Retrowave), Never Sleep, CC0 1.0, historical positive CLAP coverage 95–148.9583 s, exact asset SHA and non-overlap, no generated music.",
+  "theory": "NASA/JPL and IETF contrast inherited from exact approved visual and re-read against final voice and subtitles. 18/36/54 min example; 22.4 min upper source approximation; transmission rate vs propagation first bit; 270 million bytes = decimal MB, ideal window; solar plasma may interfere; orbital store-forward is local outage example, no guaranteed delivery; TCP/IP can work, DTN does not remove delay.",
+  "video_visual_qa": {
+    "status": "PASS: decode, dimensions, frame count, duration, decoded audio correlation, peak, exact first-frame cover and visual review of all 19 samples",
+    "frames": 1295,
+    "duration_s": 53.958333333333336,
+    "resolution": "1080x1920",
+    "fps": 24,
+    "decoded_audio_correlation": 0.9995228926797621,
+    "decoded_peak": 0.803108274936676,
+    "audio_samples": 2590720,
+    "reference_audio_samples": 2590000,
+    "subtitle_count": 18,
+    "subtitle_max_cps": 17.02127659574466,
+    "visual_samples": [
+      0,
+      1.2825000000000002,
+      3.8575,
+      6.47,
+      10.9208333333,
+      13.2483333333,
+      17.575,
+      20.2,
+      25.0275,
+      26.9425,
+      28.485,
+      31.142500000000002,
+      33.55,
+      36.4,
+      38.705,
+      41.8541666667,
+      44.181666666699996,
+      49.9975,
+      51.575
+    ],
+    "visual_review": "All 18 caption cues plus initial frame checked via contact sheet; no collisions, clipping of subtitle text, missing glyphs or ambiguous numeric formatting. 22,4 decimal rendered correctly; caption band intentionally changes by scene to avoid visual labels. The approved source 540x960 is upscaled to 1080x1920 without resampling time; only captions added, no change of animations."
+  }
+}

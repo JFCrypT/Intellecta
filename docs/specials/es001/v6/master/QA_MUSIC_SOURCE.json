@@ -1,0 +1,125 @@
+{
+  "status": "PASS exact source SHA, CC0 license, genre label, historical full coverage positive CLAP and active signal; segment non-overlap",
+  "track": {
+    "title": "Eyeless (Retrowave)",
+    "author": "Never Sleep",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "source": "https://opengameart.org/content/eyeless-retrowave",
+    "sha256": "6288dc70d26af0a07900a1fbc721cd1f2146773869990cff19d2351952656cca",
+    "file": "eyeless-retrowave.wav"
+  },
+  "segment_s": [
+    95.0,
+    148.95833333333334
+  ],
+  "duration_s": 53.958333333333336,
+  "sample_rate": 48000,
+  "channels": 2,
+  "samples": 2590000,
+  "min_rms_1s_before_fade": 0.08797260373830795,
+  "rms_1s": [
+    0.23177821934223175,
+    0.2825893759727478,
+    0.25768721103668213,
+    0.28425899147987366,
+    0.2710703909397125,
+    0.29175546765327454,
+    0.2792420983314514,
+    0.24625219404697418,
+    0.25114017724990845,
+    0.2900085151195526,
+    0.2966575622558594,
+    0.2680470943450928,
+    0.26936182379722595,
+    0.2850949466228485,
+    0.2737041115760803,
+    0.24095775187015533,
+    0.24764060974121094,
+    0.2973407208919525,
+    0.13935056328773499,
+    0.251041054725647,
+    0.22937868535518646,
+    0.2588277757167816,
+    0.2818973660469055,
+    0.2689949870109558,
+    0.24892838299274445,
+    0.264739990234375,
+    0.3064516484737396,
+    0.22139954566955566,
+    0.2452649474143982,
+    0.22987450659275055,
+    0.31795549392700195,
+    0.24703575670719147,
+    0.2596082091331482,
+    0.2691519558429718,
+    0.28676655888557434,
+    0.27448898553848267,
+    0.23401078581809998,
+    0.2550699710845947,
+    0.3465329706668854,
+    0.26321545243263245,
+    0.28957632184028625,
+    0.26415759325027466,
+    0.32506391406059265,
+    0.2933306097984314,
+    0.24657019972801208,
+    0.25063493847846985,
+    0.3537858724594116,
+    0.2702820599079132,
+    0.254673033952713,
+    0.26333796977996826,
+    0.3167043626308441,
+    0.10846346616744995,
+    0.09341247379779816,
+    0.08797260373830795
+  ],
+  "observed_flux_period_bpm_candidate": 120.0,
+  "normalized_flux_periodicity": 0.6592230796813965,
+  "earlier_intervals": [
+    {
+      "ep": "EP058-R06",
+      "start_s": 160.0,
+      "end_s": 192.08333333333334
+    },
+    {
+      "ep": "EP085-V3 (reserved)",
+      "start_s": 55,
+      "end_s": 81.35
+    }
+  ],
+  "stored_author_description": "Pretty calm synthwave track; author tags synthwave retrowave",
+  "historical_CLAP_on_same_source_other_segments": {
+    "EP085-v3 interval_55_81_35": [
+      0.5096969604492188,
+      2.133462429046631,
+      0.9330739974975586
+    ],
+    "EP058-R06 interval_160_192_083": [
+      4.354197025299072,
+      3.9744181632995605,
+      3.6965818405151367,
+      4.101180076599121
+    ]
+  },
+  "exact_new_cut_CLAP": {
+    "historical_scan": "Intellecta_CP_music_short_2137.zip / production_tools/music_rescan_short.json (same exact SHA, reused existing audited source, not new scan)",
+    "window_seconds": 10,
+    "stride_seconds": 5,
+    "margin_by_start_s": {
+      "95": 0.388,
+      "100": 1.619,
+      "105": 1.301,
+      "110": 2.194,
+      "115": 1.219,
+      "120": 1.485,
+      "125": 1.587,
+      "130": 1.86,
+      "135": 2.266,
+      "140": 1.046
+    },
+    "minimum_margin": 0.388,
+    "all_positive": true
+  },
+  "stem_sha256": "e19e6c9e706cfb53217cc54a6ee1a67e723e13609b15f67dfa35645bbe2c3d9d",
+  "caveat": "Historical CLAP margins cover every 10s window at 5s stride along exact new segment, minimum +.388. No claim of new inference or human audition; source author explicitly synthwave. No external music download."
+}
