@@ -1,0 +1,74 @@
+[
+  {
+    "file": "EP085_Robotica_preliminar.mp4",
+    "sha256": "b78c6c07a97577fd09133ece58792d11d51ecf99235198006d8ebc7407dfaf1f",
+    "bytes": 705598,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "avg_frame_rate": "24/1",
+          "nb_read_frames": "381"
+        }
+      ],
+      "format": {
+        "duration": "15.875000",
+        "size": "705598"
+      }
+    },
+    "decode": "PASS"
+  },
+  {
+    "file": "EP092_Lissajous_preliminar.mp4",
+    "sha256": "f3e90e9d1dd644255fd9dc98baa5b703333634c5bc8eb9093ad415aefa047b91",
+    "bytes": 628006,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "avg_frame_rate": "24/1",
+          "nb_read_frames": "476"
+        }
+      ],
+      "format": {
+        "duration": "19.833333",
+        "size": "628006"
+      }
+    },
+    "decode": "PASS"
+  },
+  {
+    "file": "EP110_Dijkstra_preliminar.mp4",
+    "sha256": "5491e3ffa0207f303a29998a2bfd819b2673979ad81bcccd528e87950eb2bef6",
+    "bytes": 978427,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "avg_frame_rate": "24/1",
+          "nb_read_frames": "407"
+        }
+      ],
+      "format": {
+        "duration": "16.958333",
+        "size": "978427"
+      }
+    },
+    "decode": "PASS"
+  }
+]
