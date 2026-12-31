@@ -1,0 +1,39 @@
+{
+  "FreeCAD_version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "scope": "Executed FreeCAD kernel; no physical print, STL unit convention mm verified by CAD dimensions, no OrcaSlicer execution",
+  "variants": {
+    "8": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 11497.345175425633,
+      "analytic_mm3": 11497.345175425633,
+      "bbox_mm": [
+        40.0,
+        30.0,
+        10.0
+      ],
+      "triangles_visual": 932,
+      "stl_bytes": 235812
+    },
+    "10": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 11214.601836602551,
+      "analytic_mm3": 11214.601836602551,
+      "bbox_mm": [
+        40.0,
+        30.0,
+        10.0
+      ],
+      "triangles_visual": 932,
+      "stl_bytes": 235812
+    }
+  }
+}

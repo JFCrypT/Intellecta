@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T12:07:00-03:00",
+  "updated_art": "2026-12-31T12:14:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -14,7 +14,7 @@
     "cycles": 36,
     "videos": 108,
     "cheat_sheets": 36,
-    "complete_cycles": 20
+    "complete_cycles": 24
   },
   "publication_31_12": false,
   "cycles": [
@@ -830,36 +830,37 @@
         {
           "id": "EP079",
           "title": "FreeCAD y diseño paramétrico asistido por IA",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP080",
           "title": "Slicing en OrcaSlicer",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP081",
           "title": "Impresión, ajuste y tolerancias",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS030",
           "title": "CAD–impresión",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "faef69d4dae30dd72ef2ff17b76d7557cfea5b1b2290dbf753ede9ac77da3d2a"
     },
     {
       "order": 22,
@@ -869,36 +870,37 @@
         {
           "id": "EP130",
           "title": "Función φ de Euler y generación de claves",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP131",
           "title": "Cifrado y descifrado: ejemplo modular",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP132",
           "title": "Puntos fijos de RSA y seguridad del RSA moderno",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS047",
           "title": "RSA matemático",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "ae4b0be57c2b358d45e39848a2ef2ef8a9f80a91073b7832811a46a96f086abd"
     },
     {
       "order": 23,
@@ -908,36 +910,37 @@
         {
           "id": "EP082",
           "title": "Silicio, oblea y fabricación",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP083",
           "title": "Litografía DUV/EUV",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP084",
           "title": "MOSFET planar, FinFET y GAAFET",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS031",
           "title": "Microchips",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "4adc79b6018c705c10982df070752349423916d1addf2e782695de451929ba2e"
     },
     {
       "order": 24,
@@ -947,36 +950,37 @@
         {
           "id": "EP133",
           "title": "Cifradores de bloque vs. flujo",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP134",
           "title": "Vernam, XOR y secreto perfecto (OTP)",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP135",
           "title": "LFSR: realimentación, período y límites criptográficos",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS048",
           "title": "Vernam y LFSR",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "b06a7239322fe8c87d637dc9c00f183bd79901a68d30ed676d91fddff1d6b982"
     },
     {
       "order": 25,
@@ -986,7 +990,7 @@
         {
           "id": "EP045",
           "title": "Transformada Z y control digital",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -994,7 +998,7 @@
         {
           "id": "EP046",
           "title": "TinyML: IA sin Internet en un ESP32-S3",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1002,7 +1006,7 @@
         {
           "id": "EP047",
           "title": "MOSFET: modelos de pequeña señal",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1010,7 +1014,7 @@
         {
           "id": "CS016",
           "title": "Modelo de pequeña señal MOSFET",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1064,7 +1068,7 @@
         {
           "id": "EP067",
           "title": "CPU y GPU",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1072,7 +1076,7 @@
         {
           "id": "EP068",
           "title": "CUDA con Python",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1080,7 +1084,7 @@
         {
           "id": "EP069",
           "title": "Benchmark CPU y GPU",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1088,7 +1092,7 @@
         {
           "id": "CS026",
           "title": "Programación GPU",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1103,7 +1107,7 @@
         {
           "id": "EP139",
           "title": "Orden superior y recurrencias no homogéneas",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1111,7 +1115,7 @@
         {
           "id": "EP140",
           "title": "Crecimiento logístico y préstamos con pagos",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1119,7 +1123,7 @@
         {
           "id": "EP141",
           "title": "Recurrencias y operaciones de ordenamiento burbuja",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1127,7 +1131,7 @@
         {
           "id": "CS050",
           "title": "Modelos discretos",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1142,7 +1146,7 @@
         {
           "id": "EP088",
           "title": "Fragmentación, embeddings e indexación",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1150,7 +1154,7 @@
         {
           "id": "EP089",
           "title": "Recuperación vectorial y similitud coseno",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1158,7 +1162,7 @@
         {
           "id": "EP090",
           "title": "Agente RAG con fuentes y evaluación",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1166,7 +1170,7 @@
         {
           "id": "CS033",
           "title": "RAG",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false

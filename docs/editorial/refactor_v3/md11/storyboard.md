@@ -1,0 +1,6 @@
+# MD11 RSA matemático · rediseño
+EP130: pregunta «¿Dos primos, dos claves?»; 247 residuos como matriz 13×19, colorear múltiplos de 13/19 y unidades; φ=216, 31 no coprimos; e=17 coprimo; regancho inverso por tabla de Euclides extendido con restos 216,17,12,5,2,1,0; 1=89·17−7·216. Pública (17,247), privada (89,247) o (89,13,19), p,q,d secretos. Parámetros didácticos.
+EP131: pregunta «¿Cómo vuelve 97 a ser 67?»; C→ASCII→criptograma→C; seis caracteres CRIPTO y exactamente los números del material. Regancho cuadrados sucesivos para 67^17 y 97^89 con selección binaria; descifrado de los seis; prueba por dos primos y CRT, incluye no unidades.
+EP132: pregunta «¿RSA devuelve algunos mensajes?»; iluminar primero 0,1,246 y luego los otros 12 puntos fijos sobre tablero completo. Contar 5×3 raíces por CRT con tabla de parejas. Cifrado elemental determinista y no seguro; esquema real: semilla aleatoria y mensaje → EME-OAEP → representante → RSAEP. Diferencia con PSS. Ejemplo n=247 insuficiente.
+CS047: cuatro placas estáticas con tablero completo, fórmulas, tablas de ambas potencias, lista de puntos fijos y diagrama OAEP, fieles a todas las placas v1.1.
+El 2D de la visualización discreta es deliberado: facilita leer índices y comprobar casillas exactas.

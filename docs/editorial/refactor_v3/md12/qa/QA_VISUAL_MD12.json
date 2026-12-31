@@ -1,0 +1,16 @@
+{
+  "status": "PASS revisión visual temporal; no inspección humana exhaustiva de todos los fotogramas",
+  "samples": "18 imágenes por video, 54 totales, más 4 láminas completas",
+  "notes": [
+    "EP133: bloques repetidos ECB conceptual, tamaño AES, ejemplo XOR, contadores y AEAD.",
+    "EP134: nibble a nibble exacto BECA/FE12, retorno 40D8, distribución uniforme y reutilización.",
+    "EP135: ciclo de reloj con movimiento y realimentación, etiquetas D3–D0 separadas de líneas, ciclo de quince estados, rachas y autocorrelación; eje corregido.",
+    "CS048: cuatro láminas legibles, gráfico de realimentación, conteos y autocorrelación."
+  ],
+  "sha256": {
+    "CS048_contact.jpg": "b30dd5f3a83df2a12ee375245ab5954adf199b960db2d870220b8fa2cb092d1a",
+    "EP135_contact.jpg": "e81472f3e47563db4d7a3529f4d774796d2b6462e58c3e8148556abc54c3870f",
+    "EP133_contact.jpg": "0251d65aae43055bfe29bd21344e4c0e3541d6a9540c410677b03277444f6ad8",
+    "EP134_contact.jpg": "4fc7b11a351c52445f58c94b5ec639d2fa9ac449378460f2e7ca4f673b6fe4d3"
+  }
+}

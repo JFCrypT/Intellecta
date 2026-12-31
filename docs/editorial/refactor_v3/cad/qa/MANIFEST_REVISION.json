@@ -1,0 +1,130 @@
+{
+  "status": "PASS theoretical, numeric, visual; preliminary pending owner approval",
+  "source_checkpoint_sha256": "5c165e0da8b9dfc6dcef30011194eb7b9518af8e21ed1e768fcd5d590f63ac6a",
+  "files": {
+    "cad_v3.py": {
+      "bytes": 13235,
+      "sha256": "d3a930a8e91bb1e7a21feefc30c1f9a5cab521a5cc90813f09f9701bbbbf2229"
+    },
+    "freecad_example.py": {
+      "bytes": 510,
+      "sha256": "9f4bd5070262fab10e0ff7e75c412508514be42c4844e0dc4e1bdb1750d4ddd0"
+    },
+    "qa_freecad.py": {
+      "bytes": 1284,
+      "sha256": "82fa460234ca1de2d7c153a6591d162ea8e4a3fa22709ef38956e2955d157f94"
+    },
+    "qa_numeric.py": {
+      "bytes": 2729,
+      "sha256": "9510aa0bac7a0d5eb0df1cfc6c6f57e8d40893c56b11c27ebd2de4f2cc697bdf"
+    },
+    "cs030_v3.py": {
+      "bytes": 380,
+      "sha256": "67b6122509ca9246517f7fb21e8c8777b991edb2a12b1ce6de631ffe2b9046c1"
+    },
+    "verify_media.py": {
+      "bytes": 2000,
+      "sha256": "49b18d56d8a1602a342a9703d2bb103a9326fcdbdbcf872e1c80bf691e2fb084"
+    },
+    "STORYBOARD_v3.md": {
+      "bytes": 3527,
+      "sha256": "7e8c78c478222385af77f0c48924abbc2c1ba5a818ba02c5871fc999732cc309"
+    },
+    "media_final/EP081_v3_preliminar.mp4": {
+      "bytes": 492652,
+      "sha256": "d759326e3cf5972e321fba8e44d13cea5f3132ea7ba45cb19df93cde4b5a4d54"
+    },
+    "media_final/EP080_v3_preliminar.mp4": {
+      "bytes": 348252,
+      "sha256": "c55b1d2fbe926b4829e07e2c128f0c37c12d136e021f94a4fb4a35e574603c3c"
+    },
+    "media_final/EP079_v3_preliminar.mp4": {
+      "bytes": 409621,
+      "sha256": "97b824d278242b92e38b25c066f63ff23339baeb99499df67b0810fbecf526d0"
+    },
+    "CS030/CS030_03_v3.png": {
+      "bytes": 98344,
+      "sha256": "0a0df2ee7c28e33ce3330a9a4d8616f5cfefd461409db08010ac7cdf4f58e7eb"
+    },
+    "CS030/CS030_02_v3.png": {
+      "bytes": 97938,
+      "sha256": "20f7319abb8c4eec36d9ac4584967dc4ce9bfc8a6cf99759ba7d2cf76fbd266e"
+    },
+    "CS030/CS030_01_v3.png": {
+      "bytes": 108399,
+      "sha256": "3fd547b68055607e4eea9ef4b47faff6c526b74a0945b360c986bac04adb03ab"
+    },
+    "CS030/CS030_04_v3.png": {
+      "bytes": 123799,
+      "sha256": "ead91a7fe3d39f4d884956f51ed1a519d806afdbe38622e8421e5ad7132a7fbb"
+    },
+    "qa/qa_teorica.json": {
+      "bytes": 2101,
+      "sha256": "2bb2be7a3420dbf6327e4715e967b3cac7a91bdd889cc1e6721c2ba0bc9b32d8"
+    },
+    "qa/FreeCAD_actual.json": {
+      "bytes": 838,
+      "sha256": "a161582fde5fcc6324f813f0079ed78cf51412ceb2a19261b37c360cb64a26b2"
+    },
+    "qa/media_QA.json": {
+      "bytes": 2337,
+      "sha256": "f798a07bc63c315a4d4e17d1b1b3286ac579ea57afa3d0ef6df539379398f944"
+    },
+    "qa/EP080_contact.jpg": {
+      "bytes": 182097,
+      "sha256": "46876dcba2702c0721d31ebc38d69461989a13506acfee94baeadb26239cbb7b"
+    },
+    "qa/EP081_contact.jpg": {
+      "bytes": 207104,
+      "sha256": "e010046e6521cf52d0fb88cebbeed9467af0409a5ec664109e4c9819078563d2"
+    },
+    "qa/EP079_contact.jpg": {
+      "bytes": 217464,
+      "sha256": "8e6518f8eb7c88d88eb641db08521488bbafce63a0902dff97fb63574cd260e7"
+    },
+    "qa/CS030_contact.jpg": {
+      "bytes": 119254,
+      "sha256": "29dcbe66b473dd2ec81fe796c52937003848708c9de4059f855ce915877fc016"
+    },
+    "source/source/build/CS030/frames/CS030_v1.0_01.png": {
+      "bytes": 103441,
+      "sha256": "cff9a23966128ca3fcb0d55ee2c41fe4d27d0a1f827c1c329e089d67c6948081"
+    },
+    "source/source/build/CS030/frames/CS030_v1.1_03.png": {
+      "bytes": 93661,
+      "sha256": "04237270fc23ac483b4c522f19c9fd88e570f1f0700f73bd3ef22226dd497ad0"
+    },
+    "source/source/build/CS030/frames/CS030_v1.0_02.png": {
+      "bytes": 93278,
+      "sha256": "7ff72a913fc71475915898aab9f228420a17b1054f856460ff3a09d4f3fb33eb"
+    },
+    "source/source/build/CS030/frames/CS030_v1.0_04.png": {
+      "bytes": 119282,
+      "sha256": "f9ec3d15226796644fcc78ff036d915f680a166abe107e65dedf7a1c7fbcce59"
+    },
+    "model/block_10.stl": {
+      "bytes": 235812,
+      "sha256": "5d548a5c925bd0230ce29eba0813e8a25df3725600416c6a33290414e7ac7db2"
+    },
+    "model/block_8.json": {
+      "bytes": 36184,
+      "sha256": "8a0ebf67deeaa101d870da414378e33c289eec2b4ae53f4de86f0b575e844c1e"
+    },
+    "model/block_10.json": {
+      "bytes": 36140,
+      "sha256": "54005393281e922d9d7d05a20bbcc91f89b2248f4dc0121079f846800a894cf0"
+    },
+    "model/block_8.stl": {
+      "bytes": 235812,
+      "sha256": "8581c7b75a70bf744bad6977a177b60e9025b2e95831a90b28502fb84f36c931"
+    },
+    "model/base.json": {
+      "bytes": 305,
+      "sha256": "037c03c355162e81e7dcba422068f5e253c1a51361569ab3ed1e8eda89fed54d"
+    },
+    "model/cutter.json": {
+      "bytes": 19591,
+      "sha256": "daa0457b4b88173bab054837c6b465813078840e9fb9f897d049280efbc692c8"
+    }
+  }
+}

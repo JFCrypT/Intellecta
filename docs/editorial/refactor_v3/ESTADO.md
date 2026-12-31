@@ -1,6 +1,6 @@
 # Refactor editorial v3 · estado
 
-**31/12/2026 12:07 ART:** 20/36 ciclos completos de rediseño visual y QA teórica (60 videos preliminares animados, 20 fichas completas). Robótica exacta aprobada 11:35:37 ART; máster en curso, EP085 visual y voz en verificación ASR. Otros 19 requieren presentación/aprobación. Matemática y circuitos y MD10 auditados y respaldados íntegramente; QA teórica, numérica y visual PASS. CAD, MD11, Semiconductores, MD12 y MD13 en curso. No publicar hoy.
+**31/12/2026 12:14 ART:** 24/36 ciclos completos de rediseño visual y QA teórica (72 videos preliminares animados, 24 fichas completas). Robótica exacta aprobada 11:35:37 ART; EP085 máster con voz y mezcla recuperado, 6/6 AAC semánticamente correctos, subtítulos en último ajuste. EP086/087 máster pendientes. Otros 23 ciclos requieren presentación/aprobación. CAD, MD11, Semiconductores y MD12 auditados y respaldados. Control digital, MD13, GPU, MD14 y RAG en curso. No publicar hoy.
 
 | Fecha objetivo | Ciclo | IDs | Estado |
 |---|---|---|---|
@@ -24,15 +24,15 @@
 | 2027-01-18 | MD09 · Aritmética modular | EP124, EP125, EP126, CS045 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-19 | Matemática y circuitos | EP018, EP031, EP034, CS014 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-20 | MD10 · Criptografía clásica | EP127, EP128, EP129, CS046 | Preliminares QA PASS; todavía no presentadas |
-| 2027-01-21 | Diseño CAD, IA e impresión 3D | EP079, EP080, EP081, CS030 | En curso |
-| 2027-01-22 | MD11 · Fundamento matemático de RSA | EP130, EP131, EP132, CS047 | En curso |
-| 2027-01-23 | Semiconductores y fabricación de microchips | EP082, EP083, EP084, CS031 | En curso |
-| 2027-01-24 | MD12 · Criptografía simétrica discreta | EP133, EP134, EP135, CS048 | En curso |
-| 2027-01-25 | Control digital y electrónica | EP045, EP046, EP047, CS016 | Pendiente |
+| 2027-01-21 | Diseño CAD, IA e impresión 3D | EP079, EP080, EP081, CS030 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-22 | MD11 · Fundamento matemático de RSA | EP130, EP131, EP132, CS047 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-23 | Semiconductores y fabricación de microchips | EP082, EP083, EP084, CS031 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-24 | MD12 · Criptografía simétrica discreta | EP133, EP134, EP135, CS048 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-25 | Control digital y electrónica | EP045, EP046, EP047, CS016 | En curso |
 | 2027-01-26 | MD13 · Sucesiones y recurrencias | EP136, EP137, EP138, CS049 | En curso |
-| 2027-01-27 | GPU | EP067, EP068, EP069, CS026 | Pendiente |
-| 2027-01-28 | MD14 · Recurrencias y modelos dinámicos | EP139, EP140, EP141, CS050 | Pendiente |
-| 2027-01-29 | Agentes de IA y RAG | EP088, EP089, EP090, CS033 | Pendiente |
+| 2027-01-27 | GPU | EP067, EP068, EP069, CS026 | En curso |
+| 2027-01-28 | MD14 · Recurrencias y modelos dinámicos | EP139, EP140, EP141, CS050 | En curso |
+| 2027-01-29 | Agentes de IA y RAG | EP088, EP089, EP090, CS033 | En curso |
 | 2027-01-30 | MD15 · Álgebra de Boole | EP142, EP143, EP144, CS051 | Pendiente |
 | 2027-01-31 | Problemas abiertos | EP015, EP016, EP017, CS013 | Pendiente |
 | 2027-02-01 | MD16 · Diseño lógico digital | EP145, EP146, EP147, CS052 | Pendiente |
@@ -41,4 +41,4 @@
 | 2027-02-04 | Autenticación y criptografía en Internet | EP094, EP095, EP096, CS035 | Pendiente |
 | 2027-02-05 | MD18 · Autómatas finitos | EP151, EP152, EP153, CS054 | Pendiente |
 
-Conservar AGENTS.md y Prompt Maestro; no confundir vista preliminar con máster.
+Conservar AGENTS.md y Prompt Maestro. No confundir vista preliminar con máster ni QA de voz con QA audiovisual completa.

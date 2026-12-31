@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "assertions": 38,
+  "FreeCAD": {
+    "FreeCAD_version": [
+      "1",
+      "0",
+      "0",
+      "",
+      "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+      "2026/08/25 11:49:11"
+    ],
+    "scope": "Executed FreeCAD kernel; no physical print, STL unit convention mm verified by CAD dimensions, no OrcaSlicer execution",
+    "variants": {
+      "8": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11497.345175425633,
+        "analytic_mm3": 11497.345175425633,
+        "bbox_mm": [
+          40.0,
+          30.0,
+          10.0
+        ],
+        "triangles_visual": 932,
+        "stl_bytes": 235812
+      },
+      "10": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11214.601836602551,
+        "analytic_mm3": 11214.601836602551,
+        "bbox_mm": [
+          40.0,
+          30.0,
+          10.0
+        ],
+        "triangles_visual": 932,
+        "stl_bytes": 235812
+      }
+    }
+  },
+  "uniform_layers": 50,
+  "line_width_ratio": 1.125,
+  "first_layer_mm": 0.2,
+  "clearance_bounds_mm": [
+    0,
+    0.4
+  ],
+  "clearance_grid_samples": 40401,
+  "nominal_radial_mm": 0.1,
+  "hypothetical_error_mm": -0.2,
+  "circle_faceting_relative_area_error": 0.002853342650363732,
+  "CS030": [
+    {
+      "name": "CS030_01_v3.png",
+      "original_sha256": "cff9a23966128ca3fcb0d55ee2c41fe4d27d0a1f827c1c329e089d67c6948081",
+      "unchanged_nonbackground_pixels": true
+    },
+    {
+      "name": "CS030_02_v3.png",
+      "original_sha256": "7ff72a913fc71475915898aab9f228420a17b1054f856460ff3a09d4f3fb33eb",
+      "unchanged_nonbackground_pixels": true
+    },
+    {
+      "name": "CS030_04_v3.png",
+      "original_sha256": "f9ec3d15226796644fcc78ff036d915f680a166abe107e65dedf7a1c7fbcce59",
+      "unchanged_nonbackground_pixels": true
+    },
+    {
+      "name": "CS030_03_v3.png",
+      "original_sha256": "04237270fc23ac483b4c522f19c9fd88e570f1f0700f73bd3ef22226dd497ad0",
+      "unchanged_nonbackground_pixels": true
+    }
+  ],
+  "nonascii_glyphs_verified": 19,
+  "OrcaSlicer_executed": false,
+  "physical_print": false
+}

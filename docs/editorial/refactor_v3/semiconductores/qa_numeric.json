@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "wafer_area_mm2": 70685.83470577035,
+  "yield_percent": 90,
+  "drift_current": "opposite carrier drift, both conventional contributions aligned E",
+  "Rayleigh_CD_nm": [
+    "47.17777777777777777777777778",
+    "13.5",
+    "8.1"
+  ],
+  "NMOS_linear_16_checks": "PASS",
+  "EP083_specular_reflections_max_error": 2.9504581591051765e-16
+}
