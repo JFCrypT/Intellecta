@@ -8,5 +8,6 @@ TCP/IP no está prohibido en Marte: el problema es una conexión convencional ex
 
 Fuentes: NASA Mars Relay Network, NASA DTN, IETF RFC 9293, RFC 9171 y RFC 9174.
 Música: Eyeless (Retrowave) — Never Sleep y Futility Belt — iamoneabe (CC0 1.0).
+Voz sintética: Orpheus Rioplatense 1795.
 
 #Intellecta #TCPIP #RedesDeDatos #Marte #ComunicacionesEspaciales #DTN #BundleProtocol #NASA #Telecomunicaciones #Ingenieria
