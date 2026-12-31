@@ -1,0 +1,106 @@
+{
+  "tracks": [
+    {
+      "title": "Eyeless (Retrowave)",
+      "author": "Never Sleep",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/eyeless-retrowave",
+      "source_sha256": "6288dc70d26af0a07900a1fbc721cd1f2146773869990cff19d2351952656cca",
+      "interval_s": [
+        95,
+        131.41666666666666
+      ]
+    },
+    {
+      "title": "Futility Belt",
+      "author": "iamoneabe",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/futility-belt",
+      "source_sha256": "aa083d32aff1fdcfd5867cdbb5e040bd90420a92a339d59b912cc7169c375393",
+      "interval_s": [
+        355,
+        404.1166666666667
+      ]
+    }
+  ],
+  "mix_db_target": 24,
+  "crossfade_s": 0.5,
+  "transition_center_s": 36.166666666666664,
+  "duration_s": 85.03333333333333,
+  "voice_music_per_cue": [
+    {
+      "cue": 1,
+      "actual_voice_music_rms_db": 23.974609583841797
+    },
+    {
+      "cue": 2,
+      "actual_voice_music_rms_db": 24.02806372504546
+    },
+    {
+      "cue": 3,
+      "actual_voice_music_rms_db": 23.876741681677256
+    },
+    {
+      "cue": 4,
+      "actual_voice_music_rms_db": 24.250522191707084
+    },
+    {
+      "cue": 5,
+      "actual_voice_music_rms_db": 23.719585667595197
+    },
+    {
+      "cue": 6,
+      "actual_voice_music_rms_db": 24.262343050192854
+    },
+    {
+      "cue": 7,
+      "actual_voice_music_rms_db": 23.695506138744953
+    },
+    {
+      "cue": 8,
+      "actual_voice_music_rms_db": 24.052569725917916
+    },
+    {
+      "cue": 9,
+      "actual_voice_music_rms_db": 23.780652931334348
+    },
+    {
+      "cue": 10,
+      "actual_voice_music_rms_db": 23.904715610621274
+    },
+    {
+      "cue": 11,
+      "actual_voice_music_rms_db": 24.061184231110346
+    },
+    {
+      "cue": 12,
+      "actual_voice_music_rms_db": 24.136639851792978
+    },
+    {
+      "cue": 13,
+      "actual_voice_music_rms_db": 23.956268682614738
+    },
+    {
+      "cue": 14,
+      "actual_voice_music_rms_db": 23.58317739512177
+    },
+    {
+      "cue": 15,
+      "actual_voice_music_rms_db": 23.965710775277884
+    },
+    {
+      "cue": 16,
+      "actual_voice_music_rms_db": 24.037812002194183
+    },
+    {
+      "cue": 17,
+      "actual_voice_music_rms_db": 23.861851373808154
+    },
+    {
+      "cue": 18,
+      "actual_voice_music_rms_db": 24.402767750620296
+    }
+  ],
+  "peak": 0.8001634478569031,
+  "limitations": "Existing authorized local CC0 recordings, no generation or composition; automated audio evaluation."
+}
