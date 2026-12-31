@@ -1,0 +1,24 @@
+{
+  "cycle": "MD01",
+  "status": "PASS",
+  "sources": {
+    "course": "Clase 1, pp. 12–18, 28–45, 47–53",
+    "Diestel": "Graph Theory 6e, ch. 1 §§1.1–1.3, 1.10; ch.10 Hamilton cycles https://www.math.uni-hamburg.de/home/diestel/books/graph.theory/preview/Ch1.pdf",
+    "MIT": "Lehman et al., Mathematics for Computer Science, §§12.1–12.3,12.7–12.9 https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/"
+  },
+  "checks": [
+    "grado 3+2+3+2=10",
+    "Q3 8 vértices/12 aristas grado 3",
+    "K3,2 bipartito",
+    "camino A–B–C–D–A–C aristas exactas",
+    "paridad y conectividad Euler",
+    "distancia A,C=1",
+    "enumeración exhaustiva de ciclos Hamilton G y dos triángulos con vértice común",
+    "Dirac suficiente, no necesario"
+  ],
+  "corrections": [
+    "No afirmar que no existen condiciones necesarias y suficientes generales para Hamilton; explicar que no hay criterio sencillo de paridad análogo a Euler.",
+    "Definir camino según nomenclatura de cátedra y aclarar paseo. No confundir notación de par ordenado con conjunto.",
+    "Dirac exige grafo simple, n≥3."
+  ]
+}
