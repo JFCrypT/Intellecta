@@ -1,6 +1,6 @@
 # Refactor editorial v3 · estado
 
-**31/12/2026 12:23 ART:** 30/36 ciclos completos de rediseño visual y QA teórica (90 videos preliminares animados, 30 fichas completas). Robótica v3 exacta aprobada; EP085 máster final QA PASS, EP086/087 audio en curso. Otros 29 ciclos aún requieren presentación/aprobación. QA final de Control digital, MD14, RAG y Problemas abiertos; respaldos Drive verificados. Cinco ciclos restantes en curso: MD15, MD16, Agentes IA, MD17 y Autenticación, más MD18 pendiente. No publicar hoy.
+**31/12/2026 12:26 ART:** 32/36 ciclos completos de rediseño visual y QA teórica (96 videos preliminares animados, 32 fichas completas). Robótica v3 exacta aprobada; EP085 máster final QA PASS, EP086/087 audio en curso. Otros 31 ciclos requieren presentación/aprobación. MD15 y MD16 exactos de clase con compuertas, pruebas exhaustivas y Karnaugh; respaldos Drive verificados. Cuatro ciclos restantes en curso: Agentes IA, MD17, Autenticación y MD18. No publicar hoy.
 
 | Fecha objetivo | Ciclo | IDs | Estado |
 |---|---|---|---|
@@ -33,12 +33,12 @@
 | 2027-01-27 | GPU | EP067, EP068, EP069, CS026 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-28 | MD14 · Recurrencias y modelos dinámicos | EP139, EP140, EP141, CS050 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-29 | Agentes de IA y RAG | EP088, EP089, EP090, CS033 | Preliminares QA PASS; todavía no presentadas |
-| 2027-01-30 | MD15 · Álgebra de Boole | EP142, EP143, EP144, CS051 | En curso |
+| 2027-01-30 | MD15 · Álgebra de Boole | EP142, EP143, EP144, CS051 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-31 | Problemas abiertos | EP015, EP016, EP017, CS013 | Preliminares QA PASS; todavía no presentadas |
-| 2027-02-01 | MD16 · Diseño lógico digital | EP145, EP146, EP147, CS052 | En curso |
+| 2027-02-01 | MD16 · Diseño lógico digital | EP145, EP146, EP147, CS052 | Preliminares QA PASS; todavía no presentadas |
 | 2027-02-02 | Agentes de IA por dentro | EP076, EP077, EP078, CS029 | En curso |
 | 2027-02-03 | MD17 · Lenguajes formales | EP148, EP149, EP150, CS053 | En curso |
 | 2027-02-04 | Autenticación y criptografía en Internet | EP094, EP095, EP096, CS035 | En curso |
-| 2027-02-05 | MD18 · Autómatas finitos | EP151, EP152, EP153, CS054 | Pendiente |
+| 2027-02-05 | MD18 · Autómatas finitos | EP151, EP152, EP153, CS054 | En curso |
 
 Conservar AGENTS.md y Prompt Maestro. No confundir vista preliminar con máster.
