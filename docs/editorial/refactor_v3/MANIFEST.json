@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T15:09:37-03:00",
+  "updated_art": "2026-12-31T15:15:15-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1472,7 +1472,7 @@
   "specials": [
     {
       "id": "ES001",
-      "status": "full_v6_delivered_wait_exact_approval",
+      "status": "full_v6_redelivered_wait_exact_group_approval",
       "qa": "theory_visual_and_opening_identity_pass",
       "preview_sha256": "a74236bea7ce7422417d4ef9d4e040f1c92e3efdba6be25a79916f6b04a2be40",
       "checkpoint_sha256": "2f4ec8584304215a3c72c7aaeeb606fe47e0afe887b676e836d1a5d1dcd5bc70",
@@ -1515,12 +1515,12 @@
       "approval": "pending_exact",
       "silent": true,
       "published": false,
-      "delivered_art": "2026-12-31T15:09:37-03:00",
+      "delivered_art": "2026-12-31T15:15:15-03:00",
       "portrait": "540x960@24"
     },
     {
       "id": "ES002",
-      "status": "full_v6_delivered_wait_exact_approval",
+      "status": "full_v6_redelivered_wait_exact_group_approval",
       "qa": "theory_visual_and_opening_identity_pass",
       "preview_sha256": "984a57508cf131ccd8dfeb8865d6ad1cf4a861f9aaf81dd6a855d3960454c630",
       "checkpoint_sha256": "cee24df9cb224312727ad5d95118b1d1dccf89ac28481e7f6514f40322cc76aa",
@@ -1563,15 +1563,15 @@
       "approval": "pending_exact",
       "silent": true,
       "published": false,
-      "delivered_art": "2026-12-31T15:09:37-03:00",
+      "delivered_art": "2026-12-31T15:15:15-03:00",
       "portrait": "540x960@24"
     },
     {
       "id": "ES003",
-      "status": "full_v6_delivered_wait_exact_approval",
-      "qa": "theory_visual_and_opening_identity_pass",
-      "preview_sha256": "6fc9103563e3246d6c12272129516a8a5fec3802437e3b69c510414ce1bd462b",
-      "checkpoint_sha256": "f2d0fc0f397e449dca7ec92ab6c3e641399582a77a4d88bc91ab38f7931641bc",
+      "status": "full_v7_delivered_wait_exact_group_approval",
+      "qa": "theory_visual_numeric_invariance_pass",
+      "preview_sha256": "163371101e6ff6a0ed1c7ae1b08b5921911b1c19a1676365927e1e17739623ea",
+      "checkpoint_sha256": "5eb943b96b0d6a4e89e21c15f118e9dc23d11922ac906c2ca995956ed5feda19",
       "duration_s": 51.041667,
       "publication": "blocked_until_exact_full_visual_approval_and_final_master_QA",
       "previous_preview": {
@@ -1584,7 +1584,7 @@
         "reason": "No genera curiosidad; volver a aplicar diferencial de segundo estudio"
       },
       "frames": 1225,
-      "revision": "v6r3",
+      "revision": "v7",
       "preview_v4_approval": "rejected_editorial_2026-12-31T14:13:17-03:00",
       "style_pilot_v5": {
         "id": "ES003",
@@ -1611,8 +1611,18 @@
       "approval": "pending_exact",
       "silent": true,
       "published": false,
-      "delivered_art": "2026-12-31T15:09:37-03:00",
-      "portrait": "540x960@24"
+      "delivered_art": "2026-12-31T15:15:15-03:00",
+      "portrait": "540x960@24",
+      "previous_full_v6": {
+        "revision": "v6r3",
+        "duration_s": 51.041667,
+        "frames": 1225,
+        "preview_sha256": "6fc9103563e3246d6c12272129516a8a5fec3802437e3b69c510414ce1bd462b",
+        "checkpoint_sha256": "f2d0fc0f397e449dca7ec92ab6c3e641399582a77a4d88bc91ab38f7931641bc",
+        "status": "visual_style_well_received_example_ambiguous_revised"
+      },
+      "opening_scope": "new_v7_opening_vs_v7_concat_210_exact; v5 opening textual relabel at user's request",
+      "numeric_assertions": 53
     }
   ],
   "cinematic_style_approval": {

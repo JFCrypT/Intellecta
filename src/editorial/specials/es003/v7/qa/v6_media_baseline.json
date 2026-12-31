@@ -1,0 +1,82 @@
+{
+  "status": "PASS_WAIT_EXACT_USER_APPROVAL",
+  "video_sha256": "6fc9103563e3246d6c12272129516a8a5fec3802437e3b69c510414ce1bd462b",
+  "duration_s": 51.041666666666664,
+  "frames": 1225,
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "audio": false,
+  "full_decode": true,
+  "source_approved_aperture_sha256": "2e5938187027556a3ddbbc2b4c535c3711684e7936d6b3ed7461f7a867eb5e57",
+  "opening_frames_exact": 210,
+  "segments": [
+    {
+      "name": "ES003_v5_pilot_final",
+      "start_frame": 0,
+      "frames": 210,
+      "duration_s": 8.75,
+      "sha256": "2e5938187027556a3ddbbc2b4c535c3711684e7936d6b3ed7461f7a867eb5e57"
+    },
+    {
+      "name": "S01Embed",
+      "start_frame": 210,
+      "frames": 131,
+      "duration_s": 5.458333333333333,
+      "sha256": "10bf1086d448e31b9a3eb445734eba16f02b28900bc7623172059774f5608165"
+    },
+    {
+      "name": "S02Query",
+      "start_frame": 341,
+      "frames": 110,
+      "duration_s": 4.583333333333333,
+      "sha256": "fa4f3a1bf3b0c32c6bc83420f19a7ff7bf9b4cb144f7ab2fffdc348655c941fb"
+    },
+    {
+      "name": "S03Mask",
+      "start_frame": 451,
+      "frames": 152,
+      "duration_s": 6.333333333333333,
+      "sha256": "fa230eb6299cf61af6bb0b4e1c8e722cb8bb411e72a21f864d76139d26b06bbf"
+    },
+    {
+      "name": "S04Values",
+      "start_frame": 603,
+      "frames": 138,
+      "duration_s": 5.75,
+      "sha256": "376791602b733576cdc9a6c1ac18e6255a5f5fef823ac9920fdc92c9f689b39b"
+    },
+    {
+      "name": "S05Block",
+      "start_frame": 741,
+      "frames": 132,
+      "duration_s": 5.5,
+      "sha256": "c28ead7d70ba1f6d83f171052d1dde854e3ec3d6ce511c425b1b4b4bf9057028"
+    },
+    {
+      "name": "S06Logits",
+      "start_frame": 873,
+      "frames": 131,
+      "duration_s": 5.458333333333333,
+      "sha256": "13e5e024e52def033354613f0b28add62701b67972e345136bbd49f8dea72f9d"
+    },
+    {
+      "name": "S07Choose",
+      "start_frame": 1004,
+      "frames": 125,
+      "duration_s": 5.208333333333333,
+      "sha256": "2e1bf7364dab4b637105acc89b3f1ad7bfe8bcf03b951421c232dbfaf78c5b1d"
+    },
+    {
+      "name": "S08Repeat",
+      "start_frame": 1129,
+      "frames": 96,
+      "duration_s": 4.0,
+      "sha256": "01a878215d4e276d72410e0bbf635aa6bd455d0d48b8eabc7e3b4ff124909916"
+    }
+  ],
+  "bytes": 3083820,
+  "visual_QA": "PASS: 9 contactos de apertura y ocho escenas, muestreo 2 fps, inspección en tres revisiones; se corrigieron oclusiones y fórmulas superpuestas, se ocultaron cifras antiguas durante interpolación, se direccionó solo el prefijo escogido en escena final. No glifos cuadrados ni cortes relevantes.",
+  "visual_samples_approx": 103,
+  "numeric_assertions": 34
+}
