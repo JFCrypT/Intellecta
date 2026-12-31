@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T12:23:00-03:00",
+  "updated_art": "2026-12-31T12:26:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -14,7 +14,7 @@
     "cycles": 36,
     "videos": 108,
     "cheat_sheets": 36,
-    "complete_cycles": 30
+    "complete_cycles": 32
   },
   "publication_31_12": false,
   "cycles": [
@@ -1192,36 +1192,37 @@
         {
           "id": "EP142",
           "title": "Axiomas y propiedades booleanas",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP143",
           "title": "Funciones booleanas y tablas de verdad",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP144",
           "title": "Simplificación y leyes de De Morgan",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS051",
           "title": "Álgebra de Boole",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "018b85c26d1800533bcf6b39e0ea879ce2f5693102bde6fe5eb6f6f454db236b"
     },
     {
       "order": 31,
@@ -1271,36 +1272,37 @@
         {
           "id": "EP145",
           "title": "Formas normales disyuntiva y conjuntiva",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP146",
           "title": "Completitud funcional, NAND/NOR y circuitos",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP147",
           "title": "Mapas de Karnaugh y minimización",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS052",
           "title": "Circuitos lógicos",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "fbda4c191182e1927d9732f5d2b5ecb8264d82bdfbf01ce7d797d48870031348"
     },
     {
       "order": 33,
@@ -1427,7 +1429,7 @@
         {
           "id": "EP151",
           "title": "Autómata finito determinista (AFD)",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1435,7 +1437,7 @@
         {
           "id": "EP152",
           "title": "Autómata finito no determinista (AFN)",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1443,7 +1445,7 @@
         {
           "id": "EP153",
           "title": "Máquinas de Mealy y Moore",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1451,7 +1453,7 @@
         {
           "id": "CS054",
           "title": "Autómatas finitos",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false

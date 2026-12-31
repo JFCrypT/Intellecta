@@ -1,3 +1,5 @@
+**31/12/2026 12:26 ART:** refactor v3 32/36 ciclos (96 preliminares y 32 CS), QA teórica y visual PASS; EP085 máster final QA PASS, EP086/087 en curso. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md).
+
 **31/12/2026 12:23 ART:** refactor v3 30/36 ciclos (90 preliminares y 30 CS), QA teórica y visual PASS; EP085 máster final QA PASS y respaldo privado, EP086/087 en curso. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md).
 
 **31/12/2026 12:17 ART:** refactor v3 26/36 ciclos (78 preliminares animados y 26 CS), QA teórica y visual PASS; EP085 máster final QA PASS y respaldo privado exacto, EP086/087 en curso, sin publicación hoy. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md).

@@ -1,0 +1,33 @@
+from logic_common import *
+class EP145(Logic):
+ ep='EP145';sub='FORMAS NORMALES DISYUNTIVA Y CONJUNTIVA'
+ def construct(self):
+  self.start()
+  self.cut(title('¿Cómo pasás de una tabla','a una expresión booleana?'),line('Σm  ↔  ΠM',3.7,66,C),line('Una misma función, dos representaciones',2.6,35,M))
+  rows=[['ABC','f']]+[[f'{a}{b}{c}',f(a,b,c)]for a,b,c in BITS];g,cells=table_grid(rows,[2.6,1.8],cy=-.6,rh=.55)
+  self.play(FadeIn(g),run_time=.5)
+  self.play(*[cells[i,1][0].animate.set_fill(A,.28) for i in range(1,9) if rows[i][1]==1],run_time=.5)
+  self.add(line('f = AB + C',-4.3,50,C),line('Las filas con cero también tienen información.',-5.3,30,A));self.wait(2.4)
+  self.cut(title('Minitérmino: una sola fila con 1','Conjunción de todas las variables'),line('m₅ = A¬BC',3.75,53,A))
+  g,cs=showtable(self,'min',cy=-.10)
+  self.play(cs[6,0][0].animate.set_stroke(A,4),cs[6,2][0].animate.set_stroke(A,4),run_time=.45)
+  self.add(line('101 → A directo, B negado, C directo',-3.65,31,C),line('Cada minitérmino vale 1 en una única fila.',-4.75,30,M));self.wait(3.0)
+  self.cut(title('Forma disyuntiva canónica','Las filas con 1 se suman lógicamente'),line('f = Σm(1,3,5,6,7)',3.83,49,C))
+  g,cs=showtable(self,'min',cy=-.10)
+  formula=line('¬A¬BC + ¬ABC + A¬BC + AB¬C + ABC',-3.7,32,A)
+  self.play(TransformFromCopy(VGroup(*[cs[i,2][1] for i in [2,4,6,7,8]]),formula),run_time=.85)
+  self.add(line('Suma de productos (SOP)',-4.62,34,W),line('Los cinco términos equivalen a AB + C.',-5.5,31,C));self.wait(3.3)
+  self.cut(title('¿Y las filas con cero?','Regancho · maxitérmino'),line('M₂ = A + ¬B + C',3.75,47,A))
+  g,cs=showtable(self,'max',cy=-.1)
+  self.play(cs[3,0][0].animate.set_stroke(A,4),cs[3,2][0].animate.set_stroke(A,4),run_time=.45)
+  self.add(line('010 → A directo, B negado, C directo',-3.7,31,C),line('Cada maxitérmino vale 0 en una única fila.',-4.72,30,M));self.wait(3.1)
+  self.cut(title('Forma conjuntiva canónica','Multiplicar las disyunciones'),line('f = ΠM(0,2,4)',3.8,51,C))
+  g,cs=showtable(self,'max',cy=-.10)
+  formula=line('(A+B+C)(A+¬B+C)(¬A+B+C)',-3.7,34,A)
+  self.play(TransformFromCopy(VGroup(*[cs[i,2][1]for i in [1,3,5]]),formula),run_time=.8)
+  self.add(line('Producto de sumas (POS), no suma.',-4.8,35,W),line('También equivale a AB + C.',-5.6,32,C));self.wait(3.1)
+  self.cut(title('Comprobá las ocho entradas','SOP y POS son la misma función'),line('Σm(1,3,5,6,7) = ΠM(0,2,4)',3.75,44,C))
+  rows=[['ABC','SOP','POS','AB+C']]+[[f'{a}{b}{c}',str(f(a,b,c)),str(f(a,b,c)),str(f(a,b,c))]for a,b,c in BITS]
+  g,cs=table_grid(rows,[1.7,1.6,1.6,2.1],cy=-.05,rh=.65);self.play(FadeIn(g),run_time=.5)
+  for i in range(1,9):self.play(cs[i,3][0].animate.set_fill(G,.26),cs[i,3][1].animate.set_color(G),run_time=.15)
+  self.add(line('Canónica ≠ necesariamente mínima',-3.7,38,A),line('SOP y POS pueden no ser únicas si no son canónicas.',-4.75,29,M));self.wait(3.4);self.close()
