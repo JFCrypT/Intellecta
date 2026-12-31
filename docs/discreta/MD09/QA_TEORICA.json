@@ -17,5 +17,11 @@
     "noncoprime inconsistent example",
     "generator test Z11* order10"
   ],
-  "note": "Distinguish congruence on integers from equality in quotient. Ring need not be field; n≥2."
+  "note": "Distinguish congruence on integers from equality in quotient. Ring need not be field; n≥2.",
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Semigrupo, monoide, grupo, anillo, cuerpo y congruencias con hipótesis expresas; CRT coprimo y criterio de compatibilidad no coprimo.",
+    "source": "MIT 18.200 Lecture 15, Modular Arithmetic and Elementary Algebra https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_lec15.pdf#page=6",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }
