@@ -1,0 +1,258 @@
+{
+  "cycle": "MD14",
+  "episodes": {
+    "EP139": {
+      "video_sha256": "306f69216de50bcc4d0055c853afdaccb1db25a8492b85af072873e000e0d187",
+      "frames": 172,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Orden superior",
+          "frames": [
+            9,
+            23,
+            40
+          ],
+          "hashes": [
+            "253677b70dcc8bcf18bd9be30871bd5704029221fbbb161160aa9e1311863b32",
+            "480438bef0b299c35c4999d9dcca8e1365e193f000257ddee13d17374f6d0a85",
+            "28c3e0556cca24bc5c986f1f8c3857e46a849a06f5845122918dc677be5c2582"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Homogénea más particular",
+          "frames": [
+            51,
+            63,
+            76
+          ],
+          "hashes": [
+            "e81b8e8be34190bdc365d99d5cd9fd0eac64d880987742510b70737bb48c6c62",
+            "dfcddd6d8a6914e0a3d011a8e4b4c38edb1c92d0950153618e86d55fe92d1384",
+            "d81a3e8cf590b0f32828aacf2a5d34b468bea2ae91b90d041537e56bc50f3453"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Excitación exponencial",
+          "frames": [
+            86,
+            95,
+            105
+          ],
+          "hashes": [
+            "474769f28f289b3b52f8f2d1ba3fab99aebeff030fbc9b68b570b91d4c1cf746",
+            "4f42fce19c1fc6509c5d31134812f638a952a4f150145aa582d94e5eb0329be4",
+            "818d4c05e2ebc9d373ed67a8c02d4ea1ec8ee9e20a01d558afceb99c16bdd3c8"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Segundo orden forzado",
+          "frames": [
+            114,
+            125,
+            137
+          ],
+          "hashes": [
+            "616f24c665306b443a845c236cbe425515e5b0c91a518ed452d143e17b2a07dd",
+            "02c705c059825529845b5311ca6f34833de123c78c18c609973aff6efea3582b",
+            "78112d7eee240d95f1485846a73c790c3b748b751f7b724ae2869a348cf0ba6f"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Resonancia",
+          "frames": [
+            146,
+            157,
+            169
+          ],
+          "hashes": [
+            "4f92984888a0f4a22ff9d9026d564546f3fac68f59944e17cf918e4bf73f166e",
+            "f06b78648516f1cd9b7ffd21e68bd37d462d74acb5bdb04e7b1e8fe22a5f6616",
+            "05d99565e7bfd9cf06d7919fa2d51530673d1cfcca65e1b3e70aed6ebded0c97"
+          ]
+        }
+      ],
+      "hook": "¿Cómo se resuelve una sucesión cuando aparece una fuerza externa?",
+      "question": "¿Cómo se combinan modos y término no homogéneo?",
+      "rehook": "La resonancia obliga a modificar la solución particular.",
+      "cover_sha256": "d721f21aadee55f1554d6840e6afc7a713f737efbb5f19f8b567d6183c4d7a7a"
+    },
+    "EP140": {
+      "video_sha256": "f937d41de6bd02c6480f471f716551e5ae09742a651d89c6154acf3e017d4983",
+      "frames": 268,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Crecimiento exponencial",
+          "frames": [
+            15,
+            39,
+            68
+          ],
+          "hashes": [
+            "d3d55946e2bd3d624a906f06e015e87f1a3a731534a555a6a3889f90f4ebb2da",
+            "ff6215b8b345fccfbf35945eedd092ddf9ea4eb74b6b3ecff97874b510e55ad3",
+            "875c536da8d0a3dd3abee36ec241277d85275c573debcc5adb3261d7c084d2f1"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Crecimiento logístico",
+          "frames": [
+            86,
+            104,
+            125
+          ],
+          "hashes": [
+            "eb5083df14df7c4bed900bc32acdaa9dc5171a5aefb967ec2f3ad3923692f326",
+            "e0fceb86f6ffcc678e688532c032d6669b6d85f13834353b0c33c8211ac4e2ba",
+            "1af2dd4d416d6214444f66f381f663705f418104e982cf4b10b0486f529d84ef"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Punto fijo",
+          "frames": [
+            142,
+            160,
+            181
+          ],
+          "hashes": [
+            "903145f6bc02a228def91aedbd9b2e936dd3661f2ca44b0f5032786893670e97",
+            "d913c62ceeceeec5bd023a03f4ac5c1507c8083bf78a3914195f5b4ea14fda06",
+            "64bb67bcf4df606c52f208a636e273649fbfbcef6b6dc479a09291ec90cdc493"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "La deuda como recurrencia",
+          "frames": [
+            197,
+            212,
+            230
+          ],
+          "hashes": [
+            "9a701dff5f637c9a8fbfd1ecfe3b13b291db2dfd7ae2773a03038b1440303e6d",
+            "d0bd077e712c2422a2f72a000f091972bfb29582ed9b676a9733e62358dddd49",
+            "d99713c17b4cb009ca165301a694e061860232273c5495a44b3bbab84a43b01f"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Solución cerrada",
+          "frames": [
+            242,
+            252,
+            265
+          ],
+          "hashes": [
+            "b7ef6b63c3f069d05fe0ceff291bb8c614d67d73a4fd9288e22311504bd7dd9a",
+            "ad2dde76b10ffeb6cb9f594f9d6e02b5916b53f6a74a8426c5bb36c9b33c7617",
+            "733d40db4f993a72567e787c8678cdc3c428fb405014fcd8ecddd3aa6ee91f51"
+          ]
+        }
+      ],
+      "hook": "¿Crecer un 12% cada año significa crecer para siempre?",
+      "question": "¿Qué cambia cuando hay límites o pagos?",
+      "rehook": "El mismo tipo de recurrencia puede explotar, estabilizarse o extinguirse.",
+      "cover_sha256": "49259e79b38f2720d2ff9b5e8e4ce1039fdfd85832e38ab9ca428e13f7bf25b3"
+    },
+    "EP141": {
+      "video_sha256": "1705295c7503181394e023ad11f54c3e8f5da0e21f19454b3c3ab1748730932b",
+      "frames": 285,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Comparación de vecinos",
+          "frames": [
+            19,
+            50,
+            87
+          ],
+          "hashes": [
+            "b9f457f8746dab361e1f59fd23bf95ecfa7a375ef23c62f154bb3b737c192190",
+            "ab6777bc85410f3c2cb42b0b519f1db35df75205e55999f13d11e70e74f1ec13",
+            "ed5a435ba838c7671e0cb8e24b93538b85256e816864da9f3e61e13db72dbdba"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Bucle interno y externo",
+          "frames": [
+            114,
+            142,
+            174
+          ],
+          "hashes": [
+            "1595af99647d8f88f23510431d22ed96070f28ae1f077cc523de84092180320a",
+            "6d22d222805001f6666b399178841f89febb28888f802b4e49cbd5bdbea2602e",
+            "84f6eece02e25c3ac02aeae411ec409e8fabf52ad801e384aebcc79a5999761f"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Contar operaciones",
+          "frames": [
+            190,
+            202,
+            215
+          ],
+          "hashes": [
+            "af1fa2ed2f260e1371b13dbf1de85eb47264cbf44778bd48abdb64fcddef8901",
+            "56288dc18f9c6dae9e038f8ec5d6707b47ef2446eb59ecea94bec396c2d17ca3",
+            "f3d358c922a6b6e449990ff25bbfa2086b678d3d5e776aa9c77a9c41a6c08351"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Solución exacta",
+          "frames": [
+            226,
+            236,
+            249
+          ],
+          "hashes": [
+            "483af10905670f7bd6ec7d9934a7f9b59d499751e8bdda5bfe4d3d39ae3f4f65",
+            "ddce4fed33627ff830c27a683fb328c3d0642e7c1bbc2357220f07170a50a408",
+            "b69ad6fef4e0cba5d0ae3b8f79a1a1377041ef3267d8a86a884d6d0f6a47bc71"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Intercambios y mejora",
+          "frames": [
+            259,
+            269,
+            282
+          ],
+          "hashes": [
+            "1c7f29b02af231a866a012cb577dd38e6dabc9c8b1e9e3d51a1ea5fb2bf34a1d",
+            "e339eb32bfc8fd61f50ad3c00acaef695c794d25dd6a9a8d1da3fa99ec61c2f3",
+            "54988da2b3d23ec42ff6adc1366209d7b481e3d77192ff5802d5ad2d66ddaef2"
+          ]
+        }
+      ],
+      "hook": "¿Cuánto cuesta ordenar una lista intercambiando vecinos?",
+      "question": "¿Cuántas comparaciones exige el algoritmo?",
+      "rehook": "El número de comparaciones no es el de intercambios.",
+      "cover_sha256": "90939e5c8465462a9976646997732251d29779b6a00b8ecc67f9a3223fb7b379"
+    }
+  },
+  "cheat": {
+    "CS050_01.png": "2759a658d4ffba7ec81d774745ebe500630d07c61c002ddfd0703773d98eccb1",
+    "CS050_02.png": "315fed07efc67a8cde4740f88ff96ea660455c4d103d0629d93d4d7f2d77dc8a",
+    "CS050_03.png": "dd02c1526d66f9df4a25fdfb1e25cce200ef2570a6f73c561725fe4a773fe1d3",
+    "CS050_04.png": "819b5cbca89dae59ab61b632ad5fb5892a775a5d26581924b476136f1e634df6"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "d9f25a30d8afbb6b68a3b3cbbf3dba2015e129103a70da04f58115f1992c6e65",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "Montaje corregido después de cambiar navegación de barras; fotogramas exactos de log actualizado, índices de comparaciones 1…6; gráficos de sucesión, cobweb, saldo y ordenación completos.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}
