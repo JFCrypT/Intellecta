@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "EP002": {
+    "tau_RC_RL_s": 0.1,
+    "Vc_tau_V": 0.6321205588285577,
+    "I_tau_A": 0.06321205588285576,
+    "at_5tau": 0.9932620530009145,
+    "independent_ODE_max_error_RC": 1.917421776909123e-11,
+    "independent_ODE_max_error_RL": 2.1067869671043127e-12,
+    "omega0_rad_s": 316.2277660168379,
+    "Rcrit_ohm": 63.245553203367585,
+    "independent_closed_form_errors_all_zeta": {
+      "0.25": 2.6645352591003757e-15,
+      "1": 2.9976021664879227e-15,
+      "4": 8.104628079763643e-15
+    }
+  },
+  "EP003": {
+    "params": [
+      10,
+      28,
+      2.6666666666666665
+    ],
+    "initial_A": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "initial_B": [
+      1.000001,
+      1.0,
+      1.0
+    ],
+    "samples_each": 4001,
+    "time_s": [
+      0,
+      40
+    ],
+    "solver": "DOP853 rtol 1e-10 atol 1e-12",
+    "initial_distance": 9.999999999177334e-07,
+    "max_distance": 48.508541583128896,
+    "prior_max_distance": 48.50855636028205,
+    "absolute_max_distance_difference": 1.4777153154454936e-05,
+    "independent_RK45_max_abs_state_error_t0_5": 1.151625284023794e-08,
+    "x_y_z_ptp_A": [
+      36.776738920225014,
+      49.90658680156651,
+      46.872290963091196
+    ],
+    "x_y_z_ptp_B": [
+      37.89308253176596,
+      52.01813130461999,
+      46.8722912956813
+    ],
+    "scope": "actual XYZ of numerical state, not physical position; sensitivity observed, not monotonic or universal"
+  }
+}

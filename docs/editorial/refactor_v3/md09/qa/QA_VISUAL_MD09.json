@@ -1,0 +1,16 @@
+{
+  "status": "PASS revisión visual de muestras, no inspección humana exhaustiva fotograma a fotograma",
+  "samples": "18 por video (54 en total), 5 láminas completas",
+  "observations": [
+    "EP124: suma repetida módulo 6, jerarquía de propiedades, anillo/cuerpo, recorrido multiplicativo de 2 orden10.",
+    "EP125: reloj, inverso 8 en Z11, cuatro celdas de solución y condición MCD; encabezado dentro de zona segura.",
+    "EP126: selección sucesiva de 210 candidatos, tabla CRT, residuos y caso incompatible; singular corregido.",
+    "CS045: cinco láminas completas; legibilidad, símbolos, tabla y contenido contrastados."
+  ],
+  "sha256": {
+    "EP124_contact.jpg": "c67e692a49bd4f31a55d8113a151dcf4cafc3b1c68706e92202fca344fc952f9",
+    "EP125_contact.jpg": "847660af8d4c4748a7a2c6f300f98dd765fe18f2a76a0d27f07cac90eecfa232",
+    "CS045_contact.jpg": "5716200b00d7bb8cef1e9a106eebc1b9b8889f45716d58142ff0f83bdf3cc74d",
+    "EP126_contact.jpg": "b95e29cc1a7dac3ea8f1b6eef510fe07308c82f9f5d4a47599ff8ebb8cd7b113"
+  }
+}

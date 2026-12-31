@@ -1,6 +1,6 @@
 # Refactor editorial v3 · estado
 
-**31/12/2026 11:50 ART:** 14/36 ciclos completos de refactor visual y QA teórica (42 videos preliminares animados, 14 fichas completas). Robótica exacta aprobada 11:35:37 ART; tres visuales 1080p30 terminados, locuciones Orpheus exactas en curso, música autorizada local. Otros 13 aún no presentados, requieren aprobación exacta. Estimación y MD07 se añadieron con comprobaciones independientes y material de clase; respaldos Drive privados SHA-256 verificado. Ingeniería, MD08, Control, MD09 y MD10 en curso. No publicar hoy.
+**31/12/2026 12:02 ART:** 18/36 ciclos completos de rediseño visual y QA teórica (54 videos preliminares animados, 18 fichas completas). Robótica exacta aprobada 11:35:37 ART; máster en curso, EP085 visual 1080p30 respaldado y locuciones exactas en progreso. Otros 17 aún requieren presentación/aprobación. Ingeniería, MD08, Control y MD09 recuperados, auditados y archivados íntegramente; verificación teórica, numérica y visual PASS. Reinicio de equipo no afectó respaldos ni producciones publicadas; ahora respaldo incremental por EP. Matemática y circuitos, MD10, CAD, MD11, Semiconductores en curso. No publicar hoy.
 
 | Fecha objetivo | Ciclo | IDs | Estado |
 |---|---|---|---|
@@ -18,15 +18,15 @@
 | 2027-01-12 | MD06 · Optimización de redes | EP115, EP116, EP117, CS042 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-13 | Estimación y algoritmos | EP004, EP005, EP006, CS011 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-14 | MD07 · Aritmética entera | EP118, EP119, EP120, CS043 | Preliminares QA PASS; todavía no presentadas |
-| 2027-01-15 | Ingeniería y sistemas | EP028, EP002, EP003, CS010 | En curso |
-| 2027-01-16 | MD08 · Ecuaciones diofánticas | EP121, EP122, EP123, CS044 | En curso |
-| 2027-01-17 | Control y electrónica | EP033, EP043, EP044, CS015 | En curso |
-| 2027-01-18 | MD09 · Aritmética modular | EP124, EP125, EP126, CS045 | En curso |
-| 2027-01-19 | Matemática y circuitos | EP018, EP031, EP034, CS014 | Pendiente |
+| 2027-01-15 | Ingeniería y sistemas | EP028, EP002, EP003, CS010 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-16 | MD08 · Ecuaciones diofánticas | EP121, EP122, EP123, CS044 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-17 | Control y electrónica | EP033, EP043, EP044, CS015 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-18 | MD09 · Aritmética modular | EP124, EP125, EP126, CS045 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-19 | Matemática y circuitos | EP018, EP031, EP034, CS014 | En curso |
 | 2027-01-20 | MD10 · Criptografía clásica | EP127, EP128, EP129, CS046 | En curso |
-| 2027-01-21 | Diseño CAD, IA e impresión 3D | EP079, EP080, EP081, CS030 | Pendiente |
-| 2027-01-22 | MD11 · Fundamento matemático de RSA | EP130, EP131, EP132, CS047 | Pendiente |
-| 2027-01-23 | Semiconductores y fabricación de microchips | EP082, EP083, EP084, CS031 | Pendiente |
+| 2027-01-21 | Diseño CAD, IA e impresión 3D | EP079, EP080, EP081, CS030 | En curso |
+| 2027-01-22 | MD11 · Fundamento matemático de RSA | EP130, EP131, EP132, CS047 | En curso |
+| 2027-01-23 | Semiconductores y fabricación de microchips | EP082, EP083, EP084, CS031 | En curso |
 | 2027-01-24 | MD12 · Criptografía simétrica discreta | EP133, EP134, EP135, CS048 | Pendiente |
 | 2027-01-25 | Control digital y electrónica | EP045, EP046, EP047, CS016 | Pendiente |
 | 2027-01-26 | MD13 · Sucesiones y recurrencias | EP136, EP137, EP138, CS049 | Pendiente |
