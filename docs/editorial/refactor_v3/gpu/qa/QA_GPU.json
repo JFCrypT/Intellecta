@@ -1,0 +1,217 @@
+{
+  "status": "PASS theory and media",
+  "source_sha": "cb541a17366e6cc4be7d0410f74a7dc1988523c59095f5abdca3868e673784d7",
+  "manifest_records": 25,
+  "manifest_CS_original_frames_verified": 5,
+  "manifest_other_original_frame_bytes_available": false,
+  "code_provenance": "reconstructed from approved code frames; exact ZIP omitted original py scripts. No independent claim of identical original bytes.",
+  "sources": [
+    "https://web.ece.ucsb.edu/~zhengzhang/conf/2021_SC_GPU_QTensor.pdf#page=6",
+    "https://arxiv.org/abs/2204.06045",
+    "https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html",
+    "https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html",
+    "https://docs.cupy.dev/en/stable/user_guide/performance.html",
+    "https://docs.cupy.dev/en/stable/install.html",
+    "https://nvidia.github.io/numba-cuda/user/installation.html",
+    "https://nvidia.github.io/numba-cuda/user/kernels.html",
+    "https://numpy.org/doc/stable/reference/generated/numpy.testing.assert_allclose.html"
+  ],
+  "EP067": {
+    "index": 6,
+    "sum": [
+      11,
+      22,
+      33,
+      44
+    ],
+    "logical_grid_cases": 170,
+    "scope": "conceptual not physical core counts"
+  },
+  "EP068": {
+    "cpu_index_adapter_cases": [
+      [
+        1,
+        32,
+        0.0
+      ],
+      [
+        4,
+        32,
+        0.0
+      ],
+      [
+        31,
+        32,
+        0.0
+      ],
+      [
+        32,
+        32,
+        0.0
+      ],
+      [
+        33,
+        32,
+        0.0
+      ],
+      [
+        255,
+        256,
+        0.0
+      ],
+      [
+        256,
+        256,
+        0.0
+      ],
+      [
+        257,
+        256,
+        0.0
+      ],
+      [
+        1000,
+        256,
+        0.0
+      ],
+      [
+        1024,
+        256,
+        0.0
+      ]
+    ],
+    "previous_QA": "10 simulator CPU cases historically documented; no new CUDA simulator or physical execution claimed",
+    "guard_1000_256": [
+      4,
+      1024,
+      24
+    ],
+    "tolerance_cases": 40
+  },
+  "EP069": {
+    "published_measurements": {
+      "large": "465x465 complex128 Lykov SC21 p6 §III-E.1: NumPy CPU16ms, CuPy V100 .3ms, ratio rounded 53.3, authors 50x",
+      "small": "10x10 CPU NumPy5.8us, GPU PyTorch27us; different backend, ratio .2148"
+    },
+    "ratios": [
+      "53.33333333333333333333333333",
+      "0.2148148148148148148148148148"
+    ],
+    "cpu_matmul_integer_small_cases": 250,
+    "local_cpu_FP32_vs_FP64": [
+      {
+        "n": 128,
+        "max_abs": 2.2806377259598776e-05,
+        "max_rel": 6.426484822114132e-07
+      },
+      {
+        "n": 256,
+        "max_abs": 7.147166981269493e-05,
+        "max_rel": 1.0928517582969918e-06
+      },
+      {
+        "n": 512,
+        "max_abs": 0.00010497803157250019,
+        "max_rel": 7.657396107867201e-07
+      }
+    ],
+    "scope": "no new physical GPU measurement; separate FP32 proposed test from complex128 historical paper, operation timing not end-to-end"
+  },
+  "media": {
+    "EP067.mp4": {
+      "sha": "d8b0c80ba99afd4609e727efe2d2fdad0b40a48c437bee0d050acb6d0b10c0ce",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "447"
+          }
+        ],
+        "format": {
+          "duration": "18.625000"
+        }
+      },
+      "decode": "PASS"
+    },
+    "EP068.mp4": {
+      "sha": "903b072f976e0a1304bbe995a1265429bc8f6e992b13470a58a2337405cb4ec7",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "591"
+          }
+        ],
+        "format": {
+          "duration": "24.625000"
+        }
+      },
+      "decode": "PASS"
+    },
+    "EP069.mp4": {
+      "sha": "b8dba1b6faaece65bba45106f2d317a56ba5ee4f6d217c11d79e1e590d31bc63",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "625"
+          }
+        ],
+        "format": {
+          "duration": "26.041667"
+        }
+      },
+      "decode": "PASS"
+    },
+    "CS026_01.png": {
+      "sha": "2525bec699ee27eb14eea88047f38afeef08f62b44875e48796bd2065d8fa28c",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS026_02.png": {
+      "sha": "ff934bd32d05f2bf1c1016c6e41fbf7f76b12e8b31cd282f640265667e7e1c31",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS026_03.png": {
+      "sha": "74a49abcaef8cc2d0489ae0afe2f790d90843b7f38f47aa2c3f858406c3d2d56",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS026_04.png": {
+      "sha": "359aa240e41e3a038e783236406bce761fef7c75ed2856f039c1d46edafa1c4a",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS026_05.png": {
+      "sha": "b438d615e5449b8a3ca9a7b123d2fc17ba99dfbc97729e11d3b6dde891f0ba1a",
+      "size": [
+        1080,
+        1350
+      ]
+    }
+  }
+}

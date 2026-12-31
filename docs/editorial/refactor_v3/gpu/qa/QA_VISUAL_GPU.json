@@ -1,0 +1,16 @@
+{
+  "status": "PASS revisión visual de muestras; no inspección humana exhaustiva fotograma a fotograma",
+  "samples": "18 fotogramas por video (54) y 5 láminas completas",
+  "observations": [
+    "EP067: suma vectorial, grilla y selección índice6, warp dentro mismo bloque, host-dispositivo.",
+    "EP068: código monoespaciado con sangrías corregidas, 4 bloques y 24 guardados, diferencias simulador CPU y GPU física explícitas.",
+    "EP069: barras proporcionales, unidades, Lykov 2021, backend distinto pequeño, producto y timing sincronizado. Código indentado visualmente tras rerender.",
+    "CS026: cinco láminas completas con legibilidad y contexto de benchmark."
+  ],
+  "sha": {
+    "EP069_contact.jpg": "ccea0b22dd1e33c2c7173103b727941e7461cc7d6f215ec45dee2e3c7a5ef9c9",
+    "CS026_contact.jpg": "42d9dca2f70b17419b4f89e0c2451c581fb00f991e926222afc645948de1caca",
+    "EP067_contact.jpg": "d2503fba1606d10731525e8d0755e27091b4bbc59ddf33a0978b6a2ea6d644c7",
+    "EP068_contact.jpg": "73fe1bd2943450b6c97e3d7edbd3b8e299ea891c308d0f7dbae467cc441a8ebd"
+  }
+}

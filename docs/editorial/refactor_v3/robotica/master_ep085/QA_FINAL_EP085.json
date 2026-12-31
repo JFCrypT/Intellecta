@@ -1,0 +1,292 @@
+{
+  "status": "PASS",
+  "master_sha256": "dfa628f99fb41a994668f1b4eb4ae48ef4e4c0ce9163c564ed8edde8c00b729a",
+  "cover_sha256": "169619ff7d9a457d85a83a2bacf159f15fbcbd836ad9685b89c7b51be7830d4b",
+  "cover_from_frame_zero": true,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "duration": "49.000000",
+        "nb_frames": "1470"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "49.000000",
+        "nb_frames": "2298"
+      }
+    ],
+    "format": {
+      "duration": "49.000000",
+      "size": "4964133"
+    }
+  },
+  "decoded_all_frames": true,
+  "aac_mix_correlation": 0.9997323467866243,
+  "aac_peak": 0.8063185811042786,
+  "speech_rms_dbfs": -18.84535682783958,
+  "music_rms_dbfs": -42.84535666355381,
+  "voice_cues": [
+    {
+      "scene": 1,
+      "tempo": 1,
+      "start": 0.2,
+      "end": 5.54,
+      "sha256": "df71e5d8feb825a9e1821537b65a95feeea44155eeb9b3e7aa632b5269866011",
+      "transcript": "Dónde termina el brazo. La cinemática directa usa los ángulos para hallar la punta."
+    },
+    {
+      "scene": 2,
+      "tempo": 1.0089205165994186,
+      "start": 6.033333,
+      "end": 13.506666333333333,
+      "sha256": "6848185fa39a5ad82ebf2fd6a5800f14f20271d3cb98e08fe41a3cb802a90864",
+      "transcript": "Los segmentos miden 20 y 15 centímetros. El giro del codo es relativo al primero. Su orientación suma a ambos."
+    },
+    {
+      "scene": 3,
+      "tempo": 1,
+      "start": 13.866667,
+      "end": 18.606667,
+      "sha256": "fe181ca8264a468eb0996b2af3fd0b6dfe618c0b55351240d116a69bf0c2edb0",
+      "transcript": "Suma las proyecciones con coseno para el eje horizontal y con seno para el vertical."
+    },
+    {
+      "scene": 4,
+      "tempo": 1,
+      "start": 23.099999999999998,
+      "end": 30.13,
+      "sha256": "bf8dde8e2a20c09f7fb9fbdaf883175f00391d47e0bd875ab2989fa04ffaf22c",
+      "transcript": "cero grados en la base y 90 grados en el codo, la punta queda en 0,20 y 0,15 metros."
+    },
+    {
+      "scene": 5,
+      "tempo": 1,
+      "start": 30.566667,
+      "end": 36.526666999999996,
+      "sha256": "bd848bf0d6c61aff87025ef781725d93d74bd292ec626883658b5628a3ac150d",
+      "transcript": "Usa radianes para las funciones trigonométricas. El programa devuelve las coordenadas en metros."
+    },
+    {
+      "scene": 6,
+      "tempo": 1,
+      "start": 39.266667000000005,
+      "end": 46.96666700000001,
+      "sha256": "8ebf1441cb3729738a8e3618fce9041c0d3798022453bd50799d3fcd91f2ebbb",
+      "transcript": "La punta traza una trayectoria geométrica. La inversa busca los ángulos. Esto no predice fuerzas ni precisión física."
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.2,
+      "end": 1.8,
+      "text": "¿Dónde termina el brazo?",
+      "y": 1336,
+      "chars_per_s": 15.0
+    },
+    {
+      "start": 2.1900000000000004,
+      "end": 4.315,
+      "text": "La cinemática directa usa los ángulos",
+      "y": 1336,
+      "chars_per_s": 17.41176470588235
+    },
+    {
+      "start": 4.33,
+      "end": 5.72,
+      "text": "para hallar la punta.",
+      "y": 1336,
+      "chars_per_s": 15.107913669064752
+    },
+    {
+      "start": 6.033333,
+      "end": 7.157899859416446,
+      "text": "Los segmentos miden",
+      "y": 1328,
+      "chars_per_s": 16.895393849556772
+    },
+    {
+      "start": 7.172899859416446,
+      "end": 9.187869063660479,
+      "text": "20 y 15 centímetros.",
+      "y": 1328,
+      "chars_per_s": 9.925710009798145
+    },
+    {
+      "start": 9.452564076923077,
+      "end": 11.883819790450929,
+      "text": "El giro del codo es relativo al primero.",
+      "y": 1328,
+      "chars_per_s": 16.4524034956234
+    },
+    {
+      "start": 11.950283132625996,
+      "end": 13.548965827586208,
+      "text": "Su orientación suma ambos.",
+      "y": 1328,
+      "chars_per_s": 16.263389903427388
+    },
+    {
+      "start": 13.866667,
+      "end": 15.581667,
+      "text": "Sumá las proyecciones con coseno",
+      "y": 1328,
+      "chars_per_s": 18.658892128279884
+    },
+    {
+      "start": 15.596667,
+      "end": 16.641666999999998,
+      "text": "para el eje horizontal",
+      "y": 1328,
+      "chars_per_s": 21.052631578947405
+    },
+    {
+      "start": 16.656667,
+      "end": 18.506667,
+      "text": "y con seno para el vertical.",
+      "y": 1328,
+      "chars_per_s": 15.135135135135123
+    },
+    {
+      "start": 23.099999999999998,
+      "end": 24.314999999999998,
+      "text": "Cero grados en la base",
+      "y": 1328,
+      "chars_per_s": 18.106995884773664
+    },
+    {
+      "start": 24.33,
+      "end": 26.334999999999997,
+      "text": "y 90 grados en el codo.",
+      "y": 1328,
+      "chars_per_s": 11.471321695760604
+    },
+    {
+      "start": 26.349999999999998,
+      "end": 30.139999999999997,
+      "text": "La punta queda en 0,20 y 0,15 metros.",
+      "y": 1328,
+      "chars_per_s": 9.762532981530345
+    },
+    {
+      "start": 30.566667,
+      "end": 31.601667,
+      "text": "Usá radianes",
+      "y": 512,
+      "chars_per_s": 11.594202898550723
+    },
+    {
+      "start": 31.616667,
+      "end": 33.881667,
+      "text": "para las funciones trigonométricas.",
+      "y": 512,
+      "chars_per_s": 15.452538631346574
+    },
+    {
+      "start": 33.896667,
+      "end": 35.821667,
+      "text": "El programa devuelve las coordenadas",
+      "y": 512,
+      "chars_per_s": 18.70129870129873
+    },
+    {
+      "start": 35.836667,
+      "end": 36.646666999999994,
+      "text": "en metros.",
+      "y": 512,
+      "chars_per_s": 12.345679012345753
+    },
+    {
+      "start": 39.266667000000005,
+      "end": 40.261667,
+      "text": "La punta traza",
+      "y": 480,
+      "chars_per_s": 14.070351758794006
+    },
+    {
+      "start": 40.276667,
+      "end": 42.166667000000004,
+      "text": "una trayectoria geométrica.",
+      "y": 480,
+      "chars_per_s": 14.285714285714281
+    },
+    {
+      "start": 42.216667,
+      "end": 44.026667,
+      "text": "La inversa busca los ángulos.",
+      "y": 480,
+      "chars_per_s": 16.022099447513792
+    },
+    {
+      "start": 44.356667,
+      "end": 45.581667,
+      "text": "Esto no predice fuerzas",
+      "y": 480,
+      "chars_per_s": 18.775510204081613
+    },
+    {
+      "start": 45.596667000000004,
+      "end": 46.906667,
+      "text": "ni precisión física.",
+      "y": 480,
+      "chars_per_s": 15.26717557251914
+    }
+  ],
+  "voice": "Orpheus Rioplatense 1795 male, GGUF/SNAC SHA exactos; 6/6 ASR semántico; signos, acentos y unidades abreviadas equivalentes. En toma 5 ASR AAC Usar/Usá, mismo propósito.",
+  "aac_packet_sha256": "5fed2b093ff8dacf99cf9d571e84ec2738df7b1a9ccc7ec0ffb3f75bd34c297f",
+  "aac_unchanged_vs_reviewed": true,
+  "aac_review": [
+    {
+      "scene": 1,
+      "expected": "Dónde termina el brazo. La cinemática directa usa los ángulos para hallar la punta.",
+      "decoded_AAC_ASR": "donde termina el brazo. La cinemática directa usa los ángulos para hallar la punta."
+    },
+    {
+      "scene": 2,
+      "expected": "Los segmentos miden 20 y 15 centímetros. El giro del codo es relativo al primero. Su orientación suma a ambos.",
+      "decoded_AAC_ASR": "Los segmentos miden 20 y 15 cm, el giro del codo es relativo al primero, su orientación suma a ambos."
+    },
+    {
+      "scene": 3,
+      "expected": "Suma las proyecciones con coseno para el eje horizontal y con seno para el vertical.",
+      "decoded_AAC_ASR": "Suma las proyecciones con coseno para el eje horizontal y con seno para el vertical."
+    },
+    {
+      "scene": 4,
+      "expected": "cero grados en la base y 90 grados en el codo, la punta queda en 0,20 y 0,15 metros.",
+      "decoded_AAC_ASR": "Cero grados en la base y 90 grados en el codo, la punta queda en 0,20 y 0,15 metros."
+    },
+    {
+      "scene": 5,
+      "expected": "Usa radianes para las funciones trigonométricas. El programa devuelve las coordenadas en metros.",
+      "decoded_AAC_ASR": "Usar radianes para las funciones trigonométricas. El programa devuelve las coordenadas en metros."
+    },
+    {
+      "scene": 6,
+      "expected": "La punta traza una trayectoria geométrica. La inversa busca los ángulos. Esto no predice fuerzas ni precisión física.",
+      "decoded_AAC_ASR": "La punta traza una trayectoria geométrica. La inversa busca los ángulos. Esto no predice fuerzas ni precisión física."
+    }
+  ],
+  "visual_review": {
+    "status": "PASS",
+    "sampled_subtitle_cues": 22,
+    "outside_subtitles_mean_RGB_max": 0.14482767489711934,
+    "decoded_cover_vs_frame0_mean_RGB": 1.5216743827160495,
+    "max_cps": 21.052631578947405,
+    "master_sha256": "dfa628f99fb41a994668f1b4eb4ae48ef4e4c0ce9163c564ed8edde8c00b729a",
+    "manual_review": "22 muestras revisadas: ninguna superposición de información esencial, sin recortes. Los fundidos/transiciones originales aprobados se conservan.",
+    "cover_exact_pixels": true
+  },
+  "music": "PASS origen CC0/archivo local/hash/corte y RMS, CLAP previo sobre corte idéntico; no verificación auditiva humana",
+  "publication": "NO PUBLICADO, preparado para calendario autorizado",
+  "caption_hashtags": 10
+}

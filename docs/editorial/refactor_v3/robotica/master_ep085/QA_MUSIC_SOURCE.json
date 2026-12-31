@@ -1,0 +1,78 @@
+{
+  "status": "PASS exact source equivalence, local cut and RMS; previous invocation of pinned CLAP recorded below",
+  "tracks": [
+    {
+      "title": "Lost in the Snow Wave",
+      "author": "hatmix",
+      "source": "https://opengameart.org/content/lost-in-the-snow-wave",
+      "license": "CC0 1.0 Universal public domain dedication",
+      "sha256": "f15f646b30db4dfb6ca69bb73b1ea4e3825c3e2cd8ce73576e49a877dd7a3fab",
+      "file": "lost-in-the-snow-wave.ogg",
+      "start_s": 115,
+      "end_s": 138.15,
+      "duration_s": 23.15,
+      "min_rms_1s": 0.33337798714637756,
+      "prior_exact_windows_CLAP": [
+        {
+          "t_s": 115,
+          "margin": 1.7887992858886719
+        },
+        {
+          "t_s": 125,
+          "margin": 1.9747490882873535
+        },
+        {
+          "t_s": 128.15,
+          "margin": 1.895240306854248
+        }
+      ],
+      "historical_CLAP_min_margin": 1.7887992858886719,
+      "earlier_intervals": [
+        {
+          "ep": "ORIGINAL-EP065",
+          "start_s": 42,
+          "end_s": 112.66666666666667
+        }
+      ]
+    },
+    {
+      "title": "Eyeless (Retrowave)",
+      "author": "Never Sleep",
+      "source": "https://opengameart.org/content/eyeless-retrowave",
+      "license": "CC0 1.0 Universal public domain dedication",
+      "sha256": "6288dc70d26af0a07900a1fbc721cd1f2146773869990cff19d2351952656cca",
+      "file": "eyeless-retrowave.wav",
+      "start_s": 55,
+      "end_s": 81.35,
+      "duration_s": 26.35,
+      "min_rms_1s": 0.14929130673408508,
+      "prior_exact_windows_CLAP": [
+        {
+          "t_s": 55,
+          "margin": 0.5096969604492188
+        },
+        {
+          "t_s": 65,
+          "margin": 2.133462429046631
+        },
+        {
+          "t_s": 71.35,
+          "margin": 0.9330739974975586
+        }
+      ],
+      "historical_CLAP_min_margin": 0.5096969604492188,
+      "earlier_intervals": [
+        {
+          "ep": "EP058-R06",
+          "start_s": 160.0,
+          "end_s": 192.08333333333334
+        }
+      ]
+    }
+  ],
+  "duration_s": 49.0,
+  "crossfade_s": 0.5,
+  "stem_sha256": "15c3612194e901590e780d6ca69eda6148f6e03bebcda8baf1577b991bcc8ffc",
+  "CLAP": "laion/clap-htsat-unfused pinned rev 8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a; model SHA 1cd3c601bc4afe0fa87be3de4c13dd2cfadd249fac1e29acf74a9b296c3219bb; margins verified in prior cloud before restart, on exactly same track SHA and sample interval, not a new invocation",
+  "caveat": "Control automático no sustituye valoración auditiva humana. No descargó música externa. CC0 local materializado autorizado."
+}

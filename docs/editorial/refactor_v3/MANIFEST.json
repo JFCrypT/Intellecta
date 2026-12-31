@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T12:14:00-03:00",
+  "updated_art": "2026-12-31T12:17:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -14,7 +14,7 @@
     "cycles": 36,
     "videos": 108,
     "cheat_sheets": 36,
-    "complete_cycles": 24
+    "complete_cycles": 26
   },
   "publication_31_12": false,
   "cycles": [
@@ -26,10 +26,12 @@
         {
           "id": "EP085",
           "title": "Cinemática directa",
-          "status": "master_in_progress",
-          "qa": "theory_and_visual_pass",
+          "status": "master_qa_pass",
+          "qa": "theory_visual_audio_sync_pass",
           "approval": "approved_exact_2026-12-31T11:35:37-03:00",
-          "published": false
+          "published": false,
+          "master_sha256": "dfa628f99fb41a994668f1b4eb4ae48ef4e4c0ce9163c564ed8edde8c00b729a",
+          "master_ready": true
         },
         {
           "id": "EP086",
@@ -1029,36 +1031,37 @@
         {
           "id": "EP136",
           "title": "Sucesiones: de la regla recursiva a la fórmula explícita",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP137",
           "title": "Recurrencias homogéneas de primer orden",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP138",
           "title": "Recurrencias de segundo orden y ecuación característica",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS049",
           "title": "Sucesiones y recurrencias",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "958034df051b886eecc50eaf1ce8747aa97cd682e6ab444a6d5c3d98c218eb09"
     },
     {
       "order": 27,
@@ -1068,36 +1071,37 @@
         {
           "id": "EP067",
           "title": "CPU y GPU",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP068",
           "title": "CUDA con Python",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP069",
           "title": "Benchmark CPU y GPU",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS026",
           "title": "Programación GPU",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "dd962f3a12b9c682d30f0645bc8649bfa94cdc9bc205561621874d6cbee0d0af"
     },
     {
       "order": 28,
@@ -1185,7 +1189,7 @@
         {
           "id": "EP142",
           "title": "Axiomas y propiedades booleanas",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1193,7 +1197,7 @@
         {
           "id": "EP143",
           "title": "Funciones booleanas y tablas de verdad",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1201,7 +1205,7 @@
         {
           "id": "EP144",
           "title": "Simplificación y leyes de De Morgan",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1209,7 +1213,7 @@
         {
           "id": "CS051",
           "title": "Álgebra de Boole",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1224,7 +1228,7 @@
         {
           "id": "EP015",
           "title": "P vs. NP",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1232,7 +1236,7 @@
         {
           "id": "EP016",
           "title": "Conjetura de Hodge",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1240,7 +1244,7 @@
         {
           "id": "EP017",
           "title": "Yang–Mills y salto de masa",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -1248,7 +1252,7 @@
         {
           "id": "CS013",
           "title": "TCP/IP",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false

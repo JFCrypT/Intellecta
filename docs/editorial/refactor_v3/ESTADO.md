@@ -1,10 +1,10 @@
 # Refactor editorial v3 · estado
 
-**31/12/2026 12:14 ART:** 24/36 ciclos completos de rediseño visual y QA teórica (72 videos preliminares animados, 24 fichas completas). Robótica exacta aprobada 11:35:37 ART; EP085 máster con voz y mezcla recuperado, 6/6 AAC semánticamente correctos, subtítulos en último ajuste. EP086/087 máster pendientes. Otros 23 ciclos requieren presentación/aprobación. CAD, MD11, Semiconductores y MD12 auditados y respaldados. Control digital, MD13, GPU, MD14 y RAG en curso. No publicar hoy.
+**31/12/2026 12:17 ART:** 26/36 ciclos completos de rediseño visual y QA teórica (78 videos preliminares animados, 26 fichas completas). Robótica v3 exacta aprobada: EP085 máster 1080×1920,30 fps, 49 s, QA final PASS (6/6 AAC y 22 cues, portada frame0), respaldo exacto Drive; EP086/087 máster en curso. Otros 25 ciclos requieren presentación/aprobación. MD13 y GPU completos, fuentes y cálculos verificados. Control digital, MD14, RAG, MD15 y problemas abiertos en curso. No publicar hoy.
 
 | Fecha objetivo | Ciclo | IDs | Estado |
 |---|---|---|---|
-| 2027-01-01 | Robótica matemática | EP085, EP086, EP087, CS032 | Preliminares QA PASS; revisión exacta aprobada; máster en curso |
+| 2027-01-01 | Robótica matemática | EP085, EP086, EP087, CS032 | EP085 master PASS; EP086/087 máster en curso; CS032 aprobado |
 | 2027-01-02 | MD01 · Fundamentos de grafos | EP100, EP101, EP102, CS037 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-03 | Autovalores y autovectores | EP054, EP055, EP056, CS022 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-04 | MD02 · Representaciones y redes | EP103, EP104, EP105, CS038 | Preliminares QA PASS; todavía no presentadas |
@@ -29,16 +29,16 @@
 | 2027-01-23 | Semiconductores y fabricación de microchips | EP082, EP083, EP084, CS031 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-24 | MD12 · Criptografía simétrica discreta | EP133, EP134, EP135, CS048 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-25 | Control digital y electrónica | EP045, EP046, EP047, CS016 | En curso |
-| 2027-01-26 | MD13 · Sucesiones y recurrencias | EP136, EP137, EP138, CS049 | En curso |
-| 2027-01-27 | GPU | EP067, EP068, EP069, CS026 | En curso |
+| 2027-01-26 | MD13 · Sucesiones y recurrencias | EP136, EP137, EP138, CS049 | Preliminares QA PASS; todavía no presentadas |
+| 2027-01-27 | GPU | EP067, EP068, EP069, CS026 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-28 | MD14 · Recurrencias y modelos dinámicos | EP139, EP140, EP141, CS050 | En curso |
 | 2027-01-29 | Agentes de IA y RAG | EP088, EP089, EP090, CS033 | En curso |
-| 2027-01-30 | MD15 · Álgebra de Boole | EP142, EP143, EP144, CS051 | Pendiente |
-| 2027-01-31 | Problemas abiertos | EP015, EP016, EP017, CS013 | Pendiente |
+| 2027-01-30 | MD15 · Álgebra de Boole | EP142, EP143, EP144, CS051 | En curso |
+| 2027-01-31 | Problemas abiertos | EP015, EP016, EP017, CS013 | En curso |
 | 2027-02-01 | MD16 · Diseño lógico digital | EP145, EP146, EP147, CS052 | Pendiente |
 | 2027-02-02 | Agentes de IA por dentro | EP076, EP077, EP078, CS029 | Pendiente |
 | 2027-02-03 | MD17 · Lenguajes formales | EP148, EP149, EP150, CS053 | Pendiente |
 | 2027-02-04 | Autenticación y criptografía en Internet | EP094, EP095, EP096, CS035 | Pendiente |
 | 2027-02-05 | MD18 · Autómatas finitos | EP151, EP152, EP153, CS054 | Pendiente |
 
-Conservar AGENTS.md y Prompt Maestro. No confundir vista preliminar con máster ni QA de voz con QA audiovisual completa.
+Conservar AGENTS.md y Prompt Maestro. No confundir vista preliminar con máster.
