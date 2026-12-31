@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "native_marks": [
+    0,
+    5.833333,
+    13.666667,
+    22.9,
+    30.366667,
+    39.066667,
+    49
+  ],
+  "approved_sha256": "3f404424d6e1ebafddbf8fb58178f57ea58c9e55d73ba1c9207b7bd9ede6fb1a",
+  "native_sha256": "a0dfe7b8d3dd6f77f871bff0e0cb8a13420a9556de6a474eaa6df8be1463c26e",
+  "decoded_frames": 1470,
+  "paired_frame_rgb_mae": [
+    0.37211853780864196,
+    0.42613490226337447,
+    0.3483474794238683,
+    0.4516822595164609,
+    0.3621238425925926,
+    0.31400302211934156,
+    0.3949652777777778,
+    0.338501478909465,
+    0.3796095357510288,
+    0.5004701967592593,
+    0.6063046553497943,
+    0.35843460648148145,
+    0.631470228909465
+  ],
+  "caption_bands": [
+    {
+      "scene": 1,
+      "y_center": 1336,
+      "max_bright_occupancy": 0.0,
+      "frames": 167
+    },
+    {
+      "scene": 2,
+      "y_center": 1328,
+      "max_bright_occupancy": 0.00044444444444444447,
+      "frames": 227
+    },
+    {
+      "scene": 3,
+      "y_center": 1328,
+      "max_bright_occupancy": 0.00044444444444444447,
+      "frames": 269
+    },
+    {
+      "scene": 4,
+      "y_center": 1328,
+      "max_bright_occupancy": 0.00044444444444444447,
+      "frames": 216
+    },
+    {
+      "scene": 5,
+      "y_center": 512,
+      "max_bright_occupancy": 0.004222222222222222,
+      "frames": 253
+    },
+    {
+      "scene": 6,
+      "y_center": 480,
+      "max_bright_occupancy": 0.015555555555555555,
+      "frames": 290
+    }
+  ]
+}

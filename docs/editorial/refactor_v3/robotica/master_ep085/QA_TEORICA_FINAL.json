@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "theory": "2R plano, ideal, q2 relativa a primer eslabón, orientación absoluta q1+q2; x=L1cos(q1)+L2cos(q1+q2); y=L1sin(q1)+L2sin(q1+q2); q rad; longitudes m",
+  "sources": [
+    "Kevin M. Lynch & Frank C. Park, Modern Robotics: Mechanics, Planning, and Control, Cambridge University Press 2017, cap. 3 y 5",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/"
+  ],
+  "example_m": [
+    0.2,
+    0.15
+  ],
+  "numeric_comparisons": 2000,
+  "max_error": 1.0007415106216802e-16,
+  "limitations": "modelo geométrico, sin fuerzas, dinámica, precisión física o seguimiento real"
+}

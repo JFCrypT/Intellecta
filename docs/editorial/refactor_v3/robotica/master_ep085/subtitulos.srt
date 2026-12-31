@@ -1,0 +1,87 @@
+1
+00:00:00,200 --> 00:00:01,800
+¿Dónde termina el brazo?
+
+2
+00:00:02,190 --> 00:00:04,315
+La cinemática directa usa los ángulos
+
+3
+00:00:04,330 --> 00:00:05,720
+para hallar la punta.
+
+4
+00:00:06,033 --> 00:00:07,158
+Los segmentos miden
+
+5
+00:00:07,173 --> 00:00:09,188
+20 y 15 centímetros.
+
+6
+00:00:09,453 --> 00:00:11,884
+El giro del codo es relativo al primero.
+
+7
+00:00:11,950 --> 00:00:13,549
+Su orientación suma ambos.
+
+8
+00:00:13,867 --> 00:00:15,582
+Sumá las proyecciones con coseno
+
+9
+00:00:15,597 --> 00:00:16,642
+para el eje horizontal
+
+10
+00:00:16,657 --> 00:00:18,507
+y con seno para el vertical.
+
+11
+00:00:23,100 --> 00:00:24,315
+Cero grados en la base
+
+12
+00:00:24,330 --> 00:00:26,335
+y 90 grados en el codo.
+
+13
+00:00:26,350 --> 00:00:30,140
+La punta queda en 0,20 y 0,15 metros.
+
+14
+00:00:30,567 --> 00:00:31,602
+Usá radianes
+
+15
+00:00:31,617 --> 00:00:33,882
+para las funciones trigonométricas.
+
+16
+00:00:33,897 --> 00:00:35,822
+El programa devuelve las coordenadas
+
+17
+00:00:35,837 --> 00:00:36,647
+en metros.
+
+18
+00:00:39,267 --> 00:00:40,262
+La punta traza
+
+19
+00:00:40,277 --> 00:00:42,167
+una trayectoria geométrica.
+
+20
+00:00:42,217 --> 00:00:44,027
+La inversa busca los ángulos.
+
+21
+00:00:44,357 --> 00:00:45,582
+Esto no predice fuerzas
+
+22
+00:00:45,597 --> 00:00:46,907
+ni precisión física.

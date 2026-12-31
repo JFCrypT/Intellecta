@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "sampled_subtitle_cues": 22,
+  "outside_subtitles_mean_RGB_max": 0.14482767489711934,
+  "decoded_cover_vs_frame0_mean_RGB": 1.5216743827160495,
+  "max_cps": 21.052631578947405,
+  "master_sha256": "dfa628f99fb41a994668f1b4eb4ae48ef4e4c0ce9163c564ed8edde8c00b729a",
+  "manual_review": "22 muestras revisadas: ninguna superposición de información esencial, sin recortes. Los fundidos/transiciones originales aprobados se conservan.",
+  "cover_exact_pixels": true
+}

@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,42,&H00FAF8F5,&H00FAF8F5,&H00071A28,&H00071A28,-1,0,0,0,100,100,0,0,3,5,0,5,44,44,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:01.80,Sub,,0,0,0,,{\an5\pos(540,1336)}¿Dónde termina el brazo?
+Dialogue: 0,0:00:02.19,0:00:04.32,Sub,,0,0,0,,{\an5\pos(540,1336)}La cinemática directa usa los ángulos
+Dialogue: 0,0:00:04.33,0:00:05.72,Sub,,0,0,0,,{\an5\pos(540,1336)}para hallar la punta.
+Dialogue: 0,0:00:06.03,0:00:07.16,Sub,,0,0,0,,{\an5\pos(540,1328)}Los segmentos miden
+Dialogue: 0,0:00:07.17,0:00:09.19,Sub,,0,0,0,,{\an5\pos(540,1328)}20 y 15 centímetros.
+Dialogue: 0,0:00:09.45,0:00:11.88,Sub,,0,0,0,,{\an5\pos(540,1328)}El giro del codo es relativo al primero.
+Dialogue: 0,0:00:11.95,0:00:13.55,Sub,,0,0,0,,{\an5\pos(540,1328)}Su orientación suma ambos.
+Dialogue: 0,0:00:13.87,0:00:15.58,Sub,,0,0,0,,{\an5\pos(540,1328)}Sumá las proyecciones con coseno
+Dialogue: 0,0:00:15.60,0:00:16.64,Sub,,0,0,0,,{\an5\pos(540,1328)}para el eje horizontal
+Dialogue: 0,0:00:16.66,0:00:18.51,Sub,,0,0,0,,{\an5\pos(540,1328)}y con seno para el vertical.
+Dialogue: 0,0:00:23.10,0:00:24.32,Sub,,0,0,0,,{\an5\pos(540,1328)}Cero grados en la base
+Dialogue: 0,0:00:24.33,0:00:26.33,Sub,,0,0,0,,{\an5\pos(540,1328)}y 90 grados en el codo.
+Dialogue: 0,0:00:26.35,0:00:30.14,Sub,,0,0,0,,{\an5\pos(540,1328)}La punta queda en 0,20 y 0,15 metros.
+Dialogue: 0,0:00:30.57,0:00:31.60,Sub,,0,0,0,,{\an5\pos(540,512)}Usá radianes
+Dialogue: 0,0:00:31.62,0:00:33.88,Sub,,0,0,0,,{\an5\pos(540,512)}para las funciones trigonométricas.
+Dialogue: 0,0:00:33.90,0:00:35.82,Sub,,0,0,0,,{\an5\pos(540,512)}El programa devuelve las coordenadas
+Dialogue: 0,0:00:35.84,0:00:36.65,Sub,,0,0,0,,{\an5\pos(540,512)}en metros.
+Dialogue: 0,0:00:39.27,0:00:40.26,Sub,,0,0,0,,{\an5\pos(540,480)}La punta traza
+Dialogue: 0,0:00:40.28,0:00:42.17,Sub,,0,0,0,,{\an5\pos(540,480)}una trayectoria geométrica.
+Dialogue: 0,0:00:42.22,0:00:44.03,Sub,,0,0,0,,{\an5\pos(540,480)}La inversa busca los ángulos.
+Dialogue: 0,0:00:44.36,0:00:45.58,Sub,,0,0,0,,{\an5\pos(540,480)}Esto no predice fuerzas
+Dialogue: 0,0:00:45.60,0:00:46.91,Sub,,0,0,0,,{\an5\pos(540,480)}ni precisión física.

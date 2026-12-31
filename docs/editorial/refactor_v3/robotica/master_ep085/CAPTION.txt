@@ -1,0 +1,12 @@
+¿Dónde termina la punta cuando cambiás dos ángulos?
+
+La cinemática directa predice la posición de un brazo plano ideal a partir de sus ángulos articulares. Dos eslabones de 20 y 15 cm; el segundo giro es relativo al primero.
+
+Con q₁ = 0° y q₂ = 90°, la punta queda en (0,20; 0,15) m. Las proyecciones con seno y coseno aparecen directamente en el movimiento.
+
+Guardá este ejemplo para repasar cinemática y probalo en NumPy. Es un modelo geométrico ideal, no una simulación de fuerzas ni de seguimiento físico.
+
+Música: Lost in the Snow Wave — hatmix; Eyeless (Retrowave) — Never Sleep. CC0 1.0.
+Voz sintética: Orpheus Rioplatense 1795.
+
+#Intellecta #Robotica #CinematicaDirecta #RoboticaMatematica #Ingenieria #MatematicaAplicada #Python #NumPy #Automatizacion #Cinematica

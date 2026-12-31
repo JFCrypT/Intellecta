@@ -1,0 +1,32 @@
+[
+  {
+    "scene": 1,
+    "expected": "Dónde termina el brazo. La cinemática directa usa los ángulos para hallar la punta.",
+    "decoded_AAC_ASR": "donde termina el brazo. La cinemática directa usa los ángulos para hallar la punta."
+  },
+  {
+    "scene": 2,
+    "expected": "Los segmentos miden 20 y 15 centímetros. El giro del codo es relativo al primero. Su orientación suma a ambos.",
+    "decoded_AAC_ASR": "Los segmentos miden 20 y 15 cm, el giro del codo es relativo al primero, su orientación suma a ambos."
+  },
+  {
+    "scene": 3,
+    "expected": "Suma las proyecciones con coseno para el eje horizontal y con seno para el vertical.",
+    "decoded_AAC_ASR": "Suma las proyecciones con coseno para el eje horizontal y con seno para el vertical."
+  },
+  {
+    "scene": 4,
+    "expected": "cero grados en la base y 90 grados en el codo, la punta queda en 0,20 y 0,15 metros.",
+    "decoded_AAC_ASR": "Cero grados en la base y 90 grados en el codo, la punta queda en 0,20 y 0,15 metros."
+  },
+  {
+    "scene": 5,
+    "expected": "Usa radianes para las funciones trigonométricas. El programa devuelve las coordenadas en metros.",
+    "decoded_AAC_ASR": "Usar radianes para las funciones trigonométricas. El programa devuelve las coordenadas en metros."
+  },
+  {
+    "scene": 6,
+    "expected": "La punta traza una trayectoria geométrica. La inversa busca los ángulos. Esto no predice fuerzas ni precisión física.",
+    "decoded_AAC_ASR": "La punta traza una trayectoria geométrica. La inversa busca los ángulos. Esto no predice fuerzas ni precisión física."
+  }
+]
