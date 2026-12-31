@@ -243,16 +243,15 @@
     }
   },
   "cheat": {
-    "CS038_01.png": "7b01bc5b7e27c091b4ce99b016568cd9607bca75f16ab515e25e93468b96297b",
-    "CS038_02.png": "55619c997307dfd41bc9098150fdf692ce404f2897539c25ca5f4853775660ca",
-    "CS038_03.png": "58d7a194ad8cda3f9b391188416280a452ba89ec739f21500617241ef9e5bbdd",
-    "CS038_04.png": "70fa963298a70857c1ba535e72bb6e0d1db2eeb8f6d8decb3330ad66588928ca"
+    "CS038_01.png": "90b2e314c99d0bc0ec6b197dbc880bfe49135d8ce0a74232fc52b9ffcb2f5d1f",
+    "CS038_02.png": "1628dacc73c625267069fbf8de817e903f010df9beb03516092105860358b7e2",
+    "CS038_03.png": "80b5dcb6a9bcb12df499932e10a985aa411ae9850164b8d7fb46309a9f8c833e",
+    "CS038_04.png": "a8ce70f29bf3f8c99e6e9bb513f07d9c6cd0dd26cafa2882f3aee69227261c87"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "b6e7b8b80b84cb5f8507ba45175218101903999190f3b46951ee079ac422c4b8",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "e88fd0d5a8b9a5243976c471b597acac7e14c8d4b436d6a928fa27f8ea1dde14",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "All 15 scene endings and 4 static plates; contrast corrected; A² cursor counts paths in evolving matrix, incidence signs checked at critical frame; community diagram and Q checked.",
-    "caution": "Final master audio and timing pending approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }
