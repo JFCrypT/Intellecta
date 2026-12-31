@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "c_km_s": "299792.458",
+  "distances_km": [
+    "54600000",
+    "400200000"
+  ],
+  "minutes_exact_from_rounded_NASA_distances": [
+    3.0354332663031838,
+    22.24872514971674
+  ],
+  "NASA_light_time_min_approx": [
+    3,
+    22.4
+  ],
+  "example_distance_km": "323775854.640",
+  "handshake_s": [
+    1080,
+    2160,
+    3240
+  ],
+  "bottleneck_bits_per_s": 1000000,
+  "bdp_bits": 2160000000,
+  "bdp_decimal_MB": 270.0,
+  "visual_blocks": 27,
+  "arrival_first_both_normalized": 1,
+  "relative_emission_spacing": [
+    0.34,
+    0.135
+  ],
+  "dtn": {
+    "R": 1.45,
+    "r": 2.32,
+    "inclination_deg": 45,
+    "xyz_span": [
+      4.64,
+      1.6404877323527902,
+      1.64048773235279
+    ],
+    "initial_los_min_radius": 2.220446049250313e-16,
+    "final_los_min_radius": 2.32
+  },
+  "solar": {
+    "sun_radius": 1.17,
+    "ray_min_radius": 1.4911765312548977,
+    "outer_corona_radius": 2.1
+  }
+}

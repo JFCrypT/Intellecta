@@ -1,0 +1,9 @@
+Tocás enviar. ¿Cuánto tardará en volver desde Marte?
+
+Si una señal tarda 18 minutos por tramo, el RTT ideal es 36 minutos y el último ACK del establecimiento TCP llega a los 54. A 1 Mbit/s, el producto tasa-retardo marca 270 MB decimales de datos sin confirmar idealmente. Esto no es una medición de misión: muestra por qué las comunicaciones interplanetarias requieren tolerar largos retardos e interrupciones.
+
+DTN y Bundle Protocol permiten guardar y reenviar bundles cuando hay contacto. En enlaces adecuados pueden usar TCP. No eliminan el retardo físico ni garantizan la entrega.
+
+Fuentes: NASA Mars Relay Network, NASA DTN, JPL solar conjunction, RFC 9293, 2488, 6298, 9171 y 9174. Animación esquemática; geometría y tiempo visual comprimido, no a escala.
+#Intellecta #Marte #TCPIP #RedesDeDatos #EspacioProfundo #NASA #Telecomunicaciones #DTN #Ingenieria #ComputerScience
+Crédito de música y aviso de voz sintética: pendientes de fase máster autorizada.

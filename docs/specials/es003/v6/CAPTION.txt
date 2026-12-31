@@ -1,0 +1,5 @@
+¿Por qué un modelo generativo puede dar respuestas distintas al mismo texto?
+Recorré visualmente un decoder causal de juguete: tokenización, embeddings, atención escalada, máscara, residual, normalización, MLP y probabilidades del siguiente token. Elegir el máximo no es lo mismo que muestrear la misma distribución.
+Modelo didáctico: seis tokens y pesos ficticios, un solo bloque post-LN; no es un LLM entrenado. Basado en Vaswani et al. (2017) y generación autoregresiva.
+#Intellecta #InteligenciaArtificial #LLM #Transformers #MachineLearning #DeepLearning #Atencion #Tokenizacion #Matematica #DivulgacionCientifica
+Crédito musical pendiente de máster; no publicar aún.

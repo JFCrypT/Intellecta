@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "fixed reference 23: 22 partners": "PASS",
+    "all 23 pairs exactly 253": "PASS",
+    "exact direct factorial": "PASS",
+    "23 threshold": "PASS",
+    "57 threshold": "PASS",
+    "exact values display": "PASS",
+    "conditional products": "PASS",
+    "pair dependence": "PASS",
+    "calendar month rings actual non-leap 365 dates": "PASS",
+    "illustrative distinct assignments": "PASS",
+    "illustrative opening pair": "PASS",
+    "366 certainty and 365 not certain": "PASS"
+  },
+  "values": {
+    "p23": 0.5072972343239854,
+    "p22": 0.4756953076625501,
+    "p57": 0.9901224593411699,
+    "p_fixed23": 0.058571325264343346
+  },
+  "sources": [
+    "https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/491fa11552c94413806e5a09a9d6c237_MIT6_436JF18_lec05.pdf",
+    "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/9907ae0740731964bce45d8fc06989d2_MIT6_042JF10_chap16.pdf"
+  ]
+}
