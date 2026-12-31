@@ -1,5 +1,7 @@
 # Especiales Intellecta
 
+**15:15 ART, 31/12 — ajuste ES003 v7.** José valoró las tres animaciones visualmente, pero pidió entender «esp·digital». Acordó cambiar el prompt del ejemplo por «¿Tomamos café?»: cuatro tokens ficticios, espacio inicial de café explicado, pesos elegidos y 53 verificaciones numéricas PASS; sin alterar modelo, probabilidades, escenas o duración. Se reenviaron ES001 v6, ES002 v6 y ES003 v7 juntos; esperar aprobación exacta conjunta antes de cualquier máster o publicación. [Guion](es003/v7/GUION_ES003_v7.md), [QA](es003/v7/qa/QA_VISUAL.md).
+
 **31/12/2026 15:09 ART — v6 completo.** José aprobó las aperturas v5 a las 14:53 como piso visual: «muy bueno. este es el piso». Se completaron tres preliminares v6 cinematográficos con cada apertura conservada exactamente (233, 217 y 210 cuadros), revisión teórico-bibliográfica, cálculos, QA visual y respaldo privado. Se entregaron juntos en chat 15:09. Esperan aprobación explícita de los videos completos, no solo estilo. Si se aprueban, cerrar voz, música y QA audiovisual y publicar en espejo; ninguna publicación regular hoy. Robótica ya aprobada para mañana. [Manifiesto](../editorial/refactor_v3/MANIFEST.json).
 
 **14:22 ART — prueba de estilo v5.** José tampoco aprobó las tres versiones completas v4: les falta chispa, esencia y gancho. Se mantienen como historia, no habilitadas. Antes de rehacer nuevamente los videos completos se produjeron tres aperturas cinematográficas breves, silenciosas y auditadas: ES001 9,71 s [QA](es001/v5_pilot/QA_hook.md), ES002 9,04 s [QA](es002/v5_pilot/QA_visual.md), ES003 8,75 s [QA](es003/v5_pilot/QA_NOTES.md). Fenómeno a pantalla completa, cámara y profundidad reales, pregunta y resolución visual; sin tarjetas ni placas. Se entregaron juntas para evaluar el estilo. No se consideran videos completos ni candidatos a publicación; esperan validación de estilo y posteriormente aprobación exacta de cada preliminar completo.
@@ -18,7 +20,7 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 |---|---|---|---|
 | ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | v6r3 completo, 53,96 s; QA y apertura exacta PASS, pendiente aprobación | [Guion](es001/v6/GUION.md), [QA](es001/v6/QA_teorica.md) |
 | ES002 | Paradoja del cumpleaños | v6 completo, 44,96 s; QA y apertura exacta PASS, pendiente aprobación | [Guion y QA](es002/v6/GUION_QA_ES002_v6.md) |
-| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v6r3 completo, 51,04 s; QA y apertura exacta PASS, pendiente aprobación | [Guion](es003/v6/GUION_ES003_v6.md), [QA visual](es003/v6/qa/QA_VISUAL.md) |
+| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v7 completo, 51,04 s; ejemplo familiar, 53 controles PASS, pendiente aprobación conjunta | [Guion](es003/v7/GUION_ES003_v7.md), [QA visual](es003/v7/qa/QA_VISUAL.md) |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 

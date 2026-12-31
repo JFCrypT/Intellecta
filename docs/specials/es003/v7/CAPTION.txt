@@ -1,0 +1,5 @@
+¿Tomamos café? Con el mismo texto y los mismos pesos, un modelo de juguete puede producir «sí» o «no». ¿Por qué?
+Recorré visualmente un decoder causal de juguete: tokenización, embeddings, atención escalada, máscara, residual, normalización, MLP y probabilidades del siguiente token. Elegir el máximo no es lo mismo que muestrear la misma distribución.
+Modelo didáctico: seis tokens e índices ficticios, pesos elegidos a mano, un solo bloque post-LN; no es un LLM entrenado. Basado en Vaswani et al. (2017) y generación autoregresiva.
+#Intellecta #InteligenciaArtificial #LLM #Transformers #MachineLearning #DeepLearning #Atencion #Tokenizacion #Matematica #DivulgacionCientifica
+Crédito musical pendiente de máster; no publicar aún.

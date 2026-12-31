@@ -1,3 +1,5 @@
+**31/12/2026 15:15 ART:** tras buena recepción visual v6, se cambió únicamente el ejemplo LLM a «¿Tomamos café?», v7, sin alterar cálculos ni estilo. 53 verificaciones PASS; tres versiones completas reenviadas juntas (Marte y cumpleaños v6, LLM v7). José indicó esperar aprobación conjunta antes de máster/publicación. [Especiales](specials/README.md).
+
 **31/12/2026 15:09 ART:** estilo cinematográfico v5 aprobado como piso visual; tres Especiales completos v6 (53,96 s, 44,96 s, 51,04 s) verificados, respaldados y entregados juntos para aprobación exacta. Sin audio ni publicaciones. [Especiales](specials/README.md).
 
 **31/12/2026 14:22 ART:** v4 de los tres Especiales rechazadas por falta de enganche. Tres aperturas piloto v5 de ~9 s auditadas y entregadas juntas para validación de lenguaje visual cinematográfico; aún no son videos completos. No máster ni publicar. [Especiales](specials/README.md).
