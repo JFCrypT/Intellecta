@@ -1,0 +1,17 @@
+# MD11 v3.0 · RSA matemático · QA
+**Material original verificado:** Clase 9 - Criptografía de clave pública(1).pdf SHA256 761a95a5beddc0f808f61b2868480eb6c21e05c7ee4772a42d7a6836726907c0, pp. 6–9, 11–15, 17, 19 y 21; checkpoint v1.1 SHA256 6ff2bf2609ed9a5172a3344a29ea4558c45cbd97ad4a7016538c684fc606e690. Se conservan los parámetros exactos p=13,q=19,n=247,e=17,d=89,φ=216, y el mensaje CRIPTO con ASCII/cifrados exactos.
+## Correcciones explícitas del apunte
+- La fórmula φ(n)=(p−1)(q−1) requiere n=pq con p,q primos distintos; no todo n compuesto. Generalmente φ(n)=n∏_{p|n}(1−1/p), producto por primos distintos.
+- P.8 invierte las etiquetas verbalmente: pública (e,n), privada (d,n) o (d,p,q); p,q,d secretos en aplicación real. Texto posterior de la clase usa etiquetas correctas. No se confunden firma y cifrado.
+- Pp.12–13 contiene denominadores 41 en ejemplo e=17. Para d=89, 17·89=1513=7·216+1. Si se eligiera e=41, d=137, pero no se cambia el ejemplo principal. Euclides extendido exacto.
+- No todos los mensajes son unidades: para cada primo si m≡0 la identidad es trivial; de otro modo Fermat; CRT prueba recuperación para todos los residuos, no solo coprimos. El producto ed=1+7φ(n) cumple también congruencia módulo λ(n)=36.
+- P.21 «números no cifrables» se reformula como puntos fijos de la primitiva: entradas válidas con m^e≡m. 0,1,n−1 son casos para exponente impar, pero hay 15 (no solo 3) con los parámetros de clase. Los puntos fijos no invalidan el esquema moderno.
+- RSA elemental es determinista y no constituye cifrado seguro. Factorizar n permite recuperar d, pero no hay equivalencia general demostrada entre ambos problemas. RSAES-OAEP codifica aleatoriamente antes de RSAEP; el juguete n=247 no es suficientemente grande para OAEP. RSASSA-PSS es firma, no cifrado. No se presentan los primos pequeños como seguros.
+## Verificación independiente ejecutada
+QA teórica PASS: φ por conteo de coprimos=216, no coprimos=31; MCD e,φ=1; Bézout y traza de Euclides, d exacto. Cálculo por multiplicación modular repetida independiente y contraste con pow y cuadrados sucesivos para **los 247 residuos**, recuperación exacta por ambos métodos, comprobación de ambos primos; ASCII [67,82,73,80,84,79] → [97,244,177,214,145,222] → CRIPTO. Cuadrados de 67 (67,43,120,74,42), de 97 (97,23,35,237,100,120,74), selección 17=16+1, 89=64+16+8+1. Exactamente 15 puntos fijos por enumeración y por conteo de raíces en grupos primos y CRT; conjunto {0,1,18,38,39,57,77,96,151,170,190,208,209,229,246}. Todos los 15 pares CRT verificados. Con clave efímera de 2048 bits, prueba funcional OAEP: dos cifrados distintos de mismo mensaje y recuperación correcta. Firma PSS verificada y mensaje alterado rechazado. El módulo de juguete es de un octeto, insuficiente para OAEP SHA-256 (al menos 66 incluso vacío). Cobertura cmap de DejaVu Sans de todos los caracteres de los dos scripts: ninguna ausencia. 
+## Fuentes primarias y bibliografía confiable consultadas
+- IETF RFC 8017 PKCS #1 v2.2, §§3,5,7,8: https://www.rfc-editor.org/rfc/rfc8017
+- Menezes, van Oorschot y Vanstone, Handbook of Applied Cryptography, §8.2: https://cacr.uwaterloo.ca/hac/about/chap8.pdf
+- NIST DLMF §27.2 funciones multiplicativas/φ: https://dlmf.nist.gov/27.2
+- MIT 18.310, Coding for Secrecy: https://math.mit.edu/~djk/18.310/Lecture-Notes/coding_for_secrecy_2007
+Datos reproducibles en qa_theory.py/json. QA técnica por episodio mediante check_media.py y contactos. No publicar.

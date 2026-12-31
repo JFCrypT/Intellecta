@@ -1,0 +1,38 @@
+{
+  "EP132": {
+    "duration_s": 25.458333,
+    "decoded_frames": 611,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.49508196721311476,
+    "motion_mae_p95": 0.7621412451878401
+  },
+  "EP131": {
+    "duration_s": 32.291667,
+    "decoded_frames": 775,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.5555555555555556,
+    "motion_mae_p95": 0.7594497544139117
+  },
+  "EP130": {
+    "duration_s": 23.5,
+    "decoded_frames": 564,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.5399644760213144,
+    "motion_mae_p95": 0.9394331607593256
+  }
+}

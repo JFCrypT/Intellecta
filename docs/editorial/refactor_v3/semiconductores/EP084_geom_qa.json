@@ -1,0 +1,23 @@
+{
+  "planar": {
+    "channels": 1,
+    "gate_faces": 1,
+    "dielectric_faces": 1,
+    "max_gate_channel_intersection_volume": 0.0,
+    "max_dielectric_channel_intersection_volume": 0.0
+  },
+  "fin": {
+    "channels": 1,
+    "gate_faces": 3,
+    "dielectric_faces": 3,
+    "max_gate_channel_intersection_volume": 0.0,
+    "max_dielectric_channel_intersection_volume": 0.0
+  },
+  "gaa": {
+    "channels": 3,
+    "gate_faces": 12,
+    "dielectric_faces": 12,
+    "max_gate_channel_intersection_volume": 0.0,
+    "max_dielectric_channel_intersection_volume": 4.990452495690079e-17
+  }
+}
