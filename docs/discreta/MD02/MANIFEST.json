@@ -1,0 +1,258 @@
+{
+  "cycle": "MD02",
+  "episodes": {
+    "EP103": {
+      "video_sha256": "94288f2cb9532e49e8138e308047f21db5ca2fcefb9d89fd5d45da7d406d3793",
+      "frames": 267,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "De dibujo a datos",
+          "frames": [
+            10,
+            25,
+            43
+          ],
+          "hashes": [
+            "707059bdc826fabb14f755442731bbabcf3a2d02bd5f107621af63d7f9dfb02a",
+            "d2b3226c3c73708d0cb192b64fd21b9fbcadd8e65c20f883cdca79ebeac167e5",
+            "496873175d29168e627e865e2da702e6ba5394155ba942feafc954f42041c0f8"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Construí la matriz A",
+          "frames": [
+            57,
+            71,
+            88
+          ],
+          "hashes": [
+            "386d76e8d6c31b592846667441489ef97575879534ca894e006943424264f120",
+            "fc3f6f4685db7540d547f7cfca8228168a12a575139f2fd9d967342c027787cf",
+            "f41ccc47c9239e0ca2394a3c139421d5d87e44866c9bed1107a2600ac93eb720"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "En dirigido cambia el sentido",
+          "frames": [
+            101,
+            115,
+            132
+          ],
+          "hashes": [
+            "d4d8e565f128a765c32a58653439e166e33a85878270c2f330161476b3305a8a",
+            "80052f91a1d37433bf829f0842d08989eeba413cfb4fd86ee560e1b2a111a56f",
+            "cbb3247d8564a27655b078380caa029ce2a5b5b2c3fc0c526d77b14596cdde8f"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "A² cuenta paseos",
+          "frames": [
+            153,
+            181,
+            214
+          ],
+          "hashes": [
+            "5fc0a5ce611484e70dc1703fe78c5ad0e5013008b3de1600d648cfed06301a2c",
+            "86980e16c46c1d5593c99371afa569cfb69123c076222972a99c4b5e9f860656",
+            "db697eecb5a156b34eb91472ac4c5f169d026fa90bb2c1bbe4af0f20689c6322"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "¿Todos son alcanzables?",
+          "frames": [
+            232,
+            246,
+            263
+          ],
+          "hashes": [
+            "9c35e89a0ac633698ab13574533edb0e2acf977f9b283587e270205907406faf",
+            "3041f47ca14131f72579c4d2344fe5e77a08d9f71bf097351e4896cf48b5bdab",
+            "105da145f79320e844fcbc7d59cdc028c1290a001ff37a30f2db9bd9760424e9"
+          ]
+        }
+      ],
+      "hook": "¿Cómo puede una matriz contar caminos?",
+      "question": "¿Cómo codificamos la red para que una computadora la analice?",
+      "rehook": "Elevá A al cuadrado: aparece información que no estaba visible.",
+      "cover_sha256": "e555b01e0a06691c53da4abcc0231125af54564157cce9647a318a638f22c3c2"
+    },
+    "EP104": {
+      "video_sha256": "d562db67229775311b35bdd8dc9fd954b10f4b9409b0ac48b61e548832adaf72",
+      "frames": 223,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Etiquetá las aristas",
+          "frames": [
+            11,
+            28,
+            48
+          ],
+          "hashes": [
+            "103d8457c0a94674ba339fbddaf076f43a2e5ca6ec8434f5614885c777cb51ad",
+            "ec5f8765efb11291956e76701153494b55d8d4cfb5cf5cf8208f7ba44eb3b2e4",
+            "34f0299bc8ebc2daace409a7ebb18e80bd6695a78bf7484a334241f8a2e56730"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Matriz rectangular",
+          "frames": [
+            62,
+            76,
+            93
+          ],
+          "hashes": [
+            "cdbbb9d928782f33d6a4072b26513be79e643ef1c8129b3b23929baaede707aa",
+            "d67ac4cbf689d243e5590441e1f776d09e013750386c39157d24f859f35a7fa0",
+            "b41754ef7318ee3ed1442e0316e51b74a5bbf33063b49a17d5785721c933cabf"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Señalá el origen y el destino",
+          "frames": [
+            106,
+            120,
+            137
+          ],
+          "hashes": [
+            "f55f98bbf58a15deae67206ff5475ad43220b80c5508492b4fdb3026c64c9ca7",
+            "550003ac5d522d80358c14e733193ab4b46a17432fc382f154e03cee4bf7598f",
+            "ef03b2bf77547165c3c09978217f5cd980bc7bd977f64b4e4ddc90d39d15342a"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Cuidá el signo del balance",
+          "frames": [
+            151,
+            167,
+            186
+          ],
+          "hashes": [
+            "bfad54d1ad947267dca28e540749f88a7659b8c12afb8784bd184fce1802d25e",
+            "27e2e96a706be30143534b6359cffa50fd5954b817ec6635cda075e9d770ae4e",
+            "85293a96bfd3bc2cba37db37d5a1f7737d54fc785e236de6e4c4948b259e1fe8"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Adyacencia no es incidencia",
+          "frames": [
+            197,
+            208,
+            220
+          ],
+          "hashes": [
+            "2c5bb36ee40dd54880fb428d2cf034a64940be53ad69ddc83a01a99b34657bcc",
+            "b791754f24713797f1c3f892d76987ff5fe111513f725cccac9da9c85df62b08",
+            "16886ca8e57d854eae5eef0588e061f675b2ef557fff6906f9ffe655904daa6c"
+          ]
+        }
+      ],
+      "hook": "¿Y si cada columna fuera una conexión?",
+      "question": "¿Qué información aporta una matriz de vértices por aristas?",
+      "rehook": "El signo nos dice de dónde sale y adónde llega el arco.",
+      "cover_sha256": "cc7ffc5737a045f7620659fdc9ca3c895566d22e0c0568ec7bf83806967295c1"
+    },
+    "EP105": {
+      "video_sha256": "d0ec5f65b91e9363a0c6da19f9ee8547749321ea7e83c24d6efd5a2ce9c8506a",
+      "frames": 181,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "La red social es un grafo",
+          "frames": [
+            7,
+            18,
+            32
+          ],
+          "hashes": [
+            "37547cbd00ca2f26ddc78e9f191ba79a2faa0a0cef75e851f03e233677221a31",
+            "07c1a7fe58e16c13e828923ada6c2e0cf4774e8e842c577ece1a1d7b77a594d3",
+            "abc1787ffe6ddb120e341d9437b3b07bc5bcb42b7e861080ef1ae4dd54b765fb"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Centralidad de grado",
+          "frames": [
+            43,
+            56,
+            71
+          ],
+          "hashes": [
+            "264e9a45ded3fa54cf259f4ee367db6cfb89c95456af55d26dab187f66268243",
+            "fb3f8032282f026dec48bfed903299d966df681184e638f82338a1e08cfb57c9",
+            "72fc438c8e67b7c0d85e1f4bcecbc705cae2c6985f8d4bb148fd27f753933603"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Centralidad de intermediación",
+          "frames": [
+            83,
+            96,
+            112
+          ],
+          "hashes": [
+            "5a2a684fba66eb4b345b37544c473d03b430c3ee06251faaa82e3567890e6122",
+            "8698a7dd4828faf86cc037e00c54438974ecc3cb22af5a8d443837493ac7b670",
+            "501290260234b57aee61d1299e744d8641ae5611091939155673390dd5b0d5ad"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Centralidad de cercanía",
+          "frames": [
+            124,
+            137,
+            153
+          ],
+          "hashes": [
+            "398e284c4c9e2a9de6a1b18403b866fc21df04f9801a1f60bef0c426900c7fd6",
+            "9228efd304ee23f60b6b191322cd4c6aba54586a2ece925492478210ef2d0fb1",
+            "40a3a767f4d65a4e2504c3123abee10f6b7c5ca70ba7b0c56b2d7f38f98fe945"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Comunidades y modularidad",
+          "frames": [
+            162,
+            169,
+            179
+          ],
+          "hashes": [
+            "8151a3cad0ae0e6113f03d061822cf3a9c2ad93a9b707cd9535911297bfc8e0f",
+            "f17ce34ad2a4b0d4ac71ad00475cdb3d7481e7f676352fc5f52814c063d32c1a",
+            "be8b61ec0a8ddc7d7f8d275822f045a45be8b003196d7a8ef0c8065cbcbabf9e"
+          ]
+        }
+      ],
+      "hook": "¿Más seguidores significa ser el nodo más importante?",
+      "question": "¿Cómo mide una red la importancia de sus nodos?",
+      "rehook": "Un único puente puede tener más influencia estructural que decenas de contactos.",
+      "cover_sha256": "3d26f2365c029752204a09e1125964bc591ca3eb4e046ffc77c90cb0e0f3ad09"
+    }
+  },
+  "cheat": {
+    "CS038_01.png": "7b01bc5b7e27c091b4ce99b016568cd9607bca75f16ab515e25e93468b96297b",
+    "CS038_02.png": "55619c997307dfd41bc9098150fdf692ce404f2897539c25ca5f4853775660ca",
+    "CS038_03.png": "58d7a194ad8cda3f9b391188416280a452ba89ec739f21500617241ef9e5bbdd",
+    "CS038_04.png": "70fa963298a70857c1ba535e72bb6e0d1db2eeb8f6d8decb3330ad66588928ca"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "b6e7b8b80b84cb5f8507ba45175218101903999190f3b46951ee079ac422c4b8",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "All 15 scene endings and 4 static plates; contrast corrected; A² cursor counts paths in evolving matrix, incidence signs checked at critical frame; community diagram and Q checked.",
+    "caution": "Final master audio and timing pending approval."
+  }
+}
