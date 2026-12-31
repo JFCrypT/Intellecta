@@ -1,7 +1,7 @@
 {
   "id": "ES001",
   "version": "v1.0",
-  "status": "PASS QA final; approved by José for publishing, not yet published",
+  "status": "PASS QA final; verified subsequently in mirror publication",
   "approval_ART": "2026-12-31T01:22:40-03:00",
   "theory": "PASS NASA / IETF sources and independently calculated 18/36/54 min, 270 MB BDP; schematic 3D; no impossibility claim TCP/IP; DTN store-and-forward",
   "visual": {
@@ -318,6 +318,6 @@
     "subtitles_max_cps": 17.704918032786903,
     "hashtags": 10,
     "cover": "exact first frame PNG, video hash tied",
-    "publication": "pending mirror native Instagram/TikTok"
+    "publication": "verified, see PUBLICACION.json"
   }
 }
