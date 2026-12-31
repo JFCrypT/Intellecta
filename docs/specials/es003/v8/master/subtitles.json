@@ -1,0 +1,266 @@
+[
+  {
+    "start": 0.0833333,
+    "end": 1.415,
+    "text": "Le preguntás a un modelo",
+    "cue": 1
+  },
+  {
+    "start": 1.62,
+    "end": 3.7350000000000003,
+    "text": "«¿Tomamos café?» y responde sí.",
+    "cue": 1
+  },
+  {
+    "start": 3.815,
+    "end": 6.289999999999999,
+    "text": "Repetís la misma pregunta y aparece no.",
+    "cue": 1
+  },
+  {
+    "start": 6.395,
+    "end": 8.235,
+    "text": "¿Cómo pueden salir dos respuestas diferentes",
+    "cue": 1
+  },
+  {
+    "start": 8.235,
+    "end": 9.309999999999999,
+    "text": "sin cambiar los pesos?",
+    "cue": 1
+  },
+  {
+    "start": 9.495,
+    "end": 11.055,
+    "text": "Vamos a seguir un único ejemplo,",
+    "cue": 2
+  },
+  {
+    "start": 11.055,
+    "end": 12.555,
+    "text": "con un modelo de juguete",
+    "cue": 2
+  },
+  {
+    "start": 12.555,
+    "end": 15.09,
+    "text": "cuyos números elegimos para ver la operación.",
+    "cue": 2
+  },
+  {
+    "start": 15.355,
+    "end": 17.39,
+    "text": "El texto entra dividido en tokens;",
+    "cue": 3
+  },
+  {
+    "start": 18.015,
+    "end": 20.095,
+    "text": "a cada token le corresponde un vector",
+    "cue": 3
+  },
+  {
+    "start": 20.095,
+    "end": 21.37,
+    "text": "que incorpora su posición.",
+    "cue": 3
+  },
+  {
+    "start": 21.695,
+    "end": 23.115000000000002,
+    "text": "Para predecir qué viene después",
+    "cue": 4
+  },
+  {
+    "start": 23.115000000000002,
+    "end": 24.19,
+    "text": "del signo de pregunta,",
+    "cue": 4
+  },
+  {
+    "start": 24.575,
+    "end": 26.095,
+    "text": "el modelo transforma el vector",
+    "cue": 4
+  },
+  {
+    "start": 26.095,
+    "end": 28.27,
+    "text": "de ese último token en una consulta",
+    "cue": 4
+  },
+  {
+    "start": 28.355,
+    "end": 29.735,
+    "text": "y la compara con las claves",
+    "cue": 4
+  },
+  {
+    "start": 29.735,
+    "end": 31.11,
+    "text": "de los tokens que ya tiene.",
+    "cue": 4
+  },
+  {
+    "start": 31.255,
+    "end": 33.23,
+    "text": "Así calcula cuánto pesa cada uno;",
+    "cue": 5
+  },
+  {
+    "start": 33.555,
+    "end": 35.115,
+    "text": "la máscara causal evita",
+    "cue": 5
+  },
+  {
+    "start": 35.115,
+    "end": 36.65,
+    "text": "consultar posiciones futuras.",
+    "cue": 5
+  },
+  {
+    "start": 36.775,
+    "end": 38.995,
+    "text": "Esos pesos se aplican a los vectores de valor",
+    "cue": 6
+  },
+  {
+    "start": 38.995,
+    "end": 40.949999999999996,
+    "text": "y sus contribuciones se suman:",
+    "cue": 6
+  },
+  {
+    "start": 42.214999999999996,
+    "end": 44.415,
+    "text": "la representación del último token",
+    "cue": 6
+  },
+  {
+    "start": 44.415,
+    "end": 46.65,
+    "text": "ya incorpora información de su contexto.",
+    "cue": 6
+  },
+  {
+    "start": 46.955,
+    "end": 49.55,
+    "text": "En este bloque, las conexiones residuales,",
+    "cue": 7
+  },
+  {
+    "start": 49.635,
+    "end": 51.935,
+    "text": "la normalización y una red no lineal",
+    "cue": 7
+  },
+  {
+    "start": 51.935,
+    "end": 54.074999999999996,
+    "text": "la refinan antes de proyectarla",
+    "cue": 7
+  },
+  {
+    "start": 54.074999999999996,
+    "end": 55.11,
+    "text": "sobre el vocabulario.",
+    "cue": 7
+  },
+  {
+    "start": 55.195,
+    "end": 56.675,
+    "text": "El resultado son puntuaciones",
+    "cue": 8
+  },
+  {
+    "start": 56.675,
+    "end": 59.01,
+    "text": "que softmax convierte en probabilidades.",
+    "cue": 8
+  },
+  {
+    "start": 59.295,
+    "end": 60.495000000000005,
+    "text": "Y acá está la diferencia:",
+    "cue": 9
+  },
+  {
+    "start": 61.255,
+    "end": 63.375,
+    "text": "en nuestro ejemplo el token sí tiene un",
+    "cue": 9
+  },
+  {
+    "start": 63.375,
+    "end": 65.415,
+    "text": "62,9 %",
+    "cue": 9
+  },
+  {
+    "start": 65.415,
+    "end": 67.44500000000001,
+    "text": "y no, un 23,1 %.",
+    "cue": 9
+  },
+  {
+    "start": 67.575,
+    "end": 69.17000000000002,
+    "text": "Si elegimos siempre el más probable,",
+    "cue": 10
+  },
+  {
+    "start": 69.295,
+    "end": 70.655,
+    "text": "sale sí; si muestreamos",
+    "cue": 10
+  },
+  {
+    "start": 70.655,
+    "end": 71.93,
+    "text": "esa misma distribución,",
+    "cue": 10
+  },
+  {
+    "start": 72.215,
+    "end": 73.29,
+    "text": "también puede salir no.",
+    "cue": 10
+  },
+  {
+    "start": 73.41,
+    "end": 75.50999999999999,
+    "text": "Después añadimos el token elegido",
+    "cue": 11
+  },
+  {
+    "start": 75.50999999999999,
+    "end": 76.905,
+    "text": "y repetimos la operación.",
+    "cue": 11
+  },
+  {
+    "start": 77.09,
+    "end": 78.61,
+    "text": "No hace falta cambiar los pesos",
+    "cue": 12
+  },
+  {
+    "start": 78.61,
+    "end": 80.025,
+    "text": "para que cambie la respuesta:",
+    "cue": 12
+  },
+  {
+    "start": 80.11,
+    "end": 82.33,
+    "text": "basta con cambiar la regla de selección",
+    "cue": 12
+  },
+  {
+    "start": 82.33,
+    "end": 83.98500000000001,
+    "text": "o el resultado del muestreo.",
+    "cue": 12
+  }
+]

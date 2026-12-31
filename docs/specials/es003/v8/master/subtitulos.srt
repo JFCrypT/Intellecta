@@ -1,0 +1,175 @@
+1
+00:00:00,083 --> 00:00:01,415
+Le preguntás a un modelo
+
+2
+00:00:01,620 --> 00:00:03,735
+«¿Tomamos café?» y responde sí.
+
+3
+00:00:03,815 --> 00:00:06,290
+Repetís la misma pregunta y aparece no.
+
+4
+00:00:06,395 --> 00:00:08,235
+¿Cómo pueden salir dos respuestas diferentes
+
+5
+00:00:08,235 --> 00:00:09,310
+sin cambiar los pesos?
+
+6
+00:00:09,495 --> 00:00:11,055
+Vamos a seguir un único ejemplo,
+
+7
+00:00:11,055 --> 00:00:12,555
+con un modelo de juguete
+
+8
+00:00:12,555 --> 00:00:15,090
+cuyos números elegimos para ver la operación.
+
+9
+00:00:15,355 --> 00:00:17,390
+El texto entra dividido en tokens;
+
+10
+00:00:18,015 --> 00:00:20,095
+a cada token le corresponde un vector
+
+11
+00:00:20,095 --> 00:00:21,370
+que incorpora su posición.
+
+12
+00:00:21,695 --> 00:00:23,115
+Para predecir qué viene después
+
+13
+00:00:23,115 --> 00:00:24,190
+del signo de pregunta,
+
+14
+00:00:24,575 --> 00:00:26,095
+el modelo transforma el vector
+
+15
+00:00:26,095 --> 00:00:28,270
+de ese último token en una consulta
+
+16
+00:00:28,355 --> 00:00:29,735
+y la compara con las claves
+
+17
+00:00:29,735 --> 00:00:31,110
+de los tokens que ya tiene.
+
+18
+00:00:31,255 --> 00:00:33,230
+Así calcula cuánto pesa cada uno;
+
+19
+00:00:33,555 --> 00:00:35,115
+la máscara causal evita
+
+20
+00:00:35,115 --> 00:00:36,650
+consultar posiciones futuras.
+
+21
+00:00:36,775 --> 00:00:38,995
+Esos pesos se aplican a los vectores de valor
+
+22
+00:00:38,995 --> 00:00:40,950
+y sus contribuciones se suman:
+
+23
+00:00:42,215 --> 00:00:44,415
+la representación del último token
+
+24
+00:00:44,415 --> 00:00:46,650
+ya incorpora información de su contexto.
+
+25
+00:00:46,955 --> 00:00:49,550
+En este bloque, las conexiones residuales,
+
+26
+00:00:49,635 --> 00:00:51,935
+la normalización y una red no lineal
+
+27
+00:00:51,935 --> 00:00:54,075
+la refinan antes de proyectarla
+
+28
+00:00:54,075 --> 00:00:55,110
+sobre el vocabulario.
+
+29
+00:00:55,195 --> 00:00:56,675
+El resultado son puntuaciones
+
+30
+00:00:56,675 --> 00:00:59,010
+que softmax convierte en probabilidades.
+
+31
+00:00:59,295 --> 00:01:00,495
+Y acá está la diferencia:
+
+32
+00:01:01,255 --> 00:01:03,375
+en nuestro ejemplo el token sí tiene un
+
+33
+00:01:03,375 --> 00:01:05,415
+62,9 %
+
+34
+00:01:05,415 --> 00:01:07,445
+y no, un 23,1 %.
+
+35
+00:01:07,575 --> 00:01:09,170
+Si elegimos siempre el más probable,
+
+36
+00:01:09,295 --> 00:01:10,655
+sale sí; si muestreamos
+
+37
+00:01:10,655 --> 00:01:11,930
+esa misma distribución,
+
+38
+00:01:12,215 --> 00:01:13,290
+también puede salir no.
+
+39
+00:01:13,410 --> 00:01:15,510
+Después añadimos el token elegido
+
+40
+00:01:15,510 --> 00:01:16,905
+y repetimos la operación.
+
+41
+00:01:17,090 --> 00:01:18,610
+No hace falta cambiar los pesos
+
+42
+00:01:18,610 --> 00:01:20,025
+para que cambie la respuesta:
+
+43
+00:01:20,110 --> 00:01:22,330
+basta con cambiar la regla de selección
+
+44
+00:01:22,330 --> 00:01:23,985
+o el resultado del muestreo.

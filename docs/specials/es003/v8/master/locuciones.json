@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "text": "Le preguntás a un modelo «¿Tomamos café?» y responde sí. Repetís la misma pregunta y aparece no. ¿Cómo pueden salir dos respuestas diferentes sin cambiar los pesos?",
+    "tts": "Le preguntás a un modelo ¿Tomamos café? y responde sí. Repetís la misma pregunta y aparece no. ¿Cómo pueden salir dos respuestas diferentes sin cambiar los pesos?"
+  },
+  {
+    "id": 2,
+    "text": "Vamos a seguir un único ejemplo, con un modelo de juguete cuyos números elegimos para ver la operación.",
+    "tts": "Vamos a seguir un único ejemplo, con un modelo de juguete cuyos números elegimos para ver la operación."
+  },
+  {
+    "id": 3,
+    "text": "El texto entra dividido en tokens; a cada token le corresponde un vector que incorpora su posición.",
+    "tts": "El texto entra dividido en tokens; a cada token le corresponde un vector que incorpora su posición."
+  },
+  {
+    "id": 4,
+    "text": "Para predecir qué viene después del signo de pregunta, el modelo transforma el vector de ese último token en una consulta y la compara con las claves de los tokens que ya tiene.",
+    "tts": "Para predecir qué viene después del signo de pregunta, el modelo transforma el vector de ese último token en una consulta y la compara con las claves de los tokens que ya tiene."
+  },
+  {
+    "id": 5,
+    "text": "Así calcula cuánto pesa cada uno; la máscara causal evita consultar posiciones futuras.",
+    "tts": "Así calcula cuánto pesa cada uno; la máscara causal evita consultar posiciones futuras."
+  },
+  {
+    "id": 6,
+    "text": "Esos pesos se aplican a los vectores de valor y sus contribuciones se suman: la representación del último token ya incorpora información de su contexto.",
+    "tts": "Esos pesos se aplican a los vectores de valor y sus contribuciones se suman: la representación del último token ya incorpora información de su contexto."
+  },
+  {
+    "id": 7,
+    "text": "En este bloque, las conexiones residuales, la normalización y una red no lineal la refinan antes de proyectarla sobre el vocabulario.",
+    "tts": "En este bloque, las conexiones residuales, la normalización y una red no lineal la refinan antes de proyectarla sobre el vocabulario."
+  },
+  {
+    "id": 8,
+    "text": "El resultado son puntuaciones que softmax convierte en probabilidades.",
+    "tts": "El resultado son puntuaciones que softmax convierte en probabilidades."
+  },
+  {
+    "id": 9,
+    "text": "Y acá está la diferencia: en nuestro ejemplo el token sí tiene un sesenta y dos coma nueve por ciento y no, un veintitrés coma uno.",
+    "tts": "Y acá está la diferencia: en nuestro ejemplo el token sí tiene un sesenta y dos coma nueve por ciento y no, un veintitrés coma uno."
+  },
+  {
+    "id": 10,
+    "text": "Si elegimos siempre el más probable, sale sí; si muestreamos esa misma distribución, también puede salir no.",
+    "tts": "Si elegimos siempre el más probable, sale sí; si muestreamos esa misma distribución, también puede salir no."
+  },
+  {
+    "id": 11,
+    "text": "Después añadimos el token elegido y repetimos la operación.",
+    "tts": "Después añadimos el token elegido y repetimos la operación."
+  },
+  {
+    "id": 12,
+    "text": "No hace falta cambiar los pesos para que cambie la respuesta: basta con cambiar la regla de selección o el resultado del muestreo.",
+    "tts": "No hace falta cambiar los pesos para que cambie la respuesta: basta con cambiar la regla de selección o el resultado del muestreo."
+  }
+]

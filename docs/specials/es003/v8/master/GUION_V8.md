@@ -1,0 +1,7 @@
+# ES003 — Guion corrido autorizado (31/12/2026 16:30:21 ART)
+
+Le preguntás a un modelo «¿Tomamos café?» y responde sí. Repetís la misma pregunta y aparece no. ¿Cómo pueden salir dos respuestas diferentes sin cambiar los pesos? Vamos a seguir un único ejemplo, con un modelo de juguete cuyos números elegimos para ver la operación.
+
+El texto entra dividido en tokens; a cada token le corresponde un vector que incorpora su posición. Para predecir qué viene después del signo de pregunta, el modelo transforma el vector de ese último token en una consulta y la compara con las claves de los tokens que ya tiene. Así calcula cuánto pesa cada uno; la máscara causal evita consultar posiciones futuras. Esos pesos se aplican a los vectores de valor y sus contribuciones se suman: la representación del último token ya incorpora información de su contexto. En este bloque, las conexiones residuales, la normalización y una red no lineal la refinan antes de proyectarla sobre el vocabulario. El resultado son puntuaciones que softmax convierte en probabilidades.
+
+Y acá está la diferencia: en nuestro ejemplo el token sí tiene un sesenta y dos coma nueve por ciento y no, un veintitrés coma uno. Si elegimos siempre el más probable, sale sí; si muestreamos esa misma distribución, también puede salir no. Después añadimos el token elegido y repetimos la operación. No hace falta cambiar los pesos para que cambie la respuesta: basta con cambiar la regla de selección o el resultado del muestreo.

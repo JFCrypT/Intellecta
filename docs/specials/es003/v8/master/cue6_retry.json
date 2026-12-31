@@ -1,0 +1,11 @@
+[
+  {
+    "window": [
+      36.775,
+      46.935
+    ],
+    "beam": 5,
+    "text": "Esos pesos se aplican a los vectores de valor y sus contribuciones se suman. La representación del último token ya incorpora información de su contexto.",
+    "exact": true
+  }
+]

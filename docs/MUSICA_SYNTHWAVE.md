@@ -46,3 +46,5 @@ El detalle de intervalos utilizados, validaciones y archivos autorizados se cons
 - ES001 v7r2 narrativo: Eyeless (Retrowave) — Never Sleep (95–149 s) y Mutant Club — HoliznaCC0 (95–112,316667 s), ambas grabaciones existentes CC0, fundido de 0,4 s; SHA exactos y cobertura de ventanas CLAP históricas, sin afirmar escucha humana. La primera conserva el tramo previamente retirado de la misma pieza. [Recibo](specials/es001/v7/master/PUBLICACION.json).
 
 - ES002 v7 narrativo: Aerobics Synth Wave — Pro Sensory, CC0 1.0, segmento fuente 10–100,541667 s. QA de licencia, SHA, cobertura histórica de CLAP y no solapamiento. Se recortaron 19 cuadros de silencio con fundidos musicales breves sin alterar locución; no afirmar escucha humana. [Recibo](specials/es002/v7/master/PUBLICACION.json).
+
+- ES003 v8 narrativo: Retro Soundtrack — HoliznaCC0 (85–140 s) y Lost in the Snow Wave — hatmix (115–144,908333 s), grabaciones existentes CC0 con cortes y SHA verificados; no afirmar escucha humana. [Recibo](specials/es003/v8/master/PUBLICACION.json).

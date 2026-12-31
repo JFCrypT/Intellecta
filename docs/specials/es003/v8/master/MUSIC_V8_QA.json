@@ -1,0 +1,199 @@
+{
+  "tracks": [
+    {
+      "title": "Retro Soundtrack",
+      "author": "HoliznaCC0",
+      "source": "https://opengameart.org/content/retro-wave-collection",
+      "license": "CC0 1.0 Universal public domain dedication",
+      "sha256": "b5f4aaee16d26df31fb64d19d80d98190b617a3e8bfa41c4f20a977bdbf56982",
+      "source_start": 85.0,
+      "source_end": 140.0,
+      "timeline_start": 0.0,
+      "timeline_end": 55.0,
+      "min_1s_rms": 0.10178805887699127,
+      "clap_rows": [
+        {
+          "time": 85.0,
+          "margin": 1.5624809265136719,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.28992119431495667
+        },
+        {
+          "time": 90.0,
+          "margin": 1.718618392944336,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.3009433150291443
+        },
+        {
+          "time": 95.0,
+          "margin": 1.5526576042175293,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.2946510314941406
+        },
+        {
+          "time": 100.0,
+          "margin": 1.9254951477050781,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.2980698347091675
+        },
+        {
+          "time": 105.0,
+          "margin": 2.037271499633789,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.29557740688323975
+        },
+        {
+          "time": 110.0,
+          "margin": 1.3722805976867676,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.2918965220451355
+        },
+        {
+          "time": 115.0,
+          "margin": 1.9761505126953125,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.29977700114250183
+        },
+        {
+          "time": 120.0,
+          "margin": 2.12039852142334,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.29280519485473633
+        },
+        {
+          "time": 125.0,
+          "margin": 2.0738816261291504,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.29484444856643677
+        },
+        {
+          "time": 130.0,
+          "margin": 1.370267391204834,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.2616223394870758
+        }
+      ],
+      "margin_min": 1.370267391204834,
+      "prior_use": [
+        {
+          "title": "Retro Soundtrack",
+          "author": "HoliznaCC0",
+          "source": "https://opengameart.org/content/retro-wave-collection",
+          "license": "CC0 1.0 Universal public domain dedication",
+          "sha256": "b5f4aaee16d26df31fb64d19d80d98190b617a3e8bfa41c4f20a977bdbf56982",
+          "path": "music/holizna/tracks/02 HoliznaCC0 - Retro Soundtrack.mp3",
+          "ep": "EP009-R06",
+          "start_s": 10.0,
+          "end_s": 76.63333333333334,
+          "rows": [
+            {
+              "time": 10.0,
+              "margin": 0.5638890266418457,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 20.0,
+              "margin": 2.3582510948181152,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 30.0,
+              "margin": 2.10294771194458,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 40.0,
+              "margin": 1.9723091125488281,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 50.0,
+              "margin": 2.282731533050537,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 60.0,
+              "margin": 1.844639778137207,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 66.63333333333333,
+              "margin": 0.04066896438598633,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            }
+          ],
+          "min_rms_1s": 0.0492897666990757,
+          "mix_db": 24.0,
+          "mix_peak": 0.800000011920929,
+          "genre_diagnostic": "PASS; CLAP contrast only, not claim of human audition",
+          "recording": "authorized existing local source"
+        }
+      ]
+    },
+    {
+      "title": "Lost in the Snow Wave",
+      "author": "hatmix",
+      "source": "https://opengameart.org/content/lost-in-the-snow-wave",
+      "license": "CC0 1.0 Universal public domain dedication",
+      "sha256": "f15f646b30db4dfb6ca69bb73b1ea4e3825c3e2cd8ce73576e49a877dd7a3fab",
+      "source_start": 115.0,
+      "source_end": 144.90833333333333,
+      "timeline_start": 54.3,
+      "timeline_end": 84.20833333333333,
+      "min_1s_rms": 0.33337798714637756,
+      "clap_rows": [
+        {
+          "time": 115.0,
+          "margin": 1.7887988090515137,
+          "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+          "rms": 0.35577648878097534
+        },
+        {
+          "time": 120.0,
+          "margin": 1.8592848777770996,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.3471939265727997
+        },
+        {
+          "time": 125.0,
+          "margin": 1.9747519493103027,
+          "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+          "rms": 0.3473663628101349
+        },
+        {
+          "time": 130.0,
+          "margin": 1.577528953552246,
+          "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+          "rms": 0.35066232085227966
+        },
+        {
+          "time": 135.0,
+          "margin": 1.5340590476989746,
+          "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+          "rms": 0.3362290859222412
+        }
+      ],
+      "margin_min": 1.5340590476989746,
+      "prior_use": [
+        {
+          "title": "Lost in the Snow Wave",
+          "ep": "ORIGINAL-EP065",
+          "start_s": 42,
+          "end_s": 112.66666666666667,
+          "status": "original published or reserved; do not overlap"
+        }
+      ]
+    }
+  ],
+  "crossfade_s": 0.7,
+  "ratio_db": 24.0,
+  "mix_peak": 0.6891484028899157,
+  "note": "CC0 locally authorized existing recordings; exact source SHA; historical 10s CLAP windows cover each cut in positive 5s grid; not human audition. No invented music. Extra ducking −10 dB in three critical clauses; music remains present.",
+  "duck_additional_dB": -10,
+  "duck_cues": [
+    6,
+    8,
+    9
+  ],
+  "mix_peak_after_duck": 0.689117431640625
+}

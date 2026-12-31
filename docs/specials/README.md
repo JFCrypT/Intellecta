@@ -1,5 +1,7 @@
 # Especiales Intellecta
 
+**31/12/2026 18:01 ART — cierre de tres Especiales narrativos:** ES003 v8, funcionamiento interno de un LLM, publicado en [Instagram](https://www.instagram.com/intellecta.knowledge/reel/DhoJGC3BlqW/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7725575804121304338). Máster 84,208 s, guion íntegro 238 palabras sin acelerar, 53 comprobaciones matemáticas, 12/12 AAC y QA visual PASS, portada inicial, diez hashtags y synthwave CC0 existente. ES001 v7r2 y ES002 v7 narrativo ya públicos; 76/76 publicaciones comprobadas con los tres Especiales en espejo. Se cierra esta producción, se preservan los históricos retirados y se mantiene calendario regular pausado hasta devolución editorial de José.
+
 **31/12/2026 17:51 ART — ES002 v7, relato continuo de la paradoja del cumpleaños:** publicado y verificado en [Instagram](https://www.instagram.com/intellecta.knowledge/reel/DhoHz7jBirn/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7725573242500435218). Máster común 89,75 s, 235 palabras, 2.154 cuadros, QA teórico/visual/AAC 11/11 PASS, portada inicial, 10 hashtags y synthwave existente CC0. Variante 90,54 s conservada histórica sin publicar: por límite del editor MBS, se retiraron 19 cuadros exclusivamente de silencio sin alterar palabras ni velocidad. ES003 sigue en producción; calendario regular pausado.
 
 **31/12/2026 17:14 ART — ES001 v7r2, relato continuo de Marte:** máster 70,92 s, 212 palabras, QA teórico/narrativo/audiovisual PASS (9/9 bloques AAC, cero cuadros adyacentes idénticos), portada inicial exacta, synthwave existente CC0 y diez hashtags. Publicado y verificado en [Instagram](https://www.instagram.com/intellecta.knowledge/reel/DhoDuJeF_jm/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7725563648562695442). ES002/003 continúan en producción; calendario regular pausado. Ante rechazo editorial, suspender siguientes publicaciones. No duplicar.
@@ -32,7 +34,7 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 |---|---|---|---|
 | ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | v7r2 narrativo publicado en ambas redes; v6r3 retirado y archivado | [Guion](es001/v6/GUION.md), [QA](es001/v6/QA_teorica.md) |
 | ES002 | Paradoja del cumpleaños | v7 narrativo 89,75 s publicado en ambas redes; QA final PASS | [Guion y QA](es002/v6/GUION_QA_ES002_v6.md) |
-| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v8 narrativo en producción tras aprobación expresa; pendiente QA final | [Guion](es003/v7/GUION_ES003_v7.md), [QA visual](es003/v7/qa/QA_VISUAL.md) |
+| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v8 narrativo publicado en ambas redes; QA final PASS | [Guion](es003/v7/GUION_ES003_v7.md), [QA visual](es003/v7/qa/QA_VISUAL.md) |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 
