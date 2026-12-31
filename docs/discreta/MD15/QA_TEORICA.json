@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "course": "Clase 9 Álgebra de Boole: propiedades, dualidad, funciones, operadores y ejemplo f=xy+z.",
+  "sources": [
+    "MIT OCW 6.071J Lecture 15, Boolean operators, identities and truth tables https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/51c0f7cd6d79415611169e1d927d72f1_25_intro_digital.pdf#page=20",
+    "MIT 6.004 Computation Structures Logic Synthesis https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/e2cc46769d2113149671d12e86c123f1_MIT6_004s09_lec04.pdf#page=3"
+  ],
+  "checks": [
+    "absorption",
+    "both distributive identities",
+    "both De Morgan laws",
+    "XOR definition",
+    "f equals factored form",
+    "simplification",
+    "all minterm indices, 8 vertex values"
+  ],
+  "truth_table": [
+    {
+      "input": "000",
+      "f": 0
+    },
+    {
+      "input": "001",
+      "f": 1
+    },
+    {
+      "input": "010",
+      "f": 0
+    },
+    {
+      "input": "011",
+      "f": 1
+    },
+    {
+      "input": "100",
+      "f": 0
+    },
+    {
+      "input": "101",
+      "f": 1
+    },
+    {
+      "input": "110",
+      "f": 1
+    },
+    {
+      "input": "111",
+      "f": 1
+    }
+  ]
+}
