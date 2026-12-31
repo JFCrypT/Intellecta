@@ -401,9 +401,9 @@
         "CS051",
         "Álgebra y funciones booleanas"
       ],
-      "scenes": 15,
-      "frames": 48,
-      "plates": 4,
+      "scenes": 17,
+      "frames": 54,
+      "plates": 6,
       "checks": 7
     },
     {
@@ -428,9 +428,9 @@
         "CS052",
         "Formas normales, NAND/NOR y Karnaugh"
       ],
-      "scenes": 15,
-      "frames": 48,
-      "plates": 4,
+      "scenes": 16,
+      "frames": 51,
+      "plates": 5,
       "checks": 9
     },
     {
@@ -492,11 +492,12 @@
     "cycles": 18,
     "episodes": 54,
     "cheat_sheets": 18,
-    "scenes": 275,
-    "development_frames": 825,
+    "scenes": 278,
+    "development_frames": 834,
     "covers": 54,
-    "cs_plates": 73,
-    "images": 952,
-    "groups_of_checks": 114
+    "cs_plates": 76,
+    "images": 964,
+    "groups_of_checks": 114,
+    "new_v11_groups": 7
   }
 }
