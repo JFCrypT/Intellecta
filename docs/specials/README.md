@@ -1,6 +1,6 @@
 # Especiales Intellecta
 
-**MANDATO 31/12/2026 12:30 ART:** José seleccionó los tres Especiales ES001–003. Primero cerrar los 36 ciclos de rediseño y Robótica definitiva. Luego producir los tres videos preliminares íntegros Manim, sin voz ni música, con auditoría teórica y visual; presentar juntos en chat y esperar aprobación exacta. Solo después producir los tres másteres con voz, synthwave existente autorizado, subtítulos, QA audiovisual y publicar en espejo. Hoy solamente Especiales; Robótica mañana.
+**MANDATO 31/12/2026 12:30 ART:** José seleccionó los tres Especiales ES001–003. 36 ciclos de rediseño y Robótica definitiva cerrados 12:40 ART. Luego producir los tres videos preliminares íntegros Manim, sin voz ni música, con auditoría teórica y visual; presentar juntos en chat y esperar aprobación exacta. Solo después producir los tres másteres con voz, synthwave existente autorizado, subtítulos, QA audiovisual y publicar en espejo. Hoy solamente Especiales; Robótica mañana.
 
 ## Mandato y flujo
 
@@ -10,9 +10,9 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 
 | ID | Título | Estado | Propuesta / QA |
 |---|---|---|---|
-| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Seleccionado para rediseño 31/12 12:27; retirado previo, máster y QA privado intactos. Espera cierre de Robótica | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest final](mars/MANIFEST_FINAL.json), [QA final](mars/QA_FINAL_ES001.json), [recibo](mars/PUBLICACION.json) |
-| ES002 | Paradoja del cumpleaños | Seleccionado 31/12 12:27. Espera cierre de Robótica | Pendiente |
-| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | Seleccionado 31/12 12:27. Nueva explicación visual del ciclo LLM ya publicado (EP070–072/CS027); no forma parte de agentes ni RAG pendientes. Espera cierre de Robótica. | Pendiente: conectar tokenización, embeddings, atención, logits y predicción autorregresiva en visualización dinámica bajo el nuevo estándar. |
+| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Seleccionado para rediseño 31/12 12:27; retirado previo, máster y QA privado intactos. Preliminar en producción, sin audio | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest final](mars/MANIFEST_FINAL.json), [QA final](mars/QA_FINAL_ES001.json), [recibo](mars/PUBLICACION.json) |
+| ES002 | Paradoja del cumpleaños | Seleccionado 31/12 12:27. Preliminar en producción, sin audio | Pendiente |
+| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | Seleccionado 31/12 12:27. Nueva explicación visual del ciclo LLM ya publicado (EP070–072/CS027); no forma parte de agentes ni RAG pendientes. Preliminar en producción, sin audio. | Pendiente: conectar tokenización, embeddings, atención, logits y predicción autorregresiva en visualización dinámica bajo el nuevo estándar. |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 

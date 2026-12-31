@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T12:32:00-03:00",
+  "updated_art": "2026-12-31T12:40:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -46,16 +46,18 @@
         {
           "id": "EP087",
           "title": "Jacobiano y singularidades",
-          "status": "master_in_progress",
-          "qa": "theory_and_visual_pass",
+          "status": "master_qa_pass",
+          "qa": "theory_visual_audio_sync_pass",
           "approval": "approved_exact_2026-12-31T11:35:37-03:00",
-          "published": false
+          "published": false,
+          "master_sha256": "405f699b227f7fe4ab9908a61ab8a0e7c7e083a13d272653559c9f7639c95a63",
+          "master_ready": true
         },
         {
           "id": "CS032",
           "title": "Robótica",
-          "status": "preview_complete",
-          "qa": "theory_and_visual_pass",
+          "status": "ready_approved",
+          "qa": "theory_visual_pass_silent",
           "approval": "approved_exact_2026-12-31T11:35:37-03:00",
           "published": false
         }
@@ -1470,17 +1472,17 @@
   "specials": [
     {
       "id": "ES001",
-      "status": "selected_for_redesign_wait_robotica",
+      "status": "preview_in_progress",
       "publication": "not_authorized_until_visual_approval_and_final_QA"
     },
     {
       "id": "ES002",
-      "status": "selected_wait_robotica",
+      "status": "preview_in_progress",
       "publication": "not_authorized_until_visual_approval_and_final_QA"
     },
     {
       "id": "ES003",
-      "status": "selected_wait_robotica",
+      "status": "preview_in_progress",
       "publication": "not_authorized_until_visual_approval_and_final_QA"
     }
   ]

@@ -1,0 +1,32 @@
+[
+  {
+    "scene": 1,
+    "expected": "¿Por qué un brazo alineado pierde una dirección instantánea? ¡Mira la punta!",
+    "decoded_AAC_ASR": "¿Por qué un brazo alineado pierde una dirección instantánea? ¡Mira la punta!"
+  },
+  {
+    "scene": 2,
+    "expected": "El jacobiano transforma velocidades articulares en velocidad de la punta, se calcula derivando la posición.",
+    "decoded_AAC_ASR": "El jacobiano transforma velocidades articulares en velocidad de la punta, se calcula derivando la posición."
+  },
+  {
+    "scene": 3,
+    "expected": "La componente horizontal es negativa y la vertical positiva. El jacobiano da las dos velocidades.",
+    "decoded_AAC_ASR": "La componente horizontal es negativa y la vertical positiva, el jacobiano da las dos velocidades."
+  },
+  {
+    "scene": 4,
+    "expected": "Cero grados o 180 grados en el codo, en determinante vale cero y queda una sola dirección.",
+    "decoded_AAC_ASR": "cero grados o 180 grados en el codo, en determinante vale cero y queda una sola dirección"
+  },
+  {
+    "scene": 5,
+    "expected": "Elegimos un segmento dentro del alcance ideal y conservamos la rama positiva.",
+    "decoded_AAC_ASR": "Elegimos un segmento dentro del alcance ideal y conservamos la rama positiva."
+  },
+  {
+    "scene": 6,
+    "expected": "100 puntos, error en posición menor a 10 a la menos 7 metros, no es precisión física.",
+    "decoded_AAC_ASR": "100 puntos, error en posición menor a 10 a la menos 7 metros, no es precisión física."
+  }
+]

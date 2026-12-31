@@ -1,0 +1,83 @@
+1
+00:00:00,200 --> 00:00:01,615
+¿Por qué un brazo alineado
+
+2
+00:00:01,630 --> 00:00:04,000
+pierde una dirección instantánea?
+
+3
+00:00:04,650 --> 00:00:05,900
+¡Mirá la punta!
+
+4
+00:00:06,500 --> 00:00:07,935
+El jacobiano transforma
+
+5
+00:00:07,950 --> 00:00:09,215
+velocidades articulares en
+
+6
+00:00:09,230 --> 00:00:10,735
+velocidad de la punta.
+
+7
+00:00:10,750 --> 00:00:12,620
+Se calcula derivando la posición.
+
+8
+00:00:13,900 --> 00:00:15,815
+La componente horizontal es negativa
+
+9
+00:00:15,830 --> 00:00:17,575
+y la vertical positiva.
+
+10
+00:00:17,590 --> 00:00:20,020
+El jacobiano da las dos velocidades.
+
+11
+00:00:21,400 --> 00:00:23,595
+Cero grados o 180 grados
+
+12
+00:00:23,610 --> 00:00:24,895
+en el codo.
+
+13
+00:00:24,910 --> 00:00:26,515
+El determinante vale cero
+
+14
+00:00:26,530 --> 00:00:28,300
+y queda una sola dirección.
+
+15
+00:00:31,300 --> 00:00:32,595
+Elegimos un segmento
+
+16
+00:00:32,610 --> 00:00:33,895
+dentro del alcance ideal
+
+17
+00:00:33,910 --> 00:00:36,300
+y conservamos la rama positiva.
+
+18
+00:00:37,500 --> 00:00:38,580
+100 puntos.
+
+19
+00:00:38,630 --> 00:00:40,195
+Error en posición menor a
+
+20
+00:00:40,210 --> 00:00:41,940
+10⁻⁷ metros.
+
+21
+00:00:42,390 --> 00:00:43,640
+No es precisión física.

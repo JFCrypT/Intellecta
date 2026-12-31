@@ -1,0 +1,8 @@
+[
+  "¿Por qué un brazo alineado pierde una dirección instantánea? Mirá la punta.",
+  "El jacobiano transforma velocidades articulares en velocidad de la punta. Se calcula derivando la posición.",
+  "La componente horizontal es negativa y la vertical positiva. El jacobiano da las dos velocidades.",
+  "Cero grados o ciento ochenta grados en el codo. El determinante vale cero y queda una sola dirección.",
+  "Elegimos un segmento dentro del alcance ideal y conservamos la rama positiva.",
+  "Cien puntos. Error en posición menor a diez a la menos siete metros. No es precisión física."
+]

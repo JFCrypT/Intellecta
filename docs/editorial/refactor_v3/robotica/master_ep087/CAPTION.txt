@@ -1,0 +1,12 @@
+¿Por qué un brazo robótico alineado pierde una dirección de movimiento?
+
+El jacobiano relaciona las velocidades articulares con las velocidades cartesianas de la punta. En un brazo plano ideal 2R, det J = L₁ L₂ sen(q₂). Cuando q₂ es 0 o π módulo 2π, el rango cae a uno.
+
+No significa que el brazo quede inmóvil: conserva una dirección instantánea. La animación contrasta la elipse de velocidades con el estado singular y verifica numéricamente una trayectoria geométrica interior.
+
+Guardalo para repasar jacobianos, singularidades y cinemática diferencial.
+
+Música: synthwave — G_P; Night Life — HoliznaCC0. CC0 1.0.
+Voz sintética: Orpheus Rioplatense 1795.
+
+#Intellecta #Robotica #Jacobiano #Singularidades #Cinematica #RoboticaMatematica #AlgebraLineal #MatematicaAplicada #Ingenieria #Python

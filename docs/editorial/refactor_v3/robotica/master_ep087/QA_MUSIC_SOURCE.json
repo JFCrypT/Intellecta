@@ -1,0 +1,77 @@
+{
+  "status": "PASS exact source equivalence, local cut and RMS; previous CLAP verified exact SHA/cut",
+  "tracks": [
+    {
+      "title": "synthwave",
+      "author": "G_P",
+      "source": "https://opengameart.org/content/synthwave-1",
+      "license": "CC0 1.0 Universal public domain dedication",
+      "sha256": "5c36241db12e49600052588321851625a7678affebce3bd0763b0739ae789cf1",
+      "file": "gp-synthwave.mp3",
+      "start_s": 155,
+      "end_s": 179.466667,
+      "duration_s": 24.466667,
+      "min_rms_1s": 0.11964151263237,
+      "prior_exact_windows_CLAP": [
+        [
+          155,
+          0.8212089538574219
+        ],
+        [
+          165,
+          1.501652717590332
+        ],
+        [
+          169.46666666666667,
+          2.25260066986084
+        ]
+      ],
+      "historical_CLAP_min_margin": 0.8212089538574219,
+      "earlier_intervals": [
+        {
+          "title": "synthwave",
+          "ep": "ORIGINAL-EP062",
+          "start_s": 103,
+          "end_s": 151.46666666666667,
+          "status": "original published or reserved; do not overlap"
+        },
+        {
+          "title": "synthwave",
+          "ep": "HOLD-EP062",
+          "start_s": 25,
+          "end_s": 73.47,
+          "status": "hold no reutilizar"
+        }
+      ]
+    },
+    {
+      "title": "Night Life",
+      "author": "HoliznaCC0",
+      "source": "https://opengameart.org/content/retro-wave-collection",
+      "license": "CC0 1.0 Universal public domain dedication",
+      "sha256": "119b628fece763ccaf3da607d848258e6a281d6a45d0e27ac6c6841ee3022b21",
+      "file": "04 HoliznaCC0 - Night Life.mp3",
+      "start_s": 110,
+      "end_s": 130,
+      "duration_s": 20,
+      "min_rms_1s": 0.10825568437576294,
+      "prior_exact_windows_CLAP": [
+        [
+          110,
+          2.2287774085998535
+        ],
+        [
+          120,
+          0.6407270431518555
+        ]
+      ],
+      "historical_CLAP_min_margin": 0.6407270431518555,
+      "earlier_intervals": []
+    }
+  ],
+  "duration_s": 43.96666666666667,
+  "crossfade_s": 0.5,
+  "stem_sha256": "6b45f7a49e28be382be504b720dd5662ac3b9040124824a64c8e98e35306d9ca",
+  "CLAP": "laion/clap-htsat-unfused pinned rev 8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a; hash 1cd3c601bc4afe0fa87be3de4c13dd2cfadd249fac1e29acf74a9b296c3219bb; verified identical archived source/cut before environment restart; not new invocation",
+  "caveat": "No evaluación auditiva humana; CC0 local autorizado. Sin descargar música de fuentes externas."
+}
