@@ -6,7 +6,7 @@
   "approval_ART": "2026-12-31T01:22:40-03:00",
   "platforms": {
     "instagram": {
-      "status": "publicado y verificado en Meta Published y perfil público",
+      "status": "Retirado y verificado contra perfil público, 31/12 09:30 ART",
       "url": "https://www.instagram.com/intellecta.knowledge/reel/DhmaksZvaX6/",
       "content_id": "18123102164038875",
       "published_ART": "2026-12-31T01:54-03:00",
@@ -15,7 +15,7 @@
       "voice_disclosure": "caption"
     },
     "tiktok": {
-      "status": "Everyone, verificado en Studio",
+      "status": "Retirado y verificado Studio 31/12 09:30 ART",
       "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725327446987246849",
       "published_ART": "2026-12-31T01:56-03:00",
       "hashtags": 10,
@@ -40,8 +40,13 @@
     "index_sha256": "6f19004ac56247b402892d991dfae764caf670ae4f154c2b5630d452139d5f5c"
   },
   "counts": {
-    "instagram": 74,
-    "tiktok": 74
+    "instagram": 73,
+    "tiktok": 73
   },
-  "next": "Retomar planificación regular Robótica aprobada y preparar MD11–18 para aprobación conjunta; ES002 reservado sin producción."
+  "next": "Suspendido: revisar toda la estrategia de originales pendientes, Especiales y Matemática Discreta con métricas nativas separadas y benchmark de divulgadores ajenos, antes de proponer ajustes; no reactivar ni publicar hasta orden expresa.",
+  "status_actual": "Retirado por orden de José, máster privado preservado",
+  "vistas_antes_retiro": {
+    "instagram": 169,
+    "tiktok": 1
+  }
 }
