@@ -1,0 +1,59 @@
+{
+  "id": "EP053-R06",
+  "original": "EP053",
+  "title": "FEM térmico en Python",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "not_selected_independent_ranking"
+    },
+    "tiktok": {
+      "status": "published_verified",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725261612839341320",
+      "verified_ART": "2026-12-30 21:42",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; miniatura Studio cotejada",
+      "ai_label": true,
+      "caption": "¿Cómo aproximamos el campo de temperaturas de una barra usando elementos finitos? En Python ensamblamos las matrices locales y resolvemos las condiciones de borde; refinamos la malla y comparamos con la solución analítica. En este caso el error máximo entre nodos es 10 h² °C (h numérico en metros), no una regla universal. La placa final ilustra una malla, no una simulación adicional. ¿Qué pasa con el error al dividir el paso a la mitad? Guardalo para repasar.\n\nMúsica: Day Dreams — HoliznaCC0 (CC0 1.0).\n\n#Intellecta #FEM #ElementosFinitos #Python #NumPy #TransferenciaDeCalor #Ingenieria #IngenieriaMecanica #SimulacionNumerica #MatematicaAplicada"
+    }
+  },
+  "qa": {
+    "theory": "PASS cinco mallas n=2,4,8,16,32; barra 1m, k=10 W/(m K), q=800 W/m³, extremos 20°C, T=20+40x(1−x), máximo 30°C. Matriz elemental (k/h)[[1,-1],[-1,1]], carga qh/2, nodos n=4 [20,27.5,30,27.5,20]. Máximo error P1 exacto 10h²; 2.5,0.625,0.15625,0.0390625,0.009765625 °C. Ensamblaje independiente y Fraction. Fuentes MIT 2.092/2.093 L11 y NumPy ix_ y solve. Placa 2D ilustrativa sin solución.",
+    "visual": "PASS 2982 cuadros 1080x1920@30fps; 7 escenas nativas Manim, 35 muestras y tres críticas a resolución completa, sin blancos/mismatch de título. Geometría volumétrica ilustrativa de campo 1D, no simulación transitoria.",
+    "audio": "PASS 17/17 locuciones AAC tras retoma últimos fragmentos, Orpheus male, mezcla 24dB, máximo 18.75 cps.",
+    "editorial": "PASS mismo ejemplo térmico; guion con pregunta, regancho, CTA; texto distinto del anterior cotejado Studio; diez hashtags y crédito.",
+    "duration_s": 99.4,
+    "sha256": "0d3c4a09d23106be2c84a6ef8cd7f9ddea5b71bd4db6491930ae536ed9f800c2",
+    "bytes": 6147973,
+    "cover_sha256": "51891ec60b2c16a94140f7fca337287c88d9e96ce539019800911a5602b8f3e2"
+  },
+  "music": {
+    "title": "Day Dreams",
+    "author": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/retro-wave-collection",
+    "interval_s": [
+      70,
+      169.4
+    ],
+    "verified": "10/10 ventanas CLAP positivas (mín. 1.61315), corte local CC0 autorizado no solapa EP057 ni resto de usos; diagnóstico automático, no claim de escucha humana."
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 6147973,
+    "sha256": "0d3c4a09d23106be2c84a6ef8cd7f9ddea5b71bd4db6491930ae536ed9f800c2",
+    "index_count": 152,
+    "index_bytes": 110051,
+    "index_sha256": "af43aa2f262679aa6e8abce149547d37ac101add5499367e6ff8ac9a547e6d81"
+  },
+  "counts": {
+    "instagram_public": 69,
+    "tiktok_public": 69,
+    "instagram_reeditions": 6,
+    "tiktok_reeditions": 6,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "Instagram EP051-R06 Método de elementos finitos"
+}
