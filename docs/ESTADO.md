@@ -1,3 +1,5 @@
+**31/12/2026 14:22 ART:** v4 de los tres Especiales rechazadas por falta de enganche. Tres aperturas piloto v5 de ~9 s auditadas y entregadas juntas para validación de lenguaje visual cinematográfico; aún no son videos completos. No máster ni publicar. [Especiales](specials/README.md).
+
 **31/12/2026 13:53 ART:** Los tres Especiales v3 no fueron aprobados por falta de curiosidad; v4 reconstruidos alrededor de demostración inesperada y comparación controlada, QA teórica/visual PASS, entregados juntos para aprobación exacta. No máster ni publicación hasta aprobación. [Especiales](specials/README.md). Robótica lista para mañana.
 
 **31/12/2026 12:50 ART:** ES001, ES002 y ES003 preliminares silenciosos completos, QA teórica/visual PASS, entregados juntos para aprobación explícita. Másteres de Robótica 3/3 completos; no publicación regular hoy. [Especiales](specials/README.md).

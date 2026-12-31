@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checks": {
+    "p_sum_1": true,
+    "argmax_si": true,
+    "u_085_no": true,
+    "display_rounding": true,
+    "arc_fractions": true,
+    "same_distribution": true
+  },
+  "duration_s": 8.75,
+  "frames": 210,
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "audio": false,
+  "sha256": "2e5938187027556a3ddbbc2b4c535c3711684e7936d6b3ed7461f7a867eb5e57",
+  "bytes": 1020387,
+  "probabilities": [
+    0.011521983617047357,
+    0.03131999869402266,
+    0.011521983617047357,
+    0.0851365833173228,
+    0.6290749639711373,
+    0.23142448678342264
+  ],
+  "visual_qa": "PASS: 18 samples every 0.5 s, first frame and final; single continuous 3D camera movement, token packet visible on opening, yes/no by 3.5s, shared distribution by 4.5s, color/label clarity; no relevant crop or overlapping labels; no audio/publication",
+  "animations": 12,
+  "scope": "8.75s style pilot only, not complete explanation"
+}
