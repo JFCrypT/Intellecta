@@ -1,6 +1,6 @@
-# Especial Intellecta — ¿Por qué TCP/IP no funciona igual en Marte?
+# ES001 · Especial Intellecta — ¿Por qué TCP/IP no funciona igual en Marte?
 
-**Estado:** propuesta para aprobación explícita. No publicado. No pertenece a ningún ciclo. El identificador de producción definitivo se asignará sin colisionar con el calendario existente.
+**Estado:** propuesta para aprobación explícita. No publicado. No pertenece a ningún ciclo. Identificador independiente ES001, sin colisión con EP y CS.
 
 **Formato:** vertical 9:16, narrador masculino rioplatense; pista instrumental synthwave autorizada del catálogo existente, acreditada y comprobada auditivamente antes de exportar; portada = primer fotograma. Publicación original espejo IG/TikTok. Duración objetivo 75–90 s. La muestra 3D es muda y acelerada; no es la edición final.
 
