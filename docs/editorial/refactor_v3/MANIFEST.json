@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T11:23:00-03:00",
+  "updated_art": "2026-12-31T11:31:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -14,7 +14,7 @@
     "cycles": 36,
     "videos": 108,
     "cheat_sheets": 36,
-    "complete_cycles": 0
+    "complete_cycles": 2
   },
   "publication_31_12": false,
   "cycles": [
@@ -26,36 +26,37 @@
         {
           "id": "EP085",
           "title": "Cinemática directa",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "awaiting_exact_approval",
           "published": false
         },
         {
           "id": "EP086",
           "title": "Cinemática inversa",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "awaiting_exact_approval",
           "published": false
         },
         {
           "id": "EP087",
           "title": "Jacobiano y singularidades",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "awaiting_exact_approval",
           "published": false
         },
         {
           "id": "CS032",
           "title": "Robótica",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "awaiting_exact_approval",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "569a017ded833727a11d0c455c46039e03ccee9052e5a6cc7ed7e2f55a542cad"
     },
     {
       "order": 2,
@@ -104,7 +105,7 @@
         {
           "id": "EP054",
           "title": "Autovalores y autovectores: interpretación geométrica",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -112,7 +113,7 @@
         {
           "id": "EP055",
           "title": "Cálculo de autovalores y autovectores",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -120,7 +121,7 @@
         {
           "id": "EP056",
           "title": "Rotación de cónicas por autovectores",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -128,7 +129,7 @@
         {
           "id": "CS022",
           "title": "Autovalores, autovectores y rotación de cónicas",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -143,7 +144,7 @@
         {
           "id": "EP103",
           "title": "Lista y matriz de adyacencia; potencias Aᵏ",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -151,7 +152,7 @@
         {
           "id": "EP104",
           "title": "Listas y matrices de incidencia",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -159,7 +160,7 @@
         {
           "id": "EP105",
           "title": "Grafos sociales: centralidad y comunidades",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -167,7 +168,7 @@
         {
           "id": "CS038",
           "title": "Representaciones de grafos",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -182,7 +183,7 @@
         {
           "id": "EP091",
           "title": "Complejos, Euler y fasores",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -190,7 +191,7 @@
         {
           "id": "EP092",
           "title": "Figuras de Lissajous",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -198,7 +199,7 @@
         {
           "id": "EP093",
           "title": "Pulsaciones y sonificación de sensores",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -206,7 +207,7 @@
         {
           "id": "CS034",
           "title": "Señales",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -221,7 +222,7 @@
         {
           "id": "EP106",
           "title": "Grafos planares: K₄, K₅ y K₃,₃",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -229,7 +230,7 @@
         {
           "id": "EP107",
           "title": "Fórmula de Euler y teorema de Kuratowski",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -237,7 +238,7 @@
         {
           "id": "EP108",
           "title": "Número cromático y cuatro colores",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -245,7 +246,7 @@
         {
           "id": "CS039",
           "title": "Planaridad y coloración",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -260,7 +261,7 @@
         {
           "id": "EP097",
           "title": "ASK, FSK y PSK",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -268,7 +269,7 @@
         {
           "id": "EP098",
           "title": "QPSK y 16-QAM",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -276,7 +277,7 @@
         {
           "id": "EP099",
           "title": "BER: simulación con ruido",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -284,7 +285,7 @@
         {
           "id": "CS036",
           "title": "Modulaciones",
-          "status": "pending",
+          "status": "in_progress",
           "qa": "pending",
           "approval": "pending",
           "published": false
@@ -299,36 +300,37 @@
         {
           "id": "EP109",
           "title": "Grafos ponderados y costo de caminos",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP110",
           "title": "Dijkstra: relajación y distancias mínimas",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP111",
           "title": "Dijkstra: reconstrucción de una ruta",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS040",
           "title": "Dijkstra",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "0d8aed8b4a6f47e090d97cd89030312475cd07a69af6ff1becfb0d4a984c185c"
     },
     {
       "order": 9,

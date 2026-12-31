@@ -1,0 +1,50 @@
+{
+  "FK_m": [
+    0.2,
+    0.15
+  ],
+  "IK_branches_deg": [
+    [
+      0.0,
+      90.00000000000001
+    ],
+    [
+      73.73979529168804,
+      -90.00000000000001
+    ]
+  ],
+  "J_at_example": [
+    [
+      -0.15,
+      -0.15
+    ],
+    [
+      0.2,
+      9.184850993605149e-18
+    ]
+  ],
+  "tip_velocity_m_s": [
+    -0.045,
+    0.020000000000000004
+  ],
+  "singular_rank": 1,
+  "trajectory_100_samples": {
+    "1": {
+      "max_error_m": 6.938893903907228e-17,
+      "min_abs_detJ": 0.026815993362171015,
+      "max_adjacent_joint_delta_rad": 0.003949108745783344
+    },
+    "-1": {
+      "max_error_m": 7.850462293418876e-17,
+      "min_abs_detJ": 0.026815993362171015,
+      "max_adjacent_joint_delta_rad": 0.00496828101060907
+    }
+  },
+  "minimum_segment_radius_m": 0.18867962264113208,
+  "maximum_segment_radius_m": 0.2340939982143925,
+  "sources": [
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/inverse-kinematics-of-open-chains/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-3-singularities/"
+  ]
+}

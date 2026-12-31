@@ -1,0 +1,35 @@
+{
+  "tests_random_targets": 2000,
+  "random_branch_tests": 4000,
+  "max_endpoint_error_m": 1.6270432390630039e-16,
+  "boundary_checks": 100,
+  "unreachable_rejections": 8,
+  "invalid_sign_rejections": 2,
+  "target": [
+    0.2,
+    0.15
+  ],
+  "q_plus_deg": [
+    0.0,
+    90.00000000000001
+  ],
+  "q_minus_deg": [
+    73.73979529168804,
+    -90.00000000000001
+  ],
+  "fk_plus": [
+    0.19999999999999998,
+    0.15
+  ],
+  "fk_minus": [
+    0.2,
+    0.14999999999999997
+  ],
+  "radius_min_m": 0.05000000000000002,
+  "radius_max_m": 0.35,
+  "sources": [
+    "Kevin M. Lynch and Frank C. Park, Modern Robotics: Mechanics, Planning, and Control, Cambridge University Press, 2017, Chapter 6. https://modernrobotics.northwestern.edu/nu-gm-book-resource/inverse-kinematics-of-open-chains/",
+    "Original approved EP086 six review frames and source ../source/robotica.py"
+  ],
+  "status": "PASS"
+}

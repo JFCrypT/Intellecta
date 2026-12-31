@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "video": "EP087_v3_preliminar_sin_audio.mp4",
+  "sha256": "2e03879661511c01c5d769efe13db81983a7e28767c74ee53eb6b184ab69e219",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": "24/1",
+  "frames": "1058",
+  "duration": "44.083333",
+  "audio_streams": 0,
+  "decode": "PASS",
+  "review_times": [
+    0,
+    3.7,
+    12.5,
+    20.1,
+    21.6,
+    25.3,
+    27.75,
+    30.9,
+    33.5,
+    36.7,
+    42.8,
+    43.9
+  ],
+  "scene_markers": [
+    "MARK 1 0.000000 Gancho y fen\u00f3meno\n",
+    "MARK 2 6.291667 Construcci\u00f3n del Jacobiano\n",
+    "MARK 3 13.708333 Ejemplo num\u00e9rico\n",
+    "MARK 4 21.250000 Singularidad y regancho\n",
+    "MARK 5 31.208333 Trayectoria cartesiana interior\n",
+    "MARK 6 37.416667 Validaci\u00f3n geom\u00e9trica\n",
+    "MARK END 44.083333\n"
+  ]
+}

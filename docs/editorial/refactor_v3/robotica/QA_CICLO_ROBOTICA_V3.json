@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "stage": "preliminares silenciosas; no QA audiovisual final",
+  "sources": [
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/inverse-kinematics-of-open-chains/",
+    "Dossier Robótica v2.0 de referencia (contenido y ejemplos)"
+  ],
+  "q_plus_deg": [
+    0.0,
+    90.00000000000001
+  ],
+  "q_minus_deg": [
+    73.73979529168804,
+    -90.00000000000001
+  ],
+  "velocity": [
+    -0.045,
+    0.019999999999999993
+  ],
+  "trajectory_100_samples_max_m": {
+    "1": 6.938893903907228e-17,
+    "-1": 7.850462293418876e-17
+  },
+  "min_abs_detJ": {
+    "1": 0.026815993362171015,
+    "-1": 0.026815993362171015
+  },
+  "singular_rank": [
+    1,
+    1
+  ],
+  "media": [
+    {
+      "file": "ep085/EP085_v3_PRELIMINAR.mp4",
+      "sha256": "3f404424d6e1ebafddbf8fb58178f57ea58c9e55d73ba1c9207b7bd9ede6fb1a",
+      "bytes": 1818606,
+      "duration": 49.166667,
+      "frames": 1180,
+      "size": [
+        540,
+        960
+      ],
+      "fps": "24/1",
+      "decoded": "PASS"
+    },
+    {
+      "file": "ep086/EP086_preview.mp4",
+      "sha256": "b619d01171aafa0cdaf3083c95eb91ec5399cc91a00658d63a4f563d10e3bbd7",
+      "bytes": 1480293,
+      "duration": 50.75,
+      "frames": 1218,
+      "size": [
+        540,
+        960
+      ],
+      "fps": "24/1",
+      "decoded": "PASS"
+    },
+    {
+      "file": "ep087/EP087_v3_preliminar_sin_audio.mp4",
+      "sha256": "2e03879661511c01c5d769efe13db81983a7e28767c74ee53eb6b184ab69e219",
+      "bytes": 1243327,
+      "duration": 44.083333,
+      "frames": 1058,
+      "size": [
+        540,
+        960
+      ],
+      "fps": "24/1",
+      "decoded": "PASS"
+    }
+  ],
+  "cheatsheets": [
+    {
+      "file": "cs032/CS032_v3.0_01.png",
+      "sha256": "8804cdf7ab0dd895834c21ae8654bff642a72e0f218d79b60fa04fd35bd57379",
+      "bytes": 93695,
+      "resolution": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "file": "cs032/CS032_v3.0_02.png",
+      "sha256": "9a014b32bee98d7e3739138d979d4538defe1f5ed34226e3742f14efe5bd60e9",
+      "bytes": 92787,
+      "resolution": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "file": "cs032/CS032_v3.0_03.png",
+      "sha256": "30b0164d56b032c40fc1a4eb11da8bd5a5721d24f836390394c8f5b8b895e444",
+      "bytes": 116290,
+      "resolution": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "file": "cs032/CS032_v3.0_04.png",
+      "sha256": "aa6549213040ee5d1152fcfd39d6b362752a8d46e770de6d337536fcdb512a7f",
+      "bytes": 99513,
+      "resolution": [
+        1080,
+        1350
+      ]
+    }
+  ],
+  "visual_review": "Agentes y revisión de contactos por root; 3 x videos y 4 CS. No solapes materiales observados; texto y gráficos animados verificables."
+}

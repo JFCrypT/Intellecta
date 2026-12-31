@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "seed": 87,
+  "jacobian_cases": 2000,
+  "max_jacobian_abs_error_m_per_rad": 6.417244513556852e-11,
+  "max_det_abs_error": 1.9081958235744878e-17,
+  "singular_cases": 84,
+  "example_v_m_per_s": [
+    -0.045,
+    0.020000000000000004
+  ],
+  "extended_v_m_per_s": [
+    0.0,
+    0.065
+  ],
+  "folded_v_m_per_s": [
+    -5.5109105961630896e-18,
+    -0.024999999999999998
+  ],
+  "path_original_n": 100,
+  "path_max_error_m": 6.938893903907228e-17,
+  "dense_n": 1001,
+  "path_det_min": 0.026815993362171015,
+  "path_radius_range_m": [
+    0.18867962264113208,
+    0.2340939982143925
+  ],
+  "path_joint2_range_deg": [
+    97.37329262644289,
+    116.63680252967808
+  ],
+  "assumptions": "Ideal planar 2R with rotary joints, no particular joint stops, no dynamics or physical controller. q1 absolute q2 relative; angles degrees on screen, rad/s for rates. White vectors are hypothetical instantaneous velocities at each pose; tracker is an illustrative configuration sweep, not the time integration of these velocities.",
+  "references": [
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-3-singularities/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-4-manipulability/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-5-task-space-and-workspace/"
+  ]
+}

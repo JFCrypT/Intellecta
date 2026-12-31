@@ -1,0 +1,108 @@
+{
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "24/1",
+        "nb_frames": "1180"
+      }
+    ],
+    "format": {
+      "duration": "49.166667",
+      "size": "1818606"
+    }
+  },
+  "sha256": "3f404424d6e1ebafddbf8fb58178f57ea58c9e55d73ba1c9207b7bd9ede6fb1a",
+  "first_second_moving_frames": 24,
+  "contact_sheet_sample_seconds": [
+    0,
+    0.6,
+    2,
+    3.5,
+    6.7,
+    9.7,
+    12.6,
+    14.6,
+    17.6,
+    21.6,
+    24.1,
+    26.9,
+    29.8,
+    31.8,
+    34.9,
+    38.6,
+    40.7,
+    43.4,
+    46.4,
+    48.8
+  ],
+  "scene_marks": [
+    {
+      "scene": "01_HOOK",
+      "start_s": 0.0,
+      "end_s": 5.833333
+    },
+    {
+      "scene": "02_ANGULOS",
+      "start_s": 5.833333,
+      "end_s": 13.666667
+    },
+    {
+      "scene": "03_PROYECCIONES",
+      "start_s": 13.666667,
+      "end_s": 22.875
+    },
+    {
+      "scene": "04_EJEMPLO",
+      "start_s": 22.875,
+      "end_s": 30.375
+    },
+    {
+      "scene": "05_PYTHON",
+      "start_s": 30.375,
+      "end_s": 39.083333
+    },
+    {
+      "scene": "06_TRAYECTORIA",
+      "start_s": 39.083333,
+      "end_s": 49.166667
+    },
+    {
+      "scene": "FIN",
+      "start_s": 49.166667
+    }
+  ],
+  "cover_sha256": "0fa2cf8e644d8d83ac4536d7cec6434648f12c6ad1241d9cb9a9df650cd04e91",
+  "status": "PASS (preliminar visual; audio pendiente de autorización)",
+  "glyph_coverage": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "unicode_display_characters": [
+      "°",
+      "·",
+      "¿",
+      "Á",
+      "Ó",
+      "á",
+      "í",
+      "ó",
+      "π",
+      "φ",
+      "…",
+      "₁",
+      "₂",
+      "→"
+    ],
+    "missing": []
+  },
+  "all_1180_frames_ffmpeg_decode": "PASS (exit code 0)",
+  "visual_sample_review": {
+    "status": "PASS",
+    "n_samples": 20,
+    "observations": "No truncamiento de títulos, fórmulas o código en muestras; se corrigió el texto adyacente al eje y, etiquetas de ángulo/eje legibles, salida numérica coincide con ejecución, trayectoria diferenciada en rosa. Portada del cuadro cero."
+  }
+}
