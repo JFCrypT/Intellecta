@@ -1,0 +1,109 @@
+{
+  "version": "MD03 v3.0",
+  "CS039": {
+    "placas": 7,
+    "contacto": "qa/CS039_contact.jpg"
+  },
+  "videos": {
+    "EP106": {
+      "duracion": 22.791667,
+      "muestras": [
+        0,
+        1,
+        2.5,
+        4.5,
+        6.5,
+        7.85,
+        8.7,
+        9.55,
+        10.4,
+        11.25,
+        12.1,
+        12.95,
+        13.8,
+        14.65,
+        15.5,
+        16.34,
+        17.19,
+        18.04,
+        18.89,
+        19.74,
+        20.59,
+        21.44,
+        22.29
+      ],
+      "contacto": "qa/EP106_contact.jpg",
+      "sha256_contacto": "0a5e04e5693512443236a2db2c15fa7aae28d3cdd62fbeca0f1b057a1b91b644"
+    },
+    "EP107": {
+      "duracion": 26.458333,
+      "muestras": [
+        0,
+        1,
+        2.5,
+        4.5,
+        6.5,
+        8.05,
+        9.11,
+        10.16,
+        11.21,
+        12.27,
+        13.32,
+        14.37,
+        15.43,
+        16.48,
+        17.53,
+        18.59,
+        19.64,
+        20.69,
+        21.75,
+        22.8,
+        23.85,
+        24.91,
+        25.96
+      ],
+      "contacto": "qa/EP107_contact.jpg",
+      "sha256_contacto": "c8d0884c9e5213c143d9b28da19f1a56dc481c90fd88bd0f7ef69da8f42e890c"
+    },
+    "EP108": {
+      "duracion": 39.958333,
+      "muestras": [
+        0,
+        1,
+        2.5,
+        4.5,
+        6.5,
+        8.8,
+        10.61,
+        12.41,
+        14.21,
+        16.02,
+        17.82,
+        19.62,
+        21.43,
+        23.23,
+        25.03,
+        26.84,
+        28.64,
+        30.44,
+        32.25,
+        34.05,
+        35.85,
+        37.66,
+        39.46
+      ],
+      "contacto": "qa/EP108_contact.jpg",
+      "sha256_contacto": "e2508f54f59afc484bbc558674f34ad3cbd99ca5aceb74cb3720e3b635b4ba58"
+    }
+  },
+  "estado": "PASS visual de preliminares silenciosas",
+  "muestras_totales_video": 69,
+  "observaciones": [
+    "K4: cruce marcado, arista exterior y seis aristas sin cruce; la proyección de tetraedro es ilustrativa",
+    "Q3: etiquetas R1–R6 y cara exterior verificadas",
+    "Subdivisión v1–v2 y aplicación v1–u1 en K3,3 claramente separadas",
+    "G1/G2: coloraciones, conflicto a–j y cuarto color visibles; números/grafos correctos",
+    "Mapa: Natural Earth redibujo original, 13 regiones, etiquetas abreviadas y contraste; 25 adyacencias verificadas",
+    "CS039: siete PNG completos, sin recortes ni caracteres sustituidos visibles en inspección"
+  ]
+}

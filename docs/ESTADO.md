@@ -1,3 +1,5 @@
+**31/12/2026 11:38 ART:** avance refactor v3: 8/36 ciclos (24 videos preliminares y 8 CS), QA teórica/visual PASS, Robótica exacta aprobada 11:35:37 ART y máster en curso; siete ciclos restantes de este lote requieren aprobación exacta. Publicación pausada. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md).
+
 # Estado operativo de Intellecta
 
 **31/12/2026 11:28 ART — Robótica v3 y MD04 completos en previsualización y QA teórica/visual:** Robótica (EP085–087/CS032) 3 preliminares completas y 4 láminas, 3.456 fotogramas decodificados sin error, nuevo dossier entregado para aprobación expresa de versiones. MD04 EP109–111/CS040 con grafo EXACTO de cátedra 7 vértices, 11 aristas, 11 relajaciones, 49 celdas L/P, 18 caminos simples; ruta 1→2→5→3→4→7 costo48. Ambos ciclos cuentan como refactor visual completo, no publicado ni aprobado automáticamente. 2/36 completos; MD01, Autovalores, MD02, Señales, MD03 y Comunicaciones en curso. Archivo y QA verificados. No publicar hoy; máster de Robótica sujeto a aprobación exacta.

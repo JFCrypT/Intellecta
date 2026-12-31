@@ -1,0 +1,85 @@
+{
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "24/1",
+        "nb_frames": "1026"
+      }
+    ],
+    "format": {
+      "duration": "42.750000",
+      "size": "1088591"
+    }
+  },
+  "scene_marks": [
+    {
+      "scene": "01_HOOK_PULSACIONES",
+      "start_s": 0.0,
+      "end_s": 6.166667
+    },
+    {
+      "scene": "02_PRODUCTO",
+      "start_s": 6.166667,
+      "end_s": 14.291667
+    },
+    {
+      "scene": "03_MAPEO",
+      "start_s": 14.291667,
+      "end_s": 21.541667
+    },
+    {
+      "scene": "04_FASE_ACUMULADA",
+      "start_s": 21.541667,
+      "end_s": 27.875
+    },
+    {
+      "scene": "05_PYTHON",
+      "start_s": 27.875,
+      "end_s": 35.333333
+    },
+    {
+      "scene": "06_LIMITES",
+      "start_s": 35.333333,
+      "end_s": 42.75
+    },
+    {
+      "scene": "FIN",
+      "start_s": 42.75
+    }
+  ],
+  "sha256": "8cebe6fb690943aa3c3145ae20798734e9f962747f41df484b8c2c59415b07b9",
+  "cover_sha256": "6eda535ec5e83c8c5455ff098a2744e1317872bba4b1fb49e0f1178d69c64033",
+  "first_second_transitions_over_0.1_delta": 22,
+  "visual_samples_s": [
+    0,
+    0.6,
+    0.6166667000000001,
+    2.4666668000000005,
+    2.5,
+    5.24166695,
+    6.979167,
+    9.416667,
+    13.072917,
+    15.016667,
+    17.191667000000002,
+    20.454166999999998,
+    22.1750003,
+    24.0750002,
+    26.92500005,
+    28.6208333,
+    30.8583332,
+    34.21458305,
+    36.074999700000006,
+    38.2999998,
+    41.63749995
+  ],
+  "all_frames_decoded": "PASS",
+  "review": "PASS (preliminar visual silenciosa, sin publicación)",
+  "manual_visual_review": "21 muestras revisadas; primera muestra de traza visible ya al abrir; envolvente y picos correctos, gráfica T→f, ventanas de las 8000 muestras, código y limitación explícita. Las cifras de ventanas se rotulan como aproximadas y no audio real."
+}

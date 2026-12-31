@@ -1,0 +1,183 @@
+{
+  "monte_carlo_exact": true,
+  "seed": 20261227,
+  "symbols_each_scheme_db": 200000,
+  "rows": [
+    {
+      "k": 2,
+      "db": 0,
+      "errors": 31228,
+      "bits": 400000,
+      "ber": 0.07807
+    },
+    {
+      "k": 2,
+      "db": 2,
+      "errors": 14998,
+      "bits": 400000,
+      "ber": 0.037495
+    },
+    {
+      "k": 2,
+      "db": 4,
+      "errors": 4966,
+      "bits": 400000,
+      "ber": 0.012415
+    },
+    {
+      "k": 2,
+      "db": 6,
+      "errors": 992,
+      "bits": 400000,
+      "ber": 0.00248
+    },
+    {
+      "k": 2,
+      "db": 8,
+      "errors": 80,
+      "bits": 400000,
+      "ber": 0.0002
+    },
+    {
+      "k": 4,
+      "db": 0,
+      "errors": 112676,
+      "bits": 800000,
+      "ber": 0.140845
+    },
+    {
+      "k": 4,
+      "db": 2,
+      "errors": 78212,
+      "bits": 800000,
+      "ber": 0.097765
+    },
+    {
+      "k": 4,
+      "db": 4,
+      "errors": 46564,
+      "bits": 800000,
+      "ber": 0.058205
+    },
+    {
+      "k": 4,
+      "db": 6,
+      "errors": 22398,
+      "bits": 800000,
+      "ber": 0.0279975
+    },
+    {
+      "k": 4,
+      "db": 8,
+      "errors": 7464,
+      "bits": 800000,
+      "ber": 0.00933
+    }
+  ],
+  "closed_form_independent_gaussian_partition_checks": [
+    {
+      "k": 2,
+      "db": 0,
+      "theory": 0.07864960352514258,
+      "independent": 0.0786496035251426,
+      "monte_carlo": 0.07807,
+      "z_approx": -1.3617592421486295
+    },
+    {
+      "k": 2,
+      "db": 2,
+      "theory": 0.03750612835892598,
+      "independent": 0.03750612835892597,
+      "monte_carlo": 0.037495,
+      "z_approx": -0.037043414908593045
+    },
+    {
+      "k": 2,
+      "db": 4,
+      "theory": 0.012500818040737566,
+      "independent": 0.012500818040737549,
+      "monte_carlo": 0.012415,
+      "z_approx": -0.48850723672061586
+    },
+    {
+      "k": 2,
+      "db": 6,
+      "theory": 0.002388290780932807,
+      "independent": 0.002388290780932819,
+      "monte_carlo": 0.00248,
+      "z_approx": 1.1882795440199896
+    },
+    {
+      "k": 2,
+      "db": 8,
+      "theory": 0.00019090777407599314,
+      "independent": 0.00019090777407601827,
+      "monte_carlo": 0.0002,
+      "z_approx": 0.4162266334180143
+    },
+    {
+      "k": 4,
+      "db": 0,
+      "theory": 0.14098163506684164,
+      "independent": 0.14098163506684158,
+      "monte_carlo": 0.140845,
+      "z_approx": -0.35117587337517303
+    },
+    {
+      "k": 4,
+      "db": 2,
+      "theory": 0.09774185373748694,
+      "independent": 0.09774185373748696,
+      "monte_carlo": 0.097765,
+      "z_approx": 0.06971402794715402
+    },
+    {
+      "k": 4,
+      "db": 4,
+      "theory": 0.058623737283404406,
+      "independent": 0.058623737283404385,
+      "monte_carlo": 0.058205,
+      "z_approx": -1.5942934153696477
+    },
+    {
+      "k": 4,
+      "db": 6,
+      "theory": 0.027871327845150284,
+      "independent": 0.02787132784515025,
+      "monte_carlo": 0.0279975,
+      "z_approx": 0.6855952620007321
+    },
+    {
+      "k": 4,
+      "db": 8,
+      "theory": 0.009247213741474417,
+      "independent": 0.009247213741474412,
+      "monte_carlo": 0.00933,
+      "z_approx": 0.7735976639584796
+    }
+  ],
+  "EP097_waveforms": "1011, 4 kHz ASK OOK 1/0 and BPSK 0/pi; FSK 2/4 kHz; Ts=1 ms; 2\u00d7f zero crossings.",
+  "EP098": "I/Q Gray nearest-neighbor Hamming 1, Es=1 and dmin sqrt2 vs 2/sqrt10; rate test 1 Mbaud.",
+  "EP099_sample_checks": {
+    "2": {
+      "first_128_symbols": 128,
+      "actual_symbol_errors": 1,
+      "N0": 0.125594321575479,
+      "axis_sigma": 0.2505936168136361
+    },
+    "4": {
+      "first_128_symbols": 128,
+      "actual_symbol_errors": 15,
+      "N0": 0.0627971607877395,
+      "axis_sigma": 0.17719644577098534
+    }
+  },
+  "sources": [
+    "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/6fb1d88aaf5f8d2e9e7655158d1c4408_MIT6_02F12_chap10.pdf",
+    "https://www.mathworks.com/help/comm/ug/analytical-expressions-used-in-berawgn-function-and-bit-error-rate-analysis-app.html",
+    "https://www.mathworks.com/help/comm/ug/mathematical-expressions-and-notations-used-in-ber-analysis.html",
+    "https://www.mathworks.com/help/comm/ug/examine-16-qam-using-matlab.html",
+    "https://www.mathworks.com/help/comm/ref/bpskmodulatorbaseband.html"
+  ],
+  "status": "PASS"
+}

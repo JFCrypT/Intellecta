@@ -1,0 +1,119 @@
+{
+  "EP097": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "24/1",
+        "duration": "41.666667",
+        "nb_frames": "1000"
+      }
+    ],
+    "sample_times_s": [
+      0,
+      2.35,
+      5.17,
+      8.51,
+      11.67,
+      15.24,
+      18.58,
+      22.2,
+      25.54,
+      29.16,
+      32.5,
+      36.67,
+      40.67
+    ],
+    "scene_boundaries_s": [
+      0,
+      5.875,
+      12.458,
+      19.417,
+      26.375,
+      33.333,
+      41.667
+    ],
+    "ffmpeg_decode": "PASS"
+  },
+  "EP098": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "24/1",
+        "duration": "40.458333",
+        "nb_frames": "971"
+      }
+    ],
+    "sample_times_s": [
+      0,
+      2.27,
+      4.99,
+      8.42,
+      11.72,
+      15.04,
+      18.04,
+      21.89,
+      25.61,
+      29.26,
+      32.52,
+      36.18,
+      39.6
+    ],
+    "scene_boundaries_s": [
+      0,
+      5.667,
+      12.542,
+      18.792,
+      26.542,
+      33.333,
+      40.458
+    ],
+    "ffmpeg_decode": "PASS"
+  },
+  "EP099": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "24/1",
+        "duration": "39.458333",
+        "nb_frames": "947"
+      }
+    ],
+    "sample_times_s": [
+      0,
+      2.25,
+      4.95,
+      7.91,
+      10.65,
+      13.73,
+      16.61,
+      19.57,
+      22.25,
+      25.87,
+      29.41,
+      33.96,
+      38.36
+    ],
+    "scene_boundaries_s": [
+      0,
+      5.625,
+      11.333,
+      17.333,
+      22.917,
+      30.292,
+      39.458
+    ],
+    "ffmpeg_decode": "PASS"
+  }
+}

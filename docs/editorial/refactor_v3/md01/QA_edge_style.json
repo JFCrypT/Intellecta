@@ -1,0 +1,32 @@
+{
+  "simple": {
+    "edge_paths": 13,
+    "states_checked_per_path": 5,
+    "zero_fill": "PASS"
+  },
+  "multi": {
+    "edge_paths": 12,
+    "states_checked_per_path": 5,
+    "zero_fill": "PASS"
+  },
+  "walk": {
+    "edge_paths": 11,
+    "states_checked_per_path": 5,
+    "zero_fill": "PASS"
+  },
+  "direct": {
+    "edge_paths": 9,
+    "states_checked_per_path": 5,
+    "zero_fill": "PASS"
+  },
+  "euler": {
+    "edge_paths": 6,
+    "states_checked_per_path": 5,
+    "zero_fill": "PASS"
+  },
+  "ham": {
+    "edge_paths": 30,
+    "states_checked_per_path": 5,
+    "zero_fill": "PASS"
+  }
+}

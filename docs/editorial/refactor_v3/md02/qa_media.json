@@ -1,0 +1,41 @@
+{
+  "EP103": {
+    "duration_s": 35.208333,
+    "decoded_frames": 845,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.5627962085308057,
+    "motion_mae_p95": 0.5696004247975557,
+    "size_bytes": 2979972
+  },
+  "EP104": {
+    "duration_s": 28.291667,
+    "decoded_frames": 679,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.46607669616519176,
+    "motion_mae_p95": 0.6612571352714719,
+    "size_bytes": 2660589
+  },
+  "EP105": {
+    "duration_s": 38.416667,
+    "decoded_frames": 922,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.507057546145494,
+    "motion_mae_p95": 0.436399840700916,
+    "size_bytes": 2635414
+  }
+}

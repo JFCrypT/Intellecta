@@ -1,0 +1,406 @@
+{
+  "estado": "PASS teórico, fidelidad de ejemplos concretos y decodificación; las demostraciones de teoremas generales se fundamentan en fuentes, no en las muestras.",
+  "version": "MD03 v3.0",
+  "files": {
+    "videos/EP106.mp4": {
+      "sha256": "d54630c987f56f63699b6200406174b8de75cc3595301963b4c2a2b041217779",
+      "bytes": 1012616,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "547"
+          }
+        ],
+        "format": {
+          "duration": "22.791667",
+          "size": "1012616"
+        }
+      },
+      "decode": "PASS"
+    },
+    "videos/EP107.mp4": {
+      "sha256": "cd9efbf28a97fed3e532961d10465155e791d8b261c1292cc850cd6c017e76db",
+      "bytes": 1035007,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "635"
+          }
+        ],
+        "format": {
+          "duration": "26.458333",
+          "size": "1035007"
+        }
+      },
+      "decode": "PASS"
+    },
+    "videos/EP108.mp4": {
+      "sha256": "25e0cd8373041f892c9f4a1027593e2edd0a8a6f0e5ea8cccfbbe6e1b4a4f490",
+      "bytes": 2094171,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "959"
+          }
+        ],
+        "format": {
+          "duration": "39.958333",
+          "size": "2094171"
+        }
+      },
+      "decode": "PASS"
+    },
+    "CS039/CS039_01.png": {
+      "sha256": "c0dee12287bf79a461fc138f5dc36afa8b762c07d30a337d17583a5bcbf9ddb4",
+      "bytes": 75774,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS039/CS039_02.png": {
+      "sha256": "bf928c153f48306be8f7b932916c80cdf04b69c5c050e587aa4c2c8fdde8850a",
+      "bytes": 82966,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS039/CS039_03.png": {
+      "sha256": "feebec44036c9289c76cd6eb42dc4a0840b2bf6521e3a86b9149512a551d46cb",
+      "bytes": 89795,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS039/CS039_04.png": {
+      "sha256": "a7a7930822ba569b3b00ef5de63fb1f5db7fc0449afd1d838b022615cdcac16c",
+      "bytes": 89913,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS039/CS039_05.png": {
+      "sha256": "4559fa3e122d008870785181cf3e5d5e085abb4761d8f0b8ae92115eb94ad98d",
+      "bytes": 76229,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS039/CS039_06.png": {
+      "sha256": "a10d517087239ce28edd4a1e5695c2ae4cef939f8d8661843628dd846aa2a617",
+      "bytes": 82690,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS039/CS039_07.png": {
+      "sha256": "dff794c2cfc04637b0e99fb8ebc605d66ef2fc6116c5097a94c05d060886c5e2",
+      "bytes": 102990,
+      "size": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "md03_models.py": {
+      "sha256": "03538d0b8fa7a82510dd846d68562f551e04d8fee5344c20bb68427c3ea68c08",
+      "bytes": 3145
+    },
+    "md03_scenes.py": {
+      "sha256": "b148c132d46fe32eb9e657881ac68d31032b3e9d4829bf27c5d096b285f2a716",
+      "bytes": 17432
+    },
+    "cs039.py": {
+      "sha256": "087767c2293a0af88b1f2a062867b865222758b062cf3564c8760eb0f36261e2",
+      "bytes": 9287
+    },
+    "qa_md03_v3.py": {
+      "sha256": "72ae858e666a368a66b8ef2136581f9461e32e9263c77e8503a25a60be2f0f11",
+      "bytes": 10387
+    },
+    "south_america_class_regions.json": {
+      "sha256": "562d08c73ca1609371db51971bfa010594db81439899caff4a18a0c491d403e6",
+      "bytes": 21537
+    }
+  },
+  "fuentes": [
+    {
+      "material": "Clase 2 (privado)",
+      "paginas": "26–40: K4/K5/K3,3 y Q3, cotas, Kuratowski, subdivisión",
+      "sha256": "7866cca6cc0358c3642f46d8aac585ffbcad412c822a41f10cfbfa9ccf7a06bf"
+    },
+    {
+      "material": "Clase 4 (privado)",
+      "paginas": "4–20: mapa continental, K7, reglas, G1/G2 y cuatro colores",
+      "sha256": "6cab1642214fa6ce9a8ad887a9ead50fa8f1c9d548c56a36d1cf41ae7c12d4ec"
+    },
+    {
+      "fuente": "Diestel, Graph Theory, 6a ed., cap.4 §4.2 y §4.4",
+      "url": "https://www.math.uni-hamburg.de/home/diestel/books/graph.theory/preview/Ch4.pdf"
+    },
+    {
+      "fuente": "Diestel, Graph Theory, cap.5 §5.1",
+      "url": "https://www.math.uni-hamburg.de/home/diestel/books/graph.theory/preview/Ch5.pdf"
+    },
+    {
+      "fuente": "MIT OCW Mathematics for Computer Science, 2015, cap.12 Euler and planar graphs",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf"
+    },
+    {
+      "fuente": "MIT OCW 6.1200J, Lecture 11 Graphs and Coloring",
+      "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/mit6_1200j_s24_lec11.pdf"
+    },
+    {
+      "fuente": "Robertson, Sanders, Seymour y Thomas, The Four-Colour Theorem, JCTB 70 (1997)",
+      "url": "https://thomas.math.gatech.edu/PAP/fc.pdf"
+    },
+    {
+      "fuente": "Natural Earth 1:110m Admin 0 map units, dominio público; modelo continental de 13 regiones, no cartografía oficial",
+      "url": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/",
+      "licencia": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "data": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_map_units.geojson",
+      "sha256_original_geojson": "718ac51d68ed2bf5de4f563fff2e2e045db706c1d3222805f3e317140a64213b"
+    }
+  ],
+  "verificaciones": {
+    "grafo": {
+      "K4": {
+        "vertices": 4,
+        "aristas": 6,
+        "planar": true
+      },
+      "K5": {
+        "vertices": 5,
+        "aristas": 10,
+        "planar": false
+      },
+      "K33": {
+        "vertices": 6,
+        "aristas": 9,
+        "planar": false
+      },
+      "Q3": {
+        "vertices": 8,
+        "aristas": 12,
+        "planar": true
+      },
+      "G1": {
+        "vertices": 8,
+        "aristas": 14,
+        "planar": true
+      },
+      "G2": {
+        "vertices": 10,
+        "aristas": 16,
+        "planar": true
+      },
+      "Map": {
+        "vertices": 13,
+        "aristas": 25,
+        "planar": true
+      },
+      "C5": {
+        "vertices": 5,
+        "aristas": 5,
+        "planar": true
+      },
+      "K7": {
+        "vertices": 7,
+        "aristas": 21,
+        "planar": false
+      }
+    },
+    "K4": {
+      "cruces_iniciales": 1,
+      "cruces_dibujo_final": 0
+    },
+    "Q3": {
+      "faces": 6,
+      "face_sides": 24,
+      "each_edge_two_sides": true
+    },
+    "K4 Euler": {
+      "faces": 4,
+      "face_sides": 12,
+      "each_edge_two_sides": true
+    },
+    "K33 subdividido": {
+      "w1_grado": 2,
+      "no_planar": true,
+      "supresion_w1_recupera_K33": true
+    },
+    "chromatic": {
+      "C5": {
+        "chi": 3,
+        "backtracking_calls_lower": 9,
+        "backtracking_calls_witness": 6,
+        "witness": {
+          "1": 1,
+          "2": 2,
+          "3": 1,
+          "4": 2,
+          "5": 3
+        }
+      },
+      "K4": {
+        "chi": 4,
+        "backtracking_calls_lower": 16,
+        "backtracking_calls_witness": 5,
+        "witness": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4
+        }
+      },
+      "K7": {
+        "chi": 7,
+        "backtracking_calls_lower": 1957,
+        "backtracking_calls_witness": 8,
+        "witness": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 7
+        }
+      },
+      "G1": {
+        "chi": 4,
+        "backtracking_calls_lower": 16,
+        "backtracking_calls_witness": 9,
+        "witness": {
+          "a": 1,
+          "c": 2,
+          "e": 3,
+          "g": 4,
+          "b": 3,
+          "d": 1,
+          "f": 1,
+          "h": 2
+        }
+      },
+      "G2": {
+        "chi": 4,
+        "backtracking_calls_lower": 190,
+        "backtracking_calls_witness": 11,
+        "witness": {
+          "d": 1,
+          "g": 1,
+          "a": 1,
+          "b": 2,
+          "c": 3,
+          "e": 2,
+          "f": 3,
+          "h": 2,
+          "i": 3,
+          "j": 4
+        }
+      },
+      "Map": {
+        "chi": 4,
+        "backtracking_calls_lower": 46,
+        "backtracking_calls_witness": 14,
+        "witness": {
+          "BRA": 1,
+          "ARG": 2,
+          "BOL": 3,
+          "PER": 2,
+          "COL": 3,
+          "CHL": 1,
+          "GUY": 2,
+          "PRY": 4,
+          "SUR": 3,
+          "VEN": 4,
+          "ECU": 1,
+          "GUF": 2,
+          "URY": 3
+        }
+      }
+    },
+    "G2_intento_3": {
+      "conflicto_unico": [
+        "a",
+        "j"
+      ],
+      "asignacion_4_valida": {
+        "d": 1,
+        "g": 1,
+        "e": 2,
+        "f": 3,
+        "b": 2,
+        "c": 3,
+        "h": 2,
+        "i": 3,
+        "a": 1,
+        "j": 4
+      }
+    },
+    "map": {
+      "regiones": 13,
+      "fronteras_comunes": 25,
+      "coinciden_con_modelo": true,
+      "cruces_no_incidentes_muestreados": 0,
+      "coloracion_exacta_particion_clase": {
+        "VEN": 1,
+        "GUF": 1,
+        "PER": 1,
+        "ARG": 1,
+        "COL": 2,
+        "SUR": 2,
+        "BOL": 2,
+        "URY": 2,
+        "BRA": 3,
+        "CHL": 3,
+        "ECU": 4,
+        "GUY": 4,
+        "PRY": 4
+      }
+    },
+    "referencia_Cn_Wn": {
+      "n_verificados": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "resultados": "PASS"
+    }
+  }
+}
