@@ -1,0 +1,59 @@
+{
+  "id": "EP035-R05",
+  "original": "EP035",
+  "title": "Problema de los tres cuerpos 3D",
+  "version": "R05",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "published_verified",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/Dhl5fONvGI5/",
+      "verified_ART": "2026-12-30 21:06",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; cuadrícula perfil cotejada",
+      "ai_label": true,
+      "caption": "¿Qué ocurre si apenas modificamos las condiciones iniciales de tres masas que se atraen gravitatoriamente? La simulación en tres dimensiones compara dos sistemas con la misma ley de Newton y mide la diferencia entre sus trayectorias. El ejemplo muestra sensibilidad a las condiciones iniciales, no constituye una prueba general de caos. La órbita periódica en forma de ocho es un caso particular. ¿Qué te sorprende más: la separación o la órbita periódica? Guardalo para repasar.\n\nMúsica: Arion — congusbongus (CC0 1.0).\n\n#Intellecta #Matemáticas #Física #TresCuerpos #Gravitación #MecánicaClásica #SistemasDinámicos #Caos #SimulaciónNumérica #Manim"
+    },
+    "tiktok": {
+      "status": "not_selected_independent_ranking"
+    }
+  },
+  "qa": {
+    "theory": "PASS 1201 muestras independientes RK45 vs DOP853, G=m_i=1, desplazamiento ±10^-4, D0=0.000141421356, D24=0.331071769, cociente 2341.03093; errores máximos A 1.69e-8 B 2.58e-8, energía relativa 2.19e-11/2.98e-11, rango espacial y variaciones z reales. Ejemplo no prueba caos general. Órbita circular y ocho casos particulares planos. MIT 16.346 y Chenciner–Montgomery Annals of Math 152 (2000).",
+    "visual": "PASS 3018 cuadros 1080x1920@30fps; 8 escenas genuinas de Manim, movimiento XYZ real, plano de referencia y altura, 40 muestras y tres críticas a resolución completa, sin discrepancias de título ni blancos. Exacto R05 aprobado.",
+    "audio": "PASS 19/19 locuciones AAC tras retoma de cue14, Orpheus male, mezcla 24 dB, máximo 18.35294 cps.",
+    "editorial": "PASS mismo tema, nuevo ejemplo espacial aprobado por José, guion con pregunta y regancho, CTA, diez hashtags y crédito.",
+    "duration_s": 100.6,
+    "sha256": "4ecb9dffc5dffebcc3dd5eb909abf160de2bcf31c41d902150e741a4e0bf2d4b",
+    "bytes": 5865448,
+    "cover_sha256": "690339fe7fc67996a08c5d768cbb0803175d25ed816e951f823fd237dfd54b23"
+  },
+  "music": {
+    "title": "Arion",
+    "author": "congusbongus",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/arion",
+    "interval_s": [
+      115,
+      215.6
+    ],
+    "verified": "11/11 ventanas CLAP positive (mín. 2.28055), corte local CC0 autorizado sin solapamiento, diagnóstico automático; no claim de escucha humana"
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 5865448,
+    "sha256": "4ecb9dffc5dffebcc3dd5eb909abf160de2bcf31c41d902150e741a4e0bf2d4b",
+    "index_count": 151,
+    "index_bytes": 108214,
+    "index_sha256": "68781d48c09c79b395fa9672985e4b89118a0af1c64e17051142d5319b977608"
+  },
+  "counts": {
+    "instagram_public": 69,
+    "tiktok_public": 68,
+    "instagram_reeditions": 6,
+    "tiktok_reeditions": 5,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "TikTok EP053-R06 FEM térmico"
+}
