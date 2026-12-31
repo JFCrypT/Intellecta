@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "course": "Clase 10 Funciones booleanas y circuitos lógicos: formas normales y completitud funcional NAND/NOR. Corrección: FNC es PRODUCTO de disyunciones. Karnaugh como extensión verificada con MIT.",
+  "sources": [
+    "MIT 6.004 Combinational logic worksheet https://live.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/a6ebd5243315913900601c535cdb7a52_combinational_worksheet.pdf#page=1",
+    "MIT 6.111 Combinational logic (Karnaugh, gates) https://ocw.mit.edu/courses/6-111-introductory-digital-systems-laboratory-spring-2006/340fab3bd54502c96ef177100c99b0f8_l2_combi_logic.pdf#page=9"
+  ],
+  "checks": [
+    "SOP canonical",
+    "POS canonical",
+    "NAND network",
+    "NAND NOT AND OR",
+    "NOR NOT OR AND",
+    "edge-wrap function",
+    "CAS SOP equivalence",
+    "CAS POS equivalence",
+    "Gray cycle including wrap"
+  ]
+}
