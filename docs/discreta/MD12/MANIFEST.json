@@ -1,0 +1,272 @@
+{
+  "cycle": "MD12",
+  "episodes": {
+    "EP133": {
+      "video_sha256": "36ea3a8f93dcf063ef3c60761038adcfa641a528eea17220ea1a536f06e156bd",
+      "frames": 211,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Permutación con clave",
+          "frames": [
+            11,
+            29,
+            50
+          ],
+          "hashes": [
+            "47833bdff05981efbd812be049abdc81ccb9f5da5f7be372e22afeba4360aa02",
+            "5c3fe9aff2bdb5856134708fee1e539e3574f5f898c9b4d16d51dde5f9228ca8",
+            "5c75b3040d0b89d5d7742349e8311a6d8cfa6467f8d71fa560c41933246e83a4"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Una clave, distintos bloques",
+          "frames": [
+            65,
+            78,
+            95
+          ],
+          "hashes": [
+            "d4d3a1ec48359e73ceb926c6c414b07d6eb32eb18b60c170d2352428aefb051b",
+            "0088399a2cc821f846fb3a3bde53b6cdce34a6d39df434dd9e7209784cabe1ef",
+            "f080ca02afefb3bd88ccceae7d481a1b6a3ea069a802c025fb8719b32a0c1b49"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Flujo de claves",
+          "frames": [
+            108,
+            123,
+            140
+          ],
+          "hashes": [
+            "0efaaa6cdfe75fb4d81081bb24bc20831500f6b07f55b378437928df30f8bcc3",
+            "3afc83718dfbd0247268da5872b46e2c2030a08108b38968dbe729c870c992f2",
+            "85e656ea570395a4e5f2014e111648244500c36b8c67b7e2fb3654bb8e93245f"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Bloque también puede crear flujo",
+          "frames": [
+            152,
+            162,
+            175
+          ],
+          "hashes": [
+            "39d15caa8b91dbf9ac9f41262d8d7331505385b2b86ef3edeed43b6bb870211b",
+            "b84847b91959e9ef4a1e437fd7f28f8c4dba8c41c7ecc61744a95fc4b3750997",
+            "3f4affecfa84076df5648129052fc2bb91cbb906df9015c68c4ea85af78e0187"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Confidencialidad e integridad",
+          "frames": [
+            185,
+            195,
+            208
+          ],
+          "hashes": [
+            "214aba1cd8a23213d6225ac3fe82be37aab6faa77ce826a440be3a8a95a3b0e6",
+            "eb628158f6324d3653030be151ec2fc5f181fd71f1132cb646c676f32a3527e6",
+            "426cd4e1a7c4e9d65d8939e1e4966830af0abcd8d5f4e3c1975c6f489e70a354"
+          ]
+        }
+      ],
+      "hook": "¿Por qué AES siempre transforma bloques de 128 bits, pero un cifrador de flujo no?",
+      "question": "¿Cuál es la diferencia entre bloque y flujo?",
+      "rehook": "Dos bloques iguales revelan un patrón si usamos el modo equivocado.",
+      "cover_sha256": "93b0208570050f852aab5930922093db0508708bdfcd058ec7b65daa70aa96e1"
+    },
+    "EP134": {
+      "video_sha256": "7ec6fc0ebf99e2341828bc55ca772e4abd768dc85fde1c3fb93ee31c41e8a28e",
+      "frames": 270,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "XOR bit a bit",
+          "frames": [
+            12,
+            32,
+            55
+          ],
+          "hashes": [
+            "407b0106d0961ce5a4651efd9e6cf1b4840b4982d1f7e63bc41af68c963c1c35",
+            "050c3821603d99b40c2edcbd2aaf604c391d2561bf3564c366c630f48d3adbf0",
+            "b3f85d3585a69217edb65e76f24311bc6c12bbc08399919390e34da81a86c562"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Cifrado hexadecimal",
+          "frames": [
+            73,
+            93,
+            116
+          ],
+          "hashes": [
+            "d95c86522f1a041e44b384a3f48063305b37dfa532a2e00f83202d983f0892dd",
+            "c502ffcc5e7200d5d0473197b5c81e416419cfc1bed7e45e22b767606f0bc96c",
+            "003aed18ae3a08c61c9f6c0cf898d432b64cf38fa697056722245923c3387818"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Descifrado",
+          "frames": [
+            134,
+            154,
+            177
+          ],
+          "hashes": [
+            "1d3f6eded2862e661c1096ac96aa7a61bfe3cbf67d510c7f567313932b553953",
+            "cb936a198b2c1c7ee88f47a46afb38405e360aad8be58ad31ba9bdc3e56e86e5",
+            "0e9cadf5405a0aec8aa56483cd92bac1419dac333c66a966fa3f97e63bd49d2d"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Secreto perfecto de Shannon",
+          "frames": [
+            193,
+            208,
+            226
+          ],
+          "hashes": [
+            "93189472ac5047ff1630ca1b13f583073128f3a8bd962b6e433d1a308d070e24",
+            "c459d89905f89ad916edbadbac57b61b48c616cbb9e9552ce5d909fc066bc496",
+            "67c1e6dcd163b3347bc1595b5cb3784db99c83d5dfd8db53645be8f4794522ac"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Reusar la clave filtra datos",
+          "frames": [
+            239,
+            251,
+            266
+          ],
+          "hashes": [
+            "99a1de8153268513ef9f30f205ab2440dcd0847cf01cc26476eacfd99ff3067f",
+            "945031162b0d39242ba47e7a46a3efeebbed7d9a98cbd8e69fa2589c05eb8ce4",
+            "ded11eaacd97ae1c75607c1a0e321f753a34fa29a6e17be20b151038a0879e0c"
+          ]
+        }
+      ],
+      "hook": "¿Puede un criptograma no revelar absolutamente nada del mensaje?",
+      "question": "¿En qué condiciones XOR brinda secreto perfecto?",
+      "rehook": "Repetir una clave destruye esa propiedad aunque el algoritmo sea el mismo.",
+      "cover_sha256": "d779bef8c3bb67210a66bef924c95b9675e3ef3c911a2db52e8a54214d0a3aad"
+    },
+    "EP135": {
+      "video_sha256": "199125ab7c381274c4cdf7878f66a7db1b8623ced79f7feb1cbec9289785c4e8",
+      "frames": 304,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Registro de desplazamiento",
+          "frames": [
+            19,
+            50,
+            87
+          ],
+          "hashes": [
+            "8a16ffd06b221ea2d7aa8d6b9d2222f6c0fcbc79ffbc6225387f363c610e0ff6",
+            "ab068023a84f38e54fc0985a6548df15b2f77695a4c870900d937df9d891a559",
+            "ed68311537dd27fe8b75a98434d1d75633e6484fa5f64e33fb97a34b2c043c74"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Polinomio de conexión",
+          "frames": [
+            104,
+            114,
+            127
+          ],
+          "hashes": [
+            "f75274bc24b9055ae41ad8c979b628170a4a00952b78c7cbbbf1d2ebce83bd0f",
+            "848ba7906a88b8b8bd42e8930d318571921ba5574180e6291c734f307422b971",
+            "4433fbfc7bb894773b0ac2738712676f167c3f623e9245cd22024e6378ebd1eb"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "El ciclo de estados",
+          "frames": [
+            140,
+            156,
+            175
+          ],
+          "hashes": [
+            "6619887ebffd7866952d965b9442e8b040993b9aa05348b5f7893aafd9ae0d84",
+            "3672f151f1a3a9de5588bc6af17abec67b75cd9d6b64d756e69982a10b065dc4",
+            "1a8fc35e34e66c2037a3de97450196a5298e43f4e2db3c0445c9a6fa8d5d81d3"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Balance y rachas",
+          "frames": [
+            190,
+            205,
+            223
+          ],
+          "hashes": [
+            "6073fa84125cf41b7b631e8f5375642b2dc900c4dce7dd0146de6aeb6dfca3d5",
+            "0433b964d1645a84cbc53a902ec47fe860c66a1a9649a1d83acbe191169a585f",
+            "3924b6d8d013a3ef91f092e28ffb8ae52d2911b8b6032f2687afa20f22ae42cc"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Autocorrelación periódica",
+          "frames": [
+            237,
+            250,
+            267
+          ],
+          "hashes": [
+            "0736510ace46dd595f3d4d941711658bed4c4ab4f4b1acf875bc18f939682115",
+            "b78f9434c9d59d4cd6d28865daab81bc4801c1a01fcde102a162be0967c5e3c2",
+            "e418221404c45c5e033026267411b2755cf3d7a6ee983fbe00224ce407878071"
+          ]
+        },
+        {
+          "scene": 6,
+          "title": "Límite de seguridad",
+          "frames": [
+            278,
+            288,
+            301
+          ],
+          "hashes": [
+            "6e1c7403f91533da2abe1bc8991d95adc461de68d9020b64efcc7f5514d6edc4",
+            "9a05c2a80d813b643d730e03014d250d6214ecce9b6d9120ffd86de21763d524",
+            "f3302acb4c07e34c8827a905f54d78540e9f85a63bb4c1a5d90f4964343a0d53"
+          ]
+        }
+      ],
+      "hook": "¿Cómo puede una máquina de cuatro bits recorrer quince estados sin repetirse?",
+      "question": "¿Qué determina el período y la calidad de un LFSR?",
+      "rehook": "Período máximo no significa seguridad criptográfica: el sistema sigue siendo lineal.",
+      "cover_sha256": "20a1117a40567f496ac052ba326f4dc18698bf3191f14229de203e16d841a5aa"
+    }
+  },
+  "cheat": {
+    "CS048_01.png": "5abf0b36a4a485f4837c36e418fcfadca9dbe49fd11b75a91a593c7d8592da91",
+    "CS048_02.png": "a6a68a61ea1d8e29c890b2e2b7e416c020359648455bff933f0408949cd708da",
+    "CS048_03.png": "b291de42e8ba7b240581ed1b2aa6601539b07a315d96e7d212e9955e485c2adb",
+    "CS048_04.png": "3dafa7dc7c15e9876bae6c1ec6ca790cdbf83e0e1c3054ad3b82eef1f51bd757"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "78ca47cea60107b835595d8bf8937a1939ec76e79bfe92b466abb50821ce29c5",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "Montaje de 16 escenas, 3 portadas y 4 placas CS; AES, XOR, ciclo LFSR y autocorrelación legibles. Desplazamiento corregido a una fila diferenciada; QA de fotogramas reales.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}
