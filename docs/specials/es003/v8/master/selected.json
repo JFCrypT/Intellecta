@@ -1,0 +1,74 @@
+[
+  {
+    "file": "01_COMPOSITE.wav",
+    "beam": 0,
+    "accepted": true,
+    "reason": "Exact independent clause ASR; composite full-segment ASR segmentation disagreement, each take verified individually; recheck decoded AAC clause boundaries"
+  },
+  {
+    "file": "02_seed42.wav",
+    "beam": 5,
+    "accepted": true,
+    "reason": "Exact normalized raw ASR"
+  },
+  {
+    "file": "03_seed42.wav",
+    "beam": 5,
+    "accepted": true,
+    "reason": "Exact normalized raw ASR"
+  },
+  {
+    "file": "04_COMPOSITE.wav",
+    "beam": 0,
+    "accepted": true,
+    "reason": "Exact independent clause ASR; composite full-segment ASR segmentation disagreement, each take verified individually; recheck decoded AAC clause boundaries"
+  },
+  {
+    "file": "05_seed42.wav",
+    "beam": 5,
+    "accepted": true,
+    "reason": "Exact normalized raw ASR"
+  },
+  {
+    "file": "06_seed42.wav",
+    "beam": 5,
+    "accepted": true,
+    "reason": "Exact normalized raw ASR"
+  },
+  {
+    "file": "07_seed42.wav",
+    "beam": 5,
+    "accepted": true,
+    "reason": "Exact normalized raw ASR"
+  },
+  {
+    "file": "08_COMPOSITE.wav",
+    "beam": 5,
+    "accepted": true,
+    "reason": "Exact normalized raw ASR"
+  },
+  {
+    "file": "09_COMPOSITE.wav",
+    "beam": 5,
+    "accepted": true,
+    "reason": "Exact normalized raw ASR; Spanish phonetic «toque en» maps to technical token, percentages remain exact"
+  },
+  {
+    "file": "10_COMPOSITE.wav",
+    "beam": 5,
+    "accepted": true,
+    "reason": "Exact normalized raw ASR"
+  },
+  {
+    "file": "11_COMPOSITE.wav",
+    "beam": 5,
+    "accepted": true,
+    "reason": "Exact normalized raw ASR; Spanish phonetic «toque en» maps to technical token, percentages remain exact"
+  },
+  {
+    "file": "12_COMPOSITE.wav",
+    "beam": 5,
+    "accepted": true,
+    "reason": "Exact normalized raw ASR"
+  }
+]

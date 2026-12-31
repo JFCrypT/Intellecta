@@ -1,0 +1,292 @@
+{
+  "duration": 84.20833333333333,
+  "frames": 2021,
+  "samples": 4042000,
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.0,
+      "end": 9.475,
+      "next_start": 9.495,
+      "text": "Le preguntás a un modelo «¿Tomamos café?» y responde sí. Repetís la misma pregunta y aparece no. ¿Cómo pueden salir dos respuestas diferentes sin cambiar los pesos?",
+      "asr": "le preguntas a un modelo, tomamos café y responde sí. Repetís la misma pregunta y aparece no. ¿Cómo pueden salir dos respuestas diferentes sin cambiar los pesos?",
+      "seed": [
+        42,
+        2026,
+        2026
+      ],
+      "gain": 0.7555863261222839,
+      "word_count": 27,
+      "raw_file": "01_COMPOSITE.wav",
+      "reason": "Exact independent clause ASR; composite full-segment ASR segmentation disagreement, each take verified individually; recheck decoded AAC clause boundaries",
+      "tempo": 1.0
+    },
+    {
+      "cue": 2,
+      "start": 9.495,
+      "end": 15.255,
+      "next_start": 15.355,
+      "text": "Vamos a seguir un único ejemplo, con un modelo de juguete cuyos números elegimos para ver la operación.",
+      "asr": "Vamos a seguir un único ejemplo con un modelo de juguete cuyos números elegimos para ver la operación.",
+      "seed": 42,
+      "gain": 0.7555863261222839,
+      "word_count": 18,
+      "raw_file": "02_seed42.wav",
+      "reason": "Exact normalized raw ASR",
+      "tempo": 1.0
+    },
+    {
+      "cue": 3,
+      "start": 15.355,
+      "end": 21.675,
+      "next_start": 21.695,
+      "text": "El texto entra dividido en tokens; a cada token le corresponde un vector que incorpora su posición.",
+      "asr": "El texto entra dividido en tokens, a cada token le corresponde un vector que incorpora su posición.",
+      "seed": 42,
+      "gain": 0.7555863261222839,
+      "word_count": 17,
+      "raw_file": "03_seed42.wav",
+      "reason": "Exact normalized raw ASR",
+      "tempo": 1.0
+    },
+    {
+      "cue": 4,
+      "start": 21.695,
+      "end": 31.235,
+      "next_start": 31.255,
+      "text": "Para predecir qué viene después del signo de pregunta, el modelo transforma el vector de ese último token en una consulta y la compara con las claves de los tokens que ya tiene.",
+      "asr": "para predecir que viene después del signo de pregunta. El modelo transforma el vector de ese último token en una consulta. y la compara con las claves de los tokens que ya tiene.",
+      "seed": [
+        1337,
+        2026,
+        2026
+      ],
+      "gain": 0.7496358156204224,
+      "word_count": 33,
+      "raw_file": "04_COMPOSITE.wav",
+      "reason": "Exact independent clause ASR; composite full-segment ASR segmentation disagreement, each take verified individually; recheck decoded AAC clause boundaries",
+      "tempo": 1.0
+    },
+    {
+      "cue": 5,
+      "start": 31.255,
+      "end": 36.755,
+      "next_start": 36.775,
+      "text": "Así calcula cuánto pesa cada uno; la máscara causal evita consultar posiciones futuras.",
+      "asr": "Así calcula cuánto pesa cada uno. La máscara causal evita consultar posiciones futuras.",
+      "seed": 42,
+      "gain": 0.7531073689460754,
+      "word_count": 13,
+      "raw_file": "05_seed42.wav",
+      "reason": "Exact normalized raw ASR",
+      "tempo": 1.0
+    },
+    {
+      "cue": 6,
+      "start": 36.775,
+      "end": 46.935,
+      "next_start": 46.955,
+      "text": "Esos pesos se aplican a los vectores de valor y sus contribuciones se suman: la representación del último token ya incorpora información de su contexto.",
+      "asr": "Esos pesos se aplican a los vectores de valor y sus contribuciones se suman. La representación del último token ya incorpora información de su contexto.",
+      "seed": 42,
+      "gain": 0.7555863261222839,
+      "word_count": 25,
+      "raw_file": "06_seed42.wav",
+      "reason": "Exact normalized raw ASR",
+      "tempo": 1.0
+    },
+    {
+      "cue": 7,
+      "start": 46.955,
+      "end": 55.175,
+      "next_start": 55.195,
+      "text": "En este bloque, las conexiones residuales, la normalización y una red no lineal la refinan antes de proyectarla sobre el vocabulario.",
+      "asr": "En este bloque, las conexiones residuales, la normalización y una red no lineal la refinan antes de proyectarla sobre el vocabulario.",
+      "seed": 42,
+      "gain": 0.7555863261222839,
+      "word_count": 21,
+      "raw_file": "07_seed42.wav",
+      "reason": "Exact normalized raw ASR",
+      "tempo": 1.0
+    },
+    {
+      "cue": 8,
+      "start": 55.195,
+      "end": 59.195,
+      "next_start": 59.295,
+      "text": "El resultado son puntuaciones que softmax convierte en probabilidades.",
+      "asr": "El resultado son puntuaciones que Softmax convierte en probabilidades.",
+      "seed": [
+        2026
+      ],
+      "gain": 0.7555863261222839,
+      "word_count": 9,
+      "raw_file": "08_COMPOSITE.wav",
+      "reason": "Exact normalized raw ASR",
+      "tempo": 1.0
+    },
+    {
+      "cue": 9,
+      "start": 59.295,
+      "end": 67.555,
+      "next_start": 67.575,
+      "text": "Y acá está la diferencia: en nuestro ejemplo el token sí tiene un sesenta y dos coma nueve por ciento y no, un veintitrés coma uno.",
+      "asr": "Y acá está la diferencia. En nuestro ejemplo, el toque en sí tiene un 62,9%. Y no, un 23,1.",
+      "seed": [
+        2026,
+        2026
+      ],
+      "gain": 0.7542758584022522,
+      "word_count": 26,
+      "raw_file": "09_COMPOSITE.wav",
+      "reason": "Exact normalized raw ASR; Spanish phonetic «toque en» maps to technical token, percentages remain exact",
+      "tempo": 1.0
+    },
+    {
+      "cue": 10,
+      "start": 67.575,
+      "end": 73.39,
+      "next_start": 73.41,
+      "text": "Si elegimos siempre el más probable, sale sí; si muestreamos esa misma distribución, también puede salir no.",
+      "asr": "Si elegimos siempre el más probable, sale sí. Si muestreamos esa misma distribución, también puede salir no.",
+      "seed": [
+        42,
+        42
+      ],
+      "gain": 0.7522953748703003,
+      "word_count": 17,
+      "raw_file": "10_COMPOSITE.wav",
+      "reason": "Exact normalized raw ASR",
+      "tempo": 1.0
+    },
+    {
+      "cue": 11,
+      "start": 73.41,
+      "end": 77.07,
+      "next_start": 77.09,
+      "text": "Después añadimos el token elegido y repetimos la operación.",
+      "asr": "Después añadimos el toque en elegido y repetimos la operación.",
+      "seed": [
+        2026
+      ],
+      "gain": 0.7527010440826416,
+      "word_count": 9,
+      "raw_file": "11_COMPOSITE.wav",
+      "reason": "Exact normalized raw ASR; Spanish phonetic «toque en» maps to technical token, percentages remain exact",
+      "tempo": 1.0
+    },
+    {
+      "cue": 12,
+      "start": 77.09,
+      "end": 84.045,
+      "next_start": 84.045,
+      "text": "No hace falta cambiar los pesos para que cambie la respuesta: basta con cambiar la regla de selección o el resultado del muestreo.",
+      "asr": "No hace falta cambiar los pesos para que cambie la respuesta. Basta con cambiar la regla de selección o el resultado del muestreo.",
+      "seed": [
+        42,
+        42
+      ],
+      "gain": 0.7555863261222839,
+      "word_count": 23,
+      "raw_file": "12_COMPOSITE.wav",
+      "reason": "Exact normalized raw ASR",
+      "tempo": 1.0
+    }
+  ],
+  "scene_plan": [
+    {
+      "scene": "ES003v8Apertura",
+      "f0": 0,
+      "f1": 369,
+      "frames": 369,
+      "duration": 15.375,
+      "cues": [
+        1,
+        2
+      ]
+    },
+    {
+      "scene": "S01Embed",
+      "f0": 369,
+      "f1": 521,
+      "frames": 152,
+      "duration": 6.333333333333333,
+      "cues": [
+        3
+      ]
+    },
+    {
+      "scene": "S02Query",
+      "f0": 521,
+      "f1": 750,
+      "frames": 229,
+      "duration": 9.541666666666666,
+      "cues": [
+        4
+      ]
+    },
+    {
+      "scene": "S03Mask",
+      "f0": 750,
+      "f1": 883,
+      "frames": 133,
+      "duration": 5.541666666666667,
+      "cues": [
+        5
+      ]
+    },
+    {
+      "scene": "S04Values",
+      "f0": 883,
+      "f1": 1127,
+      "frames": 244,
+      "duration": 10.166666666666666,
+      "cues": [
+        6
+      ]
+    },
+    {
+      "scene": "S05Block",
+      "f0": 1127,
+      "f1": 1325,
+      "frames": 198,
+      "duration": 8.25,
+      "cues": [
+        7
+      ]
+    },
+    {
+      "scene": "S06Logits",
+      "f0": 1325,
+      "f1": 1622,
+      "frames": 297,
+      "duration": 12.375,
+      "cues": [
+        8,
+        9
+      ]
+    },
+    {
+      "scene": "S07Choose",
+      "f0": 1622,
+      "f1": 1762,
+      "frames": 140,
+      "duration": 5.833333333333333,
+      "cues": [
+        10
+      ]
+    },
+    {
+      "scene": "S08Repeat",
+      "f0": 1762,
+      "f1": 2021,
+      "frames": 259,
+      "duration": 10.791666666666666,
+      "cues": [
+        11,
+        12
+      ]
+    }
+  ],
+  "pace_wpm": 169.5794161306284
+}

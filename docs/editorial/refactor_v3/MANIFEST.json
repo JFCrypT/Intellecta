@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T17:51:00-03:00",
+  "updated_art": "2026-12-31T18:01:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1688,12 +1688,60 @@
     },
     {
       "id": "ES003",
-      "status": "new_narrative_master_in_production",
+      "status": "narrative_master_published_verified_both",
       "qa": "theory_visual_numeric_invariance_pass",
       "preview_sha256": "163371101e6ff6a0ed1c7ae1b08b5921911b1c19a1676365927e1e17739623ea",
       "checkpoint_sha256": "5eb943b96b0d6a4e89e21c15f118e9dc23d11922ac906c2ca995956ed5feda19",
       "duration_s": 51.041667,
-      "publication": "authorized_after_qa_specific_narrative_version",
+      "publication": {
+        "id": "ES003",
+        "revision": "v8-narrative",
+        "status": "published_verified_both",
+        "date_art": "2026-12-31",
+        "instagram_published_art": "18:00",
+        "tiktok_published_art": "18:00",
+        "verified_art": "18:01",
+        "master_sha256": "8b1a02e56218a7cc376f00043c31443b5d073f25d9a4fd058cb2011e126ea00e",
+        "cover_sha256": "4260fbe45d6898b0c67ff08b269b5da8a5b10f545f8ab69aa755916f3426fffe",
+        "caption_sha256": "c304dc1fd7ddf7c499de5dbbda87df62279bf8a34f3c0558350c29b18a3862dd",
+        "archive_sha256": "0ca449ce7bd79ae15672e18e1d85d2a623a956abf0ec6618cdaadd4accd75b13",
+        "duration_s": 84.2083333333333,
+        "frames": 2021,
+        "resolution": "1080x1920",
+        "fps": 24,
+        "qa": "PASS",
+        "instagram": "https://www.instagram.com/intellecta.knowledge/reel/DhoJGC3BlqW/",
+        "instagram_content_id": "18121828220140100",
+        "tiktok": "https://www.tiktok.com/@intellecta.knowledge/video/7725575804121304338",
+        "tiktok_post_id": "7725575804121304338",
+        "publications_per_network": 76,
+        "cover": "exact first frame uploaded both",
+        "hashtags": 10,
+        "storage": "private archive SHA verified",
+        "audio": {
+          "voice": "Orpheus Rioplatense 1795",
+          "tracks": [
+            {
+              "title": "Retro Soundtrack",
+              "author": "HoliznaCC0",
+              "license": "CC0 1.0",
+              "range_s": [
+                85,
+                140
+              ]
+            },
+            {
+              "title": "Lost in the Snow Wave",
+              "author": "hatmix",
+              "license": "CC0 1.0",
+              "range_s": [
+                115,
+                144.9083333333333
+              ]
+            }
+          ]
+        }
+      },
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1730,7 +1778,7 @@
       "visual_samples_approx": 103,
       "approval": "visual_prelim_approved_only_narrative_review_required",
       "silent": true,
-      "published": false,
+      "published": true,
       "delivered_art": "2026-12-31T15:15:15-03:00",
       "portrait": "540x960@24",
       "previous_full_v6": {
@@ -1744,7 +1792,13 @@
       "opening_scope": "new_v7_opening_vs_v7_concat_210_exact; v5 opening textual relabel at user's request",
       "numeric_assertions": 53,
       "narrative_approval": "approved_2026-12-31T16:30:21-03:00",
-      "narrative_revision": "v8"
+      "narrative_revision": "v8-narrative",
+      "master_sha256": "8b1a02e56218a7cc376f00043c31443b5d073f25d9a4fd058cb2011e126ea00e",
+      "master_archive_sha256": "0ca449ce7bd79ae15672e18e1d85d2a623a956abf0ec6618cdaadd4accd75b13",
+      "master_duration_s": 84.2083333333333,
+      "master_frames": 2021,
+      "receipt": "docs/specials/es003/v8/master/PUBLICACION.json",
+      "master_qa": "PASS"
     }
   ],
   "cinematic_style_approval": {
@@ -1758,10 +1812,15 @@
     "scope": "Style only; full exact approvals required. Applies as visual floor to future work."
   },
   "publication_pause": {
-    "status": "regular_paused_specials_narrative_authorized",
-    "reason": "Excepción expresa de los tres Especiales revisados, no de ciclos regulares",
-    "date_art": "2026-12-31T16:30:21-03:00",
-    "scope": "ES001 v7, ES002 v7, ES003 v8; publicación sólo tras QA teórico, narrativo y audiovisual PASS; detener por nuevo rechazo"
+    "status": "regular_paused_awaiting_editorial_feedback",
+    "reason": "Tres Especiales narrativos autorizados y publicados; no reactivar ciclos sin decisión de José",
+    "date_art": "2026-12-31T18:01:00-03:00",
+    "scope": "calendario regular, reediciones y nuevos Especiales"
   },
-  "special_publication_31_12": true
+  "special_publication_31_12": true,
+  "special_narrative_close": {
+    "status": "all_three_published_verified_both",
+    "publications_per_network": 76,
+    "date_art": "2026-12-31T18:01:00-03:00"
+  }
 }

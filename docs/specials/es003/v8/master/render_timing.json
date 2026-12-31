@@ -1,0 +1,65 @@
+[
+  {
+    "scene": "ES003v8Apertura",
+    "actual_frames": 370,
+    "target_frames": 369,
+    "time_scale_codec": 0.9972972972972973,
+    "path": "./specials_master_v8/es003/rendered/ES003v8Apertura_timed.mp4"
+  },
+  {
+    "scene": "S01Embed",
+    "actual_frames": 155,
+    "target_frames": 152,
+    "time_scale_codec": 0.9806451612903225,
+    "path": "./specials_master_v8/es003/rendered/S01Embed_timed.mp4"
+  },
+  {
+    "scene": "S02Query",
+    "actual_frames": 231,
+    "target_frames": 229,
+    "time_scale_codec": 0.9913419913419913,
+    "path": "./specials_master_v8/es003/rendered/S02Query_timed.mp4"
+  },
+  {
+    "scene": "S03Mask",
+    "actual_frames": 140,
+    "target_frames": 133,
+    "time_scale_codec": 0.95,
+    "path": "./specials_master_v8/es003/rendered/S03Mask_timed.mp4"
+  },
+  {
+    "scene": "S04Values",
+    "actual_frames": 241,
+    "target_frames": 244,
+    "time_scale_codec": 1.012448132780083,
+    "path": "./specials_master_v8/es003/rendered/S04Values_timed.mp4"
+  },
+  {
+    "scene": "S05Block",
+    "actual_frames": 196,
+    "target_frames": 198,
+    "time_scale_codec": 1.010204081632653,
+    "path": "./specials_master_v8/es003/rendered/S05Block_timed.mp4"
+  },
+  {
+    "scene": "S06Logits",
+    "actual_frames": 296,
+    "target_frames": 297,
+    "time_scale_codec": 1.0033783783783783,
+    "path": "./specials_master_v8/es003/rendered/S06Logits_timed.mp4"
+  },
+  {
+    "scene": "S07Choose",
+    "actual_frames": 140,
+    "target_frames": 140,
+    "time_scale_codec": 1.0,
+    "path": "./specials_master_v8/es003/rendered/S07Choose_timed.mp4"
+  },
+  {
+    "scene": "S08Repeat",
+    "actual_frames": 259,
+    "target_frames": 259,
+    "time_scale_codec": 1.0,
+    "path": "./specials_master_v8/es003/rendered/S08Repeat_timed.mp4"
+  }
+]

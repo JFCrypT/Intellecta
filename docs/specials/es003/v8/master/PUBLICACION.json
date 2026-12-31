@@ -1,0 +1,49 @@
+{
+  "id": "ES003",
+  "revision": "v8-narrative",
+  "status": "published_verified_both",
+  "date_art": "2026-12-31",
+  "instagram_published_art": "18:00",
+  "tiktok_published_art": "18:00",
+  "verified_art": "18:01",
+  "master_sha256": "8b1a02e56218a7cc376f00043c31443b5d073f25d9a4fd058cb2011e126ea00e",
+  "cover_sha256": "4260fbe45d6898b0c67ff08b269b5da8a5b10f545f8ab69aa755916f3426fffe",
+  "caption_sha256": "c304dc1fd7ddf7c499de5dbbda87df62279bf8a34f3c0558350c29b18a3862dd",
+  "archive_sha256": "0ca449ce7bd79ae15672e18e1d85d2a623a956abf0ec6618cdaadd4accd75b13",
+  "duration_s": 84.2083333333333,
+  "frames": 2021,
+  "resolution": "1080x1920",
+  "fps": 24,
+  "qa": "PASS",
+  "instagram": "https://www.instagram.com/intellecta.knowledge/reel/DhoJGC3BlqW/",
+  "instagram_content_id": "18121828220140100",
+  "tiktok": "https://www.tiktok.com/@intellecta.knowledge/video/7725575804121304338",
+  "tiktok_post_id": "7725575804121304338",
+  "publications_per_network": 76,
+  "cover": "exact first frame uploaded both",
+  "hashtags": 10,
+  "storage": "private archive SHA verified",
+  "audio": {
+    "voice": "Orpheus Rioplatense 1795",
+    "tracks": [
+      {
+        "title": "Retro Soundtrack",
+        "author": "HoliznaCC0",
+        "license": "CC0 1.0",
+        "range_s": [
+          85,
+          140
+        ]
+      },
+      {
+        "title": "Lost in the Snow Wave",
+        "author": "hatmix",
+        "license": "CC0 1.0",
+        "range_s": [
+          115,
+          144.9083333333333
+        ]
+      }
+    ]
+  }
+}

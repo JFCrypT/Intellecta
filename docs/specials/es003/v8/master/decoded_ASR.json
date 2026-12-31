@@ -1,0 +1,245 @@
+[
+  {
+    "cue": 1,
+    "expected": "Le preguntás a un modelo «¿Tomamos café?» y responde sí. Repetís la misma pregunta y aparece no. ¿Cómo pueden salir dos respuestas diferentes sin cambiar los pesos?",
+    "results": [
+      {
+        "beam": 5,
+        "text": "Le preguntas a un modelo, tomamos café y responde sí. Repetís la misma pregunta y aparece no. ¿Cómo pueden salir dos respuestas diferentes sin cambiar los pesos?",
+        "exact": true
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      0,
+      9.49
+    ]
+  },
+  {
+    "cue": 2,
+    "expected": "Vamos a seguir un único ejemplo, con un modelo de juguete cuyos números elegimos para ver la operación.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "Vamos a seguir un único ejemplo, con un modelo de juguete cuyos números elegimos para ver la operación.",
+        "exact": true
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      9.479999999999999,
+      15.270000000000001
+    ]
+  },
+  {
+    "cue": 3,
+    "expected": "El texto entra dividido en tokens; a cada token le corresponde un vector que incorpora su posición.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "El texto entra dividido en tokens, a cada token le corresponde un vector que incorpora su posición.",
+        "exact": true
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      15.34,
+      21.69
+    ]
+  },
+  {
+    "cue": 4,
+    "expected": "Para predecir qué viene después del signo de pregunta, el modelo transforma el vector de ese último token en una consulta y la compara con las claves de los tokens que ya tiene.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "para predecir que viene después del signo de pregunta. El modelo transforma el vector de ese último token en una consulta y la compara con las claves de los tokens que ya tiene.",
+        "exact": true
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      21.68,
+      31.25
+    ]
+  },
+  {
+    "cue": 5,
+    "expected": "Así calcula cuánto pesa cada uno; la máscara causal evita consultar posiciones futuras.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "Así calcula cuánto pesa cada uno, la máscara causal evita consultar posiciones futuras.",
+        "exact": true
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      31.24,
+      36.77
+    ]
+  },
+  {
+    "cue": 6,
+    "expected": "Esos pesos se aplican a los vectores de valor y sus contribuciones se suman: la representación del último token ya incorpora información de su contexto.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "Pesos pesos se aplican a los vectores de valor y sus contribuciones se suman. La representación del último token ya incorpora información de su contexto.",
+        "exact": false
+      },
+      {
+        "beam": 1,
+        "text": "Esos pesos se aplican a los virtuos de valor y sus contribuciones se suman. La representación del último token ya incorpora información de su contexto.",
+        "exact": false
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      36.76,
+      46.95
+    ],
+    "retry_exact_boundary": [
+      {
+        "window": [
+          36.775,
+          46.935
+        ],
+        "beam": 5,
+        "text": "Esos pesos se aplican a los vectores de valor y sus contribuciones se suman. La representación del último token ya incorpora información de su contexto.",
+        "exact": true
+      }
+    ],
+    "note": "Exact decoded AAC at verified cue boundaries; ±15ms padding caused erroneous repeated ASR word"
+  },
+  {
+    "cue": 7,
+    "expected": "En este bloque, las conexiones residuales, la normalización y una red no lineal la refinan antes de proyectarla sobre el vocabulario.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "En este bloque las conexiones residuales, la normalización y una red no lineal la refinan antes de proyectarla sobre el vocabulario.",
+        "exact": true
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      46.94,
+      55.19
+    ]
+  },
+  {
+    "cue": 8,
+    "expected": "El resultado son puntuaciones que softmax convierte en probabilidades.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "Los resultados son puntuaciones que Softmax convierte en probabilidades.",
+        "exact": false
+      },
+      {
+        "beam": 1,
+        "text": "Los resultados son puntuaciones que Softmax convierte en probabilidades.",
+        "exact": false
+      }
+    ],
+    "clauses": [
+      {
+        "clause": 1,
+        "expected": "El resultado son puntuaciones que softmax convierte en probabilidades.",
+        "results": [
+          {
+            "beam": 5,
+            "text": "El resultado son puntuaciones que Softmax convierte en probabilidades.",
+            "exact": true
+          }
+        ],
+        "window": [
+          55.195,
+          59.195
+        ],
+        "exact": true
+      }
+    ],
+    "exact": true,
+    "window": [
+      55.18,
+      59.21
+    ]
+  },
+  {
+    "cue": 9,
+    "expected": "Y acá está la diferencia: en nuestro ejemplo el token sí tiene un sesenta y dos coma nueve por ciento y no, un veintitrés coma uno.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "Y acá está la diferencia, en nuestro ejemplo el toque en si tiene un 62,9% Y no, un 23,1%",
+        "exact": true
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      59.28,
+      67.57000000000001
+    ]
+  },
+  {
+    "cue": 10,
+    "expected": "Si elegimos siempre el más probable, sale sí; si muestreamos esa misma distribución, también puede salir no.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "Si elegimos siempre el más probable, sale sí. Si muestreamos esa misma distribución, también puede salir no.",
+        "exact": true
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      67.56,
+      73.405
+    ]
+  },
+  {
+    "cue": 11,
+    "expected": "Después añadimos el token elegido y repetimos la operación.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "Después añadimos el toque en elegido y repetimos la operación.",
+        "exact": true
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      73.395,
+      77.085
+    ]
+  },
+  {
+    "cue": 12,
+    "expected": "No hace falta cambiar los pesos para que cambie la respuesta: basta con cambiar la regla de selección o el resultado del muestreo.",
+    "results": [
+      {
+        "beam": 5,
+        "text": "No hace falta cambiar los pesos para que cambie la respuesta. Basta con cambiar la regla de selección o el resultado del muestreo.",
+        "exact": true
+      }
+    ],
+    "clauses": [],
+    "exact": true,
+    "window": [
+      77.075,
+      84.06
+    ]
+  }
+]
