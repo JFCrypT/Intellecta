@@ -68,5 +68,11 @@
     -1,
     -1,
     -1
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "AES bloque fijo 128 bits; ECB/CTR y AEAD distintos; OTP uniforme independiente de uso único; registro LFSR de 4 etapas y período de 15 con balance y autocorrelación.",
+    "source": "NIST FIPS 197 §3.1 https://csrc.nist.gov/files/pubs/fips/197/final/docs/fips-197.pdf#page=11",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }
