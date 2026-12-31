@@ -15,7 +15,7 @@ def compare(s):
             yy=y+.62*c**i/fac;s.play(GrowFromCenter(Dot([xx,yy,0],radius=.07,color=col)),Create(Line([xx,y,0],[xx,yy,0],color=col,stroke_width=3)),run_time=.10)
     s.add(label('Cada fila tiene su propia escala vertical.',0,-3.25,24,MUTED));s.wait(.4)
 def cover(ep):
-    q={'EP136':'1, 1, 2, 3, 5, 8…','EP137':'aₙ = cᵑ a₀','EP138':'r₁, r₂ → aₙ'}[ep];return VGroup(label(q,0,1.2,50,CYAN),label(EPISODES[ep]['question'],0,-2.5,31,AMBER))
+    q={'EP136':'1, 1, 2, 3, 5, 8…','EP137':'aₙ = cⁿ a₀','EP138':'r₁, r₂ → aₙ'}[ep];return VGroup(label(q,0,1.2,50,CYAN),label(EPISODES[ep]['question'],0,-2.5,31,AMBER))
 EPISODES={
 'EP136':{'title':'Sucesiones y recurrencias','hook':'¿Cómo puede una sola regla generar infinitos términos?','question':'¿Qué información determina una sucesión?','rehook':'Dos sucesiones pueden tener la misma regla, pero distintos valores iniciales.','scenes':[
 ('Índice discreto','Cada entero n selecciona un término.','a: ℕ₀→ℝ; aₙ=a(n)','Una sucesión es una función de índice entero.\nLos puntos no forman una curva continua.',lambda s:discrete(s,[7+2*n for n in range(6)],0,18,'aₙ = 7 + 2n')),
