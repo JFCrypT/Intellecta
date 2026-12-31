@@ -1,0 +1,74 @@
+{
+  "1": {
+    "expected": "Imaginá enviar un paquete a Marte y esperar casi cuarenta y cinco minutos para confirmar que llegó.",
+    "actual": "Imagina enviar un paquete a Marte y esperar casi 45 minutos para confirmar que llegó."
+  },
+  "2": {
+    "expected": "¿Por qué el Internet terrestre no funciona igual allá?",
+    "actual": "¿Por qué el internet terrestre no funciona igual allá?"
+  },
+  "3": {
+    "expected": "La información viaja como máximo a la velocidad de la luz en el vacío.",
+    "actual": "la información viaja con máximo a la velocidad de la luz en el vacío."
+  },
+  "4": {
+    "expected": "Según la posición orbital, la señal tarda entre tres y veintidós minutos por tramo.",
+    "actual": "Según la posición orbital, la señal tarda entre 3 y 22 minutos por tramo."
+  },
+  "5": {
+    "expected": "Te ce pe establece una conexión con tres mensajes: sin, sin ac, y ac.",
+    "actual": "PC establece una conexión con tres mensajes, SIN, SINAC y AC."
+  },
+  "6": {
+    "expected": "Si un tramo tarda dieciocho minutos, la Tierra recibe el segundo mensaje a los treinta y seis.",
+    "actual": "Si unte a votar a las 18 minutos, la tierra recibe el segundo mensaje a los 36."
+  },
+  "7": {
+    "expected": "Marte recibe el último ac a los cincuenta y cuatro. Eso sin pérdidas ni procesamiento.",
+    "actual": "Marte recibe el último hack a los 54, esos sin pérdidas ni procesamiento."
+  },
+  "8": {
+    "expected": "Y la distancia no es lo peor.",
+    "actual": "y la distancia no es lo peor."
+  },
+  "9": {
+    "expected": "Durante la conjunción solar, el plasma del Sol puede degradar o interrumpir la comunicación.",
+    "actual": "durante la conjunción solar en plasma del sol puede degradar o interrumpir la comunicación."
+  },
+  "10": {
+    "expected": "Los temporizadores, los reintentos y el control de congestión se vuelven problemáticos.",
+    "actual": "Los temporizadores, los reintentos y el control de congestión se vuelven problemáticos."
+  },
+  "11": {
+    "expected": "Aunque aumentes el ancho de banda, no reducís la propagación.",
+    "actual": "Aunque aumentes el ancho de banda, no reducís la propagación."
+  },
+  "12": {
+    "expected": "Con un megabit por segundo y treinta y seis minutos de ida y vuelta,",
+    "actual": "con un megabit por segundo y 36 minutos de ida y vuelta."
+  },
+  "13": {
+    "expected": "El producto equivale a doscientos setenta millones de bytes.",
+    "actual": "el producto equivale a 270 millones de bytes."
+  },
+  "14": {
+    "expected": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones: de te ene.",
+    "actual": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones. Detén."
+  },
+  "15": {
+    "expected": "Un nodo puede almacenar un bándel hasta que haya otro contacto y reenviarlo.",
+    "actual": "o en un lado puede almacenar un bundle hasta que haya otro contacto y reenviarlo."
+  },
+  "16": {
+    "expected": "Mirá cómo un repetidor orbital conserva los datos y los transmite después.",
+    "actual": "Mira como un referidor orbital conserva los datos y los transmite después."
+  },
+  "17": {
+    "expected": "Te ce pe e i pe no están prohibidos en Marte: pueden servir en enlaces adecuados.",
+    "actual": "que CPE y P no están prohibidos en Marte, pueden servir en enlaces adecuados."
+  },
+  "18": {
+    "expected": "Lo que cambia es la arquitectura para conectar planetas.",
+    "actual": "Lo que cambia es la arquitectura para conectar a planetas."
+  }
+}
