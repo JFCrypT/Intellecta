@@ -1,5 +1,5 @@
 {
-  "status": "Revisión teórica y visual preliminar PASS; pendiente de aprobación explícita de José",
+  "status": "Aprobación visual explícita v1.1 de José, 31/12/2026 07:43 ART. Producción autorizada según calendario tras QA final.",
   "cycles": [
     {
       "id": "MD01",
@@ -499,5 +499,12 @@
     "images": 964,
     "groups_of_checks": 114,
     "new_v11_groups": 7
+  },
+  "approval": {
+    "version": "v1.1",
+    "date": "2026-12-31T07:43:43-03:00",
+    "scope": "MD01–MD18, EP100–153, CS037–054",
+    "dossier_sha256": "7c776acad772b2d2001f47952218ae04350700baf56871a156be595ed15ab77d",
+    "final_QA_required": true
   }
 }
