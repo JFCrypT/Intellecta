@@ -1,0 +1,437 @@
+{
+  "cue_timing": [
+    {
+      "cue": 1,
+      "start_s": 0.12,
+      "end_s": 6.9,
+      "expected": "Si estuvieras en una habitación con veintidós personas más, ¿apostarías a que hay dos que cumplen años el mismo día?",
+      "raw_transcript": "Si estuvieras en una habitación con 22 personas más, apostarías a que hay dos que cumplen años el mismo día.",
+      "raw_sha256": "31f525ccf1d87b5b203c6ceb112e7dd17f850ed4685acbe643b6d41ed8f9c2a5"
+    },
+    {
+      "cue": 2,
+      "start_s": 6.99,
+      "end_s": 15.25,
+      "expected": "Con trescientas sesenta y cinco fechas posibles, veintitrés personas parecen pocas. El engaño está en pensar en tu propio cumpleaños.",
+      "raw_transcript": "Con 365 fechas posibles, 23 personas parecen pocas. El engaño está en pensar en tu propio cumpleaños.",
+      "raw_sha256": "895d27e15baf89f8ddbdd2e5cd4a3dff2b1ffad0f19e6d53ee461e6c3bba2422"
+    },
+    {
+      "cue": 3,
+      "start_s": 15.298333333333334,
+      "end_s": 24.083333333333336,
+      "expected": "Si buscás a alguien que cumpla el mismo día que vos, comparás veintidós parejas y, en nuestro modelo, la probabilidad es de apenas cinco coma ochenta y seis por ciento.",
+      "raw_transcript": "Si buscas a alguien que cumpla el mismo día que vos. Comparas 22 parejas y en nuestro modelo la probabilidad es de apenas 5,86%.",
+      "raw_sha256": "4d7e1c0c40659835deb3bb2ec1151bea54f190ede9f70c896d234be7c362961f"
+    },
+    {
+      "cue": 4,
+      "start_s": 24.11,
+      "end_s": 31.690000000000005,
+      "expected": "Pero no hace falta que coincidan con vos: pueden coincidir entre ellas. Eso genera doscientas cincuenta y tres parejas posibles.",
+      "raw_transcript": "Pero no hace falta que coincidan con vos, pueden coincidir entre ellas, eso genera 253 parejas posibles.",
+      "raw_sha256": "bd9f0d4e9001eb18280fe788848ac2255cd6fac6ba7c1aa866bd490098583b9f"
+    },
+    {
+      "cue": 5,
+      "start_s": 31.738333333333337,
+      "end_s": 42.125,
+      "expected": "¿Podemos entonces sumar sus probabilidades? No, porque algunos sucesos se superponen: si Ana coincide con Bruno y Bruno con Carla, Ana también coincide con Carla.",
+      "raw_transcript": "¿Podemos entonces sumar sus probabilidades? No, porque algunos sucesos se superponen. Si Ana coincide con Bruno y Bruno con Carla, Ana también coincide con Carla.",
+      "raw_sha256": "2b91c7347de65cd4f9bcaf8af5aefaa412e3d6d0f2b98f190a357e9e159bb0b8"
+    },
+    {
+      "cue": 6,
+      "start_s": 42.17,
+      "end_s": 53.61,
+      "expected": "Por eso conviene calcular lo contrario: que nadie coincida. Con fechas equiprobables e independientes, la primera persona puede ocupar cualquiera de las trescientas sesenta y cinco fechas.",
+      "raw_transcript": "Por eso conviene calcular lo contrario, que nadie coincida. Con fechas equiprobables e independientes. La primera persona puede ocupar cualquiera de las 365 fechas.",
+      "raw_sha256": "5c5e46dcc0a4d743e9370ff8597c4e0bcaa6884651c94c34a3cb3224e784121c"
+    },
+    {
+      "cue": 7,
+      "start_s": 53.65833333333334,
+      "end_s": 60.25,
+      "expected": "Para la segunda quedan trescientas sesenta y cuatro, para la tercera trescientas sesenta y tres, y así sucesivamente.",
+      "raw_transcript": "Para la segunda quedan 364. para la tercera 363 y así sucesivamente.",
+      "raw_sha256": "ac070c8b329d7fdcb2b4ac55ed33a41721da1212fc19f267e19f8441fd9ef317"
+    },
+    {
+      "cue": 8,
+      "start_s": 60.31166666666667,
+      "end_s": 70.04166666666666,
+      "expected": "Multiplicamos esas probabilidades condicionales y restamos el resultado de uno. Con veintitrés personas obtenemos cincuenta coma setenta y tres por ciento.",
+      "raw_transcript": "Multiplicamos esas probabilidades condicionales y restamos el resultado de 1. Con 23 personas obtenemos 50,73%.",
+      "raw_sha256": "15b76eb2f793976dc4fea3b0a1347e4ca8a48925e4de82274b94fc470105e8e5"
+    },
+    {
+      "cue": 9,
+      "start_s": 70.07166666666666,
+      "end_s": 73.24999999999999,
+      "expected": "Con cincuenta y siete supera el noventa y nueve por ciento.",
+      "raw_transcript": "Con 57, supera el 99%.",
+      "raw_sha256": "73c1517e23604b398b1628722a3b763cb0ea184b939368481faeec3384909a89"
+    },
+    {
+      "cue": 10,
+      "start_s": 73.29999999999998,
+      "end_s": 85.36499999999998,
+      "expected": "Y si agregamos personas hasta superar las trescientas sesenta y cinco fechas, la coincidencia deja de ser probable: con trescientas sesenta y seis personas, es seguro que al menos dos comparten cumpleaños.",
+      "raw_transcript": "Y si agregamos personas hasta superar las 365 fechas, la coincidencia deja de ser probable. Con 366 personas, es seguro que al menos dos comparten cumpleaños.",
+      "raw_sha256": "fe98bc31df915ca1e0fc3eb9b2cf361f8ddd58f77403d8994f541ebb3bf80f97"
+    },
+    {
+      "cue": 11,
+      "start_s": 85.45499999999998,
+      "end_s": 89.51499999999999,
+      "expected": "La clave nunca fue tu cumpleaños: fueron todas las parejas posibles.",
+      "raw_transcript": "La clave nunca fue tu cumpleaños, fueron todas las parejas posibles.",
+      "raw_sha256": "20175ea3d600a96ce32a249cbcd08e15732ccd017d0e928e7d39d3a6bf74a5a4"
+    }
+  ],
+  "subtitles": [
+    {
+      "i": 1,
+      "start": 0.12,
+      "end": 1.7599999999999998,
+      "text": "Si estuvieras en una habitación con",
+      "y": 355
+    },
+    {
+      "i": 1,
+      "start": 1.7599999999999998,
+      "end": 3.06,
+      "text": "22 personas más,",
+      "y": 355
+    },
+    {
+      "i": 1,
+      "start": 3.68,
+      "end": 5.32,
+      "text": "¿apostarías a que hay dos que",
+      "y": 355
+    },
+    {
+      "i": 1,
+      "start": 5.32,
+      "end": 6.8999999999999995,
+      "text": "cumplen años el mismo día?",
+      "y": 355
+    },
+    {
+      "i": 2,
+      "start": 6.99,
+      "end": 9.17,
+      "text": "Con 365 fechas",
+      "y": 355
+    },
+    {
+      "i": 2,
+      "start": 9.17,
+      "end": 11.850000000000001,
+      "text": "posibles, 23 personas parecen",
+      "y": 355
+    },
+    {
+      "i": 2,
+      "start": 11.850000000000001,
+      "end": 14.05,
+      "text": "pocas. El engaño está en pensar en",
+      "y": 355
+    },
+    {
+      "i": 2,
+      "start": 14.05,
+      "end": 15.25,
+      "text": "tu propio cumpleaños.",
+      "y": 355
+    },
+    {
+      "i": 3,
+      "start": 15.298333333333334,
+      "end": 16.798333333333332,
+      "text": "Si buscás a alguien que cumpla el",
+      "y": 355
+    },
+    {
+      "i": 3,
+      "start": 16.798333333333332,
+      "end": 18.583333333333336,
+      "text": "mismo día que vos, comparás 22",
+      "y": 355
+    },
+    {
+      "i": 3,
+      "start": 18.583333333333336,
+      "end": 20.403333333333336,
+      "text": "parejas y, en nuestro modelo, la",
+      "y": 355
+    },
+    {
+      "i": 3,
+      "start": 20.403333333333336,
+      "end": 21.583333333333336,
+      "text": "probabilidad es de apenas",
+      "y": 355
+    },
+    {
+      "i": 3,
+      "start": 21.583333333333336,
+      "end": 24.083333333333336,
+      "text": "5,86%.",
+      "y": 355
+    },
+    {
+      "i": 4,
+      "start": 24.11,
+      "end": 25.85,
+      "text": "Pero no hace falta que coincidan con",
+      "y": 355
+    },
+    {
+      "i": 4,
+      "start": 25.85,
+      "end": 28.21,
+      "text": "vos: pueden coincidir entre ellas.",
+      "y": 355
+    },
+    {
+      "i": 4,
+      "start": 28.730000000000004,
+      "end": 30.950000000000003,
+      "text": "Eso genera 253 parejas",
+      "y": 355
+    },
+    {
+      "i": 4,
+      "start": 30.950000000000003,
+      "end": 31.689999999999998,
+      "text": "posibles.",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 31.738333333333337,
+      "end": 33.218333333333334,
+      "text": "¿Podemos entonces sumar sus",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 33.218333333333334,
+      "end": 35.87833333333334,
+      "text": "probabilidades? No, porque algunos",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 35.87833333333334,
+      "end": 38.06333333333334,
+      "text": "sucesos se superponen: si Ana",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 38.06333333333334,
+      "end": 39.70333333333334,
+      "text": "coincide con Bruno y Bruno con",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 39.70333333333334,
+      "end": 41.623333333333335,
+      "text": "Carla, Ana también coincide con",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 41.623333333333335,
+      "end": 42.125,
+      "text": "Carla.",
+      "y": 355
+    },
+    {
+      "i": 6,
+      "start": 42.17,
+      "end": 43.510000000000005,
+      "text": "Por eso conviene calcular lo",
+      "y": 445
+    },
+    {
+      "i": 6,
+      "start": 43.510000000000005,
+      "end": 46.21,
+      "text": "contrario: que nadie coincida. Con",
+      "y": 445
+    },
+    {
+      "i": 6,
+      "start": 46.21,
+      "end": 47.550000000000004,
+      "text": "fechas equiprobables e",
+      "y": 445
+    },
+    {
+      "i": 6,
+      "start": 47.550000000000004,
+      "end": 49.93,
+      "text": "independientes, la primera persona",
+      "y": 445
+    },
+    {
+      "i": 6,
+      "start": 49.93,
+      "end": 52.53,
+      "text": "puede ocupar cualquiera de las 365",
+      "y": 445
+    },
+    {
+      "i": 6,
+      "start": 52.53,
+      "end": 53.61,
+      "text": "fechas.",
+      "y": 445
+    },
+    {
+      "i": 7,
+      "start": 53.65833333333334,
+      "end": 56.31833333333334,
+      "text": "Para la segunda quedan 364,",
+      "y": 445
+    },
+    {
+      "i": 7,
+      "start": 56.34333333333334,
+      "end": 58.583333333333336,
+      "text": "para la tercera 363,",
+      "y": 445
+    },
+    {
+      "i": 7,
+      "start": 58.583333333333336,
+      "end": 60.25,
+      "text": "y así sucesivamente.",
+      "y": 445
+    },
+    {
+      "i": 8,
+      "start": 60.31166666666667,
+      "end": 62.111666666666665,
+      "text": "Multiplicamos esas probabilidades",
+      "y": 445
+    },
+    {
+      "i": 8,
+      "start": 62.111666666666665,
+      "end": 63.75166666666667,
+      "text": "condicionales y restamos el",
+      "y": 445
+    },
+    {
+      "i": 8,
+      "start": 63.75166666666667,
+      "end": 66.26499999999999,
+      "text": "resultado de uno. Con 23",
+      "y": 445
+    },
+    {
+      "i": 8,
+      "start": 66.26499999999999,
+      "end": 67.74499999999999,
+      "text": "personas obtenemos",
+      "y": 333
+    },
+    {
+      "i": 8,
+      "start": 67.74499999999999,
+      "end": 70.04166666666666,
+      "text": "50,73%.",
+      "y": 333
+    },
+    {
+      "i": 9,
+      "start": 70.07166666666666,
+      "end": 71.81166666666665,
+      "text": "Con 57 supera el",
+      "y": 333
+    },
+    {
+      "i": 9,
+      "start": 71.81166666666665,
+      "end": 73.24999999999999,
+      "text": "99%.",
+      "y": 333
+    },
+    {
+      "i": 10,
+      "start": 73.29999999999998,
+      "end": 74.87999999999998,
+      "text": "Y si agregamos personas hasta",
+      "y": 355
+    },
+    {
+      "i": 10,
+      "start": 74.87999999999998,
+      "end": 77.51999999999998,
+      "text": "superar las 365 fechas,",
+      "y": 355
+    },
+    {
+      "i": 10,
+      "start": 77.67999999999998,
+      "end": 79.39999999999998,
+      "text": "la coincidencia deja de ser",
+      "y": 355
+    },
+    {
+      "i": 10,
+      "start": 79.39999999999998,
+      "end": 81.76499999999999,
+      "text": "probable: con 366",
+      "y": 355
+    },
+    {
+      "i": 10,
+      "start": 81.76499999999999,
+      "end": 84.04499999999999,
+      "text": "personas, es seguro que al menos dos",
+      "y": 355
+    },
+    {
+      "i": 10,
+      "start": 84.04499999999999,
+      "end": 85.35999999999999,
+      "text": "comparten cumpleaños.",
+      "y": 355
+    },
+    {
+      "i": 11,
+      "start": 85.45499999999998,
+      "end": 87.27499999999999,
+      "text": "La clave nunca fue tu cumpleaños:",
+      "y": 355
+    },
+    {
+      "i": 11,
+      "start": 87.59499999999998,
+      "end": 89.51499999999999,
+      "text": "fueron todas las parejas posibles.",
+      "y": 355
+    }
+  ],
+  "peak": 0.72674560546875,
+  "voice_rms": 0.08595387637615204,
+  "music_rms_active": 0.005806773900985718,
+  "voice_music_db": 23.406612396240234,
+  "frames": 2154,
+  "duration": 89.75,
+  "subtitles_max_cps": 22.000000000000025,
+  "audio_sample_rate": 48000,
+  "music_local_duck": {
+    "cue": 3,
+    "extra_duck_db": 8,
+    "reason": "decoded AAC articulation check, voice unchanged",
+    "local_nominal_voice_music_db": 31
+  }
+}

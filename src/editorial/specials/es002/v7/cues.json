@@ -1,0 +1,90 @@
+[
+  {
+    "spoken": "Si estuvieras en una habitación con veintidós personas más, ¿apostarías a que hay dos que cumplen años el mismo día?",
+    "start": 0,
+    "end": 100,
+    "i": 1,
+    "chars": 116,
+    "words": 20
+  },
+  {
+    "spoken": "Con trescientas sesenta y cinco fechas posibles, veintitrés personas parecen pocas. El engaño está en pensar en tu propio cumpleaños.",
+    "start": 0,
+    "end": 100,
+    "i": 2,
+    "chars": 133,
+    "words": 20
+  },
+  {
+    "spoken": "Si buscás a alguien que cumpla el mismo día que vos, comparás veintidós parejas y, en nuestro modelo, la probabilidad es de apenas cinco coma ochenta y seis por ciento.",
+    "start": 0,
+    "end": 100,
+    "i": 3,
+    "chars": 168,
+    "words": 30
+  },
+  {
+    "spoken": "Pero no hace falta que coincidan con vos: pueden coincidir entre ellas. Eso genera doscientas cincuenta y tres parejas posibles.",
+    "start": 0,
+    "end": 100,
+    "i": 4,
+    "chars": 128,
+    "words": 20
+  },
+  {
+    "spoken": "¿Podemos entonces sumar sus probabilidades? No, porque algunos sucesos se superponen: si Ana coincide con Bruno y Bruno con Carla, Ana también coincide con Carla.",
+    "start": 0,
+    "end": 100,
+    "i": 5,
+    "chars": 162,
+    "words": 25
+  },
+  {
+    "spoken": "Por eso conviene calcular lo contrario: que nadie coincida. Con fechas equiprobables e independientes, la primera persona puede ocupar cualquiera de las trescientas sesenta y cinco fechas.",
+    "start": 0,
+    "end": 100,
+    "i": 6,
+    "chars": 188,
+    "words": 27
+  },
+  {
+    "spoken": "Para la segunda quedan trescientas sesenta y cuatro, para la tercera trescientas sesenta y tres, y así sucesivamente.",
+    "start": 0,
+    "end": 100,
+    "i": 7,
+    "chars": 117,
+    "words": 18
+  },
+  {
+    "spoken": "Multiplicamos esas probabilidades condicionales y restamos el resultado de uno. Con veintitrés personas obtenemos cincuenta coma setenta y tres por ciento.",
+    "start": 0,
+    "end": 100,
+    "i": 8,
+    "chars": 155,
+    "words": 21
+  },
+  {
+    "spoken": "Con cincuenta y siete supera el noventa y nueve por ciento.",
+    "start": 0,
+    "end": 100,
+    "i": 9,
+    "chars": 59,
+    "words": 11
+  },
+  {
+    "spoken": "Y si agregamos personas hasta superar las trescientas sesenta y cinco fechas, la coincidencia deja de ser probable: con trescientas sesenta y seis personas, es seguro que al menos dos comparten cumpleaños.",
+    "start": 0,
+    "end": 100,
+    "i": 10,
+    "chars": 205,
+    "words": 32
+  },
+  {
+    "spoken": "La clave nunca fue tu cumpleaños: fueron todas las parejas posibles.",
+    "start": 0,
+    "end": 100,
+    "i": 11,
+    "chars": 68,
+    "words": 11
+  }
+]

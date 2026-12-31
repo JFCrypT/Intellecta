@@ -1,0 +1,178 @@
+{
+  "status": "PASS",
+  "AAC_qa": [
+    {
+      "cue": 1,
+      "expected": "Si estuvieras en una habitación con veintidós personas más, ¿apostarías a que hay dos que cumplen años el mismo día?",
+      "start": 0.095,
+      "end": 6.925000000000001,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Si estuvieras en una habitación con 22 personas más, apostarías a que hay dos que cumplen años el mismo día.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 2,
+      "expected": "Con trescientas sesenta y cinco fechas posibles, veintitrés personas parecen pocas. El engaño está en pensar en tu propio cumpleaños.",
+      "start": 6.965,
+      "end": 15.275,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Con 365 fechas posibles, 23 personas parecen pocas. El engaño está en pensar en tu propio cumpleaños.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 3,
+      "expected": "Si buscás a alguien que cumpla el mismo día que vos, comparás veintidós parejas y, en nuestro modelo, la probabilidad es de apenas cinco coma ochenta y seis por ciento.",
+      "start": 15.273333333333333,
+      "end": 24.108333333333334,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "si buscas a alguien que cumpla el mismo día que vos, comparas 22 parejas y en nuestro modelo la probabilidad es de apenas 5,86%.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 4,
+      "expected": "Pero no hace falta que coincidan con vos: pueden coincidir entre ellas. Eso genera doscientas cincuenta y tres parejas posibles.",
+      "start": 24.085,
+      "end": 31.715000000000003,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Pero no hace falta que coincidan con vos, pueden coincidir entre ellas, eso genera 253 parejas posibles.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 5,
+      "expected": "¿Podemos entonces sumar sus probabilidades? No, porque algunos sucesos se superponen: si Ana coincide con Bruno y Bruno con Carla, Ana también coincide con Carla.",
+      "start": 31.71333333333334,
+      "end": 42.15,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "¿Podemos, entonces, sumar sus probabilidades? No, porque algunos sucesos se superponen. Si Ana coincide con Bruno y Bruno con Carla, Ana también coincide con Carla.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 6,
+      "expected": "Por eso conviene calcular lo contrario: que nadie coincida. Con fechas equiprobables e independientes, la primera persona puede ocupar cualquiera de las trescientas sesenta y cinco fechas.",
+      "start": 42.145,
+      "end": 53.635,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Por eso conviene calcular lo contrario, que nadie coincida, con fechas equiprobables e independientes. La primera persona puede ocupar cualquiera de las 365 fechas.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 7,
+      "expected": "Para la segunda quedan trescientas sesenta y cuatro, para la tercera trescientas sesenta y tres, y así sucesivamente.",
+      "start": 53.63333333333334,
+      "end": 60.275,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Para la segunda quedan 364, para la tercera 363 y así sucesivamente.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 8,
+      "expected": "Multiplicamos esas probabilidades condicionales y restamos el resultado de uno. Con veintitrés personas obtenemos cincuenta coma setenta y tres por ciento.",
+      "start": 60.28666666666667,
+      "end": 70.06666666666666,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Multiplicamos esas probabilidades condicionales y restamos el resultado de 1. Con 23 personas obtenemos 50,73%.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 9,
+      "expected": "Con cincuenta y siete supera el noventa y nueve por ciento.",
+      "start": 70.04666666666665,
+      "end": 73.27499999999999,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Con 57, supera el 99%.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 10,
+      "expected": "Y si agregamos personas hasta superar las trescientas sesenta y cinco fechas, la coincidencia deja de ser probable: con trescientas sesenta y seis personas, es seguro que al menos dos comparten cumpleaños.",
+      "start": 73.27499999999998,
+      "end": 85.38999999999999,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Y si agregamos personas hasta superar las 365 fechas, la coincidencia deja de ser probable. Con 366 personas, es seguro que al menos dos comparten cumpleaños.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 11,
+      "expected": "La clave nunca fue tu cumpleaños: fueron todas las parejas posibles.",
+      "start": 85.42999999999998,
+      "end": 89.53999999999999,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "La clave nunca fue tu cumpleaños, fueron todas las parejas posibles.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    }
+  ],
+  "decoded_aac_corr": 0.9996663929780634,
+  "decoded_aac_peak": 0.7294893264770508,
+  "decoded_pcm_sha256": "3057d37eb1dbd8779ecd2d3c9b93e4d5597b720feafc7a5349db675137ebd0f9",
+  "aac_packet_hash": "SHA256=16b51bd0e1762fe01b5b2f0766bb0dd135231f6cabf03ccdb09e3b8f1195cc24",
+  "AAC_file_sha256": "6adb9662416e6139b31ba88df8985d1b8cd71a2adf6131b02183dca477b90850",
+  "bitrate": "256k",
+  "voice_untouched_full_waveforms": true,
+  "duration_s": 89.75
+}

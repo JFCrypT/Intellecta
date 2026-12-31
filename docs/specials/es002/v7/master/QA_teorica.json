@@ -1,0 +1,43 @@
+{
+  "checks": "PASS",
+  "n": 23,
+  "real_xyz_rank": 3,
+  "dates": [
+    134,
+    5,
+    18,
+    41,
+    64,
+    78,
+    91,
+    108,
+    122,
+    151,
+    165,
+    179,
+    194,
+    209,
+    223,
+    246,
+    271,
+    134,
+    285,
+    302,
+    318,
+    342,
+    365
+  ],
+  "pair_indices": [
+    0,
+    17
+  ],
+  "date_ordinal": 134,
+  "pairs": 253,
+  "p23": 0.5072972343239854,
+  "p22": 0.4756953076625501,
+  "model": "365 equiprobable dates; independent birthdays. Illustration, not empirical evidence.",
+  "sources": [
+    "https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/491fa11552c94413806e5a09a9d6c237_MIT6_436JF18_lec05.pdf",
+    "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/9907ae0740731964bce45d8fc06989d2_MIT6_042JF10_chap16.pdf"
+  ]
+}

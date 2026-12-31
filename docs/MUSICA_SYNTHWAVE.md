@@ -44,3 +44,5 @@ El detalle de intervalos utilizados, validaciones y archivos autorizados se cons
 - ES001 v6r3 Especial Marte, Eyeless (Retrowave) — Never Sleep, CC0 1.0, corte 95–148,958333 s, SHA fuente exacta, 10 ventanas históricas CLAP positivas que cubren tramo y sin solapamiento; no afirmar nueva inferencia ni escucha humana. [Recibo](specials/es001/v6/master/PUBLICACION.json).
 
 - ES001 v7r2 narrativo: Eyeless (Retrowave) — Never Sleep (95–149 s) y Mutant Club — HoliznaCC0 (95–112,316667 s), ambas grabaciones existentes CC0, fundido de 0,4 s; SHA exactos y cobertura de ventanas CLAP históricas, sin afirmar escucha humana. La primera conserva el tramo previamente retirado de la misma pieza. [Recibo](specials/es001/v7/master/PUBLICACION.json).
+
+- ES002 v7 narrativo: Aerobics Synth Wave — Pro Sensory, CC0 1.0, segmento fuente 10–100,541667 s. QA de licencia, SHA, cobertura histórica de CLAP y no solapamiento. Se recortaron 19 cuadros de silencio con fundidos musicales breves sin alterar locución; no afirmar escucha humana. [Recibo](specials/es002/v7/master/PUBLICACION.json).

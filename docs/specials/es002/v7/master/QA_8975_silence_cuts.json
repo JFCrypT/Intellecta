@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "historical_master_sha256": "7ee204d2677a10dfa5e0040e706b4623b1951e28662d7ca53be9a0a877466836",
+  "old_frames": 2173,
+  "new_frames": 2154,
+  "new_duration_s": 89.75,
+  "removed_frames": 19,
+  "removed_sec": 0.7916666666666666,
+  "cuts": [
+    {
+      "old_frames": [
+        366,
+        367
+      ],
+      "old_sec": [
+        15.25,
+        15.291666666666666
+      ],
+      "removed_frames": 1,
+      "voice_rms": 0.0,
+      "voice_peak": 0.0,
+      "outside_ASR_word_ranges": true
+    },
+    {
+      "old_frames": [
+        579,
+        581
+      ],
+      "old_sec": [
+        24.125,
+        24.208333333333332
+      ],
+      "removed_frames": 2,
+      "voice_rms": 0.0002294086734764278,
+      "voice_peak": 0.001373291015625,
+      "outside_ASR_word_ranges": true
+    },
+    {
+      "old_frames": [
+        764,
+        765
+      ],
+      "old_sec": [
+        31.833333333333332,
+        31.875
+      ],
+      "removed_frames": 1,
+      "voice_rms": 0.0,
+      "voice_peak": 0.0,
+      "outside_ASR_word_ranges": true
+    },
+    {
+      "old_frames": [
+        1015,
+        1017
+      ],
+      "old_sec": [
+        42.291666666666664,
+        42.375
+      ],
+      "removed_frames": 2,
+      "voice_rms": 0.0003396162064746022,
+      "voice_peak": 0.001495361328125,
+      "outside_ASR_word_ranges": true
+    },
+    {
+      "old_frames": [
+        1293,
+        1294
+      ],
+      "old_sec": [
+        53.875,
+        53.916666666666664
+      ],
+      "removed_frames": 1,
+      "voice_rms": 0.0,
+      "voice_peak": 0.0,
+      "outside_ASR_word_ranges": true
+    },
+    {
+      "old_frames": [
+        1453,
+        1454
+      ],
+      "old_sec": [
+        60.541666666666664,
+        60.583333333333336
+      ],
+      "removed_frames": 1,
+      "voice_rms": 0.0002905659785028547,
+      "voice_peak": 0.001251220703125,
+      "outside_ASR_word_ranges": true
+    },
+    {
+      "old_frames": [
+        1571,
+        1575
+      ],
+      "old_sec": [
+        65.45833333333333,
+        65.625
+      ],
+      "removed_frames": 4,
+      "voice_rms": 0.00043427530908957124,
+      "voice_peak": 0.00103759765625,
+      "outside_ASR_word_ranges": true
+    },
+    {
+      "old_frames": [
+        1693,
+        1695
+      ],
+      "old_sec": [
+        70.54166666666667,
+        70.625
+      ],
+      "removed_frames": 2,
+      "voice_rms": 0.00017192396626342088,
+      "voice_peak": 0.000823974609375,
+      "outside_ASR_word_ranges": true
+    },
+    {
+      "old_frames": [
+        1772,
+        1773
+      ],
+      "old_sec": [
+        73.83333333333333,
+        73.875
+      ],
+      "removed_frames": 1,
+      "voice_rms": 2.344099630136043e-05,
+      "voice_peak": 0.00018310546875,
+      "outside_ASR_word_ranges": true
+    },
+    {
+      "old_frames": [
+        2169,
+        2173
+      ],
+      "old_sec": [
+        90.375,
+        90.54166666666667
+      ],
+      "removed_frames": 4,
+      "voice_rms": 0.0,
+      "voice_peak": 0.0,
+      "outside_ASR_word_ranges": true
+    }
+  ],
+  "all_words_preserved": true,
+  "voice_unchanged_samples_except_removed_silence": true,
+  "voice_rms_max_removed": 0.00043427530908957124,
+  "no_voice_speed_change": true,
+  "music_only_splice_fades_ms": 8,
+  "first_217_frames_untouched_by_cut_plan": true,
+  "max_subtitle_cps": 22.000000000000025
+}

@@ -1,0 +1,974 @@
+{
+  "status": "PASS",
+  "sha256": "f68cab8aa64d52551756593c4cf2aa66c2de5b6c5559ca8f9c27a499ab80ac93",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "2154"
+      },
+      {
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_read_frames": "4208"
+      }
+    ],
+    "format": {
+      "duration": "89.750000"
+    }
+  },
+  "raw_visual_sha256": "ece30dda60825137776951f7aa6d4e66951a6ed0b7146cdc34e0c4458eb41c3d",
+  "visual_samples": [
+    {
+      "time_s": 0,
+      "mean_abs_error_outside_subtitle": 0.7664416152263375
+    },
+    {
+      "time_s": 2,
+      "mean_abs_error_outside_subtitle": 0.9125677506775067
+    },
+    {
+      "time_s": 4,
+      "mean_abs_error_outside_subtitle": 0.7036630532971997
+    },
+    {
+      "time_s": 6.9,
+      "mean_abs_error_outside_subtitle": 1.5129403794037941
+    },
+    {
+      "time_s": 1.815,
+      "mean_abs_error_outside_subtitle": 0.9126513098464318
+    },
+    {
+      "time_s": 5.205,
+      "mean_abs_error_outside_subtitle": 1.4205856669677808
+    },
+    {
+      "time_s": 9.055,
+      "mean_abs_error_outside_subtitle": 1.5291523637458597
+    },
+    {
+      "time_s": 13.185,
+      "mean_abs_error_outside_subtitle": 1.3652280939476062
+    },
+    {
+      "time_s": 17.494583333333335,
+      "mean_abs_error_outside_subtitle": 1.1461600421559772
+    },
+    {
+      "time_s": 21.887083333333337,
+      "mean_abs_error_outside_subtitle": 1.3610004516711833
+    },
+    {
+      "time_s": 26.005000000000003,
+      "mean_abs_error_outside_subtitle": 1.182359229147847
+    },
+    {
+      "time_s": 29.795,
+      "mean_abs_error_outside_subtitle": 1.4545423065341765
+    },
+    {
+      "time_s": 34.335,
+      "mean_abs_error_outside_subtitle": 0.7996522131887985
+    },
+    {
+      "time_s": 39.528333333333336,
+      "mean_abs_error_outside_subtitle": 1.14701068955134
+    },
+    {
+      "time_s": 45.03,
+      "mean_abs_error_outside_subtitle": 1.1236239084613069
+    },
+    {
+      "time_s": 50.75,
+      "mean_abs_error_outside_subtitle": 1.4364438422162
+    },
+    {
+      "time_s": 55.306250000000006,
+      "mean_abs_error_outside_subtitle": 1.5114438422162
+    },
+    {
+      "time_s": 58.60208333333333,
+      "mean_abs_error_outside_subtitle": 1.5851866907557965
+    },
+    {
+      "time_s": 62.744166666666665,
+      "mean_abs_error_outside_subtitle": 1.534500150557061
+    },
+    {
+      "time_s": 67.60916666666665,
+      "mean_abs_error_outside_subtitle": 1.0866448358928034
+    },
+    {
+      "time_s": 70.86625,
+      "mean_abs_error_outside_subtitle": 1.135063233965673
+    },
+    {
+      "time_s": 72.45541666666665,
+      "mean_abs_error_outside_subtitle": 1.1579072568503463
+    },
+    {
+      "time_s": 76.31624999999998,
+      "mean_abs_error_outside_subtitle": 1.5073810599217103
+    },
+    {
+      "time_s": 82.34874999999998,
+      "mean_abs_error_outside_subtitle": 1.5978666064438423
+    },
+    {
+      "time_s": 86.46999999999998,
+      "mean_abs_error_outside_subtitle": 1.2311510087323096
+    },
+    {
+      "time_s": 88.49999999999999,
+      "mean_abs_error_outside_subtitle": 1.5002717554953326
+    }
+  ],
+  "visual_max_MAE_outside_subtitle": 1.5978666064438423,
+  "cover_exact_first_frame": true,
+  "cover_sha256": "b4e4135f62edd0f7c8be0ef9040d1945b1db4786da6a9f000d7a93e3ae421ca8",
+  "AAC_qa": [
+    {
+      "cue": 1,
+      "expected": "Si estuvieras en una habitación con veintidós personas más, ¿apostarías a que hay dos que cumplen años el mismo día?",
+      "start": 0.095,
+      "end": 6.925000000000001,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Si estuvieras en una habitación con 22 personas más, apostarías a que hay dos que cumplen años el mismo día.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 2,
+      "expected": "Con trescientas sesenta y cinco fechas posibles, veintitrés personas parecen pocas. El engaño está en pensar en tu propio cumpleaños.",
+      "start": 6.965,
+      "end": 15.275,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Con 365 fechas posibles, 23 personas parecen pocas. El engaño está en pensar en tu propio cumpleaños.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 3,
+      "expected": "Si buscás a alguien que cumpla el mismo día que vos, comparás veintidós parejas y, en nuestro modelo, la probabilidad es de apenas cinco coma ochenta y seis por ciento.",
+      "start": 15.273333333333333,
+      "end": 24.108333333333334,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "si buscas a alguien que cumpla el mismo día que vos, comparas 22 parejas y en nuestro modelo la probabilidad es de apenas 5,86%.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 4,
+      "expected": "Pero no hace falta que coincidan con vos: pueden coincidir entre ellas. Eso genera doscientas cincuenta y tres parejas posibles.",
+      "start": 24.085,
+      "end": 31.715000000000003,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Pero no hace falta que coincidan con vos, pueden coincidir entre ellas, eso genera 253 parejas posibles.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 5,
+      "expected": "¿Podemos entonces sumar sus probabilidades? No, porque algunos sucesos se superponen: si Ana coincide con Bruno y Bruno con Carla, Ana también coincide con Carla.",
+      "start": 31.71333333333334,
+      "end": 42.15,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "¿Podemos, entonces, sumar sus probabilidades? No, porque algunos sucesos se superponen. Si Ana coincide con Bruno y Bruno con Carla, Ana también coincide con Carla.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 6,
+      "expected": "Por eso conviene calcular lo contrario: que nadie coincida. Con fechas equiprobables e independientes, la primera persona puede ocupar cualquiera de las trescientas sesenta y cinco fechas.",
+      "start": 42.145,
+      "end": 53.635,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Por eso conviene calcular lo contrario, que nadie coincida, con fechas equiprobables e independientes. La primera persona puede ocupar cualquiera de las 365 fechas.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 7,
+      "expected": "Para la segunda quedan trescientas sesenta y cuatro, para la tercera trescientas sesenta y tres, y así sucesivamente.",
+      "start": 53.63333333333334,
+      "end": 60.275,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Para la segunda quedan 364, para la tercera 363 y así sucesivamente.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 8,
+      "expected": "Multiplicamos esas probabilidades condicionales y restamos el resultado de uno. Con veintitrés personas obtenemos cincuenta coma setenta y tres por ciento.",
+      "start": 60.28666666666667,
+      "end": 70.06666666666666,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Multiplicamos esas probabilidades condicionales y restamos el resultado de 1. Con 23 personas obtenemos 50,73%.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 9,
+      "expected": "Con cincuenta y siete supera el noventa y nueve por ciento.",
+      "start": 70.04666666666665,
+      "end": 73.27499999999999,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Con 57, supera el 99%.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 10,
+      "expected": "Y si agregamos personas hasta superar las trescientas sesenta y cinco fechas, la coincidencia deja de ser probable: con trescientas sesenta y seis personas, es seguro que al menos dos comparten cumpleaños.",
+      "start": 73.27499999999998,
+      "end": 85.38999999999999,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "Y si agregamos personas hasta superar las 365 fechas, la coincidencia deja de ser probable. Con 366 personas, es seguro que al menos dos comparten cumpleaños.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    },
+    {
+      "cue": 11,
+      "expected": "La clave nunca fue tu cumpleaños: fueron todas las parejas posibles.",
+      "start": 85.42999999999998,
+      "end": 89.53999999999999,
+      "decoded_AAC_asr": [
+        {
+          "beam": 5,
+          "text": "La clave nunca fue tu cumpleaños, fueron todas las parejas posibles.",
+          "exact_norm": true
+        }
+      ],
+      "decoded_AAC_subtake_asr": [],
+      "accepted": true
+    }
+  ],
+  "AAC_packet_hash_matches_verified_file": true,
+  "decoded_AAC_samples_match_verified_file": true,
+  "decoded_aac_corr": 0.9996663929780634,
+  "decoded_aac_peak": 0.7294893264770508,
+  "subtitles": [
+    {
+      "i": 1,
+      "start": 0.12,
+      "end": 1.7599999999999998,
+      "text": "Si estuvieras en una habitación con",
+      "y": 355
+    },
+    {
+      "i": 1,
+      "start": 1.7599999999999998,
+      "end": 3.06,
+      "text": "22 personas más,",
+      "y": 355
+    },
+    {
+      "i": 1,
+      "start": 3.68,
+      "end": 5.32,
+      "text": "¿apostarías a que hay dos que",
+      "y": 355
+    },
+    {
+      "i": 1,
+      "start": 5.32,
+      "end": 6.8999999999999995,
+      "text": "cumplen años el mismo día?",
+      "y": 355
+    },
+    {
+      "i": 2,
+      "start": 6.99,
+      "end": 9.17,
+      "text": "Con 365 fechas",
+      "y": 355
+    },
+    {
+      "i": 2,
+      "start": 9.17,
+      "end": 11.850000000000001,
+      "text": "posibles, 23 personas parecen",
+      "y": 355
+    },
+    {
+      "i": 2,
+      "start": 11.850000000000001,
+      "end": 14.05,
+      "text": "pocas. El engaño está en pensar en",
+      "y": 355
+    },
+    {
+      "i": 2,
+      "start": 14.05,
+      "end": 15.25,
+      "text": "tu propio cumpleaños.",
+      "y": 355
+    },
+    {
+      "i": 3,
+      "start": 15.298333333333334,
+      "end": 16.798333333333332,
+      "text": "Si buscás a alguien que cumpla el",
+      "y": 355
+    },
+    {
+      "i": 3,
+      "start": 16.798333333333332,
+      "end": 18.583333333333336,
+      "text": "mismo día que vos, comparás 22",
+      "y": 355
+    },
+    {
+      "i": 3,
+      "start": 18.583333333333336,
+      "end": 20.403333333333336,
+      "text": "parejas y, en nuestro modelo, la",
+      "y": 355
+    },
+    {
+      "i": 3,
+      "start": 20.403333333333336,
+      "end": 21.583333333333336,
+      "text": "probabilidad es de apenas",
+      "y": 355
+    },
+    {
+      "i": 3,
+      "start": 21.583333333333336,
+      "end": 24.083333333333336,
+      "text": "5,86%.",
+      "y": 355
+    },
+    {
+      "i": 4,
+      "start": 24.11,
+      "end": 25.85,
+      "text": "Pero no hace falta que coincidan con",
+      "y": 355
+    },
+    {
+      "i": 4,
+      "start": 25.85,
+      "end": 28.21,
+      "text": "vos: pueden coincidir entre ellas.",
+      "y": 355
+    },
+    {
+      "i": 4,
+      "start": 28.730000000000004,
+      "end": 30.950000000000003,
+      "text": "Eso genera 253 parejas",
+      "y": 355
+    },
+    {
+      "i": 4,
+      "start": 30.950000000000003,
+      "end": 31.689999999999998,
+      "text": "posibles.",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 31.738333333333337,
+      "end": 33.218333333333334,
+      "text": "¿Podemos entonces sumar sus",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 33.218333333333334,
+      "end": 35.87833333333334,
+      "text": "probabilidades? No, porque algunos",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 35.87833333333334,
+      "end": 38.06333333333334,
+      "text": "sucesos se superponen: si Ana",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 38.06333333333334,
+      "end": 39.70333333333334,
+      "text": "coincide con Bruno y Bruno con",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 39.70333333333334,
+      "end": 41.623333333333335,
+      "text": "Carla, Ana también coincide con",
+      "y": 355
+    },
+    {
+      "i": 5,
+      "start": 41.623333333333335,
+      "end": 42.125,
+      "text": "Carla.",
+      "y": 355
+    },
+    {
+      "i": 6,
+      "start": 42.17,
+      "end": 43.510000000000005,
+      "text": "Por eso conviene calcular lo",
+      "y": 445
+    },
+    {
+      "i": 6,
+      "start": 43.510000000000005,
+      "end": 46.21,
+      "text": "contrario: que nadie coincida. Con",
+      "y": 445
+    },
+    {
+      "i": 6,
+      "start": 46.21,
+      "end": 47.550000000000004,
+      "text": "fechas equiprobables e",
+      "y": 445
+    },
+    {
+      "i": 6,
+      "start": 47.550000000000004,
+      "end": 49.93,
+      "text": "independientes, la primera persona",
+      "y": 445
+    },
+    {
+      "i": 6,
+      "start": 49.93,
+      "end": 52.53,
+      "text": "puede ocupar cualquiera de las 365",
+      "y": 445
+    },
+    {
+      "i": 6,
+      "start": 52.53,
+      "end": 53.61,
+      "text": "fechas.",
+      "y": 445
+    },
+    {
+      "i": 7,
+      "start": 53.65833333333334,
+      "end": 56.31833333333334,
+      "text": "Para la segunda quedan 364,",
+      "y": 445
+    },
+    {
+      "i": 7,
+      "start": 56.34333333333334,
+      "end": 58.583333333333336,
+      "text": "para la tercera 363,",
+      "y": 445
+    },
+    {
+      "i": 7,
+      "start": 58.583333333333336,
+      "end": 60.25,
+      "text": "y así sucesivamente.",
+      "y": 445
+    },
+    {
+      "i": 8,
+      "start": 60.31166666666667,
+      "end": 62.111666666666665,
+      "text": "Multiplicamos esas probabilidades",
+      "y": 445
+    },
+    {
+      "i": 8,
+      "start": 62.111666666666665,
+      "end": 63.75166666666667,
+      "text": "condicionales y restamos el",
+      "y": 445
+    },
+    {
+      "i": 8,
+      "start": 63.75166666666667,
+      "end": 66.26499999999999,
+      "text": "resultado de uno. Con 23",
+      "y": 445
+    },
+    {
+      "i": 8,
+      "start": 66.26499999999999,
+      "end": 67.74499999999999,
+      "text": "personas obtenemos",
+      "y": 333
+    },
+    {
+      "i": 8,
+      "start": 67.74499999999999,
+      "end": 70.04166666666666,
+      "text": "50,73%.",
+      "y": 333
+    },
+    {
+      "i": 9,
+      "start": 70.07166666666666,
+      "end": 71.81166666666665,
+      "text": "Con 57 supera el",
+      "y": 333
+    },
+    {
+      "i": 9,
+      "start": 71.81166666666665,
+      "end": 73.24999999999999,
+      "text": "99%.",
+      "y": 333
+    },
+    {
+      "i": 10,
+      "start": 73.29999999999998,
+      "end": 74.87999999999998,
+      "text": "Y si agregamos personas hasta",
+      "y": 355
+    },
+    {
+      "i": 10,
+      "start": 74.87999999999998,
+      "end": 77.51999999999998,
+      "text": "superar las 365 fechas,",
+      "y": 355
+    },
+    {
+      "i": 10,
+      "start": 77.67999999999998,
+      "end": 79.39999999999998,
+      "text": "la coincidencia deja de ser",
+      "y": 355
+    },
+    {
+      "i": 10,
+      "start": 79.39999999999998,
+      "end": 81.76499999999999,
+      "text": "probable: con 366",
+      "y": 355
+    },
+    {
+      "i": 10,
+      "start": 81.76499999999999,
+      "end": 84.04499999999999,
+      "text": "personas, es seguro que al menos dos",
+      "y": 355
+    },
+    {
+      "i": 10,
+      "start": 84.04499999999999,
+      "end": 85.35999999999999,
+      "text": "comparten cumpleaños.",
+      "y": 355
+    },
+    {
+      "i": 11,
+      "start": 85.45499999999998,
+      "end": 87.27499999999999,
+      "text": "La clave nunca fue tu cumpleaños:",
+      "y": 355
+    },
+    {
+      "i": 11,
+      "start": 87.59499999999998,
+      "end": 89.51499999999999,
+      "text": "fueron todas las parejas posibles.",
+      "y": 355
+    }
+  ],
+  "max_subtitle_cps": 22.000000000000025,
+  "music": {
+    "title": "Aerobics Synth Wave",
+    "author": "Pro Sensory",
+    "license": "CC0 1.0 Universal public domain dedication",
+    "source": "https://opengameart.org/content/aerobics-synth-wave",
+    "original_sha256": "15281c6009faf208c3a5aa0ac80fddc27346528f7d1e5bf2efc5025b29ab591d",
+    "local_archive": "[archivo privado verificado]",
+    "intervals_s": [
+      [
+        10,
+        100.54166666666667
+      ]
+    ],
+    "crossfade_s": 0,
+    "no_overlap_in_verified_ledger": true,
+    "historical_scan_library": "[archivo privado verificado]",
+    "historical_CLAP_coverage_entire_interval": true,
+    "specific_historical_CLAP_windows": [
+      {
+        "time": 10.0,
+        "margin": 2.3093090057373047,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.3270694613456726
+      },
+      {
+        "time": 20.0,
+        "margin": 2.1524534225463867,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.31936606764793396
+      },
+      {
+        "time": 30.0,
+        "margin": 1.1692609786987305,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.34026432037353516
+      },
+      {
+        "time": 40.0,
+        "margin": 1.5050783157348633,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.3561228811740875
+      },
+      {
+        "time": 50.0,
+        "margin": 1.9415059089660645,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.34214451909065247
+      },
+      {
+        "time": 60.0,
+        "margin": 2.1475791931152344,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.33052051067352295
+      },
+      {
+        "time": 70.0,
+        "margin": 1.9864511489868164,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.3165123462677002
+      },
+      {
+        "time": 80.0,
+        "margin": 2.2517032623291016,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.328090101480484
+      },
+      {
+        "time": 90.0,
+        "margin": 1.7459077835083008,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.3319080173969269
+      },
+      {
+        "time": 100.0,
+        "margin": 0.9981913566589355,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.34456831216812134
+      }
+    ],
+    "min_margin": 0.9981913566589355,
+    "min_1s_rms": 0.2219659596170851,
+    "beat_autocorrelation_bpm": 133.92857142857142,
+    "cut_sha256": "2e137bcdcc16c697d4b985577e03f53792c913f5abc30a6b7dd43add07237a8b",
+    "qualification": "Original authorized local CC0 recording; exact selected interval covered by positive prior CLAP windows. Newly computed segment energy and beat diagnostic, not human audition.",
+    "shortened_same_recording": {
+      "removed_local_video_sec": [
+        [
+          15.25,
+          15.291666666666666
+        ],
+        [
+          24.125,
+          24.208333333333332
+        ],
+        [
+          31.833333333333332,
+          31.875
+        ],
+        [
+          42.291666666666664,
+          42.375
+        ],
+        [
+          53.875,
+          53.916666666666664
+        ],
+        [
+          60.541666666666664,
+          60.583333333333336
+        ],
+        [
+          65.45833333333333,
+          65.625
+        ],
+        [
+          70.54166666666667,
+          70.625
+        ],
+        [
+          73.83333333333333,
+          73.875
+        ],
+        [
+          90.375,
+          90.54166666666667
+        ]
+      ],
+      "source_cuts_sec": [
+        [
+          25.25,
+          25.291666666666664
+        ],
+        [
+          34.125,
+          34.20833333333333
+        ],
+        [
+          41.83333333333333,
+          41.875
+        ],
+        [
+          52.291666666666664,
+          52.375
+        ],
+        [
+          63.875,
+          63.916666666666664
+        ],
+        [
+          70.54166666666666,
+          70.58333333333334
+        ],
+        [
+          75.45833333333333,
+          75.625
+        ],
+        [
+          80.54166666666667,
+          80.625
+        ],
+        [
+          83.83333333333333,
+          83.875
+        ],
+        [
+          100.375,
+          100.54166666666667
+        ]
+      ],
+      "click_protection_music_only_fade_ms": 8,
+      "no_speech_acceleration": true
+    }
+  },
+  "mix_voice_music_db": 23.406612396240234,
+  "resolution_note": "1080×1920 Lanczos upscale from Manim 540×960 24fps native motion; exact approved opener, brief reading holds after retaining full phonations, certainty scene natively rerendered; AAC stream copy from independently audited audio-only file.",
+  "master_variant": "89,75s canonical for identical IG/TT publication; 90,541667s historical retained",
+  "silence_only_cut_QA": {
+    "status": "PASS",
+    "historical_master_sha256": "7ee204d2677a10dfa5e0040e706b4623b1951e28662d7ca53be9a0a877466836",
+    "old_frames": 2173,
+    "new_frames": 2154,
+    "new_duration_s": 89.75,
+    "removed_frames": 19,
+    "removed_sec": 0.7916666666666666,
+    "cuts": [
+      {
+        "old_frames": [
+          366,
+          367
+        ],
+        "old_sec": [
+          15.25,
+          15.291666666666666
+        ],
+        "removed_frames": 1,
+        "voice_rms": 0.0,
+        "voice_peak": 0.0,
+        "outside_ASR_word_ranges": true
+      },
+      {
+        "old_frames": [
+          579,
+          581
+        ],
+        "old_sec": [
+          24.125,
+          24.208333333333332
+        ],
+        "removed_frames": 2,
+        "voice_rms": 0.0002294086734764278,
+        "voice_peak": 0.001373291015625,
+        "outside_ASR_word_ranges": true
+      },
+      {
+        "old_frames": [
+          764,
+          765
+        ],
+        "old_sec": [
+          31.833333333333332,
+          31.875
+        ],
+        "removed_frames": 1,
+        "voice_rms": 0.0,
+        "voice_peak": 0.0,
+        "outside_ASR_word_ranges": true
+      },
+      {
+        "old_frames": [
+          1015,
+          1017
+        ],
+        "old_sec": [
+          42.291666666666664,
+          42.375
+        ],
+        "removed_frames": 2,
+        "voice_rms": 0.0003396162064746022,
+        "voice_peak": 0.001495361328125,
+        "outside_ASR_word_ranges": true
+      },
+      {
+        "old_frames": [
+          1293,
+          1294
+        ],
+        "old_sec": [
+          53.875,
+          53.916666666666664
+        ],
+        "removed_frames": 1,
+        "voice_rms": 0.0,
+        "voice_peak": 0.0,
+        "outside_ASR_word_ranges": true
+      },
+      {
+        "old_frames": [
+          1453,
+          1454
+        ],
+        "old_sec": [
+          60.541666666666664,
+          60.583333333333336
+        ],
+        "removed_frames": 1,
+        "voice_rms": 0.0002905659785028547,
+        "voice_peak": 0.001251220703125,
+        "outside_ASR_word_ranges": true
+      },
+      {
+        "old_frames": [
+          1571,
+          1575
+        ],
+        "old_sec": [
+          65.45833333333333,
+          65.625
+        ],
+        "removed_frames": 4,
+        "voice_rms": 0.00043427530908957124,
+        "voice_peak": 0.00103759765625,
+        "outside_ASR_word_ranges": true
+      },
+      {
+        "old_frames": [
+          1693,
+          1695
+        ],
+        "old_sec": [
+          70.54166666666667,
+          70.625
+        ],
+        "removed_frames": 2,
+        "voice_rms": 0.00017192396626342088,
+        "voice_peak": 0.000823974609375,
+        "outside_ASR_word_ranges": true
+      },
+      {
+        "old_frames": [
+          1772,
+          1773
+        ],
+        "old_sec": [
+          73.83333333333333,
+          73.875
+        ],
+        "removed_frames": 1,
+        "voice_rms": 2.344099630136043e-05,
+        "voice_peak": 0.00018310546875,
+        "outside_ASR_word_ranges": true
+      },
+      {
+        "old_frames": [
+          2169,
+          2173
+        ],
+        "old_sec": [
+          90.375,
+          90.54166666666667
+        ],
+        "removed_frames": 4,
+        "voice_rms": 0.0,
+        "voice_peak": 0.0,
+        "outside_ASR_word_ranges": true
+      }
+    ],
+    "all_words_preserved": true,
+    "voice_unchanged_samples_except_removed_silence": true,
+    "voice_rms_max_removed": 0.00043427530908957124,
+    "no_voice_speed_change": true,
+    "music_only_splice_fades_ms": 8,
+    "first_217_frames_untouched_by_cut_plan": true,
+    "max_subtitle_cps": 22.000000000000025
+  }
+}
