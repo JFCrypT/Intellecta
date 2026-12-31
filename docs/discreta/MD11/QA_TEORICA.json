@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "course": "Clase 9 criptografía de clave pública; pp.6–9 definiciones, pp.11–15 generación, p.17 cifrado, p.19 descifrado, p.21 puntos fijos. Se preservan parámetros y CRIPTO; corregidas permutación de etiquetas, alcance de fórmula Euler y erratas de exponente/división.",
+  "sources": [
+    "Menezes, van Oorschot, Vanstone, Handbook of Applied Cryptography, §8.2, https://cacr.uwaterloo.ca/hac/about/chap8.pdf",
+    "IETF RFC 8017 §§3,5,7,8 https://www.rfc-editor.org/rfc/rfc8017.html",
+    "NIST DLMF §27.2–27.3 https://dlmf.nist.gov/27.2 https://dlmf.nist.gov/27.3",
+    "MIT 18.310 Coding for Secrecy https://math.mit.edu/~djk/18.310/Lecture-Notes/coding_for_secrecy_2007"
+  ],
+  "checks": [
+    "count 216 coprime residues",
+    "ed=1 mod216, Bezout",
+    "all course ASCII c values",
+    "all 247 messages decrypt exactly including nonunits",
+    "square-and-multiply both directions",
+    "15 fixed points exhaustive and group count"
+  ],
+  "fixed": [
+    0,
+    1,
+    18,
+    38,
+    39,
+    57,
+    77,
+    96,
+    151,
+    170,
+    190,
+    208,
+    209,
+    229,
+    246
+  ]
+}
