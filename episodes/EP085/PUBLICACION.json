@@ -36,15 +36,21 @@
     "portada": "primer cuadro exacto PNG cargado en ambas, sin selección automática",
     "hashtags": 10,
     "etiqueta_IA": "TikTok activa; voz sintetizada Orpheus Rioplatense 1795",
-    "status": "publicado y verificado en espejo; 75 publicaciones en cada red"
+    "status": "retirado y verificado en ambas redes por orden expresa de José; master conservado",
+    "retirado_ART": "2026-12-31 09:24",
+    "vistas_antes_retiro": {
+      "instagram": 1,
+      "tiktok": 0
+    }
   },
   "drive": {
     "estado": "privado, SHA-256 y tamaño exactos verificados; índice 159 archivos",
     "files_verified": 159
   },
   "contenido": "Mismo modelo plano 2R ideal, L1=0.20 m, L2=0.15 m; posición (0.20,0.15) m para q=(0°,90°). No simulación dinámica ni ensayo físico.",
-  "public_count_each": 75,
-  "original_educational_count_each": 63,
+  "public_count_each": 74,
+  "original_educational_count_each": 62,
   "reediciones_count_each": 10,
-  "especiales_count_each": 1
+  "especiales_count_each": 1,
+  "status_actual": "retirado; calendar suspendido"
 }
