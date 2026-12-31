@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "course": "Clase 3 pp.63–70",
+  "sources": [
+    "MIT 6.046J Design and Analysis of Algorithms Lecture 4 minimum spanning trees https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2012/bb54568c86c60d86b25e9c1111470384_MIT6_046JS12_lec04.pdf",
+    "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.tree.mst.minimum_spanning_tree.html",
+    "Diestel Graph Theory 6e §1.5"
+  ],
+  "checks": [
+    "Prim/Kruskal NetworkX exact same optimal edges and cost11",
+    "exhaustive spanning trees minimum11",
+    "MST vs shortest path A-B 5 vs 4",
+    "connected 5 vertices 4 edges",
+    "Kruskal rejects cycle AB, greedy cut correct"
+  ],
+  "note": "Prim standard starts arbitrary vertex, class variant starts global lightest edge compatible with MST. No weights nonnegative precondition; connected graph; forest for disconnected."
+}
