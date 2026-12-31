@@ -1,0 +1,107 @@
+{
+  "sha256": "538d01b3feaf8428a8475cbd2a256a6ae99b87dce4db18427bb90ef6820f41b3",
+  "frame_count": 1353,
+  "duration": 56.375,
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "audio_stream_count": 0,
+  "decode": "PASS",
+  "samples": [
+    0,
+    0.6,
+    1.5,
+    3.0,
+    4.8,
+    6.0,
+    6.58,
+    10.20835,
+    13.716700000000001,
+    13.9967,
+    17.83335,
+    21.55,
+    21.83,
+    25.33335,
+    28.7167,
+    28.996699999999997,
+    31.7292,
+    34.341699999999996,
+    34.6217,
+    37.8125,
+    40.8833,
+    41.1633,
+    46.166650000000004,
+    51.05,
+    51.33,
+    53.8125,
+    56.175
+  ],
+  "scene_motion": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 6.5,
+      "duration": 6.5,
+      "active_frame_pct": 86.45,
+      "avg_luma_change": 0.138
+    },
+    {
+      "scene": 2,
+      "start": 6.5,
+      "end": 13.9167,
+      "duration": 7.4167,
+      "active_frame_pct": 92.66,
+      "avg_luma_change": 0.225
+    },
+    {
+      "scene": 3,
+      "start": 13.9167,
+      "end": 21.75,
+      "duration": 7.8333,
+      "active_frame_pct": 98.4,
+      "avg_luma_change": 0.113
+    },
+    {
+      "scene": 4,
+      "start": 21.75,
+      "end": 28.9167,
+      "duration": 7.1667,
+      "active_frame_pct": 97.66,
+      "avg_luma_change": 0.276
+    },
+    {
+      "scene": 5,
+      "start": 28.9167,
+      "end": 34.5417,
+      "duration": 5.625,
+      "active_frame_pct": 97.01,
+      "avg_luma_change": 0.693
+    },
+    {
+      "scene": 6,
+      "start": 34.5417,
+      "end": 41.0833,
+      "duration": 6.5416,
+      "active_frame_pct": 98.08,
+      "avg_luma_change": 0.139
+    },
+    {
+      "scene": 7,
+      "start": 41.0833,
+      "end": 51.25,
+      "duration": 10.1667,
+      "active_frame_pct": 91.77,
+      "avg_luma_change": 0.166
+    },
+    {
+      "scene": 8,
+      "start": 51.25,
+      "end": 56.375,
+      "duration": 5.125,
+      "active_frame_pct": 47.54,
+      "avg_luma_change": 0.083
+    }
+  ],
+  "longest_identical_frames_run_s": 1.25,
+  "longest_identical_frames_start_s": 55.083333333333336
+}

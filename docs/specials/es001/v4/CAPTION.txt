@@ -1,0 +1,9 @@
+¿Un clic de 36 minutos? ¿Por qué TCP/IP no funciona igual en Marte?
+
+Compará dos conexiones hipotéticas: una con RTT de 20 ms y otra con 36 minutos. Es una espera 108.000 veces mayor. La distancia impone un límite físico: en el segundo ejemplo, el cliente alcanza el estado establecido a los 36 minutos y Marte recibe el ACK final a los 54 minutos. A 1 Mbit/s, el producto tasa-retardo es 270 MB decimales de datos sin confirmar idealmente, no una tasa real de una misión. 
+
+Los cortes complican todavía más la comunicación. DTN y Bundle Protocol permiten mantener y reenviar datos cuando hay contacto disponible; no eliminan los retardos y pueden usar TCP en enlaces adecuados. Esquemas y tiempo visual comprimido, no a escala.
+
+Fuentes: NASA Mars Relay Network y DTN; NASA/JPL conjunción solar; RFC 9293, 2488, 6298, 9171 y 9174.
+#Intellecta #Marte #TCPIP #RedesDeDatos #EspacioProfundo #NASA #Telecomunicaciones #DTN #Ingenieria #ComputerScience
+Preliminar sin audio; crédito de música y aviso de voz sintética se agregarán al máster autorizado.

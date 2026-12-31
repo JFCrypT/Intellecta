@@ -1,0 +1,19 @@
+{
+  "duration_s": 47.083333,
+  "frames": 1130,
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "audio": false,
+  "bytes": 2218153,
+  "sha256": "7d3b98a30f2196b4ff10d344521ea9f096b4207bf116a553eb84e0f1faf8250f",
+  "decoded_without_error": true,
+  "sampled_visual_frames": 47,
+  "contact_sheets": [
+    "ES003_contact_01.jpg",
+    "ES003_contact_02.jpg",
+    "ES003_contact_03.jpg",
+    "ES003_contact_04.jpg"
+  ],
+  "first_frame": "qa/ES003_first_frame.png"
+}

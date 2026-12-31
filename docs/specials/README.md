@@ -1,5 +1,7 @@
 # Especiales Intellecta
 
+**Actualización 31/12/2026 13:53 ART — v4.** José rechazó las tres preliminares v3 por falta de curiosidad y movimiento narrativo. Se conservan como historia, no son elegibles para producción. Tras volver a aplicar el diferencial del segundo análisis: (1) contradicción visual y resultado inesperado, (2) comparación controlada con un cambio explícito, (3) sucesivas recompensas y reganchos justificados por el fenómeno. Se entregaron las tres nuevas preliminares silenciosas completas, teoría y visual PASS: ES001 (56,375 s, 1353 cuadros) [guion y QA](es001/v4/QA_v4_teorica.md); ES002 (45,042 s, 1081 cuadros) [guion y QA](es002/v4/QA_teorico_storyboard_v4.md); ES003 (47,083 s, 1130 cuadros) [guion y QA](es003/v4/STORYBOARD_ES003_v4.md). Aprobación explícita exacta v4 pendiente. Sin voz, música ni publicaciones. Robótica mañana sin cambios.
+
 **MANDATO 31/12/2026 12:30 ART:** José seleccionó los tres Especiales ES001–003. 36 ciclos de rediseño y Robótica definitiva cerrados 12:40 ART. Luego producir los tres videos preliminares íntegros Manim, sin voz ni música, con auditoría teórica y visual; presentar juntos en chat y esperar aprobación exacta. Solo después producir los tres másteres con voz, synthwave existente autorizado, subtítulos, QA audiovisual y publicar en espejo. Hoy solamente Especiales; Robótica mañana.
 
 ## Mandato y flujo
@@ -10,9 +12,9 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 
 | ID | Título | Estado | Propuesta / QA |
 |---|---|---|---|
-| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Seleccionado para rediseño 31/12 12:27; retirado previo, máster y QA privado intactos. Preliminar sin audio entregado 12:50; QA PASS; espera aprobación exacta | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest final](mars/MANIFEST_FINAL.json), [QA final](mars/QA_FINAL_ES001.json), [recibo](mars/PUBLICACION.json) |
-| ES002 | Paradoja del cumpleaños | Seleccionado 31/12 12:27. Preliminar sin audio entregado 12:50; QA PASS; espera aprobación exacta | Pendiente |
-| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | Seleccionado 31/12 12:27. Nueva explicación visual del ciclo LLM ya publicado (EP070–072/CS027); no forma parte de agentes ni RAG pendientes. Preliminar sin audio entregado 12:50; QA PASS; espera aprobación exacta. | Pendiente: conectar tokenización, embeddings, atención, logits y predicción autorregresiva en visualización dinámica bajo el nuevo estándar. |
+| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Seleccionado para rediseño 31/12 12:27; retirado previo, máster y QA privado intactos. Preliminar v3 rechazado 13:40. Preliminar silencioso v4 entregado 13:53; QA PASS; espera aprobación exacta | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest final](mars/MANIFEST_FINAL.json), [QA final](mars/QA_FINAL_ES001.json), [recibo](mars/PUBLICACION.json) |
+| ES002 | Paradoja del cumpleaños | Seleccionado 31/12 12:27. Preliminar v3 rechazado 13:40. Preliminar silencioso v4 entregado 13:53; QA PASS; espera aprobación exacta | Pendiente |
+| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | Seleccionado 31/12 12:27. Nueva explicación visual del ciclo LLM ya publicado (EP070–072/CS027); no forma parte de agentes ni RAG pendientes. Preliminar v3 rechazado 13:40. Preliminar silencioso v4 entregado 13:53; QA PASS; espera aprobación exacta. | Pendiente: conectar tokenización, embeddings, atención, logits y predicción autorregresiva en visualización dinámica bajo el nuevo estándar. |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 

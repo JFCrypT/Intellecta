@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T12:50:00-03:00",
+  "updated_art": "2026-12-31T13:53:30-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1474,28 +1474,61 @@
       "id": "ES001",
       "status": "preview_delivered_wait_exact_approval",
       "qa": "theory_and_visual_pass",
-      "preview_sha256": "0a27b785ad5c63044a5d2dd53c6c11065880f5ad3dc5c7eff15864d7b98f9447",
-      "checkpoint_sha256": "bd939ac2e528a817523056c04e9b9405464f7b7f9daf2082a313eaa0464c331d",
-      "duration_s": 68.416667,
-      "publication": "not_authorized_until_visual_approval_and_final_QA"
+      "preview_sha256": "538d01b3feaf8428a8475cbd2a256a6ae99b87dce4db18427bb90ef6820f41b3",
+      "checkpoint_sha256": "938b6cf5b670379b5b4e9133bda908e7adfb507a14ccd0c30e1a2a0b7d9fcffa",
+      "duration_s": 56.375,
+      "publication": "not_authorized_until_visual_approval_and_final_QA",
+      "previous_preview": {
+        "revision": "v3",
+        "status": "rejected_visual_editorial",
+        "preview_sha256": "0a27b785ad5c63044a5d2dd53c6c11065880f5ad3dc5c7eff15864d7b98f9447",
+        "checkpoint_sha256": "bd939ac2e528a817523056c04e9b9405464f7b7f9daf2082a313eaa0464c331d",
+        "duration_s": 68.416667,
+        "rejection_art": "2026-12-31T13:40:38-03:00",
+        "reason": "No genera curiosidad; volver a aplicar diferencial de segundo estudio"
+      },
+      "frames": 1353,
+      "revision": "v4r3"
     },
     {
       "id": "ES002",
       "status": "preview_delivered_wait_exact_approval",
       "qa": "theory_and_visual_pass",
-      "preview_sha256": "7ff239292c05abff71ba7a9fa3681423925fb2b4f59e5c59ae0570701d795994",
-      "checkpoint_sha256": "261a985b2fea7e2d145387546432a0f6ab76806f2c21938479c7930df007f89e",
-      "duration_s": 59.75,
-      "publication": "not_authorized_until_visual_approval_and_final_QA"
+      "preview_sha256": "3cb1af4e0a3de5aaeae8c7dd0705beb5f3954df3fbcb0aed029dac5fe1b817f3",
+      "checkpoint_sha256": "7ae0f8c4acec7e10faf276ae11f229e7783ca30e175447413fc6847d22467e6d",
+      "duration_s": 45.041667,
+      "publication": "not_authorized_until_visual_approval_and_final_QA",
+      "previous_preview": {
+        "revision": "v3",
+        "status": "rejected_visual_editorial",
+        "preview_sha256": "7ff239292c05abff71ba7a9fa3681423925fb2b4f59e5c59ae0570701d795994",
+        "checkpoint_sha256": "261a985b2fea7e2d145387546432a0f6ab76806f2c21938479c7930df007f89e",
+        "duration_s": 59.75,
+        "rejection_art": "2026-12-31T13:40:38-03:00",
+        "reason": "No genera curiosidad; volver a aplicar diferencial de segundo estudio"
+      },
+      "frames": 1081,
+      "revision": "v4r3"
     },
     {
       "id": "ES003",
       "status": "preview_delivered_wait_exact_approval",
       "qa": "theory_and_visual_pass",
-      "preview_sha256": "b94c32d93e0dc4cc773165e5e6ddb0b8ff8d90882ef02e6a1d8b9759408efd5e",
-      "checkpoint_sha256": "328a318aebe63749695326a886ecb05ce1708cb286d077df3cc73ad8b985778b",
-      "duration_s": 62.125,
-      "publication": "not_authorized_until_visual_approval_and_final_QA"
+      "preview_sha256": "7d3b98a30f2196b4ff10d344521ea9f096b4207bf116a553eb84e0f1faf8250f",
+      "checkpoint_sha256": "9948bb0a983a6535ac839f03e97ca46131806ce845e7df14364fcc0d8d17fcf2",
+      "duration_s": 47.083333,
+      "publication": "not_authorized_until_visual_approval_and_final_QA",
+      "previous_preview": {
+        "revision": "v3",
+        "status": "rejected_visual_editorial",
+        "preview_sha256": "b94c32d93e0dc4cc773165e5e6ddb0b8ff8d90882ef02e6a1d8b9759408efd5e",
+        "checkpoint_sha256": "328a318aebe63749695326a886ecb05ce1708cb286d077df3cc73ad8b985778b",
+        "duration_s": 62.125,
+        "rejection_art": "2026-12-31T13:40:38-03:00",
+        "reason": "No genera curiosidad; volver a aplicar diferencial de segundo estudio"
+      },
+      "frames": 1130,
+      "revision": "v4r5"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "frames": 1130,
+  "adjacent_mean_abs_difference_threshold": 0.035,
+  "changed_pairs": 672,
+  "longest_nearly_static_run_s": 2.1666666666666665,
+  "first7s_changed_pairs": 107,
+  "video_sha256": "7d3b98a30f2196b4ff10d344521ea9f096b4207bf116a553eb84e0f1faf8250f"
+}

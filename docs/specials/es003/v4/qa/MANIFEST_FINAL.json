@@ -1,0 +1,97 @@
+{
+  "episode": "ES003",
+  "revision": "v4_r5",
+  "status": "preview_revised_waiting_exact_approval",
+  "video_sha256": "7d3b98a30f2196b4ff10d344521ea9f096b4207bf116a553eb84e0f1faf8250f",
+  "duration_s": 47.083333,
+  "frames": 1130,
+  "manim_version": "0.19.0",
+  "played_animations": 79,
+  "numeric_assertions": 34,
+  "files": {
+    "es003_v4.py": {
+      "sha256": "e823a9740bbf045b8da4da9ca941e5b3c2cf9064a39c0cd650f5f9a0dad70446",
+      "size_bytes": 18599
+    },
+    "toy_llm_v4.py": {
+      "sha256": "b29ea2527df0bb55ab89fff84c40c84ba49cfe11b5d96d751f4594ae5969d32c",
+      "size_bytes": 1635
+    },
+    "qa_numeric_v4.py": {
+      "sha256": "d92f2ccf410415dd54066b0c3ebb6d5fc8995e627f468e41dddbed0bb315e1d7",
+      "size_bytes": 3803
+    },
+    "verify_media_v4.py": {
+      "sha256": "b7498b1033b46bf4171a9b27e48f5133d42ef4084c7911177a6cc9cd7d9fd57f",
+      "size_bytes": 2001
+    },
+    "qa_motion_v4.py": {
+      "sha256": "dca51b420ad249ba376f3ee83d86ad25094757aa0a71457d038d13c2f156a8a5",
+      "size_bytes": 771
+    },
+    "STORYBOARD_ES003_v4.md": {
+      "sha256": "f514b5e51947463a6451a1273de0ce7eb5a96bb0829cc2a40d1c3a3de3f31a56",
+      "size_bytes": 5493
+    },
+    "CAPTION_ES003_v4.txt": {
+      "sha256": "f5d1bb88c5b4a405da656b8754fbd03b6ababff194e03d30832a2d86c42f9526",
+      "size_bytes": 859
+    },
+    "qa/qa_numeric.json": {
+      "sha256": "8ea00f4d5f558482698dff9b00f82db198093bd628c4cff3a3af29920982c38e",
+      "size_bytes": 4089
+    },
+    "qa/media_QA.json": {
+      "sha256": "e4add8808472f13ade78b4b9d20bf1d62cafbcfefd897788bc3f25e2493cd9a9",
+      "size_bytes": 458
+    },
+    "qa/motion_QA.json": {
+      "sha256": "5cb883d762599285f452f804897e9d246f4654acf7ce01f0da2496dad70f28a1",
+      "size_bytes": 266
+    },
+    "qa/QA_VISUAL.md": {
+      "sha256": "8555bd9181928119d8ab3e3a7069f1036b1356917ce55b093ea11d13fb7fbda3",
+      "size_bytes": 3262
+    },
+    "qa/ES003_first_frame.png": {
+      "sha256": "e2aa3e6b03dd625fc8772f582d0aff174060b629833de3cb1618ba75f764b335",
+      "size_bytes": 86720
+    },
+    "media_final/ES003_v4_preliminar.mp4": {
+      "sha256": "7d3b98a30f2196b4ff10d344521ea9f096b4207bf116a553eb84e0f1faf8250f",
+      "size_bytes": 2218153
+    },
+    "qa/ES003_contact_01.jpg": {
+      "sha256": "3d9036723bd167240b3d39e473b2d3849113182e42898431b2c2c76b565ee682",
+      "size_bytes": 313454
+    },
+    "qa/ES003_contact_02.jpg": {
+      "sha256": "0e90cd22a167d4cf6b1d0264e1a1e5182041602e06358d9079fd415d873db967",
+      "size_bytes": 301959
+    },
+    "qa/ES003_contact_03.jpg": {
+      "sha256": "58e641d5585b45589ceb6484421b6cef47d4e98a04c6d702ae0f9a361e2b1ed5",
+      "size_bytes": 303370
+    },
+    "qa/ES003_contact_04.jpg": {
+      "sha256": "9a8c2e2521c7fbec479968b139ad77182aed54f0d021806da8928d5d57b918de",
+      "size_bytes": 68038
+    },
+    "source_repo/blob_manifest.json": {
+      "sha256": "ec202d13afc9d4a5cbfa63f0b7559ae9bfceab3cee6bb118c3eba0b05e28f9f1",
+      "size_bytes": 275
+    },
+    "source_repo/episodes/EP071/produccion/storyboard.json": {
+      "sha256": "04bdc75a3c8f79e1ecd46512c9cc9906833eb7c3246602c59a2db8fcc0929a0b",
+      "size_bytes": 6058
+    },
+    "source_repo/episodes/EP072/produccion/storyboard.json": {
+      "sha256": "043dfd4b6202e8782bf36f6ffb41e413a3d6b645ed06cd7e97beb1e9eaf33c47",
+      "size_bytes": 6061
+    },
+    "source_repo/episodes/EP070/produccion/storyboard.json": {
+      "sha256": "15959535dff2a4ddbb09f7c8e23dbafcf8158a650fcd130ce6552d4f7bff5803",
+      "size_bytes": 6268
+    }
+  }
+}
