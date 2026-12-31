@@ -1,0 +1,16 @@
+# MD06 — Auditoría de fidelidad y teórica
+## Material de cátedra efectivamente consultado
+Archivo privado autorizado: **Clase 3 - Árboles, algoritmos y grafos ponderados.pdf**, pp. 63–70. P.63 define árbol recubridor minimal de peso mínimo y necesidad de conectar la red con costo global mínimo. Pp.64–65 distinguen recubridor posible W=117, minimal W=87 y maximal W=159; p.66 Kruskal añade arista de costo mínimo sin ciclo, p.67 Prim en variante de inicio con la arista mínima del grafo; p.68 11 vértices y 17 aristas; pp.69–70 ejemplos SageMath con ambos métodos de peso 87. En v3 permanecen los ejemplos del dossier de cinco vértices y se incorpora explícitamente la variante de inicialización de Prim que figura en Clase 3. El ejemplo grande de 11 vértices fue verificado independientemente, aunque no se reemplaza con él el grafo de cinco nodos aprobado.
+
+## Fuentes externas confiables cotejadas
+1. MIT 6.046J, *Design and Analysis of Algorithms, Lecture 12: Greedy Algorithms and Minimum Spanning Tree*. Definiciones, conectividad, aristas de peso mínimo, propiedad voraz y del corte, Prim y Kruskal. https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/4a7fdddff3bc419c70bb470106a1663a_MIT6_046JS15_lec12.pdf
+2. MIT 6.046J, *Lecture 4: Minimum Spanning Trees II*. Kruskal, orden no decreciente, componentes, disjoint set, aceptación con FIND distinto y UNION. https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2012/bb54568c86c60d86b25e9c1111470384_MIT6_046JS12_lec04.pdf
+3. Robert Sedgewick y Kevin Wayne, *Algorithms, 4th Edition: Minimum Spanning Trees* (Princeton). Prim con vértice inicial arbitrario, corte mínimo, Kruskal, bosques desconectados. https://algs4.cs.princeton.edu/43mst/
+4. Implementaciones Princeton, PrimMST y KruskalMST: pesos cero/positivos/negativos, no requieren pesos distintos; forest para desconexión. https://algs4.cs.princeton.edu/code/edu/princeton/cs/algs4/PrimMST.java.html y https://algs4.cs.princeton.edu/code/edu/princeton/cs/algs4/KruskalMST.java.html
+
+## Reproducibilidad y auditoría
+Ejecutar PYTHONPATH=/tmp/intellecta_manim_restore/python python qa_numeric.py. Se compararon Prim, Kruskal y enumeración exhaustiva independiente de las 70 selecciones de cuatro aristas; todas las particiones, costo incremental, conectividad, aciclicidad, pertenencia a corte y mínimo real fueron verificados. Se contrastó con NetworkX, con el ejemplo de Clase 3 de peso 87 mínimo y 159 máximo. Se probó además un grafo de pesos negativos y empatados. Los resultados y estados exactos se guardan en qa_teorica.json.
+- Las aristas seleccionadas se animan sobre su geometría real. Los puntos que recorren aristas ilustran selección/comparación/ciclo, no paquete de red ni trayectorias del algoritmo físico.
+- Un corte compatible no separa los extremos de una arista ya elegida. La arista de menor peso que lo cruza es segura en el sentido de que preserva un MST posible; no se exige que pertenezca a todo MST si hay empates.
+- Los métodos Prim/Kruskal no requieren pesos negativos ausentes; son distintos de Dijkstra. El ejemplo original usa pesos positivos.
+- Los resultados v3 no sustituyen teoría por gráficos. Revisar guion y sincronización de voz/música en el máster, sin publicar previsualizaciones.

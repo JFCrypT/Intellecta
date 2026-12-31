@@ -1,0 +1,13 @@
+{
+  "cycle": "MD06",
+  "version": "v3 preliminar silenciosa",
+  "all_frames_decoded": 1690,
+  "visual_samples_inspected": 75,
+  "theory_assertions": 43,
+  "enumerated_candidates": 70,
+  "spanning_trees": 40,
+  "source_fidelity": "15/15 original scenes + 4/4 CS, plus class variant Prim checked",
+  "course": "Clase 3 pp.63–70 exact; min87 max159 checked",
+  "status": "PASS para revisión visual; no máster final",
+  "publication": false
+}

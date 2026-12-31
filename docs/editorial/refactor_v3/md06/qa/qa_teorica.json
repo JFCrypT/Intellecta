@@ -1,0 +1,365 @@
+{
+  "status": "PASS",
+  "checks": {
+    "dossier tree12 connected acyclic": "PASS",
+    "dossier tree15 connected acyclic": "PASS",
+    "MST given edges connected acyclic": "PASS",
+    "exhaustive all candidate trees": "PASS",
+    "unique optimum here": "PASS",
+    "NetworkX Prim vs Kruskal": "PASS",
+    "graph A–B shortest cost 4": "PASS",
+    "MST A–C–B path cost 5": "PASS",
+    "original disconnected graph forest": "PASS",
+    "Prim A cut 1": "PASS",
+    "Prim A adds one vertex and proper weight 1": "PASS",
+    "Prim A cut 2": "PASS",
+    "Prim A adds one vertex and proper weight 2": "PASS",
+    "Prim A cut 3": "PASS",
+    "Prim A adds one vertex and proper weight 3": "PASS",
+    "Prim A cut 4": "PASS",
+    "Prim A adds one vertex and proper weight 4": "PASS",
+    "Prim A correct final": "PASS",
+    "Prim ('D', 'E') cut 1": "PASS",
+    "Prim ('D', 'E') adds one vertex and proper weight 1": "PASS",
+    "Prim ('D', 'E') cut 2": "PASS",
+    "Prim ('D', 'E') adds one vertex and proper weight 2": "PASS",
+    "Prim ('D', 'E') cut 3": "PASS",
+    "Prim ('D', 'E') adds one vertex and proper weight 3": "PASS",
+    "Prim ('D', 'E') correct final": "PASS",
+    "Prim A sequence": "PASS",
+    "course variant from cheapest global edge": "PASS",
+    "Kruskal step 1 accept iff no path": "PASS",
+    "Kruskal step 1 components and cost": "PASS",
+    "Kruskal step 2 accept iff no path": "PASS",
+    "Kruskal step 2 components and cost": "PASS",
+    "Kruskal step 3 accept iff no path": "PASS",
+    "Kruskal step 3 components and cost": "PASS",
+    "Kruskal step 4 accept iff no path": "PASS",
+    "Kruskal step 4 components and cost": "PASS",
+    "Kruskal step 5 accept iff no path": "PASS",
+    "Kruskal step 5 components and cost": "PASS",
+    "Kruskal rejects AB and final BD": "PASS",
+    "Kruskal accepts n-1 edges and stops": "PASS",
+    "Clase 3 exact graph size": "PASS",
+    "Clase 3 minimal 87 and maximal 159": "PASS",
+    "negative and tied weights accepted": "PASS",
+    "tie example two equal optima": "PASS"
+  },
+  "assertions": 43,
+  "enumerated_subsets": 70,
+  "spanning_trees": 40,
+  "minimum": 11,
+  "unique_optimum": true,
+  "tree12": 12,
+  "tree15": 15,
+  "mst_path_AB": 5,
+  "graph_path_AB": 4,
+  "prim_A": [
+    {
+      "S_before": [
+        "A"
+      ],
+      "cut": [
+        {
+          "edge": "AC",
+          "w": 3
+        },
+        {
+          "edge": "AB",
+          "w": 4
+        }
+      ],
+      "choose": "AC",
+      "S_after": [
+        "A",
+        "C"
+      ],
+      "accumulated": 3
+    },
+    {
+      "S_before": [
+        "A",
+        "C"
+      ],
+      "cut": [
+        {
+          "edge": "BC",
+          "w": 2
+        },
+        {
+          "edge": "AB",
+          "w": 4
+        },
+        {
+          "edge": "CD",
+          "w": 6
+        },
+        {
+          "edge": "CE",
+          "w": 7
+        }
+      ],
+      "choose": "BC",
+      "S_after": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accumulated": 5
+    },
+    {
+      "S_before": [
+        "A",
+        "B",
+        "C"
+      ],
+      "cut": [
+        {
+          "edge": "BD",
+          "w": 5
+        },
+        {
+          "edge": "CD",
+          "w": 6
+        },
+        {
+          "edge": "CE",
+          "w": 7
+        },
+        {
+          "edge": "BE",
+          "w": 8
+        }
+      ],
+      "choose": "BD",
+      "S_after": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accumulated": 10
+    },
+    {
+      "S_before": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "cut": [
+        {
+          "edge": "DE",
+          "w": 1
+        },
+        {
+          "edge": "CE",
+          "w": 7
+        },
+        {
+          "edge": "BE",
+          "w": 8
+        }
+      ],
+      "choose": "DE",
+      "S_after": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "accumulated": 11
+    }
+  ],
+  "prim_course": [
+    {
+      "S_before": [
+        "D",
+        "E"
+      ],
+      "cut": [
+        {
+          "edge": "BD",
+          "w": 5
+        },
+        {
+          "edge": "CD",
+          "w": 6
+        },
+        {
+          "edge": "CE",
+          "w": 7
+        },
+        {
+          "edge": "BE",
+          "w": 8
+        }
+      ],
+      "choose": "BD",
+      "S_after": [
+        "B",
+        "D",
+        "E"
+      ],
+      "accumulated": 6
+    },
+    {
+      "S_before": [
+        "B",
+        "D",
+        "E"
+      ],
+      "cut": [
+        {
+          "edge": "BC",
+          "w": 2
+        },
+        {
+          "edge": "AB",
+          "w": 4
+        },
+        {
+          "edge": "CD",
+          "w": 6
+        },
+        {
+          "edge": "CE",
+          "w": 7
+        }
+      ],
+      "choose": "BC",
+      "S_after": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "accumulated": 8
+    },
+    {
+      "S_before": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "cut": [
+        {
+          "edge": "AC",
+          "w": 3
+        },
+        {
+          "edge": "AB",
+          "w": 4
+        }
+      ],
+      "choose": "AC",
+      "S_after": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "accumulated": 11
+    }
+  ],
+  "kruskal": [
+    {
+      "edge": "DE",
+      "w": 1,
+      "accepted": true,
+      "components": [
+        [
+          "A"
+        ],
+        [
+          "B"
+        ],
+        [
+          "C"
+        ],
+        [
+          "D",
+          "E"
+        ]
+      ],
+      "total": 1
+    },
+    {
+      "edge": "BC",
+      "w": 2,
+      "accepted": true,
+      "components": [
+        [
+          "A"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "D",
+          "E"
+        ]
+      ],
+      "total": 3
+    },
+    {
+      "edge": "AC",
+      "w": 3,
+      "accepted": true,
+      "components": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "D",
+          "E"
+        ]
+      ],
+      "total": 6
+    },
+    {
+      "edge": "AB",
+      "w": 4,
+      "accepted": false,
+      "components": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "D",
+          "E"
+        ]
+      ],
+      "total": 6
+    },
+    {
+      "edge": "BD",
+      "w": 5,
+      "accepted": true,
+      "components": [
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      ],
+      "total": 11
+    }
+  ],
+  "course_example": {
+    "vertices": 11,
+    "edges": 17,
+    "minimum": 87,
+    "maximum": 159
+  }
+}

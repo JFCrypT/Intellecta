@@ -1,0 +1,455 @@
+{
+  "EP112": {
+    "edges_expected": 7,
+    "edges_visible": 7,
+    "result": "PASS",
+    "detail": [
+      {
+        "edge": [
+          4,
+          2
+        ],
+        "sample_luma": [
+          127.0,
+          128.0,
+          128.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          4,
+          5
+        ],
+        "sample_luma": [
+          132.0,
+          132.0,
+          132.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          4,
+          7
+        ],
+        "sample_luma": [
+          128.0,
+          132.0,
+          132.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          7,
+          8
+        ],
+        "sample_luma": [
+          133.0,
+          137.0,
+          131.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          8,
+          1
+        ],
+        "sample_luma": [
+          133.0,
+          135.0,
+          128.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          1,
+          6
+        ],
+        "sample_luma": [
+          128.0,
+          131.0,
+          133.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          1,
+          3
+        ],
+        "sample_luma": [
+          128.0,
+          130.0,
+          133.0
+        ],
+        "visible": true
+      }
+    ]
+  },
+  "EP113": {
+    "edges_expected": 12,
+    "edges_visible": 12,
+    "result": "PASS",
+    "detail": [
+      {
+        "edge": [
+          1,
+          2
+        ],
+        "sample_luma": [
+          133.0,
+          133.0,
+          132.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          1,
+          3
+        ],
+        "sample_luma": [
+          121.0,
+          128.0,
+          128.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          1,
+          4
+        ],
+        "sample_luma": [
+          134.0,
+          132.0,
+          131.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          2,
+          5
+        ],
+        "sample_luma": [
+          133.0,
+          133.0,
+          133.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          2,
+          6
+        ],
+        "sample_luma": [
+          124.0,
+          126.0,
+          126.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          2,
+          7
+        ],
+        "sample_luma": [
+          133.0,
+          130.0,
+          135.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          3,
+          8
+        ],
+        "sample_luma": [
+          124.7,
+          125.0,
+          125.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          3,
+          9
+        ],
+        "sample_luma": [
+          134.0,
+          133.0,
+          132.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          3,
+          10
+        ],
+        "sample_luma": [
+          134.0,
+          130.0,
+          133.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          4,
+          11
+        ],
+        "sample_luma": [
+          130.0,
+          132.0,
+          130.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          4,
+          12
+        ],
+        "sample_luma": [
+          121.0,
+          126.0,
+          126.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          4,
+          13
+        ],
+        "sample_luma": [
+          132.0,
+          133.0,
+          138.0
+        ],
+        "visible": true
+      }
+    ]
+  },
+  "EP114": {
+    "edges_expected": 17,
+    "edges_visible": 17,
+    "result": "PASS",
+    "detail": [
+      {
+        "edge": [
+          1,
+          2
+        ],
+        "sample_luma": [
+          131.0,
+          130.0,
+          131.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          1,
+          3
+        ],
+        "sample_luma": [
+          125.0,
+          125.0,
+          125.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          1,
+          4
+        ],
+        "sample_luma": [
+          130.0,
+          135.0,
+          130.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          2,
+          3
+        ],
+        "sample_luma": [
+          120.0,
+          120.0,
+          120.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          2,
+          8
+        ],
+        "sample_luma": [
+          130.0,
+          130.0,
+          131.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          3,
+          4
+        ],
+        "sample_luma": [
+          120.0,
+          120.0,
+          120.3
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          3,
+          8
+        ],
+        "sample_luma": [
+          128.0,
+          128.0,
+          128.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          4,
+          5
+        ],
+        "sample_luma": [
+          123.0,
+          123.0,
+          123.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          4,
+          7
+        ],
+        "sample_luma": [
+          123.0,
+          123.0,
+          123.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          5,
+          6
+        ],
+        "sample_luma": [
+          123.0,
+          123.0,
+          123.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          6,
+          7
+        ],
+        "sample_luma": [
+          119.0,
+          119.0,
+          119.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          6,
+          11
+        ],
+        "sample_luma": [
+          128.0,
+          128.0,
+          128.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          7,
+          8
+        ],
+        "sample_luma": [
+          120.0,
+          120.0,
+          120.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          7,
+          10
+        ],
+        "sample_luma": [
+          128.0,
+          128.0,
+          128.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          8,
+          9
+        ],
+        "sample_luma": [
+          126.0,
+          126.0,
+          126.0
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          9,
+          10
+        ],
+        "sample_luma": [
+          119.7,
+          119.7,
+          188.7
+        ],
+        "visible": true
+      },
+      {
+        "edge": [
+          10,
+          11
+        ],
+        "sample_luma": [
+          123.0,
+          123.0,
+          128.0
+        ],
+        "visible": true
+      }
+    ]
+  }
+}

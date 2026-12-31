@@ -1,0 +1,1226 @@
+{
+  "status": "PASS",
+  "count": 81,
+  "checks": [
+    {
+      "test": "p29 exact tree",
+      "status": "PASS",
+      "detail": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "test": "every edge is bridge: (4, 2)",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "test": "every edge is bridge: (4, 5)",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "test": "every edge is bridge: (4, 7)",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "test": "every edge is bridge: (7, 8)",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          3,
+          6,
+          8
+        ],
+        [
+          2,
+          4,
+          5,
+          7
+        ]
+      ]
+    },
+    {
+      "test": "every edge is bridge: (8, 1)",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "test": "every edge is bridge: (1, 6)",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "test": "every edge is bridge: (1, 3)",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "test": "p29 after deleting v4-v7",
+      "status": "PASS",
+      "detail": [
+        4,
+        7
+      ]
+    },
+    {
+      "test": "p29 cycle after addition",
+      "status": "PASS",
+      "detail": [
+        4,
+        5,
+        6,
+        1,
+        8,
+        7,
+        4
+      ]
+    },
+    {
+      "test": "unique cycle rank after addition",
+      "status": "PASS",
+      "detail": 1
+    },
+    {
+      "test": "p30 counterexample 9v/8e disconnected with cycle",
+      "status": "PASS",
+      "detail": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ]
+    },
+    {
+      "test": "p31 exact forest",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          15
+        ]
+      ]
+    },
+    {
+      "test": "p35 root v8 and four leaves",
+      "status": "PASS",
+      "detail": {
+        "8": 0,
+        "1": 1,
+        "7": 1,
+        "3": 2,
+        "6": 2,
+        "4": 2,
+        "5": 3,
+        "2": 3
+      }
+    },
+    {
+      "test": "root orientation preserves p29 topology",
+      "status": "PASS",
+      "detail": [
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "test": "p37 binary topology and height",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "test": "p38 3-ary not full",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          11
+        ]
+      ]
+    },
+    {
+      "test": "p39 ternary full",
+      "status": "PASS",
+      "detail": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 3
+      }
+    },
+    {
+      "test": "p39 V=mR+1",
+      "status": "PASS",
+      "detail": 13
+    },
+    {
+      "test": "p39 H=(m−1)R+1",
+      "status": "PASS",
+      "detail": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "test": "ternary full bound",
+      "status": "PASS",
+      "detail": {
+        "H": 9,
+        "h": 2,
+        "m": 3
+      }
+    },
+    {
+      "test": "binary bound",
+      "status": "PASS",
+      "detail": {
+        "H": 5,
+        "h": 3,
+        "m": 2
+      }
+    },
+    {
+      "test": "p42a bound",
+      "status": "PASS",
+      "detail": {
+        "H": 3,
+        "h": 4,
+        "m": 2
+      }
+    },
+    {
+      "test": "p42b bound",
+      "status": "PASS",
+      "detail": {
+        "H": 5,
+        "h": 4,
+        "m": 2
+      }
+    },
+    {
+      "test": "p42c bound",
+      "status": "PASS",
+      "detail": {
+        "H": 8,
+        "h": 3,
+        "m": 2
+      }
+    },
+    {
+      "test": "p42a unbalanced",
+      "status": "PASS",
+      "detail": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "7": 3,
+        "8": 4,
+        "9": 4
+      }
+    },
+    {
+      "test": "p42b balanced",
+      "status": "PASS",
+      "detail": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 3,
+        "6": 3,
+        "7": 3,
+        "8": 4,
+        "9": 4,
+        "10": 4,
+        "11": 4,
+        "12": 4
+      }
+    },
+    {
+      "test": "p42c perfect",
+      "status": "PASS",
+      "detail": {
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 3,
+        "9": 3,
+        "10": 3,
+        "11": 3,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3
+      }
+    },
+    {
+      "test": "p39 full balanced equality",
+      "status": "PASS",
+      "detail": "H=9,m=3,h=2"
+    },
+    {
+      "test": "p45 original graph",
+      "status": "PASS",
+      "detail": [
+        [
+          "h",
+          "d"
+        ],
+        [
+          "d",
+          "i"
+        ],
+        [
+          "d",
+          "c"
+        ],
+        [
+          "d",
+          "a"
+        ],
+        [
+          "d",
+          "e"
+        ],
+        [
+          "c",
+          "a"
+        ],
+        [
+          "c",
+          "b"
+        ],
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "g"
+        ],
+        [
+          "a",
+          "g"
+        ],
+        [
+          "a",
+          "e"
+        ],
+        [
+          "a",
+          "f"
+        ],
+        [
+          "e",
+          "g"
+        ],
+        [
+          "g",
+          "f"
+        ],
+        [
+          "e",
+          "f"
+        ],
+        [
+          "f",
+          "j"
+        ]
+      ]
+    },
+    {
+      "test": "p45 recubridor 1",
+      "status": "PASS",
+      "detail": [
+        [
+          "h",
+          "d"
+        ],
+        [
+          "d",
+          "i"
+        ],
+        [
+          "d",
+          "a"
+        ],
+        [
+          "a",
+          "c"
+        ],
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "g"
+        ],
+        [
+          "a",
+          "e"
+        ],
+        [
+          "a",
+          "f"
+        ],
+        [
+          "f",
+          "j"
+        ]
+      ]
+    },
+    {
+      "test": "p45 recubridor 2",
+      "status": "PASS",
+      "detail": [
+        [
+          "h",
+          "d"
+        ],
+        [
+          "d",
+          "i"
+        ],
+        [
+          "d",
+          "e"
+        ],
+        [
+          "e",
+          "a"
+        ],
+        [
+          "a",
+          "c"
+        ],
+        [
+          "a",
+          "b"
+        ],
+        [
+          "e",
+          "g"
+        ],
+        [
+          "e",
+          "f"
+        ],
+        [
+          "f",
+          "j"
+        ]
+      ]
+    },
+    {
+      "test": "p58–61 BFS order exact",
+      "status": "PASS",
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        5,
+        7,
+        9,
+        6,
+        10,
+        11
+      ]
+    },
+    {
+      "test": "p58–61 BFS edges exact",
+      "status": "PASS",
+      "detail": {
+        "1": null,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "8": 2,
+        "5": 4,
+        "7": 4,
+        "9": 8,
+        "6": 5,
+        "10": 7,
+        "11": 6
+      }
+    },
+    {
+      "test": "p50–54 DFS order exact",
+      "status": "PASS",
+      "detail": [
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "test": "p50–54 DFS edges diagram exact (errata p53/54)",
+      "status": "PASS",
+      "detail": {
+        "1": null,
+        "3": 1,
+        "2": 3,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 6,
+        "8": 6,
+        "9": 8,
+        "10": 9,
+        "11": 9
+      }
+    },
+    {
+      "test": "p53 erroneous edge not present",
+      "status": "PASS",
+      "detail": "correct parent for 11 = 9"
+    },
+    {
+      "test": "BFS covering tree valid",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          6,
+          11
+        ]
+      ]
+    },
+    {
+      "test": "DFS covering tree valid",
+      "status": "PASS",
+      "detail": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "test": "BFS shortest distance v1",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "test": "BFS shortest distance v2",
+      "status": "PASS",
+      "detail": 1
+    },
+    {
+      "test": "BFS shortest distance v3",
+      "status": "PASS",
+      "detail": 1
+    },
+    {
+      "test": "BFS shortest distance v4",
+      "status": "PASS",
+      "detail": 1
+    },
+    {
+      "test": "BFS shortest distance v5",
+      "status": "PASS",
+      "detail": 2
+    },
+    {
+      "test": "BFS shortest distance v6",
+      "status": "PASS",
+      "detail": 3
+    },
+    {
+      "test": "BFS shortest distance v7",
+      "status": "PASS",
+      "detail": 2
+    },
+    {
+      "test": "BFS shortest distance v8",
+      "status": "PASS",
+      "detail": 2
+    },
+    {
+      "test": "BFS shortest distance v9",
+      "status": "PASS",
+      "detail": 3
+    },
+    {
+      "test": "BFS shortest distance v10",
+      "status": "PASS",
+      "detail": 3
+    },
+    {
+      "test": "BFS shortest distance v11",
+      "status": "PASS",
+      "detail": 4
+    },
+    {
+      "test": "same p58 graph gives different BFS/DFS tree",
+      "status": "PASS",
+      "detail": {
+        "1": null,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 6,
+        "8": 7,
+        "9": 8,
+        "10": 9,
+        "11": 10
+      }
+    },
+    {
+      "test": "p37 ordered pre",
+      "status": "PASS",
+      "detail": [
+        1,
+        3,
+        6,
+        9,
+        10,
+        2,
+        5,
+        4,
+        8,
+        7
+      ]
+    },
+    {
+      "test": "pre actual cursor route 1→3",
+      "status": "PASS",
+      "detail": [
+        1,
+        3
+      ]
+    },
+    {
+      "test": "pre actual cursor route 3→6",
+      "status": "PASS",
+      "detail": [
+        3,
+        6
+      ]
+    },
+    {
+      "test": "pre actual cursor route 6→9",
+      "status": "PASS",
+      "detail": [
+        6,
+        9
+      ]
+    },
+    {
+      "test": "pre actual cursor route 9→10",
+      "status": "PASS",
+      "detail": [
+        9,
+        6,
+        10
+      ]
+    },
+    {
+      "test": "pre actual cursor route 10→2",
+      "status": "PASS",
+      "detail": [
+        10,
+        6,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "test": "pre actual cursor route 2→5",
+      "status": "PASS",
+      "detail": [
+        2,
+        5
+      ]
+    },
+    {
+      "test": "pre actual cursor route 5→4",
+      "status": "PASS",
+      "detail": [
+        5,
+        2,
+        4
+      ]
+    },
+    {
+      "test": "pre actual cursor route 4→8",
+      "status": "PASS",
+      "detail": [
+        4,
+        8
+      ]
+    },
+    {
+      "test": "pre actual cursor route 8→7",
+      "status": "PASS",
+      "detail": [
+        8,
+        4,
+        7
+      ]
+    },
+    {
+      "test": "p37 ordered in",
+      "status": "PASS",
+      "detail": [
+        9,
+        6,
+        10,
+        3,
+        1,
+        5,
+        2,
+        8,
+        4,
+        7
+      ]
+    },
+    {
+      "test": "in actual cursor route 9→6",
+      "status": "PASS",
+      "detail": [
+        9,
+        6
+      ]
+    },
+    {
+      "test": "in actual cursor route 6→10",
+      "status": "PASS",
+      "detail": [
+        6,
+        10
+      ]
+    },
+    {
+      "test": "in actual cursor route 10→3",
+      "status": "PASS",
+      "detail": [
+        10,
+        6,
+        3
+      ]
+    },
+    {
+      "test": "in actual cursor route 3→1",
+      "status": "PASS",
+      "detail": [
+        3,
+        1
+      ]
+    },
+    {
+      "test": "in actual cursor route 1→5",
+      "status": "PASS",
+      "detail": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "test": "in actual cursor route 5→2",
+      "status": "PASS",
+      "detail": [
+        5,
+        2
+      ]
+    },
+    {
+      "test": "in actual cursor route 2→8",
+      "status": "PASS",
+      "detail": [
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "test": "in actual cursor route 8→4",
+      "status": "PASS",
+      "detail": [
+        8,
+        4
+      ]
+    },
+    {
+      "test": "in actual cursor route 4→7",
+      "status": "PASS",
+      "detail": [
+        4,
+        7
+      ]
+    },
+    {
+      "test": "p37 ordered post",
+      "status": "PASS",
+      "detail": [
+        9,
+        10,
+        6,
+        3,
+        5,
+        8,
+        7,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "test": "post actual cursor route 9→10",
+      "status": "PASS",
+      "detail": [
+        9,
+        6,
+        10
+      ]
+    },
+    {
+      "test": "post actual cursor route 10→6",
+      "status": "PASS",
+      "detail": [
+        10,
+        6
+      ]
+    },
+    {
+      "test": "post actual cursor route 6→3",
+      "status": "PASS",
+      "detail": [
+        6,
+        3
+      ]
+    },
+    {
+      "test": "post actual cursor route 3→5",
+      "status": "PASS",
+      "detail": [
+        3,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "test": "post actual cursor route 5→8",
+      "status": "PASS",
+      "detail": [
+        5,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "test": "post actual cursor route 8→7",
+      "status": "PASS",
+      "detail": [
+        8,
+        4,
+        7
+      ]
+    },
+    {
+      "test": "post actual cursor route 7→4",
+      "status": "PASS",
+      "detail": [
+        7,
+        4
+      ]
+    },
+    {
+      "test": "post actual cursor route 4→2",
+      "status": "PASS",
+      "detail": [
+        4,
+        2
+      ]
+    },
+    {
+      "test": "post actual cursor route 2→1",
+      "status": "PASS",
+      "detail": [
+        2,
+        1
+      ]
+    }
+  ]
+}
