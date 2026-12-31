@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "course": "Clase 11 Lenguajes formales y autómatas finitos: AFD, AFN, máquinas con salida, Mealy y Moore. Se diferencian aceptación de cadenas y salida de transductor.",
+  "sources": [
+    "MIT 18.404 Theory of Computation Lecture 1 https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/b4d9bf1573dccea21bee82cfba4224d4_MIT18_404f20_lec1.pdf#page=10",
+    "MIT 18.404 Lecture 2 (Sipser) https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/d741901d23b4522588e267177c77d10d_MIT18_404f20_lec2.pdf#page=5",
+    "MIT 6.004 Computation Structures FSM https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s1/"
+  ],
+  "checks": [
+    "all 8191 binary words length ≤12 DFA parity",
+    "all 8191 words NFA suffix equivalent",
+    "subset reachability exactly three states",
+    "1001 and 1000 exact final sets",
+    "Mealy and Moore parity output for all 8191 words"
+  ]
+}
