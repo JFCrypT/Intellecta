@@ -1,0 +1,1443 @@
+{
+  "schema_version": 1,
+  "updated_art": "2026-12-31T11:23:00-03:00",
+  "style_approval": {
+    "status": "approved",
+    "date_art": "2026-12-31T11:19:19-03:00",
+    "pilots": [
+      "EP110",
+      "EP035",
+      "EP054"
+    ]
+  },
+  "counts": {
+    "cycles": 36,
+    "videos": 108,
+    "cheat_sheets": 36,
+    "complete_cycles": 0
+  },
+  "publication_31_12": false,
+  "cycles": [
+    {
+      "order": 1,
+      "date_art": "2027-01-01",
+      "cycle": "Robótica matemática",
+      "pieces": [
+        {
+          "id": "EP085",
+          "title": "Cinemática directa",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP086",
+          "title": "Cinemática inversa",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP087",
+          "title": "Jacobiano y singularidades",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS032",
+          "title": "Robótica",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "date_art": "2027-01-02",
+      "cycle": "MD01 · Fundamentos de grafos",
+      "pieces": [
+        {
+          "id": "EP100",
+          "title": "Vértices, aristas, grados y tipos de grafos",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP101",
+          "title": "Caminos, distancias y recorridos eulerianos",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP102",
+          "title": "Caminos y ciclos hamiltonianos",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS037",
+          "title": "Fundamentos de grafos",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "date_art": "2027-01-03",
+      "cycle": "Autovalores y autovectores",
+      "pieces": [
+        {
+          "id": "EP054",
+          "title": "Autovalores y autovectores: interpretación geométrica",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP055",
+          "title": "Cálculo de autovalores y autovectores",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP056",
+          "title": "Rotación de cónicas por autovectores",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS022",
+          "title": "Autovalores, autovectores y rotación de cónicas",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "date_art": "2027-01-04",
+      "cycle": "MD02 · Representaciones y redes",
+      "pieces": [
+        {
+          "id": "EP103",
+          "title": "Lista y matriz de adyacencia; potencias Aᵏ",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP104",
+          "title": "Listas y matrices de incidencia",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP105",
+          "title": "Grafos sociales: centralidad y comunidades",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS038",
+          "title": "Representaciones de grafos",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "date_art": "2027-01-05",
+      "cycle": "Matemática de señales y osciloscopio",
+      "pieces": [
+        {
+          "id": "EP091",
+          "title": "Complejos, Euler y fasores",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP092",
+          "title": "Figuras de Lissajous",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP093",
+          "title": "Pulsaciones y sonificación de sensores",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS034",
+          "title": "Señales",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "date_art": "2027-01-06",
+      "cycle": "MD03 · Planaridad y coloración",
+      "pieces": [
+        {
+          "id": "EP106",
+          "title": "Grafos planares: K₄, K₅ y K₃,₃",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP107",
+          "title": "Fórmula de Euler y teorema de Kuratowski",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP108",
+          "title": "Número cromático y cuatro colores",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS039",
+          "title": "Planaridad y coloración",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "date_art": "2027-01-07",
+      "cycle": "Comunicaciones digitales",
+      "pieces": [
+        {
+          "id": "EP097",
+          "title": "ASK, FSK y PSK",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP098",
+          "title": "QPSK y 16-QAM",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP099",
+          "title": "BER: simulación con ruido",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS036",
+          "title": "Modulaciones",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "date_art": "2027-01-08",
+      "cycle": "MD04 · Rutas óptimas",
+      "pieces": [
+        {
+          "id": "EP109",
+          "title": "Grafos ponderados y costo de caminos",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP110",
+          "title": "Dijkstra: relajación y distancias mínimas",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP111",
+          "title": "Dijkstra: reconstrucción de una ruta",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS040",
+          "title": "Dijkstra",
+          "status": "in_progress",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "date_art": "2027-01-09",
+      "cycle": "Métodos matemáticos",
+      "pieces": [
+        {
+          "id": "EP007",
+          "title": "Descenso por gradiente",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP010",
+          "title": "Método de Newton",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP011",
+          "title": "Transformada de Laplace",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS012",
+          "title": "Criptografía",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "date_art": "2027-01-10",
+      "cycle": "MD05 · Árboles y búsquedas",
+      "pieces": [
+        {
+          "id": "EP112",
+          "title": "Árboles, bosques y raíz",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP113",
+          "title": "Árboles m-arios, binarios y balanceados",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP114",
+          "title": "BFS y DFS animados",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS041",
+          "title": "Árboles y recorridos",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "date_art": "2027-01-11",
+      "cycle": "Integración numérica",
+      "pieces": [
+        {
+          "id": "EP048",
+          "title": "Rectángulos vs trapecios",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP049",
+          "title": "Regla de Simpson 1/3",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP050",
+          "title": "Integración digital en Arduino",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS020",
+          "title": "Integración numérica",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "date_art": "2027-01-12",
+      "cycle": "MD06 · Optimización de redes",
+      "pieces": [
+        {
+          "id": "EP115",
+          "title": "Árbol recubridor mínimo",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP116",
+          "title": "Algoritmo de Prim",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP117",
+          "title": "Algoritmo de Kruskal",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS042",
+          "title": "Prim y Kruskal",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "date_art": "2027-01-13",
+      "cycle": "Estimación y algoritmos",
+      "pieces": [
+        {
+          "id": "EP004",
+          "title": "Filtro de Kalman",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP005",
+          "title": "Muestreo y aliasing",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP006",
+          "title": "Búsqueda binaria",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS011",
+          "title": "UART, SPI, I²C y CAN",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "date_art": "2027-01-14",
+      "cycle": "MD07 · Aritmética entera",
+      "pieces": [
+        {
+          "id": "EP118",
+          "title": "Divisibilidad, primos y factorización",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP119",
+          "title": "MCD y MCM",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP120",
+          "title": "Algoritmo de Euclides",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS043",
+          "title": "Aritmética entera",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "date_art": "2027-01-15",
+      "cycle": "Ingeniería y sistemas",
+      "pieces": [
+        {
+          "id": "EP028",
+          "title": "Safety vs. Security",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP002",
+          "title": "Circuitos RC, RL y RLC",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP003",
+          "title": "Atractor de Lorenz",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS010",
+          "title": "PWM",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "date_art": "2027-01-16",
+      "cycle": "MD08 · Ecuaciones diofánticas",
+      "pieces": [
+        {
+          "id": "EP121",
+          "title": "Soluciones enteras y condición de existencia",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP122",
+          "title": "Euclides extendido e identidad de Bézout",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP123",
+          "title": "Familia general de soluciones y problema aplicado",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS044",
+          "title": "Ecuaciones diofánticas",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "date_art": "2027-01-17",
+      "cycle": "Control y electrónica",
+      "pieces": [
+        {
+          "id": "EP033",
+          "title": "Modelos de sistemas de primer y segundo orden",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP043",
+          "title": "Bode y márgenes de estabilidad",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP044",
+          "title": "BJT: modelos de pequeña señal",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS015",
+          "title": "Modelo de pequeña señal BJT",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "date_art": "2027-01-18",
+      "cycle": "MD09 · Aritmética modular",
+      "pieces": [
+        {
+          "id": "EP124",
+          "title": "Semigrupos, grupos, anillos y ℤₙ",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP125",
+          "title": "Congruencias, inversos y ecuaciones modulares",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP126",
+          "title": "Teorema chino del resto",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS045",
+          "title": "Aritmética modular",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "date_art": "2027-01-19",
+      "cycle": "Matemática y circuitos",
+      "pieces": [
+        {
+          "id": "EP018",
+          "title": "Conjetura de Poincaré",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP031",
+          "title": "Filtros pasa bajos, pasa altos, pasa banda y rechaza banda",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP034",
+          "title": "Álgebra de bloques y reducción de diagramas",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS014",
+          "title": "Activaciones en redes neuronales",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "date_art": "2027-01-20",
+      "cycle": "MD10 · Criptografía clásica",
+      "pieces": [
+        {
+          "id": "EP127",
+          "title": "César y desplazamientos modulares",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP128",
+          "title": "Vigenère y claves periódicas",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP129",
+          "title": "Cuadrado de Polybius y límites de seguridad",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS046",
+          "title": "Cifradores clásicos",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "date_art": "2027-01-21",
+      "cycle": "Diseño CAD, IA e impresión 3D",
+      "pieces": [
+        {
+          "id": "EP079",
+          "title": "FreeCAD y diseño paramétrico asistido por IA",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP080",
+          "title": "Slicing en OrcaSlicer",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP081",
+          "title": "Impresión, ajuste y tolerancias",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS030",
+          "title": "CAD–impresión",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "date_art": "2027-01-22",
+      "cycle": "MD11 · Fundamento matemático de RSA",
+      "pieces": [
+        {
+          "id": "EP130",
+          "title": "Función φ de Euler y generación de claves",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP131",
+          "title": "Cifrado y descifrado: ejemplo modular",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP132",
+          "title": "Puntos fijos de RSA y seguridad del RSA moderno",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS047",
+          "title": "RSA matemático",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "date_art": "2027-01-23",
+      "cycle": "Semiconductores y fabricación de microchips",
+      "pieces": [
+        {
+          "id": "EP082",
+          "title": "Silicio, oblea y fabricación",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP083",
+          "title": "Litografía DUV/EUV",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP084",
+          "title": "MOSFET planar, FinFET y GAAFET",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS031",
+          "title": "Microchips",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "date_art": "2027-01-24",
+      "cycle": "MD12 · Criptografía simétrica discreta",
+      "pieces": [
+        {
+          "id": "EP133",
+          "title": "Cifradores de bloque vs. flujo",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP134",
+          "title": "Vernam, XOR y secreto perfecto (OTP)",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP135",
+          "title": "LFSR: realimentación, período y límites criptográficos",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS048",
+          "title": "Vernam y LFSR",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "date_art": "2027-01-25",
+      "cycle": "Control digital y electrónica",
+      "pieces": [
+        {
+          "id": "EP045",
+          "title": "Transformada Z y control digital",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP046",
+          "title": "TinyML: IA sin Internet en un ESP32-S3",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP047",
+          "title": "MOSFET: modelos de pequeña señal",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS016",
+          "title": "Modelo de pequeña señal MOSFET",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "date_art": "2027-01-26",
+      "cycle": "MD13 · Sucesiones y recurrencias",
+      "pieces": [
+        {
+          "id": "EP136",
+          "title": "Sucesiones: de la regla recursiva a la fórmula explícita",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP137",
+          "title": "Recurrencias homogéneas de primer orden",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP138",
+          "title": "Recurrencias de segundo orden y ecuación característica",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS049",
+          "title": "Sucesiones y recurrencias",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "date_art": "2027-01-27",
+      "cycle": "GPU",
+      "pieces": [
+        {
+          "id": "EP067",
+          "title": "CPU y GPU",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP068",
+          "title": "CUDA con Python",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP069",
+          "title": "Benchmark CPU y GPU",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS026",
+          "title": "Programación GPU",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "date_art": "2027-01-28",
+      "cycle": "MD14 · Recurrencias y modelos dinámicos",
+      "pieces": [
+        {
+          "id": "EP139",
+          "title": "Orden superior y recurrencias no homogéneas",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP140",
+          "title": "Crecimiento logístico y préstamos con pagos",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP141",
+          "title": "Recurrencias y operaciones de ordenamiento burbuja",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS050",
+          "title": "Modelos discretos",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "date_art": "2027-01-29",
+      "cycle": "Agentes de IA y RAG",
+      "pieces": [
+        {
+          "id": "EP088",
+          "title": "Fragmentación, embeddings e indexación",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP089",
+          "title": "Recuperación vectorial y similitud coseno",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP090",
+          "title": "Agente RAG con fuentes y evaluación",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS033",
+          "title": "RAG",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "date_art": "2027-01-30",
+      "cycle": "MD15 · Álgebra de Boole",
+      "pieces": [
+        {
+          "id": "EP142",
+          "title": "Axiomas y propiedades booleanas",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP143",
+          "title": "Funciones booleanas y tablas de verdad",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP144",
+          "title": "Simplificación y leyes de De Morgan",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS051",
+          "title": "Álgebra de Boole",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "date_art": "2027-01-31",
+      "cycle": "Problemas abiertos",
+      "pieces": [
+        {
+          "id": "EP015",
+          "title": "P vs. NP",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP016",
+          "title": "Conjetura de Hodge",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP017",
+          "title": "Yang–Mills y salto de masa",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS013",
+          "title": "TCP/IP",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "date_art": "2027-02-01",
+      "cycle": "MD16 · Diseño lógico digital",
+      "pieces": [
+        {
+          "id": "EP145",
+          "title": "Formas normales disyuntiva y conjuntiva",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP146",
+          "title": "Completitud funcional, NAND/NOR y circuitos",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP147",
+          "title": "Mapas de Karnaugh y minimización",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS052",
+          "title": "Circuitos lógicos",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "date_art": "2027-02-02",
+      "cycle": "Agentes de IA por dentro",
+      "pieces": [
+        {
+          "id": "EP076",
+          "title": "LLM vs. agente",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP077",
+          "title": "Herramientas y ejecución",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP078",
+          "title": "Agentes cooperativos y verificación",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS029",
+          "title": "Agentes",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "date_art": "2027-02-03",
+      "cycle": "MD17 · Lenguajes formales",
+      "pieces": [
+        {
+          "id": "EP148",
+          "title": "Alfabetos, cadenas y operaciones de lenguajes",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP149",
+          "title": "Expresiones regulares, concatenación y clausura de Kleene",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP150",
+          "title": "Lenguajes regulares y no regulares",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS053",
+          "title": "Lenguajes y regex",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "date_art": "2027-02-04",
+      "cycle": "Autenticación y criptografía en Internet",
+      "pieces": [
+        {
+          "id": "EP094",
+          "title": "Hashing, salt y Argon2id",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP095",
+          "title": "Passkeys y WebAuthn",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP096",
+          "title": "PKI, X.509 y TLS 1.3",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS035",
+          "title": "Autenticación",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "date_art": "2027-02-05",
+      "cycle": "MD18 · Autómatas finitos",
+      "pieces": [
+        {
+          "id": "EP151",
+          "title": "Autómata finito determinista (AFD)",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP152",
+          "title": "Autómata finito no determinista (AFN)",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "EP153",
+          "title": "Máquinas de Mealy y Moore",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        },
+        {
+          "id": "CS054",
+          "title": "Autómatas finitos",
+          "status": "pending",
+          "qa": "pending",
+          "approval": "pending",
+          "published": false
+        }
+      ]
+    }
+  ],
+  "specials": [
+    {
+      "id": "ES001",
+      "status": "withdrawn_refactor_pending",
+      "publication": "not_authorized"
+    },
+    {
+      "id": "ES002",
+      "status": "reserved",
+      "publication": "not_authorized"
+    },
+    {
+      "id": "ES003",
+      "status": "reserved",
+      "publication": "not_authorized"
+    }
+  ]
+}
