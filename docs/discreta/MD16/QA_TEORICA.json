@@ -15,5 +15,11 @@
     "CAS SOP equivalence",
     "CAS POS equivalence",
     "Gray cycle including wrap"
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "NAND/NOR con contornos de compuerta y burbuja; red de 3 NAND real y unión marcada de las dos entradas de C; 8 combinaciones de red. Clase 10 pp.40–48. Karnaugh marcado como ampliación.",
+    "source": "MIT 6.091, símbolos de puertas y tablas https://ocw.mit.edu/courses/6-091-hands-on-introduction-to-electrical-engineering-lab-skills-january-iap-2008/1ebc7a3c1f59bab488ae4a8b41c31296_lec4a.pdf#page=10",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }
