@@ -1,0 +1,12 @@
+{
+  "duration_s": 20.25,
+  "decoded_frames": 486,
+  "frame_rate": "24/1",
+  "dimensions": [
+    540,
+    960
+  ],
+  "audio": false,
+  "fraction_frames_motion_mae_gt_0.04": 0.35051546391752575,
+  "motion_mae_p95": 0.8353750165936545
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS revisión visual por muestras; no inspección humana de todos los fotogramas",
+  "samples": "18 por video (54) y 4 láminas completas",
+  "observations": [
+    "EP015: grafo exacto, camino destacado, certificado, conteo puntos 720/16, inclusión no estricta ni igualdad afirmada.",
+    "EP016: círculo real, descomposición, esfera CP1 3D animada explícitamente distinta de CP2, dominio y codominio y sobreyectividad separados.",
+    "EP017: espectro cualitativo, gauge y curvatura, refinamiento de red y enunciado abierto.",
+    "CS013: correspondencia OSI, barras de encapsulación y recorrido dos redes."
+  ],
+  "sha": {
+    "EP017_contact.jpg": "9270ea1a2e19944af30eb573e8fd7e971700b529b6469a8c208926932b69c364",
+    "EP016_contact.jpg": "6fcc86857adcce68e490273c63702c4ada6b87f2c9b4932c231f0c4a924f74f3",
+    "EP015_contact.jpg": "9c648a1eb37f7c6a22b53f219331d04f6280f23e80c5eeed187812ec083abc53",
+    "CS013_contact.jpg": "d23849a6538baf42731307c38aff8bf9e217c67f30126b6592da057c7eef5f2a"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "EP045": {
+    "duration_s": 20.25,
+    "decoded_frames": 486,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.35051546391752575,
+    "motion_mae_p95": 0.8353750165936545
+  },
+  "EP046": {
+    "duration_s": 29.458333,
+    "decoded_frames": 707,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.3923512747875354,
+    "motion_mae_p95": 0.8925129430505775
+  },
+  "EP047": {
+    "duration_s": 35.208333,
+    "decoded_frames": 845,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.35308056872037913,
+    "motion_mae_p95": 1.1906484800212387
+  },
+  "CS016": {
+    "n": 10,
+    "size": [
+      1080,
+      1350
+    ],
+    "mode": "RGB",
+    "contact_review": "PASS: exact original circuit crops, formula typography, no clip"
+  },
+  "inspection": "Contacts visually inspected, corrected EP045 and EP047 initial cover, exact isolated-gate circuit restored in EP047. No audio."
+}
