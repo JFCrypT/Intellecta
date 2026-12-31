@@ -1,0 +1,258 @@
+{
+  "cycle": "MD05",
+  "episodes": {
+    "EP112": {
+      "video_sha256": "e021dcf8822ca3d388e16437e0bc099e9455cbeca6f9172ae7bc6c3233957ebb",
+      "frames": 212,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Una red sin ciclos",
+          "frames": [
+            7,
+            18,
+            32
+          ],
+          "hashes": [
+            "58649d108f9e5d208e6ccd1151327dee47923e80e08204d37fc9bd3c7c63a15b",
+            "acc6c15d5e641f0c90c1ca5c8954f5047683840b36ded3e9528595aed7d9343e",
+            "0c9b29991967a48892c09de68c88fd4a98963ee2bed92a26f2187a95b3aba93e"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Cada arista importa",
+          "frames": [
+            44,
+            58,
+            75
+          ],
+          "hashes": [
+            "2d529246866506230e72ef20e982cc0392528657c98138f2cb026a2741ff3a4f",
+            "711ae1c40b41f07df3f0d214d2b8fe20e18d12ebe2285b6d747a9595b23901ca",
+            "0c1c66633e3ca2093f637d3af3837b191177b8ad1c270838c2663ec4cf363248"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Agregar una conexión crea un ciclo",
+          "frames": [
+            87,
+            99,
+            113
+          ],
+          "hashes": [
+            "6a01148c5a2d91a858b342c8835cbbb4fc5b9af5582553ee28af20c0252a5309",
+            "5fce8f75b9894e85bf04b8648a887649fca0d263c5f707e9af45d7258e8945db",
+            "09a572bab58061499524221bfb4508f272f782a4a5ed6190b74142368213f043"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Elegí una raíz",
+          "frames": [
+            125,
+            138,
+            153
+          ],
+          "hashes": [
+            "c33809dc05210022157de889eaa8d455ae76c976ddc8b579fad2df65e35a66bb",
+            "c838c4e2c5d87d83350c84d166ab070b47ba0d6af80b8af427624a01aa4f2741",
+            "cbbf63a527602cfdb92f14c3b058d089a8f5912eea0f276fd88116aef6a61f6a"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Árbol recubridor",
+          "frames": [
+            168,
+            186,
+            207
+          ],
+          "hashes": [
+            "54d520cd6a26b4ac7c6cb80f77032af687593256bc50fe30f3c5658a5f82e1a2",
+            "ed37a5dd7201f2e5f8b0acf3be5301b43beee99840ae7afc5d8901c8bbdc57d0",
+            "01f9d58c63fca495b70b91258ebe73046cce06d9c3f02d4e65e907b9f766f08a"
+          ]
+        }
+      ],
+      "hook": "¿Cómo conectás todos los puntos con la cantidad mínima de enlaces?",
+      "question": "¿Qué hace especial a un árbol?",
+      "rehook": "Cortá una arista y deja de estar conectado.",
+      "cover_sha256": "81fd465dfdbcf0d1cc4d8787be4c652cca5167a15cccee769da834e2ec857981"
+    },
+    "EP113": {
+      "video_sha256": "06a39ec1cac16787e4f2efdf9d9a9c4942de9570d7d2099c40450fc13a8c4637",
+      "frames": 168,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "El caso binario",
+          "frames": [
+            10,
+            27,
+            46
+          ],
+          "hashes": [
+            "9a6ace28018d5ded243cfe9aa3e1c5f505a03a2e053002b7a50bdab7a91dd002",
+            "610da3eb4ee0af594af8ac6b96723ac67bbba3af6ab4f54b0bdc122ee143216b",
+            "82706238ec0cdcee5ba2d11d7927e9eff386ba3426c182a6e175796039f85fad"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Tres hijos por nodo interno",
+          "frames": [
+            56,
+            63,
+            73
+          ],
+          "hashes": [
+            "cd5f5804d9399267e14d4780f778b256626a621131fc9555e7397a3ddf19d2f0",
+            "8e765027dd171007e524447a79678d2e7886f9f7b82331dfe8a3c4ed5d0da880",
+            "b42f30fe55782f2724ca5750130912dc4580a6dd82977caece75f037a95c031e"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Contá las hojas",
+          "frames": [
+            80,
+            87,
+            97
+          ],
+          "hashes": [
+            "86673b9b2c2c5475cacfbc08c30fb70d9552bab2e3d18a2f6e7b32575666ddd3",
+            "14a490bdca80e618f85d1fad74e00b4231cf002c2135465ed2816e4c66fb18fe",
+            "b32ea7317232295dd830f80354964dbc4315923598edee0f9dc8199342236e02"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Altura y máximo de hojas",
+          "frames": [
+            107,
+            120,
+            135
+          ],
+          "hashes": [
+            "eca2ad497aa0d85cb668bd5fc188c6f0c2c398b97c44a4c0497b4a68aa002263",
+            "2d0753c3be677b3aadf48adfb26553e590e0da4671556973c2691721abd2d347",
+            "26f504d8cfd6f74e054b7f837f860001afb77ea681c6e08fedbac82b6034c06a"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "¿Balanceado?",
+          "frames": [
+            145,
+            154,
+            165
+          ],
+          "hashes": [
+            "a72e7f48ba1e630207c5fd7392330724a75996e776aa0ad527848faec4418d83",
+            "8855f79dd6924a55da638cee5de647ff7097ff6608855414ae9611df6003ad86",
+            "512179db5158e45ad17bd9965d8158a971168b55b716afbf94106f41a15bb321"
+          ]
+        }
+      ],
+      "hook": "¿Cuánto puede crecer un árbol sin aumentar mucho su altura?",
+      "question": "¿Cómo se relacionan ramas, hojas y niveles?",
+      "rehook": "Si todos los nodos internos tienen m hijos, las cuentas encajan.",
+      "cover_sha256": "3a81067e3d77c24eb4e8110919ce73bd574a806733ae0b77ee2b69ff4f863032"
+    },
+    "EP114": {
+      "video_sha256": "54eb3f2486f09a4efdf94325eee92c9f5980b0d69e2068cedd4fb665817d31bb",
+      "frames": 289,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Búsqueda en anchura",
+          "frames": [
+            13,
+            34,
+            59
+          ],
+          "hashes": [
+            "10a6d91fb632686605f6e8e471c937056d4602f566b88fd5ac1829bfc6c934ef",
+            "56d5893e5e27f8748168f05d867aed208b46a1a4cdef64eb00ac3c5948cb0775",
+            "0bba01112175c47dbe881deccc2b0e2a0551145762deaa9b92d913f3c46b5ad7"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Búsqueda en profundidad",
+          "frames": [
+            77,
+            95,
+            116
+          ],
+          "hashes": [
+            "77fc1304934fcf84227726e58574a71211ce0857e839c1d6616d6a6af2a19f74",
+            "1bf6afbe2866f718e8b934ea27461e26955dd1f00d1c7467cac8d9d52cae9d50",
+            "bf8a4013ce395ec3535a1bd86928d53dea74907552e0397001ec1f657feee67d"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Recorrido preorden",
+          "frames": [
+            132,
+            150,
+            171
+          ],
+          "hashes": [
+            "1dcc7726257b9a48271b42968f0ca57235b3b2a28707a19e1acf969c046f4293",
+            "c87fc28e7b8fb5eb73d5fe1c87f84195c8895e0a9a562d2ed7ccb0958cbd49f4",
+            "af708a259bb8f9e02014baf62e23db6fba128cd8e2c68debe6d4a6221c126cc6"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Recorrido inorden",
+          "frames": [
+            188,
+            206,
+            227
+          ],
+          "hashes": [
+            "fa78710d4017e8c9008ae5a38409d4f792417aa058d7e3589f7be36891dcc468",
+            "3bab4e9bdab69f44bae3f329b8bba1f887674e4f6603cf3ad9554f9c16a0b9e3",
+            "5971ee92f4a938484bdacbc53dd580c2d0b652826f2195c9ff4902fe6a8d3809"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Recorrido postorden",
+          "frames": [
+            244,
+            262,
+            283
+          ],
+          "hashes": [
+            "bc58208ad38ac9b6af18e0f9bbbce77f0072a27ef3df32e968cc0472ef57749e",
+            "652eff0be4be08c6702619f27f3660bddb17d3f4f11d34bbda41c9f8c412cc38",
+            "f6a5db0bdbcf394836d800ce52b96a7c271984bd0817b2eae96e8d3df203b152"
+          ]
+        }
+      ],
+      "hook": "¿Explorar por niveles o hasta el fondo?",
+      "question": "¿Cómo recorren una red BFS y DFS?",
+      "rehook": "El mismo grafo produce dos árboles de búsqueda distintos.",
+      "cover_sha256": "8a31344b47f819649d6794baacdd323a52602e8515a59c386da25750c0330f92"
+    }
+  },
+  "cheat": {
+    "CS041_01.png": "2991363e8365152ec0558d0b44905a8c5658ddc2b1827cd0775cee8e1d411e4a",
+    "CS041_02.png": "d25af255960c192de30c77cead62a215cc265e8e0d85eebd4e2a85fd5b70c779",
+    "CS041_03.png": "f59ec12e399f0a5778035cae29b08998f385647381e95821286ea073b0a728f1",
+    "CS041_04.png": "b13e0f83ee03c1107887d4a6cb136538638d6d8786ff7cf359619dd725e0955c"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "93e4618397c03dd230a9444817068395cbd31cb2c7945554369232b8f7ead8ae",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "15 completed keyframe states, 4 CS plates; corrected label overlap in root levels; BFS and DFS animated actual discovery trees; ordered binary traversals verified. All numerical and graph tests PASS.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}
