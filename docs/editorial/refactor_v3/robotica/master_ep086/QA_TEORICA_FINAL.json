@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "sources": [
+    "Kevin M. Lynch and Frank C. Park, Modern Robotics: Mechanics, Planning, and Control, Cambridge 2017, cap.6",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/inverse-kinematics-of-open-chains/"
+  ],
+  "scope": "2R plano ideal, q2 relativa, giro libre, sin obstáculos ni límites articulares",
+  "reach_radius_m": [
+    0.05,
+    0.35
+  ],
+  "example_P_m": [
+    0.2,
+    0.15
+  ],
+  "qplus_deg": [
+    0.0,
+    90.00000000000001
+  ],
+  "qminus_deg": [
+    73.73979529168804,
+    -90.00000000000001
+  ],
+  "comparisons": 4000,
+  "max_fk_ik_error_m": 1.7772239894833365e-16,
+  "boundary_branches_mod_2pi": "PASS",
+  "unreachable": "PASS"
+}

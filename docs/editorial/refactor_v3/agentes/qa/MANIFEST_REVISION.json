@@ -1,0 +1,152 @@
+{
+  "status": "PASS theoretical, numeric, visual; preliminary pending owner approval",
+  "source_checkpoint_supplied_sha256": "fea8f91d32abfdaa1f1283323b971aa7047eda675e5e6d84e986c4128c5c540a",
+  "source_checkpoint_downloaded_sha256": "1f577e25871a53c4de8710dfac8d10ce4b99306d73612645d33fb4e84cf6e5ed",
+  "source_content_verification": "QA independent identical, 54/54 rendered review hashes, 18/18 repo approval frame record hashes match global manifest, 4/4 approved CS hashes exact; original episode source PNG bytes absent; exact repo code & storyboard",
+  "files": {
+    "agentes_v3.py": {
+      "bytes": 11679,
+      "sha256": "ce2747a0b752daa249b384dd68b786c8725e89e5c2bcf5210b0a4a9d7c96f3b0"
+    },
+    "agent_model.py": {
+      "bytes": 910,
+      "sha256": "5a2391f7e9b7d8e7d089b68114eec61dbef344efe69961aa5475dde87d70f783"
+    },
+    "cs029_v3.py": {
+      "bytes": 380,
+      "sha256": "99f1106425c02131a9ab5209d273d4fd05bf4a35ef2543eda84868ce78a30478"
+    },
+    "qa_numeric.py": {
+      "bytes": 4754,
+      "sha256": "41dfb27589a4c8301daf4f74f7f2c72a056d9477a8d8fb4c17ec5ce3b6d0f62d"
+    },
+    "verify_media.py": {
+      "bytes": 2004,
+      "sha256": "5f628b955cc1d0b52fac5ee9b24df290f40a00f5512a4bc759eb98bf9b980c1f"
+    },
+    "STORYBOARD_v3.md": {
+      "bytes": 3954,
+      "sha256": "b283f569736e5bc1d1d68dce8d11c899b8a4cde3647083adc60f6843724cb974"
+    },
+    "qa/qa_teorica.json": {
+      "bytes": 1627,
+      "sha256": "82e224c1ea554227f49e17d220a36a36aa708efb694f3db39ba17b2ab35c94a3"
+    },
+    "qa/media_QA.json": {
+      "bytes": 2374,
+      "sha256": "8993c6eaab50ee9c3213535cb2f4c041a0cc5c1593c5b30e90159feb9b263319"
+    },
+    "media_final/EP076_v3_preliminar.mp4": {
+      "bytes": 690832,
+      "sha256": "0be9133f94fbd084c6284f9eefe5bb6dbeabfb18db1c2f57eb248f67b254bf4f"
+    },
+    "media_final/EP078_v3_preliminar.mp4": {
+      "bytes": 743116,
+      "sha256": "6b583598dfa51632c5d43db0d6234ef1d5c69b607520875c3f7ee407b7c2a28a"
+    },
+    "media_final/EP077_v3_preliminar.mp4": {
+      "bytes": 590838,
+      "sha256": "4bf45a0ea231c27fde78215b1723e3612e437f39af6f2c80c3613f3ef57e2d41"
+    },
+    "CS029/CS029_04_v3.png": {
+      "bytes": 109622,
+      "sha256": "e4810e3a9f88c4350e4facb4e58a5bbd9359ae36bb1a333e33049eab47a3253c"
+    },
+    "CS029/CS029_02_v3.png": {
+      "bytes": 86376,
+      "sha256": "550bd26c382773005402909bcb5fdc05e0e58e0c9ef7ce489273b8fa744fd8f3"
+    },
+    "CS029/CS029_03_v3.png": {
+      "bytes": 85024,
+      "sha256": "ea23d7d8c468faa86ed0451faac512eae600973d9c789c3a140941e2c4ba6ab6"
+    },
+    "CS029/CS029_01_v3.png": {
+      "bytes": 90568,
+      "sha256": "946b6c28d66d763f357bad2b7b29b333a36c5061e809f0264c90d7dbe21b2226"
+    },
+    "qa/EP077_contact.jpg": {
+      "bytes": 221043,
+      "sha256": "5b667dec9f70a272f4ef9635b260c1e50244f328d75efef73a5667988880c063"
+    },
+    "qa/EP076_contact.jpg": {
+      "bytes": 209778,
+      "sha256": "65d2cf0633701a81fd2c7ea7b1935489351069c23a6b0f999cda0c63a5fedd3c"
+    },
+    "qa/EP078_contact.jpg": {
+      "bytes": 289275,
+      "sha256": "f52be8284619e44a9785b34a3345e4dfd7182510b61f0031721a994bf397bcad"
+    },
+    "qa/CS029_contact.jpg": {
+      "bytes": 104523,
+      "sha256": "7130108c0d5ebedae7e16bce41eec3eaf0bd0441aae24d69e039c6c06097cfb0"
+    },
+    "source/source/build/CS029/frames/CS029_v1.0_03.png": {
+      "bytes": 81470,
+      "sha256": "619653369348f30700009750aec152175c1c1405ac0e657689a9589b682a03d7"
+    },
+    "source/source/build/CS029/frames/CS029_v1.1_02.png": {
+      "bytes": 81963,
+      "sha256": "1551f4051977d2256d837e5db2e4b026a91817e9f15e79b1659075980db5a86e"
+    },
+    "source/source/build/CS029/frames/CS029_v1.1_04.png": {
+      "bytes": 105634,
+      "sha256": "ada8f9f43fe3e2bed6987894ac6b3df52b6eaea2c1a87da003f02b35b9c79ba0"
+    },
+    "source/source/build/CS029/frames/CS029_v1.0_01.png": {
+      "bytes": 86424,
+      "sha256": "3e903a39efbbe8a0dfa7124286ce35036979e140a00c7c96fafb2c315a2c7501"
+    },
+    "source/repo_approved/blob_manifest.json": {
+      "bytes": 1017,
+      "sha256": "86972f2b95785daa03273819052bd2fb084f04644c0f3b0505cb30849a16d7e9"
+    },
+    "source/repo_approved/approval_manifest_subset.json": {
+      "bytes": 11249,
+      "sha256": "d738dc601e6a2a22d66e11a7e09e83bc8d17296646f43aaef28f6f2170215f85"
+    },
+    "source/repo_approved/episodes/EP078/produccion/qa_post.py": {
+      "bytes": 1749,
+      "sha256": "1fe00ba940466d273a189bf8476ebc1b18dd98ec368ffafa6843a22f340edb50"
+    },
+    "source/repo_approved/episodes/EP078/produccion/QA_RENDER_v1_1.json": {
+      "bytes": 1148,
+      "sha256": "5ae35c0206167264621b48a65b407ebd928ab67ad83c6b8c153167614a435f80"
+    },
+    "source/repo_approved/episodes/EP078/produccion/storyboard.json": {
+      "bytes": 6843,
+      "sha256": "38ee046e05efbd69872d6c914d693cd6a3de9d5cb2d3ef12069605a4e169ac71"
+    },
+    "source/repo_approved/episodes/EP076/produccion/qa_post.py": {
+      "bytes": 1488,
+      "sha256": "3a40f66b352ed7945bd75545902b5e5a241a9c723b4cd09f6ee4e76a055b4ee9"
+    },
+    "source/repo_approved/episodes/EP076/produccion/QA_RENDER_v1_1.json": {
+      "bytes": 1148,
+      "sha256": "3717243a2959024393c66d7841f8b7031c9c197913b69a8bdd67be76484f469d"
+    },
+    "source/repo_approved/episodes/EP076/produccion/storyboard.json": {
+      "bytes": 6385,
+      "sha256": "3ee9c6473e09bc5c41d1dd21ef356003abe37262f843b937afcc0faca0cafcd6"
+    },
+    "source/repo_approved/episodes/EP077/produccion/qa_post.py": {
+      "bytes": 1807,
+      "sha256": "a26d6715ccf480238471e352762b71b8733f173b60e79b75ec34395d6d92a546"
+    },
+    "source/repo_approved/episodes/EP077/produccion/QA_RENDER_v1_1.json": {
+      "bytes": 1148,
+      "sha256": "f9d8bc51d41c259a3617b9280d2181c26bcfdf158175b113065fd6d18a813c73"
+    },
+    "source/repo_approved/episodes/EP077/produccion/EP077_contrato_schema.json": {
+      "bytes": 202,
+      "sha256": "ac3079660289e1bbf0530ed88d965ea990ff2bcc1d36a40d0f4dc5da4aafbf66"
+    },
+    "source/repo_approved/episodes/EP077/produccion/storyboard.json": {
+      "bytes": 5853,
+      "sha256": "1acda68ad98221acb40019ea3baec79bced9e69f8db177ff8511258022c9eeea"
+    },
+    "source/repo_approved/cheatsheets/CS029/produccion/QA_FINAL_v1.1.json": {
+      "bytes": 1421,
+      "sha256": "f8f747aaa9ccc5846d4a772f736c345772ef1480d01e40afdf41f5a4f4985989"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "EP148": {
+    "duration_s": 22.208333,
+    "decoded_frames": 533,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.47368421052631576,
+    "motion_mae_p95": 0.9275255542280626
+  },
+  "EP149": {
+    "duration_s": 19.875,
+    "decoded_frames": 477,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.4264705882352941,
+    "motion_mae_p95": 0.8207254745785211
+  },
+  "EP150": {
+    "duration_s": 24.166667,
+    "decoded_frames": 580,
+    "frame_rate": "24/1",
+    "dimensions": [
+      540,
+      960
+    ],
+    "audio": false,
+    "fraction_frames_motion_mae_gt_0.04": 0.4162348877374784,
+    "motion_mae_p95": 1.7873954599761053
+  },
+  "CS053": {
+    "plates": 4,
+    "size": [
+      1080,
+      1350
+    ],
+    "mode": "RGB"
+  },
+  "inspection": "PASS all contact sheets visually inspected; CS053 tree corrected clear separation; EP150 cover shows accepted/rejected examples from first frame; glyphs and formulas legible."
+}

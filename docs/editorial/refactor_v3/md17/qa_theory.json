@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "source_zip_sha256": "96f83a2cacfe806a766c14a886fa1814dae9d33b30971756f422d36168d09939",
+  "source_pdf_sha256": "3e5e73bbdd4d020fdb6c7837f05fcf075baf2909391fa180e7eb8f7ea26fc949",
+  "regex_dfa_checks": 32764,
+  "all_valid_pumping_decompositions_p_le_80": 88560,
+  "exact_course_examples": "PASS lengths, concatenation 8+8, binary Kleene, finite n≤100",
+  "notes": "Finite tests supplement symbolic proof; no exhaustive finite test can establish a nonregular language. Class n≥1 and prior n≥0 explicitly distinguished.",
+  "CS053": "4/4, 1080x1350",
+  "references": [
+    "Cornell discrete mathematics, finite automata https://www.cs.cornell.edu/~rafael/discmath.pdf",
+    "MIT 18.404J lecture 3 pumping https://live.ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/a77711ed3d212bf472f3485883a121e0_MIT18_404f20_lec3.pdf",
+    "Cornell pumping lemma https://www.cs.cornell.edu/courses/cs2800/2017fa/lectures/lec24-pumping.html",
+    "Python re documentation https://docs.python.org/3/library/re.html"
+  ]
+}

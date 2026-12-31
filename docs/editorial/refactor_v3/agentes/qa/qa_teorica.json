@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "assertions": 138,
+  "source_archive_supplied_sha256": "fea8f91d32abfdaa1f1283323b971aa7047eda675e5e6d84e986c4128c5c540a",
+  "source_archive_downloaded_sha256": "1f577e25871a53c4de8710dfac8d10ce4b99306d73612645d33fb4e84cf6e5ed",
+  "prior_QA_byte_identical": true,
+  "repo_approved_18_frame_hash_records_match_global_manifest": true,
+  "zip_review_54_frame_hashes_match": true,
+  "source_episode_pngs_not_present_in_checkpoint": true,
+  "mean": 24,
+  "maximum": 26,
+  "threshold": 25,
+  "boundary_alert": false,
+  "invalid_schema_rejected": 5,
+  "invalid_function_inputs_rejected": 4,
+  "malformed_samples_rejected": 7,
+  "malformed_or_incorrect_reports_rejected": 10,
+  "attempt_limit": 2,
+  "actual_code_stdout": "[22, 24, 26]\n24.0\nACEPTADO (24, 26, True)\n",
+  "CS029": [
+    {
+      "file": "CS029_01_v3.png",
+      "source_sha256": "3e903a39efbbe8a0dfa7124286ce35036979e140a00c7c96fafb2c315a2c7501",
+      "unchanged_nonbackground": true
+    },
+    {
+      "file": "CS029_02_v3.png",
+      "source_sha256": "1551f4051977d2256d837e5db2e4b026a91817e9f15e79b1659075980db5a86e",
+      "unchanged_nonbackground": true
+    },
+    {
+      "file": "CS029_03_v3.png",
+      "source_sha256": "619653369348f30700009750aec152175c1c1405ac0e657689a9589b682a03d7",
+      "unchanged_nonbackground": true
+    },
+    {
+      "file": "CS029_04_v3.png",
+      "source_sha256": "ada8f9f43fe3e2bed6987894ac6b3df52b6eaea2c1a87da003f02b35b9c79ba0",
+      "unchanged_nonbackground": true
+    }
+  ],
+  "glyphs_checked": 22,
+  "scope": "Synthetic local code only: no sensor, real LLM/tool service or multiagent benchmark."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "scene": 1,
+    "expected": "Dos configuraciones para un mismo punto. La cinemática inversa busca los ángulos que llevan al destino.",
+    "decoded_AAC_ASR": "Dos configuraciones para un mismo punto. La cinemática inversa busca los ángulos que llevan al destino."
+  },
+  {
+    "scene": 2,
+    "expected": "Con giro libre ideal el radio mínimo es 5 centímetros, en máximo 35, fuera no hay solución.",
+    "decoded_AAC_ASR": "Con giro libre ideal el radio mínimo es 5 centímetros, el máximo 35. Fuera no hay solución."
+  },
+  {
+    "scene": 3,
+    "expected": "La ley de cosenos da cero para el coseno del segundo ángulo, 90 grados positivos o negativos.",
+    "decoded_AAC_ASR": "La ley de cosenos da cero para el coseno del segundo ángulo, 90 grados positivos o negativos."
+  },
+  {
+    "scene": 4,
+    "expected": "Restamos los ángulos que calculamos con la función de dos argumentos. Conservamos el cuadrante y la rama.",
+    "decoded_AAC_ASR": "Restamos los ángulos que calculamos con la función de dos argumentos. Conservamos el cuadrante y la rama."
+  },
+  {
+    "scene": 5,
+    "expected": "En el interior del alcance, hay dos configuraciones para un mismo punto. En los bordes las ramas se unen.",
+    "decoded_AAC_ASR": "En el interior del alcance hay dos configuraciones para un mismo punto. En los bordes las ramas se unen."
+  },
+  {
+    "scene": 6,
+    "expected": "Comprobamos las dos soluciones con cinemática directa, la punta queda en 0,20 y 0,15 metros.",
+    "decoded_AAC_ASR": "Comprobamos las dos soluciones con cinemática directa, la punta queda en 0,20 y 0,15 metros."
+  }
+]

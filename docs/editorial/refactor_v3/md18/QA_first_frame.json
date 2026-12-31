@@ -1,0 +1,35 @@
+{
+  "glyphs_checked": 28,
+  "fonts": [
+    "DejaVuSans.ttf",
+    "DejaVuSans-Bold.ttf"
+  ],
+  "missing_glyphs": 0,
+  "visual_inspection": "PASS",
+  "first_frames": {
+    "EP151_frame0.png": {
+      "size": [
+        540,
+        960
+      ],
+      "sha256": "9c1916904e3abd5aa3fa67dd158ad75e69ec99d2f745c6569f8f622b8ef5d94e",
+      "complete_phenomenon": "PASS"
+    },
+    "EP152_frame0.png": {
+      "size": [
+        540,
+        960
+      ],
+      "sha256": "c8ec8bec449a59ac27177507a96fd094944da291974deafe66f93dcfb9cd2c1f",
+      "complete_phenomenon": "PASS"
+    },
+    "EP153_frame0.png": {
+      "size": [
+        540,
+        960
+      ],
+      "sha256": "a23372a122f72e15622f2c73b9731a8df95a27df991f364db107419684a740ce",
+      "complete_phenomenon": "PASS"
+    }
+  }
+}
