@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "course": "Clase 8, César mod27 pp.36–41; Vigenère pp.42–46; Polybius tabla p.49 A–Z I/J; principios generales pp.4–35",
+  "sources": [
+    "Menezes, van Oorschot, Vanstone, Handbook of Applied Cryptography, ch.1 and §7.3 https://cacr.uwaterloo.ca/hac/about/chap7.pdf",
+    "Stanford CS255 cryptography lecture notes https://crypto.stanford.edu/~dwu4/notes/CS255LectureNotes.pdf",
+    "Stanford CS106J Cryptography Polybius grid https://web.stanford.edu/class/cs106j/assignments/Assignment-05/Cryptography.pdf"
+  ],
+  "checks": [
+    "27 alphabet offsets exhaustive reversible",
+    "Caesar HOLA KRÑD exact",
+    "Vigenere HOLA ZDVS forward/back",
+    "Polybius HOLA 23343111 and I/J ambiguity"
+  ],
+  "note": "Keep course Spanish alphabet with Ñ for Caesar and Vigenère; distinct historical 25-cell Polybius case. Avoid false claims of modern security."
+}
