@@ -1,0 +1,284 @@
+{
+  "status": "PASS",
+  "master_sha256": "405f699b227f7fe4ab9908a61ab8a0e7c7e083a13d272653559c9f7639c95a63",
+  "cover_sha256": "8a344cf60b1cebb0e0f82e08a915887dc353d3f1501b68ca560ecd0cc8096ba6",
+  "cover_from_frame_zero": true,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "duration": "43.966667",
+        "nb_frames": "1319"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "43.966000",
+        "nb_frames": "2062"
+      }
+    ],
+    "format": {
+      "duration": "43.966667",
+      "size": "3100831"
+    }
+  },
+  "decoded_all_frames": true,
+  "aac_mix_correlation": 0.9997406247848195,
+  "aac_peak": 0.813071608543396,
+  "speech_rms_dbfs": -18.821862499224817,
+  "music_rms_dbfs": -43.5366004195416,
+  "voice_cues": [
+    {
+      "scene": 1,
+      "tempo": 1,
+      "start": 0.2,
+      "end": 5.72,
+      "sha256": "c6d7db66b594477543bf1b2cd4691b9a08cfe754360c4732191f88b6e9cc30d3",
+      "transcript": "¿Por qué un brazo alineado pierde una dirección instantánea? ¡Mira la punta!"
+    },
+    {
+      "scene": 2,
+      "tempo": 1,
+      "start": 6.5,
+      "end": 12.74,
+      "sha256": "218164d4307f0dd509f433d693b7859458c918fb569ec07b17aa364f2aaaeefa",
+      "transcript": "El jacobiano transforma velocidades articulares en velocidad de la punta, se calcula derivando la posición."
+    },
+    {
+      "scene": 3,
+      "tempo": 1,
+      "start": 13.899999999999999,
+      "end": 19.939999999999998,
+      "sha256": "dd599a573fdc2d4bd818e3cbce48f5bae2f30d3ac300d2943fd5339e60924eea",
+      "transcript": "La componente horizontal es negativa y la vertical positiva. El jacobiano da las dos velocidades."
+    },
+    {
+      "scene": 4,
+      "tempo": 1,
+      "start": 21.4,
+      "end": 28.24,
+      "sha256": "1d4a61696c6bcca1c85936a8a5f0c159c82e265e0992b2f6e80851059985c395",
+      "transcript": "Cero grados o 180 grados en el codo, en determinante vale cero y queda una sola dirección."
+    },
+    {
+      "scene": 5,
+      "tempo": 1,
+      "start": 31.3,
+      "end": 36.14,
+      "sha256": "1638b23e828e32f9e04a8eebaabbe9c03890629a979343e1f190b6d934ff0b2c",
+      "transcript": "Elegimos un segmento dentro del alcance ideal y conservamos la rama positiva."
+    },
+    {
+      "scene": 6,
+      "tempo": 1,
+      "start": 37.5,
+      "end": 43.68,
+      "sha256": "9c945b04dd2df29c2e9141409986a9d38604d1755a588f24e92321107beb0b25",
+      "transcript": "100 puntos, error en posición menor a 10 a la menos 7 metros, no es precisión física."
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.2,
+      "end": 1.615,
+      "text": "¿Por qué un brazo alineado",
+      "y": 1384,
+      "chars_per_s": 18.374558303886925
+    },
+    {
+      "start": 1.63,
+      "end": 4.0,
+      "text": "pierde una dirección instantánea?",
+      "y": 1384,
+      "chars_per_s": 13.924050632911392
+    },
+    {
+      "start": 4.65,
+      "end": 5.9,
+      "text": "¡Mirá la punta!",
+      "y": 1384,
+      "chars_per_s": 12.0
+    },
+    {
+      "start": 6.5,
+      "end": 7.9350000000000005,
+      "text": "El jacobiano transforma",
+      "y": 1168,
+      "chars_per_s": 16.027874564459925
+    },
+    {
+      "start": 7.95,
+      "end": 9.215,
+      "text": "velocidades articulares en",
+      "y": 1168,
+      "chars_per_s": 20.553359683794472
+    },
+    {
+      "start": 9.23,
+      "end": 10.735000000000001,
+      "text": "velocidad de la punta.",
+      "y": 1168,
+      "chars_per_s": 14.617940199335541
+    },
+    {
+      "start": 10.750000000000002,
+      "end": 12.620000000000001,
+      "text": "Se calcula derivando la posición.",
+      "y": 1168,
+      "chars_per_s": 17.64705882352942
+    },
+    {
+      "start": 13.899999999999999,
+      "end": 15.815,
+      "text": "La componente horizontal es negativa",
+      "y": 360,
+      "chars_per_s": 18.798955613577014
+    },
+    {
+      "start": 15.83,
+      "end": 17.574999999999996,
+      "text": "y la vertical positiva.",
+      "y": 360,
+      "chars_per_s": 13.180515759312353
+    },
+    {
+      "start": 17.589999999999996,
+      "end": 20.02,
+      "text": "El jacobiano da las dos velocidades.",
+      "y": 360,
+      "chars_per_s": 14.814814814814795
+    },
+    {
+      "start": 21.4,
+      "end": 23.595,
+      "text": "Cero grados o 180 grados",
+      "y": 440,
+      "chars_per_s": 10.93394077448747
+    },
+    {
+      "start": 23.61,
+      "end": 24.894999999999996,
+      "text": "en el codo.",
+      "y": 440,
+      "chars_per_s": 8.560311284046715
+    },
+    {
+      "start": 24.909999999999997,
+      "end": 26.514999999999997,
+      "text": "El determinante vale cero",
+      "y": 440,
+      "chars_per_s": 15.576323987538936
+    },
+    {
+      "start": 26.529999999999998,
+      "end": 28.3,
+      "text": "y queda una sola dirección.",
+      "y": 440,
+      "chars_per_s": 15.254237288135567
+    },
+    {
+      "start": 31.3,
+      "end": 32.595,
+      "text": "Elegimos un segmento",
+      "y": 1264,
+      "chars_per_s": 15.444015444015466
+    },
+    {
+      "start": 32.61,
+      "end": 33.894999999999996,
+      "text": "dentro del alcance ideal",
+      "y": 1264,
+      "chars_per_s": 18.67704280155647
+    },
+    {
+      "start": 33.91,
+      "end": 36.3,
+      "text": "y conservamos la rama positiva.",
+      "y": 1264,
+      "chars_per_s": 12.970711297071126
+    },
+    {
+      "start": 37.5,
+      "end": 38.58,
+      "text": "100 puntos.",
+      "y": 992,
+      "chars_per_s": 10.185185185185201
+    },
+    {
+      "start": 38.629999999999995,
+      "end": 40.195,
+      "text": "Error en posición menor a",
+      "y": 992,
+      "chars_per_s": 15.974440894568641
+    },
+    {
+      "start": 40.21,
+      "end": 41.94,
+      "text": "10⁻⁷ metros.",
+      "y": 992,
+      "chars_per_s": 6.936416184971111
+    },
+    {
+      "start": 42.39,
+      "end": 43.64,
+      "text": "No es precisión física.",
+      "y": 992,
+      "chars_per_s": 18.4
+    }
+  ],
+  "voice": "Orpheus Rioplatense 1795 male, GGUF/SNAC hashes exactos, 6/6 ASR semánticamente fieles. q2=0 o 180 grados equivale a 0/π rad módulo 2π. En AAC «en determinante» es variante ortográfica sin cambio conceptual; subtítulo «El determinante».",
+  "aac_review": [
+    {
+      "scene": 1,
+      "expected": "¿Por qué un brazo alineado pierde una dirección instantánea? ¡Mira la punta!",
+      "decoded_AAC_ASR": "¿Por qué un brazo alineado pierde una dirección instantánea? ¡Mira la punta!"
+    },
+    {
+      "scene": 2,
+      "expected": "El jacobiano transforma velocidades articulares en velocidad de la punta, se calcula derivando la posición.",
+      "decoded_AAC_ASR": "El jacobiano transforma velocidades articulares en velocidad de la punta, se calcula derivando la posición."
+    },
+    {
+      "scene": 3,
+      "expected": "La componente horizontal es negativa y la vertical positiva. El jacobiano da las dos velocidades.",
+      "decoded_AAC_ASR": "La componente horizontal es negativa y la vertical positiva, el jacobiano da las dos velocidades."
+    },
+    {
+      "scene": 4,
+      "expected": "Cero grados o 180 grados en el codo, en determinante vale cero y queda una sola dirección.",
+      "decoded_AAC_ASR": "cero grados o 180 grados en el codo, en determinante vale cero y queda una sola dirección"
+    },
+    {
+      "scene": 5,
+      "expected": "Elegimos un segmento dentro del alcance ideal y conservamos la rama positiva.",
+      "decoded_AAC_ASR": "Elegimos un segmento dentro del alcance ideal y conservamos la rama positiva."
+    },
+    {
+      "scene": 6,
+      "expected": "100 puntos, error en posición menor a 10 a la menos 7 metros, no es precisión física.",
+      "decoded_AAC_ASR": "100 puntos, error en posición menor a 10 a la menos 7 metros, no es precisión física."
+    }
+  ],
+  "music": "PASS origen local CC0, hash, cortes y RMS; CLAP previo sobre corte idéntico; reducción suave adicional −10dB sólo escena 6 para inteligibilidad. No evaluación auditiva humana.",
+  "visual_review": {
+    "status": "PASS",
+    "sampled_subtitle_cues": 21,
+    "outside_subtitles_mean_RGB_max": 0.20862139917695474,
+    "decoded_cover_vs_frame0_mean_RGB": 1.5267026748971193,
+    "max_cps": 20.553359683794472,
+    "master_sha256": "405f699b227f7fe4ab9908a61ab8a0e7c7e083a13d272653559c9f7639c95a63",
+    "manual_review": "21 muestras inspeccionadas: sin recorte ni ocultación de información esencial; ecuaciones, parámetros y ejemplos conservados; portada pixel exacta del primer frame.",
+    "cover_exact_pixels": true
+  },
+  "publication": "NO PUBLICADO, preparado para calendario autorizado",
+  "caption_hashtags": 10,
+  "aac_packet_sha256": "05c5610f7e28fcef3bdf45692689e70a84c1c689dae5ec13f2de669c7727d106"
+}

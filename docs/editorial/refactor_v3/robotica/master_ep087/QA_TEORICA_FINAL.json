@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "sources": [
+    "Kevin M. Lynch and Frank C. Park, Modern Robotics: Mechanics, Planning, and Control, Cambridge 2017, cap.5",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-3-singularities/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-4-manipulability/"
+  ],
+  "model": "brazo 2R ideal plano, q2 relativo, no dinámica ni precisión física; elipse imagen por J de círculo unidad articular",
+  "finite_difference_2000_samples_max_error": 7.917350108854748e-11,
+  "det_2000_samples_max_error": 2.7755575615628914e-17,
+  "v_example_m_s": [
+    -0.045,
+    0.020000000000000004
+  ],
+  "rank_singular": 1,
+  "trajectory_100_points_geometric_error_m": 5.721958498152797e-17,
+  "min_abs_detJ_m2": 0.026815993362171015
+}

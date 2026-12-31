@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,42,&H00FAF8F5,&H00FAF8F5,&H00071A28,&H00071A28,-1,0,0,0,100,100,0,0,3,5,0,5,44,44,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:01.62,Sub,,0,0,0,,{\an5\pos(540,1384)}¿Por qué un brazo alineado
+Dialogue: 0,0:00:01.63,0:00:04.00,Sub,,0,0,0,,{\an5\pos(540,1384)}pierde una dirección instantánea?
+Dialogue: 0,0:00:04.65,0:00:05.90,Sub,,0,0,0,,{\an5\pos(540,1384)}¡Mirá la punta!
+Dialogue: 0,0:00:06.50,0:00:07.94,Sub,,0,0,0,,{\an5\pos(540,1168)}El jacobiano transforma
+Dialogue: 0,0:00:07.95,0:00:09.22,Sub,,0,0,0,,{\an5\pos(540,1168)}velocidades articulares en
+Dialogue: 0,0:00:09.23,0:00:10.74,Sub,,0,0,0,,{\an5\pos(540,1168)}velocidad de la punta.
+Dialogue: 0,0:00:10.75,0:00:12.62,Sub,,0,0,0,,{\an5\pos(540,1168)}Se calcula derivando la posición.
+Dialogue: 0,0:00:13.90,0:00:15.82,Sub,,0,0,0,,{\an5\pos(540,360)}La componente horizontal es negativa
+Dialogue: 0,0:00:15.83,0:00:17.57,Sub,,0,0,0,,{\an5\pos(540,360)}y la vertical positiva.
+Dialogue: 0,0:00:17.59,0:00:20.02,Sub,,0,0,0,,{\an5\pos(540,360)}El jacobiano da las dos velocidades.
+Dialogue: 0,0:00:21.40,0:00:23.60,Sub,,0,0,0,,{\an5\pos(540,440)}Cero grados o 180 grados
+Dialogue: 0,0:00:23.61,0:00:24.89,Sub,,0,0,0,,{\an5\pos(540,440)}en el codo.
+Dialogue: 0,0:00:24.91,0:00:26.51,Sub,,0,0,0,,{\an5\pos(540,440)}El determinante vale cero
+Dialogue: 0,0:00:26.53,0:00:28.30,Sub,,0,0,0,,{\an5\pos(540,440)}y queda una sola dirección.
+Dialogue: 0,0:00:31.30,0:00:32.60,Sub,,0,0,0,,{\an5\pos(540,1264)}Elegimos un segmento
+Dialogue: 0,0:00:32.61,0:00:33.89,Sub,,0,0,0,,{\an5\pos(540,1264)}dentro del alcance ideal
+Dialogue: 0,0:00:33.91,0:00:36.30,Sub,,0,0,0,,{\an5\pos(540,1264)}y conservamos la rama positiva.
+Dialogue: 0,0:00:37.50,0:00:38.58,Sub,,0,0,0,,{\an5\pos(540,992)}100 puntos.
+Dialogue: 0,0:00:38.63,0:00:40.20,Sub,,0,0,0,,{\an5\pos(540,992)}Error en posición menor a
+Dialogue: 0,0:00:40.21,0:00:41.94,Sub,,0,0,0,,{\an5\pos(540,992)}10⁻⁷ metros.
+Dialogue: 0,0:00:42.39,0:00:43.64,Sub,,0,0,0,,{\an5\pos(540,992)}No es precisión física.

@@ -1,10 +1,10 @@
 # Refactor editorial v3 · estado
 
-**31/12/2026 12:32 ART: 36/36 ciclos de refactor visual y auditoría teórica completos** (108 videos Manim preliminares íntegros, silenciosos, 36 cheat sheets con todas láminas). Todos respaldados con hash exacto en Drive privado y Library; código y QA modular en Git. Robótica exacta aprobada 11:35:37: EP085 y EP086 máster final QA PASS, EP087 audio en curso. Resto de ciclos requieren aprobación exacta la noche anterior a publicación. Tras terminar Robótica se producirán tres Especiales seleccionados por José (ES001 Marte, ES002 cumpleaños, ES003 LLM), preliminares completos con auditoría y presentación conjunta antes del máster. Solo especiales se publicarán hoy después de aprobación y QA; Robótica mañana. No publicación regular 31/12.
+**31/12/2026 12:40 ART:** 36/36 ciclos completos de refactor visual y auditoría teórica (108 videos Manim preliminares silenciosos y 36 CS). Robótica v3 exacta aprobada: EP085, EP086 y EP087, los tres másteres finales QA PASS y respaldo privado verificados; CS032 aprobada. Hoy producción de los tres Especiales (preliminares silenciosos con teoría/visual QA; aprobación conjunta antes de máster). No publicación regular hoy. Robótica mañana.
 
 | Fecha objetivo | Ciclo | IDs | Estado |
 |---|---|---|---|
-| 2027-01-01 | Robótica matemática | EP085, EP086, EP087, CS032 | EP085/086 máster PASS; EP087 en curso; CS032 aprobado |
+| 2027-01-01 | Robótica matemática | EP085, EP086, EP087, CS032 | 3/3 másteres QA PASS; CS032 aprobada |
 | 2027-01-02 | MD01 · Fundamentos de grafos | EP100, EP101, EP102, CS037 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-03 | Autovalores y autovectores | EP054, EP055, EP056, CS022 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-04 | MD02 · Representaciones y redes | EP103, EP104, EP105, CS038 | Preliminares QA PASS; todavía no presentadas |
