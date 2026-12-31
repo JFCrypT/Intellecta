@@ -1,0 +1,258 @@
+{
+  "cycle": "MD07",
+  "episodes": {
+    "EP118": {
+      "video_sha256": "a4b91f5e473791eed15411b51b810d5c841adaf9563a630aca4e37c4b9a6041f",
+      "frames": 238,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Dividir sin resto",
+          "frames": [
+            9,
+            23,
+            40
+          ],
+          "hashes": [
+            "f4f17675b1cbb2c2e12cf7d908eea1bdb0d97912dc30bd5492bb64f007d658d2",
+            "15bb3e158df9dd8cb445f13080c1c9fae4928dda2b8621c0a5448687c91477c7",
+            "c740bf6666db31b89dbfe660535744cdaedb9926f695d80b229277113f13340b"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Los números primos",
+          "frames": [
+            59,
+            80,
+            106
+          ],
+          "hashes": [
+            "21c1a2705a602a9ebd984e832ae68be96e99c5b5902443852ab1626bb2cae0c0",
+            "035c1bdfc02f3ae142fceb28ae0b81e3cb6eef296a6b3554d976989e7253f970",
+            "8db0d1b25b617e8ed0a8e242e43903a3616fe1cb864ab0660dda9324464a7f49"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Árbol de factorización",
+          "frames": [
+            124,
+            142,
+            163
+          ],
+          "hashes": [
+            "4622b9e2bc2e80d2aab0b6dbe794f19457d12158be21008401961294431a24c5",
+            "4c1b4887860e2d3fd66b52660699040dfbca0e2c8e4741351789d8f18d3daa66",
+            "da63056a256f0aea872dff9cc6bdd9f9daf76ff1fb6d88fd47c7a8af32481af3"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Diferencia de cuadrados",
+          "frames": [
+            177,
+            190,
+            207
+          ],
+          "hashes": [
+            "578c573e7c82afc78d38934a134dd0752c1ccee03dbdd81ed3b9e463e4758e39",
+            "e0848b04ce7017703bcba74e9ac7e2275e0fe22efc8bb2d197c578109619a013",
+            "6898dbb2a32424f247ca94383a3da92000551a6c4daa45bb6f58aa6f4e6d0c6d"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Divisibilidad y seguridad",
+          "frames": [
+            216,
+            225,
+            235
+          ],
+          "hashes": [
+            "b9c7b55092b6af4486c7f467d0393e68fc6f0c9af5f9f9f87b964fb9cc2c75b8",
+            "d9442e81f6bc8991f978d1437f2c83f547f2d7a0a10a35b90e9ce6e0b05fd826",
+            "9944d581e837b0b606d683b0d27c26ccb59e64fe081f98d5b955a8f181fb4ca3"
+          ]
+        }
+      ],
+      "hook": "¿Qué tienen en común los divisores de 84 y una red criptográfica?",
+      "question": "¿Cómo descomponemos un entero en sus bloques primos?",
+      "rehook": "Incluso una diferencia entre dos cuadrados puede revelar factores.",
+      "cover_sha256": "de2ed0997fb539e2c97f4ec64a0d3947c6311d39450372a234cd8b1025a5fe47"
+    },
+    "EP119": {
+      "video_sha256": "218bb121a2203a00051ff3c45b3fef6e54054aac8a0b7d71f967a4c83a5acb23",
+      "frames": 195,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Divisores comunes",
+          "frames": [
+            9,
+            23,
+            40
+          ],
+          "hashes": [
+            "bd2e0a8507e38d8660c5996c364e50bd6514c4eed2ee2c04ae106b8b418896db",
+            "7ce73aa961e7958f173550df89eda79b3313b7c4ec7f451d1775ce0f5f6ac607",
+            "77bfc4e5234e9c736bb1818dde9aa31c6fc2ccc544ca30757d7a7ed2a1a1fc65"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Factorizá los dos números",
+          "frames": [
+            49,
+            56,
+            64
+          ],
+          "hashes": [
+            "6696e06404b9ad83652c89b77746b46ec3d634277e45f9d4bee88700d2ce893e",
+            "b98c1f10664976692a2d8bc8fceb1262aaa1fa0ebe1f49533bdf52beafa3eb97",
+            "5d57249eed8294d84feedc8b92e28f200f62ffc30a29fd84ecc016f1d074adb7"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "MCD: exponentes mínimos",
+          "frames": [
+            76,
+            93,
+            112
+          ],
+          "hashes": [
+            "a588c518cc2605d21502a1f12e1003c80b17288813fae3cbf1751c5625245f18",
+            "83fbb55f00212ea8222b0cfbcea0eb0af6f8c7198ff8f070e6f74c120522246e",
+            "ad2bd67476f8c852483de0e75cd1603dc25c94c86805d67e6b8f2ec0b5de6321"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "MCM: exponentes máximos",
+          "frames": [
+            127,
+            144,
+            163
+          ],
+          "hashes": [
+            "924ec8e0036a936e569a5fd7e473daa89b70038415c70b4363eaeab17559e229",
+            "b9217b8045db7583e72505861f05f9a40bdf3551eb248dd02d63b9928c970903",
+            "225eb4021f0ae01a4b12f9d181dbe9d3223708b0c34c5a8656d31c03494f3384"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Un control independiente",
+          "frames": [
+            173,
+            182,
+            192
+          ],
+          "hashes": [
+            "018efda7427ad1cd03bc20a6d24f20d073977b6bf9b2c37482e62a12bbd03e47",
+            "834fa4aa809cdbdd6f36c7da9c8740920aeab45fcc23ff1b28347ba23e4385e2",
+            "1adc0ee3829db0d7e70afc6c9363b9cda15641be8e9cb1abbaa7bb5280c8aa7a"
+          ]
+        }
+      ],
+      "hook": "¿Cuál es el mayor tamaño con el que agrupás dos cantidades sin sobrantes?",
+      "question": "¿Cómo se hallan MCD y MCM a partir de factores primos?",
+      "rehook": "Mirá cómo el mínimo de exponentes da MCD y el máximo da MCM.",
+      "cover_sha256": "a543afd8fcd9c7cb77b6a5a1935b50fb0718dec0ff81fbde697a3b7126b6a2af"
+    },
+    "EP120": {
+      "video_sha256": "b659bebc036a49eabb68428c41d5e2af83afae037ce40d1744d12c3b0545186a",
+      "frames": 202,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "División entera",
+          "frames": [
+            6,
+            17,
+            29
+          ],
+          "hashes": [
+            "44b13f6bc480db02acdb71c8eaaec73c35976dab485400cfd0cf02c6ac8ba474",
+            "de4f4fa02ef8df2c5e164ecb808db4f25a24e08972affbaa9f79f2b474c8db7d",
+            "98b496d413ded459a8216416dc7467027c19a536da2ef91436560c9c3fcb25bd"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Cortamos el rectángulo",
+          "frames": [
+            50,
+            78,
+            112
+          ],
+          "hashes": [
+            "c4292babff2973fe1ef286ef85e2454fd481e5c9162a7a58ccf47faf30a0ece0",
+            "b08882dc398a3e4c4050ffb77967def15b8cb0f0ab553828ab8776db20c469b2",
+            "8380c07c28818675f707ae5388644e6de31679ff23815f16d3bec0815f4a4cb2"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Todos los restos",
+          "frames": [
+            126,
+            135,
+            145
+          ],
+          "hashes": [
+            "d8d03d18a352ddbb87d755f84fe785afa294ed1667b63e907c7e7fc9c6286f8a",
+            "4ad1003795b7d2ac01c3924dceb8554c4ff9536d853726453d7159917af1c556",
+            "0d19250e7a23878768d9f11716894a67217cdfa69aae34c86283ae682ac3ad8c"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Último resto no nulo",
+          "frames": [
+            153,
+            162,
+            172
+          ],
+          "hashes": [
+            "e37fb2a8a58c79d8dd6a31e8e2b4652c19625c43f10037130723e4c2f92166df",
+            "94528650a5b6a4dfdb27480d819b4bc68694c2f8f1cacbe4e63602fc8527af3a",
+            "a4e002215a4bd449e9622f6f3663e970e6c61f30c0fce0a64dba31b7bc3d9f27"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Por qué funciona",
+          "frames": [
+            180,
+            189,
+            199
+          ],
+          "hashes": [
+            "8a21f58dde2bfab6f87e87d52b5ed55cafd0b988ff66b0af0a1239e78dbe7fa0",
+            "037b3d7e62fd1ddb08bf0b95c413c6e39e4fffa9e0c44ef606f3644be32db29f",
+            "154f4e422efb732c2b1e87b599ea458cfa9f2d37cd9eb2be014940a6df33d17b"
+          ]
+        }
+      ],
+      "hook": "¿Cómo calcular el MCD sin buscar todos los divisores?",
+      "question": "¿Por qué el resto de una división conserva el MCD?",
+      "rehook": "Cortá un rectángulo en cuadrados y el algoritmo aparece.",
+      "cover_sha256": "b46c3cc24c0a9ce3741103ef7807115e67083321732afcf361895b4c8b5b379d"
+    }
+  },
+  "cheat": {
+    "CS043_01.png": "97077f4d05e4402ded3596fbaec3629296685504ee41d1e08c12896e929d5ebd",
+    "CS043_02.png": "6b56c047246f137896a3ccf0173ebe508276026d41ac33714a6267567c59584a",
+    "CS043_03.png": "4499c10b2cb135dc194c94eb42b46c47bdfd1245c1e9354274b4bc5c612a3860",
+    "CS043_04.png": "18f99f8d1c168097f475706c07faa54f62f7177cfa70d09552b8c07c0026e8ac"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "fe27f4ce1558e7b5231b2c94804429faed714d533daaeea6ae329e2023cfab78",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "15 completed scene states and 4 CS; exact 35 tiles after removing one from 6×6; prime grouping, factor tree, exponent table, Euclidean rectangles; formulas and results verified independently.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}
