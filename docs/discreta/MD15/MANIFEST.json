@@ -1,0 +1,258 @@
+{
+  "cycle": "MD15",
+  "episodes": {
+    "EP142": {
+      "video_sha256": "77caa964144a97e24750eae7c835f283839f3ad084cb61afd5fc2844376cd87d",
+      "frames": 166,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Dos valores y tres operaciones",
+          "frames": [
+            10,
+            27,
+            47
+          ],
+          "hashes": [
+            "aa7d6988a8446183c9828dcab7df4d9485a52b045f337a60c81d7536675fb0f6",
+            "224c76e27f279dc3c088a8e06d85ac88df92c1f3f56149d39f26b5025aca79e8",
+            "8bc09f39049d554662297c78db6805a9e52344ec578f5487e830c7885a69d325"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "OR como unión",
+          "frames": [
+            57,
+            64,
+            74
+          ],
+          "hashes": [
+            "62f777bfe2cd436fd2fd3862de5fcf56c6c87c56bb29b6b86f4b636dcb713db5",
+            "2530fdce41072e672fc27b842ccdba93f6148486fad5feeae70fce1784bf6e0e",
+            "6f0a720ee95bb73f82ebf1214a2cf80d35cb95ecfcc1a56e4c49f858bfe9d70b"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "AND como intersección",
+          "frames": [
+            81,
+            88,
+            98
+          ],
+          "hashes": [
+            "72e25f4cced99b56ac11b4b2ba44394570aa7053eb7e5dbfcba7395ddbfbf296",
+            "950a29e5d9c5520bd2a3f472a99248ec9781e0f14894bac7b83735a5012b8a11",
+            "eb81e5c0603782e1376c97766d70924df64b674c7405aedf234075943abb2014"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Complemento e idempotencia",
+          "frames": [
+            107,
+            117,
+            130
+          ],
+          "hashes": [
+            "965d491ea4f46eca31b819bdb81ddb8331897b2843f8f32124e16ce98277863a",
+            "45843c12e5edf55e155dccab33bc2a337e5daf1c698d3480b7cfd69eb823a354",
+            "8515886c22182fb56925433538929352167ae2034c8fcc583270bc8eeea1bc5d"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Dualidad",
+          "frames": [
+            140,
+            150,
+            163
+          ],
+          "hashes": [
+            "e3e1cc70b21a5f5cc608f8d9be4dc32eb2b3a9c06adf4a50e6942ff6f39107cf",
+            "8b171498c4efa87fc5fe3f89e8a1db550eae7226d920fbfc25aa248c9238b426",
+            "96c175ab265213c3ec15743fc80f9cb6c9b51c1ec42a98637eedb3b2730896e7"
+          ]
+        }
+      ],
+      "hook": "¿Por qué uno más uno puede ser uno?",
+      "question": "¿Qué reglas rigen la aritmética booleana?",
+      "rehook": "El mismo álgebra modela proposiciones, conjuntos y circuitos.",
+      "cover_sha256": "10e8b38ad512280ae13d8aa007a4490c08262b2c01c18433ca4d4f98e9f7d795"
+    },
+    "EP143": {
+      "video_sha256": "336e92d9f459ed9462219df81c1c0b2515b264aadf5fcfbdd26d49bd12e5cc0a",
+      "frames": 251,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Dominio de la función",
+          "frames": [
+            15,
+            38,
+            67
+          ],
+          "hashes": [
+            "67bb16fcd5e9c9510e6279366c1487639574db4763f72ce83583c0679f9ab2da",
+            "fb4c558d126eeb9f51e7ef2594dedfd56cf0c260ef5a86deb3644bd798d5b3e9",
+            "4f418f49361f5ce55ef0bbb50112a30f3f427971aea187b5de204c6789eeab33"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Tabla de verdad",
+          "frames": [
+            83,
+            97,
+            114
+          ],
+          "hashes": [
+            "faaa2e7975c10c0a8cf30103a6572858804c98d549ce6520b19677647dbbd485",
+            "cfe1a24d6f3d72caf0235f1fe316b893dbc8324d2aa88cb8e8b0172a0ec4714c",
+            "f9b59ecd05542ab2a54b5fb9b67abf0aae2a066889a2732b061082d0241d208b"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Función en el cubo 3D",
+          "frames": [
+            132,
+            152,
+            176
+          ],
+          "hashes": [
+            "12ab78130f12baf86f66a239a820c870dd44ca13e8b0e1482c20b1e0b9801b2a",
+            "4bbfc6f2db921f40850bea09b37b6752e76711e1591a3f14ea7c2c1492a74b31",
+            "00f5e337ee0131128d67128279aa7a8400cac57ed847f697740950e32001365e"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "XOR y XNOR",
+          "frames": [
+            187,
+            194,
+            204
+          ],
+          "hashes": [
+            "222b1298686b7bb3cc432855be5506a1a7fab536f87852867ea4ab8967918793",
+            "89b5f3178576176c247eefffd80787eb8b93021049c3c4de4b3c08503666ce25",
+            "134ecdca4eeb4f367cea3ae25433e599c9a1a7f14a23e7ef9bda96d0768c24d2"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Igualdad de funciones",
+          "frames": [
+            215,
+            229,
+            246
+          ],
+          "hashes": [
+            "7f2dd33a8ad8a90a07ea484c36f96ef0d63bed2634bd1a02b9f2128975327897",
+            "ad92687b8250f51d719deb38df08e85c5f16ee57d437b4e108bd2dd9a7233714",
+            "b915a7273dda5bc35f1ee55b97eea6b195663b6056fa0add753e669661202d73"
+          ]
+        }
+      ],
+      "hook": "¿Cuántos casos hacen falta para describir un circuito digital?",
+      "question": "¿Cómo se representa una función lógica completa?",
+      "rehook": "Una tabla y un cubo de estados contienen la misma información.",
+      "cover_sha256": "35a6f6e490fbaa6ff81717ee3524adf6e9cf8bfd109e309e81a474142cd44dbb"
+    },
+    "EP144": {
+      "video_sha256": "83093ae4ad6e0a788627dcef68c63aa79f4c9945de931f57b891179b7d3d60ea",
+      "frames": 212,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Primera ley",
+          "frames": [
+            7,
+            18,
+            32
+          ],
+          "hashes": [
+            "83cdd1b069db11c69d540b668bc69d8f59bc82e305058c2af1a3b5a685851c44",
+            "e86df3a54a6fc8a304cb2030bd54791e0da9e0334d5f1a2eb1f2cace9793e282",
+            "cc1be48cbf5c188c068ee790760287a4b0549ad9bb5e05318b0b75f21e66ea5e"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Segunda ley",
+          "frames": [
+            42,
+            54,
+            67
+          ],
+          "hashes": [
+            "44132edf8cafab25aca6c9602a2eb85f49b759eff129b5657e47676514d56cc7",
+            "5c3341b5ea20493845ff62033e7dab90897b0af78fbd1b0a812f7bc06ac28345",
+            "6275e31eafe733d5f763622b7a5b3f60ed5eee7a75705ccf21f2778f3ca780ad"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Factorizar y absorber",
+          "frames": [
+            78,
+            88,
+            101
+          ],
+          "hashes": [
+            "ca204d4a9af687a770ff69344e73fb8d04f818f23c2aa081c7017aa3c05d8928",
+            "4949ebf6f2ebad7f809d78a1c9fc7a4494b18738ca6a5ba224ecb12ab0e310aa",
+            "9854de475238319b12facb368db4fa6a5677c92af73bbebe2a4d503a6ed6823c"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Ejemplo de tres entradas",
+          "frames": [
+            113,
+            127,
+            144
+          ],
+          "hashes": [
+            "e6d1e3ed1e9690cc90724242d7edf9913af00b9f89ff5b913d21adc5438074a4",
+            "d21cbec0d39b0ccfb1149132b7ce8ed7b3023710e2c23b4e68e84044ae523e95",
+            "8c268e2043ae19b93804e5c8ca76ba80c0adf277375192ff10c828137243e2fd"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Verificar equivalencia",
+          "frames": [
+            162,
+            182,
+            206
+          ],
+          "hashes": [
+            "b3519e28d91f55fbc416e06b4c8e9b555d6c52e44eb3e4b0aedef2a3293dfd1a",
+            "8a6e060fc22756f03dc9b9baa22d3d63dc0fdb61aa7094021e1be1595fd04f3d",
+            "51b4df05afe6ebaf34c4d768d2f967eb2e3ab8ce0c9892ba61aad2c20a042275"
+          ]
+        }
+      ],
+      "hook": "¿Cómo podemos hacer un circuito equivalente con menos compuertas?",
+      "question": "¿Cómo se demuestra que dos expresiones son iguales?",
+      "rehook": "Negar una unión equivale a intersectar los complementos.",
+      "cover_sha256": "84d19bbf7c8f9a9ce82d09e15d00bd2025b1c3ba4fa7ceedb070a14b52ff583e"
+    }
+  },
+  "cheat": {
+    "CS051_01.png": "4db119391e8d4076d1a26e30f698c6b2330e28a15a5886455f8711fb03c3aad5",
+    "CS051_02.png": "57536cc28e55a8061b60881e18fc940ccec92373498d0adf765d0b3092bbb285",
+    "CS051_03.png": "76bf0637039e19b514cfa0adf00f2f6beace464f7cd37e3e9031694bd64df423",
+    "CS051_04.png": "4b065fb6a4b3d28ce5b645616f73c33c9a5440ed995fb0208fc7ecfdb51d241e"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "6259ffc21488970bc094ad5b962834315d8cd14956654bcf1fe9f412a2dd8671",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "15 escenas y 4 fichas; regiones de Venn, cubo de 8 estados con giro 3D real de coordenadas, tabla de verdad y equivalencias verificadas. Montajes sin recortes.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}

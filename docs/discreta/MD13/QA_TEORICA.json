@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "course": "Clase 4 Fundamentos de sucesiones y ecuaciones de recurrencia: aritmética, Fibonacci 1,1, clasificación, ejemplos 2,15,19,28,25, interés compuesto.",
+  "sources": [
+    "Lehman, Leighton, Meyer, Mathematics for Computer Science, MIT OCW, cap. 21 https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf#page=887",
+    "SymPy 1.14 Solvers (rsolve) https://docs.sympy.org/latest/modules/solvers/solvers.html"
+  ],
+  "checks": [
+    "arithmetic 99 terms",
+    "Fibonacci initial conditions",
+    "exact first-order fractions",
+    "compound interest",
+    "distinct roots and initial conditions via CAS",
+    "repeated roots via CAS",
+    "100 real parts of complex solution verified against rational recurrence",
+    "first 6 terms exact"
+  ]
+}

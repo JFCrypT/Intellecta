@@ -1,0 +1,502 @@
+{
+  "status": "Revisión teórica y visual preliminar PASS; pendiente de aprobación explícita de José",
+  "cycles": [
+    {
+      "id": "MD01",
+      "title": "Fundamentos de grafos",
+      "date": "01/01/2027",
+      "eps": [
+        [
+          "EP100",
+          "Vértices, aristas y grados"
+        ],
+        [
+          "EP101",
+          "Caminos y recorridos eulerianos"
+        ],
+        [
+          "EP102",
+          "Caminos y ciclos hamiltonianos"
+        ]
+      ],
+      "cs": [
+        "CS037",
+        "Fundamentos de grafos"
+      ],
+      "scenes": 18,
+      "frames": 57,
+      "plates": 4,
+      "checks": 8
+    },
+    {
+      "id": "MD02",
+      "title": "Representaciones y redes",
+      "date": "03/01/2027",
+      "eps": [
+        [
+          "EP103",
+          "Adyacencia y potencias"
+        ],
+        [
+          "EP104",
+          "Representación por incidencia"
+        ],
+        [
+          "EP105",
+          "Grafos sociales y centralidad"
+        ]
+      ],
+      "cs": [
+        "CS038",
+        "Representaciones de grafos"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 6
+    },
+    {
+      "id": "MD03",
+      "title": "Planaridad y coloración",
+      "date": "05/01/2027",
+      "eps": [
+        [
+          "EP106",
+          "Grafos planares"
+        ],
+        [
+          "EP107",
+          "Euler y Kuratowski"
+        ],
+        [
+          "EP108",
+          "Número cromático y cuatro colores"
+        ]
+      ],
+      "cs": [
+        "CS039",
+        "Planaridad y coloración"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 5
+    },
+    {
+      "id": "MD04",
+      "title": "Rutas óptimas",
+      "date": "07/01/2027",
+      "eps": [
+        [
+          "EP109",
+          "Grafos ponderados y costos"
+        ],
+        [
+          "EP110",
+          "Dijkstra: la relajación"
+        ],
+        [
+          "EP111",
+          "Dijkstra: recuperar la ruta"
+        ]
+      ],
+      "cs": [
+        "CS040",
+        "Dijkstra y rutas mínimas"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 5
+    },
+    {
+      "id": "MD05",
+      "title": "Árboles y búsquedas",
+      "date": "09/01/2027",
+      "eps": [
+        [
+          "EP112",
+          "Árboles, bosques y raíz"
+        ],
+        [
+          "EP113",
+          "Árboles m-arios y balance"
+        ],
+        [
+          "EP114",
+          "BFS y DFS animados"
+        ]
+      ],
+      "cs": [
+        "CS041",
+        "Árboles y recorridos"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 7
+    },
+    {
+      "id": "MD06",
+      "title": "Optimización de redes",
+      "date": "11/01/2027",
+      "eps": [
+        [
+          "EP115",
+          "Árbol recubridor de peso mínimo"
+        ],
+        [
+          "EP116",
+          "Algoritmo de Prim"
+        ],
+        [
+          "EP117",
+          "Algoritmo de Kruskal"
+        ]
+      ],
+      "cs": [
+        "CS042",
+        "Prim y Kruskal"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 5
+    },
+    {
+      "id": "MD07",
+      "title": "Aritmética entera",
+      "date": "13/01/2027",
+      "eps": [
+        [
+          "EP118",
+          "Divisibilidad, primos y factorización"
+        ],
+        [
+          "EP119",
+          "Máximo divisor y mínimo múltiplo"
+        ],
+        [
+          "EP120",
+          "Algoritmo de Euclides"
+        ]
+      ],
+      "cs": [
+        "CS043",
+        "Aritmética entera"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 5
+    },
+    {
+      "id": "MD08",
+      "title": "Ecuaciones diofánticas",
+      "date": "15/01/2027",
+      "eps": [
+        [
+          "EP121",
+          "Ecuaciones diofánticas"
+        ],
+        [
+          "EP122",
+          "Euclides extendido y Bézout"
+        ],
+        [
+          "EP123",
+          "Familia de soluciones diofánticas"
+        ]
+      ],
+      "cs": [
+        "CS044",
+        "Ecuaciones diofánticas"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 5
+    },
+    {
+      "id": "MD09",
+      "title": "Aritmética modular",
+      "date": "17/01/2027",
+      "eps": [
+        [
+          "EP124",
+          "Estructuras algebraicas y ℤₙ"
+        ],
+        [
+          "EP125",
+          "Congruencias e inversos"
+        ],
+        [
+          "EP126",
+          "Teorema chino del resto"
+        ]
+      ],
+      "cs": [
+        "CS045",
+        "Aritmética modular"
+      ],
+      "scenes": 16,
+      "frames": 51,
+      "plates": 5,
+      "checks": 8
+    },
+    {
+      "id": "MD10",
+      "title": "Criptografía clásica",
+      "date": "19/01/2027",
+      "eps": [
+        [
+          "EP127",
+          "César y desplazamientos"
+        ],
+        [
+          "EP128",
+          "Cifrado de Vigenère"
+        ],
+        [
+          "EP129",
+          "Cuadrado de Polybius"
+        ]
+      ],
+      "cs": [
+        "CS046",
+        "Cifradores clásicos"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 4
+    },
+    {
+      "id": "MD11",
+      "title": "Fundamento matemático de RSA",
+      "date": "21/01/2027",
+      "eps": [
+        [
+          "EP130",
+          "Euler y generación de claves RSA"
+        ],
+        [
+          "EP131",
+          "Cifrado y descifrado RSA"
+        ],
+        [
+          "EP132",
+          "Puntos fijos y RSA moderno"
+        ]
+      ],
+      "cs": [
+        "CS047",
+        "RSA matemático"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 6
+    },
+    {
+      "id": "MD12",
+      "title": "Criptografía simétrica discreta",
+      "date": "23/01/2027",
+      "eps": [
+        [
+          "EP133",
+          "Cifradores de bloque y flujo"
+        ],
+        [
+          "EP134",
+          "Vernam, XOR y One-Time Pad"
+        ],
+        [
+          "EP135",
+          "LFSR: realimentación y período"
+        ]
+      ],
+      "cs": [
+        "CS048",
+        "Bloque, Vernam y LFSR"
+      ],
+      "scenes": 16,
+      "frames": 51,
+      "plates": 4,
+      "checks": 8
+    },
+    {
+      "id": "MD13",
+      "title": "Sucesiones y recurrencias",
+      "date": "25/01/2027",
+      "eps": [
+        [
+          "EP136",
+          "Sucesiones y recurrencias"
+        ],
+        [
+          "EP137",
+          "Recurrencias lineales de primer orden"
+        ],
+        [
+          "EP138",
+          "Recurrencias de segundo orden"
+        ]
+      ],
+      "cs": [
+        "CS049",
+        "Sucesiones y recurrencias homogéneas"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 8
+    },
+    {
+      "id": "MD14",
+      "title": "Recurrencias y modelos dinámicos",
+      "date": "27/01/2027",
+      "eps": [
+        [
+          "EP139",
+          "Orden superior y recurrencias no homogéneas"
+        ],
+        [
+          "EP140",
+          "Modelos dinámicos discretos"
+        ],
+        [
+          "EP141",
+          "Ordenamiento por burbuja"
+        ]
+      ],
+      "cs": [
+        "CS050",
+        "Recurrencias aplicadas y complejidad"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 9
+    },
+    {
+      "id": "MD15",
+      "title": "Álgebra de Boole",
+      "date": "29/01/2027",
+      "eps": [
+        [
+          "EP142",
+          "Álgebra de Boole"
+        ],
+        [
+          "EP143",
+          "Funciones booleanas y tablas de verdad"
+        ],
+        [
+          "EP144",
+          "Leyes de De Morgan y simplificación"
+        ]
+      ],
+      "cs": [
+        "CS051",
+        "Álgebra y funciones booleanas"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 7
+    },
+    {
+      "id": "MD16",
+      "title": "Diseño lógico digital",
+      "date": "31/01/2027",
+      "eps": [
+        [
+          "EP145",
+          "Formas normales disyuntiva y conjuntiva"
+        ],
+        [
+          "EP146",
+          "NAND y NOR: completitud funcional"
+        ],
+        [
+          "EP147",
+          "Mapas de Karnaugh"
+        ]
+      ],
+      "cs": [
+        "CS052",
+        "Formas normales, NAND/NOR y Karnaugh"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 9
+    },
+    {
+      "id": "MD17",
+      "title": "Lenguajes formales",
+      "date": "02/02/2027",
+      "eps": [
+        [
+          "EP148",
+          "Alfabetos, cadenas y lenguajes"
+        ],
+        [
+          "EP149",
+          "Expresiones regulares y clausura de Kleene"
+        ],
+        [
+          "EP150",
+          "Lenguajes regulares y lema de bombeo"
+        ]
+      ],
+      "cs": [
+        "CS053",
+        "Lenguajes formales y expresiones regulares"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 4
+    },
+    {
+      "id": "MD18",
+      "title": "Autómatas finitos",
+      "date": "04/02/2027",
+      "eps": [
+        [
+          "EP151",
+          "Autómata finito determinista (AFD)"
+        ],
+        [
+          "EP152",
+          "Autómata finito no determinista (AFN)"
+        ],
+        [
+          "EP153",
+          "Máquinas de Mealy y Moore"
+        ]
+      ],
+      "cs": [
+        "CS054",
+        "Autómatas finitos y máquinas con salida"
+      ],
+      "scenes": 15,
+      "frames": 48,
+      "plates": 4,
+      "checks": 5
+    }
+  ],
+  "total": {
+    "cycles": 18,
+    "episodes": 54,
+    "cheat_sheets": 18,
+    "scenes": 275,
+    "development_frames": 825,
+    "covers": 54,
+    "cs_plates": 73,
+    "images": 952,
+    "groups_of_checks": 114
+  }
+}

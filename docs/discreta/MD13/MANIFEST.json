@@ -1,0 +1,258 @@
+{
+  "cycle": "MD13",
+  "episodes": {
+    "EP136": {
+      "video_sha256": "49560c9289b6bce8421159923c5d45f78f9f6c432a0b1cf35ba510d3fb8f558c",
+      "frames": 193,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Índice discreto",
+          "frames": [
+            9,
+            24,
+            42
+          ],
+          "hashes": [
+            "9784c727d005e8e6ea6acaf176d81ee4577d64dd6ae3874a933f39a77c0cdb95",
+            "d90dd29f0682ba0f4501f2ab95fb8f0e8118ffa464ded73c2962ef84c644d441",
+            "b02e46d3989754938661efb3f77588dd9ea332abf2b58b7b6ffbc3640150501a"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Explícita y recursiva",
+          "frames": [
+            54,
+            64,
+            77
+          ],
+          "hashes": [
+            "16482d6dfba765727da141985e1d89c76f3869ca92a8944b7d54555e12a52b90",
+            "78f64592bd3bd9145a5738d17e2b0337b7cd779e1684c5d4d0525593800fa5ff",
+            "ed7fe9dbbf0551941cd276ec65f1b8a19eeca9c992984340a7830c99ecf4a74f"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Fibonacci",
+          "frames": [
+            89,
+            103,
+            120
+          ],
+          "hashes": [
+            "f362a0ed0647fed2e8556fca9ce7d89c8213f611955bf7fad62f904abec6e3c0",
+            "774879f0bd6c1e3e447b16b7769fb528b03c966989292241fd3aa21582bef4a4",
+            "86196cd073222aa24a10d744a53732b72ec561a135132b5d97803628cf344237"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Clasificación",
+          "frames": [
+            131,
+            141,
+            154
+          ],
+          "hashes": [
+            "c3338ad15a5dcac2a34df55b36a7df908ee800829933da18a490b75437b3c439",
+            "2bf168316a76948958b339ecc3ce97d300cf9146b252b4f588ae40ce1e3ed81f",
+            "18a215c2a52bb4345b9bc2984ef76888655d1ef16eaba86e714b438504b4a883"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Condiciones iniciales",
+          "frames": [
+            164,
+            176,
+            189
+          ],
+          "hashes": [
+            "8a0166712f47afde298d9027c0709a161bfd8b0c27287064557a4a4c20955fe8",
+            "699929a0fc2cc91578553724bae7de09eab2c23a620151e8d112bbc174c56fe0",
+            "e6106d0dc485825164bc08501fdd90583950260b8101996e70d06f74dca89d8e"
+          ]
+        }
+      ],
+      "hook": "¿Cómo puede una sola regla generar infinitos términos?",
+      "question": "¿Qué información determina una sucesión?",
+      "rehook": "Dos sucesiones pueden tener la misma regla, pero distintos valores iniciales.",
+      "cover_sha256": "786fb898861e7646c5e7176f2f178669516da0cfa3fad2fefcf450d5ee538f4e"
+    },
+    "EP137": {
+      "video_sha256": "74629f279be08456e0286991bc8f869f12778342a635f4590ed992015294a8dc",
+      "frames": 213,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Modelo homogéneo",
+          "frames": [
+            10,
+            27,
+            46
+          ],
+          "hashes": [
+            "b138b9600c02806fab7eb26dbb527e75ec67a455a0f73876e98e68ab8bac9e96",
+            "589efcb6b3dee8641e2795c12f471d3f7e97ec884fc053dd284ed144d31e9eb4",
+            "4f98e215435420643515bef22490d8701865dd8988b5c7eae2a13cd31406b9ab"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Decaimiento",
+          "frames": [
+            59,
+            72,
+            87
+          ],
+          "hashes": [
+            "1ee90624eeedc59253b8e825a6caf7184c3f7643debaee8fefe0261c8c854520",
+            "7c66e4fa8d589cfc57678a1c577a574d6fbd793f4c5c30ba2343e43310c375e5",
+            "95ea7c181551562b31b0056677ea0bd65ec3507599db97b646db30b2df75428f"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Ejemplo con signo alternante",
+          "frames": [
+            98,
+            110,
+            123
+          ],
+          "hashes": [
+            "dce9df4465db021a4e0d8cb9190bb5ddab414df28b62e8564cb5d3442e1b635c",
+            "f1be2d2c84b00d942e150ea0cb3fdbd5cb3d87ae2286f8e246143d1b15b688f3",
+            "2e9e25cec35277cf4450dad0ec2f1eabbe4d4a4755e1c9628ad589e80c483619"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Estabilidad discreta",
+          "frames": [
+            137,
+            153,
+            172
+          ],
+          "hashes": [
+            "3f9ba56465ccd21a31f451fa1d143ae6d4a694912ca1497624f1a9aca1400d94",
+            "13db72686190708c64fec9214fb98af4f047e4667d78799053093138763d9714",
+            "41b523d7ed3a105a921671d361216d78f3c3b2802d3d4066ec6465005c50b49c"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Interés compuesto",
+          "frames": [
+            184,
+            196,
+            209
+          ],
+          "hashes": [
+            "419397274738edfab159566dc77573e8c149b97d6b1e607f798cc3f49c8a9519",
+            "be28c515af3905b57e7166a77b446bdc4d716d5aee6a59f882ea504177768ace",
+            "2a005f6dda218c05fe312003e3c9c3229d70a8fe020c87def53c951c410a023b"
+          ]
+        }
+      ],
+      "hook": "¿Por qué algunas sucesiones explotan y otras se apagan?",
+      "question": "¿Qué revela el coeficiente de una recurrencia?",
+      "rehook": "Un coeficiente negativo hace alternar el signo de cada término.",
+      "cover_sha256": "6010df344b939658ab9c1bb561e3993b1f8d7e6be9f875a3f3cef6499d9598eb"
+    },
+    "EP138": {
+      "video_sha256": "df0c534f5a2ac1eb2d9ae3db84f80eb74efa4a3d6a6759498a398ae5e150b507",
+      "frames": 229,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Ecuación característica",
+          "frames": [
+            9,
+            23,
+            40
+          ],
+          "hashes": [
+            "f1b61b85056df84d1cf461327d58a9450ad0ae186dae8964dc5099cfb4097b65",
+            "e553991aa1a425855024bd5a46bb1bef0b87ec043bbe82e7f5fddf274547db90",
+            "8128bf57cd1b8f61286090491a66ac6548156f5f3edde1eaeb884ab02b1f2606"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Dos raíces distintas",
+          "frames": [
+            51,
+            63,
+            76
+          ],
+          "hashes": [
+            "41019ac7a567842d197554503dd6a91ab8760095666f5dba2ef9a7201c0c4f1c",
+            "ce963f0466a805e2ae990b5a82cae02afb862a6c9d773ede001d0b3cf933d122",
+            "b63fc3e6364fcc846997f9f95ff8e9bcdb3dde36c7b86524afb44d7074cd8415"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Raíz doble",
+          "frames": [
+            87,
+            99,
+            112
+          ],
+          "hashes": [
+            "6fb915a5406490f071eebb4d35f52ef4b4784b064fb9ee7202cd397a97b67eae",
+            "bc79660130f48933570dcc48b23d158523357ec7ec5d36c1ae3b83ee460baf2c",
+            "c465b57f107f59746ccc0011d94296f01638cc224f2095d1b42aeee26c21052e"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Raíces complejas",
+          "frames": [
+            130,
+            152,
+            178
+          ],
+          "hashes": [
+            "df50ff79f721484e525ea5747d6d2664830e28398ebc1ad5c70cbf5cffcd2374",
+            "d48da85131f57eec51047b3f9313d0ded9719a69517567a11a4d4b7fddacae3a",
+            "4cc60ec53746a12f249a7f84a3c114ca610ee90927c55e7c59809fada092a518"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Comprobación real",
+          "frames": [
+            194,
+            208,
+            225
+          ],
+          "hashes": [
+            "805bd6d45c0c10fc2281c7eae54bc3eb22fa2610c95979951aa9f85b9099cf19",
+            "deab4dc240471a9313d4c66dc8ecd1d32e45325355cf8ef622e09509150124d3",
+            "85da468f8c136a1219145d0fa9553724004fa8ce4f11230b78edfa4c99dd8705"
+          ]
+        }
+      ],
+      "hook": "¿Qué tienen en común una sucesión y una espiral amortiguada?",
+      "question": "¿Cómo determinan las raíces la solución?",
+      "rehook": "Si la raíz se repite aparece n; si es compleja aparece la oscilación.",
+      "cover_sha256": "3806e87605b16d98eaea93f41de6541f56d22eb89941216446b72292701c75f3"
+    }
+  },
+  "cheat": {
+    "CS049_01.png": "7a92fa530e3bc21b477531b0e367238a5165d9e74aa5e76cf658e0aeb8bc5fbe",
+    "CS049_02.png": "a43bad5e10ca7af14564891ef9b539ed70a0ca920b41b205b6937a3f6f74d725",
+    "CS049_03.png": "53184d7ff44e05c19fa633a735faa7fa8c6bfe05443036a48545bb275ed5996e",
+    "CS049_04.png": "905305134f5b534e67e1c9ed524699244dd353669bac0c528b0d45c2b052085f"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "eef038e4176f8d7d527c6856e85f45fcd70d00049efc2d2755dbac23511008d9",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "Montaje de 15 escenas genuinas y 4 placas: progresión discreta, signos, escalas, cálculo y proyección 3D del modo complejo; ejes y textos legibles.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}
