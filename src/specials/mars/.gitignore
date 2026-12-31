@@ -1,0 +1,7 @@
+media*/
+check/
+*.log
+__pycache__/
+*.mp4
+*.png
+QA_TEORICA.json
