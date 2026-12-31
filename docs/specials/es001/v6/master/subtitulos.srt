@@ -1,0 +1,71 @@
+1
+00:00:00,180 --> 00:00:02,385
+Tocás enviar, a Marte la señal puede
+
+2
+00:00:02,390 --> 00:00:05,325
+tardar 18 minutos, 36 para ir y
+
+3
+00:00:05,330 --> 00:00:07,610
+volver, es un ejemplo.
+
+4
+00:00:09,888 --> 00:00:11,953
+Según NASA, por tramo la luz tarda
+
+5
+00:00:11,958 --> 00:00:14,538
+entre 3 y 22,4 minutos.
+
+6
+00:00:16,180 --> 00:00:18,970
+En TCP los 3 mensajes llegan a 18,
+
+7
+00:00:19,030 --> 00:00:21,370
+36 y 54 minutos.
+
+8
+00:00:24,055 --> 00:00:26,000
+A mayor tasa salen más datos por
+
+9
+00:00:26,005 --> 00:00:27,880
+segundo, el primer bit llega
+
+10
+00:00:27,885 --> 00:00:29,085
+al mismo tiempo.
+
+11
+00:00:29,680 --> 00:00:32,605
+Son 270 millones de bytes sin
+
+12
+00:00:32,610 --> 00:00:34,490
+confirmar, idealmente.
+
+13
+00:00:35,305 --> 00:00:37,495
+El plasma solar puede interferir.
+
+14
+00:00:37,635 --> 00:00:39,775
+Reaccionar a pérdidas también tarda.
+
+15
+00:00:40,472 --> 00:00:43,237
+El satélite conserva el mensaje, lo
+
+16
+00:00:43,242 --> 00:00:45,122
+envía cuando vuelve el contacto.
+
+17
+00:00:49,055 --> 00:00:50,940
+Es posible comunicarse. La
+
+18
+00:00:50,945 --> 00:00:52,205
+luz sigue tardando.

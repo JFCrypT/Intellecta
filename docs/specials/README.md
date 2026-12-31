@@ -1,5 +1,7 @@
 # Especiales Intellecta
 
+**16:12 ART — ES001 v6r3 publicado y verificado en ambas redes.** Master QA PASS, 53,96 s, voz Orpheus, Eyeless CC0, portada inicial, diez hashtags; 74/74 publicaciones. [Recibo](es001/v6/master/PUBLICACION.json). ES002 y ES003 siguen en producción.
+
 **31/12/2026 15:42 ART — aprobación conjunta exacta.** Las tres versiones completas (ES001 v6r3, ES002 v6 y ES003 v7) quedaron aprobadas para cerrar másteres con voz, synthwave existente autorizada, subtítulos y QA audiovisual. Publicación espejo inmediata tras QA PASS, sin publicaciones regulares hoy.
 
 **15:15 ART, 31/12 — ajuste ES003 v7.** José valoró las tres animaciones visualmente, pero pidió entender «esp·digital». Acordó cambiar el prompt del ejemplo por «¿Tomamos café?»: cuatro tokens ficticios, espacio inicial de café explicado, pesos elegidos y 53 verificaciones numéricas PASS; sin alterar modelo, probabilidades, escenas o duración. Se reenviaron ES001 v6, ES002 v6 y ES003 v7 juntos; esperar aprobación exacta conjunta antes de cualquier máster o publicación. [Guion](es003/v7/GUION_ES003_v7.md), [QA](es003/v7/qa/QA_VISUAL.md).
@@ -20,7 +22,7 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 
 | ID | Título | Estado | Propuesta / QA |
 |---|---|---|---|
-| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | v6r3 completo, 53,96 s; QA y apertura exacta PASS, aprobado; máster en producción | [Guion](es001/v6/GUION.md), [QA](es001/v6/QA_teorica.md) |
+| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | v6r3 máster QA PASS, 53,96 s; publicado y verificado en espejo | [Guion](es001/v6/GUION.md), [QA](es001/v6/QA_teorica.md) |
 | ES002 | Paradoja del cumpleaños | v6 completo, 44,96 s; QA y apertura exacta PASS, aprobado; máster en producción | [Guion y QA](es002/v6/GUION_QA_ES002_v6.md) |
 | ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v7 completo, 51,04 s; ejemplo familiar, 53 controles PASS, aprobado; máster en producción | [Guion](es003/v7/GUION_ES003_v7.md), [QA visual](es003/v7/qa/QA_VISUAL.md) |
 

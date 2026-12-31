@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T15:42:35-03:00",
+  "updated_art": "2026-12-31T16:12:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1472,12 +1472,12 @@
   "specials": [
     {
       "id": "ES001",
-      "status": "exact_preview_approved_master_in_production",
+      "status": "master_qa_pass_published_verified",
       "qa": "theory_visual_and_opening_identity_pass",
       "preview_sha256": "a74236bea7ce7422417d4ef9d4e040f1c92e3efdba6be25a79916f6b04a2be40",
       "checkpoint_sha256": "2f4ec8584304215a3c72c7aaeeb606fe47e0afe887b676e836d1a5d1dcd5bc70",
       "duration_s": 53.958333,
-      "publication": "authorized_after_final_audiovisual_qa",
+      "publication": "mirror_verified",
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1514,9 +1514,12 @@
       "visual_samples": 32,
       "approval": "approved_exact_2026-12-31T15:42:35-03:00",
       "silent": true,
-      "published": false,
+      "published": true,
       "delivered_art": "2026-12-31T15:15:15-03:00",
-      "portrait": "540x960@24"
+      "portrait": "540x960@24",
+      "master_sha256": "72dcfd0e7845a4844ab55692be6938ed62a5d240a08097400ec6821605f1b7b9",
+      "master_archive_sha256": "e067f1eab0afbbdcf6cabfe552c9d91d0c9a58be9a1f2c7983837461178943cf",
+      "receipt": "docs/specials/es001/v6/master/PUBLICACION.json"
     },
     {
       "id": "ES002",

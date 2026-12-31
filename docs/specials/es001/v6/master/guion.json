@@ -1,0 +1,58 @@
+[
+  {
+    "scene": 1,
+    "start": 0,
+    "end": 9.7083333333,
+    "spoken": "Tocás enviar. A Marte, la señal puede tardar dieciocho minutos. Treinta y seis para ir y volver. Es un ejemplo.",
+    "display": "Tocás enviar. A Marte, la señal puede tardar dieciocho minutos. Treinta y seis para ir y volver. Es un ejemplo."
+  },
+  {
+    "scene": 2,
+    "start": 9.7083333333,
+    "end": 16,
+    "spoken": "Según NASA, por tramo la luz tarda entre tres y veintidós coma cuatro minutos.",
+    "display": "Según NASA, por tramo la luz tarda entre tres y veintidós coma cuatro minutos."
+  },
+  {
+    "scene": 3,
+    "start": 16,
+    "end": 23.875,
+    "spoken": "En te ce pe, los tres mensajes llegan a dieciocho, treinta y seis y cincuenta y cuatro minutos.",
+    "display": "En TCP, los tres mensajes llegan a dieciocho, treinta y seis y cincuenta y cuatro minutos."
+  },
+  {
+    "scene": 4,
+    "start": 23.875,
+    "end": 29.5,
+    "spoken": "A mayor tasa salen más datos por segundo. El primer bit llega al mismo tiempo.",
+    "display": "A mayor tasa salen más datos por segundo. El primer bit llega al mismo tiempo."
+  },
+  {
+    "scene": 5,
+    "start": 29.5,
+    "end": 35.125,
+    "spoken": "Son doscientos setenta millones de bytes sin confirmar, idealmente.",
+    "display": "Son doscientos setenta millones de bytes sin confirmar, idealmente."
+  },
+  {
+    "scene": 6,
+    "start": 35.125,
+    "end": 40.2916666667,
+    "spoken": "El plasma solar puede interferir. Reaccionar a pérdidas también tarda.",
+    "display": "El plasma solar puede interferir. Reaccionar a pérdidas también tarda."
+  },
+  {
+    "scene": 7,
+    "start": 40.2916666667,
+    "end": 48.875,
+    "spoken": "El satélite conserva el mensaje. Lo envía cuando vuelve el contacto.",
+    "display": "El satélite conserva el mensaje. Lo envía cuando vuelve el contacto."
+  },
+  {
+    "scene": 8,
+    "start": 48.875,
+    "end": 53.9583333333,
+    "spoken": "Es posible comunicarse. La luz sigue tardando.",
+    "display": "Es posible comunicarse. La luz sigue tardando."
+  }
+]

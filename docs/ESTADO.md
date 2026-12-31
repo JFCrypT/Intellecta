@@ -1,3 +1,5 @@
+**31/12/2026 16:12 ART:** ES001 Marte v6r3 publicado en espejo, 74/74 publicaciones verificadas, máster 53,96 s, portada inicial, 10 hashtags, synthwave existente CC0, QA audiovisual PASS. ES002/003 en producción, Robótica mañana. [Recibo](specials/es001/v6/master/PUBLICACION.json).
+
 **31/12/2026 15:42 ART:** se aprobaron explícitamente las versiones completas ES001 v6r3, ES002 v6 y ES003 v7, con autorización de publicación en espejo tan pronto finalicen los másteres y el QA audiovisual. Los tres están en producción; aún no hay publicación de estas versiones. Robótica mantiene su fecha del 01/01. [Especiales](specials/README.md).
 
 **31/12/2026 15:15 ART:** tras buena recepción visual v6, se cambió únicamente el ejemplo LLM a «¿Tomamos café?», v7, sin alterar cálculos ni estilo. 53 verificaciones PASS; tres versiones completas reenviadas juntas (Marte y cumpleaños v6, LLM v7). José indicó esperar aprobación conjunta antes de máster/publicación. [Especiales](specials/README.md).

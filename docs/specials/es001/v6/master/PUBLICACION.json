@@ -1,0 +1,46 @@
+{
+  "id": "ES001",
+  "revision": "v6r3/master",
+  "status": "published_verified_mirror",
+  "date_art": "2026-12-31",
+  "submitted_art": "16:11",
+  "verified_art": "16:12",
+  "master_sha256": "72dcfd0e7845a4844ab55692be6938ed62a5d240a08097400ec6821605f1b7b9",
+  "preview_sha256": "a74236bea7ce7422417d4ef9d4e040f1c92e3efdba6be25a79916f6b04a2be40",
+  "cover_sha256": "9341b31b48d1f2aa4e049cfa0e3b13fcd11af4f0015c3d039505540574df252b",
+  "archive_sha256": "e067f1eab0afbbdcf6cabfe552c9d91d0c9a58be9a1f2c7983837461178943cf",
+  "duration_s": 53.9583333333,
+  "frames": 1295,
+  "resolution": "1080x1920",
+  "fps": 24,
+  "qa": "PASS",
+  "instagram": {
+    "url": "https://www.instagram.com/intellecta.knowledge/reel/Dhn8rZSC0lk/",
+    "public": true,
+    "cover_first_frame_verified": true,
+    "hashtags": 10,
+    "synthetic_voice_disclosed_in_caption": true,
+    "copyright_check": "pass"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725547771968703751",
+    "public": true,
+    "visibility": "Everyone",
+    "cover_first_frame_verified": true,
+    "hashtags": 10,
+    "ai_label": true,
+    "copyright_content_check": "pass"
+  },
+  "publications_per_network": 74,
+  "storage": "private archive SHA verified",
+  "audio": {
+    "voice": "Orpheus Rioplatense 1795",
+    "music": "Eyeless (Retrowave)",
+    "author": "Never Sleep",
+    "license": "CC0 1.0",
+    "range_s": [
+      95,
+      148.95833333333334
+    ]
+  }
+}
