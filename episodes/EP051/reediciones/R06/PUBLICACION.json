@@ -15,7 +15,14 @@
       "caption": "¿Cómo se resuelve una ecuación diferencial con elementos finitos? Dividimos el dominio, construimos funciones de forma y obtenemos el sistema algebraico usando la formulación débil. El ejemplo de Poisson es unidimensional; la malla tridimensional es ilustrativa. El error máximo de interpolación entre nodos se reduce como h² en este caso. ¿Qué cambiaría si duplicás el número de elementos? Guardalo para repasar.\n\nMúsica: Midnight Drive — congusbongus (CC0 1.0).\n\n#Intellecta #ElementosFinitos #FEM #FiniteElementMethod #Poisson #MatematicaAplicada #CalculoNumerico #Ingenieria #SimulacionNumerica #Manim"
     },
     "tiktok": {
-      "status": "planned_independent_ranking"
+      "status": "published_verified",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725279659356605716",
+      "verified_ART": "2026-12-30 22:52",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; miniatura Studio cotejada",
+      "ai_label": true,
+      "caption": "¿Cómo se resuelve una ecuación diferencial con elementos finitos? Dividimos el dominio, construimos funciones de forma y obtenemos el sistema algebraico usando la formulación débil. El ejemplo de Poisson es unidimensional; la malla tridimensional es ilustrativa. El error máximo de interpolación entre nodos se reduce como h² en este caso. ¿Qué cambiaría si duplicás el número de elementos? Guardalo para repasar.\n\nMúsica: Midnight Drive — congusbongus (CC0 1.0).\n\n#Intellecta #ElementosFinitos #FEM #FiniteElementMethod #Poisson #MatematicaAplicada #CalculoNumerico #Ingenieria #SimulacionNumerica #Manim",
+      "checks": "no issues, revisión completada, Everyone"
     }
   },
   "qa": {
@@ -43,17 +50,17 @@
     "verified": true,
     "bytes": 4548333,
     "sha256": "c88e8001b518a5a25dda7a709b91cac4d69726fc017abf669e9863333404eac8",
-    "index_count": 153,
-    "index_bytes": 111821,
-    "index_sha256": "4d9a4e58a19639e70d6b4e1768a35e8a4b576e0e208e32d0d44507dde1c9bd3d"
+    "index_count": 154,
+    "index_bytes": 114414,
+    "index_sha256": "9229fc24a1d7331a5d8af3738f91fd72e11c0f5c723110cbd638b64f06a5a02d"
   },
   "counts": {
-    "instagram_public": 70,
-    "tiktok_public": 69,
-    "instagram_reeditions": 7,
-    "tiktok_reeditions": 6,
+    "instagram_public": 71,
+    "tiktok_public": 71,
+    "instagram_reeditions": 8,
+    "tiktok_reeditions": 8,
     "originals_published": 62,
     "originals_planned": 134
   },
-  "next": "TikTok EP058-R06 Jacobianos y espacio de estados"
+  "next": "Instagram EP059-R06 Linealización del péndulo invertido"
 }
