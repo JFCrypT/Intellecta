@@ -1,0 +1,15 @@
+# QA visual final ES003 v6 r3
+**PASS para revisión exacta del usuario, no aprobación automática.** 51,041667 s, 1225 frames, H264 540×960/24 fps sin audio, render nativo Manim CE 0.19 y ensamblado por stream copy sin recodificar la apertura. Se verificó el SHA de la apertura v5 y los 210 hashes `framemd5` en la salida son idénticos al original aprobado (todos, no una muestra). Decodificación completa sin errores. Las 9 secuencias se inspeccionaron con contactos a 2 fps, aproximadamente 103 muestras de 0,5 s, y se revisaron por separado las escenas r1/r2/r3 que necesitaron corrección. No hay cambios de teoría entre la apertura y la explicación.
+
+- Apertura (0–8,75): preservada exactamente. Resultado contrapuesto ~3,5 s, distribución común ~4,5 s, pregunta.
+- S01: 4 paquetes 3D entran a compuertas, IDs y coordenadas claros, plano matemático 2D con igualdad X1=X4. Se ajustaron números para no superponerlos con esferas, y se movieron índices a lado del haz.
+- S02: haces de consulta a clave, puntuaciones exactas. Se separó fila de números de los haces que la cruzaban y se reubicó la etiqueta Q4; la cámara mueve la vista, la aritmética no cambia.
+- S03: posición de consulta cambia, compuertas permitidas 0 y bloqueadas −∞, las curvas solo pasan por puertas permitidas, barras 3D de los pesos reales A de cada fila. Las cifras antiguas se retiran durante la transición y se muestran los estados numéricos completos después. No representación inválida de futuro.
+- S04: suma de cuatro valores ponderados cabeza-cola, sin inventar altura matemática. Plano 2D explícito, mismo sistema de coordenadas y cámara acercándose a orientación frontal. Resultado O4 auditado.
+- S05: pulsos por dos ramas residuales y MLP, fórmulas post-LN explícitas y valores reales; los rótulos Σ+LN se alejaron de esfera en r3; son visibles y no se cruzan con fórmulas.
+- S06: seis prismas de logits signed, fórmula de proyección, luego geometría y números de softmax. Se eliminan objetos exactos de los logits antes de revelar la nueva fórmula. Contacto r2 sin superposición.
+- S07: anillo de probabilidades exactas, emisión de pulsos a barra acumulada con seis intervalos reales, máximo y u=0,85; evita deformación de caracteres y usa una única distribución.
+- S08: dos alternativas de prefijo visible, pero en el ejemplo solo la rama elegida «no» activa la próxima distribución. Se corrigió rótulo para que no oculte el nodo. No se muestra una respuesta siguiente ficticia ni mezcla de prefijos.
+
+## Auditoría de contenido
+34 pruebas reproducidas independientemente en `qa_numeric_v6.py`: dimensiones, fragmentos compactos ficticios, proyecciones, máscara causal, invarianza de prefijo, softmax y valores, formulación post-LN y MLP, proyección logits, distribución/CDF y glifos. Fuentes primarias reabiertas: Vaswani 2017, Radford 2018, GPT-2 source y sampling, tiktoken. Código exacto, fuente didáctica, apuntes originales C01 y locución de referencia en el ZIP. Sin inventar modelo comercial, razonamiento o tokenizador real. Ninguna música, voz ni publicación se produjo. Esperar aprobación explícita de esta revisión antes del máster.

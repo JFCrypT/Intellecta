@@ -1,0 +1,33 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_type": "video",
+      "width": 540,
+      "height": 960,
+      "r_frame_rate": "24/1",
+      "nb_read_frames": "1079"
+    }
+  ],
+  "format": {
+    "duration": "44.958333"
+  },
+  "qa": "PASS",
+  "sha256": "984a57508cf131ccd8dfeb8865d6ad1cf4a861f9aaf81dd6a855d3960454c630",
+  "approved_opening_frames_identical": 217,
+  "approved_opening_sha256": "d0e2cf397bcf4769b24c5761518e6d237864717adc35426fd59f57d813901d15",
+  "source_sha256": "0102a61dfd9ba317b250c561c67a5eb342a2ba983c7750cc5f9a4bfe6267ce97",
+  "silent": true,
+  "decoded_all_frames": true,
+  "samples_reviewed": 43,
+  "qa_notes": [
+    "native camera 3D and spatial bodies; exact opening unchanged",
+    "same 23 participants and 22/253 unique unordered pairs",
+    "3D dependency triad and clear labels",
+    "365-date cylinder from real month lengths, conditional assignments and exact complement formula",
+    "exact integer curve 22/23/57, labels clear",
+    "366th body repeats date; red ring at actual chosen date",
+    "corrected transient 3D text issues; no audio or publication"
+  ]
+}
