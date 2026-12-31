@@ -1,0 +1,328 @@
+{
+  "duration_s": 59.36666666666667,
+  "frame_count": 1781,
+  "scene_bounds": {
+    "1": [
+      0,
+      159
+    ],
+    "2": [
+      159,
+      548
+    ],
+    "3": [
+      548,
+      804
+    ],
+    "4": [
+      804,
+      1148
+    ],
+    "5": [
+      1148,
+      1489
+    ],
+    "6": [
+      1489,
+      1781
+    ]
+  },
+  "segments": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "first_frame": 0,
+      "last_frame_exclusive": 159,
+      "voice_start_s": 0.33,
+      "voice_end_s": 5.01,
+      "text": "La cinemática directa relaciona los ángulos de un brazo de mesa con la posición de su extremo.",
+      "sha256": "b5f30231f26d77a1796d723c5d45f89001cc5e0f083995bee548bf1a3b551d04"
+    },
+    {
+      "cue": 2,
+      "scene": 2,
+      "first_frame": 159,
+      "last_frame_exclusive": 373,
+      "voice_start_s": 5.359999999999999,
+      "voice_end_s": 12.32,
+      "text": "Dos eslabones rígidos, de veinte y quince centímetros. El primer ángulo se mide desde el eje horizontal.",
+      "sha256": "9619b2bc4151fa68648ba55f5dfb2f48773e48db6ac308df13766e22f006fe78"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "first_frame": 373,
+      "last_frame_exclusive": 548,
+      "voice_start_s": 12.493333333333334,
+      "voice_end_s": 17.973333333333333,
+      "text": "El segundo es relativo al primer eslabón. Su orientación absoluta es la suma de ambos.",
+      "sha256": "c977d5fa8f74749c222fbc364f68a62c9c0addb30b0702bc5f6c10731540c0ac"
+    },
+    {
+      "cue": 4,
+      "scene": 3,
+      "first_frame": 548,
+      "last_frame_exclusive": 692,
+      "voice_start_s": 18.326666666666664,
+      "voice_end_s": 22.946666666666665,
+      "text": "La coordenada horizontal suma las proyecciones con coseno; la vertical, con seno.",
+      "sha256": "5cda679baad088c7869042c5abd9fdff1985d5e017ba67c06536e86bc810e261"
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "first_frame": 692,
+      "last_frame_exclusive": 804,
+      "voice_start_s": 23.126666666666665,
+      "voice_end_s": 26.506666666666668,
+      "text": "Es un brazo ideal plano, con origen en la primera articulación.",
+      "sha256": "bcf0534264180fc32af1ad4a7c340ad32ac24d7741a1d6a4446d04322f7691f6"
+    },
+    {
+      "cue": 6,
+      "scene": 4,
+      "first_frame": 804,
+      "last_frame_exclusive": 1026,
+      "voice_start_s": 26.86,
+      "voice_end_s": 34.08,
+      "text": "Con cero y noventa grados, el primer eslabón aporta veinte centímetros horizontales y el otro quince verticales.",
+      "sha256": "71c746dc75ca75088b4bbd9878a2d433b90d867adcf745279c75ca80b271d930"
+    },
+    {
+      "cue": 7,
+      "scene": 4,
+      "first_frame": 1026,
+      "last_frame_exclusive": 1148,
+      "voice_start_s": 34.260000000000005,
+      "voice_end_s": 37.96,
+      "text": "La punta queda en cero coma veinte y cero coma quince metros.",
+      "sha256": "9522a34ccb5f768898d6be98c429de1256ec9bac5e9a0d4f9d87a46388302f86"
+    },
+    {
+      "cue": 8,
+      "scene": 5,
+      "first_frame": 1148,
+      "last_frame_exclusive": 1282,
+      "voice_start_s": 38.32666666666667,
+      "voice_end_s": 42.60666666666667,
+      "text": "Pasamos de grados a radianes y calculamos las dos componentes con NumPy.",
+      "sha256": "0eca3af9acf83658b28f3c9001a76d7287ef00a18440c4b1b58b5bc07452cad5"
+    },
+    {
+      "cue": 9,
+      "scene": 5,
+      "first_frame": 1282,
+      "last_frame_exclusive": 1489,
+      "voice_start_s": 42.79333333333334,
+      "voice_end_s": 49.35333333333333,
+      "text": "Podemos repetir el cálculo para muchos pares de ángulos. La inversa busca los ángulos para una posición.",
+      "sha256": "05abb04d973ddc3e01e6854520c7d5239e51eb4fc96bc0f57572574d6c459732"
+    },
+    {
+      "cue": 10,
+      "scene": 6,
+      "first_frame": 1489,
+      "last_frame_exclusive": 1613,
+      "voice_start_s": 49.693333333333335,
+      "voice_end_s": 53.653333333333336,
+      "text": "Si variamos los ángulos, la punta recorre una trayectoria geométrica.",
+      "sha256": "c66ef06a8f165381ed5b458d3c6a72762ff94bcf8988851005883aedb5919ce5"
+    },
+    {
+      "cue": 11,
+      "scene": 6,
+      "first_frame": 1613,
+      "last_frame_exclusive": 1781,
+      "voice_start_s": 53.82666666666667,
+      "voice_end_s": 59.086666666666666,
+      "text": "Esta simulación no predice fuerzas, motores, precisión mecánica ni seguimiento real.",
+      "sha256": "d44252a2accbea2444682f6afe7c3581f0f8367760429913f2f6af8c69bd2a99"
+    }
+  ],
+  "captions": [
+    {
+      "first_frame": 2,
+      "last_frame_exclusive": 75,
+      "lines": [
+        "La cinemática directa relaciona los ángulos"
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 75,
+      "last_frame_exclusive": 159,
+      "lines": [
+        "de un brazo de mesa",
+        "con la posición de su extremo."
+      ],
+      "cue": 1
+    },
+    {
+      "first_frame": 159,
+      "last_frame_exclusive": 271,
+      "lines": [
+        "Dos eslabones rígidos,",
+        "de veinte y quince centímetros."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 271,
+      "last_frame_exclusive": 373,
+      "lines": [
+        "El primer ángulo se mide",
+        "desde el eje horizontal."
+      ],
+      "cue": 2
+    },
+    {
+      "first_frame": 373,
+      "last_frame_exclusive": 457,
+      "lines": [
+        "El segundo es relativo al primer eslabón."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 457,
+      "last_frame_exclusive": 548,
+      "lines": [
+        "Su orientación absoluta",
+        "es la suma de ambos."
+      ],
+      "cue": 3
+    },
+    {
+      "first_frame": 548,
+      "last_frame_exclusive": 631,
+      "lines": [
+        "La coordenada horizontal",
+        "suma las proyecciones"
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 631,
+      "last_frame_exclusive": 692,
+      "lines": [
+        "con coseno; la vertical, con seno."
+      ],
+      "cue": 4
+    },
+    {
+      "first_frame": 692,
+      "last_frame_exclusive": 804,
+      "lines": [
+        "Es un brazo ideal plano,",
+        "con origen en la primera articulación."
+      ],
+      "cue": 5
+    },
+    {
+      "first_frame": 804,
+      "last_frame_exclusive": 920,
+      "lines": [
+        "Con cero y noventa grados,",
+        "el primer eslabón aporta veinte"
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 920,
+      "last_frame_exclusive": 1026,
+      "lines": [
+        "centímetros horizontales",
+        "y el otro quince verticales."
+      ],
+      "cue": 6
+    },
+    {
+      "first_frame": 1026,
+      "last_frame_exclusive": 1148,
+      "lines": [
+        "La punta queda en cero coma",
+        "veinte y cero coma quince metros."
+      ],
+      "cue": 7
+    },
+    {
+      "first_frame": 1148,
+      "last_frame_exclusive": 1282,
+      "lines": [
+        "Pasamos de grados a radianes y calculamos",
+        "las dos componentes con NumPy."
+      ],
+      "cue": 8
+    },
+    {
+      "first_frame": 1282,
+      "last_frame_exclusive": 1395,
+      "lines": [
+        "Podemos repetir el cálculo",
+        "para muchos pares de ángulos."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1395,
+      "last_frame_exclusive": 1489,
+      "lines": [
+        "La inversa busca los ángulos",
+        "para una posición."
+      ],
+      "cue": 9
+    },
+    {
+      "first_frame": 1489,
+      "last_frame_exclusive": 1613,
+      "lines": [
+        "Si variamos los ángulos, la punta",
+        "recorre una trayectoria geométrica."
+      ],
+      "cue": 10
+    },
+    {
+      "first_frame": 1613,
+      "last_frame_exclusive": 1702,
+      "lines": [
+        "Esta simulación no",
+        "predice fuerzas, motores,"
+      ],
+      "cue": 11
+    },
+    {
+      "first_frame": 1702,
+      "last_frame_exclusive": 1781,
+      "lines": [
+        "precisión mecánica ni seguimiento real."
+      ],
+      "cue": 11
+    }
+  ],
+  "actual_scene_bounds": {
+    "1": [
+      0,
+      159
+    ],
+    "2": [
+      159,
+      548
+    ],
+    "3": [
+      548,
+      803
+    ],
+    "4": [
+      803,
+      1147
+    ],
+    "5": [
+      1147,
+      1489
+    ],
+    "6": [
+      1489,
+      1781
+    ]
+  }
+}

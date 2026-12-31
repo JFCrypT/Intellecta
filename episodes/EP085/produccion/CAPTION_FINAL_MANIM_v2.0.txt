@@ -1,0 +1,4 @@
+¿Cómo sabe un brazo robótico dónde termina su punta? La cinemática directa transforma dos ángulos articulares en una posición (x, y). Mirá las proyecciones y el ejemplo ejecutado en Python para un brazo plano ideal de 20 y 15 cm. ¿Podés predecir el punto si cambiás los ángulos? Guardá el ejemplo.
+
+Música: «Midnight Drive», congusbongus.
+#Intellecta #Robotica #Robotics #CinematicaDirecta #RobotArm #RoboticsEngineering #IngenieriaMecanica #Matematicas #Python #NumPy

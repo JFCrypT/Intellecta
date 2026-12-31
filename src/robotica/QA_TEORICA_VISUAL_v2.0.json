@@ -1,0 +1,129 @@
+{
+  "theory": "PASS",
+  "sources": [
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/inverse-kinematics-of-open-chains/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-3-singularities/"
+  ],
+  "independent_numeric": {
+    "configurations": 1000,
+    "branches": 2000,
+    "max_fk_error_m": 8.886119947416683e-17,
+    "max_ik_error_m": 1.7772239894833365e-16,
+    "max_jacobian_fd_error": 6.647760120159774e-11,
+    "segment_samples": 1001,
+    "max_segment_error_m": 8.777083671441753e-17,
+    "min_det": 0.026815993362171015,
+    "r_min": 0.18867962264113208,
+    "r_max": 0.2340939982143925,
+    "max_tangent_error": 4.8445435681268356e-11
+  },
+  "visual": {
+    "EP085": {
+      "decoded_frames": 187,
+      "max_static_text_MAE": 1.745144319539481,
+      "by_scene": {
+        "1": {
+          "frames": 37,
+          "max_MAE": 1.6685959052894537
+        },
+        "2": {
+          "frames": 31,
+          "max_MAE": 1.669018817204301
+        },
+        "3": {
+          "frames": 31,
+          "max_MAE": 1.6697241229499293
+        },
+        "4": {
+          "frames": 23,
+          "max_MAE": 1.7033887259693712
+        },
+        "5": {
+          "frames": 29,
+          "max_MAE": 1.745144319539481
+        },
+        "6": {
+          "frames": 36,
+          "max_MAE": 1.6951103779732812
+        }
+      },
+      "original_keyframes_verified": 18,
+      "changed_frames": 144,
+      "mp4_sha256": "0e16e41ab44383a741c80787a3dab95de46c082c69ff6b97f43b3ae50fd642fd"
+    },
+    "EP086": {
+      "decoded_frames": 176,
+      "max_static_text_MAE": 1.7803912783751494,
+      "by_scene": {
+        "1": {
+          "frames": 34,
+          "max_MAE": 1.6640070055392635
+        },
+        "2": {
+          "frames": 27,
+          "max_MAE": 1.6986837460627784
+        },
+        "3": {
+          "frames": 29,
+          "max_MAE": 1.6970002443792767
+        },
+        "4": {
+          "frames": 29,
+          "max_MAE": 1.6871687303138916
+        },
+        "5": {
+          "frames": 28,
+          "max_MAE": 1.6871578690127078
+        },
+        "6": {
+          "frames": 29,
+          "max_MAE": 1.7803912783751494
+        }
+      },
+      "original_keyframes_verified": 18,
+      "changed_frames": 107,
+      "mp4_sha256": "09ae5c4395031efeb38d4322c5b0a846be18c81bfb118c411a5fc86fa4a97b6f"
+    },
+    "EP087": {
+      "decoded_frames": 196,
+      "max_static_text_MAE": 1.7764941077441077,
+      "by_scene": {
+        "1": {
+          "frames": 37,
+          "max_MAE": 1.6530696752470946
+        },
+        "2": {
+          "frames": 34,
+          "max_MAE": 1.6468549744759422
+        },
+        "3": {
+          "frames": 27,
+          "max_MAE": 1.6430250081459759
+        },
+        "4": {
+          "frames": 33,
+          "max_MAE": 1.7127437004453134
+        },
+        "5": {
+          "frames": 36,
+          "max_MAE": 1.7541693819919626
+        },
+        "6": {
+          "frames": 29,
+          "max_MAE": 1.7764941077441077
+        }
+      },
+      "original_keyframes_verified": 0,
+      "changed_frames": 146,
+      "mp4_sha256": "8ba0233dea74f00e36a11837168fe9db98c5529537114e6bf28b2724f8b4b2f2"
+    }
+  },
+  "54_original_keyframes_hash_verified": true,
+  "CS032_four_exact_plates": true,
+  "corrections": [
+    "EP087 escena 1: se modifica la evolución q1 y q2 proporcionalmente a qdot ilustrada (dirección de velocidad coherente con trayectoria); mismas fórmulas y ejemplo.",
+    "EP087 escena 5: label B fuera del eslabón para legibilidad."
+  ],
+  "scope": "Geometría ideal 2R y velocidad instantánea; no simulación dinámica o control físico."
+}
