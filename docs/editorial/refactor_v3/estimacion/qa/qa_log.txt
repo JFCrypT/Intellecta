@@ -1,0 +1,150 @@
+{
+  "EP004": {
+    "seed": 21,
+    "samples": 61,
+    "61 estimates and covariances independent information form": "PASS",
+    "gain_first": 0.7372262773722628,
+    "z_first": 5.215264044802349,
+    "state_first": 4.633150865146257,
+    "cov_first": 0.2654014598540146,
+    "rmse_sensor": 0.5794308856164687,
+    "rmse_filter": 0.1482349989298052,
+    "P_steady": 0.055207972893961475,
+    "scope": "Synthetic constant truth=5 m; filtered with random-walk model Q=.01; no hardware."
+  },
+  "EP005": {
+    "fs_hz": 12.0,
+    "Nyquist_hz": 6.0,
+    "13_samples_alias_max_abs_error": 1.0044579675554649e-14,
+    "alias_15_hz": 3.0,
+    "fold_grid_721": "PASS",
+    "RC_f_c_hz": 4.0,
+    "RC_gain": 0.7071067811865476,
+    "phase_deg": -45.0,
+    "RC_gain_15_hz": 0.25766265056033233,
+    "scope": "phase-zero sines; ideal sampling vs nonideal real RC response; impedance divider check."
+  },
+  "EP006": {
+    "index": 14,
+    "history": [
+      [
+        0,
+        15,
+        7
+      ],
+      [
+        8,
+        15,
+        11
+      ],
+      [
+        12,
+        15,
+        13
+      ],
+      [
+        14,
+        15,
+        14
+      ]
+    ],
+    "exhaustive_cases": 17028,
+    "worstcase_inspections": [
+      5,
+      11,
+      20
+    ]
+  },
+  "CS011": {
+    "UART": {
+      "LSB_data": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "frame": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "rate_bytes_per_second": 960
+    },
+    "SPI": {
+      "sampled_bits": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "rises": [
+        321,
+        474,
+        627,
+        780
+      ],
+      "falls": [
+        397,
+        550,
+        703,
+        856
+      ],
+      "CS_release": 898,
+      "CPOL": 0,
+      "CPHA": 0,
+      "last_fall_before_CS_release": "PASS"
+    },
+    "I2C": {
+      "source_topology": "SDA/SCL, pull-up each to VDD; 3 devices; SENSOR0x48,EEPROM0x50; no bridge at crossing without dot; ground omitted per diagram. Framing START, 7-bit address,W=0,ACK,data+ACK,STOP; SDA stable high SCL except START/STOP. Visual check, not hardware test."
+    },
+    "CAN": {
+      "IDs": [
+        "0x120",
+        "0x128"
+      ],
+      "bits": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "first_diff_index_MSB": 7,
+      "bit": 3,
+      "winner": "0x120",
+      "termination": "120Ω each of two physical ends of high-speed pair; 3 transceiver nodes; no hardware test"
+    }
+  }
+}
