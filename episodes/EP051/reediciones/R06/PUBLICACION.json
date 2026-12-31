@@ -1,0 +1,59 @@
+{
+  "id": "EP051-R06",
+  "original": "EP051",
+  "title": "Método de elementos finitos",
+  "version": "R06",
+  "plan_base": false,
+  "platforms": {
+    "instagram": {
+      "status": "published_verified",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/DhmBEWYPbV1/",
+      "verified_ART": "2026-12-30 22:12",
+      "hashtags": 10,
+      "cover": "primer fotograma exacto cargado como PNG; cuadrícula cotejada",
+      "ai_label": true,
+      "caption": "¿Cómo se resuelve una ecuación diferencial con elementos finitos? Dividimos el dominio, construimos funciones de forma y obtenemos el sistema algebraico usando la formulación débil. El ejemplo de Poisson es unidimensional; la malla tridimensional es ilustrativa. El error máximo de interpolación entre nodos se reduce como h² en este caso. ¿Qué cambiaría si duplicás el número de elementos? Guardalo para repasar.\n\nMúsica: Midnight Drive — congusbongus (CC0 1.0).\n\n#Intellecta #ElementosFinitos #FEM #FiniteElementMethod #Poisson #MatematicaAplicada #CalculoNumerico #Ingenieria #SimulacionNumerica #Manim"
+    },
+    "tiktok": {
+      "status": "planned_independent_ranking"
+    }
+  },
+  "qa": {
+    "theory": "PASS Poisson −u″=8, u(0)=u(1)=0; solución 4x(1−x), forma débil por partes, N1=1−ξ y N2=ξ, K=(1/h)[[1,-1],[-1,1]], F=(fh/2)[1,1]^T. Cinco mallas n=2,4,8,16,32, error máximo exacto entre nodos h² en este caso. Prisma 3D ilustrativo, no modelo 3D. FEniCSx, Burkardt y MIT.",
+    "visual": "PASS 2051 fotogramas decodificados, 30 muestras y tres fotogramas críticos; seis escenas Manim, 1080×1920@30 fps; versión R06 aprobada.",
+    "audio": "PASS 14/14 locuciones AAC, mezcla 24dB, máximo 18.461538 cps.",
+    "editorial": "PASS mismo tema y modelo; pregunta conductora, regancho, CTA, diez hashtags y crédito.",
+    "duration_s": 68.366667,
+    "sha256": "c88e8001b518a5a25dda7a709b91cac4d69726fc017abf669e9863333404eac8",
+    "bytes": 4548333,
+    "cover_sha256": "5e55dd8f5642fde01c1c5be00943069d3f44149ec04e4309b80eb7af8cc6d50f"
+  },
+  "music": {
+    "title": "Midnight Drive",
+    "author": "congusbongus",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/midnight-drive",
+    "interval_s": [
+      15,
+      83.366667
+    ],
+    "verified": "7/7 ventanas CLAP positivas, margen mínimo 0.827224; corte local autorizado, no solapa intervalos anteriores; diagnóstico automático, no escucha humana."
+  },
+  "drive": {
+    "verified": true,
+    "bytes": 4548333,
+    "sha256": "c88e8001b518a5a25dda7a709b91cac4d69726fc017abf669e9863333404eac8",
+    "index_count": 153,
+    "index_bytes": 111821,
+    "index_sha256": "4d9a4e58a19639e70d6b4e1768a35e8a4b576e0e208e32d0d44507dde1c9bd3d"
+  },
+  "counts": {
+    "instagram_public": 70,
+    "tiktok_public": 69,
+    "instagram_reeditions": 7,
+    "tiktok_reeditions": 6,
+    "originals_published": 62,
+    "originals_planned": 134
+  },
+  "next": "TikTok EP058-R06 Jacobianos y espacio de estados"
+}
