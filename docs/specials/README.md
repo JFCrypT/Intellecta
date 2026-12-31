@@ -1,5 +1,7 @@
 # Especiales Intellecta
 
+**31/12/2026 17:14 ART — ES001 v7r2, relato continuo de Marte:** máster 70,92 s, 212 palabras, QA teórico/narrativo/audiovisual PASS (9/9 bloques AAC, cero cuadros adyacentes idénticos), portada inicial exacta, synthwave existente CC0 y diez hashtags. Publicado y verificado en [Instagram](https://www.instagram.com/intellecta.knowledge/reel/DhoDuJeF_jm/) y [TikTok](https://www.tiktok.com/@intellecta.knowledge/video/7725563648562695442). ES002/003 continúan en producción; calendario regular pausado. Ante rechazo editorial, suspender siguientes publicaciones. No duplicar.
+
 **31/12/2026 16:30 ART:** aprobada la reconstrucción narrativa de los tres Especiales y su publicación tras verificación. Excepción puntual a la revisión previa del máster: se evaluarán los resultados ya publicados. Mantener el calendario regular pausado, y detener siguientes publicaciones si hay rechazo editorial. ES001 retirado v6r3 permanece como histórico; producir ES001 v7, ES002 v7 y ES003 v8 con voz narrativa continua primero, montaje Manim después. [Guiones](narrativa_20261231.md).
 
 **31/12/2026 16:17 ART — PAUSA EDITORIAL:** Se retiró ES001 v6r3 de Instagram y TikTok por rechazo de la narración fragmentada, pese a la mejora visual. 73 publicaciones en cada red, históricos y máster privado intactos. ES002 y ES003 no publicados; producción pausada. No reanudar publicación regular ni Especiales hasta revisar guion narrativo continuo y obtener aprobación explícita del máster narrado completo. La aprobación visual no autoriza un guion diferente o una locución fragmentada.
@@ -26,9 +28,9 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 
 | ID | Título | Estado | Propuesta / QA |
 |---|---|---|---|
-| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | v6r3 retirado de ambas redes; revisión narrativa pendiente | [Guion](es001/v6/GUION.md), [QA](es001/v6/QA_teorica.md) |
-| ES002 | Paradoja del cumpleaños | v6 completo, 44,96 s; QA y apertura exacta PASS, aprobado visualmente; producción pausada, nuevo guion pendiente | [Guion y QA](es002/v6/GUION_QA_ES002_v6.md) |
-| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v7 completo, 51,04 s; ejemplo familiar, 53 controles PASS, aprobado visualmente; producción pausada, nuevo guion pendiente | [Guion](es003/v7/GUION_ES003_v7.md), [QA visual](es003/v7/qa/QA_VISUAL.md) |
+| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | v7r2 narrativo publicado en ambas redes; v6r3 retirado y archivado | [Guion](es001/v6/GUION.md), [QA](es001/v6/QA_teorica.md) |
+| ES002 | Paradoja del cumpleaños | v7 narrativo en producción tras aprobación expresa; pendiente QA final | [Guion y QA](es002/v6/GUION_QA_ES002_v6.md) |
+| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v8 narrativo en producción tras aprobación expresa; pendiente QA final | [Guion](es003/v7/GUION_ES003_v7.md), [QA visual](es003/v7/qa/QA_VISUAL.md) |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 

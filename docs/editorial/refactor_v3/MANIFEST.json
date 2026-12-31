@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T16:30:21-03:00",
+  "updated_art": "2026-12-31T17:14:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1472,12 +1472,63 @@
   "specials": [
     {
       "id": "ES001",
-      "status": "new_narrative_master_in_production",
+      "status": "narrative_master_published_verified_both",
       "qa": "theory_visual_and_opening_identity_pass",
       "preview_sha256": "a74236bea7ce7422417d4ef9d4e040f1c92e3efdba6be25a79916f6b04a2be40",
       "checkpoint_sha256": "2f4ec8584304215a3c72c7aaeeb606fe47e0afe887b676e836d1a5d1dcd5bc70",
       "duration_s": 53.958333,
-      "publication": "authorized_after_qa_specific_narrative_version",
+      "publication": {
+        "id": "ES001",
+        "revision": "v7r2/master",
+        "status": "published_verified_both",
+        "date_art": "2026-12-31",
+        "verified_art": "17:14",
+        "master_sha256": "054644ca98db863dbfdc47420ea1bdd57d6111cc61295df70a15c8932b13d1f2",
+        "cover_sha256": "16d9f8483c4acd1988d4a070960a120d957cf8a956ec19aa98de79a127cd8f67",
+        "caption_sha256": "b15626b900ac3d0a0b5125b2b2a18f023730cbacca5f852b0220fec9b9ebdfd5",
+        "archive_sha256": "18261f0eee75225bdb38af270f8f9050f914d284cde20599aebe205a21feb5f7",
+        "duration_s": 70.91666666666667,
+        "frames": 1702,
+        "resolution": "1080x1920",
+        "fps": 24,
+        "qa": "PASS_FINAL",
+        "instagram": "https://www.instagram.com/intellecta.knowledge/reel/DhoDuJeF_jm/",
+        "instagram_content_id": "17950611537384494",
+        "tiktok": "https://www.tiktok.com/@intellecta.knowledge/video/7725563648562695442",
+        "tiktok_post_id": "7725563648562695442",
+        "publications_observed": {
+          "instagram": 74,
+          "tiktok_header": 73,
+          "tiktok_new_row": "Everyone; header pending reconciliation"
+        },
+        "cover": "exact frame 0 uploaded both",
+        "hashtags": 10,
+        "storage": "private archive SHA verified",
+        "audio": {
+          "voice": "Orpheus Rioplatense 1795",
+          "tracks": [
+            {
+              "title": "Eyeless (Retrowave)",
+              "author": "Never Sleep",
+              "license": "CC0 1.0",
+              "range_s": [
+                95,
+                149
+              ]
+            },
+            {
+              "title": "Mutant Club",
+              "author": "HoliznaCC0",
+              "license": "CC0 1.0",
+              "range_s": [
+                95,
+                112.31666666666666
+              ]
+            }
+          ],
+          "crossfade_s": 0.4
+        }
+      },
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1514,14 +1565,24 @@
       "visual_samples": 32,
       "approval": "visual_prelim_approved_only_narrative_review_required",
       "silent": true,
-      "published": false,
+      "published": true,
       "delivered_art": "2026-12-31T15:15:15-03:00",
       "portrait": "540x960@24",
-      "master_sha256": "72dcfd0e7845a4844ab55692be6938ed62a5d240a08097400ec6821605f1b7b9",
-      "master_archive_sha256": "e067f1eab0afbbdcf6cabfe552c9d91d0c9a58be9a1f2c7983837461178943cf",
-      "receipt": "docs/specials/es001/v6/master/PUBLICACION.json",
+      "master_sha256": "054644ca98db863dbfdc47420ea1bdd57d6111cc61295df70a15c8932b13d1f2",
+      "master_archive_sha256": "18261f0eee75225bdb38af270f8f9050f914d284cde20599aebe205a21feb5f7",
+      "receipt": "docs/specials/es001/v7/master/PUBLICACION.json",
       "narrative_approval": "approved_2026-12-31T16:30:21-03:00",
-      "narrative_revision": "v7"
+      "narrative_revision": "v7r2",
+      "previous_master": {
+        "revision": "v6r3",
+        "status": "withdrawn",
+        "sha256": "72dcfd0e7845a4844ab55692be6938ed62a5d240a08097400ec6821605f1b7b9",
+        "archive_sha256": "e067f1eab0afbbdcf6cabfe552c9d91d0c9a58be9a1f2c7983837461178943cf",
+        "receipt": "docs/specials/es001/v6/master/PUBLICACION.json"
+      },
+      "master_duration_s": 70.91666666666667,
+      "master_frames": 1702,
+      "master_qa": "PASS_FINAL"
     },
     {
       "id": "ES002",
@@ -1649,5 +1710,6 @@
     "reason": "Excepción expresa de los tres Especiales revisados, no de ciclos regulares",
     "date_art": "2026-12-31T16:30:21-03:00",
     "scope": "ES001 v7, ES002 v7, ES003 v8; publicación sólo tras QA teórico, narrativo y audiovisual PASS; detener por nuevo rechazo"
-  }
+  },
+  "special_publication_31_12": true
 }

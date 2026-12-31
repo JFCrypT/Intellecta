@@ -1,0 +1,892 @@
+{
+  "status": "PASS_FINAL",
+  "sha256": "054644ca98db863dbfdc47420ea1bdd57d6111cc61295df70a15c8932b13d1f2",
+  "duration": 70.91666666666667,
+  "frames": 1702,
+  "fps": 24,
+  "resolution": "1080×1920 from 540×960 native",
+  "narration_words": 212,
+  "speech_duration": 69.06,
+  "visual_frames_before_frame_alignment": 1702,
+  "visual_global_alignment_factor": 1.0,
+  "decoded_audio_correlation": 0.9994769432946251,
+  "decoded_peak": 0.8133785128593445,
+  "caption_cues": [
+    {
+      "start": 0.15,
+      "end": 1.665,
+      "text": "Imaginá que mandás un mensaje a",
+      "block": 1,
+      "cps": 20.46204620462046
+    },
+    {
+      "start": 1.655,
+      "end": 3.385,
+      "text": "Marte y pasan dieciocho minutos",
+      "block": 1,
+      "cps": 17.919075144508675
+    },
+    {
+      "start": 3.3749999999999996,
+      "end": 5.385,
+      "text": "antes de que llegue. No es una falla de",
+      "block": 1,
+      "cps": 19.402985074626862
+    },
+    {
+      "start": 5.375,
+      "end": 8.084999999999999,
+      "text": "la red: la señal viaja a la velocidad de",
+      "block": 1,
+      "cps": 14.76014760147602
+    },
+    {
+      "start": 8.075,
+      "end": 9.805,
+      "text": "la luz y la distancia cambia",
+      "block": 1,
+      "cps": 16.18497109826589
+    },
+    {
+      "start": 9.795,
+      "end": 10.85,
+      "text": "con las órbitas.",
+      "block": 1,
+      "cps": 15.165876777251189
+    },
+    {
+      "start": 10.958333333333334,
+      "end": 12.873333333333333,
+      "text": "Si tomamos esos dieciocho minutos de",
+      "block": 2,
+      "cps": 18.798955613577032
+    },
+    {
+      "start": 12.863333333333333,
+      "end": 15.093333333333334,
+      "text": "ejemplo, la respuesta tarda otros",
+      "block": 2,
+      "cps": 14.798206278026903
+    },
+    {
+      "start": 15.083333333333334,
+      "end": 16.953333333333333,
+      "text": "dieciocho en volver. Ahora pensá qué",
+      "block": 2,
+      "cps": 19.25133689839573
+    },
+    {
+      "start": 16.94333333333333,
+      "end": 17.898333333333333,
+      "text": "le pasa a TCP:",
+      "block": 2,
+      "cps": 14.659685863874317
+    },
+    {
+      "start": 18.208333333333336,
+      "end": 20.223333333333336,
+      "text": "antes de establecer la conexión, los",
+      "block": 3,
+      "cps": 17.86600496277915
+    },
+    {
+      "start": 20.213333333333335,
+      "end": 22.228333333333335,
+      "text": "extremos intercambian tres mensajes.",
+      "block": 3,
+      "cps": 17.86600496277915
+    },
+    {
+      "start": 22.713333333333335,
+      "end": 24.483333333333338,
+      "text": "El primero llega a Marte a los",
+      "block": 3,
+      "cps": 16.94915254237285
+    },
+    {
+      "start": 24.473333333333336,
+      "end": 25.368333333333336,
+      "text": "dieciocho minutos,",
+      "block": 3,
+      "cps": 20.111731843575427
+    },
+    {
+      "start": 25.666666666666668,
+      "end": 27.32166666666667,
+      "text": "el segundo vuelve a la Tierra a los",
+      "block": 4,
+      "cps": 21.14803625377642
+    },
+    {
+      "start": 27.311666666666667,
+      "end": 29.90166666666667,
+      "text": "treinta y seis, y el último llega a Marte",
+      "block": 4,
+      "cps": 15.83011583011581
+    },
+    {
+      "start": 29.89166666666667,
+      "end": 31.94166666666667,
+      "text": "a los cincuenta y cuatro, sin contar",
+      "block": 4,
+      "cps": 17.560975609756092
+    },
+    {
+      "start": 31.93166666666667,
+      "end": 33.586666666666666,
+      "text": "otros retardos ni pérdidas.",
+      "block": 4,
+      "cps": 16.314199395770416
+    },
+    {
+      "start": 33.875,
+      "end": 35.190000000000005,
+      "text": "¿Y si aumentamos la tasa de",
+      "block": 5,
+      "cps": 20.532319391634907
+    },
+    {
+      "start": 35.18000000000001,
+      "end": 35.955,
+      "text": "transmisión?",
+      "block": 5,
+      "cps": 15.483870967742106
+    },
+    {
+      "start": 36.260000000000005,
+      "end": 37.65,
+      "text": "Podemos mandar más datos por",
+      "block": 5,
+      "cps": 20.143884892086426
+    },
+    {
+      "start": 37.64,
+      "end": 39.21,
+      "text": "segundo, pero el primer bit",
+      "block": 5,
+      "cps": 17.19745222929936
+    },
+    {
+      "start": 39.2,
+      "end": 40.535000000000004,
+      "text": "no llega antes.",
+      "block": 5,
+      "cps": 11.235955056179769
+    },
+    {
+      "start": 40.75,
+      "end": 42.365,
+      "text": "Para aprovechar un enlace de un",
+      "block": 6,
+      "cps": 19.19504643962846
+    },
+    {
+      "start": 42.355000000000004,
+      "end": 44.345,
+      "text": "megabit por segundo con ese tiempo",
+      "block": 6,
+      "cps": 17.085427135678437
+    },
+    {
+      "start": 44.335,
+      "end": 46.625,
+      "text": "de ida y vuelta, haría falta mantener",
+      "block": 6,
+      "cps": 16.15720524017468
+    },
+    {
+      "start": 46.615,
+      "end": 48.745,
+      "text": "unos doscientos setenta megabytes",
+      "block": 6,
+      "cps": 15.492957746478906
+    },
+    {
+      "start": 48.735,
+      "end": 50.83,
+      "text": "en vuelo, sin confirmar.",
+      "block": 6,
+      "cps": 11.455847255369935
+    },
+    {
+      "start": 50.916666666666664,
+      "end": 53.151666666666664,
+      "text": "Y si el enlace se interrumpe, esperar",
+      "block": 7,
+      "cps": 16.554809843400452
+    },
+    {
+      "start": 53.141666666666666,
+      "end": 54.85166666666667,
+      "text": "la confirmación se vuelve",
+      "block": 7,
+      "cps": 14.619883040935665
+    },
+    {
+      "start": 54.84166666666667,
+      "end": 55.81666666666666,
+      "text": "aún más difícil.",
+      "block": 7,
+      "cps": 16.410256410256505
+    },
+    {
+      "start": 56.041666666666664,
+      "end": 57.39666666666667,
+      "text": "Por eso las redes tolerantes a",
+      "block": 8,
+      "cps": 22.140221402213957
+    },
+    {
+      "start": 57.38666666666667,
+      "end": 59.13666666666666,
+      "text": "demoras e interrupciones permiten",
+      "block": 8,
+      "cps": 18.857142857142932
+    },
+    {
+      "start": 59.126666666666665,
+      "end": 61.276666666666664,
+      "text": "que un nodo guarde los datos y los",
+      "block": 8,
+      "cps": 15.813953488372103
+    },
+    {
+      "start": 61.266666666666666,
+      "end": 63.181666666666665,
+      "text": "reenvíe cuando recupere contacto.",
+      "block": 8,
+      "cps": 17.23237597911228
+    },
+    {
+      "start": 63.25,
+      "end": 65.645,
+      "text": "TCP no está prohibido en Marte: lo que",
+      "block": 9,
+      "cps": 15.866388308977061
+    },
+    {
+      "start": 65.635,
+      "end": 66.865,
+      "text": "cambia es cómo diseñamos la",
+      "block": 9,
+      "cps": 21.951219512195305
+    },
+    {
+      "start": 66.855,
+      "end": 67.67,
+      "text": "comunicación.",
+      "block": 9,
+      "cps": 15.950920245398818
+    },
+    {
+      "start": 67.75500000000001,
+      "end": 69.04499999999999,
+      "text": "A la velocidad de la luz",
+      "block": 9,
+      "cps": 18.60465116279102
+    },
+    {
+      "start": 69.035,
+      "end": 70.47000000000001,
+      "text": "no podemos ganarle.",
+      "block": 9,
+      "cps": 13.240418118466748
+    }
+  ],
+  "max_chars_per_s": 22.140221402213957,
+  "cover_sha256": "16d9f8483c4acd1988d4a070960a120d957cf8a956ec19aa98de79a127cd8f67",
+  "sample_times": [
+    0,
+    0.9075,
+    2.52,
+    4.38,
+    6.7299999999999995,
+    8.94,
+    10.3225,
+    10.878333333333334,
+    11.915833333333333,
+    13.978333333333333,
+    16.018333333333334,
+    17.420833333333334,
+    18.128333333333337,
+    19.215833333333336,
+    21.220833333333335,
+    23.598333333333336,
+    24.920833333333334,
+    25.58666666666667,
+    26.49416666666667,
+    28.60666666666667,
+    30.91666666666667,
+    32.759166666666665,
+    33.795,
+    34.5325,
+    35.5675,
+    36.955,
+    38.425,
+    39.86750000000001,
+    40.67,
+    41.557500000000005,
+    43.35,
+    45.480000000000004,
+    47.68,
+    49.7825,
+    50.836666666666666,
+    52.034166666666664,
+    53.99666666666667,
+    55.329166666666666,
+    55.961666666666666,
+    56.719166666666666,
+    58.26166666666667,
+    60.20166666666667,
+    62.22416666666666,
+    63.17,
+    64.44749999999999,
+    66.25,
+    67.2625,
+    68.4,
+    69.7525,
+    70.81666666666668
+  ],
+  "music": {
+    "status": "PASS: Existing local recording CC0 sources and exact SHA, historical positive CLAP full coverage, non-overlap, no new music generation",
+    "duration": 70.91666666666667,
+    "tracks": [
+      {
+        "track": {
+          "title": "Eyeless (Retrowave)",
+          "author": "Never Sleep",
+          "source": "https://opengameart.org/content/eyeless-retrowave",
+          "download_source": "https://opengameart.org/sites/default/files/eyeless_0.wav",
+          "license": "CC0 1.0 Universal public domain dedication",
+          "bytes": 55831336,
+          "sha256": "6288dc70d26af0a07900a1fbc721cd1f2146773869990cff19d2351952656cca",
+          "duration_s": 211.0,
+          "file": "eyeless-retrowave.wav",
+          "status": "audio recovered; strict genre & energy QA pending"
+        },
+        "start_s": 95.0,
+        "end_s": 149.0,
+        "exact_sha256": "6288dc70d26af0a07900a1fbc721cd1f2146773869990cff19d2351952656cca",
+        "positive_CLAP_windows": [
+          {
+            "time": 95.0,
+            "margin": 0.3875865936279297,
+            "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+            "rms": 0.35653629899024963
+          },
+          {
+            "time": 100.0,
+            "margin": 1.6188898086547852,
+            "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+            "rms": 0.36300498247146606
+          },
+          {
+            "time": 105.0,
+            "margin": 1.3009867668151855,
+            "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+            "rms": 0.34546688199043274
+          },
+          {
+            "time": 110.0,
+            "margin": 2.194401741027832,
+            "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+            "rms": 0.3315209746360779
+          },
+          {
+            "time": 115.0,
+            "margin": 1.2188529968261719,
+            "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+            "rms": 0.33783385157585144
+          },
+          {
+            "time": 120.0,
+            "margin": 1.4849233627319336,
+            "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+            "rms": 0.35026678442955017
+          },
+          {
+            "time": 125.0,
+            "margin": 1.5867791175842285,
+            "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+            "rms": 0.3633609116077423
+          },
+          {
+            "time": 130.0,
+            "margin": 1.8600597381591797,
+            "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+            "rms": 0.36534374952316284
+          },
+          {
+            "time": 135.0,
+            "margin": 2.2659707069396973,
+            "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+            "rms": 0.3699547350406647
+          },
+          {
+            "time": 140.0,
+            "margin": 1.0463604927062988,
+            "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+            "rms": 0.299014687538147
+          }
+        ],
+        "positive_coverage_end_s": 150.0,
+        "min_rms": 0.08842585235834122,
+        "historical_nonoverlap": [
+          [
+            160.0,
+            192.08333333333334
+          ],
+          [
+            55,
+            81.35
+          ],
+          [
+            5,
+            35
+          ]
+        ]
+      },
+      {
+        "track": {
+          "title": "Mutant Club",
+          "author": "HoliznaCC0",
+          "file": "07 HoliznaCC0 - Mutant Club.mp3",
+          "source": "https://opengameart.org/content/retro-wave-collection",
+          "license": "CC0 1.0 Universal public domain dedication",
+          "source_evidence": "primary artist submission explicitly CC0 and retro wave",
+          "bytes": 5228365,
+          "sha256": "385d8b71a88b933f5360ef63ed1e777ceb869e32ad6b1c6a4b784cba56a0255c",
+          "duration_s": 130.68,
+          "status": "audio recovered; strict genre & energy QA pending"
+        },
+        "start_s": 95.0,
+        "end_s": 112.31666666666666,
+        "exact_sha256": "385d8b71a88b933f5360ef63ed1e777ceb869e32ad6b1c6a4b784cba56a0255c",
+        "positive_CLAP_windows": [
+          {
+            "time": 95.0,
+            "margin": 1.9515013694763184,
+            "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+            "rms": 0.5236603617668152
+          },
+          {
+            "time": 100.0,
+            "margin": 1.5265560150146484,
+            "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+            "rms": 0.5251683592796326
+          },
+          {
+            "time": 105.0,
+            "margin": 1.2112946510314941,
+            "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+            "rms": 0.5329910516738892
+          },
+          {
+            "time": 110.0,
+            "margin": 1.222177505493164,
+            "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+            "rms": 0.5269859433174133
+          }
+        ],
+        "positive_coverage_end_s": 120.0,
+        "min_rms": 0.3183318078517914,
+        "historical_nonoverlap": [
+          [
+            10.0,
+            91.6
+          ]
+        ]
+      }
+    ],
+    "crossfade_s": 0.4,
+    "stem_sha256": "f692ec4a883b63fd87a9abd91fee46f2b85aaafea339ce115bf0d05d6df34913",
+    "caveat": "Historical windows fully cover actual cuts. No claim of fresh CLAP inference or human audition."
+  },
+  "narrative_prosody": {
+    "status": "PASS objective continuity/prosody checks; no human-listening claim",
+    "blocks": [
+      {
+        "id": 1,
+        "mean_rms": 0.10700176472021926,
+        "peak": 0.799957275390625,
+        "wpm": 214.28571428571428,
+        "median_f0_hz_candidate": 109.0909090909091,
+        "pitch_frames": 77
+      },
+      {
+        "id": 2,
+        "mean_rms": 0.09825299072568663,
+        "peak": 0.799957275390625,
+        "wpm": 175.97765363128497,
+        "median_f0_hz_candidate": 115.38461538461539,
+        "pitch_frames": 43
+      },
+      {
+        "id": 3,
+        "mean_rms": 0.09774934260304789,
+        "peak": 0.799957275390625,
+        "wpm": 155.31335149863762,
+        "median_f0_hz_candidate": 106.19469026548673,
+        "pitch_frames": 41
+      },
+      {
+        "id": 4,
+        "mean_rms": 0.09274390796730324,
+        "peak": 0.799957275390625,
+        "wpm": 212.12121212121218,
+        "median_f0_hz_candidate": 118.81188118811882,
+        "pitch_frames": 57
+      },
+      {
+        "id": 5,
+        "mean_rms": 0.0909397468187148,
+        "peak": 0.799957275390625,
+        "wpm": 178.04154302670617,
+        "median_f0_hz_candidate": 116.50485436893204,
+        "pitch_frames": 49
+      },
+      {
+        "id": 6,
+        "mean_rms": 0.09301419423824178,
+        "peak": 0.799957275390625,
+        "wpm": 162.0,
+        "median_f0_hz_candidate": 125.0,
+        "pitch_frames": 77
+      },
+      {
+        "id": 7,
+        "mean_rms": 0.11289107766330167,
+        "peak": 0.799957275390625,
+        "wpm": 168.0,
+        "median_f0_hz_candidate": 120.0,
+        "pitch_frames": 39
+      },
+      {
+        "id": 8,
+        "mean_rms": 0.09237780719109993,
+        "peak": 0.799957275390625,
+        "wpm": 187.50000000000003,
+        "median_f0_hz_candidate": 125.0,
+        "pitch_frames": 53
+      },
+      {
+        "id": 9,
+        "mean_rms": 0.0926350936362013,
+        "peak": 0.799957275390625,
+        "wpm": 191.1357340720222,
+        "median_f0_hz_candidate": 111.63032191069574,
+        "pitch_frames": 56
+      }
+    ],
+    "syntactic_pause_measurements": [
+      {
+        "between": [
+          1,
+          2
+        ],
+        "low_energy_gap_s": 0.31,
+        "padding_s": 0.168
+      },
+      {
+        "between": [
+          2,
+          3
+        ],
+        "low_energy_gap_s": 0.25,
+        "padding_s": 0.09
+      },
+      {
+        "between": [
+          3,
+          4
+        ],
+        "low_energy_gap_s": 0.28,
+        "padding_s": 0.118
+      },
+      {
+        "between": [
+          4,
+          5
+        ],
+        "low_energy_gap_s": 0.46,
+        "padding_s": 0.288
+      },
+      {
+        "between": [
+          5,
+          6
+        ],
+        "low_energy_gap_s": 0.29,
+        "padding_s": 0.135
+      },
+      {
+        "between": [
+          6,
+          7
+        ],
+        "low_energy_gap_s": 0.35,
+        "padding_s": 0.167
+      },
+      {
+        "between": [
+          7,
+          8
+        ],
+        "low_energy_gap_s": 0.27,
+        "padding_s": 0.125
+      },
+      {
+        "between": [
+          8,
+          9
+        ],
+        "low_energy_gap_s": 0.32,
+        "padding_s": 0.168
+      }
+    ],
+    "duration_s": 70.91666666666667,
+    "speech_duration_s": 69.06,
+    "word_count": 212,
+    "overall_wpm_speech": 184.1876629018245,
+    "max_subtitle_cps": 22.140221402213957,
+    "subtitle_exact_full_text": true,
+    "speech_time_stretch": false,
+    "notes": "Each take retained its original waveform duration; all 9 accepted normalized ASR. No inserted artificial long gaps. Candidate F0 estimates do not establish perceptual naturalness by themselves."
+  },
+  "motion": {
+    "frames": 1702,
+    "mean_difference_luma": 0.4718053922529231,
+    "zero_difference_frame_pairs": 0,
+    "longest_zero_difference_run_frames": 0,
+    "longest_negligible_motion_run_frames": 6,
+    "active_pairs_fraction": 0.9594356261022927,
+    "source": "decoded joined visual 90x160 gray",
+    "status": "PASS no sustained freeze"
+  },
+  "visual_join": {
+    "status": "PASS native Manim continuity with slight frame quantization normalization per full syntactic section; no static scenes inserted",
+    "parts": [
+      {
+        "part": "render_open",
+        "blocks": [
+          1,
+          1
+        ],
+        "observed_frames": 267,
+        "target_frames": 263,
+        "alignment_factor": 0.9850187265917603,
+        "source_sha256": "147cd50514d639f8a3cf14ee5363e1ce99d3f3365e2bf672b33446b084fa982d",
+        "aligned_sha256": "0e89daa8e3e33924c1f967d630e9083e7277283ec01534bf7982fd3c17f44a34"
+      },
+      {
+        "part": "render_return",
+        "blocks": [
+          2,
+          2
+        ],
+        "observed_frames": 176,
+        "target_frames": 174,
+        "alignment_factor": 0.9886363636363636,
+        "source_sha256": "dec38c213b9b3027b0f86e9c31eed0bdb0f04b3f32366179ca2fd6e8508964b0",
+        "aligned_sha256": "7a78b14bbdd687973be08491785519689b1091bfdeb6412f97ff6822423440f4"
+      },
+      {
+        "part": "render_middle",
+        "blocks": [
+          3,
+          6
+        ],
+        "observed_frames": 793,
+        "target_frames": 785,
+        "alignment_factor": 0.9899117276166457,
+        "source_sha256": "e1264518e51bf29de84f2bacc95f1d5e6376b259d34306aea9872d0f14b0d5a8",
+        "aligned_sha256": "c38fb246272555b7a1147b4c06060c26929ceb14a8ae7d3e0986f781721dd9bc"
+      },
+      {
+        "part": "render_dtn7",
+        "blocks": [
+          7,
+          7
+        ],
+        "observed_frames": 125,
+        "target_frames": 123,
+        "alignment_factor": 0.984,
+        "source_sha256": "bf2d998e7acbbdd9756af85f5f412266afc3626530c400c3356d28f186eafa26",
+        "aligned_sha256": "5b318c9841d9d4cfd17158e089121700b051b9d4c2d2dff3078d659d4b99c384"
+      },
+      {
+        "part": "render_dtn8",
+        "blocks": [
+          8,
+          8
+        ],
+        "observed_frames": 176,
+        "target_frames": 173,
+        "alignment_factor": 0.9829545454545454,
+        "source_sha256": "6c88f5c4e96e7beff66972b2d57d17b94f4868f3b4c527bb8e4efc6089af9e86",
+        "aligned_sha256": "3da1e12e6e0b3159232d6c5c977b7b6892b4f925a572d36cff90221775195780"
+      },
+      {
+        "part": "render_end",
+        "blocks": [
+          9,
+          9
+        ],
+        "observed_frames": 187,
+        "target_frames": 184,
+        "alignment_factor": 0.983957219251337,
+        "source_sha256": "944c82b5d1f0fd35bc55419e5cdffbb4cd9030c9569c05e2739533a9053af65a",
+        "aligned_sha256": "67e1a8cd67f56656d3b88ad19e382af15ef7d8eb487655ef4bb0af09345c442b"
+      }
+    ],
+    "frames": 1702,
+    "sha256": "2b1cb6fe3ea121c9c989551a08655f5997850d97a22eb90e4a5f30508607adc6"
+  },
+  "decoded_ASR": [
+    {
+      "id": 1,
+      "expected": "Imaginá que mandás un mensaje a Marte y pasan dieciocho minutos antes de que llegue. No es una falla de la red: la señal viaja a la velocidad de la luz y la distancia cambia con las órbitas.",
+      "decoded_AAC": "Imagínate que mandas un mensaje a Marte y pasan 18 minutos antes de que llegue. No es una falla de la red. La señal viaja a la velocidad de la luz y la distancia cambia con las órbitas."
+    },
+    {
+      "id": 2,
+      "expected": "Si tomamos esos dieciocho minutos de ejemplo, la respuesta tarda otros dieciocho en volver. Ahora pensá qué le pasa a TCP:",
+      "decoded_AAC": "Si tomamos esos 18 minutos de ejemplo, la respuesta tarda, otros 18 en volver. Ahora, pensá que le pasa a TCP."
+    },
+    {
+      "id": 3,
+      "expected": "antes de establecer la conexión, los extremos intercambian tres mensajes. El primero llega a Marte a los dieciocho minutos,",
+      "decoded_AAC": "Antes de establecer la conexión, los extremos intercambian tres mensajes. El primero llega a Marte a los 18 minutos."
+    },
+    {
+      "id": 4,
+      "expected": "el segundo vuelve a la Tierra a los treinta y seis, y el último llega a Marte a los cincuenta y cuatro, sin contar otros retardos ni pérdidas.",
+      "decoded_AAC": "El segundo vuelve a la tierra a los 36 y el último llega a Marte a los 54, sin contar otros retardos ni pérdidas."
+    },
+    {
+      "id": 5,
+      "expected": "¿Y si aumentamos la tasa de transmisión? Podemos mandar más datos por segundo, pero el primer bit no llega antes.",
+      "decoded_AAC": "Y si aumentamos la tasa de transmisión, podemos mandar más datos por segundo, pero el primer bit no llega antes."
+    },
+    {
+      "id": 6,
+      "expected": "Para aprovechar un enlace de un megabit por segundo con ese tiempo de ida y vuelta, haría falta mantener unos doscientos setenta megabytes en vuelo, sin confirmar.",
+      "decoded_AAC": "Para aprovechar un enlace de un megavit por segundo con ese tiempo de ida y vuelta haría falta mantener unos 270 megabytes en vuelo, sin confirmar."
+    },
+    {
+      "id": 7,
+      "expected": "Y si el enlace se interrumpe, esperar la confirmación se vuelve aún más difícil.",
+      "decoded_AAC": "Y si el enlace se interrumpe, esperar la confirmación se vuelve aún más difícil."
+    },
+    {
+      "id": 8,
+      "expected": "Por eso las redes tolerantes a demoras e interrupciones permiten que un nodo guarde los datos y los reenvíe cuando recupere contacto.",
+      "decoded_AAC": "Por eso las redes tolerantes a demoras e interrupciones permiten que un nodo guarde los datos y los reenvíe cuando recupere contacto."
+    },
+    {
+      "id": 9,
+      "expected": "TCP no está prohibido en Marte: lo que cambia es cómo diseñamos la comunicación. A la velocidad de la luz no podemos ganarle.",
+      "decoded_AAC": "PCP no está prohibido en Marte, lo que cambia es cómo diseñamos la comunicación. A la velocidad de la luz no podemos ganarle."
+    }
+  ],
+  "approval": "José 31/12/2026 16:30:21 ART autorizado desarrollo y publicación; guion original + ajuste único conserve→guarde solicitado por QA, autorización coordinación raíz. Mantiene 212 palabras, todas las ideas, continuidad, sin aceleración.",
+  "theory": "NASA Mars Relay Network, NASA DTN, IETF RFC 9293/2488/9171/9174. Cálculos independientes, 18/36/54 min ideal; 270 MB decimales; primera llegada del bit no depende tasa; enlace orbital puede perder contacto; DTN almacena/reenvía sin eliminar retardo; no TCP imposible.",
+  "visual_inspection": "Todas las muestras de subtítulos y finales de bloque revisadas: sin superposición crítica, sin caracteres cuadrados. Primer frame decodificado coincide con portada. Transiciones geométricas no representan colisiones planetarias; modelo esquemático y tiempo comprimido.",
+  "decoded_review": {
+    "status": "PASS all 9 complete normalized AAC blocks exact after independently rerunning three ASR orthography variants",
+    "results": [
+      {
+        "block": 1,
+        "primary_beam5_exact": false,
+        "independent_exact": [
+          {
+            "beam": 3,
+            "text": "Imagina que mandas un mensaje a Marte y pasan 18 minutos antes de que llegue. No es una falla de la red. La señal viaja a la velocidad de la luz y la distancia cambia con las órbitas."
+          }
+        ],
+        "status": "PASS"
+      },
+      {
+        "block": 2,
+        "primary_beam5_exact": true,
+        "independent_exact": [],
+        "status": "PASS"
+      },
+      {
+        "block": 3,
+        "primary_beam5_exact": true,
+        "independent_exact": [],
+        "status": "PASS"
+      },
+      {
+        "block": 4,
+        "primary_beam5_exact": true,
+        "independent_exact": [],
+        "status": "PASS"
+      },
+      {
+        "block": 5,
+        "primary_beam5_exact": true,
+        "independent_exact": [],
+        "status": "PASS"
+      },
+      {
+        "block": 6,
+        "primary_beam5_exact": false,
+        "independent_exact": [
+          {
+            "beam": 1,
+            "text": "Para aprovechar un enlace de un megabit por segundo con ese tiempo de ida y vuelta, haría falta mantener unos 270 megabytes en vuelo, sin confirmar."
+          },
+          {
+            "beam": 3,
+            "text": "Para aprovechar un enlace de un megabit por segundo con ese tiempo de ida y vuelta haría falta mantener unos 270 megabytes en vuelo, sin confirmar."
+          }
+        ],
+        "status": "PASS"
+      },
+      {
+        "block": 7,
+        "primary_beam5_exact": true,
+        "independent_exact": [],
+        "status": "PASS"
+      },
+      {
+        "block": 8,
+        "primary_beam5_exact": true,
+        "independent_exact": [],
+        "status": "PASS"
+      },
+      {
+        "block": 9,
+        "primary_beam5_exact": false,
+        "independent_exact": [
+          {
+            "beam": 1,
+            "text": "T-C-P no está prohibido en Marte. Lo que cambia es cómo diseñamos la comunicación. A la velocidad de la luz no podemos ganarle."
+          },
+          {
+            "beam": 3,
+            "text": "TCP no está prohibido en Marte, lo que cambia es cómo diseñamos la comunicación. A la velocidad de la luz no podemos ganarle."
+          }
+        ],
+        "status": "PASS"
+      }
+    ],
+    "primary_exact_count": 6,
+    "combined_exact_count": 9,
+    "note": "Primary beam5 yields Imagínate, megavit and PCP in blocks1/6/9. Independent beam3 reproduces Imagina, and beam1/3 reproduce megabit, TCP/T-C-P, units and negation exactly; no theoretical or transcript content lost. Block8 retake guarde normalized exact in raw and actual AAC; single synonym authorized by root and documented. AAC stream packet hashes identical to fully audited preflight audio in master. Other eight raw stems unchanged. No assertion of human auditory review."
+  },
+  "audio_bitstream": {
+    "status": "PASS AAC payload exact from validated preflight",
+    "preflight_packets": 3326,
+    "master_packets": 3326,
+    "exact_packet_hash_sequence": true,
+    "preflight_decoded_samples": 3404800,
+    "master_decoded_samples": 3404800,
+    "exact_PCM_common_prefix": true,
+    "extra_terminal_padding_samples": 0,
+    "preflight_audio_packet_sha256": "ad74696cb6dc2b1198bd6b8bbfe0dd8c8fc55300ce4358c0fb2643dbba256c53",
+    "master_audio_packet_sha256": "ad74696cb6dc2b1198bd6b8bbfe0dd8c8fc55300ce4358c0fb2643dbba256c53"
+  }
+}
