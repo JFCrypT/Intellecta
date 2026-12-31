@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T15:15:15-03:00",
+  "updated_art": "2026-12-31T15:42:35-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1472,12 +1472,12 @@
   "specials": [
     {
       "id": "ES001",
-      "status": "full_v6_redelivered_wait_exact_group_approval",
+      "status": "exact_preview_approved_master_in_production",
       "qa": "theory_visual_and_opening_identity_pass",
       "preview_sha256": "a74236bea7ce7422417d4ef9d4e040f1c92e3efdba6be25a79916f6b04a2be40",
       "checkpoint_sha256": "2f4ec8584304215a3c72c7aaeeb606fe47e0afe887b676e836d1a5d1dcd5bc70",
       "duration_s": 53.958333,
-      "publication": "blocked_until_exact_full_visual_approval_and_final_master_QA",
+      "publication": "authorized_after_final_audiovisual_qa",
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1512,7 +1512,7 @@
       },
       "opening_frames_identical": 233,
       "visual_samples": 32,
-      "approval": "pending_exact",
+      "approval": "approved_exact_2026-12-31T15:42:35-03:00",
       "silent": true,
       "published": false,
       "delivered_art": "2026-12-31T15:15:15-03:00",
@@ -1520,12 +1520,12 @@
     },
     {
       "id": "ES002",
-      "status": "full_v6_redelivered_wait_exact_group_approval",
+      "status": "exact_preview_approved_master_in_production",
       "qa": "theory_visual_and_opening_identity_pass",
       "preview_sha256": "984a57508cf131ccd8dfeb8865d6ad1cf4a861f9aaf81dd6a855d3960454c630",
       "checkpoint_sha256": "cee24df9cb224312727ad5d95118b1d1dccf89ac28481e7f6514f40322cc76aa",
       "duration_s": 44.958333,
-      "publication": "blocked_until_exact_full_visual_approval_and_final_master_QA",
+      "publication": "authorized_after_final_audiovisual_qa",
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1560,7 +1560,7 @@
       },
       "opening_frames_identical": 217,
       "visual_samples": 43,
-      "approval": "pending_exact",
+      "approval": "approved_exact_2026-12-31T15:42:35-03:00",
       "silent": true,
       "published": false,
       "delivered_art": "2026-12-31T15:15:15-03:00",
@@ -1568,12 +1568,12 @@
     },
     {
       "id": "ES003",
-      "status": "full_v7_delivered_wait_exact_group_approval",
+      "status": "exact_preview_approved_master_in_production",
       "qa": "theory_visual_numeric_invariance_pass",
       "preview_sha256": "163371101e6ff6a0ed1c7ae1b08b5921911b1c19a1676365927e1e17739623ea",
       "checkpoint_sha256": "5eb943b96b0d6a4e89e21c15f118e9dc23d11922ac906c2ca995956ed5feda19",
       "duration_s": 51.041667,
-      "publication": "blocked_until_exact_full_visual_approval_and_final_master_QA",
+      "publication": "authorized_after_final_audiovisual_qa",
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1608,7 +1608,7 @@
       },
       "opening_frames_identical": 210,
       "visual_samples_approx": 103,
-      "approval": "pending_exact",
+      "approval": "approved_exact_2026-12-31T15:42:35-03:00",
       "silent": true,
       "published": false,
       "delivered_art": "2026-12-31T15:15:15-03:00",

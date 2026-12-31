@@ -1,3 +1,5 @@
+**31/12/2026 15:42 ART:** se aprobaron explícitamente las versiones completas ES001 v6r3, ES002 v6 y ES003 v7, con autorización de publicación en espejo tan pronto finalicen los másteres y el QA audiovisual. Los tres están en producción; aún no hay publicación de estas versiones. Robótica mantiene su fecha del 01/01. [Especiales](specials/README.md).
+
 **31/12/2026 15:15 ART:** tras buena recepción visual v6, se cambió únicamente el ejemplo LLM a «¿Tomamos café?», v7, sin alterar cálculos ni estilo. 53 verificaciones PASS; tres versiones completas reenviadas juntas (Marte y cumpleaños v6, LLM v7). José indicó esperar aprobación conjunta antes de máster/publicación. [Especiales](specials/README.md).
 
 **31/12/2026 15:09 ART:** estilo cinematográfico v5 aprobado como piso visual; tres Especiales completos v6 (53,96 s, 44,96 s, 51,04 s) verificados, respaldados y entregados juntos para aprobación exacta. Sin audio ni publicaciones. [Especiales](specials/README.md).
