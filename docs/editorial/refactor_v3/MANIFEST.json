@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T13:53:30-03:00",
+  "updated_art": "2026-12-31T14:21:59-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1472,12 +1472,12 @@
   "specials": [
     {
       "id": "ES001",
-      "status": "preview_delivered_wait_exact_approval",
+      "status": "style_pilot_v5_delivered_wait_feedback",
       "qa": "theory_and_visual_pass",
       "preview_sha256": "538d01b3feaf8428a8475cbd2a256a6ae99b87dce4db18427bb90ef6820f41b3",
       "checkpoint_sha256": "938b6cf5b670379b5b4e9133bda908e7adfb507a14ccd0c30e1a2a0b7d9fcffa",
       "duration_s": 56.375,
-      "publication": "not_authorized_until_visual_approval_and_final_QA",
+      "publication": "blocked_until_new_full_visual_approval_and_final_QA",
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1488,16 +1488,29 @@
         "reason": "No genera curiosidad; volver a aplicar diferencial de segundo estudio"
       },
       "frames": 1353,
-      "revision": "v4r3"
+      "revision": "v4r3",
+      "preview_v4_approval": "rejected_editorial_2026-12-31T14:13:17-03:00",
+      "style_pilot_v5": {
+        "id": "ES001",
+        "duration_s": 9.708333,
+        "frames": 233,
+        "sha256": "1e4126e38133232f60912f3d18f7b9edf09d03e6441b12b46661548c15f83688",
+        "checkpoint_sha256": "9d8df50429b93c99ced461b2ebcfce1d53147dd8bb67604ca13648b50db9d21c",
+        "status": "style_test_only",
+        "qa": "theory_visual_pass",
+        "silent": true,
+        "portrait": "540x960@24",
+        "not_full_episode": true
+      }
     },
     {
       "id": "ES002",
-      "status": "preview_delivered_wait_exact_approval",
+      "status": "style_pilot_v5_delivered_wait_feedback",
       "qa": "theory_and_visual_pass",
       "preview_sha256": "3cb1af4e0a3de5aaeae8c7dd0705beb5f3954df3fbcb0aed029dac5fe1b817f3",
       "checkpoint_sha256": "7ae0f8c4acec7e10faf276ae11f229e7783ca30e175447413fc6847d22467e6d",
       "duration_s": 45.041667,
-      "publication": "not_authorized_until_visual_approval_and_final_QA",
+      "publication": "blocked_until_new_full_visual_approval_and_final_QA",
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1508,16 +1521,29 @@
         "reason": "No genera curiosidad; volver a aplicar diferencial de segundo estudio"
       },
       "frames": 1081,
-      "revision": "v4r3"
+      "revision": "v4r3",
+      "preview_v4_approval": "rejected_editorial_2026-12-31T14:13:17-03:00",
+      "style_pilot_v5": {
+        "id": "ES002",
+        "duration_s": 9.041667,
+        "frames": 217,
+        "sha256": "d0e2cf397bcf4769b24c5761518e6d237864717adc35426fd59f57d813901d15",
+        "checkpoint_sha256": "dcf204cf1d1ab9f232518f9adf835ab808202caf8bbdd92827cd819f3d01dc36",
+        "status": "style_test_only",
+        "qa": "theory_visual_pass",
+        "silent": true,
+        "portrait": "540x960@24",
+        "not_full_episode": true
+      }
     },
     {
       "id": "ES003",
-      "status": "preview_delivered_wait_exact_approval",
+      "status": "style_pilot_v5_delivered_wait_feedback",
       "qa": "theory_and_visual_pass",
       "preview_sha256": "7d3b98a30f2196b4ff10d344521ea9f096b4207bf116a553eb84e0f1faf8250f",
       "checkpoint_sha256": "9948bb0a983a6535ac839f03e97ca46131806ce845e7df14364fcc0d8d17fcf2",
       "duration_s": 47.083333,
-      "publication": "not_authorized_until_visual_approval_and_final_QA",
+      "publication": "blocked_until_new_full_visual_approval_and_final_QA",
       "previous_preview": {
         "revision": "v3",
         "status": "rejected_visual_editorial",
@@ -1528,7 +1554,20 @@
         "reason": "No genera curiosidad; volver a aplicar diferencial de segundo estudio"
       },
       "frames": 1130,
-      "revision": "v4r5"
+      "revision": "v4r5",
+      "preview_v4_approval": "rejected_editorial_2026-12-31T14:13:17-03:00",
+      "style_pilot_v5": {
+        "id": "ES003",
+        "duration_s": 8.75,
+        "frames": 210,
+        "sha256": "2e5938187027556a3ddbbc2b4c535c3711684e7936d6b3ed7461f7a867eb5e57",
+        "checkpoint_sha256": "29dbcc29668411f340c8fcc8a05e670ce14ffe532cceed50cbb9f53776d7a721",
+        "status": "style_test_only",
+        "qa": "theory_visual_pass",
+        "silent": true,
+        "portrait": "540x960@24",
+        "not_full_episode": true
+      }
     }
   ]
 }

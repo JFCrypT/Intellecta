@@ -1,0 +1,16 @@
+{
+  "sha256": "d0e2cf397bcf4769b24c5761518e6d237864717adc35426fd59f57d813901d15",
+  "duration": 9.041667,
+  "frames": 217,
+  "size": [
+    540,
+    960
+  ],
+  "fps": 24,
+  "audio_streams": 0,
+  "motion": "3D camera orbit, spatial 3D population, moving search tracer and edge bloom",
+  "native_engine": "Manim 0.19.0 Cairo 3D",
+  "visual_samples": 15,
+  "qa": "PASS",
+  "status": "pilot awaiting user creative approval"
+}
