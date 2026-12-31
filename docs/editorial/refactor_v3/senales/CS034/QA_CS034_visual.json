@@ -1,0 +1,41 @@
+{
+  "status": "PASS visual static & numeric (not published)",
+  "slides": [
+    {
+      "file": "CS034_v3_01.png",
+      "size": [
+        1080,
+        1350
+      ],
+      "sha256": "d6d2a46832b6cab885fa76fd22db5c65dc77ff783e05f62a052832400a568ed0"
+    },
+    {
+      "file": "CS034_v3_02.png",
+      "size": [
+        1080,
+        1350
+      ],
+      "sha256": "62f0f0b2badfffe5295b7f79059e6901a66891f605bd6dda54cc8e7c845e17c9"
+    },
+    {
+      "file": "CS034_v3_03.png",
+      "size": [
+        1080,
+        1350
+      ],
+      "sha256": "63a736e2aa8fc107163896ec6547d17c882ded304e52c28339c39a514d6b22bc"
+    },
+    {
+      "file": "CS034_v3_04.png",
+      "size": [
+        1080,
+        1350
+      ],
+      "sha256": "d856285cfabb9e0bedc1140a424bcae3edc8a1e00bd72451992707b5a9085454"
+    }
+  ],
+  "original_content_preserved": true,
+  "source_sha256": "a12e9e2f54a626d6566e6a2ce6731ea917d7223447d08eecb4031cbe7a52c5d2",
+  "manual_visual_review": "All four slides inspected at contact sheet size; circle equal square axes, phase ambiguity, phasor convention, signed factor vs absolute envelope, sample endpoint. No major clipped labels or tofu; corrected double grid and spacing before final.",
+  "missing_glyphs": []
+}

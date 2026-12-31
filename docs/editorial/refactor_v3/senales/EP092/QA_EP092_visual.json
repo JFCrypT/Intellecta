@@ -1,0 +1,85 @@
+{
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "24/1",
+        "nb_frames": "1052"
+      }
+    ],
+    "format": {
+      "duration": "43.833333",
+      "size": "1017967"
+    }
+  },
+  "scene_marks": [
+    {
+      "scene": "01_HOOK_XY",
+      "start_s": 0.0,
+      "end_s": 5.291667
+    },
+    {
+      "scene": "02_MODO_XY",
+      "start_s": 5.291667,
+      "end_s": 12.5
+    },
+    {
+      "scene": "03_FASE",
+      "start_s": 12.5,
+      "end_s": 21.5
+    },
+    {
+      "scene": "04_ELIPSE",
+      "start_s": 21.5,
+      "end_s": 29.166667
+    },
+    {
+      "scene": "05_RAZONES",
+      "start_s": 29.166667,
+      "end_s": 36.375
+    },
+    {
+      "scene": "06_PYTHON",
+      "start_s": 36.375,
+      "end_s": 43.833333
+    },
+    {
+      "scene": "FIN",
+      "start_s": 43.833333
+    }
+  ],
+  "sha256": "273c0d5a368b4be0b735a65fa212005760c2567381e5952384b33ca16956a601",
+  "cover_sha256": "78722942f255a32bd4711c293980aacda5d0ce485353238a0747d0167e9f6e48",
+  "first_second_transitions_over_0.1_delta": 24,
+  "visual_samples_s": [
+    0,
+    0.5291667000000001,
+    0.6,
+    2.1166668000000004,
+    2.5,
+    4.4979169500000005,
+    6.0125003,
+    8.1750002,
+    11.41875005,
+    13.4,
+    16.1,
+    20.15,
+    22.266666700000002,
+    24.5666668,
+    28.01666695,
+    29.8875003,
+    32.0500002,
+    35.29375005,
+    37.1208333,
+    39.358333200000004,
+    42.71458305
+  ],
+  "all_frames_decoded": "PASS",
+  "review": "PASS (preliminar visual silenciosa, sin publicación)",
+  "manual_visual_review": "21 muestras revisadas; ejes X/Y y escalas, tres fases sin etiquetas numéricas falsas durante transición, intersecciones y ambigüedad, tres razones de frecuencia, código legible separado de gráfica; corregidos solapes de etiquetas."
+}

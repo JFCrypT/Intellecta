@@ -1,0 +1,167 @@
+{
+  "status": "PASS numerical; preliminary silent; physical-data sonification NOT asserted",
+  "source_sha256": "f8af7d1664ecbbe7188f247eb185f38d6630a752bf7f8deb0776795763c53042",
+  "refs": [
+    {
+      "source": "MIT OCW Signals and Systems (Oppenheim), lecture 2: continuous-time sinusoids, complex exponentials and Euler",
+      "url": "https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/defeabeacb2b0ffecfbda27d7cc0b1dd_MITRES_6_007S11_lec02.pdf"
+    },
+    {
+      "source": "Tektronix TBS2000B manual: XY amplitude CH1 horizontal, CH2 vertical, relationships between phases and frequencies",
+      "url": "https://download.tek.com/manual/TBS2000BSeriesUserManual%3D1%3DTraditional_US_Letter_PDF%3DEN-US%5B1%5D_077152500.pdf#page=106"
+    },
+    {
+      "source": "University of Maryland physics: Lissajous frequency ratios, phase geometry",
+      "url": "https://www.physics.umd.edu/hep/drew/music/beats.html"
+    },
+    {
+      "source": "OpenStax University Physics 1, 17.6 Beats, sum-product identity and beat frequency",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/17-6-beats"
+    },
+    {
+      "source": "University of Maine ECE486, Numerically Controlled Oscillators: phase accumulator and changing frequency",
+      "url": "https://web.eece.maine.edu/~hummels/classes/ece486/docs/NCO_tutorial.pdf#page=1"
+    },
+    {
+      "source": "Georgia Tech DSP First, chirp and derivative of phase",
+      "url": "https://dspfirst.gatech.edu/archives/statemnt/sp_01/pset03_7.pdf#page=1"
+    }
+  ],
+  "EP091": {
+    "abs": 5.0,
+    "phase_deg": 53.13010235415598,
+    "f_hz": 50,
+    "T_ms": 20,
+    "omega_rad_s": 314.1592653589793,
+    "phasor_reference_error": 7.588599744428075e-15,
+    "real_projection_error": 0.0,
+    "convention": "peak; same frequency only"
+  },
+  "EP092": {
+    "circle_error": 6.661338147750939e-16,
+    "equal_amplitude_frequency_scale": true,
+    "intercepts_V": [
+      -0.9999999999999996,
+      1.0000000000000002
+    ],
+    "B_V": 2,
+    "principal_deg": 29.999999999999986,
+    "ratio_only_candidates_mod_360": [
+      30,
+      150,
+      210,
+      330
+    ],
+    "period_s": {
+      "1:2": 1.0,
+      "2:3": 1.0,
+      "3:4": 1.0,
+      "100:150": 0.02
+    },
+    "python_example_executed": "import numpy as np\nimport matplotlib.pyplot as plt\nt = np.linspace(0, .02, 2000)\nx = np.cos(2*np.pi*100*t)\ny = np.cos(2*np.pi*150*t)\nplt.plot(x, y)\nplt.axis(\"equal\")\nplt.show()",
+    "python_points": 2000
+  },
+  "EP093": {
+    "beat_identity_error": 5.484501741648273e-13,
+    "beat_hz": 4,
+    "mean_hz": 442,
+    "envelope_peak_times_s": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "envelope_zero_times_s": [
+      0.125,
+      0.375,
+      0.625,
+      0.875
+    ],
+    "fs": 8000,
+    "n": 8000,
+    "T_last_C": 29.99875,
+    "f_last_hz": 599.975,
+    "phase_increment_error_rad": 8.600897771771088e-13,
+    "phase_analytic_error_rad": 9.094947017729282e-13,
+    "theta_initial": "theta[-1]=0",
+    "code_executed": "import numpy as np\nfs = 8000\nt = np.arange(fs) / fs\nT = 20 + 10*t   # simulada\nf = 400 + 20*(T - 20)\ntheta = 2*np.pi*np.cumsum(f)/fs\ny = .2*np.sin(theta)"
+  },
+  "CS034": [
+    {
+      "file": "CS034_v3_01.png",
+      "size": [
+        1080,
+        1350
+      ],
+      "sha256": "d6d2a46832b6cab885fa76fd22db5c65dc77ff783e05f62a052832400a568ed0"
+    },
+    {
+      "file": "CS034_v3_02.png",
+      "size": [
+        1080,
+        1350
+      ],
+      "sha256": "62f0f0b2badfffe5295b7f79059e6901a66891f605bd6dda54cc8e7c845e17c9"
+    },
+    {
+      "file": "CS034_v3_03.png",
+      "size": [
+        1080,
+        1350
+      ],
+      "sha256": "63a736e2aa8fc107163896ec6547d17c882ded304e52c28339c39a514d6b22bc"
+    },
+    {
+      "file": "CS034_v3_04.png",
+      "size": [
+        1080,
+        1350
+      ],
+      "sha256": "d856285cfabb9e0bedc1140a424bcae3edc8a1e00bd72451992707b5a9085454"
+    }
+  ],
+  "CS_source_sha256": "a12e9e2f54a626d6566e6a2ce6731ea917d7223447d08eecb4031cbe7a52c5d2",
+  "unicode_glyphs": [
+    "°",
+    "±",
+    "²",
+    "·",
+    "¿",
+    "É",
+    "Í",
+    "Ñ",
+    "Ó",
+    "Ú",
+    "á",
+    "é",
+    "í",
+    "ñ",
+    "ó",
+    "ú",
+    "̃",
+    "̄",
+    "Δ",
+    "θ",
+    "π",
+    "φ",
+    "ω",
+    "ᵤ",
+    "ᵧ",
+    "₀",
+    "₁",
+    "₂",
+    "ₒ",
+    "ₓ",
+    "ₗ",
+    "ₚ",
+    "ₛ",
+    "→",
+    "−",
+    "√",
+    "∠",
+    "≈",
+    "≠"
+  ],
+  "glyph_missing": []
+}

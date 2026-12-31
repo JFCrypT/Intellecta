@@ -1,0 +1,11 @@
+{
+  "cycle": "Autovalores y autovectores",
+  "version": "v3 preliminar silenciosa",
+  "visual_samples_inspected": 59,
+  "all_frames_decoded": 2505,
+  "theory_assertions": 31,
+  "numeric_sample_configurations": 70007,
+  "source_fidelity": "20/20 original scenes + 5/5 CS plates covered",
+  "status": "PASS para revisión visual; no máster final",
+  "publish": false
+}

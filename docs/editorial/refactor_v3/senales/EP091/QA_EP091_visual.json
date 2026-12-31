@@ -1,0 +1,77 @@
+{
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "24/1",
+        "nb_frames": "985"
+      }
+    ],
+    "format": {
+      "duration": "41.041667",
+      "size": "779210"
+    }
+  },
+  "scene_marks": [
+    {
+      "scene": "01_HOOK",
+      "start_s": 0.0,
+      "end_s": 6.0
+    },
+    {
+      "scene": "02_RECTANGULAR_POLAR",
+      "start_s": 6.0,
+      "end_s": 14.916667
+    },
+    {
+      "scene": "03_EULER",
+      "start_s": 14.916667,
+      "end_s": 22.875
+    },
+    {
+      "scene": "04_SINUSOIDE",
+      "start_s": 22.875,
+      "end_s": 32.083333
+    },
+    {
+      "scene": "05_FASORES",
+      "start_s": 32.083333,
+      "end_s": 41.041667
+    },
+    {
+      "scene": "FIN",
+      "start_s": 41.041667
+    }
+  ],
+  "sha256": "0e2aa5c8de7604d1dbef808395a323c17bb4c35642681a486c03a71fb2f3e618",
+  "cover_sha256": "fbcb1fe856fe739e6473483e6cd9d5e9dd34c5a130e27777bd548ed77fdbf8d4",
+  "first_second_transitions_over_0.1_delta": 24,
+  "visual_samples_s": [
+    0,
+    0.6,
+    0.6000000000000001,
+    2.4000000000000004,
+    2.5,
+    5.1,
+    6.8916667,
+    9.5666668,
+    13.579166950000001,
+    15.7125003,
+    18.1000002,
+    21.68125005,
+    23.7958333,
+    26.5583332,
+    30.702083050000002,
+    32.979166400000004,
+    35.6666666,
+    39.697916899999996
+  ],
+  "all_frames_decoded": "PASS",
+  "review": "PASS (preliminar visual silenciosa, sin publicación)",
+  "manual_visual_review": "Movimiento y proyección sincronizados desde el primer cuadro, fórmulas progresivas, título/números/fasores sin truncamiento; 18 muestras (incluyendo transiciones)."
+}

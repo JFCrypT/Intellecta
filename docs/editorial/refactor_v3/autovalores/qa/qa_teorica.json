@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "assertions": 31,
+  "checks": {
+    "EP054 Av1=4v1": "PASS",
+    "EP054 Av2=2v2": "PASS",
+    "EP054 w maps to (3,1), not scalar multiple": "PASS",
+    "EP054 arbitrary nonzero representative": "PASS",
+    "EP054 unit normalized representative": "PASS",
+    "EP054 negative eigenvalue": "PASS",
+    "EP054 zero eigenvalue": "PASS",
+    "EP054 rotation is orthogonal det+1": "PASS",
+    "EP054 real vector orthogonal to rotation": "PASS",
+    "EP054 R characteristic": "PASS",
+    "EP055 characteristic": "PASS",
+    "EP055 roots and multiplicities": "PASS",
+    "EP055 nullspace λ4": "PASS",
+    "EP055 nullspace λ2": "PASS",
+    "EP055 diagonalization exact": "PASS",
+    "EP055 J eigenvalue repeated": "PASS",
+    "EP055 defective J": "PASS",
+    "EP056 b/2 cross term": "PASS",
+    "EP056 ellipse passive rotation": "PASS",
+    "EP056 explicit mixed cancellation": "PASS",
+    "EP056 canonical ellipse semiaxes": "PASS",
+    "EP056 hyperbola form": "PASS",
+    "EP056 parabola form": "PASS",
+    "EP056 parabola matrix": "PASS",
+    "NumPy displayed code executed": "PASS",
+    "EP054 image of circle": "PASS",
+    "EP054 interpolation": "PASS",
+    "EP056 numerical ellipse locus": "PASS",
+    "EP056 numerical hyperbola locus": "PASS",
+    "EP056 numerical parabola locus": "PASS",
+    "EP054 rotation perpendicular": "PASS"
+  },
+  "samples": {
+    "circle": 10001,
+    "linear_interpolation": 10001,
+    "ellipse": 10001,
+    "hyperbola": 20002,
+    "parabola": 10001,
+    "rotation": 10001
+  },
+  "max_residuals": {
+    "image_circle": 4.263256414560601e-14,
+    "interpolation": 4.440892098500626e-16,
+    "ellipse": 7.105427357601002e-15,
+    "hyperbola": 4.440892098500626e-15,
+    "parabola": 5.329070518200751e-15,
+    "rotation": 0.0
+  },
+  "generic_rotation_deg": 18.43494882292201,
+  "numpy_actual": {
+    "eigenvalues": [
+      2.0,
+      4.0
+    ],
+    "V": [
+      [
+        -0.7071067811865475,
+        0.7071067811865475
+      ],
+      [
+        0.7071067811865475,
+        0.7071067811865475
+      ]
+    ],
+    "allclose": true,
+    "residual_norm": 0.0
+  },
+  "octave": {
+    "execution": "not available; syntax and output semantics validated against official GNU Octave docs; target equality verified mathematically, not claimed executed"
+  }
+}
