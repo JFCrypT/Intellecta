@@ -16,5 +16,11 @@
     "logistic invariance and fixed point local stability",
     "loan exact balance until final installment",
     "all permutations of sizes 1–7 sorted with exact comparison count"
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Modelo logístico con r=2,8 y punto fijo 1−1/r; pago previo al siguiente período, casos y condiciones. Burbuja por pases reales, comparación y cambio separados; 10 comparaciones y 7 cambios para lista [5,2,4,1,3].",
+    "source": "NIST DADS bubble sort https://xlinux.nist.gov/dads/HTML/bubblesort.html",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }
