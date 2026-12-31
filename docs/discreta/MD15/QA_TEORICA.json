@@ -47,5 +47,11 @@
       "input": "111",
       "f": 1
     }
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Álgebra de Boole y funciones: añadidos símbolos AND, OR, XOR, NOT, XNOR. Cátedra clase 10 pp.41–42 y 48; tablas exhaustivas validan la equivalencia.",
+    "source": "MIT 6.111, símbolos convencionales y tablas https://ocw.mit.edu/courses/6-111-introductory-digital-systems-laboratory-spring-2006/340fab3bd54502c96ef177100c99b0f8_l2_combi_logic.pdf#page=9",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }
