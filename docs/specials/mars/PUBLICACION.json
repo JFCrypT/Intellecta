@@ -1,0 +1,47 @@
+{
+  "id": "ES001",
+  "title": "¿Por qué TCP/IP no funciona igual en Marte?",
+  "version": "v1.0",
+  "category": "Especiales",
+  "approval_ART": "2026-12-31T01:22:40-03:00",
+  "platforms": {
+    "instagram": {
+      "status": "publicado y verificado en Meta Published y perfil público",
+      "url": "https://www.instagram.com/intellecta.knowledge/reel/DhmaksZvaX6/",
+      "content_id": "18123102164038875",
+      "published_ART": "2026-12-31T01:54-03:00",
+      "hashtags": 10,
+      "cover": "exact first-frame PNG uploaded",
+      "voice_disclosure": "caption"
+    },
+    "tiktok": {
+      "status": "Everyone, verificado en Studio",
+      "url": "https://www.tiktok.com/@intellecta.knowledge/video/7725327446987246849",
+      "published_ART": "2026-12-31T01:56-03:00",
+      "hashtags": 10,
+      "cover": "exact first-frame PNG uploaded",
+      "ai_label": true
+    }
+  },
+  "caption_file": "CAPTION.txt",
+  "qa": "QA_FINAL_ES001.json",
+  "music": "Eyeless (Retrowave) — Never Sleep; Futility Belt — iamoneabe (CC0 1.0)",
+  "sha256": "23cc8d12241c54f25fcca3d357525a1840de5751068ec1dacf5e514150472a1e",
+  "bytes": 4999676,
+  "duration_s": 85.03333333333333,
+  "decoded_frames": 2551,
+  "cover_sha256": "21cf81b5eab5b4dfb457bd3042ba4bce40ed20ecafcd384aa7289186bd13b1d5",
+  "drive": {
+    "verified": true,
+    "bytes": 4999676,
+    "sha256": "23cc8d12241c54f25fcca3d357525a1840de5751068ec1dacf5e514150472a1e",
+    "index_count": 158,
+    "index_bytes": 123198,
+    "index_sha256": "6f19004ac56247b402892d991dfae764caf670ae4f154c2b5630d452139d5f5c"
+  },
+  "counts": {
+    "instagram": 74,
+    "tiktok": 74
+  },
+  "next": "Retomar planificación regular Robótica aprobada y preparar MD11–18 para aprobación conjunta; ES002 reservado sin producción."
+}
