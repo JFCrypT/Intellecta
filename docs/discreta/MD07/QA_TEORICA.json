@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "course": "Clase 5 aritmética entera, pp.4–61",
+  "sources": [
+    "David Vogan, Beginning number theory https://math.mit.edu/~dav/euclidC.pdf",
+    "Michel Goemans, Modular Arithmetic and Elementary Algebra https://math.mit.edu/~goemans/18310S15/modarithm-algebra-notes.pdf",
+    "Lehman et al. Mathematics for CS §9.1–9.2, MIT OCW 6.1200J",
+    "https://doc.sagemath.org/html/en/reference/rings_standard/sage/arith/misc.html"
+  ],
+  "checks": [
+    "Factorization sympy 84 and 60",
+    "gcd12/lcm420 product5040",
+    "Fermat 35",
+    "Euclid exact rows with invariant",
+    "primality 7,6,1"
+  ],
+  "note": "Division Euclidean takes b positive, gcd generalized with absolute values. Fermat not efficient universally; RSA examples small insecure."
+}
