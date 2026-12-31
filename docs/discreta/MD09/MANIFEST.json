@@ -257,17 +257,16 @@
     }
   },
   "cheat": {
-    "CS045_01.png": "7c91247da30dc0196bc3c402e6430d82942ab8fd38c1bd950dda9d74041a9f10",
-    "CS045_02.png": "a568d530acb40a52b85616dfe4981c096fec5e9b5d22d1aad56c178a61c29316",
-    "CS045_03.png": "046167ecff1c38126e644adbbc625423ee1a30b76119cb3f1742db764a102598",
-    "CS045_04.png": "eff98479ab84e93867b607591bfc9d2ef4aafd1e025806b5506fb10e3de527e2",
-    "CS045_05.png": "b7b04e604e3a22e78b0162aac7abf8872b00fad61a81e3c3448939ed61de94aa"
+    "CS045_01.png": "ec79147a02ec01533205edf80682ab885576884ce312dffb2c00ee09f72b902d",
+    "CS045_02.png": "052c0220fe206e5e506be722332ccecb75ab24d4cef504d1e3eb3e6505191383",
+    "CS045_03.png": "c7c104d49b1d77d3f611687a3f12ccc436924226b76b0dee2513d6e52a946b6c",
+    "CS045_04.png": "f08f05734715361615772054be568e59075a9cc9569d1d1ca6b7010d5d0f7b41",
+    "CS045_05.png": "d677bfe7cdcb69a1592b01e68e5da03e43404445dcf5aaf5c365b73e6520ed64"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "bb29bc1f4d9d704c31f2ca35f0179831ce98a3fe6244325fe129a7cb517f8718",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "bb581b1b8352993481addc37d1ff3ef98818af731f6d0d167ffe78843734376d",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "Revisión de composiciones y placas finales, retículas y puntos enteros, ecuaciones y rótulos; en MD09 tablas de residuos, generador e inversos; en MD10 alfabeto de 27 símbolos, desplazamientos, Vigenère y cuadrado 5×5; comprobación de legibilidad y correspondencia técnica.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

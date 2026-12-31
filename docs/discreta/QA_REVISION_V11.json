@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "version": "v1.1",
+  "episodes": 54,
+  "scenes": 278,
+  "plates": 76,
+  "checks": [
+    {
+      "check": "Traza real Dijkstra: selección, relajación, actualizaciones, fijación y ruta",
+      "assertions_or_cases": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "Eventos reales de BFS/DFS y cola/pila vacías al terminar",
+      "assertions_or_cases": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "Prim/Kruskal: corte seguro, componentes, ciclo rechazado y coste final",
+      "assertions_or_cases": 9,
+      "status": "PASS"
+    },
+    {
+      "check": "Teselado euclídeo: áreas exactas y MCD de 6400 rectángulos positivos",
+      "assertions_or_cases": 6400,
+      "status": "PASS"
+    },
+    {
+      "check": "Euclides extendido: invariante r=ax+by y último resto",
+      "assertions_or_cases": 960,
+      "status": "PASS"
+    },
+    {
+      "check": "Siete compuertas: 26 filas de verdad, terminales y 8 entradas de red NAND",
+      "assertions_or_cases": 34,
+      "status": "PASS"
+    },
+    {
+      "check": "Cobertura Unicode por cmap de fuentes reales, regular y negrita (sin sustitución silenciosa)",
+      "assertions_or_cases": 205,
+      "status": "PASS"
+    }
+  ],
+  "original_suite": "18 scripts verify_md01…18: 114 grupos PASS, reejecutados",
+  "primary_sources": [
+    "Euclides, Elementos VII.1–2, X.3 https://mathcs.clarku.edu/~djoyce/elements/bookVII/propVII2.html",
+    "MIT 6.006, Dijkstra https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-16-dijkstra/",
+    "MIT 6.046J MST https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/4a7fdddff3bc419c70bb470106a1663a_MIT6_046JS15_lec12.pdf",
+    "MIT 6.111 gate symbols https://ocw.mit.edu/courses/6-111-introductory-digital-systems-laboratory-spring-2006/340fab3bd54502c96ef177100c99b0f8_l2_combi_logic.pdf#page=9"
+  ]
+}

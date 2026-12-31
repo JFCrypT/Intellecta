@@ -2,7 +2,7 @@
   "cycle": "MD08",
   "episodes": {
     "EP121": {
-      "video_sha256": "c0a1d826f0dd6ecca96e5e654ceec3c74ee2c93daf19c196834fb4a764942efd",
+      "video_sha256": "aa03249cd65fa7a4f67886312ffed4349661b682d43273d5a892b6e45c81501f",
       "frames": 182,
       "scenes": [
         {
@@ -14,9 +14,9 @@
             50
           ],
           "hashes": [
-            "195720f0c91b3c2ecb513f58eef4d99386ea1def49112b91f5255b6c76656cf5",
-            "c5b4f9e973cdd5196005f86eb2d3654804b436429b7e3037647fae2b96265d32",
-            "037a88f495f9f3641516ded25d22abfbb1ccb551f5a5537577b46b8f0f6517de"
+            "2af63964a087ad15869275c936078a49ec4b780fdb78abe5161d2dc573db725c",
+            "106849cfaab0e94b64d543ade614f4473d4377bd1ec93f23e7852638d0c5867c",
+            "23dd5029c59c864d40e8746a9af30cb869ad7250dd7821a67b4b40f1506198c1"
           ]
         },
         {
@@ -79,11 +79,11 @@
       "hook": "Una recta tiene infinitos puntos, ¿pero cuántos son enteros?",
       "question": "¿Cuándo ax+by=c tiene soluciones enteras?",
       "rehook": "No es necesario probar infinitos pares: alcanza el MCD.",
-      "cover_sha256": "68ff01d4c87db812008fde17707a9eb5812fff5519e56cebf17cddd8dd106b81"
+      "cover_sha256": "409bc395c78153d6ded7e99f7e168a46faa51ca32a26913c4bbcce239122ea8b"
     },
     "EP122": {
-      "video_sha256": "f3a6a3b10843f8f24fdd2a0c399d059b3300c0463e90634a666624ef67eaea71",
-      "frames": 224,
+      "video_sha256": "40e1e60e3e12743d7891b0ac127c0601f76c556277ff282ea7c92ff7e8efce7d",
+      "frames": 275,
       "scenes": [
         {
           "scene": 1,
@@ -103,51 +103,51 @@
           "scene": 2,
           "title": "Divisiones sucesivas",
           "frames": [
-            50,
-            78,
-            112
+            53,
+            86,
+            125
           ],
           "hashes": [
-            "3bf1d9d6fda8250eea8ec89823a2e4c49d3ffc3e16cb97b9f71efc5fb564608e",
-            "7df3611ee76279223ba8d13e06c4bd893e5e225c2af69a2954fec3ccef1a8877",
-            "63e522e43d0ee668ebb5c112745a5dd08203c8bf44c43228d6096d53b6ed904d"
+            "658832c8a8afd86341d9084aaeeb1b82ae4d7d2c5a0d0767dead093ee6cff56e",
+            "5751039d8c04886e3d385cf53ea53766d2793268b98883a30713efc6120a0c6b",
+            "58a5b5eba749c6551191f93a5ef84fcfaea72ddef29f42bddc5397f0df71fda3"
           ]
         },
         {
           "scene": 3,
           "title": "Retrosustitución",
           "frames": [
-            129,
-            141,
-            155
+            146,
+            163,
+            183
           ],
           "hashes": [
-            "6770bf1778334463ef79d2dcf560553a7e35f0b7f9f65cd06cda08793ab189c3",
-            "8054c9d25e03d4f187c1f630b0ac5f0a6ff579d70983854bd1c3d0a32f76d046",
-            "e6e6017bb4cb41c91d3dd3242602ce2f44bd58e1cb48e80a8bc4f32d97a23038"
+            "95e94b770d93d76f88140bbdec73c8175ed05e702e2691431ac8058fb0e560cd",
+            "8cb3b5de0756751f0783214c2033102450c52acfadb2965329bc95386f950092",
+            "a775f3fa0fca5c2a2f8d01bc5e4d155e2d38f95d3c6b1ef668bb3f634b19fd00"
           ]
         },
         {
           "scene": 4,
           "title": "Los coeficientes",
           "frames": [
-            167,
-            179,
-            193
+            200,
+            219,
+            242
           ],
           "hashes": [
-            "cf6ef92106f7c3a5a2b7896e176e1e451b89ffea35744cd158539b3ff363acff",
-            "11d13b72bcae01345da54f6c1fcfdb47446ee7669d10d928646be828b3c80f36",
-            "c0f7e6c6462b16aad845394f9ab15271f48b8475690b2c55c018cf392de4cc5d"
+            "8780644af6b8f0da95ece8ea73b16f60e404aaed3aa52182ed0a1d01555d07d7",
+            "510f20b796dd5ae4bd5362ac6c81145b817c65db7a1f4e328d1bd80941c926e0",
+            "debb5534c1dcba5670d82e556764141cf3b07b400a41f53f7fe98a212ff4bc8b"
           ]
         },
         {
           "scene": 5,
           "title": "Si el lado derecho cambia",
           "frames": [
-            202,
-            211,
-            221
+            253,
+            262,
+            272
           ],
           "hashes": [
             "b452f8d7617ac3d8460511faedfb6cab5930c8eadb2d88170b9b46292e8af361",
@@ -243,16 +243,15 @@
     }
   },
   "cheat": {
-    "CS044_01.png": "0486223f2244873118f4b14752a8143bf981bcf59a41a96439ed4c94b499e4b7",
-    "CS044_02.png": "133add73a294c5be0344460b626683b5d409d9e70fa90a55375d24ae2d04d1de",
-    "CS044_03.png": "d0a5cd76ca75d9ab5ae1bb8dec2effd0df5f04932f87dd71f4110403f271dd83",
-    "CS044_04.png": "00c1f0024140d7ff2ece4add00ef1e345001dc9cdb051b23b0bf6552d07af67b"
+    "CS044_01.png": "4545399b64b91d4477b230dcccb74008da41091aafe360520d33dad771eb6404",
+    "CS044_02.png": "153b259f9e35d3af9d739e9b5d1c9d79f0f3a1821bd22e04a7e909ad6df90465",
+    "CS044_03.png": "bf803fc17034f57c3a760817fd8cbfe9a6b2b562c0691bec18fc1988589aa3f6",
+    "CS044_04.png": "f3ff6e909af793788403b8f981d5263cc4c698f4311aa08216aca40d25d34822"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "d56448aaff65744f077e7fb6d82a9209cb4879fdaed225e69e56923ccdbb6321",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "8d75b19d0391900e35a16b9ed843ecc4a6ab4a15ae6b6b05a779e5915dca9763",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "Revisión de composiciones y placas finales, retículas y puntos enteros, ecuaciones y rótulos; en MD09 tablas de residuos, generador e inversos; en MD10 alfabeto de 27 símbolos, desplazamientos, Vigenère y cuadrado 5×5; comprobación de legibilidad y correspondencia técnica.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

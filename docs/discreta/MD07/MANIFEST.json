@@ -162,8 +162,8 @@
       "cover_sha256": "a543afd8fcd9c7cb77b6a5a1935b50fb0718dec0ff81fbde697a3b7126b6a2af"
     },
     "EP120": {
-      "video_sha256": "b659bebc036a49eabb68428c41d5e2af83afae037ce40d1744d12c3b0545186a",
-      "frames": 202,
+      "video_sha256": "3a993e6713004f1ad2b3ca8a114e8f86e3c6573ca84ead07877c193dbe22553a",
+      "frames": 216,
       "scenes": [
         {
           "scene": 1,
@@ -183,23 +183,23 @@
           "scene": 2,
           "title": "Cortamos el rectángulo",
           "frames": [
-            50,
-            78,
-            112
+            53,
+            86,
+            125
           ],
           "hashes": [
-            "c4292babff2973fe1ef286ef85e2454fd481e5c9162a7a58ccf47faf30a0ece0",
-            "b08882dc398a3e4c4050ffb77967def15b8cb0f0ab553828ab8776db20c469b2",
-            "8380c07c28818675f707ae5388644e6de31679ff23815f16d3bec0815f4a4cb2"
+            "4e2b5dfbc65e980c56de104300664dad3754b61504176f22a7786cf419c6064b",
+            "57928649f002efd1165106d8bcd5a6f540d18fabc752e4fcec58e97d8cb1f86a",
+            "6604072cd877c055ee9038278ff1c9280ddb1d7d033a11d0b02f89a2e80b5b3a"
           ]
         },
         {
           "scene": 3,
           "title": "Todos los restos",
           "frames": [
-            126,
-            135,
-            145
+            140,
+            149,
+            159
           ],
           "hashes": [
             "d8d03d18a352ddbb87d755f84fe785afa294ed1667b63e907c7e7fc9c6286f8a",
@@ -211,9 +211,9 @@
           "scene": 4,
           "title": "Último resto no nulo",
           "frames": [
-            153,
-            162,
-            172
+            167,
+            176,
+            186
           ],
           "hashes": [
             "e37fb2a8a58c79d8dd6a31e8e2b4652c19625c43f10037130723e4c2f92166df",
@@ -225,9 +225,9 @@
           "scene": 5,
           "title": "Por qué funciona",
           "frames": [
-            180,
-            189,
-            199
+            194,
+            203,
+            213
           ],
           "hashes": [
             "8a21f58dde2bfab6f87e87d52b5ed55cafd0b988ff66b0af0a1239e78dbe7fa0",
@@ -243,16 +243,15 @@
     }
   },
   "cheat": {
-    "CS043_01.png": "97077f4d05e4402ded3596fbaec3629296685504ee41d1e08c12896e929d5ebd",
-    "CS043_02.png": "6b56c047246f137896a3ccf0173ebe508276026d41ac33714a6267567c59584a",
-    "CS043_03.png": "4499c10b2cb135dc194c94eb42b46c47bdfd1245c1e9354274b4bc5c612a3860",
-    "CS043_04.png": "18f99f8d1c168097f475706c07faa54f62f7177cfa70d09552b8c07c0026e8ac"
+    "CS043_01.png": "8c5819897dab5f1651f5e2c84503d7f7574561c4e15537335ee476e79ce5174d",
+    "CS043_02.png": "18f6cf5b9f2fbdd7e7780778a8e7364ed9820f11bf2ea13635a974a352fae33d",
+    "CS043_03.png": "5554ef93617b694ca1d419182c0b379bc68cadba47a30c48681cce576a8d847a",
+    "CS043_04.png": "6f45b52d0ccbdd995ed1d0bbed0d4ab31a313f99fa96e5d35f5f8ee3cd2fafb7"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "fe27f4ce1558e7b5231b2c94804429faed714d533daaeea6ae329e2023cfab78",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "e350d6a31c48789aaa17e72744ea98f888a6b28917b509ac4a3632b5e8273b54",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "15 completed scene states and 4 CS; exact 35 tiles after removing one from 6×6; prime grouping, factor tree, exponent table, Euclidean rectangles; formulas and results verified independently.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

@@ -16,5 +16,11 @@
     "3D tetrahedra illustrate same abstract K4; not evidence of embedding in plane.",
     "Kuratowski subdivision not minor; all graphs finite simple.",
     "Four-color theorem cited, examples do not prove it."
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Kuratowski formulado con contenido de una subdivisión como subgrafo; cotas necesarias no suficientes, K₄ planar aun si otro dibujo cruza.",
+    "source": "Robertson et al., The Four-Colour Theorem https://thomas.math.gatech.edu/PAP/fc.pdf",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }

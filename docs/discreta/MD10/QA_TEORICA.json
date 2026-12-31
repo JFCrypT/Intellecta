@@ -12,5 +12,11 @@
     "Vigenere HOLA ZDVS forward/back",
     "Polybius HOLA 23343111 and I/J ambiguity"
   ],
-  "note": "Keep course Spanish alphabet with Ñ for Caesar and Vigenère; distinct historical 25-cell Polybius case. Avoid false claims of modern security."
+  "note": "Keep course Spanish alphabet with Ñ for Caesar and Vigenère; distinct historical 25-cell Polybius case. Avoid false claims of modern security.",
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Ejemplos de clase: César y Vigenère con alfabeto español de 27 símbolos; Polybius 5×5 I/J. No presentan seguridad moderna.",
+    "source": "Menezes, van Oorschot y Vanstone, HAC cap.7, cifradores clásicos https://cacr.uwaterloo.ca/hac/about/table_of_contents.html",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }

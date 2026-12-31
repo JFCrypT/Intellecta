@@ -13,5 +13,11 @@
     "exhaustive nonnegative applied pairs",
     "inverse parameter for lattice sample"
   ],
-  "note": "a,b not both zero. Domain restrictions added explicitly."
+  "note": "a,b not both zero. Domain restrictions added explicitly.",
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Euclides extendido: tabla r=84x+60y, retrosustitución explícita y coeficientes finales (−2,3); a,b no ambos 0. 960 casos adicionales.",
+    "source": "MIT 18.200 Lecture 10, Euclidean algorithm e inversos https://www.ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/resources/18200-lecture-10-version-3_mp4/",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }

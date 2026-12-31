@@ -28,22 +28,55 @@ def unbalanced(s):
     vs=list('ABCDEF');ed=[('A','B'),('A','C'),('B','D'),('D','E'),('E','F')]
     p={'A':np.array([0,2.6,0]),'B':np.array([-1.7,1.2,0]),'C':np.array([1.7,1.2,0]),'D':np.array([-1.7,-.1,0]),'E':np.array([-1.7,-1.35,0]),'F':np.array([-1.7,-2.55,0])}
     show_graph(s,vs,ed,positions=p,highlight_nodes=['C','F'],caption='Hojas en niveles 1 y 4: no equilibradas')
+def traversal_events(G,method):
+    """Exact frontier events, deterministic alphabetical neighbor order."""
+    if method=='BFS':
+        from collections import deque
+        q=deque(['A']);seen={'A'};yield ('init','A',None,list(q),list(seen))
+        while q:
+            u=q.popleft();yield ('process',u,None,list(q),list(seen))
+            for v in sorted(G[u]):
+                if v not in seen:
+                    seen.add(v);q.append(v);yield ('discover',u,v,list(q),list(seen))
+    else:
+        seen={'A'};stack=['A'];yield ('init','A',None,stack.copy(),list(seen))
+        def visit(u):
+            for v in sorted(G[u]):
+                if v not in seen:
+                    seen.add(v);stack.append(v);yield ('discover',u,v,stack.copy(),list(seen))
+                    yield from visit(v)
+            stack.pop();yield ('backtrack',u,stack[-1]if stack else None,stack.copy(),list(seen))
+        yield from visit('A')
 def travers(s,method):
-    # Graph with cycles; traversal trees are actual NetworkX edges using alphabetical adjacency.
-    ed=E+[('D','E'),('E','F')];G=nx.Graph(ed)
-    chosen=list(nx.bfs_edges(G,'A',sort_neighbors=sorted)if method=='BFS'else nx.dfs_edges(G,'A',sort_neighbors=sorted))
-    a,b,nodes,lines,p=graph_shapes(V,ed,P);s.play(Create(a),FadeIn(b),run_time=.65)
-    seen=['A'];s.play(nodes['A'].animate.set_fill(AMBER,opacity=.55),run_time=.3)
-    text=label('A',0,-2.25,31,CYAN);s.add(text)
-    for u,v in chosen:
-        marker=Dot(p[u],radius=.10,color=AMBER);s.add(marker);k=next(i for i,e in enumerate(ed)if set(e)=={u,v});seen.append(v)
-        s.play(marker.animate.move_to(p[v]),lines[k].animate.set_color(AMBER).set_stroke(width=6),nodes[v].animate.set_fill(CYAN,opacity=.35),Transform(text,label(' → '.join(seen),0,-2.25,29,CYAN)),run_time=.40);s.remove(marker)
-    s.play(FadeIn(label('Árbol recubridor: n−1=6 aristas',0,-3.4,26,AMBER)),run_time=.35);s.wait(.4)
+    ed=E+[('D','E'),('E','F')];G=nx.Graph(ed);a,b,nodes,lines,p=graph_shapes(V,ed,P,vertex_radius=.25);s.play(Create(a),FadeIn(b),run_time=.55)
+    prefix='Cola FIFO'if method=='BFS'else'Pila recursiva';front=label(prefix+': A',0,-2.12,27,CYAN);note=label('Descubrir A',0,-2.69,26,AMBER);seq=label('Visita: A',0,-3.38,24,MUTED);s.add(front,note,seq);seen=['A'];nodes['A'].set_fill(AMBER,opacity=.50)
+    for typ,u,v,q,_ in traversal_events(G,method):
+        if typ=='init':continue
+        fr=prefix+': '+(' → '.join(q)or 'vacía')
+        if typ=='process':
+            s.play(Indicate(nodes[u],color=AMBER),Transform(front,label(fr,0,-2.12,27,CYAN)),Transform(note,label('Extraer '+u+' y explorar vecinos',0,-2.69,26,AMBER)),run_time=.38)
+        elif typ=='discover':
+            k=next(i for i,e in enumerate(ed)if set(e)=={u,v});marker=Dot(p[u],radius=.12,color=AMBER);s.add(marker);seen.append(v)
+            s.play(marker.animate.move_to(p[v]),lines[k].animate.set_color(AMBER).set_stroke(width=6),nodes[v].animate.set_fill(CYAN,opacity=.44),Transform(front,label(fr,0,-2.12,27,CYAN)),Transform(note,label(f'{u}→{v} · descubrir y '+('encolar' if method=='BFS'else'apilar'),0,-2.69,26,AMBER)),Transform(seq,label('Visita: '+' '.join(seen),0,-3.38,24,MUTED)),run_time=.48,rate_func=linear);s.remove(marker)
+        else:
+            d=Dot(p[u],radius=.11,color=ROSE);s.add(d)
+            if v:s.play(d.animate.move_to(p[v]),Transform(front,label(fr,0,-2.12,27,CYAN)),Transform(note,label(f'Retroceso {u}→{v}',0,-2.69,26,ROSE)),run_time=.35)
+            else:s.play(Transform(front,label(fr,0,-2.12,27,CYAN)),Transform(note,label('Retornar desde la raíz',0,-2.69,26,ROSE)),run_time=.3)
+            s.remove(d)
+    expected=['A']+[v for u,v in (nx.bfs_edges(G,'A',sort_neighbors=sorted)if method=='BFS'else nx.dfs_edges(G,'A',sort_neighbors=sorted))]
+    assert seen==expected
+    s.play(Transform(note,label('Árbol recubridor: 6 aristas',0,-2.69,26,AMBER)),run_time=.35);s.wait(.5)
 def order(s,seq,caption):
-    a,b,nodes,lines,p=graph_shapes(V,E,P);s.play(Create(a),FadeIn(b),run_time=.65)
-    o=label('',0,-2.3,28,CYAN);s.add(o);ss=[]
-    for v in seq:ss.append(v);s.play(nodes[v].animate.set_fill(AMBER,opacity=.45),Transform(o,label(' → '.join(ss),0,-2.3,29,CYAN)),run_time=.4)
-    s.play(FadeIn(label(caption,0,-3.4,25,AMBER)),run_time=.35);s.wait(.35)
+    # The traversal cursor follows actual tree edges, including intermediate returns.
+    a,b,nodes,lines,p=graph_shapes(V,E,P,vertex_radius=.24);s.play(Create(a),FadeIn(b),run_time=.5)
+    G=nx.Graph(E);o=label('Procesados: —',0,-2.25,28,CYAN);status=label('Moverse desde la raíz A',0,-3.4,25,MUTED);s.add(o,status);ss=[];curr='A'
+    for v in seq:
+        route=nx.shortest_path(G,curr,v)
+        for u,w in zip(route,route[1:]):
+            vdir=(p[w]-p[u])/np.linalg.norm(p[w]-p[u]);start=p[u]+vdir*.29;end=p[w]-vdir*.29
+            marker=Dot(start,radius=.10,color=CYAN);s.add(marker);s.play(marker.animate.move_to(end),Transform(status,label(f'Transitar {u}→{w}',0,-3.4,25,MUTED)),run_time=.30,rate_func=linear);s.remove(marker)
+        ss.append(v);s.play(nodes[v].animate.set_fill(AMBER,opacity=.52),Transform(o,label('Procesados: '+' '.join(ss),0,-2.25,27,CYAN)),Transform(status,label('Procesar '+v,0,-3.4,27,AMBER)),run_time=.45);curr=v
+    s.play(Transform(status,label(caption,0,-3.4,25,AMBER)),run_time=.36);s.wait(.5)
 def cover(ep):
     a,b,*_=graph_shapes(V,E,P);return VGroup(a,b,label(EPISODES[ep]['question'],0,-3.4,29,AMBER))
 EPISODES={

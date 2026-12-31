@@ -13,5 +13,11 @@
     "connected 5 vertices 4 edges",
     "Kruskal rejects cycle AB, greedy cut correct"
   ],
-  "note": "Prim standard starts arbitrary vertex, class variant starts global lightest edge compatible with MST. No weights nonnegative precondition; connected graph; forest for disconnected."
+  "note": "Prim standard starts arbitrary vertex, class variant starts global lightest edge compatible with MST. No weights nonnegative precondition; connected graph; forest for disconnected.",
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Prim: nuevo estado del corte sin repetir etapas; Kruskal: componentes, arista candidata y ciclo real rechazado. MST total 11.",
+    "source": "MIT 6.046J Lecture 12 Minimum Spanning Trees https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/4a7fdddff3bc419c70bb470106a1663a_MIT6_046JS15_lec12.pdf",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }

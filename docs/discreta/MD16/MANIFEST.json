@@ -82,84 +82,98 @@
       "cover_sha256": "fe444f5ad9137a8a439437db64c16fbf79e988c6a8f29d7a470809491d1f3d20"
     },
     "EP146": {
-      "video_sha256": "d5251844f3bc38caddd9003f5ca50b49a4b59cf3abaf20ad3946ea652801dab2",
-      "frames": 178,
+      "video_sha256": "724eee4df1e0d5ee68ca8f15e6a5df863e1fe80d01c04830acf2fab708742242",
+      "frames": 285,
       "scenes": [
         {
           "scene": 1,
           "title": "NAND",
           "frames": [
-            9,
-            24,
-            42
+            14,
+            37,
+            65
           ],
           "hashes": [
-            "f4ce5353869c1b2c85b50de6484d58189f298ad88f3f8252206430562afcae17",
-            "4901edc26f71d0d94863b6cc714c73ad3f66995e2ffa9c20aa5ecebb25e37eec",
-            "fbe09b9e2ae47e710c376bdb0d99094ae0e4be8052ed69020d8a86d125a67f0b"
+            "c65a074630fe55f6d0fafd93b19c6113fd269662e634d848b9c5113e53e841c9",
+            "269ae51e75fc7a40bcd120efedcd2df97eaa1b6dc62440d344be2d174ae3a0de",
+            "22300581bd551f4d58db17f841eab5afd8de090a1514a6686de6f4d6e27bb13e"
           ]
         },
         {
           "scene": 2,
           "title": "NOR",
           "frames": [
-            54,
-            66,
-            79
+            84,
+            104,
+            127
           ],
           "hashes": [
-            "498bc61643e426071b2e2a81e5af049f2571b0c645d286ca50da4c8966f02065",
-            "4f3ffc7fd5614c0d31088a775ca6fd6b26f0cedb6c96745ddeea6ce52ec1885d",
-            "183a5cb6e345661be8890cc730f5f511d007d6187750d06dbd83b363f7cb89c6"
+            "87c1ff0a40694ab680105ca14581543b59fccebc4153949644eebfa037c0b833",
+            "57b299829881ee323e6171c328c802cac31ac82a8b43785a50dc14be49daaecd",
+            "561e897f1e172344edf8b173cafe680530c1891b2f1325f3f70c8c80231132fe"
           ]
         },
         {
           "scene": 3,
           "title": "Construir con NAND",
           "frames": [
-            90,
-            100,
-            113
+            140,
+            150,
+            163
           ],
           "hashes": [
-            "535dd1657a3e5edd21e5cdca63e0232cc5bfb47f18c583f4af08cc145eab85bc",
-            "18f6dd9a69e44a4898eb01a9f83b99e09047700cc176a42fec8ec04310849dac",
-            "17290e8dd478705c7d9aed775408b48b8e5775780db12c04026c96b41271fbe9"
+            "08e20b0a978e6af04c1b9b0b7a6e958efdfccd5114d71cd10276c8e875407040",
+            "ac408c88a828eefafd611ae268b675b7010a240c8fc86dbb2cce7ae1dd280d94",
+            "30db6ce9bb1d85a19707cb913efaba660541a9aa78a3ecea0de70d05a34d848a"
           ]
         },
         {
           "scene": 4,
           "title": "Construir con NOR",
           "frames": [
-            123,
-            133,
-            146
+            173,
+            183,
+            196
           ],
           "hashes": [
-            "417cd0b914cba4d61e16c4ec452238b3d735e3ba5c5f8966b9ce71cdcfaae5af",
-            "1f739edd94862e07cf9904d31fd8ff047e70ea339372b3128432bb9cee127183",
-            "bd35801ef6feeaa04ba89384bca1288b80ceff4a595c269d1c9051fdfa476c30"
+            "d584fd7ffff4cf710c5e172bdf4e172e72ed96fafdeb8daefad766600681dfd6",
+            "8b75c23e1f3e29ad7d126d401b42d0139fddd0c92c6af31c5b1293b5c19058e8",
+            "50f96dac8c2241ae15a5ad0fea7e3b4e5db16863f3e1c9f76314dabfec05a687"
           ]
         },
         {
           "scene": 5,
           "title": "Red NAND para AB+C",
           "frames": [
-            155,
-            164,
-            175
+            210,
+            229,
+            250
           ],
           "hashes": [
-            "f888d80cd3ee7b3e320ecee1f0f5987bcffc4a14d1ce47545e6b947dbd44d7a9",
-            "63df2db4acd8663c7a448647e782d43c85f60de4674b3459ecc5a8b13b951319",
-            "4a84eb7fbd5c9f3114d25ea1d27dccfba9c3a698b984c0defb38434a26e4436d"
+            "4dc67d272686e51eb76e3580b48cc379be928172cf0d115bf56a178fff09ca88",
+            "33c0a167182e0b0782e2923ea176ea002c86bd5c71034ad358250f6cd928c03f",
+            "4f152fad67bfa2852dd119831f6b39f2a2fa93e28737446f2caac19e06f2e4b8"
+          ]
+        },
+        {
+          "scene": 6,
+          "title": "Comparar los símbolos",
+          "frames": [
+            262,
+            271,
+            282
+          ],
+          "hashes": [
+            "a1095a5f163622d351979af7973ac76606c8c2c29bd3f89cc49fa90ce583869c",
+            "9d6f45a7ffff0d03173d53dd827e44284437b75fe180396b4e206a74b4b5fb3e",
+            "05d34e5148d457b36d03b5257ed9bacc92d41800e6d0205d4cea82ad717af7d4"
           ]
         }
       ],
       "hook": "¿Podemos construir cualquier circuito lógico con una sola clase de compuerta?",
       "question": "¿Por qué NAND y NOR son funcionalmente completas?",
       "rehook": "Conectar juntas las entradas de NAND o NOR produce NOT.",
-      "cover_sha256": "4328982dc5ef1af2a4aaf330048143ffddbd5a2b71efedb7c4a1be5c179cac68"
+      "cover_sha256": "5bab296ac29865bfbcef5926a137c9c79ff7037084d37878b7f78689bb318ec1"
     },
     "EP147": {
       "video_sha256": "d9fca454cbeaa506041a33ec35c7984766b511741a47122d5969b93b78761b96",
@@ -243,16 +257,16 @@
     }
   },
   "cheat": {
-    "CS052_01.png": "38af5939b38fc1ef318102090b20e0d3008e4da01488c05765540033db0855a0",
-    "CS052_02.png": "72af39584a4ffaf0e176ebc4ad77af87c78dae6b24f9bb21733ba3a80e0b8a46",
-    "CS052_03.png": "5d659119cfe33acafb62a7629522bf1454adca6854cbbbf5546f244888d58aaa",
-    "CS052_04.png": "da133009a795f971d8f143880c02bf0214397247d03e5e9f45db32e962416ccc"
+    "CS052_01.png": "d492602727ff2af65eb9402d161ac1b786f8085e7da381b6fb126dad1f34b259",
+    "CS052_02.png": "0400ffaa00b2b121fd0f957d8eb7409469501276647265aeac99d48883b07fdf",
+    "CS052_03.png": "76e8766fd44232f84ab709995e0c71bb43b031dbdd17fa561ab6e828bed96674",
+    "CS052_04.png": "509e1352ad5350603e535a7c4ecae417b7fddc7da51d73b558ffb3daa3be8cb7",
+    "CS052_05.png": "287e65a419109e1aca55d323b79c645df98b6fa4385610e5c83c51da6c5fd659"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "4097f3e2d8ea612a7c3e4e09616f9790c06b23ef3d470b8ea8bdac56f6c22ffd",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "de383922d62e66d3de2c73ac31d8a17c37be31bbae8a686dbd2ae42508a47235",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "Montaje 15 escenas, tabla min/max, compuertas, red NAND y agrupaciones Karnaugh con adyacencia cíclica correctas; 4 placas revisadas.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

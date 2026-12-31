@@ -28,7 +28,7 @@ EPISODES={
 ]},
 'EP120':{'title':'Algoritmo de Euclides','hook':'¿Cómo calcular el MCD sin buscar todos los divisores?','question':'¿Por qué el resto de una división conserva el MCD?','rehook':'Cortá un rectángulo en cuadrados y el algoritmo aparece.','scenes':[
 ('División entera','Dividimos a por b>0, con resto no negativo.','a=bq+r; 0≤r<b','Ejemplo: 84=60·1+24.\nEl resto es menor que el divisor.',lambda s:steps(s,['84 = 60·1 + 24','60 = 24·2 + 12'])),
-('Cortamos el rectángulo','Visualizamos divisiones sucesivas con tamaños reales.','MCD(a,b)=MCD(b,r)','Retiramos cuadrados de lado b.\nEl rectángulo restante tiene lados b y r.',lambda s:euclid_rect(s,84,60)),
+('Cortamos el rectángulo','Visualizamos divisiones sucesivas a escala común.','MCD(a,b)=MCD(b,r)','Retiramos cuadrados de lado b.\nEl rectángulo restante tiene lados b y r.',lambda s:euclid_rect(s,84,60)),
 ('Todos los restos','Reemplazamos (a,b) por (b,r).','84 → 60 → 24 → 12 → 0','84=60+24; 60=2·24+12;\n24=2·12+0.',lambda s:steps(s,['84 = 60·1 + 24','60 = 24·2 + 12','24 = 12·2 + 0'])),
 ('Último resto no nulo','Cuando el resto es cero, paramos.','MCD(84,60)=12','Por invariante de divisibilidad común,\nel último divisor no nulo es el MCD.',lambda s:steps(s,['MCD(84,60) = MCD(60,24)','= MCD(24,12)','= MCD(12,0) = 12'])),
 ('Por qué funciona','Si d|a y d|b, también d|(a−bq).','d|a,b ⇔ d|b,r','La equivalencia conserva divisores comunes.\nLos restos decrecientes garantizan terminación.',lambda s:steps(s,['a = bq+r','r = a−bq','Divisores comunes idénticos']))

@@ -20,5 +20,11 @@
     "No afirmar que no existen condiciones necesarias y suficientes generales para Hamilton; explicar que no hay criterio sencillo de paridad análogo a Euler.",
     "Definir camino según nomenclatura de cátedra y aclarar paseo. No confundir notación de par ordenado con conjunto.",
     "Dirac exige grafo simple, n≥3."
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Definiciones de grado, paseo/camino/ciclo con nomenclatura de clase. Euler: conectividad de los vértices de grado positivo y paridad; Dirac suficiente, no necesario.",
+    "source": "Diestel, Graph Theory 6e, cap.10 teorema de Dirac https://www.math.uni-hamburg.de/home/diestel/books/graph.theory/preview/Ch10.pdf#page=2",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }

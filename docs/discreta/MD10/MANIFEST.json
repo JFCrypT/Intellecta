@@ -243,16 +243,15 @@
     }
   },
   "cheat": {
-    "CS046_01.png": "d5302bd2a0206549c0924ef8a50bdd1f278d6a14f0c63630ae0d2eeee3b6ce15",
-    "CS046_02.png": "28b15d2df30d3147ec136792cafb6cc384c05320669ade4139ac9b49f7936f5f",
-    "CS046_03.png": "5f3a889a2e2e65db8029e4faf8a2a74ad38696393e4f27fc651965c45da6eb1c",
-    "CS046_04.png": "5e1621247fb31dc30a645de29239fec27977fa49d5210ad13172dfd2727c9c96"
+    "CS046_01.png": "af3f531860b0406eda681e94083f5b84d30469cddca63dc60520c89ce98d5696",
+    "CS046_02.png": "9958a22a12704949cb8c3d24aad87f161d2629be5c43286a497986ce7b2396cb",
+    "CS046_03.png": "60a5c2df2c9e1c6aa29f8faaa213d5fd4b9b286d82535d87157854e74aca758c",
+    "CS046_04.png": "0b7d8d7f1f2ac2284bc0d50ba0235ac3d1d57a34f672f4b7e11fe064ceaa465b"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "77cebdce55a50e2344ff48058e4fa94085fb6b55b48cb3b19e3ea222a0af662d",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "81d08a625a7264301c061ad14a930f9d95b1ca44b6d759d6aaa024f4145df46d",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "Revisión de composiciones y placas finales, retículas y puntos enteros, ecuaciones y rótulos; en MD09 tablas de residuos, generador e inversos; en MD10 alfabeto de 27 símbolos, desplazamientos, Vigenère y cuadrado 5×5; comprobación de legibilidad y correspondencia técnica.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

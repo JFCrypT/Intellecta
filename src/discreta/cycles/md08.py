@@ -32,12 +32,34 @@ def family(s):
         s.play(GrowFromCenter(Dot(q,radius=.11,color=AMBER)),FadeIn(label(f'k={k}: ({x},{y})',*q[:2]+np.array([.0,.30]),size=22,c=AMBER,w=2.45)),run_time=.6)
     s.play(FadeIn(label('Δx=+5; Δy=−7 conserva 84x+60y',0,-3.3,26,AMBER)),run_time=.35);s.wait(.35)
 def bezout(s):
-    steps(s,['84 = 60+24','60 = 2·24+12','12 = 60−2(84−60)','12 = −2·84 + 3·60'],'Comprobación: −168+180=12')
+    # Extended-Euclid coefficient table derived from invariant r = x·84+y·60.
+    a,b=84,60;rows=[(a,1,0),(b,0,1)];qs=[]
+    while rows[-1][0]:
+        r0,x0,y0=rows[-2];r1,x1,y1=rows[-1];q=r0//r1;qs.append(q);rows.append((r0-q*r1,x0-q*x1,y0-q*y1))
+    data=[['r','x','y']]+[[str(r),str(x),str(y)]for r,x,y in rows]
+    g=grid_labels(data,(0,.65),1.85,.79)
+    s.play(FadeIn(VGroup(*g[:9])),run_time=.5)
+    note=label('r = 84x + 60y',0,-2.18,28,CYAN);s.add(note)
+    for i,q in enumerate(qs):
+        j=(i+2)*3+3
+        s.play(Transform(note,label(f'nueva fila = fila anterior − {q}·última',0,-2.18,24,AMBER)),Indicate(VGroup(*g[j-6:j]),color=AMBER),run_time=.5)
+        s.play(FadeIn(VGroup(*g[j:j+3])),run_time=.5)
+        assert rows[i+2][0]==84*rows[i+2][1]+60*rows[i+2][2]
+    r,x,y=rows[-2]
+    s.play(Indicate(VGroup(*g[-6:-3]),color=AMBER),Transform(note,label(f'{r}=84({x})+60({y})',0,-2.18,29,AMBER)),run_time=.55)
+    s.add(label('Último resto no nulo → coeficientes de Bézout',0,-3.3,24,MUTED));s.wait(.6)
+def retro(s):
+    a=label('12 = 60 − 2·24',0,1.80,42,CYAN);b=label('24 = 84 − 60',0,.50,36,AMBER);s.play(Write(a),Write(b),run_time=.65)
+    s.play(Indicate(b,color=AMBER),run_time=.5);r=label('12 = 60 − 2(84 − 60)',0,1.8,38,CYAN)
+    s.play(TransformMatchingShapes(a,r),FadeOut(b),run_time=.85);a=r
+    r=label('12 = 60 − 2·84 + 2·60',0,.50,35,WHITE);s.play(Write(r),run_time=.55)
+    s.play(TransformMatchingShapes(r,label('12 = −2·84 + 3·60',0,-1.15,38,AMBER)),run_time=.85)
+    s.add(label('Sustitución exacta del resto 24',0,-3.2,27,MUTED));s.wait(.55)
 def cover(ep):
     return VGroup(label('ax + by = c',0,1.0,55,CYAN),label('x,y ∈ ℤ',0,-.2,40,AMBER),label(EPISODES[ep]['question'],0,-3.4,27,MUTED))
 EPISODES={
 'EP121':{'title':'Ecuaciones diofánticas','hook':'Una recta tiene infinitos puntos, ¿pero cuántos son enteros?','question':'¿Cuándo ax+by=c tiene soluciones enteras?','rehook':'No es necesario probar infinitos pares: alcanza el MCD.','scenes':[
-('Soluciones sobre una retícula','Los puntos deben tener coordenadas enteras.','ax+by=c; x,y∈ℤ','La recta sobre reales puede existir\nsin cortar ningún punto de la retícula.',lambda s:lattice(s,2,3,6)),
+('Soluciones sobre una retícula','Los puntos deben tener coordenadas enteras.','ax+by=c; x,y∈ℤ; (a,b)≠(0,0)','La recta sobre reales puede existir\nsin cortar ningún punto de la retícula.',lambda s:lattice(s,2,3,6)),
 ('Ejemplo que sí tiene solución','2x+3y=6; la recta pasa por puntos enteros.','MCD(2,3)=1','1 divide a 6. Por ejemplo (0,2) y (3,0).',lambda s:lattice(s,2,3,6)),
 ('Ejemplo que no tiene solución','4x+6y=5.','MCD(4,6)=2 ∤ 5','El lado izquierdo siempre es par.\nNunca puede valer cinco.',lambda s:lattice(s,4,6,5)),
 ('Condición necesaria y suficiente','a,b enteros, no ambos cero.','MCD(a,b)|c','Si d divide c, Bézout permite construir\nuna solución entera.',lambda s:steps(s,['d=MCD(a,b)','a x₀+b y₀=d','Si c=d·k: (kx₀,ky₀) es solución'])),
@@ -46,7 +68,7 @@ EPISODES={
 'EP122':{'title':'Euclides extendido y Bézout','hook':'¿Cómo encuentra Euclides las incógnitas x e y?','question':'¿Qué añade el algoritmo extendido respecto del MCD?','rehook':'Vamos hacia atrás: reemplazamos cada resto por su expresión anterior.','scenes':[
 ('El MCD como combinación','Queremos escribir 12 a partir de 84 y 60.','ax+by=d','La identidad de Bézout asegura la\nexistencia de coeficientes enteros.',lambda s:steps(s,['d=MCD(84,60)=12','84x+60y=12'])),
 ('Divisiones sucesivas','Ejecutamos el algoritmo de Euclides.','84→60→24→12→0','Guardamos cocientes y restos\npara usar las igualdades al revés.',lambda s:euclid_rect(s,84,60)),
-('Retrosustitución','12=60−2·24; 24=84−60.','12=60−2(84−60)','Sustituimos el resto anterior por una\ncombinación del dividendo y el divisor.',bezout),
+('Retrosustitución','12=60−2·24; 24=84−60.','12=60−2(84−60)','Sustituimos el resto anterior por una\ncombinación del dividendo y el divisor.',retro),
 ('Los coeficientes','Expandimos y agrupamos.','12=−2·84+3·60','x=−2, y=3. Verificación: −168+180=12.\nLos coeficientes no son únicos.',bezout),
 ('Si el lado derecho cambia','Para c=36 multiplicamos por 3.','84(−6)+60(9)=36','Escalar por c/d da una solución particular.\nLa familia completa requiere un parámetro.',lambda s:steps(s,['−2·84+3·60=12','Multiplicar ambos lados por 3','−6·84+9·60=36']))
 ]},

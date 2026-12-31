@@ -243,16 +243,15 @@
     }
   },
   "cheat": {
-    "CS053_01.png": "8ae35b11f40fae7222dce77167ea3f0e4f91a7e8acbdf626260c74e44df404e7",
-    "CS053_02.png": "47a397185b9c66902e6bf60c783ab52d464e24266178c0f9892c7a3e5264e3be",
-    "CS053_03.png": "fe03167840fec6d21929d93f9b27a1c936e5d19043ac6a57edabaed50569bb83",
-    "CS053_04.png": "13ab6935ec70004a035d821c51d4f9560a8ae319a8473524ddb639feb53cc1f7"
+    "CS053_01.png": "b8cb6b219c12c2f2528eeb78b860770c3b55c818511cbc80cab15459c7de3560",
+    "CS053_02.png": "65d3dd9345142bcd065e4d408722825d4e17261ee3659ba6a77bbaa34ba7fd45",
+    "CS053_03.png": "e01bf2efdfc4655f3713079cfbf32ce9bc0d3b698b74feb5ce282596b3534976",
+    "CS053_04.png": "c550d7fc44b122613e75f28a60339b6c852bac188775c8f2a4834fd2a48d8e55"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "9532030a6101cd291f5bcf290f6216497878da151667da19f98a04589df47ad2",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "18193ab6320b0e18ae3221871608c0934f850fd905a15e7c4935804ae0ac8223",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "Montaje de 15 escenas, árbol de palabras, concatenación y cadenas, bombeo con eliminación de y y resultado fuera del lenguaje; 4 placas revisadas.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

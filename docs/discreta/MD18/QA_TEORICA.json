@@ -12,5 +12,11 @@
     "subset reachability exactly three states",
     "1001 and 1000 exact final sets",
     "Mealy and Moore parity output for all 8191 words"
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "AFD, AFN sin ε en ejemplo, construcción por subconjuntos y equivalencia, Mealy/Moore con convención de salida inicial; notación conjunto potencia preservada.",
+    "source": "MIT 18.404J Lecture 2 https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/nondeterminism-closure-properties-regular-expressions-2192-finite-automata/",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }

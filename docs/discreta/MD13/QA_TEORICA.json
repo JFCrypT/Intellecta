@@ -14,5 +14,11 @@
     "repeated roots via CAS",
     "100 real parts of complex solution verified against rational recurrence",
     "first 6 terms exact"
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Recurrencias exactas de clase, casos de raíces distintas, dobles y complejas; corregido superíndice n en portada.",
+    "source": "MIT Mathematics for Computer Science, solución homogénea y multiplicidad https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf#page=887",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }

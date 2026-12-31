@@ -66,7 +66,7 @@ EPISODES={
 ('De caras a aristas','G simple, conexo, planar, n≥3.','3f≤2m ⇒ m≤3n−6','Cada cara limita al menos 3 incidencias;\ncada arista tiene dos lados.',faces),
 ('Si además es bipartito','No hay triángulos; caras de longitud al menos 4.','4f≤2m ⇒ m≤2n−4','Aplicable a K₃,₃, simple conexo.\nPara n≥3 la cota es necesaria, no suficiente.',lambda s:k33(s)),
 ('La subdivisión conserva el obstáculo','Insertamos W en la arista A–X de K₃,₃.','A–X → A–W–X','Subdividir una arista no elimina\nel obstáculo topológico.',lambda s:k33(s,True)),
-('Teorema de Kuratowski','G finito simple: buscar una subdivisión.','No planar ⇔ subdiv. de K₅ o K₃,₃','Debe contenerla como subgrafo.\nNo confundir subdivisión con menor.',lambda s:k33(s,True))
+('Teorema de Kuratowski','G finito simple: buscar una subdivisión.','No planar ⇔ contiene subdiv. de K₅ o K₃,₃','Debe contenerla como subgrafo.\nNo confundir subdivisión con menor.',lambda s:k33(s,True))
 ]},
 'EP108':{'title':'Número cromático y cuatro colores','hook':'¿Cuántos colores necesitamos para evitar conflictos entre vecinos?','question':'¿Qué mide χ(G) y cuándo alcanzan cuatro colores?','rehook':'Un ciclo impar ya obliga a sumar un color.','scenes':[
 ('Colorear sin conflictos','Cada par de vecinos debe tener colores distintos.','c(u)≠c(v) si uv∈E','Coloración propia de vértices,\nno de aristas.',lambda s:colors(s,'C5')),

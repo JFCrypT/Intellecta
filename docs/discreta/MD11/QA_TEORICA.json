@@ -31,5 +31,11 @@
     209,
     229,
     246
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "RSA de juguete: claves e=17,d=89, n=247; todos los residuos verificados. Puntos fijos diferenciados de incapacidad de cifrado. OAEP no se aplica a ejemplo de tamaño insuficiente.",
+    "source": "IETF RFC 8017 §§5.1 y 7.1 https://www.rfc-editor.org/rfc/rfc8017.html",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }

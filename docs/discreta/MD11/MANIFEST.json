@@ -243,16 +243,15 @@
     }
   },
   "cheat": {
-    "CS047_01.png": "d999ef25a3b7f7450718923ded1c27eb1943c69cd35997105af1bc80b1d493c9",
-    "CS047_02.png": "df931d0afd651b2560108d461732eeee69a8501f8402f98a41786adf8a6dbe64",
-    "CS047_03.png": "25d3a0c2f6482a2b151258115a2c86f489b0f51eab791d59235af8f94a51cabc",
-    "CS047_04.png": "4dcd594f261dc7728ea71f6641cddc5502ef832e94791cdeeee512df5070a75e"
+    "CS047_01.png": "49eb0792142a29f9cc0d75e75f0e80ac33ec133173f1a0b98701216a5e59962a",
+    "CS047_02.png": "e36230e194e8791f54fe30089e591f6e5e2baa74a1e07e53fdab68db806f4ff2",
+    "CS047_03.png": "2bae91ef38ff9b82b2fd6a83222a9f7afbd90ef3601c6fefd663c133eb1d77b2",
+    "CS047_04.png": "fb3fca803467e0211a73d9e136e4ce114b6570b00e2de1f5f0695c4b03b9f123"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "f0930ad107eff82634bb5ce1d70d2129df7db8f6a951ced344a05236ad9e7f44",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "ec447f9ad50412118e705c8076bf010839c129a58cdca499c1d6c5afa6f055c3",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "Composiciones revisadas; retículas exactas, claves, flechas de cifrado/descifrado y cuadrados sucesivos; las cuatro láminas legibles. Corrección de etiquetas pública/privada, condición de φ y erratas del inverso en material de referencia.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

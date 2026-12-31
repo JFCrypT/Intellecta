@@ -2,7 +2,7 @@
   "cycle": "MD14",
   "episodes": {
     "EP139": {
-      "video_sha256": "306f69216de50bcc4d0055c853afdaccb1db25a8492b85af072873e000e0d187",
+      "video_sha256": "2c702d48e5ea3bf27b46d38a4e21e9d165d37504c5a787121fac077d9743a076",
       "frames": 172,
       "scenes": [
         {
@@ -56,9 +56,9 @@
             137
           ],
           "hashes": [
-            "616f24c665306b443a845c236cbe425515e5b0c91a518ed452d143e17b2a07dd",
-            "02c705c059825529845b5311ca6f34833de123c78c18c609973aff6efea3582b",
-            "78112d7eee240d95f1485846a73c790c3b748b751f7b724ae2869a348cf0ba6f"
+            "2fe8813eee1f19bb7e442066ea486563b732165446b178b3897d4708ee0d62f2",
+            "bfddea72d6d6f539f07a2b0528aba8833f9a68c95b3d7e40fc3b30a5247471c9",
+            "b86216d818caed504969ec5708de789aabde1c8f881905203939a509bb1a6007"
           ]
         },
         {
@@ -162,44 +162,44 @@
       "cover_sha256": "49259e79b38f2720d2ff9b5e8e4ce1039fdfd85832e38ab9ca428e13f7bf25b3"
     },
     "EP141": {
-      "video_sha256": "1705295c7503181394e023ad11f54c3e8f5da0e21f19454b3c3ab1748730932b",
-      "frames": 285,
+      "video_sha256": "1e8a8080233253a509a1350a462ec7e81cfafc9418a4020dabdea64b3f824a04",
+      "frames": 288,
       "scenes": [
         {
           "scene": 1,
           "title": "Comparación de vecinos",
           "frames": [
-            19,
-            50,
-            87
+            16,
+            42,
+            72
           ],
           "hashes": [
-            "b9f457f8746dab361e1f59fd23bf95ecfa7a375ef23c62f154bb3b737c192190",
-            "ab6777bc85410f3c2cb42b0b519f1db35df75205e55999f13d11e70e74f1ec13",
-            "ed5a435ba838c7671e0cb8e24b93538b85256e816864da9f3e61e13db72dbdba"
+            "cde764484a546e80f1b2e77b709664f4222838737ed1364e58d1ea9aa95366e7",
+            "f19f550947a444617abb559be37e27e8e1098d4e89c77b9b512c42c026961829",
+            "67c3ecd84073657ff3fb5d82c2eaea1003dfafe17a48197a4c8aca3098cdaf14"
           ]
         },
         {
           "scene": 2,
           "title": "Bucle interno y externo",
           "frames": [
-            114,
-            142,
-            174
+            101,
+            135,
+            175
           ],
           "hashes": [
-            "1595af99647d8f88f23510431d22ed96070f28ae1f077cc523de84092180320a",
-            "6d22d222805001f6666b399178841f89febb28888f802b4e49cbd5bdbea2602e",
-            "84f6eece02e25c3ac02aeae411ec409e8fabf52ad801e384aebcc79a5999761f"
+            "6616717c2926089e37410dc0cbe7447a812900cbd379d24b6b860918b62a94ba",
+            "4c30a277e7e09e802792aea726bb6d15195109f5e999b8d12e506002644215e1",
+            "3c923debcf2159f67f6dfcaf433ae72db158def6c1b4ad3e7e29b84fac0a9606"
           ]
         },
         {
           "scene": 3,
           "title": "Contar operaciones",
           "frames": [
-            190,
-            202,
-            215
+            193,
+            205,
+            218
           ],
           "hashes": [
             "af1fa2ed2f260e1371b13dbf1de85eb47264cbf44778bd48abdb64fcddef8901",
@@ -211,9 +211,9 @@
           "scene": 4,
           "title": "Solución exacta",
           "frames": [
-            226,
-            236,
-            249
+            229,
+            239,
+            252
           ],
           "hashes": [
             "483af10905670f7bd6ec7d9934a7f9b59d499751e8bdda5bfe4d3d39ae3f4f65",
@@ -225,9 +225,9 @@
           "scene": 5,
           "title": "Intercambios y mejora",
           "frames": [
-            259,
-            269,
-            282
+            262,
+            272,
+            285
           ],
           "hashes": [
             "1c7f29b02af231a866a012cb577dd38e6dabc9c8b1e9e3d51a1ea5fb2bf34a1d",
@@ -243,16 +243,15 @@
     }
   },
   "cheat": {
-    "CS050_01.png": "2759a658d4ffba7ec81d774745ebe500630d07c61c002ddfd0703773d98eccb1",
-    "CS050_02.png": "315fed07efc67a8cde4740f88ff96ea660455c4d103d0629d93d4d7f2d77dc8a",
-    "CS050_03.png": "dd02c1526d66f9df4a25fdfb1e25cce200ef2570a6f73c561725fe4a773fe1d3",
-    "CS050_04.png": "819b5cbca89dae59ab61b632ad5fb5892a775a5d26581924b476136f1e634df6"
+    "CS050_01.png": "8914c905ba6d4602bef323755229f996c5ab71537df7ae57cf5c9741014ff890",
+    "CS050_02.png": "cab56162fe107d4465520c7ed66d0340a889e352bafc8c42c77804539625a190",
+    "CS050_03.png": "384a5f83a4cc1da75f9a6a3cb2121bc05f7a20ff0ab88a89ff0a8c2c0add4781",
+    "CS050_04.png": "c9ed919e47ee9823338fc2c581c20e6343719d8b52ab82458afc75248140883c"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "d9f25a30d8afbb6b68a3b3cbbf3dba2015e129103a70da04f58115f1992c6e65",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "a44eb2037ec8b6b42b9ba30be2d108aef0206bf695c490d31e93ef9404a1461e",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "Montaje corregido después de cambiar navegación de barras; fotogramas exactos de log actualizado, índices de comparaciones 1…6; gráficos de sucesión, cobweb, saldo y ordenación completos.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

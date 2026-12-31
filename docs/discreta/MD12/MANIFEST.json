@@ -257,16 +257,15 @@
     }
   },
   "cheat": {
-    "CS048_01.png": "5abf0b36a4a485f4837c36e418fcfadca9dbe49fd11b75a91a593c7d8592da91",
-    "CS048_02.png": "a6a68a61ea1d8e29c890b2e2b7e416c020359648455bff933f0408949cd708da",
-    "CS048_03.png": "b291de42e8ba7b240581ed1b2aa6601539b07a315d96e7d212e9955e485c2adb",
-    "CS048_04.png": "3dafa7dc7c15e9876bae6c1ec6ca790cdbf83e0e1c3054ad3b82eef1f51bd757"
+    "CS048_01.png": "650be0beb0988c8ef324f888dccf4b3721f1fa139e2ce68c0d0a973a6f3e4918",
+    "CS048_02.png": "edda7c828af40a61800417339d16c23b6b0953abcf368610a95227c05fe4f33f",
+    "CS048_03.png": "cd148570ca636e99bca7cc6c582d75c700b1bdc4580995bfc43c471a48971b69",
+    "CS048_04.png": "705c1c55c385f8cce425e6aadff80f02efaaf3cf9301a9cf3a329f0f2d7c9f68"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "78ca47cea60107b835595d8bf8937a1939ec76e79bfe92b466abb50821ce29c5",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "1e3c8dc53b148434dd1e79dec5aa1b1c6d7a4362bda9518bc644e9dff8ade2ff",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "Montaje de 16 escenas, 3 portadas y 4 placas CS; AES, XOR, ciclo LFSR y autocorrelación legibles. Desplazamiento corregido a una fila diferenciada; QA de fotogramas reales.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

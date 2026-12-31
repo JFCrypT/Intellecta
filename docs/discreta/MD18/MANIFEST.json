@@ -243,16 +243,15 @@
     }
   },
   "cheat": {
-    "CS054_01.png": "5c3ba1b5023623e9d5e03872eda0d0a554788ad5a77e780444ea37c899484129",
-    "CS054_02.png": "d245758f00a9eec75804126ec0848c115b6d914d0915d8fc7ea251519213ec36",
-    "CS054_03.png": "3cbb3afb55b075007682e23fc44d133b2154920b1b0b98cb3c3212f15d4375d5",
-    "CS054_04.png": "4751818deed3ab1f46537997440b380899c12e60ae4ec7080ebe375828113ed1"
+    "CS054_01.png": "eaa5d4afaa6ffb51fa003f6b8abec6766d4399840b708505d4fc5dbb2bb77117",
+    "CS054_02.png": "379e755f86d92ec745c9ecb54080c1161b58e1abf3e4a1a93763722c0202f0ba",
+    "CS054_03.png": "88a97192d0bf97b951d069a53b1e597dec4fe9d6adc25dcca82f51f0253b2119",
+    "CS054_04.png": "09e3828ee45ded519778e0a2a1b19828853df85e5decbea18eeaa98e0e54c913"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "e256e257ed008ba54f2beddff3f5ad512b3ed6fed98c583ce8ab7d01c3f06822",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "de2e27c180fe20312d81c16f5885cd9464c0391e020816190889a39877d82a7e",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "Montaje 15 escenas y cuatro placas; recorridos AFD y AFN, estados activos exactos, tabla de subconjuntos y salidas 1101/01101 verificados y legibles.",
-    "caution": "Final audiovisual QA pending explicit approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

@@ -82,77 +82,77 @@
       "cover_sha256": "e0651c11c7b9f0c849083b9fe6eac243442a6d64787e0d6168a1850690ba2f06"
     },
     "EP110": {
-      "video_sha256": "d75f4457f1a470b4d78058466eb7e10ea15bcb0b3e3087fb27ffcf7a2c6b3437",
-      "frames": 466,
+      "video_sha256": "4a7d1ef83c6ba69d0c511dda8f406b3830398362e95c6eec4ebcfc8acc59ce85",
+      "frames": 261,
       "scenes": [
         {
           "scene": 1,
           "title": "Inicializar distancias",
           "frames": [
-            12,
-            30,
-            52
+            6,
+            15,
+            26
           ],
           "hashes": [
-            "28034dda7a5aa4e9d2eba8b4d6676ad0b1779772f11fbe0fa023482ee8304949",
-            "a74b48bdb5163614dbae73add2543fba382bbe370d127f062b5ee5332f73e019",
-            "52f14e297c2bd16dc04c14d846f5fc59f4db7bcdf8d4cc8e82ed6ed5dfc1ed8e"
+            "2e9200bdad93cee52ed4b22d182966ac3c8c5a8d41186e0d64357436aedc891c",
+            "32d083e46173b835fdfd0772575b7b63a13cd129ccf7faf90f95077bdb70abf9",
+            "1c8ec084b3c7f947b53bcb2aea37d49cb853c6a310a2761091323e83ed630087"
           ]
         },
         {
           "scene": 2,
           "title": "Relajación",
           "frames": [
-            74,
-            101,
-            132
+            41,
+            60,
+            82
           ],
           "hashes": [
-            "2c1836ac0c9026fc0de401b63fc1cf6a76cf4a551b0fea992dbcc1523d5e9dc7",
-            "00b93138630c3143464b936c902edb648ae8cf910772798ddd9761c0baf37b12",
-            "ba963b785c5b9de3df83c0f99c6cec240af3436bb813226d057a2091c2528d65"
+            "b1fe9e95639a30e5b4d5365ad324f452f51839c77b0a666a2b0a2ff6951763d1",
+            "20133d5cc8a303c36853d7b5cf4908840f67482afa9894abd19ce06eda1caa63",
+            "2e6efb50514c22526b1d7b5c6eb437865f83ec3527d2698980c4bc4beba3b3eb"
           ]
         },
         {
           "scene": 3,
           "title": "Una mejora real",
           "frames": [
-            159,
-            190,
-            227
+            103,
+            126,
+            155
           ],
           "hashes": [
-            "d4acb03c4e72fae4a7e7cf8338e26d90a76155c24d845e49b9b0a7d284aede53",
-            "825ecd6697b3d24cc40a58a4aee8b4ebb64233e1c802978fb334b6a854c7e5e5",
-            "a2616da0e311b63f35f32630a3be6bd1e81fa58f9e4a258c985cc343a9331c3b"
+            "e8fd84cb1ae5f17b7a8c0d8a9d3224dd0024f873182bd66c90767006200783f8",
+            "62d117f613440005009f18912155e7398bc6782d65d42a15db54f7485d628ab9",
+            "53ae775600ca9ba5a5e444f0f3782d8b6f2ad15bb76cd44ac55c2af1d877935b"
           ]
         },
         {
           "scene": 4,
           "title": "El algoritmo sigue",
           "frames": [
-            259,
-            295,
-            338
+            176,
+            198,
+            225
           ],
           "hashes": [
-            "ca5b2d6360ca788e23d3428724784b7ec0a7579ada2317e8f463c22b77890b06",
-            "72a82bc20786f4bb65522c529fb0e9a8f104315643629db1fae91255b75d3358",
-            "2cc149d1db47064015140fb428f0a0f9d65279cb42feca13dd3597577ffa596b"
+            "e168cdfa778a5bea7087b5a3cd78b76ebd7ecc50776f712d8d7f84914568e6fa",
+            "af5a32b3387e6f8a1d767b75a471441b8929e7f9ec838fbbcbd0672af62fd928",
+            "369baaedcd1b53c3ff9411eadfc87901030ca693d1ac8f963afa1dbb185c7562"
           ]
         },
         {
           "scene": 5,
           "title": "Distancias mínimas",
           "frames": [
-            372,
-            410,
-            454
+            238,
+            247,
+            258
           ],
           "hashes": [
-            "60125fa52dd28503943ffa9a41fc09c29674629a616dab03ce5c6558283810a7",
-            "cd36944c0dd5603ee19d231cf3b8d81a5b2b0b1d0863a7f74338201cdf1552ba",
-            "cb8b2eb6a2d35883d2e3310ba94f6f499ec2b2376032c65883adc1bb6dabe3e3"
+            "8d27adb09fc7ba7ddfbd86f02d860792ece8ca5c5c29b8016e3a708742e0a250",
+            "4791ba049513dabcbcf23c8a674b425bbd812e515f84c0fe706cdeccbeda5da6",
+            "59513c2966f498d66a7d01e0836abd1309fa2d43cef6c3c00300c6f99ce0a14b"
           ]
         }
       ],
@@ -162,44 +162,44 @@
       "cover_sha256": "79393db12d148c965c8be23623d1591dd18acc9b0d82c9b7dda9209e202d5b4d"
     },
     "EP111": {
-      "video_sha256": "2e771151a0c6d7fde063c61ae47cd2790c06acd912fa8d3ff40af48b0c7919b3",
-      "frames": 366,
+      "video_sha256": "4bc80210b30a97fdba72d744acaca17fbe055c0087d8e2a227cc1c88fee40cf5",
+      "frames": 460,
       "scenes": [
         {
           "scene": 1,
           "title": "Distancias y predecesores",
           "frames": [
-            19,
-            48,
-            84
+            25,
+            66,
+            113
           ],
           "hashes": [
-            "e4c582d27c2ecf4fe60dc3843b9eb6db316f9773c1407deef61c084129153ded",
-            "146f63c91517d5ad72c07120fcf3e15f9d3bfa743db0f27b761f11414fd4a444",
-            "c9c09ac8d680877730fa82666c1e249b49e11eafce0fa0c44e7afd0c90bbdbc1"
+            "158e5af651bc567b21e926dc6dac7e7dce2d367200cc489d23bb510e2b8efa75",
+            "e05ba6633f44fd5808e4c84d13d0d610df4afbb921727f048d67197841c45434",
+            "9b4a271d83a5a6d88672e99b7fc001e69514d00cb74fa7ed0bf4c7c7a3d9ba06"
           ]
         },
         {
           "scene": 2,
           "title": "Seguimos E hacia atrás",
           "frames": [
-            103,
-            118,
-            136
+            136,
+            151,
+            169
           ],
           "hashes": [
-            "49de7cf73dabcc0940dfe088daf5072dd6805b92066ff1940f066e7c88a81cbf",
-            "df085bc86b3d42cfd8353fc76af140f3c6221c80fa88b0c95cb98a13e7e4798c",
-            "e996f6ca82cf7018417229be7e7a262cfe0b756b27ed95b6231678917f0ee3d9"
+            "60b905c86a0ae5e71a4ab61ef69dbe1295908e74434fe1fe684f15f5b0762e7f",
+            "a42043c875caac3053d87e71b524c943d6d4c61c28a47ecad1557d254b59375f",
+            "62ab0c5fa567e320a1942c52da52da38fa96720a874cc2e1babbf437f411c8d0"
           ]
         },
         {
           "scene": 3,
           "title": "Invertimos la secuencia",
           "frames": [
-            151,
-            166,
-            184
+            184,
+            199,
+            217
           ],
           "hashes": [
             "a70d8ceb7609f5cca2d20c6f33a192e781b34d9751f48a68cf2382cb74895766",
@@ -211,9 +211,9 @@
           "scene": 4,
           "title": "Comprobación del camino",
           "frames": [
-            201,
-            220,
-            243
+            234,
+            253,
+            276
           ],
           "hashes": [
             "94d2c8cfa6be057ffc364d6ada7c0cff15cbbf10eb947be4b5f4613b2b874b14",
@@ -225,14 +225,14 @@
           "scene": 5,
           "title": "No confundir con árbol mínimo",
           "frames": [
-            272,
-            310,
-            354
+            318,
+            375,
+            442
           ],
           "hashes": [
-            "35487d615b208875bc1394bbf7bd8271d3e73e08fb4bccb84f2234530cd54162",
-            "d88305e0d958779c653fe4cb627f682476f36332a2b4e86669e3d764ca273911",
-            "63c3b7bd6a9e73b778bdd58a83042ca82aa025d0a7066dd2906ffd3cbea71fef"
+            "eea2d74a6bc2d63bcc38fd68bf087e9c17b0d593cd04f57ee8a205e4093beace",
+            "15c489b69a8b9e7b3e16c60353f25767d9f8724fd8c4841ef13959957482df18",
+            "a59886f94473a315932b5a25752bcd58cc0cee236d1e6d5edc7a105262d98082"
           ]
         }
       ],
@@ -243,16 +243,15 @@
     }
   },
   "cheat": {
-    "CS040_01.png": "84c07815a862c3f40d82ac12d574e1ae606525d52b005e4a851853dcda446c7f",
-    "CS040_02.png": "3ed83bcc6d3f88bbe36fb8cb894b19842b90958ca52ce2321ceb909831f42ac3",
-    "CS040_03.png": "4ddc251cf14119e3e6d7609937c8e80c03725059083b41816f2b27b1166821f8",
-    "CS040_04.png": "0c8263c732f4d7687a6bcc4461f119ea97da9f2ea92594170c912ffa5288350d"
+    "CS040_01.png": "cb70d1f61c4e54486adf48eba29286c37ec4313b893636a4486e6d416a9f174e",
+    "CS040_02.png": "8744017459f300a6361045cf1fed6408184dd343e5cb1d220c8a73073922f77b",
+    "CS040_03.png": "79ce804d227eb8cb056b0b2d27ca8ab4f9414f53b6541119e99cff0a70edaada",
+    "CS040_04.png": "309fe248c809760cd4d9d7a11044a2114138c09f6634151c8313593321fcb45d"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "18927c8566649b41d0dbb094ebc39f1cdada703ae86ef57362bad13c18ddda77",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "768e8edd121095a2aeebe6e3880dcedcb246dfd6d0d597a6d193572ee6ecec67",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "15 completed scene frames and four cheat sheets, weights and labels, staged relaxations and distances match independent algorithm, actual negative edge counterexample and predecessor traversal.",
-    "caution": "Final audiovisual QA pending approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

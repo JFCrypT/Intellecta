@@ -285,16 +285,15 @@
     }
   },
   "cheat": {
-    "CS037_01.png": "f87c374e7d58949d4bc70fc52ce33f5b1eed0acf46535a7c23d672f1f4c13b47",
-    "CS037_02.png": "c924ec3c74c934febf696d85fdb8bec93299db2885cde4d22ad7265f31b03965",
-    "CS037_03.png": "66ccb23aaeb6e081f8b80dcace0c0edd543cd4f931d4cae9f67dd8a7e5a813aa",
-    "CS037_04.png": "3f73772fc052342fe70e14c54ecd28f7c2972b64cf1f31f6308c890781332e39"
+    "CS037_01.png": "4d3732259a50d9b30aff054c80075869ade4905a1ee1eed91970d83467541b68",
+    "CS037_02.png": "f7d580ac9bb6291a9d43ffd3d1a1724a16ae4336e55cd137cfc2735e47124635",
+    "CS037_03.png": "daa7d07e39bfe32adad598bd6730e24d0d69ec55239decc577f393d10fc72ad5",
+    "CS037_04.png": "8c13781d2cabc3334cd5813e3f6d90a3e528749eed8abe89558307ddcaae7598"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "a1befe75f464755b99ef6673365379770ed111c5e4a313f0656ffd0c04b493bd",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "568cd53a515f403e0a6e212814c54076fe3e4f91abb7e762a8fbd6b9ec2583bf",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "18 scenes final-state contact sheet, critical Euler/Hamilton paths and Q3 3D frames; refined contrast, brand spacing and typography; 4 full static cards checked for bounds",
-    "caution": "Preliminary mute; final audiovisual QA and timing pending after owner approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }

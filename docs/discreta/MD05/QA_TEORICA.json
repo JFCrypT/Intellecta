@@ -20,5 +20,11 @@
     "Curso denomina completo al árbol lleno (m o 0 hijos); no confundir con definiciones de complete binary tree en ingeniería de software.",
     "Balanceado hojas en h,h−1 es convención de clase; no equivale a condición AVL.",
     "BFS/DFS graph order depends adjacency. Complexity excludes sorting."
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "BFS con cola FIFO y orden alfabético; DFS con pila recursiva, retrocesos y cursor sobre aristas. Pre/in/postorden resaltan procesamiento, no solo visitas.",
+    "source": "Lehman, Leighton, Meyer, Mathematics for Computer Science, simple graphs https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf#page=427",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }

@@ -17,24 +17,26 @@ def steps(s,rows,subtitle=None):
     s.wait(.4)
 def euclid_rect(s,a,b):
     assert a>=b>0
-    orig_a,orig_b=a,b
-    # Actual cutting of a rectangle into maximal equal squares. Rescale each remainder board to fit.
-    old=None
-    while b:
-        q,r=divmod(a,b);scale=min(6.0/a,3.8/b);x=-a*scale/2;y=-b*scale/2+.45
-        frame=Rectangle(width=a*scale,height=b*scale,stroke_color=WHITE,stroke_width=3).move_to([0,.45,0])
-        title=label(f'{a} = {q}·{b} + {r}',0,3.15,33,CYAN)
-        board=VGroup(title,frame)
-        if old:s.play(FadeOut(old),FadeIn(board),run_time=.42)
-        else:s.play(Create(frame),FadeIn(title),run_time=.6)
-        for i in range(q):
-            square=Square(side_length=b*scale,fill_color=CYAN,fill_opacity=.25,stroke_color=CYAN,stroke_width=3).move_to([x+(i+.5)*b*scale,y+b*scale/2,0])
-            board.add(square);s.play(DrawBorderThenFill(square),run_time=.34)
+    oa,ob=a,b;scale=min(6.4/a,4.0/b);x=-a*scale/2;y=-b*scale/2+.25
+    width,height=a,b;frame=Rectangle(width=a*scale,height=b*scale,color=WHITE,stroke_width=3).move_to([0,.25,0])
+    title=label(f'{a} × {b}',0,3.15,32,CYAN);s.play(Create(frame),FadeIn(title),run_time=.55)
+    remainder=None;counts=[];i=0
+    while width and height:
+        major=max(width,height);minor=min(width,height);q,r=divmod(major,minor);counts.append((major,minor,q,r))
+        s.play(Transform(title,label(f'{major} = {q}·{minor} + {r}',0,3.15,32,CYAN)),run_time=.35)
+        if remainder:s.play(FadeOut(remainder),run_time=.15)
+        for j in range(q):
+            xx=x+minor*scale/2 if width<height else x+(j+.5)*minor*scale
+            yy=y+minor*scale/2 if width>=height else y+(j+.5)*minor*scale
+            sq=Square(side_length=minor*scale,fill_color=CYAN if i%2==0 else AMBER,fill_opacity=.23,stroke_color=CYAN if i%2==0 else AMBER,stroke_width=3).move_to([xx,yy,0])
+            t=label(minor,xx,yy,24 if minor<20 else 34,WHITE,max(.35,minor*scale*.7))
+            s.play(DrawBorderThenFill(sq),FadeIn(t),run_time=.55)
+        if width>=height:x+=q*minor*scale;width=r
+        else:y+=q*minor*scale;height=r
         if r:
-            rem=Rectangle(width=r*scale,height=b*scale,fill_color=AMBER,fill_opacity=.35,stroke_color=AMBER,stroke_width=3).move_to([x+(q*b+r/2)*scale,y+b*scale/2,0]);board.add(rem);s.play(FadeIn(rem),run_time=.35)
-        note=label(f'Resto: {r}',0,-2.8,29,AMBER);board.add(note);s.play(FadeIn(note),run_time=.28);s.wait(.3)
-        old=board;a,b=b,r
-    s.play(FadeIn(label(f'MCD({orig_a},{orig_b})={a}',0,-3.52,30,AMBER)),run_time=.4);s.wait(.35)
+            remainder=Rectangle(width=width*scale,height=height*scale,fill_color=ROSE,fill_opacity=.20,stroke_color=ROSE,stroke_width=4).move_to([x+width*scale/2,y+height*scale/2,0]);s.play(FadeIn(remainder),run_time=.4)
+        result=label(f'Resto: {r}',0,-2.64,29,AMBER);s.play(FadeIn(result),run_time=.30);s.wait(.30);s.remove(result);i+=1
+    s.add(label('MCD = lado del último cuadrado = '+str(counts[-1][1]),0,-3.45,28,AMBER));s.wait(.65)
 def divisors_array(s,n,d):
     assert n%d==0
     q=n//d;sz=min(.55,6.6/d,4.2/q);g=VGroup()
