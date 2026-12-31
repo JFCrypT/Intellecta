@@ -1,0 +1,29 @@
+[
+  {
+    "file": "EP035_Tres_cuerpos_preliminar.mp4",
+    "sha256": "ef5e40bdcaeb0202d218af81492ea499be543884ddb0ba14731c0c048a1acbd1",
+    "bytes": 618943,
+    "duration_s": 24.375,
+    "frames": 585,
+    "format": "H264 540x960 24fps silent",
+    "full_decode": "PASS"
+  },
+  {
+    "file": "EP054_Autovalores_preliminar.mp4",
+    "sha256": "8f3502e40aeafc5ecbd0312d36f17b55bf7d1dbb1469e933f7b222f6ce50ac18",
+    "bytes": 842472,
+    "duration_s": 25.875,
+    "frames": 621,
+    "format": "H264 540x960 24fps silent",
+    "full_decode": "PASS"
+  },
+  {
+    "file": "EP110_Dijkstra_catedra_preliminar.mp4",
+    "sha256": "f06ac32a92c8f3a082b6ad71d7298b36780054f37f8da815b380d13d67a9df50",
+    "bytes": 2531371,
+    "duration_s": 30.416667,
+    "frames": 730,
+    "format": "H264 540x960 24fps silent",
+    "full_decode": "PASS"
+  }
+]

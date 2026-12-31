@@ -70,3 +70,9 @@ secrets/
 *.pth
 *.zip
 /assets/vortice_openai.png
+
+# Pilotos editoriales v2: datos regenerables y render privado
+/src/editorial/pilotos_v2/**/trajectories.npz
+/src/editorial/pilotos_v2/media*/
+/src/editorial/pilotos_v2/*.png
+/src/editorial/pilotos_v2/*.jpg

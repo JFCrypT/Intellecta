@@ -1,0 +1,25 @@
+{
+  "sha256": "ef5e40bdcaeb0202d218af81492ea499be543884ddb0ba14731c0c048a1acbd1",
+  "bytes": 618943,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "24/1",
+        "nb_frames": "585"
+      }
+    ],
+    "format": {
+      "duration": "24.375000",
+      "size": "618943"
+    }
+  },
+  "decoded_all_frames": "PASS",
+  "source": "Manim CE 0.19.0 native 3D Cairo",
+  "visual_inspection": "24 frames at approximately 1 s intervals in contact sheet, plus full resolution critical openings/transition/eq frames at 0.0, 2.4, 13.5 s; no glyph squares or clipping, actual 3D floor/z lines"
+}
