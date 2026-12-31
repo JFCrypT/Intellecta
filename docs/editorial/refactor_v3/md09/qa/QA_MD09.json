@@ -1,0 +1,189 @@
+{
+  "status": "PASS theory and media",
+  "source": {
+    "zip": "705dcc678600a88f8b3d881aec4adb088bd58047b1f3518cb7017cb05cc98314",
+    "course_sha": "784f05562e373dcbd956d576192124a13aa7bf7d2847f1646c67d3a9d423b1fe",
+    "course_pages": "5–16 structures, 19–25 residues and inverses, 38–41 congruences, 45–61 linear equations, 63–69 CRT",
+    "scope": "exact class examples 79≡3 mod4; inverse 8 mod11; 8x≡12 mod28; 5x≡2 mod10; four-modulus CRT 62. Original checkpoint smaller examples also retained. No institutional/person data in visuals.",
+    "corrections": "General ring without zero divisors is not automatically division ring (class p17); no security guarantee from absence of zero divisors. CRT p68 typographical divisor 27 corrected to 3; exact residues unchanged."
+  },
+  "references": [
+    "MIT Goemans https://math.mit.edu/~goemans/18310S15/modarithm-algebra-notes.pdf",
+    "MIT Mathematics for Computer Science 2015 chapter 8 https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf",
+    "MIT 6.1200J modular arithmetic https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/mit6_1200j_s24_lec09.pdf"
+  ],
+  "checks": {
+    "ring_axioms_triples": 216224,
+    "generator_Z11": [
+      1,
+      2,
+      4,
+      8,
+      5,
+      10,
+      9,
+      7,
+      3,
+      6,
+      1
+    ],
+    "linear_equations_exhaustive": 22139,
+    "course_linear": {
+      "reduced": "2x ≡ 3 mod 7",
+      "sol": [
+        5,
+        12,
+        19,
+        26
+      ],
+      "no_solution": "5x ≡ 2 mod 10"
+    },
+    "CRT_course": {
+      "moduli": [
+        5,
+        2,
+        7,
+        3
+      ],
+      "a": [
+        2,
+        0,
+        -1,
+        2
+      ],
+      "N": 210,
+      "Ni": [
+        42,
+        105,
+        30,
+        70
+      ],
+      "yi": [
+        3,
+        1,
+        4,
+        1
+      ],
+      "terms": [
+        252,
+        0,
+        -120,
+        140
+      ],
+      "candidates_after_filter": [
+        210,
+        42,
+        21,
+        3,
+        1
+      ],
+      "solution": [
+        62
+      ],
+      "residues": [
+        2,
+        0,
+        6,
+        2
+      ]
+    },
+    "general_CRT_exhaustive": 14161
+  },
+  "media": {
+    "EP124.mp4": {
+      "sha": "e9dc067d2bb63ccc126ea036cad431cd62be68b8b91c90553885938d5d2ab818",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "506"
+          }
+        ],
+        "format": {
+          "duration": "21.083333"
+        }
+      },
+      "decode": "PASS"
+    },
+    "EP125.mp4": {
+      "sha": "c0f2f69934f765938edd414b01d276a96e5b7bb601639c415a918f10b3d0b55f",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "511"
+          }
+        ],
+        "format": {
+          "duration": "21.291667"
+        }
+      },
+      "decode": "PASS"
+    },
+    "EP126.mp4": {
+      "sha": "da69ce4450b3040deea280c20bd0a45a29f98c1410515666788f4ffa60d10cee",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "564"
+          }
+        ],
+        "format": {
+          "duration": "23.500000"
+        }
+      },
+      "decode": "PASS"
+    },
+    "CS045_01.png": {
+      "sha": "48f599e7f79df437d9f52cfa9c015d685dcc6ffb6d4e0a79bffe1c5b639d5149",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS045_02.png": {
+      "sha": "367a16d07f0493cea95bf87fc6900f6458b79c43e4e36f5a9a152cc1c14ea2f4",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS045_03.png": {
+      "sha": "767fb73eeb8fe2c836af0cedb5ed3135ac1e433625d0e1da242faa34f7bc14bf",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS045_04.png": {
+      "sha": "51ffb05c95ff7f47036748dbc267fc04ddc201c8f1580fa2830c6041e114611d",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS045_05.png": {
+      "sha": "b01931119f2770d4afef36d6909e293b5e35c6df9f25b89bfc814bc272fcdf21",
+      "size": [
+        1080,
+        1350
+      ]
+    }
+  }
+}

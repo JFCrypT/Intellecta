@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "assertions": 63,
+  "ODE_max_errors": {
+    "0": 9.485390251029457e-11,
+    "0.25": 4.708011758225439e-12,
+    "0.5": 3.545830296047825e-12,
+    "1": 3.33422178755427e-12,
+    "2": 2.2286616996325392e-12
+  },
+  "t_samples": 12001,
+  "tp": 0.9068996821171089,
+  "Mp_percent": 16.303353482158034,
+  "ts_2pct": 2.0190872434819975,
+  "L1abs": 1.4142135623730951,
+  "L1phase_deg": -135.0,
+  "wc": 1.2328187619393778,
+  "wp": 1.7320508075688776,
+  "PM_deg": 27.14163059537637,
+  "GM_dB": 6.020599913279627,
+  "closed_loop_roots": {
+    "4": [
+      [
+        -2.5874010519681994,
+        0.0
+      ],
+      [
+        -0.2062994740159006,
+        1.374729636998603
+      ],
+      [
+        -0.2062994740159006,
+        -1.374729636998603
+      ]
+    ],
+    "8": [
+      [
+        -3.000000000000001,
+        0.0
+      ],
+      [
+        -8.326672684688674e-17,
+        1.732050807568879
+      ],
+      [
+        -8.326672684688674e-17,
+        -1.732050807568879
+      ]
+    ],
+    "10": [
+      [
+        -3.154434690031887,
+        0.0
+      ],
+      [
+        0.0772173450159416,
+        1.8657951723620636
+      ],
+      [
+        0.0772173450159416,
+        -1.8657951723620636
+      ]
+    ]
+  },
+  "IB": 1e-05,
+  "IC": 0.001,
+  "VCE": 5.0,
+  "gm": 0.038461538461538464,
+  "rpi": 2600.0,
+  "re": 25.74257425742574,
+  "AvEC": -192.30769230769232,
+  "ZiEC": 2592.7514475659445,
+  "AvCB": 192.30769230769232,
+  "AvCC": 0.9749034749034748,
+  "CS015": [
+    {
+      "file": "CS015_01_v3.png",
+      "changed_bg_pixels": 692565,
+      "all_other_pixels_exact": true
+    },
+    {
+      "file": "CS015_02_v3.png",
+      "changed_bg_pixels": 772222,
+      "all_other_pixels_exact": true
+    },
+    {
+      "file": "CS015_03_v3.png",
+      "changed_bg_pixels": 707821,
+      "all_other_pixels_exact": true
+    },
+    {
+      "file": "CS015_04_v3.png",
+      "changed_bg_pixels": 704496,
+      "all_other_pixels_exact": true
+    },
+    {
+      "file": "CS015_05_v3.png",
+      "changed_bg_pixels": 711511,
+      "all_other_pixels_exact": true
+    },
+    {
+      "file": "CS015_06_v3.png",
+      "changed_bg_pixels": 763619,
+      "all_other_pixels_exact": true
+    },
+    {
+      "file": "CS015_07_v3.png",
+      "changed_bg_pixels": 744237,
+      "all_other_pixels_exact": true
+    },
+    {
+      "file": "CS015_08_v3.png",
+      "changed_bg_pixels": 678760,
+      "all_other_pixels_exact": true
+    },
+    {
+      "file": "CS015_09_v3.png",
+      "changed_bg_pixels": 738662,
+      "all_other_pixels_exact": true
+    },
+    {
+      "file": "CS015_10_v3.png",
+      "changed_bg_pixels": 898952,
+      "all_other_pixels_exact": true
+    }
+  ],
+  "nonascii_glyphs_verified": 40
+}

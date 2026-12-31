@@ -1,3 +1,5 @@
+**31/12/2026 12:02 ART:** refactor v3 18/36 ciclos (54 preliminares animados y 18 CS), QA teórica y visual PASS; Robótica aprobada, máster en producción, sin publicación hoy. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md).
+
 **31/12/2026 11:50 ART:** refactor v3 14/36 ciclos (42 preliminares animados, 14 CS), QA teórica y visual PASS; Robótica aprobada y máster en producción. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md). Sin publicar hoy.
 
 **31/12/2026 11:47 ART:** refactor v3 12/36 ciclos (36 preliminares animados, 12 CS) QA teórica/visual PASS, Robótica aprobada y máster en curso. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md). Publicación pausada hoy.
