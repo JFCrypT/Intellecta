@@ -1,0 +1,359 @@
+{
+  "fps": 30,
+  "frames": 2551,
+  "duration_s": 85.03333333333333,
+  "animation_frames": [
+    15,
+    151,
+    14,
+    109,
+    192,
+    101,
+    148,
+    162,
+    139,
+    54,
+    196,
+    49,
+    173,
+    122,
+    116,
+    107,
+    23,
+    146,
+    23,
+    159,
+    20,
+    128,
+    20,
+    184
+  ],
+  "cues": [
+    {
+      "cue": 1,
+      "scene": 1,
+      "start": 0.0,
+      "end": 6.0,
+      "audio_duration_s": 5.76,
+      "frames": 180,
+      "voice_gain_db": -3.2004008418449867,
+      "spoken": "Imaginá enviar un paquete a Marte y esperar casi cuarenta y cinco minutos para confirmar que llegó.",
+      "visible": "Imaginá enviar un paquete a Marte y esperar casi 45 minutos para confirmar que llegó."
+    },
+    {
+      "cue": 2,
+      "scene": 1,
+      "start": 6.0,
+      "end": 9.633333333333333,
+      "audio_duration_s": 3.4,
+      "frames": 109,
+      "voice_gain_db": -2.2190660808392777,
+      "spoken": "¿Por qué el Internet terrestre no funciona igual allá?",
+      "visible": "¿Por qué el Internet terrestre no funciona igual allá?"
+    },
+    {
+      "cue": 3,
+      "scene": 2,
+      "start": 9.633333333333333,
+      "end": 14.2,
+      "audio_duration_s": 4.32,
+      "frames": 137,
+      "voice_gain_db": -2.9453064423323645,
+      "spoken": "La información viaja como máximo a la velocidad de la luz en el vacío.",
+      "visible": "La información viaja como máximo a la velocidad de la luz en el vacío."
+    },
+    {
+      "cue": 4,
+      "scene": 2,
+      "start": 14.2,
+      "end": 19.4,
+      "audio_duration_s": 4.96,
+      "frames": 156,
+      "voice_gain_db": -4.034881464712642,
+      "spoken": "Según la posición orbital, la señal tarda entre tres y veintidós minutos por tramo.",
+      "visible": "Según la posición orbital, la señal tarda entre 3 y 22 minutos por tramo."
+    },
+    {
+      "cue": 5,
+      "scene": 3,
+      "start": 19.4,
+      "end": 24.333333333333332,
+      "audio_duration_s": 4.7,
+      "frames": 148,
+      "voice_gain_db": -1.6079019577182765,
+      "spoken": "Te ce pe establece una conexión con tres mensajes: sin, sin ac, y ac.",
+      "visible": "TCP establece una conexión con tres mensajes: SYN, SYN-ACK y ACK."
+    },
+    {
+      "cue": 6,
+      "scene": 3,
+      "start": 24.333333333333332,
+      "end": 29.733333333333334,
+      "audio_duration_s": 5.18,
+      "frames": 162,
+      "voice_gain_db": -2.17923498467869,
+      "spoken": "Si un tramo tarda dieciocho minutos, la Tierra recibe el segundo mensaje a los treinta y seis.",
+      "visible": "Si un tramo tarda 18 minutos, la Tierra recibe el SYN-ACK a los 36."
+    },
+    {
+      "cue": 7,
+      "scene": 3,
+      "start": 29.733333333333334,
+      "end": 36.166666666666664,
+      "audio_duration_s": 6.2,
+      "frames": 193,
+      "voice_gain_db": -1.1176018227083822,
+      "spoken": "Marte recibe el último ac a los cincuenta y cuatro. Eso sin pérdidas ni procesamiento.",
+      "visible": "Marte recibe el último ACK a los 54. Eso sin pérdidas ni procesamiento."
+    },
+    {
+      "cue": 8,
+      "scene": 4,
+      "start": 36.166666666666664,
+      "end": 38.166666666666664,
+      "audio_duration_s": 1.76,
+      "frames": 60,
+      "voice_gain_db": -4.191519999061495,
+      "spoken": "Y la distancia no es lo peor.",
+      "visible": "Y la distancia no es lo peor."
+    },
+    {
+      "cue": 9,
+      "scene": 4,
+      "start": 38.166666666666664,
+      "end": 44.333333333333336,
+      "audio_duration_s": 5.92,
+      "frames": 185,
+      "voice_gain_db": -2.2106280696242915,
+      "spoken": "Durante la conjunción solar, el plasma del Sol puede degradar o interrumpir la comunicación.",
+      "visible": "Durante la conjunción solar, el plasma del Sol puede degradar o interrumpir la comunicación."
+    },
+    {
+      "cue": 10,
+      "scene": 4,
+      "start": 44.333333333333336,
+      "end": 50.1,
+      "audio_duration_s": 5.52,
+      "frames": 173,
+      "voice_gain_db": -2.4046044786421334,
+      "spoken": "Los temporizadores, los reintentos y el control de congestión se vuelven problemáticos.",
+      "visible": "Los temporizadores, los reintentos y el control de congestión de TCP se vuelven problemáticos."
+    },
+    {
+      "cue": 11,
+      "scene": 5,
+      "start": 50.1,
+      "end": 54.166666666666664,
+      "audio_duration_s": 3.5,
+      "frames": 122,
+      "voice_gain_db": -2.0845612145187196,
+      "spoken": "Aunque aumentes el ancho de banda, no reducís la propagación.",
+      "visible": "Aunque aumentes el ancho de banda, no reducís el retardo de propagación."
+    },
+    {
+      "cue": 12,
+      "scene": 5,
+      "start": 54.166666666666664,
+      "end": 58.03333333333333,
+      "audio_duration_s": 3.64,
+      "frames": 116,
+      "voice_gain_db": -4.2880298130884125,
+      "spoken": "Con un megabit por segundo y treinta y seis minutos de ida y vuelta,",
+      "visible": "Con 1 Mbit/s y 36 minutos de ida y vuelta,"
+    },
+    {
+      "cue": 13,
+      "scene": 5,
+      "start": 58.03333333333333,
+      "end": 61.6,
+      "audio_duration_s": 3.34,
+      "frames": 107,
+      "voice_gain_db": -4.720072276738158,
+      "spoken": "El producto equivale a doscientos setenta millones de bytes.",
+      "visible": "BDP = 270 millones de bytes = 270 MB."
+    },
+    {
+      "cue": 14,
+      "scene": 6,
+      "start": 61.6,
+      "end": 66.73333333333333,
+      "audio_duration_s": 4.9,
+      "frames": 154,
+      "voice_gain_db": -3.211103838612814,
+      "spoken": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones: de te ene.",
+      "visible": "Por eso NASA desarrolla redes tolerantes a retrasos e interrupciones: DTN."
+    },
+    {
+      "cue": 15,
+      "scene": 6,
+      "start": 66.73333333333333,
+      "end": 71.73333333333333,
+      "audio_duration_s": 4.76,
+      "frames": 150,
+      "voice_gain_db": -3.2736046088155684,
+      "spoken": "Un nodo puede almacenar un bándel hasta que haya otro contacto y reenviarlo.",
+      "visible": "Un nodo puede almacenar un bundle hasta que haya otro contacto y reenviarlo."
+    },
+    {
+      "cue": 16,
+      "scene": 6,
+      "start": 71.73333333333333,
+      "end": 76.23333333333333,
+      "audio_duration_s": 4.28,
+      "frames": 135,
+      "voice_gain_db": -2.711828359396703,
+      "spoken": "Mirá cómo un repetidor orbital conserva los datos y los transmite después.",
+      "visible": "Mirá cómo un repetidor orbital conserva los datos y los transmite después."
+    },
+    {
+      "cue": 17,
+      "scene": 6,
+      "start": 76.23333333333333,
+      "end": 81.56666666666666,
+      "audio_duration_s": 5.1,
+      "frames": 160,
+      "voice_gain_db": -2.94739743191293,
+      "spoken": "Te ce pe e i pe no están prohibidos en Marte: pueden servir en enlaces adecuados.",
+      "visible": "TCP e IP no están prohibidos en Marte: pueden servir en enlaces adecuados."
+    },
+    {
+      "cue": 18,
+      "scene": 6,
+      "start": 81.56666666666666,
+      "end": 85.03333333333333,
+      "audio_duration_s": 3.22,
+      "frames": 104,
+      "voice_gain_db": -4.386775233892539,
+      "spoken": "Lo que cambia es la arquitectura para conectar planetas.",
+      "visible": "Lo que cambia es la arquitectura para conectar planetas."
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 5.285714285714286,
+      "text": "Imaginá enviar un paquete a Marte y\\Nesperar casi 45 minutos para confirmar",
+      "cps": 14.0
+    },
+    {
+      "start": 5.285714285714286,
+      "end": 6.0,
+      "text": "que llegó.",
+      "cps": 13.999999999999998
+    },
+    {
+      "start": 6.0,
+      "end": 9.633333333333333,
+      "text": "¿Por qué el Internet terrestre no\\Nfunciona igual allá?",
+      "cps": 14.86238532110092
+    },
+    {
+      "start": 9.633333333333333,
+      "end": 14.2,
+      "text": "La información viaja como máximo a la\\Nvelocidad de la luz en el vacío.",
+      "cps": 15.328467153284672
+    },
+    {
+      "start": 14.2,
+      "end": 19.4,
+      "text": "Según la posición orbital, la señal\\Ntarda entre 3 y 22 minutos por tramo.",
+      "cps": 14.03846153846154
+    },
+    {
+      "start": 19.4,
+      "end": 24.333333333333332,
+      "text": "TCP establece una conexión con tres\\Nmensajes: SYN, SYN-ACK y ACK.",
+      "cps": 13.175675675675675
+    },
+    {
+      "start": 24.333333333333332,
+      "end": 29.733333333333334,
+      "text": "Si un tramo tarda 18 minutos, la Tierra\\Nrecibe el SYN-ACK a los 36.",
+      "cps": 12.407407407407403
+    },
+    {
+      "start": 29.733333333333334,
+      "end": 36.166666666666664,
+      "text": "Marte recibe el último ACK a los 54. Eso\\Nsin pérdidas ni procesamiento.",
+      "cps": 11.036269430051819
+    },
+    {
+      "start": 36.166666666666664,
+      "end": 38.166666666666664,
+      "text": "Y la distancia no es lo peor.",
+      "cps": 14.5
+    },
+    {
+      "start": 38.166666666666664,
+      "end": 43.24908424908425,
+      "text": "Durante la conjunción solar, el plasma\\Ndel Sol puede degradar o interrumpir",
+      "cps": 14.756756756756753
+    },
+    {
+      "start": 43.24908424908425,
+      "end": 44.333333333333336,
+      "text": "la comunicación.",
+      "cps": 14.756756756756712
+    },
+    {
+      "start": 44.333333333333336,
+      "end": 48.73584229390681,
+      "text": "Los temporizadores, los reintentos y el\\Ncontrol de congestión de TCP se",
+      "cps": 16.127167630057798
+    },
+    {
+      "start": 48.73584229390681,
+      "end": 50.1,
+      "text": "vuelven problemáticos.",
+      "cps": 16.127167630057826
+    },
+    {
+      "start": 50.1,
+      "end": 54.166666666666664,
+      "text": "Aunque aumentes el ancho de banda, no\\Nreducís el retardo de propagación.",
+      "cps": 17.704918032786903
+    },
+    {
+      "start": 54.166666666666664,
+      "end": 58.03333333333333,
+      "text": "Con 1 Mbit/s y 36 minutos de ida y\\Nvuelta,",
+      "cps": 10.86206896551724
+    },
+    {
+      "start": 58.03333333333333,
+      "end": 61.6,
+      "text": "BDP = 270 millones de bytes = 270 MB.",
+      "cps": 10.373831775700925
+    },
+    {
+      "start": 61.6,
+      "end": 66.73333333333333,
+      "text": "Por eso NASA desarrolla redes tolerantes\\Na retrasos e interrupciones: DTN.",
+      "cps": 14.415584415584417
+    },
+    {
+      "start": 66.73333333333333,
+      "end": 71.73333333333333,
+      "text": "Un nodo puede almacenar un bundle hasta\\Nque haya otro contacto y reenviarlo.",
+      "cps": 15.2
+    },
+    {
+      "start": 71.73333333333333,
+      "end": 76.23333333333333,
+      "text": "Mirá cómo un repetidor orbital conserva\\Nlos datos y los transmite después.",
+      "cps": 16.444444444444443
+    },
+    {
+      "start": 76.23333333333333,
+      "end": 81.56666666666666,
+      "text": "TCP e IP no están prohibidos en Marte:\\Npueden servir en enlaces adecuados.",
+      "cps": 13.875000000000012
+    },
+    {
+      "start": 81.56666666666666,
+      "end": 85.03333333333333,
+      "text": "Lo que cambia es la arquitectura para\\Nconectar planetas.",
+      "cps": 16.153846153846146
+    }
+  ]
+}
