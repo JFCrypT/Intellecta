@@ -1,0 +1,177 @@
+{
+  "results": {
+    "music": {
+      "labels": [
+        "instrumental retro electronic synthwave retrowave music with energetic drum machines and synthesizers",
+        "instrumental modern techno or EDM music",
+        "instrumental slow ambient music with no rhythmic beat",
+        "instrumental acoustic orchestral or classical music",
+        "instrumental hip hop beat",
+        "instrumental guitar rock music",
+        "a song with a singing voice"
+      ],
+      "windows": [
+        {
+          "start_s": 0.0,
+          "margin": 0.25501155853271484,
+          "winner": "instrumental retro electronic synthwave retrowave music with energetic drum machines and synthesizers"
+        },
+        {
+          "start_s": 10.0,
+          "margin": 0.9227657318115234,
+          "winner": "instrumental retro electronic synthwave retrowave music with energetic drum machines and synthesizers"
+        },
+        {
+          "start_s": 20.0,
+          "margin": 0.7551698684692383,
+          "winner": "instrumental retro electronic synthwave retrowave music with energetic drum machines and synthesizers"
+        },
+        {
+          "start_s": 30.0,
+          "margin": 2.2389087677001953,
+          "winner": "instrumental retro electronic synthwave retrowave music with energetic drum machines and synthesizers"
+        },
+        {
+          "start_s": 40.0,
+          "margin": 2.201930046081543,
+          "winner": "instrumental retro electronic synthwave retrowave music with energetic drum machines and synthesizers"
+        },
+        {
+          "start_s": 50.0,
+          "margin": 3.2881860733032227,
+          "winner": "instrumental retro electronic synthwave retrowave music with energetic drum machines and synthesizers"
+        },
+        {
+          "start_s": 60.0,
+          "margin": 2.2434349060058594,
+          "winner": "instrumental retro electronic synthwave retrowave music with energetic drum machines and synthesizers"
+        },
+        {
+          "start_s": 70.0,
+          "margin": 2.8757143020629883,
+          "winner": "instrumental retro electronic synthwave retrowave music with energetic drum machines and synthesizers"
+        },
+        {
+          "start_s": 75.0333,
+          "margin": 1.494969367980957,
+          "winner": "instrumental retro electronic synthwave retrowave music with energetic drum machines and synthesizers"
+        }
+      ]
+    },
+    "voice": {
+      "labels": [
+        "a man speaking alone without music",
+        "a woman speaking alone without music",
+        "a male narrator speaking over electronic instrumental background music",
+        "a female narrator speaking over electronic instrumental background music",
+        "instrumental music without speech",
+        "environmental noise"
+      ],
+      "windows": [
+        {
+          "start_s": 0.0,
+          "margin": 3.7632999420166016,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 10.0,
+          "margin": 3.7452821731567383,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 20.0,
+          "margin": 3.398139715194702,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 30.0,
+          "margin": 3.6591005325317383,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 40.0,
+          "margin": 3.348346471786499,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 50.0,
+          "margin": 3.324983596801758,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 60.0,
+          "margin": 4.380095481872559,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 70.0,
+          "margin": 3.7504384517669678,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 75.0333,
+          "margin": 2.377852201461792,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        }
+      ]
+    },
+    "mix": {
+      "labels": [
+        "a man speaking alone without music",
+        "a woman speaking alone without music",
+        "a male narrator speaking over electronic instrumental background music",
+        "a female narrator speaking over electronic instrumental background music",
+        "instrumental music without speech",
+        "environmental noise"
+      ],
+      "windows": [
+        {
+          "start_s": 0.0,
+          "margin": 4.1494903564453125,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 10.0,
+          "margin": 4.4623799324035645,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 20.0,
+          "margin": 3.8187437057495117,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 30.0,
+          "margin": 3.869129180908203,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 40.0,
+          "margin": 4.379229545593262,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 50.0,
+          "margin": 4.375216007232666,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 60.0,
+          "margin": 4.5028605461120605,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 70.0,
+          "margin": 4.421853542327881,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        },
+        {
+          "start_s": 75.0347,
+          "margin": 3.448853015899658,
+          "winner": "a male narrator speaking over electronic instrumental background music"
+        }
+      ]
+    }
+  },
+  "limitation": "Automated text/audio similarity; cannot certify voice accent, genre or human listening. Rights and phonetic fidelity checked separately."
+}
