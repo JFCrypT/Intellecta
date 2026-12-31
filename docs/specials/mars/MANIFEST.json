@@ -1,0 +1,15 @@
+{
+  "id": "ES001",
+  "version": "preliminar-v1.0",
+  "publication": "not published; requires explicit approval",
+  "format": {
+    "width": 540,
+    "height": 960,
+    "fps": 15,
+    "frames": 388,
+    "seconds": 25.866667,
+    "audio": "none (preliminary)"
+  },
+  "sha256": "9e260b41b91c57db53597b559b46ce61528ad0ed8053036ab4eac00d584db54a",
+  "visual_check": "Decoded MP4 without errors; inspected 13 chronological keyframes; labels and actual geometric 3D orbit/space scene; corrected overlap of handshake labels and BDP heading; final audiovisual QA not yet performed."
+}
