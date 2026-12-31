@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T12:26:00-03:00",
+  "updated_art": "2026-12-31T12:32:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -14,7 +14,7 @@
     "cycles": 36,
     "videos": 108,
     "cheat_sheets": 36,
-    "complete_cycles": 32
+    "complete_cycles": 36
   },
   "publication_31_12": false,
   "cycles": [
@@ -36,10 +36,12 @@
         {
           "id": "EP086",
           "title": "Cinemática inversa",
-          "status": "master_in_progress",
-          "qa": "theory_and_visual_pass",
+          "status": "master_qa_pass",
+          "qa": "theory_visual_audio_sync_pass",
           "approval": "approved_exact_2026-12-31T11:35:37-03:00",
-          "published": false
+          "published": false,
+          "master_sha256": "5b624d9cea3b6a97b758a7f9e966c2b6fdb48b07b6eb95eb35e9968d3ab69d71",
+          "master_ready": true
         },
         {
           "id": "EP087",
@@ -1312,36 +1314,37 @@
         {
           "id": "EP076",
           "title": "LLM vs. agente",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP077",
           "title": "Herramientas y ejecución",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP078",
           "title": "Agentes cooperativos y verificación",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS029",
           "title": "Agentes",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "ee2bc822021c5c1ea40dae8e828143da7b702f2d687b453a73dbc3bb5ab4cf53"
     },
     {
       "order": 34,
@@ -1351,36 +1354,37 @@
         {
           "id": "EP148",
           "title": "Alfabetos, cadenas y operaciones de lenguajes",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP149",
           "title": "Expresiones regulares, concatenación y clausura de Kleene",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP150",
           "title": "Lenguajes regulares y no regulares",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS053",
           "title": "Lenguajes y regex",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "bf0a5de98aad792ee1d72a663126c0752548f82dce6da3e5bc339d088df90ba1"
     },
     {
       "order": 35,
@@ -1390,36 +1394,37 @@
         {
           "id": "EP094",
           "title": "Hashing, salt y Argon2id",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP095",
           "title": "Passkeys y WebAuthn",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP096",
           "title": "PKI, X.509 y TLS 1.3",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS035",
           "title": "Autenticación",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "158c4f16b057168f46536edbe8dff083b878d2a39baf9496e35a20e1613ac7e8"
     },
     {
       "order": 36,
@@ -1429,53 +1434,54 @@
         {
           "id": "EP151",
           "title": "Autómata finito determinista (AFD)",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP152",
           "title": "Autómata finito no determinista (AFN)",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "EP153",
           "title": "Máquinas de Mealy y Moore",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         },
         {
           "id": "CS054",
           "title": "Autómatas finitos",
-          "status": "in_progress",
-          "qa": "pending",
-          "approval": "pending",
+          "status": "preview_complete",
+          "qa": "theory_and_visual_pass",
+          "approval": "not_presented",
           "published": false
         }
-      ]
+      ],
+      "preliminary_checkpoint_sha256": "c9165cb0c4a93f94ab0ee8db4874a08257a7f1b21c46bc110b1c9dbe85f9d2be"
     }
   ],
   "specials": [
     {
       "id": "ES001",
-      "status": "withdrawn_refactor_pending",
-      "publication": "not_authorized"
+      "status": "selected_for_redesign_wait_robotica",
+      "publication": "not_authorized_until_visual_approval_and_final_QA"
     },
     {
       "id": "ES002",
-      "status": "reserved",
-      "publication": "not_authorized"
+      "status": "selected_wait_robotica",
+      "publication": "not_authorized_until_visual_approval_and_final_QA"
     },
     {
       "id": "ES003",
-      "status": "reserved",
-      "publication": "not_authorized"
+      "status": "selected_wait_robotica",
+      "publication": "not_authorized_until_visual_approval_and_final_QA"
     }
   ]
 }

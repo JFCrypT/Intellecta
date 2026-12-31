@@ -1,6 +1,6 @@
 # Especiales Intellecta
 
-**PAUSA VIGENTE 31/12/2026 09:29 ART:** ES001 retirado en ambas redes; Especiales y toda publicación restante suspendidos. Refinar estrategia a partir del análisis de estadísticas propias y videos ajenos de éxito por plataforma; conservar piezas y no producir/publicar antes de nueva instrucción.
+**MANDATO 31/12/2026 12:30 ART:** José seleccionó los tres Especiales ES001–003. Primero cerrar los 36 ciclos de rediseño y Robótica definitiva. Luego producir los tres videos preliminares íntegros Manim, sin voz ni música, con auditoría teórica y visual; presentar juntos en chat y esperar aprobación exacta. Solo después producir los tres másteres con voz, synthwave existente autorizado, subtítulos, QA audiovisual y publicar en espejo. Hoy solamente Especiales; Robótica mañana.
 
 ## Mandato y flujo
 
@@ -10,9 +10,9 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 
 | ID | Título | Estado | Propuesta / QA |
 |---|---|---|---|
-| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Retirado de ambas redes por José 31/12 09:29–09:30 ART; máster y QA privado intactos; revisión de estrategia pendiente | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest final](mars/MANIFEST_FINAL.json), [QA final](mars/QA_FINAL_ES001.json), [recibo](mars/PUBLICACION.json) |
-| ES002 | Paradoja del cumpleaños | Reservado en cola por José 31/12 01:28 ART; no producir hasta expresa selección | Pendiente |
-| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | Reservado por José 31/12 11:11 ART. Nueva explicación visual del ciclo LLM ya publicado (EP070–072/CS027); no forma parte de agentes ni RAG pendientes. No producir ni publicar hasta selección explícita. | Pendiente: conectar tokenización, embeddings, atención, logits y predicción autorregresiva en visualización dinámica bajo el nuevo estándar. |
+| ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | Seleccionado para rediseño 31/12 12:27; retirado previo, máster y QA privado intactos. Espera cierre de Robótica | [Guion](mars/PROPUESTA.md), [QA teórica](mars/QA_TEORICA.json), [manifest final](mars/MANIFEST_FINAL.json), [QA final](mars/QA_FINAL_ES001.json), [recibo](mars/PUBLICACION.json) |
+| ES002 | Paradoja del cumpleaños | Seleccionado 31/12 12:27. Espera cierre de Robótica | Pendiente |
+| ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | Seleccionado 31/12 12:27. Nueva explicación visual del ciclo LLM ya publicado (EP070–072/CS027); no forma parte de agentes ni RAG pendientes. Espera cierre de Robótica. | Pendiente: conectar tokenización, embeddings, atención, logits y predicción autorregresiva en visualización dinámica bajo el nuevo estándar. |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 

@@ -1,0 +1,157 @@
+{
+  "status": "PASS theory and media",
+  "source_provenance": {
+    "expected_outer": "962924004e4763f9a80eec90aaa021b145e9bd96015d224856c040e96f21f74b",
+    "actual_outer": "8e3bb84c08066e094889eda34741a0da58672e8f214fca66fb2a4d4750ed72ff",
+    "outer_mismatch": true,
+    "prior_QA_library_same_bytes": true,
+    "manifest_v2_hash_match": 45,
+    "dossier_20_pages_raster_equal_at_40dpi": true,
+    "repo_APPROVED_EXACT_storyboard_15_scenes": {
+      "EP094": [
+        "Guardar contraseñas sin guardarlas",
+        "Salt: valores distintos por registro",
+        "Argon2id: costo configurable",
+        "Registro en Python",
+        "Verificar sin comparar texto claro"
+      ],
+      "EP095": [
+        "Autenticar con criptografía asimétrica",
+        "Registro de una credencial",
+        "Inicio de sesión: desafío y firma",
+        "Verificación de la aserción",
+        "¿Por qué resiste phishing?"
+      ],
+      "EP096": [
+        "¿Cómo verifica HTTPS un servidor?",
+        "Cadena de confianza X.509",
+        "Handshake: claves compartidas",
+        "Handshake: autenticar y finalizar",
+        "Tres funciones, tres tipos de claves"
+      ]
+    },
+    "repo_CS035_original_hash_matches": 4,
+    "limitation": "15 original flat EP PNG bytes absent; v2 rendered content checked against separate Library dossier and GitHub approved storyboard. Do not claim outer ZIP identical."
+  },
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc9106.html",
+    "https://pages.nist.gov/800-63-4/sp800-63b.html",
+    "https://www.w3.org/TR/2026/REC-webauthn-3-20260825/",
+    "https://www.rfc-editor.org/rfc/rfc5280.html",
+    "https://www.rfc-editor.org/rfc/rfc9525.html",
+    "https://www.rfc-editor.org/rfc/rfc9846.html",
+    "https://cryptography.io/en/latest/hazmat/primitives/key-derivation-functions/"
+  ],
+  "EP094": {
+    "RFC9106_known_answer": true,
+    "PHC": "m=65536,t=3,p=4",
+    "salt_bytes": 16,
+    "tag_bytes": 32,
+    "rejected_wrong": 3,
+    "exact_repo_code_snippets": 2,
+    "cryptography": "50.0.0"
+  },
+  "EP095": {
+    "local_signature": true,
+    "rejected_field_predicates": 7,
+    "rejected_tampered_wrong_key": 2,
+    "scope": "local synthetic checks only, not RP/browser/authenticator ceremony"
+  },
+  "EP096": {
+    "ECDHE_P256_pairs": 24,
+    "shared_secret_bytes": 32,
+    "CertificateVerify_context_rejects": 3,
+    "Finished_HMAC_primitive": true,
+    "scope": "primitives only; no TLS handshake, PKI path integration, HKDF traffic or interoperability tested"
+  },
+  "media": {
+    "EP094.mp4": {
+      "sha": "aa73a62bfe04a56f619f746fba67765e4a24b03ca24f13bb90bb3555234ba1ad",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "465"
+          }
+        ],
+        "format": {
+          "duration": "19.375000"
+        }
+      },
+      "decode": "PASS"
+    },
+    "EP095.mp4": {
+      "sha": "5d6f1e9b48cab6e6ce75b6de01d2f98fa4ac2eb03a4e73434f5723d41c9124cc",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "470"
+          }
+        ],
+        "format": {
+          "duration": "19.583333"
+        }
+      },
+      "decode": "PASS"
+    },
+    "EP096.mp4": {
+      "sha": "146e9748ea9c822c2d16efde46069465a75216e1b6eb78a62bacae3a6e2b633d",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "494"
+          }
+        ],
+        "format": {
+          "duration": "20.583333"
+        }
+      },
+      "decode": "PASS"
+    },
+    "CS035_01.png": {
+      "sha": "b0c7210c6ee3b3f3d22861fab20e68f4cd77d477259193e56d7d198cddf68091",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS035_02.png": {
+      "sha": "a908e7e68575f5f74d5640c9d41ee898ff6cd48e100af9ef47f88cc5771cebea",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS035_03.png": {
+      "sha": "d4dd40b6907161a1d473b4072c6cc140151ae8ced8ffb1f3d2b7dfe7ff799097",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "CS035_04.png": {
+      "sha": "6ae14a994133c147a76505d95a2e550b15213bdd12ce2547ccb5cc14feee1dde",
+      "size": [
+        1080,
+        1350
+      ]
+    }
+  }
+}

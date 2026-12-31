@@ -1,0 +1,224 @@
+{
+  "status": "PASS exact source equivalence, local cut and RMS; previous CLAP verified exact SHA/cut",
+  "tracks": [
+    {
+      "title": "Futility Belt",
+      "author": "iamoneabe",
+      "source": "https://opengameart.org/content/futility-belt",
+      "license": "CC0 1.0 Universal public domain dedication",
+      "sha256": "aa083d32aff1fdcfd5867cdbb5e040bd90420a92a339d59b912cc7169c375393",
+      "file": "futility-belt.mp3",
+      "start_s": 230.0,
+      "end_s": 280.6,
+      "duration_s": 50.6,
+      "min_rms_1s": 0.15957261621952057,
+      "prior_exact_windows_CLAP": [
+        [
+          230,
+          1.1793403625488281
+        ],
+        [
+          240,
+          0.9600534439086914
+        ],
+        [
+          250,
+          2.242420196533203
+        ],
+        [
+          260,
+          0.4954261779785156
+        ],
+        [
+          270,
+          2.923041820526123
+        ],
+        [
+          270.6,
+          2.759117603302002
+        ]
+      ],
+      "historical_CLAP_min_margin": 0.4954261779785156,
+      "earlier_intervals": [
+        {
+          "title": "Futility Belt",
+          "author": "iamoneabe",
+          "source": "https://opengameart.org/content/futility-belt",
+          "license": "CC0 1.0 Universal public domain dedication",
+          "sha256": "aa083d32aff1fdcfd5867cdbb5e040bd90420a92a339d59b912cc7169c375393",
+          "path": "music/expand/tracks/futility-belt.mp3",
+          "ep": "EP041-R06",
+          "start_s": 145.0,
+          "end_s": 228.16666666666669,
+          "rows": [
+            {
+              "time": 145.0,
+              "margin": 2.5452308654785156,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 155.0,
+              "margin": 2.822502613067627,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 165.0,
+              "margin": 2.949711799621582,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 175.0,
+              "margin": 2.711207389831543,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 185.0,
+              "margin": 4.092210292816162,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 195.0,
+              "margin": 3.7045135498046875,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 205.0,
+              "margin": 3.5160837173461914,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 215.0,
+              "margin": 3.105182647705078,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 218.16666666666669,
+              "margin": 3.673818588256836,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            }
+          ],
+          "min_rms_1s": 0.16325755417346954,
+          "mix_db": 24.0,
+          "mix_peak": 0.800000011920929,
+          "genre_diagnostic": "PASS; CLAP contrast only, not claim of human audition",
+          "recording": "authorized existing local source"
+        },
+        {
+          "title": "Futility Belt",
+          "author": "iamoneabe",
+          "source": "https://opengameart.org/content/futility-belt",
+          "license": "CC0 1.0 Universal public domain dedication",
+          "sha256": "aa083d32aff1fdcfd5867cdbb5e040bd90420a92a339d59b912cc7169c375393",
+          "path": "music/expand/tracks/futility-belt.mp3",
+          "ep": "EP040-R06",
+          "start_s": 10.0,
+          "end_s": 81.7,
+          "rows": [
+            {
+              "time": 10.0,
+              "margin": 2.6954030990600586,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 20.0,
+              "margin": 2.4061508178710938,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 30.0,
+              "margin": 2.1279048919677734,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 40.0,
+              "margin": 2.8052902221679688,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 50.0,
+              "margin": 4.401989936828613,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 60.0,
+              "margin": 2.9279327392578125,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 70.0,
+              "margin": 4.2782135009765625,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 71.7,
+              "margin": 4.079624652862549,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            }
+          ],
+          "min_rms_1s": 0.14862969517707825,
+          "mix_db": 24.0,
+          "mix_peak": 0.800000011920929,
+          "genre_diagnostic": "PASS; CLAP contrast only, not claim of human audition",
+          "recording": "authorized existing local source"
+        },
+        {
+          "title": "Futility Belt",
+          "author": "iamoneabe",
+          "source": "https://opengameart.org/content/futility-belt",
+          "license": "CC0 1.0 Universal public domain dedication",
+          "sha256": "aa083d32aff1fdcfd5867cdbb5e040bd90420a92a339d59b912cc7169c375393",
+          "path": "music/expand/tracks/futility-belt.mp3",
+          "ep": "EP001-R06",
+          "start_s": 290.0,
+          "end_s": 354.3333333333333,
+          "rows": [
+            {
+              "time": 290.0,
+              "margin": 4.132908821105957,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 300.0,
+              "margin": 3.2588424682617188,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 310.0,
+              "margin": 3.063220500946045,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 320.0,
+              "margin": 3.2465600967407227,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            },
+            {
+              "time": 330.0,
+              "margin": 2.805556297302246,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 340.0,
+              "margin": 0.15647029876708984,
+              "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat"
+            },
+            {
+              "time": 344.3333333333333,
+              "margin": 2.900153160095215,
+              "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine"
+            }
+          ],
+          "min_rms_1s": 0.16225966811180115,
+          "mix_db": 24.0,
+          "mix_peak": 0.800000011920929,
+          "genre_diagnostic": "PASS; CLAP contrast only, not claim of human audition",
+          "recording": "authorized existing local source"
+        }
+      ]
+    }
+  ],
+  "stem_sha256": "32ab2f57494450f763fc2cfbb28480319a34f36d3bff5af383d04d88569ffdb8",
+  "duration_s": 50.6,
+  "CLAP": "laion/clap-htsat-unfused pinned rev 8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a; hash 1cd3c601bc4afe0fa87be3de4c13dd2cfadd249fac1e29acf74a9b296c3219bb; verified identical archived source/cut before environment restart; not new invocation",
+  "caveat": "No evaluación auditiva humana; CC0 local autorizado. Sin descargar música de fuentes externas."
+}

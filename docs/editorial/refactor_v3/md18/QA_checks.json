@@ -1,0 +1,17 @@
+{
+  "class CON 111101": "PASS",
+  "class CON 111110": "PASS",
+  "class ODD ABAAB": "PASS",
+  "class even-even original AABBAA": "PASS",
+  "prior parity accepted": "PASS",
+  "prior parity rejected": "PASS",
+  "class AFN ABBA": "PASS",
+  "class AFN BBABAB": "PASS",
+  "prior AFN 1001": "PASS",
+  "prior AFN 1000": "PASS",
+  "subset table exact": "PASS",
+  "exhaustive binary tests 12282": "PASS",
+  "exhaustive class alphabet tests 8188": "PASS",
+  "class inversion": "PASS",
+  "prior parity outputs": "PASS"
+}

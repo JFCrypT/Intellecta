@@ -1,0 +1,87 @@
+1
+00:00:00,200 --> 00:00:01,195
+¿Dos configuraciones
+
+2
+00:00:01,210 --> 00:00:02,560
+para un mismo punto?
+
+3
+00:00:03,030 --> 00:00:04,615
+La cinemática inversa
+
+4
+00:00:04,630 --> 00:00:05,475
+busca los ángulos
+
+5
+00:00:05,490 --> 00:00:06,800
+que llevan al destino.
+
+6
+00:00:08,200 --> 00:00:09,255
+Con giro libre ideal
+
+7
+00:00:09,270 --> 00:00:11,900
+el radio mínimo es 5 centímetros.
+
+8
+00:00:11,950 --> 00:00:13,540
+El máximo 35.
+
+9
+00:00:13,970 --> 00:00:15,500
+Fuera no hay solución.
+
+10
+00:00:16,733 --> 00:00:18,348
+La ley de cosenos da cero
+
+11
+00:00:18,363 --> 00:00:20,433
+para el coseno del segundo ángulo.
+
+12
+00:00:20,623 --> 00:00:23,753
+90 grados positivos o negativos.
+
+13
+00:00:24,200 --> 00:00:25,875
+Restamos los ángulos que calculamos
+
+14
+00:00:25,890 --> 00:00:28,120
+con la función de dos argumentos.
+
+15
+00:00:28,410 --> 00:00:30,660
+Conservamos el cuadrante y la rama.
+
+16
+00:00:32,167 --> 00:00:33,834
+En el interior del alcance,
+
+17
+00:00:33,849 --> 00:00:35,075
+hay dos configuraciones
+
+18
+00:00:35,090 --> 00:00:36,561
+para un mismo punto.
+
+19
+00:00:37,216 --> 00:00:39,353
+En los bordes las ramas se unen.
+
+20
+00:00:39,633 --> 00:00:40,508
+Comprobamos las dos
+
+21
+00:00:40,523 --> 00:00:42,588
+soluciones con cinemática directa.
+
+22
+00:00:42,603 --> 00:00:46,233
+La punta queda en 0,20 y 0,15 metros.

@@ -1,0 +1,292 @@
+{
+  "status": "PASS",
+  "master_sha256": "5b624d9cea3b6a97b758a7f9e966c2b6fdb48b07b6eb95eb35e9968d3ab69d71",
+  "cover_sha256": "f1b7384d29c6cfe498cae64e5ec06477e0555312389dafeac0036802a5b2b9d9",
+  "cover_from_frame_zero": true,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "duration": "50.600000",
+        "nb_frames": "1518"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "50.600000",
+        "nb_frames": "2373"
+      }
+    ],
+    "format": {
+      "duration": "50.600000",
+      "size": "4521233"
+    }
+  },
+  "decoded_all_frames": true,
+  "aac_mix_correlation": 0.9997894140030888,
+  "aac_peak": 0.8161085844039917,
+  "speech_rms_dbfs": -19.280310875442723,
+  "music_rms_dbfs": -43.28031070625829,
+  "voice_cues": [
+    {
+      "scene": 1,
+      "tempo": 1,
+      "start": 0.2,
+      "end": 6.640000000000001,
+      "sha256": "e970e3800af83b9a7dfdf79cb0fafe8b9bcd75fd122e0f0d7c4d036d5d263330",
+      "transcript": "Dos configuraciones para un mismo punto. La cinemática inversa busca los ángulos que llevan al destino."
+    },
+    {
+      "scene": 2,
+      "tempo": 1,
+      "start": 8.2,
+      "end": 15.36,
+      "sha256": "557a896251424b923480531a12ec295a23dabe96dea4924b46e08a20b0a5bd04",
+      "transcript": "Con giro libre ideal el radio mínimo es 5 centímetros, en máximo 35, fuera no hay solución."
+    },
+    {
+      "scene": 3,
+      "tempo": 1,
+      "start": 16.733333,
+      "end": 23.733333,
+      "sha256": "dd802fc8bef919912bbff92dc755942f2d8e4e72da5fbd9111039131c874d7b0",
+      "transcript": "La ley de cosenos da cero para el coseno del segundo ángulo, 90 grados positivos o negativos."
+    },
+    {
+      "scene": 4,
+      "tempo": 1,
+      "start": 24.2,
+      "end": 30.54,
+      "sha256": "b496e7c3d6a2dcce050d8521512d25328685d78451cb3dbfe2e306201a6e53f6",
+      "transcript": "Restamos los ángulos que calculamos con la función de dos argumentos. Conservamos el cuadrante y la rama."
+    },
+    {
+      "scene": 5,
+      "tempo": 1.0159475624716297,
+      "start": 32.166667000000004,
+      "end": 39.273312833333335,
+      "sha256": "155df992a0f4ab77fd67550083f539158406554be1a78e4fc053a35badc58766",
+      "transcript": "En el interior del alcance, hay dos configuraciones para un mismo punto. En los bordes las ramas se unen."
+    },
+    {
+      "scene": 6,
+      "tempo": 1,
+      "start": 39.633333,
+      "end": 46.133333,
+      "sha256": "62ca6054953797fd4065f4cdefc797ac82bfd730993d9b18ebdde1b42a87c745",
+      "transcript": "Comprobamos las dos soluciones con cinemática directa, la punta queda en 0,20 y 0,15 metros."
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.2,
+      "end": 1.195,
+      "text": "¿Dos configuraciones",
+      "y": 1352,
+      "chars_per_s": 20.100502512562812
+    },
+    {
+      "start": 1.21,
+      "end": 2.56,
+      "text": "para un mismo punto?",
+      "y": 1352,
+      "chars_per_s": 14.814814814814813
+    },
+    {
+      "start": 3.0300000000000002,
+      "end": 4.615,
+      "text": "La cinemática inversa",
+      "y": 1352,
+      "chars_per_s": 13.249211356466878
+    },
+    {
+      "start": 4.63,
+      "end": 5.4750000000000005,
+      "text": "busca los ángulos",
+      "y": 1352,
+      "chars_per_s": 20.118343195266256
+    },
+    {
+      "start": 5.49,
+      "end": 6.8,
+      "text": "que llevan al destino.",
+      "y": 1352,
+      "chars_per_s": 16.793893129770996
+    },
+    {
+      "start": 8.2,
+      "end": 9.254999999999999,
+      "text": "Con giro libre ideal",
+      "y": 1408,
+      "chars_per_s": 18.957345971563985
+    },
+    {
+      "start": 9.27,
+      "end": 11.9,
+      "text": "el radio mínimo es 5 centímetros.",
+      "y": 1408,
+      "chars_per_s": 12.547528517110262
+    },
+    {
+      "start": 11.95,
+      "end": 13.54,
+      "text": "El máximo 35.",
+      "y": 1408,
+      "chars_per_s": 8.176100628930818
+    },
+    {
+      "start": 13.97,
+      "end": 15.5,
+      "text": "Fuera no hay solución.",
+      "y": 1408,
+      "chars_per_s": 14.379084967320267
+    },
+    {
+      "start": 16.733333,
+      "end": 18.348332999999997,
+      "text": "La ley de cosenos da cero",
+      "y": 1200,
+      "chars_per_s": 15.479876160990727
+    },
+    {
+      "start": 18.363332999999997,
+      "end": 20.433332999999998,
+      "text": "para el coseno del segundo ángulo.",
+      "y": 1200,
+      "chars_per_s": 16.42512077294686
+    },
+    {
+      "start": 20.623332999999995,
+      "end": 23.753332999999998,
+      "text": "90 grados positivos o negativos.",
+      "y": 1200,
+      "chars_per_s": 10.223642172523954
+    },
+    {
+      "start": 24.2,
+      "end": 25.874999999999996,
+      "text": "Restamos los ángulos que calculamos",
+      "y": 1176,
+      "chars_per_s": 20.89552238805974
+    },
+    {
+      "start": 25.889999999999997,
+      "end": 28.12,
+      "text": "con la función de dos argumentos.",
+      "y": 1176,
+      "chars_per_s": 14.79820627802688
+    },
+    {
+      "start": 28.409999999999997,
+      "end": 30.66,
+      "text": "Conservamos el cuadrante y la rama.",
+      "y": 1176,
+      "chars_per_s": 15.55555555555553
+    },
+    {
+      "start": 32.166667000000004,
+      "end": 33.834353819944596,
+      "text": "En el interior del alcance,",
+      "y": 1224,
+      "chars_per_s": 16.190090175862313
+    },
+    {
+      "start": 33.8493538199446,
+      "end": 35.07457531024931,
+      "text": "hay dos configuraciones",
+      "y": 1224,
+      "chars_per_s": 18.77211604758901
+    },
+    {
+      "start": 35.08957531024931,
+      "end": 36.5613665235457,
+      "text": "para un mismo punto.",
+      "y": 1224,
+      "chars_per_s": 13.588883952640073
+    },
+    {
+      "start": 37.21566929362881,
+      "end": 39.353333,
+      "text": "En los bordes las ramas se unen.",
+      "y": 1224,
+      "chars_per_s": 14.96961374449391
+    },
+    {
+      "start": 39.633333,
+      "end": 40.508333,
+      "text": "Comprobamos las dos",
+      "y": 1368,
+      "chars_per_s": 21.714285714285715
+    },
+    {
+      "start": 40.523333,
+      "end": 42.588333,
+      "text": "soluciones con cinemática directa.",
+      "y": 1368,
+      "chars_per_s": 16.464891041162247
+    },
+    {
+      "start": 42.603333,
+      "end": 46.233332999999995,
+      "text": "La punta queda en 0,20 y 0,15 metros.",
+      "y": 1368,
+      "chars_per_s": 10.19283746556475
+    }
+  ],
+  "voice": "Orpheus Rioplatense 1795 male, GGUF/SNAC SHA exactos; 6/6 ASR semántico; signos, acentos y unidades abreviadas equivalentes. En AAC se corrigió automáticamente la variante ASR en/el máximo; cifras, condiciones y conceptos intactos.",
+  "aac_packet_sha256": "d12e95b195e95b46d3238190baf74fbe6fe2e3ae4c035c1186b11cc428e0abed",
+  "aac_unchanged_vs_reviewed": true,
+  "aac_review": [
+    {
+      "scene": 1,
+      "expected": "Dos configuraciones para un mismo punto. La cinemática inversa busca los ángulos que llevan al destino.",
+      "decoded_AAC_ASR": "Dos configuraciones para un mismo punto. La cinemática inversa busca los ángulos que llevan al destino."
+    },
+    {
+      "scene": 2,
+      "expected": "Con giro libre ideal el radio mínimo es 5 centímetros, en máximo 35, fuera no hay solución.",
+      "decoded_AAC_ASR": "Con giro libre ideal el radio mínimo es 5 centímetros, el máximo 35. Fuera no hay solución."
+    },
+    {
+      "scene": 3,
+      "expected": "La ley de cosenos da cero para el coseno del segundo ángulo, 90 grados positivos o negativos.",
+      "decoded_AAC_ASR": "La ley de cosenos da cero para el coseno del segundo ángulo, 90 grados positivos o negativos."
+    },
+    {
+      "scene": 4,
+      "expected": "Restamos los ángulos que calculamos con la función de dos argumentos. Conservamos el cuadrante y la rama.",
+      "decoded_AAC_ASR": "Restamos los ángulos que calculamos con la función de dos argumentos. Conservamos el cuadrante y la rama."
+    },
+    {
+      "scene": 5,
+      "expected": "En el interior del alcance, hay dos configuraciones para un mismo punto. En los bordes las ramas se unen.",
+      "decoded_AAC_ASR": "En el interior del alcance hay dos configuraciones para un mismo punto. En los bordes las ramas se unen."
+    },
+    {
+      "scene": 6,
+      "expected": "Comprobamos las dos soluciones con cinemática directa, la punta queda en 0,20 y 0,15 metros.",
+      "decoded_AAC_ASR": "Comprobamos las dos soluciones con cinemática directa, la punta queda en 0,20 y 0,15 metros."
+    }
+  ],
+  "visual_review": {
+    "status": "PASS",
+    "sampled_subtitle_cues": 22,
+    "outside_subtitles_mean_RGB_max": 0.19381687242798354,
+    "decoded_cover_vs_frame0_mean_RGB": 1.7422427983539095,
+    "max_cps": 21.714285714285715,
+    "master_sha256": "5b624d9cea3b6a97b758a7f9e966c2b6fdb48b07b6eb95eb35e9968d3ab69d71",
+    "manual_review": "22 muestras revisadas: ninguna superposición de información esencial, sin recortes. Los fundidos/transiciones originales aprobados se conservan.",
+    "cover_exact_pixels": true
+  },
+  "music": "PASS origen CC0/archivo local/hash/corte y RMS, CLAP previo sobre corte idéntico; no verificación auditiva humana",
+  "publication": "NO PUBLICADO, preparado para calendario autorizado",
+  "caption_hashtags": 10
+}

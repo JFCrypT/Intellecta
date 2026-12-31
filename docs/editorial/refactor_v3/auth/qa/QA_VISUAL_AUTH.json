@@ -1,0 +1,16 @@
+{
+  "status": "PASS revisión visual muestreada; no inspección humana exhaustiva fotograma a fotograma",
+  "samples": "18 por video (54) + cuatro láminas completas",
+  "observations": [
+    "EP094: flujo PHC, salts distintos y costos precisos, lanes esquema, snippets exactos con sangría.",
+    "EP095: clave privada gestionada por autenticador; challenge/firma/resultado, verificación interna servidor explícita; siete predicados y límites.",
+    "EP096: cadena y SAN, key_share y Z, handshake, CertificateVerify/Finished y distinción de claves.",
+    "CS035: 4 láminas con parámetros y expresiones revisadas."
+  ],
+  "sha": {
+    "EP095_contact.jpg": "16f7788a19c6750bfa74bcfefaf98c0e8a7abfc3b9a61d7f4041fb9e73505f3d",
+    "EP094_contact.jpg": "08e77e8bdfaff1113f5eaf7cdfd02e6df8e89a5e6caf7b529678c4604fe8e7e9",
+    "CS035_contact.jpg": "c48001d95bb8f059883aa6dd2dfc326e4b0026eb7fea830c786ee755044e4524",
+    "EP096_contact.jpg": "4f7e12a62e688053f1df1e63c91a86180ed34cf9a8c8732da763f23d4dd77e82"
+  }
+}

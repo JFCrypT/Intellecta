@@ -1,10 +1,10 @@
 # Refactor editorial v3 · estado
 
-**31/12/2026 12:26 ART:** 32/36 ciclos completos de rediseño visual y QA teórica (96 videos preliminares animados, 32 fichas completas). Robótica v3 exacta aprobada; EP085 máster final QA PASS, EP086/087 audio en curso. Otros 31 ciclos requieren presentación/aprobación. MD15 y MD16 exactos de clase con compuertas, pruebas exhaustivas y Karnaugh; respaldos Drive verificados. Cuatro ciclos restantes en curso: Agentes IA, MD17, Autenticación y MD18. No publicar hoy.
+**31/12/2026 12:32 ART: 36/36 ciclos de refactor visual y auditoría teórica completos** (108 videos Manim preliminares íntegros, silenciosos, 36 cheat sheets con todas láminas). Todos respaldados con hash exacto en Drive privado y Library; código y QA modular en Git. Robótica exacta aprobada 11:35:37: EP085 y EP086 máster final QA PASS, EP087 audio en curso. Resto de ciclos requieren aprobación exacta la noche anterior a publicación. Tras terminar Robótica se producirán tres Especiales seleccionados por José (ES001 Marte, ES002 cumpleaños, ES003 LLM), preliminares completos con auditoría y presentación conjunta antes del máster. Solo especiales se publicarán hoy después de aprobación y QA; Robótica mañana. No publicación regular 31/12.
 
 | Fecha objetivo | Ciclo | IDs | Estado |
 |---|---|---|---|
-| 2027-01-01 | Robótica matemática | EP085, EP086, EP087, CS032 | EP085 master PASS; EP086/087 máster en curso; CS032 aprobado |
+| 2027-01-01 | Robótica matemática | EP085, EP086, EP087, CS032 | EP085/086 máster PASS; EP087 en curso; CS032 aprobado |
 | 2027-01-02 | MD01 · Fundamentos de grafos | EP100, EP101, EP102, CS037 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-03 | Autovalores y autovectores | EP054, EP055, EP056, CS022 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-04 | MD02 · Representaciones y redes | EP103, EP104, EP105, CS038 | Preliminares QA PASS; todavía no presentadas |
@@ -36,9 +36,9 @@
 | 2027-01-30 | MD15 · Álgebra de Boole | EP142, EP143, EP144, CS051 | Preliminares QA PASS; todavía no presentadas |
 | 2027-01-31 | Problemas abiertos | EP015, EP016, EP017, CS013 | Preliminares QA PASS; todavía no presentadas |
 | 2027-02-01 | MD16 · Diseño lógico digital | EP145, EP146, EP147, CS052 | Preliminares QA PASS; todavía no presentadas |
-| 2027-02-02 | Agentes de IA por dentro | EP076, EP077, EP078, CS029 | En curso |
-| 2027-02-03 | MD17 · Lenguajes formales | EP148, EP149, EP150, CS053 | En curso |
-| 2027-02-04 | Autenticación y criptografía en Internet | EP094, EP095, EP096, CS035 | En curso |
-| 2027-02-05 | MD18 · Autómatas finitos | EP151, EP152, EP153, CS054 | En curso |
+| 2027-02-02 | Agentes de IA por dentro | EP076, EP077, EP078, CS029 | Preliminares QA PASS; todavía no presentadas |
+| 2027-02-03 | MD17 · Lenguajes formales | EP148, EP149, EP150, CS053 | Preliminares QA PASS; todavía no presentadas |
+| 2027-02-04 | Autenticación y criptografía en Internet | EP094, EP095, EP096, CS035 | Preliminares QA PASS; todavía no presentadas |
+| 2027-02-05 | MD18 · Autómatas finitos | EP151, EP152, EP153, CS054 | Preliminares QA PASS; todavía no presentadas |
 
-Conservar AGENTS.md y Prompt Maestro. No confundir vista preliminar con máster.
+Conservar AGENTS.md y Prompt Maestro. No confundir vista preliminar con máster. Cada video nuevo pasa verificación de fórmulas, cálculos, material de clase y animación; cada máster además voz, música, sincronización, subtítulos y portada.

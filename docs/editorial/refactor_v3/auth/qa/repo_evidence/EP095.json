@@ -1,0 +1,188 @@
+{
+  "storyboard": {
+    "episode": "EP095",
+    "version": "v1.1",
+    "status": "APPROVED_V1_1",
+    "target_seconds": 75,
+    "scenes": [
+      {
+        "scene": 1,
+        "title": "Autenticar con criptografía asimétrica",
+        "definition": "Una passkey usa una credencial de clave pública vinculada al RP (sitio o dominio autorizado).",
+        "formula": "",
+        "application": "El servidor registra la clave pública; la privada permanece bajo control del autenticador.",
+        "visual": [
+          "flow",
+          [
+            [
+              "Autenticador",
+              "Genera par de claves para el RP"
+            ],
+            [
+              "Clave pública",
+              "Servidor registra credencial e ID"
+            ],
+            [
+              "Clave privada",
+              "Gestionada localmente o sincronizada por proveedor"
+            ]
+          ]
+        ],
+        "voiceover": "Una passkey es una credencial de clave pública, vinculada al sitio autorizado. El servidor registra la clave pública, nunca recibe la privada. El autenticador puede gestionarla localmente o sincronizarla.",
+        "frame": "EP095_v1.1_01.png",
+        "frame_version": "v1.1"
+      },
+      {
+        "scene": 2,
+        "title": "Registro de una credencial",
+        "definition": "El servidor entrega un desafío aleatorio y el navegador invoca el autenticador.",
+        "formula": "",
+        "application": "Registro simplificado: verificar challenge, origin, rpIdHash y datos de registro.",
+        "visual": [
+          "timeline",
+          [
+            "NAVEGADOR",
+            "SERVIDOR",
+            [
+              [
+                "<",
+                "challenge + opciones",
+                true
+              ],
+              [
+                ">",
+                "Respuesta de registro",
+                true
+              ],
+              [
+                "<",
+                "Credencial registrada",
+                true
+              ]
+            ]
+          ]
+        ],
+        "voiceover": "Al registrar la credencial, el servidor emite un desafío aleatorio. El autenticador crea la credencial; el servidor valida los datos y guarda la clave pública.",
+        "frame": "EP095_v1.1_02.png",
+        "frame_version": "v1.1"
+      },
+      {
+        "scene": 3,
+        "title": "Inicio de sesión: desafío y firma",
+        "definition": "El servidor pide una aserción nueva; el autenticador firma datos vinculados al contexto.",
+        "formula": "\\sigma=\\mathrm{Sign}_{sk}(A\\,\\|\\,H(C))",
+        "application": "A: authenticatorData; C: clientDataJSON; H: SHA-256.",
+        "visual": [
+          "flow",
+          [
+            [
+              "Servidor",
+              "Desafío aleatorio de un solo uso"
+            ],
+            [
+              "Autenticador",
+              "Firma authenticatorData || SHA-256(clientDataJSON)"
+            ],
+            [
+              "Servidor",
+              "Valida firma con clave pública registrada"
+            ]
+          ]
+        ],
+        "voiceover": "En el inicio de sesión, se emite un desafío nuevo. El autenticador firma sus datos junto al hash SHA-256 del JSON del cliente. Ese JSON incluye desafío, origen y tipo de ceremonia.",
+        "frame": "EP095_v1.0_03.png",
+        "frame_version": "v1.0"
+      },
+      {
+        "scene": 4,
+        "title": "Verificación de la aserción",
+        "definition": "Validar la firma no basta: también se verifica el contexto y la credencial.",
+        "formula": "",
+        "application": "Challenge, tipo, origin, rpIdHash; UP=1 siempre; UV=1 si se requiere.",
+        "visual": [
+          "flow",
+          [
+            [
+              "CLIENT DATA",
+              "Tipo, challenge, origin"
+            ],
+            [
+              "AUTH DATA",
+              "RP ID hash; UP obligatorio; UV según requisito; BE/BS y contador"
+            ],
+            [
+              "FIRMA",
+              "Credencial registrada + clave pública"
+            ]
+          ]
+        ],
+        "voiceover": "El sitio verifica desafío, tipo, origen, hash del RP, credencial y firma. La presencia de usuario es obligatoria en la aserción; la verificación si se exige. Controla la coherencia de los indicadores de respaldo, el contador y otros campos aplicables.",
+        "frame": "EP095_v1.1_04.png",
+        "frame_version": "v1.1"
+      },
+      {
+        "scene": 5,
+        "title": "¿Por qué resiste phishing?",
+        "definition": "El navegador y autenticador limitan la credencial al RP autorizado.",
+        "formula": "",
+        "application": "Un OTP puede retransmitirse a otro sitio; una passkey está vinculada al RP.",
+        "visual": [
+          "flow",
+          [
+            [
+              "Sitio autorizado",
+              "RP ID esperado → credencial disponible"
+            ],
+            [
+              "Sitio ajeno",
+              "RP ID distinto → credencial no aplicable"
+            ],
+            [
+              "Límite",
+              "No elimina compromiso de sesión o dispositivo"
+            ]
+          ]
+        ],
+        "voiceover": "La credencial está vinculada al sitio; así resiste la suplantación del verificador. No elimina el riesgo de una sesión robada, un dispositivo o recuperación comprometidos.",
+        "frame": "EP095_v1.0_05.png",
+        "frame_version": "v1.0"
+      }
+    ],
+    "title": "PASSKEYS Y WEBAUTHN"
+  },
+  "manifest": {
+    "status": "APPROVED_EXACT",
+    "frames": [
+      {
+        "scene": 1,
+        "file": "EP095_v1.1_01.png",
+        "sha256": "dca8a7913f0dd1ac4094515d38b52abb8e2a14936b0857c09fd129f05fd302ce",
+        "version": "v1.1"
+      },
+      {
+        "scene": 2,
+        "file": "EP095_v1.1_02.png",
+        "sha256": "7f4c0c703425e58814c6368f3bc9149ca95ae0b51888eec2e9884fd3868314b2",
+        "version": "v1.1"
+      },
+      {
+        "scene": 3,
+        "file": "EP095_v1.0_03.png",
+        "sha256": "7a0d6676289c3d39c44e8ce4a11843c106ee12989df9d571e3a86bbc0b70beee",
+        "version": "v1.0"
+      },
+      {
+        "scene": 4,
+        "file": "EP095_v1.1_04.png",
+        "sha256": "04110f8a2366e1454055481ad7c1171ef2ad928d854fa7e8fa95feeaf39192f0",
+        "version": "v1.1"
+      },
+      {
+        "scene": 5,
+        "file": "EP095_v1.0_05.png",
+        "sha256": "ce1212be22b89721f9ed2f2821d936c384a68a7821e1b1fffb97fb12f0a5e1ef",
+        "version": "v1.0"
+      }
+    ]
+  }
+}

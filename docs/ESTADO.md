@@ -1,3 +1,5 @@
+**31/12/2026 12:32 ART:** rediseño v3 36/36 ciclos completo (108 MP4 preliminares, 36 CS), QA teórica/visual PASS y respaldo exacto privado. EP085/086 máster final QA PASS, EP087 pendiente; luego tres Especiales seleccionados por José, presentación conjunta de preliminares silenciosos antes del máster y publicación de Especiales solamente hoy. Robótica mañana. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md) · [Especiales](specials/README.md).
+
 **31/12/2026 12:26 ART:** refactor v3 32/36 ciclos (96 preliminares y 32 CS), QA teórica y visual PASS; EP085 máster final QA PASS, EP086/087 en curso. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md).
 
 **31/12/2026 12:23 ART:** refactor v3 30/36 ciclos (90 preliminares y 30 CS), QA teórica y visual PASS; EP085 máster final QA PASS y respaldo privado, EP086/087 en curso. [Manifiesto](editorial/refactor_v3/MANIFEST.json) · [Estado](editorial/refactor_v3/ESTADO.md).

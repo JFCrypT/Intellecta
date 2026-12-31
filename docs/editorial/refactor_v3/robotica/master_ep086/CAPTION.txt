@@ -1,0 +1,12 @@
+¿Puede un robot llegar al mismo punto con dos configuraciones distintas?
+
+La cinemática inversa invierte el problema: conocida la posición de la punta, calculamos los ángulos articulares. Para el brazo plano ideal de 20 y 15 cm, el alcance radial está entre 5 y 35 cm.
+
+P = (0,20; 0,15) m admite dos soluciones: (0°, 90°) y (73,74°, −90°), aproximadamente. La ley de cosenos y atan2 permiten obtenerlas y verificar su posición mediante cinemática directa.
+
+Guardalo para aplicar las dos ramas en Python. Los límites reales de una máquina pueden restringir el alcance.
+
+Música: Futility Belt — iamoneabe. CC0 1.0.
+Voz sintética: Orpheus Rioplatense 1795.
+
+#Intellecta #Robotica #CinematicaInversa #RoboticaMatematica #Ingenieria #MatematicaAplicada #AlgebraLineal #Python #Automatizacion #Cinematica

@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,42,&H00FAF8F5,&H00FAF8F5,&H00071A28,&H00071A28,-1,0,0,0,100,100,0,0,3,5,0,5,44,44,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:01.20,Sub,,0,0,0,,{\an5\pos(540,1352)}¿Dos configuraciones
+Dialogue: 0,0:00:01.21,0:00:02.56,Sub,,0,0,0,,{\an5\pos(540,1352)}para un mismo punto?
+Dialogue: 0,0:00:03.03,0:00:04.62,Sub,,0,0,0,,{\an5\pos(540,1352)}La cinemática inversa
+Dialogue: 0,0:00:04.63,0:00:05.48,Sub,,0,0,0,,{\an5\pos(540,1352)}busca los ángulos
+Dialogue: 0,0:00:05.49,0:00:06.80,Sub,,0,0,0,,{\an5\pos(540,1352)}que llevan al destino.
+Dialogue: 0,0:00:08.20,0:00:09.25,Sub,,0,0,0,,{\an5\pos(540,1408)}Con giro libre ideal
+Dialogue: 0,0:00:09.27,0:00:11.90,Sub,,0,0,0,,{\an5\pos(540,1408)}el radio mínimo es 5 centímetros.
+Dialogue: 0,0:00:11.95,0:00:13.54,Sub,,0,0,0,,{\an5\pos(540,1408)}El máximo 35.
+Dialogue: 0,0:00:13.97,0:00:15.50,Sub,,0,0,0,,{\an5\pos(540,1408)}Fuera no hay solución.
+Dialogue: 0,0:00:16.73,0:00:18.35,Sub,,0,0,0,,{\an5\pos(540,1200)}La ley de cosenos da cero
+Dialogue: 0,0:00:18.36,0:00:20.43,Sub,,0,0,0,,{\an5\pos(540,1200)}para el coseno del segundo ángulo.
+Dialogue: 0,0:00:20.62,0:00:23.75,Sub,,0,0,0,,{\an5\pos(540,1200)}90 grados positivos o negativos.
+Dialogue: 0,0:00:24.20,0:00:25.87,Sub,,0,0,0,,{\an5\pos(540,1176)}Restamos los ángulos que calculamos
+Dialogue: 0,0:00:25.89,0:00:28.12,Sub,,0,0,0,,{\an5\pos(540,1176)}con la función de dos argumentos.
+Dialogue: 0,0:00:28.41,0:00:30.66,Sub,,0,0,0,,{\an5\pos(540,1176)}Conservamos el cuadrante y la rama.
+Dialogue: 0,0:00:32.17,0:00:33.83,Sub,,0,0,0,,{\an5\pos(540,1224)}En el interior del alcance,
+Dialogue: 0,0:00:33.85,0:00:35.07,Sub,,0,0,0,,{\an5\pos(540,1224)}hay dos configuraciones
+Dialogue: 0,0:00:35.09,0:00:36.56,Sub,,0,0,0,,{\an5\pos(540,1224)}para un mismo punto.
+Dialogue: 0,0:00:37.22,0:00:39.35,Sub,,0,0,0,,{\an5\pos(540,1224)}En los bordes las ramas se unen.
+Dialogue: 0,0:00:39.63,0:00:40.51,Sub,,0,0,0,,{\an5\pos(540,1368)}Comprobamos las dos
+Dialogue: 0,0:00:40.52,0:00:42.59,Sub,,0,0,0,,{\an5\pos(540,1368)}soluciones con cinemática directa.
+Dialogue: 0,0:00:42.60,0:00:46.23,Sub,,0,0,0,,{\an5\pos(540,1368)}La punta queda en 0,20 y 0,15 metros.
