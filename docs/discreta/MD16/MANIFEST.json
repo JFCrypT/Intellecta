@@ -1,0 +1,258 @@
+{
+  "cycle": "MD16",
+  "episodes": {
+    "EP145": {
+      "video_sha256": "989d077a1d3e46ec7dfe20876191cddcc73360416f1c23c35915f08eef2b7a3d",
+      "frames": 228,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Minitérmino",
+          "frames": [
+            11,
+            29,
+            50
+          ],
+          "hashes": [
+            "6e6c960d4c9ab3dde62552bed1192a7b7deec05ac089edf3ea8cec682b31c17e",
+            "d30fe43b59c876e74b415a2f60e26340c0be68017f121ffdd6a2556082537172",
+            "43da031d0f93c126167acad061729d6d3c9a93fcfad7382432be2ed22621f64b"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Forma disyuntiva canónica",
+          "frames": [
+            65,
+            79,
+            96
+          ],
+          "hashes": [
+            "d4212efae9d1a10be7e00f98edfc0f573ab736dc7d814c7266c201b2b30cb248",
+            "327d275a76ee40f03ac29936bbcc548a6ea437f1945137d8b49f234ba4ef32de",
+            "4a77feaa2bb735feb5402587fe4c988590697d82453bdd4f52115d296722f4d3"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Maxitérmino",
+          "frames": [
+            109,
+            122,
+            138
+          ],
+          "hashes": [
+            "1776b18d246fd7891801cf8435c2c18b5e3b26d2e47c4d576e094340eedbaacc",
+            "f586d83cdf0c52ae6b766fe78b953454dbab84a467d83c51cc8b2df534c73c1a",
+            "12720eef7fcb79db36d62b5a482a0c11000b14c841ce910663b69b8d56c5d3bc"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Forma conjuntiva canónica",
+          "frames": [
+            150,
+            163,
+            179
+          ],
+          "hashes": [
+            "afa1c8c0ad748aa441923b0bb28316de0e277b52e42af88e658648278fb442f5",
+            "2f9ba4b0e548870a6663bb87e17639bdf2abd84898735cb154ccc16edca413d8",
+            "9aaa14688f9035cfb23877ec5b7cfac94ef1a091e1701d0cd1a4f9bb77b10389"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Misma función",
+          "frames": [
+            192,
+            206,
+            223
+          ],
+          "hashes": [
+            "42983831e3ef5b7fb5ad8ca587e4d04fc4dcfb3e410d92f28eb352b220b49ff9",
+            "b94513fa05e26fb09f1cd2697d467d6bacbaae6110857ed54a232b88bda5910d",
+            "6471de0e7ef246de20aa4e6cfd60f826504eac205bd7c7603acf2744ff9b2f9a"
+          ]
+        }
+      ],
+      "hook": "¿Cómo se transforma cualquier tabla de verdad en una expresión?",
+      "question": "¿Qué distingue minitérminos y maxitérminos?",
+      "rehook": "Las filas con cero también describen completamente una función.",
+      "cover_sha256": "fe444f5ad9137a8a439437db64c16fbf79e988c6a8f29d7a470809491d1f3d20"
+    },
+    "EP146": {
+      "video_sha256": "d5251844f3bc38caddd9003f5ca50b49a4b59cf3abaf20ad3946ea652801dab2",
+      "frames": 178,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "NAND",
+          "frames": [
+            9,
+            24,
+            42
+          ],
+          "hashes": [
+            "f4ce5353869c1b2c85b50de6484d58189f298ad88f3f8252206430562afcae17",
+            "4901edc26f71d0d94863b6cc714c73ad3f66995e2ffa9c20aa5ecebb25e37eec",
+            "fbe09b9e2ae47e710c376bdb0d99094ae0e4be8052ed69020d8a86d125a67f0b"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "NOR",
+          "frames": [
+            54,
+            66,
+            79
+          ],
+          "hashes": [
+            "498bc61643e426071b2e2a81e5af049f2571b0c645d286ca50da4c8966f02065",
+            "4f3ffc7fd5614c0d31088a775ca6fd6b26f0cedb6c96745ddeea6ce52ec1885d",
+            "183a5cb6e345661be8890cc730f5f511d007d6187750d06dbd83b363f7cb89c6"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Construir con NAND",
+          "frames": [
+            90,
+            100,
+            113
+          ],
+          "hashes": [
+            "535dd1657a3e5edd21e5cdca63e0232cc5bfb47f18c583f4af08cc145eab85bc",
+            "18f6dd9a69e44a4898eb01a9f83b99e09047700cc176a42fec8ec04310849dac",
+            "17290e8dd478705c7d9aed775408b48b8e5775780db12c04026c96b41271fbe9"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Construir con NOR",
+          "frames": [
+            123,
+            133,
+            146
+          ],
+          "hashes": [
+            "417cd0b914cba4d61e16c4ec452238b3d735e3ba5c5f8966b9ce71cdcfaae5af",
+            "1f739edd94862e07cf9904d31fd8ff047e70ea339372b3128432bb9cee127183",
+            "bd35801ef6feeaa04ba89384bca1288b80ceff4a595c269d1c9051fdfa476c30"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Red NAND para AB+C",
+          "frames": [
+            155,
+            164,
+            175
+          ],
+          "hashes": [
+            "f888d80cd3ee7b3e320ecee1f0f5987bcffc4a14d1ce47545e6b947dbd44d7a9",
+            "63df2db4acd8663c7a448647e782d43c85f60de4674b3459ecc5a8b13b951319",
+            "4a84eb7fbd5c9f3114d25ea1d27dccfba9c3a698b984c0defb38434a26e4436d"
+          ]
+        }
+      ],
+      "hook": "¿Podemos construir cualquier circuito lógico con una sola clase de compuerta?",
+      "question": "¿Por qué NAND y NOR son funcionalmente completas?",
+      "rehook": "Conectar juntas las entradas de NAND o NOR produce NOT.",
+      "cover_sha256": "4328982dc5ef1af2a4aaf330048143ffddbd5a2b71efedb7c4a1be5c179cac68"
+    },
+    "EP147": {
+      "video_sha256": "d9fca454cbeaa506041a33ec35c7984766b511741a47122d5969b93b78761b96",
+      "frames": 199,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Orden Gray",
+          "frames": [
+            10,
+            25,
+            44
+          ],
+          "hashes": [
+            "7ab19732d0c99e018eb7f6a1dffc5e4992bedcd84c8e0ddd8dbd47c68ec66df5",
+            "fadefe1735be82bd6cc3d7c2f2bf4de5c31f2ddc93b029e49eec1deb16809fdb",
+            "65c2393e6a98132e30eae44cda6103246df9edf0f2c2f16d99aafff1b8b1fc38"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Agrupaciones potencias de 2",
+          "frames": [
+            57,
+            69,
+            83
+          ],
+          "hashes": [
+            "e5d3483c793ff28b0cc0c8ffc66647f543b0cd3794bba6319bb996ce6d4f8003",
+            "db9ff612d7dc05d52848d4a0cf69edf061c44aec7a76e3a3c4ec540aff655fa7",
+            "0f17a2b3345df59eb0e018e62b163742c45e1be83cb6a65c9b90e3811dc86010"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Simplificación concreta",
+          "frames": [
+            95,
+            107,
+            121
+          ],
+          "hashes": [
+            "fed8fe3b85b5b29b62bd8dba89ea5d3f59f66dacd96b16aee5686bf063553167",
+            "56032722bd1a61b26fd2d93e01a635235b33990782e32bf5edba79fb63f52f06",
+            "9c05bc58f1878496e86a9dfe2172b3660c5a9da52ac740ab04d47893a82761f0"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Adyacencia por bordes",
+          "frames": [
+            131,
+            140,
+            151
+          ],
+          "hashes": [
+            "096fc7004a9c26047a61c33a1f6983884ec7c0c5cfe4654e7198dcf626323463",
+            "ecbf74d6c1e32c03f823fca79724419090d7d2c2c62c34504a2352c8ae8ade61",
+            "4f07ceb6971e57d37ad747ac31a4b5374fec7c672e636c59ed420d220226c492"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Verificación",
+          "frames": [
+            163,
+            177,
+            194
+          ],
+          "hashes": [
+            "0878b6a667f3e5bcbf1a8ccb339eb5f06b1006720e0500291f1a7ee968c4273b",
+            "3f2c40cbc51e2bc81d9b10456e7cad85f6103ca4c60e34d19353df1183084305",
+            "2339a82a31a5e8ee721f1a70ae5919e907322bf5d3888b4f4cdea5c373fc9f0b"
+          ]
+        }
+      ],
+      "hook": "¿Por qué el orden 00,01,11,10 puede reducir un circuito?",
+      "question": "¿Cómo detectamos términos que se pueden eliminar?",
+      "rehook": "Los bordes opuestos son adyacentes: la tabla se comporta cíclicamente.",
+      "cover_sha256": "9cad3c76991a03843271ef5818e3e2f01eddc63843c281a2ac039e04cdfc5962"
+    }
+  },
+  "cheat": {
+    "CS052_01.png": "38af5939b38fc1ef318102090b20e0d3008e4da01488c05765540033db0855a0",
+    "CS052_02.png": "72af39584a4ffaf0e176ebc4ad77af87c78dae6b24f9bb21733ba3a80e0b8a46",
+    "CS052_03.png": "5d659119cfe33acafb62a7629522bf1454adca6854cbbbf5546f244888d58aaa",
+    "CS052_04.png": "da133009a795f971d8f143880c02bf0214397247d03e5e9f45db32e962416ccc"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "4097f3e2d8ea612a7c3e4e09616f9790c06b23ef3d470b8ea8bdac56f6c22ffd",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "Montaje 15 escenas, tabla min/max, compuertas, red NAND y agrupaciones Karnaugh con adyacencia cíclica correctas; 4 placas revisadas.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}
