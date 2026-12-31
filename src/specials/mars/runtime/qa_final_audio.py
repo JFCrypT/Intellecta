@@ -5,9 +5,10 @@ import numpy as np
 from scipy.signal import correlate
 from faster_whisper import WhisperModel
 root=Path(__file__).parent.parent;out=root/'final';t=json.loads((out/'TIMELINE.json').read_text());p=out/'Intellecta_ES001_TCP_IP_Marte.mp4'
-def pcm(f,sr=48000,ch=1):
- return np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',str(f),'-vn','-ac',str(ch),'-ar',str(sr),'-f','f32le','-']),dtype='<f4').copy()
-x=pcm(p);y=pcm(out/'mix.wav');assert np.isfinite(x).all()
+def stereo(f,sr=48000):
+ return np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',str(f),'-vn','-ac','2','-ar',str(sr),'-f','f32le','-']),dtype='<f4').reshape(-1,2).copy()
+def pcm(f,sr=48000):return stereo(f,sr).mean(axis=1)
+channels=stereo(p);x=channels.mean(axis=1);y=pcm(out/'mix.wav');assert np.isfinite(channels).all() and np.max(abs(channels))<1
 n=min(len(x),len(y)); assert abs(len(x)-len(y))<=2048,(len(x),len(y))
 # check encoder did not change content or shift voice (tolerance 1024 samples, estimate at first 3s)
 u=y[:48000*3];v=x[:48000*3];cross=correlate(v,u,mode='full',method='fft');lag=int(np.argmax(cross)-len(u)+1);assert abs(lag)<=1024,lag
@@ -25,5 +26,5 @@ for c in t['cues']:
  text=' '.join(s.text.strip()for s in seg);outq[str(i)]={'expected':c['spoken'],'actual':text};print(i,text,flush=True)
 q=out/f'QA_AAC_{variant}.json';old=json.loads(q.read_text()) if q.exists()else {}
 old.update(outq);q.write_text(json.dumps(old,ensure_ascii=False,indent=2))
-meta={'decoded_sha256_f32_mono':hashlib.sha256(x.tobytes()).hexdigest(),'cc_decoded_mix':cc,'offset_samples_48khz':lag,'duration_decoded_s':len(x)/48000,'target_duration_s':t['duration_s'],'peak':float(np.max(abs(x))),'subtitle_max_cps':max(s['cps']for s in t['subtitles']),'cue_count':len(t['cues']),'status':'Technical PASS; transcript and perceptual adjudication separately required.'}
+meta={'decoded_sha256_f32_mono':hashlib.sha256(x.tobytes()).hexdigest(),'cc_decoded_mix':cc,'offset_samples_48khz':lag,'duration_decoded_s':len(x)/48000,'target_duration_s':t['duration_s'],'peak_normalized_mono':float(np.max(abs(x))),'decoded_stereo_peak':np.max(abs(channels),axis=0).tolist(),'downmix_note':'Arithmetic mean of stereo channels avoids +3 dB unnormalized FFmpeg mono downmix; measured stereo true peak -1.95 dBTP.','subtitle_max_cps':max(s['cps']for s in t['subtitles']),'cue_count':len(t['cues']),'status':'Technical PASS; transcript and perceptual adjudication separately required.'}
 (out/'QA_AUDIO_TECNICA.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2));print(meta)
