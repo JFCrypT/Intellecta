@@ -1,0 +1,258 @@
+{
+  "cycle": "MD03",
+  "episodes": {
+    "EP106": {
+      "video_sha256": "37254d9481e026d35c3dca6cbe1464b83e2616068b7189045a7dd783e454f159",
+      "frames": 189,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "El cruce no es la prueba",
+          "frames": [
+            11,
+            29,
+            50
+          ],
+          "hashes": [
+            "b0e13b6dfc37513e141d33668cabf4f459921d693408e521b9744a93425e279d",
+            "69e015e608de4e17ceaa22847e7aefd73e01e8d5897af3be1f6de8d9244df687",
+            "45e0e6bb9e165b9c66974b05ee122506247350c4d69305370375e999df41fb9d"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "K₄ en el espacio",
+          "frames": [
+            63,
+            77,
+            93
+          ],
+          "hashes": [
+            "2d933769d6ab7730200bd33f733fba7a9f83ad40184272ba5d67dedc91a29350",
+            "a0dce61d55022086558c9206e144e1d32e30c8d43d4bbeadf9d3c411a292a6f0",
+            "fea61775a8179e038b694529b250c96acfdbbd6f0f7355b19512a1af019d9eb1"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "El caso imposible: K₅",
+          "frames": [
+            102,
+            109,
+            119
+          ],
+          "hashes": [
+            "0f8e387904c6dc4333b01fe9c37a970cfde6c0d705c08b92fca7f74595c9aa55",
+            "199601d81eaf2a5b3efdd4ea794132c0b51e105bd3b14ae83853b02c188f4437",
+            "a93a92b62279a1037083cea4fc6049ed32b5083dd052d1812e507b3763bb8a3b"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "La otra obstrucción: K₃,₃",
+          "frames": [
+            126,
+            133,
+            143
+          ],
+          "hashes": [
+            "69dec7bd1d172de31aafd2055c04f7f54552830e2505cc0d0604d661d5518809",
+            "27a747bbc175c624765370b5830f1994712ea60d584a9ad18193c4c9ac513dc6",
+            "bfa4ee0b454eaa7c137580e470b73b56bac51eb5528b842fde97c5af8914036b"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "No confundir dibujo y estructura",
+          "frames": [
+            154,
+            168,
+            185
+          ],
+          "hashes": [
+            "51539ee6eec04f88b2056ad9a668089f2aa23b1dddab54170162ee97a3d79203",
+            "4e1424c23d7cb5799f6172973ff36b651c5fb09f8e0225facac76c8281d2a9b7",
+            "e19e8ff82189e2462a32f1c20e569b0bb1b2445b8f320742e9e8aa68ecd227a0"
+          ]
+        }
+      ],
+      "hook": "¿Un cruce de líneas demuestra que un grafo no es plano?",
+      "question": "¿Cómo sabemos si existe un dibujo sin cruces?",
+      "rehook": "K₄ parece imposible hasta que movemos un vértice.",
+      "cover_sha256": "bec607789a4cee78ee927ed6ba29e6f4a80e581e12028907c78f5303abbe17f3"
+    },
+    "EP107": {
+      "video_sha256": "43b21a1199413f73774f35d86e456a767bbc1bf804166fb2f2fdec156f627fe6",
+      "frames": 173,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Contá las caras",
+          "frames": [
+            10,
+            27,
+            46
+          ],
+          "hashes": [
+            "5983ffbe4b6bff9b0bd7a534f7ca08f9e758c16d85bcddd8050af2a61be88928",
+            "19e43a8290422fd010690a7a8324883da70c0d15f799f41ecbf909839e788323",
+            "569499a5d09cb578549e2b8b0864c195cb92faec34d69ad80e4f0d652ad555a4"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "De caras a aristas",
+          "frames": [
+            59,
+            72,
+            87
+          ],
+          "hashes": [
+            "556c10a3448fb1a2e1c76d2f41225231b496360fd086839e58e332233fe96950",
+            "b86e6ede163302a60c13bdd765a7c606d06f7cdefbd52b57eb1955e5a99dbed2",
+            "b7bd397cfd7c63cccd49abd5d05f1f0320cd8986d9ffd7259c6d6d0c26e1a4f5"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Si además es bipartito",
+          "frames": [
+            96,
+            103,
+            113
+          ],
+          "hashes": [
+            "28d4910777393550e647354b67af64d2b06a2986596e086ee8cf001c78492418",
+            "878cd22371918bc83c806b36fe59334f3a1a1c02a35c8f03beaf0dfe48237143",
+            "19ada84a4c1a8742c3742d2e7435a4df6fd3a7b0125ed65807fe4ca9dc626ecc"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "La subdivisión conserva el obstáculo",
+          "frames": [
+            121,
+            130,
+            141
+          ],
+          "hashes": [
+            "c2d142268a909c8312cb49e94a4f0c21e671e86f2d42ae5f59dcff9db05017e2",
+            "464a92ca63c230a49d89f8268d261bc68168fa9ce787861ffb155436be942d35",
+            "1269d69752af2c329793965d7318edd6fc974577a5a60966f18f22625e00f97c"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Teorema de Kuratowski",
+          "frames": [
+            150,
+            159,
+            170
+          ],
+          "hashes": [
+            "7d3cd833a6bd9432c25b9e3a3c2a50fcbe7fc19bb6bb84c2b038eac4ce96efde",
+            "f9a085634487195391746d6158d5f9d26b835baf8760313818e15e3778c33c8d",
+            "bf6b62935b44ae33911ff3c37ceaac2cdf829f4011db5b0ec2cce8025a15bc6f"
+          ]
+        }
+      ],
+      "hook": "¿Podés detectar la imposibilidad sin dibujar todos los casos?",
+      "question": "¿Qué herramientas prueban que un grafo no es planar?",
+      "rehook": "Los obstáculos sobreviven incluso si insertamos vértices en sus aristas.",
+      "cover_sha256": "91b7d83a39863aad7ac337f3d740fd62e5d4576146b7560e2001a75c11b44fd4"
+    },
+    "EP108": {
+      "video_sha256": "c2c8a6b717cf89a6a686dd3181d27c425276a4711dc1a3ce9d387cd7f82967f8",
+      "frames": 253,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Colorear sin conflictos",
+          "frames": [
+            13,
+            33,
+            57
+          ],
+          "hashes": [
+            "dec9058cb480b44454de158a5cc558ef76aeb1607dced7b010519e5d3713280b",
+            "30ea02d3abd61db755426976d323c1eca0134eaa0e357a2b5cc49c74247040b4",
+            "3c6229170c6b407a74f62a3d050682d7cf99f611f180fbaeb77e87e0be41441c"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Dos colores no bastan en C₅",
+          "frames": [
+            73,
+            90,
+            110
+          ],
+          "hashes": [
+            "4008b43cf15de271b78d2a105df728b2dd05d7c5064ce1d11ec3bc0a5ef527fc",
+            "0e079084ff2633421d056417370618d52d4eea7eea175a49c14968e30e0fd610",
+            "be6a5ee5ba2042578a48c0aecc36521df43b22dcdbd5f954509ce685a5568db5"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Completo K₄",
+          "frames": [
+            124,
+            139,
+            156
+          ],
+          "hashes": [
+            "50d05ccf32ccfd7ad4ba542ac0161da728ee71115827a581f8fc36f07b4081be",
+            "1f9acd08cde60890d575d3f0ac1863ce7dc95be8c5dd1651943665f8db98266a",
+            "9fb3e5589d6901f7ca7609b189a28779bb8b39522d22c9d55943cecf0c0b7202"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "El teorema de los cuatro colores",
+          "frames": [
+            170,
+            185,
+            202
+          ],
+          "hashes": [
+            "b0906083e0dc2a2cad0aa2b8339b4ad0288da5c71005ce7d1cc08456a0b79ec3",
+            "0f05bbce0dd417a1676fdc6366bc8960716a08982a34fb841515fad23f0d042f",
+            "57c4b97520efc3fa4526c05fec068871fdc266b932f738092bbf5b60aa7e0cc9"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Del mapa a su grafo de adyacencia",
+          "frames": [
+            216,
+            231,
+            248
+          ],
+          "hashes": [
+            "9d0c2b1e06693581fed840e8374d69df523911c368d5c49933658b96bf93d3eb",
+            "8f364d17aa5c416cf0f5e3430c47cfb8d472ef0c3afed1d82df1f2f3b4f5e0fe",
+            "a4b90c6c4239a2f3bcdde087ccfd60c69e2211fa53f30760fc0b39c03f16e1eb"
+          ]
+        }
+      ],
+      "hook": "¿Cuántos colores necesitamos para evitar conflictos entre vecinos?",
+      "question": "¿Qué mide χ(G) y cuándo alcanzan cuatro colores?",
+      "rehook": "Un ciclo impar ya obliga a sumar un color.",
+      "cover_sha256": "a1791e7325a4964e8932ee682761d5bb56ea0911fdd8a1392fbe453db054f406"
+    }
+  },
+  "cheat": {
+    "CS039_01.png": "e373b6c0c6de7092b8f6f39f1449e3028c3e3244133d528c91ddc70dfc6edf17",
+    "CS039_02.png": "29b66099e222f24f05822863b384eeb45dea51ff7ceae5d2dc50ba792f6a14e7",
+    "CS039_03.png": "215267c35d1acb916e3695b6c6e5afc6b0678d05e944d79d0b9b28b0f15d10f6",
+    "CS039_04.png": "4115c72dd0427771d523c056045f29fbb84c13196666466dc6c1b20455589649"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "600cb5d1aaeb0fcb391a262af4567e8481ab8eb354b23f6aa3f64463d754e31e",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "15 end-state frames, 4 CS full plates, critical tetrahedron projection from real R³, K4 continuous redraw, K3,3 subdivision, faces and colorings, overlay of interior regions and graph C4. Clarified exterior excluded, n≥3.",
+    "caution": "Final audiovisual QA pending approval."
+  }
+}
