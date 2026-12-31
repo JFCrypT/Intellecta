@@ -1,0 +1,258 @@
+{
+  "cycle": "MD17",
+  "episodes": {
+    "EP148": {
+      "video_sha256": "59089d23e98131b2e2a9c51143af5b74301c215bb4af98da441cffebc0b23609",
+      "frames": 175,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Alfabeto finito",
+          "frames": [
+            9,
+            22,
+            39
+          ],
+          "hashes": [
+            "57e23e85a1b9f92115201e9615fc53f2a7d3c89daf9ed1d61b63170905b8250a",
+            "08a810416dfb7a95a9960c2a09958f99222b14a054e68460b32a4e6127626644",
+            "42c9036a317328ed8abb484de626320c6e6fdff4473137a2d56023a1c8512972"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Cadena vacía",
+          "frames": [
+            50,
+            60,
+            73
+          ],
+          "hashes": [
+            "03446309258272cb11f2042aa00030e2252c04c8f8a6f01e7b05d9aa6eae54eb",
+            "596cf102566d9337fa0a5e2063b31ed94dfc5f2cff48e4ce907a3fe98a90d5a9",
+            "312ea0da791edb6fa4908f13a3302bec0a154488d2f0ca49dcb10cdcea5493fa"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Potencias del alfabeto",
+          "frames": [
+            83,
+            94,
+            108
+          ],
+          "hashes": [
+            "60ee45b9a5530642596055894b39cd8dd7b2ad22d0e9df408893cdecb49ae7f9",
+            "48e03742fb5b7b0d3f32c29a54251dded97b7fb6bb31e9a3637f8484bf8fe062",
+            "b35c297c127362d52008e8c29f0a5e4f13d6f8d89354339461f27520cdb883f2"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Concatenación",
+          "frames": [
+            117,
+            127,
+            139
+          ],
+          "hashes": [
+            "561463d8d4b70a23a06b85467bb497f8e661b31cf4b4c59212e9786ceea0a780",
+            "bd6b7854608f4fd01a8a91594f996c6aa8553489ef4b7c9dd11f46bc6021c29c",
+            "d53a6e93a18c097fda6c9b26fd916b0f046606c444f5da7becd9e2b6b95620e6"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Lenguajes",
+          "frames": [
+            149,
+            159,
+            172
+          ],
+          "hashes": [
+            "acb8f451a67446c8097757ba88a620544d0a54611e454696c20761f123f4a6c5",
+            "2894c7ac45d29fa7bde3678029b3a770d39aede1266bf1bfc8ee5edacb4b20f5",
+            "3544bd3ffb8c282be05c635e1397f7fefc17461568961f5023faefb88057e35f"
+          ]
+        }
+      ],
+      "hook": "¿Cómo se construyen infinitas palabras con solo dos símbolos?",
+      "question": "¿Qué distingue alfabeto, cadena y lenguaje?",
+      "rehook": "La cadena vacía no es un conjunto vacío ni un espacio.",
+      "cover_sha256": "96ec7e37bff1f8a647c39536b31ceb56d0445a2a751a7d2460c9a7a3d9d38bec"
+    },
+    "EP149": {
+      "video_sha256": "9e43e687c6cdbc104d775d18d85f91fd707ea1d904b3afc1baae8e20cde274e4",
+      "frames": 184,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Unión de lenguajes",
+          "frames": [
+            10,
+            25,
+            44
+          ],
+          "hashes": [
+            "83f8d5cc3777ca82390537abd2ba53d9b72f1bb5af0e3962f87ebf56da001a24",
+            "d4127f91f003e3e87f8830891f9207ff8eeab6396ca5cfa4dbdd861f0062f2a7",
+            "909e2c9b1428297003d2ea467d60bebb48d1e372f10a13fad5a96a14da8119f7"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Concatenación",
+          "frames": [
+            55,
+            65,
+            77
+          ],
+          "hashes": [
+            "035285908e7e0ea1e5e8968c4f064ec2fcc8655eb4a44125c297b4211c21b441",
+            "ecc9124b5d3a66274904535c794ac36c36959de2c16a93849825ee2a26050f39",
+            "62fcfd0d1677e3c5b6d3c5a335fbe90d72073e7392b467584d5f63270e13c85f"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Estrella de Kleene",
+          "frames": [
+            86,
+            95,
+            105
+          ],
+          "hashes": [
+            "20ea50aca116a45e4edf0a1ef444b91953105d558d0694c0de84cf490814292a",
+            "263005163522ce007881ccfca36bc7f1ebb8fdfd5d74038d0d669ec6b9346542",
+            "863b31de4d5b8ce5ccd070be0020e416768849e1ba6009f41640926483200a78"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Expresión a*b*",
+          "frames": [
+            116,
+            128,
+            142
+          ],
+          "hashes": [
+            "6a18f72b72b6ea11972408bd2a70cf5b1a20c568b7f60c68315ee46cdc80ca3b",
+            "406e2eee0062fa49323c7f067c674ca2f98e7be82461fc29a3dd00e3acc1ee12",
+            "16ec1b61d98b155d4094c4b186a094be0a53cf1b1d4bdc1c8d37ee70726451ad"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Operadores y prioridades",
+          "frames": [
+            154,
+            166,
+            180
+          ],
+          "hashes": [
+            "b00a591cd784c7a994490adc50e30505b13b2f4bb5b34a07133af2247e02dd9c",
+            "b7931d4d22713e7b240b2718e55621077dad7881f0f127dd535b4b3063db0e83",
+            "97b5b3170be099d2a7b412aa3200eece3d76acfd71be1782828fa673fd224cb3"
+          ]
+        }
+      ],
+      "hook": "¿Cómo describir miles de cadenas con una sola expresión?",
+      "question": "¿Qué construcciones definen un lenguaje regular?",
+      "rehook": "Una estrella acepta incluso cero repeticiones.",
+      "cover_sha256": "651be192a22c04ad9c506b6b6512059ce6754d5e536d60d9d0692c68565bc9df"
+    },
+    "EP150": {
+      "video_sha256": "1e2792ddac8534c5864f66391a42cdae7f3f63c92392bc9da5d3e9ba5b7f2729",
+      "frames": 177,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Regular frente a no regular",
+          "frames": [
+            10,
+            25,
+            44
+          ],
+          "hashes": [
+            "69a4faad8c767123dfbb1d83265236568b1b2b1b28698ebb3b0076e7722911a6",
+            "03fe2932f6285d849132f0739a8e696d9f9b4e2b4e1a2ca1fafaf1d2a038fbb4",
+            "695fec2da49348ceff1588caddbd4358659a99c8db6178f71289621817c6acf5"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Lema de bombeo",
+          "frames": [
+            56,
+            66,
+            79
+          ],
+          "hashes": [
+            "3a8d5b796fbe830174958b3b38b5146b0dfb3c26c2bdee58e84f264129f61e05",
+            "714a6521be447c253665cc6b496bbd0bfffed3c97a46cfaec60d79cc7c6c2700",
+            "dd7f365026f773f765870edebd6b53e241af7c0798a7744bf904de9b43bd61ec"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Elegir una palabra",
+          "frames": [
+            88,
+            98,
+            110
+          ],
+          "hashes": [
+            "b100e0d6a55ff2388399ff7a703ca693b6d6080a2af4a0ee3747008a31c3417d",
+            "53f4708d4cf42bb1e5920f295edeb2ec39f836dd7d046ec2f99959b7fd7fa416",
+            "0728c99f7630d8c4c4a0de6317594b17276574e2c754746c75277800909e4728"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "Bombear hacia abajo",
+          "frames": [
+            119,
+            129,
+            141
+          ],
+          "hashes": [
+            "896451b1e9ce83975fc7f639444daf586130449c594396fa18a56863fe56a683",
+            "2932130250e58f068ff9bcbf99668ddef677bcafb30fb5c7336fa316c34a926c",
+            "d6ed99dfffa61c7c051d3b33d78e190717c9f213219521467e1c429eab615079"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Conclusión lógica",
+          "frames": [
+            151,
+            161,
+            174
+          ],
+          "hashes": [
+            "8bf2a07875e001565111522d385919ad7296e74d4d5d10287be816fa2e7b2cc2",
+            "2af38beace6e6e2d8a8fe416c37b1842e05ac82b5fde52b24810ca258c95d3a9",
+            "88bbd45e71893bce195b5e6b882d82872fa34b78606f11e486bfeb87d930b4d1"
+          ]
+        }
+      ],
+      "hook": "¿Puede un autómata finito recordar una cantidad arbitraria de letras?",
+      "question": "¿Por qué aⁿbⁿ no es un lenguaje regular?",
+      "rehook": "Para refutar regularidad basta demostrar que se rompe cualquier descomposición válida.",
+      "cover_sha256": "9cbbab6164ed90be67bd7bf3d45c0a0acc2742e8f6d73e784c5704e962db50ee"
+    }
+  },
+  "cheat": {
+    "CS053_01.png": "8ae35b11f40fae7222dce77167ea3f0e4f91a7e8acbdf626260c74e44df404e7",
+    "CS053_02.png": "47a397185b9c66902e6bf60c783ab52d464e24266178c0f9892c7a3e5264e3be",
+    "CS053_03.png": "fe03167840fec6d21929d93f9b27a1c936e5d19043ac6a57edabaed50569bb83",
+    "CS053_04.png": "13ab6935ec70004a035d821c51d4f9560a8ae319a8473524ddb639feb53cc1f7"
+  },
+  "status": "previsualización – pendiente de aprobación",
+  "qa_theory_sha256": "9532030a6101cd291f5bcf290f6216497878da151667da19f98a04589df47ad2",
+  "visual_qa": {
+    "status": "PASS preliminary",
+    "checked": "Montaje de 15 escenas, árbol de palabras, concatenación y cadenas, bombeo con eliminación de y y resultado fuera del lenguaje; 4 placas revisadas.",
+    "caution": "Final audiovisual QA pending explicit approval."
+  }
+}
