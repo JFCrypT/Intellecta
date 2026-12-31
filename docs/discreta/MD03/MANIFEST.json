@@ -82,7 +82,7 @@
       "cover_sha256": "bec607789a4cee78ee927ed6ba29e6f4a80e581e12028907c78f5303abbe17f3"
     },
     "EP107": {
-      "video_sha256": "43b21a1199413f73774f35d86e456a767bbc1bf804166fb2f2fdec156f627fe6",
+      "video_sha256": "8c57b607219c8e73de8fb7e5b7cd2f688fd95046f94156750ae3f0d2207a7686",
       "frames": 173,
       "scenes": [
         {
@@ -150,9 +150,9 @@
             170
           ],
           "hashes": [
-            "7d3cd833a6bd9432c25b9e3a3c2a50fcbe7fc19bb6bb84c2b038eac4ce96efde",
-            "f9a085634487195391746d6158d5f9d26b835baf8760313818e15e3778c33c8d",
-            "bf6b62935b44ae33911ff3c37ceaac2cdf829f4011db5b0ec2cce8025a15bc6f"
+            "eaae9b0ca342d1068295d82c5cb815c4e89552fa6052e478780d4ce523d27840",
+            "ccf68b40c1294805e62d5cac9d42de9e63169f75a7fc0b12c755032aa6e66294",
+            "970e10e147063dbb1aa13c72a892c10bd67b9b90ad3425b9682917f0a38a9b6c"
           ]
         }
       ],
@@ -243,16 +243,15 @@
     }
   },
   "cheat": {
-    "CS039_01.png": "e373b6c0c6de7092b8f6f39f1449e3028c3e3244133d528c91ddc70dfc6edf17",
-    "CS039_02.png": "29b66099e222f24f05822863b384eeb45dea51ff7ceae5d2dc50ba792f6a14e7",
-    "CS039_03.png": "215267c35d1acb916e3695b6c6e5afc6b0678d05e944d79d0b9b28b0f15d10f6",
-    "CS039_04.png": "4115c72dd0427771d523c056045f29fbb84c13196666466dc6c1b20455589649"
+    "CS039_01.png": "d491a8501bd8d08fb3da8f8d4a8c58f5d3c80b8399e625960e086abc2fdc87d4",
+    "CS039_02.png": "4459aba22c0234d6a51bc7be8d6a22d7996d08da501308e9838b0f9e6321730f",
+    "CS039_03.png": "8addb15bb734e51f9ce2db21b363f646efc9bd597e79dc9bf864b7b8c10451a7",
+    "CS039_04.png": "f562a670d833b04b3ebd89caf53de986f1f7989e429bd75e58c7bf68ad10d719"
   },
-  "status": "previsualización – pendiente de aprobación",
-  "qa_theory_sha256": "600cb5d1aaeb0fcb391a262af4567e8481ab8eb354b23f6aa3f64463d754e31e",
+  "status": "previsualización v1.1 – pendiente de aprobación",
+  "qa_theory_sha256": "e6f85cab8c473c0774372288f4fd0b951bfad4e7830a9cfbbf3c76ed12599626",
   "visual_qa": {
     "status": "PASS preliminary",
-    "checked": "15 end-state frames, 4 CS full plates, critical tetrahedron projection from real R³, K4 continuous redraw, K3,3 subdivision, faces and colorings, overlay of interior regions and graph C4. Clarified exterior excluded, n≥3.",
-    "caution": "Final audiovisual QA pending approval."
+    "checked": "v1.1 SHA de cada imagen y vídeo, encabezados A/B/C; PDF texto Unicode sin cuadrados/sustitución. Inspección de montajes y escenas corregidas, QA audiovisual final pendiente de aprobación."
   }
 }
