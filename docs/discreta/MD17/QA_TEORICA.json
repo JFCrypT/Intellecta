@@ -10,5 +10,11 @@
     "regex equivalence exhaustive lengths 0–7",
     "language concatenation",
     "all admissible pumping decompositions for p=1…79; algebraic proof for general p"
-  ]
+  ],
+  "revision_v11": {
+    "status": "PASS",
+    "summary": "Conjunto vacío vs cadena vacía; unión/concatenación/Kleene; lema de bombeo, cuantificadores y elección universal de partición válida. Extensión declarada.",
+    "source": "MIT 18.404J, Sipser Lecture 3, pumping lemma https://live.ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/a77711ed3d212bf472f3485883a121e0_MIT18_404f20_lec3.pdf#page=8",
+    "typography": "Embebido PDF y fallback Unicode, cobertura por cmap de Inter, DejaVu Sans, Noto Sans Math; sin sustitución silenciosa."
+  }
 }
