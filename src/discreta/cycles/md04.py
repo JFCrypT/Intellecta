@@ -16,27 +16,49 @@ def compare(s):
             k=next(i for i,x in enumerate(E)if set(x)=={u,v});tot+=weight(u,v);s.play(marker.animate.move_to(p[v]),lines[k].animate.set_color(c).set_stroke(width=6),run_time=.36)
         s.play(FadeIn(pill(' → '.join(seq)+f'  = {tot}',0,-.9-j*.9,w=6.8,h=.68,c=c,size=27)),run_time=.3);s.remove(marker)
     s.wait(.4)
-def dijkstra_trace(s,limit=5,label_final=True):
-    a,b,nodes,lines,p=graph_shapes(V,E,P,weights=W);s.play(Create(a),FadeIn(b),run_time=.8)
-    dist={v:float('inf')for v in V};dist['A']=0;prev={};done=set();values={}
-    for i,v in enumerate(V):
-        x=-2.9+i*1.45
-        s.add(label(v,x,-.30,25,CYAN));o=pill('0'if v=='A'else'∞',x,-.97,w=1.27,h=.67,c=WHITE);s.add(o);values[v]=o
-    note=label('Inicializar distancias tentativas',0,-2.13,25,MUTED);s.add(note)
-    for k in range(limit):
-        u=min((v for v in V if v not in done),key=lambda v:(dist[v],v));assert dist[u]<float('inf');done.add(u)
-        s.play(nodes[u].animate.set_fill(AMBER,opacity=.5).set_stroke(AMBER,width=4),Transform(note,label(f'Fijar {u}: d={dist[u]}',0,-2.13,27,AMBER)),run_time=.36)
+def computed_trace():
+    dist={v:float('inf')for v in V};dist['A']=0;prev={};done=[];events=[]
+    for _ in V:
+        u=min((v for v in V if v not in done),key=lambda v:(dist[v],v));done.append(u)
+        rel=[]
         for v in sorted(G.neighbors(u)):
             if v in done:continue
-            n=dist[u]+G[u][v]['weight'];j=next(i for i,e in enumerate(E)if set(e)=={u,v})
-            old=dist[v];comparetext=f'{u}→{v}: {dist[u]}+{G[u][v]["weight"]}={n}'
-            s.play(lines[j].animate.set_color(AMBER),Transform(note,label(comparetext,0,-2.13,26,CYAN)),run_time=.30)
-            if n<old:
-                dist[v]=n;prev[v]=u;x=-2.9+V.index(v)*1.45
-                s.play(Transform(values[v],pill(str(n),x,-.97,w=1.27,h=.67,c=CYAN)),run_time=.28)
-            s.play(lines[j].animate.set_color(EDGE),run_time=.16)
-    if label_final:s.play(FadeIn(label('Fijados: '+', '.join(v for v in V if v in done),0,-3.4,25,AMBER)),run_time=.3)
-    s.wait(.4);return dist,prev
+            old=dist[v];can=dist[u]+G[u][v]['weight'];improved=can<old
+            if improved:dist[v]=can;prev[v]=u
+            rel.append((v,old,can,improved))
+        events.append((u,rel,dist.copy(),prev.copy(),done.copy()))
+    return events
+TRACE=computed_trace()
+def dijkstra_trace(s,limit=5,label_final=True,start=0):
+    # Initialize exact snapshot before the requested new stage; never replay past steps.
+    a,b,nodes,lines,p=graph_shapes(V,E,P,weights=W,vertex_radius=.26);s.play(Create(a),FadeIn(b),run_time=.5)
+    dist={v:float('inf')for v in V};dist['A']=0;prev={};done=[]
+    if start:_,_,dist,prev,done=TRACE[start-1];dist=dist.copy();prev=prev.copy();done=done.copy()
+    for v in done:nodes[v].set_fill(AMBER,opacity=.45).set_stroke(AMBER,width=4)
+    values={};preds={};letters={}
+    for i,v in enumerate(V):
+        x=-2.9+i*1.45;val='∞'if np.isinf(dist[v])else str(dist[v])
+        letters[v]=label(v,x,-.30,26,AMBER if v in done else CYAN);s.add(letters[v]);values[v]=pill(val,x,-.97,w=1.27,h=.67,c=AMBER if v in done else CYAN,size=31);s.add(values[v])
+        preds[v]=label('p:'+prev.get(v,'—'),x,-1.55,24,MUTED,1.25);s.add(preds[v])
+    note=label('Fijados: '+(', '.join(done) or '—'),0,-2.25,25,MUTED);s.add(note)
+    statuses=label('Ámbar: definitivo · cian: tentativo',0,-3.4,23,MUTED);s.add(statuses)
+    if limit==start:s.wait(.7);return dist,prev
+    for u,rel,_,_,_ in TRACE[start:limit]:
+        done.append(u);x=-2.9+V.index(u)*1.45;selected=Circle(radius=.43,color=AMBER,stroke_width=4).move_to(p[u])
+        s.play(Create(selected),nodes[u].animate.set_fill(AMBER,opacity=.66).set_stroke(AMBER,width=4),Transform(letters[u],label(u,x,-.30,26,AMBER)),Transform(values[u],pill(str(dist[u]),x,-.97,w=1.27,h=.67,c=AMBER,size=31)),Transform(note,label(f'Fijar {u}: d={dist[u]} (mínimo)',0,-2.25,27,AMBER)),run_time=.55)
+        for v,old,can,improved in rel:
+            j=next(i for i,e in enumerate(E)if set(e)=={u,v});x=-2.9+V.index(v)*1.45
+            unit=(p[v]-p[u])/np.linalg.norm(p[v]-p[u]);aa=p[u]+unit*.31;bb=p[v]-unit*.31
+            pulse=Dot(aa,radius=.105,color=AMBER if improved else ROSE);glow=Line(aa,bb,color=AMBER if improved else ROSE,stroke_width=8)
+            oldstr='∞'if np.isinf(old)else str(old)
+            s.add(pulse);s.play(Create(glow),pulse.animate.move_to(bb),Transform(note,label(f'{u}→{v}: {dist[u]}+{weight(u,v)}={can}',0,-2.25,27,CYAN)),run_time=.48,rate_func=linear)
+            if improved:
+                dist[v]=can;prev[v]=u
+                s.play(Transform(values[v],pill(str(can),x,-.97,w=1.27,h=.67,c=CYAN,size=31)),Transform(preds[v],label('p:'+u,x,-1.55,24,CYAN,1.25)),Transform(note,label(f'{v}: {oldstr} → {can} · mejora',0,-2.25,27,AMBER)),run_time=.43)
+            else:s.play(Transform(note,label(f'{v}: {can} ≥ {oldstr} · conservar',0,-2.25,27,ROSE)),run_time=.32)
+            s.play(FadeOut(pulse),FadeOut(glow),run_time=.18)
+        s.play(FadeOut(selected),Transform(statuses,label('Fijados: '+', '.join(done),0,-3.4,24,AMBER)),run_time=.32)
+    s.wait(.7);return dist,prev
 def predecessor(s,reverse=False):
     a,b,nodes,lines,p=graph_shapes(V,E,P,weights=W);s.play(Create(a),FadeIn(b),run_time=.7)
     path=list('EDBCA'if reverse else'ACBDE');marker=Dot(p[path[0]],color=AMBER,radius=.10);s.add(marker)
@@ -58,15 +80,15 @@ EPISODES={
 ('La condición importante','Un peso negativo puede romper la selección voraz.','Dijkstra: w(e)≥0','Este ejemplo dirigido tiene peso −4.\nUsar un algoritmo apto para pesos negativos.',negative)
 ]},
 'EP110':{'title':'Dijkstra: la relajación','hook':'¿Cómo encuentra un algoritmo la ruta más barata sin probarlas todas?','question':'¿Cómo se actualiza la distancia tentativa en Dijkstra?','rehook':'El vecino más barato se confirma y puede mejorar todos los demás.','scenes':[
-('Inicializar distancias','Desde A: solo conocemos d(A)=0.','d(A)=0; d(resto)=∞','Usamos un grafo conexo con pesos\nno negativos.',lambda s:dijkstra_trace(s,1)),
-('Relajación','Fijamos A; sus vecinos reciben candidatos.','d(v)←min(d(v),d(u)+w(u,v))','Desde A: B=4, C=1. Elegimos C\npor ser el menor candidato sin fijar.',lambda s:dijkstra_trace(s,2)),
-('Una mejora real','Al fijar C, cambia la estimación de B.','d(B)=min(4,1+2)=3','Relajar C→B mejora costo 4 a 3.\nGuardamos también el predecesor.',lambda s:dijkstra_trace(s,3)),
-('El algoritmo sigue','Fijamos B y después D.','d(D)=4; d(E)=7','Los candidatos pueden bajar; cuando\nse fijan, son definitivos con w≥0.',lambda s:dijkstra_trace(s,4)),
-('Distancias mínimas','Desde A hacia todos los nodos.','(A,B,C,D,E)=(0,3,1,4,7)','El vértice de menor distancia tentativa\nse fija una sola vez. El proceso termina.',lambda s:dijkstra_trace(s,5))
+('Inicializar distancias','Desde A: solo conocemos d(A)=0.','d(A)=0; d(resto)=∞','Usamos un grafo conexo con pesos\nno negativos.',lambda s:dijkstra_trace(s,0)),
+('Relajación','Fijamos A; sus vecinos reciben candidatos.','d(v)←min(d(v),d(u)+w(u,v))','Desde A: B=4, C=1. Elegimos C\npor ser el menor candidato sin fijar.',lambda s:dijkstra_trace(s,1,start=0)),
+('Una mejora real','Al fijar C, cambia la estimación de B.','d(B)=min(4,1+2)=3','Relajar C→B mejora costo 4 a 3.\nGuardamos también el predecesor.',lambda s:dijkstra_trace(s,2,start=1)),
+('El algoritmo sigue','Fijamos B y después D.','d(D)=4; d(E)=7','Los candidatos pueden bajar; cuando\nse fijan, son definitivos con w≥0.',lambda s:dijkstra_trace(s,4,start=2)),
+('Distancias mínimas','Desde A hacia todos los nodos.','(A,B,C,D,E)=(0,3,1,4,7)','El vértice de menor distancia tentativa\nse fija una sola vez. El proceso termina.',lambda s:dijkstra_trace(s,5,start=4))
 ]},
 'EP111':{'title':'Dijkstra: recuperar la ruta','hook':'Saber que el costo es siete no te dice por dónde ir.','question':'¿Cómo reconstruimos el camino óptimo?','rehook':'Leé los predecesores al revés y aparece la ruta completa.','scenes':[
 ('Distancias y predecesores','Dijkstra registra un antecesor cuando mejora d.','pred(v)=u','Al relajar una arista con mejora,\nse actualiza el predecesor.',lambda s:dijkstra_trace(s,2)),
-('Seguimos E hacia atrás','pred(E)=D, pred(D)=B, pred(B)=C.','E ← D ← B ← C ← A','El destino remonta los predecesores\nhasta alcanzar el origen.',lambda s:predecessor(s,True)),
+('Seguimos E hacia atrás','pred(E)=D, pred(D)=B, pred(B)=C.','E → D → B → C → A','El destino remonta los predecesores\nhasta alcanzar el origen.',lambda s:predecessor(s,True)),
 ('Invertimos la secuencia','Ahora leemos el camino en sentido de ida.','A→C→B→D→E','Reconstrucción óptima desde origen\na destino; costo 1+2+1+3=7.',lambda s:predecessor(s,False)),
 ('Comprobación del camino','Sumar pesos de las aristas seleccionadas.','W(P)=7=d(E)','Si existen empates puede haber varias rutas\nóptimas; un predecesor elige una.',compare),
 ('No confundir con árbol mínimo','Dijkstra minimiza desde un origen.','SPT ≠ MST en general','El árbol de caminos mínimos no tiene por qué\nminimizar la suma global de aristas.',lambda s:dijkstra_trace(s,5))
@@ -75,5 +97,5 @@ CHEAT={'id':'CS040','title':'Dijkstra y rutas mínimas','plates':[
 {'title':'Grafos ponderados','frame':'EP109_03_C.png','rows':[('Peso','w(e) es costo, distancia, latencia o magnitud elegida.'),('Costo','W(P)=Σ w(e). Distancia ponderada: menor costo de un camino.'),('Comparación','A–C–E: 10; A–C–B–D–E: 7. Menos aristas no implica menor costo.'),('Condición','Dijkstra requiere pesos no negativos. Con pesos negativos no se garantiza.')]},
 {'title':'Algoritmo de Dijkstra','frame':'EP110_03_C.png','rows':[('Inicializar','d(origen)=0, restantes infinito, S vacío.'),('Elegir','u con menor distancia tentativa entre los no fijados.'),('Relajar','Si d(u)+w(u,v)<d(v), actualizar distancia y pred(v)=u.'),('Terminar','Cuando todos alcanzables están fijados (o el destino); inalcanzables quedan infinito.')]},
 {'title':'Traza del ejemplo','frame':'EP110_05_C.png','rows':[('A','Fija A=0; d(B)=4, d(C)=1.'),('C','Fija C=1; mejora B=3, D=6, E=10.'),('B y D','B=3 mejora D=4; D=4 mejora E=7.'),('Resultado','D=(0,3,1,4,7) para A,B,C,D,E. Orden A,C,B,D,E.')]},
-{'title':'Reconstrucción y control','frame':'EP111_03_C.png','rows':[('Predecesores','E←D←B←C←A, luego invertir.'),('Ruta','A→C→B→D→E, 4 aristas, costo total 7.'),('Empates','Puede haber más de una ruta óptima. Si d=∞, no hay camino desde origen.'),('Diferencia','Árbol de caminos mínimos ≠ árbol recubridor mínimo en general.')]},
+{'title':'Reconstrucción y control','frame':'EP111_03_C.png','rows':[('Predecesores','E→D→B→C→A (seguir pred); luego invertir.'),('Ruta','A→C→B→D→E, 4 aristas, costo total 7.'),('Empates','Puede haber más de una ruta óptima. Si d=∞, no hay camino desde origen.'),('Diferencia','Árbol de caminos mínimos ≠ árbol recubridor mínimo en general.')]},
 ]}
