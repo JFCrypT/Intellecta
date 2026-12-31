@@ -1,0 +1,92 @@
+{
+  "status": "PASS visual de preliminares",
+  "version": "MD04 v3.0",
+  "revisiones": [
+    "Ausencia de glifos cuadrados y recortes en muestras",
+    "Pesos asociados a aristas reales y sin ambigüedad",
+    "Fórmulas de comparación separadas, resultados dominantes",
+    "L/P/S legibles y coherentes con trazas",
+    "Peso negativo en grafo dirigido marcado como adicional",
+    "Destino v7 definitivo, v6 provisional hasta búsqueda completa",
+    "CS040 sin imagen de PDF y títulos/figuras/tablas completos"
+  ],
+  "videos": {
+    "EP109": {
+      "segundos_muestras": [
+        0,
+        0.7,
+        2,
+        4.5,
+        7,
+        8.79,
+        10.58,
+        12.36,
+        14.15,
+        15.94,
+        17.73,
+        19.52,
+        21.31,
+        23.09,
+        24.88,
+        26.67,
+        28.46,
+        28.958333
+      ],
+      "contacto": "qa/EP109_contact.jpg",
+      "sha256": "a21042fffe379cc74ae3f3290fc057a748f7d2909a787a64d017de6ea77d6f5b"
+    },
+    "EP110": {
+      "segundos_muestras": [
+        0,
+        0.7,
+        2,
+        4.5,
+        7,
+        9.89,
+        12.78,
+        15.67,
+        18.56,
+        21.44,
+        24.33,
+        27.22,
+        30.11,
+        33.0,
+        35.89,
+        38.78,
+        41.67,
+        42.166667
+      ],
+      "contacto": "qa/EP110_contact.jpg",
+      "sha256": "0a13370acea6279c81c97002bc17b2bfe99b8ea55b1f09f056ee8962794dbe3d"
+    },
+    "EP111": {
+      "segundos_muestras": [
+        0,
+        0.7,
+        2,
+        4.5,
+        7,
+        9.02,
+        11.04,
+        13.06,
+        15.08,
+        17.1,
+        19.12,
+        21.15,
+        23.17,
+        25.19,
+        27.21,
+        29.23,
+        31.25,
+        31.75
+      ],
+      "contacto": "qa/EP111_contact.jpg",
+      "sha256": "a076daefa8dbc184cea9b6ed0449b54de5c8c461864377f225369dc4685b5586"
+    }
+  },
+  "CS040": {
+    "muestras": 4,
+    "contacto": "qa/CS040_contact.jpg",
+    "sha256": "fc80821f338617f85d1ae80edf5f8bd975af1c3bf756e8607651df761a75c1d3"
+  }
+}

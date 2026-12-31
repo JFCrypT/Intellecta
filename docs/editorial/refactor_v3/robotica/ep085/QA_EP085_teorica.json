@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "scope": "preliminar muda, modelo plano 2R ideal; no mide precisión mecánica ni dinámica",
+  "source_sha256": "b63cff04d6272397338881b93d9b53a2a83d190e36c9c45d55edb29978f064e6",
+  "bibliography": [
+    {
+      "title": "Lynch y Park, Modern Robotics, Cambridge UP, cap. 5, 2R example",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/"
+    },
+    {
+      "title": "University of Illinois Urbana-Champaign, Robotic Systems, Kinematics, nR serial-link formulas",
+      "url": "https://motion.cs.illinois.edu/RoboticSystems/Kinematics.html"
+    },
+    {
+      "title": "UIUC ECE470 Introduction to robot dynamics, slides 6 onward: 2R geometry and orientation",
+      "url": "https://publish.illinois.edu/ece470-intro-robotics/files/2023/11/ECE470FA23RobotDynamics.pdf#page=6"
+    }
+  ],
+  "checks": {
+    "random_configurations": 2000,
+    "maximum_error_m_vs_homogeneous_transforms": 1.457167719820518e-16,
+    "maximum_link_length_error_m": 5.551115123125783e-17,
+    "trajectory_configurations": 2100,
+    "radial_range_m": [
+      0.1927249446635231,
+      0.3499998685749796
+    ],
+    "q0_90_m": [
+      0.2,
+      0.15
+    ],
+    "q30_90_m": [
+      0.09820508075688779,
+      0.2299038105676658
+    ],
+    "phi_q30_90_deg": 120,
+    "phi_q0_90_deg": 90,
+    "example_executed": "import numpy as np\nL1,L2 = 0.20,0.15\ndef fk(q):\n    a,b = q\n    x=L1*np.cos(a)+L2*np.cos(a+b)\n    y=L1*np.sin(a)+L2*np.sin(a+b)\n    return np.array([x,y])\nq=np.deg2rad([0,90])\nprint(fk(q))",
+    "example_output": "[0.2  0.15]"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "estado": "PASS teórico y fidelidad al ejemplo; QA visual documentado en hojas de contacto; preliminares silenciosas, no son master final",
+  "version": "MD04-v3.0",
+  "fuentes": [
+    {
+      "material": "Clase 3 - Árboles, algoritmos y grafos ponderados",
+      "uso": "pp.4–9 pesos, camino, distancia, matriz y peso total; pp.11–15 algoritmo; p.16 dibujo, pp.17–23 traza; pp.24–26 código/ruta",
+      "sha256": "1a16b1862a1164dc593f39d776269ac892c62ac23287d775e86548cd4a2b4945",
+      "privado": true
+    },
+    {
+      "fuente": "MIT OCW 6.006 Spring 2020 Lecture 11 Weighted Shortest Paths",
+      "url": "https://live.ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/aa57a9785adf925bc85c1920f53755a0_MIT6_006S20_lec11.pdf"
+    },
+    {
+      "fuente": "MIT OCW 6.006 Spring 2020 Lecture 13 Dijkstra",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-13-dijkstra/"
+    },
+    {
+      "fuente": "E. W. Dijkstra (1959), A note on two problems in connexion with graphs, Numerische Mathematik 1, 269–271; artículo histórico original sobre camino mínimo y árbol recubridor",
+      "url": "https://doi.org/10.1007/BF01386390"
+    }
+  ],
+  "verificacion": {
+    "grafo": {
+      "vertices": 7,
+      "aristas exactas": [
+        [
+          1,
+          3,
+          30
+        ],
+        [
+          1,
+          2,
+          13
+        ],
+        [
+          2,
+          5,
+          10
+        ],
+        [
+          2,
+          4,
+          50
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          3,
+          4,
+          9
+        ],
+        [
+          4,
+          5,
+          45
+        ],
+        [
+          4,
+          7,
+          11
+        ],
+        [
+          5,
+          7,
+          27
+        ],
+        [
+          5,
+          6,
+          41
+        ],
+        [
+          6,
+          7,
+          32
+        ]
+      ],
+      "peso total": 273
+    },
+    "rutas simples enumeradas": 18,
+    "destino": 7,
+    "costo": 48,
+    "ruta": [
+      1,
+      2,
+      5,
+      3,
+      4,
+      7
+    ],
+    "ruta corta en aristas": [
+      1,
+      3,
+      4,
+      7
+    ],
+    "costo alternativa": 50,
+    "orden": [
+      1,
+      2,
+      5,
+      3,
+      4,
+      7
+    ],
+    "relajaciones": 11,
+    "sin cambio": 2,
+    "L": {
+      "1": 0,
+      "2": 13,
+      "3": 28,
+      "4": 37,
+      "5": 23,
+      "6": 64,
+      "7": 48
+    },
+    "P": {
+      "1": null,
+      "2": 1,
+      "3": 5,
+      "4": 3,
+      "5": 2,
+      "6": 5,
+      "7": 4
+    },
+    "v6 estado": "provisional al finalizar v7",
+    "CS040 tabla 7 filas × 7 columnas L/P": "49 celdas comparadas exactamente",
+    "SPT tras continuar": 89,
+    "MST": {
+      "peso": 80,
+      "subconjuntos examinados": 462,
+      "arboles validos": 156
+    },
+    "contraejemplo adicional dirigido": {
+      "Dijkstra fija": 2,
+      "distancia real": 1
+    }
+  },
+  "archivos": {
+    "videos/EP109.mp4": {
+      "sha256": "6ce5c51956825a9196fc396be1529cf4955f133350ec0b753d13b6a2c02d2c6e",
+      "bytes": 1744924,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "707"
+          }
+        ],
+        "format": {
+          "duration": "29.458333",
+          "size": "1744924"
+        }
+      },
+      "decode": "PASS"
+    },
+    "videos/EP110.mp4": {
+      "sha256": "474349e29e50253197a2cbbf7c8dcb86ebd6edba51b5509fafd4efba4866123a",
+      "bytes": 2781934,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "1024"
+          }
+        ],
+        "format": {
+          "duration": "42.666667",
+          "size": "2781934"
+        }
+      },
+      "decode": "PASS"
+    },
+    "videos/EP111.mp4": {
+      "sha256": "6bee220c946b76a67b7b36e0021823e2b17742703154b4c28dc22e3438aec37b",
+      "bytes": 2269382,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "774"
+          }
+        ],
+        "format": {
+          "duration": "32.250000",
+          "size": "2269382"
+        }
+      },
+      "decode": "PASS"
+    },
+    "CS040/CS040_01.png": {
+      "sha256": "32164de5165441bb430d954ba2b693e64b748e73d2e103ca12e78166d15872f0",
+      "bytes": 97700,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS040/CS040_02.png": {
+      "sha256": "7c5f7b1db1e42a0042290de4dde13a12c8a2bc4c42992ae60fa0a7ab9987c3c9",
+      "bytes": 110795,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS040/CS040_03.png": {
+      "sha256": "24a5d0674c13c515b650133ad2fc84616eacd6e24f27703aaaa89795f3abb7ec",
+      "bytes": 128017,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "CS040/CS040_04.png": {
+      "sha256": "b7b9bf0ec4d9de20080fcec781689bbdf58ad971bfca1188116895daba086079",
+      "bytes": 92019,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "decode": "PASS"
+    },
+    "dijkstra_catedra.py": {
+      "sha256": "89ba4ad03a4e7c48c2f441ed7546a74c15853a6f9ba5134fc2dd53fd157fbe27",
+      "bytes": 10113
+    },
+    "md04_continuidad.py": {
+      "sha256": "74af4b53e90ae600046a3b86d2778673f5f7b0a139c8b808a0bc3d4d1391ac0d",
+      "bytes": 11628
+    },
+    "cs040.py": {
+      "sha256": "381996a521f018f3101aa1e9a6d9b208f98ff3ec2c2676751ce30fcef80e9ef7",
+      "bytes": 7948
+    },
+    "qa_md04_v3.py": {
+      "sha256": "9823a82766b57d421dbce0435063eb71be374d0eba6ba69eac268c9d5ebb178e",
+      "bytes": 7388
+    }
+  }
+}

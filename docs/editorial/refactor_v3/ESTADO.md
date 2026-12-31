@@ -1,26 +1,17 @@
 # Refactor editorial v3 · estado
 
-José aprobó el estilo de los tres pilotos v2 el 31/12/2026 11:19 ART. La revisión no autoriza por sí sola publicar piezas nuevas. El 31/12 no se publica. Objetivo: refactor de 36 ciclos completos; conservar orden y aprobar los cuatro contenidos del ciclo diario de forma explícita. Prioridad Robótica, MD01; MD04 se corrige en paralelo por fidelidad exacta de clase.
+**31/12/2026 11:28 ART — Robótica v3 y MD04 completos en previsualización y QA teórica/visual:** Robótica (EP085–087/CS032) 3 preliminares completas y 4 láminas, 3.456 fotogramas decodificados sin error, nuevo dossier entregado para aprobación expresa de versiones. MD04 EP109–111/CS040 con grafo EXACTO de cátedra 7 vértices, 11 aristas, 11 relajaciones, 49 celdas L/P, 18 caminos simples; ruta 1→2→5→3→4→7 costo48. Ambos ciclos cuentan como refactor visual completo, no publicado ni aprobado automáticamente. 2/36 completos; MD01, Autovalores, MD02, Señales, MD03 y Comunicaciones en curso. Archivo y QA verificados. No publicar hoy; máster de Robótica sujeto a aprobación exacta.
 
-## Criterios de aceptación
-
-- Pregunta conductora, movimiento significativo desde el primer segundo, recompensa temprana, posterior demostración y regancho auténtico. Visualización dominante y legible; no reemplazar método ni ejemplo del material original.
-- Verificación final contra bibliografía insignia y publicaciones técnicas confiables, fidelidad al material y cálculo independiente, corrección semántica de la animación y sus estados, sin glifos cuadrados, sin falsos supuestos.
-- Preliminares completas silenciosas (fuentes, QA, portada inicial y estados visuales), CS estáticas completas. Medios privados, código/QA textual en GitHub. Un ciclo solo pasa a aprobado con versión exacta expresamente confirmada. Producción/QA audiovisual y publicación únicamente luego de esa autorización.
-- Medir por red a edades comparables, no inventar guardados ni atribuir causalidad ni garantizar vistas.
-
-## Cola
-
-| Fecha objetivo | Ciclo | IDs | Estado de refactor |
+| Fecha objetivo | Ciclo | IDs | Estado |
 |---|---|---|---|
-| 2027-01-01 | Robótica matemática | EP085, EP086, EP087, CS032 | En curso |
+| 2027-01-01 | Robótica matemática | EP085, EP086, EP087, CS032 | Preliminares + QA PASS; aprobación pendiente |
 | 2027-01-02 | MD01 · Fundamentos de grafos | EP100, EP101, EP102, CS037 | En curso |
-| 2027-01-03 | Autovalores y autovectores | EP054, EP055, EP056, CS022 | Pendiente |
-| 2027-01-04 | MD02 · Representaciones y redes | EP103, EP104, EP105, CS038 | Pendiente |
-| 2027-01-05 | Matemática de señales y osciloscopio | EP091, EP092, EP093, CS034 | Pendiente |
-| 2027-01-06 | MD03 · Planaridad y coloración | EP106, EP107, EP108, CS039 | Pendiente |
-| 2027-01-07 | Comunicaciones digitales | EP097, EP098, EP099, CS036 | Pendiente |
-| 2027-01-08 | MD04 · Rutas óptimas | EP109, EP110, EP111, CS040 | En curso |
+| 2027-01-03 | Autovalores y autovectores | EP054, EP055, EP056, CS022 | En curso |
+| 2027-01-04 | MD02 · Representaciones y redes | EP103, EP104, EP105, CS038 | En curso |
+| 2027-01-05 | Matemática de señales y osciloscopio | EP091, EP092, EP093, CS034 | En curso |
+| 2027-01-06 | MD03 · Planaridad y coloración | EP106, EP107, EP108, CS039 | En curso |
+| 2027-01-07 | Comunicaciones digitales | EP097, EP098, EP099, CS036 | En curso |
+| 2027-01-08 | MD04 · Rutas óptimas | EP109, EP110, EP111, CS040 | Preliminares + QA PASS; aprobación pendiente |
 | 2027-01-09 | Métodos matemáticos | EP007, EP010, EP011, CS012 | Pendiente |
 | 2027-01-10 | MD05 · Árboles y búsquedas | EP112, EP113, EP114, CS041 | Pendiente |
 | 2027-01-11 | Integración numérica | EP048, EP049, EP050, CS020 | Pendiente |
@@ -50,4 +41,4 @@ José aprobó el estilo de los tres pilotos v2 el 31/12/2026 11:19 ART. La revis
 | 2027-02-04 | Autenticación y criptografía en Internet | EP094, EP095, EP096, CS035 | Pendiente |
 | 2027-02-05 | MD18 · Autómatas finitos | EP151, EP152, EP153, CS054 | Pendiente |
 
-Estado inicial: 0/36 ciclos completos bajo el nuevo estándar. Robótica, MD01 y MD04 en curso. No confundir los tres ejemplos piloto con tres ciclos cerrados. Ver manifiesto de trazabilidad.
+Conservar criterios de aceptación de AGENTS.md y Prompt Maestro; no confundir visto bueno del estilo con aprobación de versiones.
