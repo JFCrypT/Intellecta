@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "course": "Clase 7 aritmética modular pp. 4–69, estructuras y congruencias",
+  "sources": [
+    "MIT Goemans https://math.mit.edu/~goemans/18310S15/modarithm-algebra-notes.pdf",
+    "MIT 18.310 coding for secrecy https://math.mit.edu/~djk/18.310/Lecture-Notes/coding_for_secrecy_2007",
+    "MIT Mathematics for CS sections 9.6–9.9",
+    "SageMath arithmetic functions https://doc.sagemath.org/html/en/reference/rings_standard/sage/arith/misc.html"
+  ],
+  "checks": [
+    "216 associative sums mod6",
+    "inverse additive all mod6",
+    "zero divisors mod6 and all units mod5",
+    "congruence and inverse mod7",
+    "linear solutions explicit",
+    "CRT direct exhaustive and formula",
+    "noncoprime inconsistent example",
+    "generator test Z11* order10"
+  ],
+  "note": "Distinguish congruence on integers from equality in quotient. Ring need not be field; n≥2."
+}
