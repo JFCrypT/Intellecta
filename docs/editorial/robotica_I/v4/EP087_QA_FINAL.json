@@ -1,0 +1,422 @@
+{
+  "status": "PASS_THEORY_VISUAL_AUDIO_TEXT_SYNC; HUMAN_PERCEPTUAL_AND_OWNER_APPROVAL_PENDING",
+  "master_sha256": "4a4cc619a2373e59e7e9b6ae567f1e7826aab31d9f5dab39e378e5b057b3662b",
+  "cover_sha256": "7a736e900fb22be991de75e434ed9c29a9c425ff0f8eb013dcdc6c6376093789",
+  "cover_frame0": true,
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1080,
+        "height": 1920,
+        "coded_width": 1080,
+        "coded_height": 1920,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 752128,
+        "duration": "48.966667",
+        "bit_rate": "412409",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1469",
+        "extradata_size": 47,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2350368,
+        "duration": "48.966000",
+        "bit_rate": "196120",
+        "nb_frames": "2297",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "48.966667",
+      "size": "3780261",
+      "bit_rate": "617605",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf61.7.103"
+      }
+    }
+  },
+  "narrator_speed": 1,
+  "music_existing_stem_sha256": "6b45f7a49e28be382be504b720dd5662ac3b9040124824a64c8e98e35306d9ca",
+  "music_reprise_s": 5.0,
+  "voice": [
+    {
+      "take": "voz_01_47.wav",
+      "sha256": "7a095de7faf7e2ba4f9a13e8b9d4f6207e0a93a2753311937022fd3cd0c1dff5",
+      "pass": true,
+      "review": "ASR textual exact modulo puntuación y números"
+    },
+    {
+      "take": "voz_02_42.wav",
+      "sha256": "f07a1b382a23813eb262a9e6e30e7c0404f420154d428088af74bcf673ed322d",
+      "pass": true,
+      "review": "ASR textual exact modulo puntuación y números"
+    },
+    {
+      "take": "voz_03_42.wav",
+      "sha256": "00329c58ec055dfcabf20a1e25f2253bf705291bf643495ea88ed6fc482bca5e",
+      "pass": true,
+      "review": "ASR textual exact modulo puntuación y números"
+    },
+    {
+      "take": "voz_04_47.wav",
+      "sha256": "0e30fc1170beddf39431d71aadc5b914dddb8d68010f18910e146ea5b84cbdfc",
+      "pass": true,
+      "review": "ASR conserva barras alineadas, columnas sobre una recta, determinante nulo y dirección transversal; preposición en adicional sin alteración conceptual. Aprobación perceptual humana pendiente."
+    },
+    {
+      "take": "voz_05_42.wav",
+      "sha256": "32530dd181c587261283b8dc63bcb93074b8865065457e11d9690f26ef298eea",
+      "pass": true,
+      "review": "ASR textual exact modulo puntuación y números"
+    },
+    {
+      "take": "voz_06_43.wav",
+      "sha256": "2d0128f68dfb83af1a640bc7d1293169129d1925cf43b56845280a4dbe69af1e",
+      "pass": true,
+      "review": "ASR 100 posiciones y 10 elevado a menos 15 metros, equivalencia semántica y numérica verificada; no evaluación humana de dicción"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.14,
+      "end": 2.505,
+      "text": "Al extender el brazo, la punta pierde",
+      "y": 1384
+    },
+    {
+      "start": 2.515,
+      "end": 3.945,
+      "text": "una dirección instantánea de",
+      "y": 1384
+    },
+    {
+      "start": 3.955,
+      "end": 5.61,
+      "text": "movimiento ¿Por qué?",
+      "y": 1384
+    },
+    {
+      "start": 6.4399999999999995,
+      "end": 8.445,
+      "text": "Al derivar la cinemática directa,",
+      "y": 1168
+    },
+    {
+      "start": 8.455,
+      "end": 9.85,
+      "text": "obtenemos el jacobiano.",
+      "y": 1168
+    },
+    {
+      "start": 10.015,
+      "end": 11.405,
+      "text": "Transforma velocidades de las",
+      "y": 1168
+    },
+    {
+      "start": 11.415,
+      "end": 13.49,
+      "text": "articulaciones en velocidad de la punta.",
+      "y": 1168
+    },
+    {
+      "start": 13.84,
+      "end": 15.385,
+      "text": "Para los mismos ángulos y estas",
+      "y": 360
+    },
+    {
+      "start": 15.395,
+      "end": 17.945,
+      "text": "velocidades articulares, el cálculo da",
+      "y": 360
+    },
+    {
+      "start": 17.955,
+      "end": 19.665,
+      "text": "una velocidad hacia la izquierda y",
+      "y": 360
+    },
+    {
+      "start": 19.675,
+      "end": 20.21,
+      "text": "arriba.",
+      "y": 360
+    },
+    {
+      "start": 21.34,
+      "end": 23.325,
+      "text": "Cuando las barras se alinean, las",
+      "y": 440
+    },
+    {
+      "start": 23.335,
+      "end": 24.665,
+      "text": "columnas quedan sobre una misma",
+      "y": 440
+    },
+    {
+      "start": 24.675,
+      "end": 25.45,
+      "text": "recta.",
+      "y": 440
+    },
+    {
+      "start": 25.994999999999997,
+      "end": 28.105,
+      "text": "El determinante se anula y queda en la",
+      "y": 440
+    },
+    {
+      "start": 28.115,
+      "end": 29.47,
+      "text": "dirección transversal.",
+      "y": 440
+    },
+    {
+      "start": 31.240000000000002,
+      "end": 33.44500000000001,
+      "text": "Para evitar esa singularidad, elegimos",
+      "y": 1264
+    },
+    {
+      "start": 33.455000000000005,
+      "end": 35.81,
+      "text": "este segmento interior al alcance ideal,",
+      "y": 1264
+    },
+    {
+      "start": 35.835,
+      "end": 37.690000000000005,
+      "text": "conservando la rama positiva.",
+      "y": 1264
+    },
+    {
+      "start": 37.973333333333336,
+      "end": 39.65833333333334,
+      "text": "Comprobamos 100 posiciones y",
+      "y": 992
+    },
+    {
+      "start": 39.66833333333334,
+      "end": 41.13833333333334,
+      "text": "obtenemos un error numérico menor",
+      "y": 992
+    },
+    {
+      "start": 41.14833333333333,
+      "end": 43.64333333333334,
+      "text": "que 10 elevado a menos 15 metros.",
+      "y": 992
+    },
+    {
+      "start": 44.108333333333334,
+      "end": 46.65833333333334,
+      "text": "No es precisión física, el jacobiano",
+      "y": 992
+    },
+    {
+      "start": 46.66833333333334,
+      "end": 48.833333333333336,
+      "text": "describe velocidades instantáneas.",
+      "y": 992
+    }
+  ],
+  "decoded_aac_review": [
+    {
+      "scene": 1,
+      "start_s": 0.0,
+      "duration_s": 6.3,
+      "expected": "Al extender el brazo, la punta pierde una dirección instantánea de movimiento. ¿Por qué?",
+      "decoded_aac_asr": "Al extender el brazo, la punta pierde una dirección instantánea de movimiento. ¿Por qué?",
+      "normalized_expected": "al extender el brazo la punta pierde una direccion instantanea de movimiento por que",
+      "normalized_asr": "al extender el brazo la punta pierde una direccion instantanea de movimiento por que",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.786914587020874,
+      "rms": 0.0921429768204689,
+      "semantic_pass": true
+    },
+    {
+      "scene": 2,
+      "start_s": 6.3,
+      "duration_s": 7.4,
+      "expected": "Al derivar la cinemática directa, obtenemos el jacobiano: transforma velocidades de las articulaciones en velocidad de la punta.",
+      "decoded_aac_asr": "Al derivar la cinemática directa obtenemos el jacobiano. Transforma velocidades de las articulaciones en velocidad de la punta.",
+      "normalized_expected": "al derivar la cinematica directa obtenemos el jacobiano transforma velocidades de las articulaciones en velocidad de la punta",
+      "normalized_asr": "al derivar la cinematica directa obtenemos el jacobiano transforma velocidades de las articulaciones en velocidad de la punta",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.7945442795753479,
+      "rms": 0.12016606330871582,
+      "semantic_pass": true
+    },
+    {
+      "scene": 3,
+      "start_s": 13.7,
+      "duration_s": 7.5,
+      "expected": "Para los mismos ángulos y estas velocidades articulares, el cálculo da una velocidad hacia la izquierda y arriba.",
+      "decoded_aac_asr": "Para los mismos ángulos y estas velocidades articulares, el cálculo da una velocidad hacia la izquierda y arriba.",
+      "normalized_expected": "para los mismos angulos y estas velocidades articulares el calculo da una velocidad hacia la izquierda y arriba",
+      "normalized_asr": "para los mismos angulos y estas velocidades articulares el calculo da una velocidad hacia la izquierda y arriba",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.8163104057312012,
+      "rms": 0.10497577488422394,
+      "semantic_pass": true
+    },
+    {
+      "scene": 4,
+      "start_s": 21.2,
+      "duration_s": 9.9,
+      "expected": "Cuando las barras se alinean, las columnas quedan sobre una misma recta. El determinante se anula y queda la dirección transversal.",
+      "decoded_aac_asr": "Cuando las barras se alinean, las columnas quedan sobre una misma recta. El determinante se anula y queda en la dirección transversal.",
+      "normalized_expected": "cuando las barras se alinean las columnas quedan sobre una misma recta el determinante se anula y queda la direccion transversal",
+      "normalized_asr": "cuando las barras se alinean las columnas quedan sobre una misma recta el determinante se anula y queda en la direccion transversal",
+      "ratio": 0.9884169884169884,
+      "exact_asr": false,
+      "peak": 0.7907278537750244,
+      "rms": 0.07750610262155533,
+      "semantic_pass": true
+    },
+    {
+      "scene": 5,
+      "start_s": 31.1,
+      "duration_s": 6.733333333333333,
+      "expected": "Para evitar esa singularidad, elegimos este segmento interior al alcance ideal, conservando la rama positiva.",
+      "decoded_aac_asr": "Para evitar esa singularidad, elegimos este segmento interior al alcance ideal, conservando la rama positiva.",
+      "normalized_expected": "para evitar esa singularidad elegimos este segmento interior al alcance ideal conservando la rama positiva",
+      "normalized_asr": "para evitar esa singularidad elegimos este segmento interior al alcance ideal conservando la rama positiva",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.7908951640129089,
+      "rms": 0.09426207840442657,
+      "semantic_pass": true
+    },
+    {
+      "scene": 6,
+      "start_s": 37.833333333333336,
+      "duration_s": 11.133333333333333,
+      "expected": "Comprobamos cien posiciones y obtenemos un error numérico menor que diez elevado a menos quince metros. No es precisión física. El jacobiano describe velocidades instantáneas.",
+      "decoded_aac_asr": "Comprobamos 100 posiciones y obtenemos un error numérico menor que 10 elevado a menos 15 metros. No es precisión física, el jacobiano describe velocidades instantáneas.",
+      "normalized_expected": "comprobamos cien posiciones y obtenemos un error numerico menor que diez elevado a menos quince metros no es precision fisica el jacobiano describe velocidades instantaneas",
+      "normalized_asr": "comprobamos cien posiciones y obtenemos un error numerico menor que diez elevado a menos quince metros no es precision fisica el jacobiano describe velocidades instantaneas",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.7861450910568237,
+      "rms": 0.10166876763105392,
+      "semantic_pass": true
+    }
+  ],
+  "contact_sheet_sha256": "7f8bf366d3fd7958ab1f7e1bf0748d301399edb7c43c608bc5ca051c46744fc4",
+  "duration_s": 48.966667,
+  "visual_review": "19 fotogramas controlados, además verificación a 29,62 s y 30,9 s: q₂ →180° sin llegar, rango 2; q₂=180°, rango 1. Modelo planar: velocidad instantánea, no bloqueo físico. Error de cierre <10⁻¹⁵ m, no precisión real. Decoded ASR de escena4 añade «en» sin alterar la afirmación; no se garantiza dicción humana.",
+  "qa_theory": "QA_TEORIA_V4.json",
+  "asr_limits": "ASR checks semantic text, not complete perceptual naturalness",
+  "caption_sha256": "ad556840a53657cf0a8e9020cfe1ea445e140af99d94a7587244430ea40e5d24",
+  "version": "v4"
+}

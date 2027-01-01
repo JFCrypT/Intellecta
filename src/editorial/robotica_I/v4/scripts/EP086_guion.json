@@ -1,0 +1,8 @@
+[
+  "El brazo debe alcanzar el mismo punto. ¿Sabías que puede hacerlo con dos posturas diferentes?",
+  "Primero comprobamos el alcance ideal: entre cinco y treinta y cinco centímetros desde la base. Fuera de esa región no hay solución.",
+  "Para el punto elegido, la ley de cosenos da cero. Por eso, el ángulo del codo es noventa grados, positivo o negativo.",
+  "Con cada signo del codo calculamos el ángulo de base. La función de dos argumentos permite obtener el cuadrante correcto.",
+  "Las dos posturas llevan la punta por la misma trayectoria. En los bordes de esa zona, las ramas coinciden.",
+  "Verifiquemos ambas con cinemática directa: veinte centímetros en horizontal y quince en vertical. ¿Cómo se mueve la punta? Lo explica el Jacobiano."
+]

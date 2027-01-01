@@ -1,0 +1,38 @@
+[
+  {
+    "take": "voz_01_42.wav",
+    "sha256": "7a01b98234a4c628724508f27b4cc913b89a4f88655fd86c64e5eb075081fe0b",
+    "pass": true,
+    "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+  },
+  {
+    "take": "voz_02_42.wav",
+    "sha256": "1f39b98e6ffb40734b4de39566a5943107f0198479edcefe6f1522b26cd49d7e",
+    "pass": true,
+    "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+  },
+  {
+    "take": "voz_03_42.wav",
+    "sha256": "fd372bafb1499bbb0bdd27c9c1eff0d06afde2394a0086035d9a79543407e988",
+    "pass": true,
+    "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+  },
+  {
+    "take": "voz_04_43.wav",
+    "sha256": "d9d9066a74dc79f95fae33fa53d0968419f600330e6e6db2681c7d73685a6052",
+    "pass": true,
+    "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+  },
+  {
+    "take": "voz_05_47.wav",
+    "sha256": "fbd9b764b81479501742c05763b5bf30dac588172dc0fbd9930fbca510f9fe41",
+    "pass": true,
+    "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+  },
+  {
+    "take": "voz_06_42.wav",
+    "sha256": "59b88148477c9bb444eae8d045859345f66e62235b3a686b37ce97afbdf0d3e1",
+    "pass": true,
+    "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  "Al extender el brazo, la punta pierde una dirección instantánea de movimiento. ¿Por qué?",
+  "Al derivar la cinemática directa, obtenemos el jacobiano: transforma velocidades de las articulaciones en velocidad de la punta.",
+  "Para los mismos ángulos y estas velocidades articulares, el cálculo da una velocidad hacia la izquierda y arriba.",
+  "Cuando las barras se alinean, las columnas quedan sobre una misma recta. El determinante se anula y queda la dirección transversal.",
+  "Para evitar esa singularidad, elegimos este segmento interior al alcance ideal, conservando la rama positiva.",
+  "Comprobamos cien posiciones y obtenemos un error numérico menor que diez elevado a menos quince metros. No es precisión física. El jacobiano describe velocidades instantáneas."
+]

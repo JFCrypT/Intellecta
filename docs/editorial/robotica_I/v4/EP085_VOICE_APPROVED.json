@@ -1,0 +1,38 @@
+[
+  {
+    "take": "voz_01_42.wav",
+    "sha256": "375e05d7a91bb669fb52ba0dc70b9393983f7d7f5269b4ea875375448cf09e1a",
+    "pass": true,
+    "review": "ASR exact módulo puntuación/representación numérica"
+  },
+  {
+    "take": "voz_02_99.wav",
+    "sha256": "a430f427574a1e99a08ee82fb67147833ced9365c1f6a9e082d9e652e870865a",
+    "pass": true,
+    "review": "ASR exact módulo puntuación/representación numérica"
+  },
+  {
+    "take": "voz_03_47.wav",
+    "sha256": "bb1d7453180bd827a1b439cd19e87c4ef2fca3ab07516512d40ad4d7ebfcf8b5",
+    "pass": true,
+    "review": "ASR exact módulo puntuación/representación numérica"
+  },
+  {
+    "take": "voz_04_47.wav",
+    "sha256": "27e8cca102dcf65d7f559b202037f6eee75c63cb10f4531068299ff2ec2ea24b",
+    "pass": true,
+    "review": "ASR 0 grados base, 90 codo, 20 cm horizontal, 15 cm vertical: equivalencia textual y numérica verificada"
+  },
+  {
+    "take": "voz_05_43.wav",
+    "sha256": "2ee4d13ad529425317da79bc04bb0f9ac40ed49df21addfa7347789feb413dcf",
+    "pass": true,
+    "review": "ASR exact módulo puntuación/representación numérica"
+  },
+  {
+    "take": "voz_06_43.wav",
+    "sha256": "93b9093a39ac9982279eb03b03adfec4048b540d03b85deee5cadfffb1642313",
+    "pass": true,
+    "review": "ASR exact módulo puntuación/representación numérica"
+  }
+]

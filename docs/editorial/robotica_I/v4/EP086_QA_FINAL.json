@@ -1,0 +1,410 @@
+{
+  "status": "PASS_THEORY_VISUAL_AUDIO_TEXT_SYNC; HUMAN_PERCEPTUAL_AND_OWNER_APPROVAL_PENDING",
+  "master_sha256": "ea7ad52f23567a574d2bbf08d93c5abfbad68823b66951c88e06cb140128a0bd",
+  "cover_sha256": "bf8cde5a2cce7ae8bf05e6bbc7360ef4c3fbcb39db5028ec7b66dc18934e82f3",
+  "cover_frame0": true,
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1080,
+        "height": 1920,
+        "coded_width": 1080,
+        "coded_height": 1920,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 815616,
+        "duration": "53.100000",
+        "bit_rate": "560784",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1593",
+        "extradata_size": 47,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2548800,
+        "duration": "53.100000",
+        "bit_rate": "193634",
+        "nb_frames": "2491",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "53.100000",
+      "size": "5067585",
+      "bit_rate": "763477",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf61.7.103"
+      }
+    }
+  },
+  "narrator_speed": 1,
+  "music_existing_stem_sha256": "32ab2f57494450f763fc2cfbb28480319a34f36d3bff5af383d04d88569ffdb8",
+  "music_reprise_s": 2.5,
+  "voice": [
+    {
+      "take": "voz_01_42.wav",
+      "sha256": "7a01b98234a4c628724508f27b4cc913b89a4f88655fd86c64e5eb075081fe0b",
+      "pass": true,
+      "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+    },
+    {
+      "take": "voz_02_42.wav",
+      "sha256": "1f39b98e6ffb40734b4de39566a5943107f0198479edcefe6f1522b26cd49d7e",
+      "pass": true,
+      "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+    },
+    {
+      "take": "voz_03_42.wav",
+      "sha256": "fd372bafb1499bbb0bdd27c9c1eff0d06afde2394a0086035d9a79543407e988",
+      "pass": true,
+      "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+    },
+    {
+      "take": "voz_04_43.wav",
+      "sha256": "d9d9066a74dc79f95fae33fa53d0968419f600330e6e6db2681c7d73685a6052",
+      "pass": true,
+      "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+    },
+    {
+      "take": "voz_05_47.wav",
+      "sha256": "fbd9b764b81479501742c05763b5bf30dac588172dc0fbd9930fbca510f9fe41",
+      "pass": true,
+      "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+    },
+    {
+      "take": "voz_06_42.wav",
+      "sha256": "59b88148477c9bb444eae8d045859345f66e62235b3a686b37ce97afbdf0d3e1",
+      "pass": true,
+      "review": "ASR textual exact modulo puntuación y números; no prueba perceptual humana"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.14,
+      "end": 2.81,
+      "text": "El brazo debe alcanzar el mismo punto.",
+      "y": 1352
+    },
+    {
+      "start": 2.955,
+      "end": 4.545,
+      "text": "¿Sabías que puede hacerlo con dos",
+      "y": 1352
+    },
+    {
+      "start": 4.555,
+      "end": 5.57,
+      "text": "posturas diferentes?",
+      "y": 1352
+    },
+    {
+      "start": 8.14,
+      "end": 10.065000000000001,
+      "text": "Primero comprobamos el alcance ideal",
+      "y": 1408
+    },
+    {
+      "start": 10.075000000000001,
+      "end": 13.045000000000002,
+      "text": "entre 5 y 35 centímetros",
+      "y": 1408
+    },
+    {
+      "start": 13.055,
+      "end": 16.185,
+      "text": "desde la base. Fuera de esa región no",
+      "y": 1408
+    },
+    {
+      "start": 16.195,
+      "end": 17.130000000000003,
+      "text": "hay solución.",
+      "y": 1408
+    },
+    {
+      "start": 17.473333333333336,
+      "end": 20.018333333333334,
+      "text": "Para el punto elegido, la ley de cosenos",
+      "y": 1200
+    },
+    {
+      "start": 20.028333333333336,
+      "end": 23.158333333333335,
+      "text": "da cero, por eso el ángulo del codo",
+      "y": 1200
+    },
+    {
+      "start": 23.168333333333337,
+      "end": 26.28333333333334,
+      "text": "es 90 grados positivo o negativo.",
+      "y": 1200
+    },
+    {
+      "start": 26.64,
+      "end": 28.725,
+      "text": "Con cada signo del codo, calculamos el",
+      "y": 1176
+    },
+    {
+      "start": 28.735,
+      "end": 30.685,
+      "text": "ángulo de base. La función de dos",
+      "y": 1176
+    },
+    {
+      "start": 30.695,
+      "end": 32.265,
+      "text": "argumentos permite obtener el",
+      "y": 1176
+    },
+    {
+      "start": 32.275,
+      "end": 33.480000000000004,
+      "text": "cuadrante correcto.",
+      "y": 1176
+    },
+    {
+      "start": 34.60666666666667,
+      "end": 36.65166666666667,
+      "text": "Las dos posturas llevan la punta por la",
+      "y": 1224
+    },
+    {
+      "start": 36.66166666666667,
+      "end": 38.89166666666667,
+      "text": "misma trayectoria. En los bordes de",
+      "y": 1224
+    },
+    {
+      "start": 38.90166666666667,
+      "end": 41.09666666666667,
+      "text": "esa zona, las ramas coinciden.",
+      "y": 1224
+    },
+    {
+      "start": 42.07333333333334,
+      "end": 43.69833333333334,
+      "text": "Verifiquemos ambas con cinemática",
+      "y": 1368
+    },
+    {
+      "start": 43.708333333333336,
+      "end": 46.518333333333345,
+      "text": "directa, 20 centímetros en horizontal y",
+      "y": 1368
+    },
+    {
+      "start": 46.528333333333336,
+      "end": 48.67833333333334,
+      "text": "15 en vertical. ¿Cómo se mueve la",
+      "y": 1368
+    },
+    {
+      "start": 48.68833333333334,
+      "end": 49.34333333333334,
+      "text": "punta?",
+      "y": 1368
+    },
+    {
+      "start": 49.58833333333334,
+      "end": 50.96333333333334,
+      "text": "Lo explica el jacobiano.",
+      "y": 1368
+    }
+  ],
+  "decoded_aac_review": [
+    {
+      "scene": 1,
+      "start_s": 0.0,
+      "duration_s": 8.0,
+      "expected": "El brazo debe alcanzar el mismo punto. ¿Sabías que puede hacerlo con dos posturas diferentes?",
+      "decoded_aac_asr": "El brazo debe alcanzar el mismo punto. ¿Sabías que puede hacerlo con dos posturas diferentes?",
+      "normalized_expected": "el brazo debe alcanzar el mismo punto sabias que puede hacerlo con dos posturas diferentes",
+      "normalized_asr": "el brazo debe alcanzar el mismo punto sabias que puede hacerlo con dos posturas diferentes",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.796603262424469,
+      "rms": 0.09832238405942917,
+      "semantic_pass": true
+    },
+    {
+      "scene": 2,
+      "start_s": 8.0,
+      "duration_s": 9.333333333333334,
+      "expected": "Primero comprobamos el alcance ideal: entre cinco y treinta y cinco centímetros desde la base. Fuera de esa región no hay solución.",
+      "decoded_aac_asr": "Primero comprobamos el alcance ideal entre 5 y 35 centímetros desde la base, fuera de esa región no hay solución.",
+      "normalized_expected": "primero comprobamos el alcance ideal entre cinco y treinta y cinco centimetros desde la base fuera de esa region no hay solucion",
+      "normalized_asr": "primero comprobamos el alcance ideal entre cinco y treinta y cinco centimetros desde la base fuera de esa region no hay solucion",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.8085319995880127,
+      "rms": 0.09992843121290207,
+      "semantic_pass": true
+    },
+    {
+      "scene": 3,
+      "start_s": 17.333333333333336,
+      "duration_s": 9.166666666666666,
+      "expected": "Para el punto elegido, la ley de cosenos da cero. Por eso, el ángulo del codo es noventa grados, positivo o negativo.",
+      "decoded_aac_asr": "Para el punto elegido, la ley de cosenos da cero, por eso el ángulo del codo es 90 grados positivo o negativo.",
+      "normalized_expected": "para el punto elegido la ley de cosenos da cero por eso el angulo del codo es noventa grados positivo o negativo",
+      "normalized_asr": "para el punto elegido la ley de cosenos da cero por eso el angulo del codo es noventa grados positivo o negativo",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.7585377097129822,
+      "rms": 0.12365400046110153,
+      "semantic_pass": true
+    },
+    {
+      "scene": 4,
+      "start_s": 26.5,
+      "duration_s": 7.966666666666667,
+      "expected": "Con cada signo del codo calculamos el ángulo de base. La función de dos argumentos permite obtener el cuadrante correcto.",
+      "decoded_aac_asr": "Con cada signo del codo, calculamos el ángulo de base. La función de dos argumentos permite obtener el cuadrante correcto.",
+      "normalized_expected": "con cada signo del codo calculamos el angulo de base la funcion de dos argumentos permite obtener el cuadrante correcto",
+      "normalized_asr": "con cada signo del codo calculamos el angulo de base la funcion de dos argumentos permite obtener el cuadrante correcto",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.824655294418335,
+      "rms": 0.10621831566095352,
+      "semantic_pass": true
+    },
+    {
+      "scene": 5,
+      "start_s": 34.46666666666667,
+      "duration_s": 7.466666666666667,
+      "expected": "Las dos posturas llevan la punta por la misma trayectoria. En los bordes de esa zona, las ramas coinciden.",
+      "decoded_aac_asr": "Las dos posturas llevan la punta por la misma trayectoria. En los bordes de esa zona, las ramas coinciden.",
+      "normalized_expected": "las dos posturas llevan la punta por la misma trayectoria en los bordes de esa zona las ramas coinciden",
+      "normalized_asr": "las dos posturas llevan la punta por la misma trayectoria en los bordes de esa zona las ramas coinciden",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.8050341010093689,
+      "rms": 0.0801747664809227,
+      "semantic_pass": true
+    },
+    {
+      "scene": 6,
+      "start_s": 41.93333333333334,
+      "duration_s": 11.166666666666666,
+      "expected": "Verifiquemos ambas con cinemática directa: veinte centímetros en horizontal y quince en vertical. ¿Cómo se mueve la punta? Lo explica el Jacobiano.",
+      "decoded_aac_asr": "Verifiquemos ambas con cinemática directa, 20 centímetros en horizontal y 15 en vertical. ¿Cómo se mueve la punta? Lo explica el jacobiano.",
+      "normalized_expected": "verifiquemos ambas con cinematica directa veinte centimetros en horizontal y quince en vertical como se mueve la punta lo explica el jacobiano",
+      "normalized_asr": "verifiquemos ambas con cinematica directa veinte centimetros en horizontal y quince en vertical como se mueve la punta lo explica el jacobiano",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.7776775360107422,
+      "rms": 0.0759546086192131,
+      "semantic_pass": true
+    }
+  ],
+  "contact_sheet_sha256": "2e5188fa026852fa1d84a652ab77de793e7fbf4e6d3c94be8c3c01c01b9d34cc",
+  "duration_s": 53.1,
+  "visual_review": "19 fotogramas controlados; ramas, anillo alcanzable, código indentado y resultados correctos. No confundir posturas con caminos. Voz sin acelerar.",
+  "qa_theory": "QA_TEORIA_V4.json",
+  "asr_limits": "ASR checks semantic text, not complete perceptual naturalness",
+  "caption_sha256": "51c8db717af9aaef7ef8712ee1a261cde061a98d8058b3a0267d6f0158aeee61",
+  "version": "v4"
+}
