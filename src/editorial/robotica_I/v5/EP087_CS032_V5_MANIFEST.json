@@ -1,0 +1,55 @@
+{
+  "version": "v5",
+  "scope": [
+    "EP087 Jacobiano y singularidades",
+    "CS032 Robótica matemática, cinco láminas"
+  ],
+  "owner_approval": "pending_exact_candidate",
+  "published": false,
+  "prior_EP085_EP086": "v4 published mirror, untouched",
+  "prior_EP087_CS032": "v4 preserved, not published",
+  "duration_s": 71.166667,
+  "sha256": {
+    "masters/EP087/EP087_V5_MASTER.mp4": "78741027a879f86cfed9d7701ed05f9caf4c7fcf49111caed34b73711e20c4ef",
+    "masters/EP087/EP087_V5_PORTADA.png": "03659df23a03f2fbd530b457bce6b495086253e9fc75f081c1f497f98f37cc05",
+    "masters/EP087/CAPTION_V5.txt": "6bb9a5c50959ef4b68be2c6063fda3ca72867b83e6558208bf7ba10a187d579c",
+    "masters/EP087/EP087_V5_FOTOGRAMAS.jpg": "39354a086644446c82a0e1ff2c53eb466c1ce96f976c05b881122e6830ef8252",
+    "masters/EP087/QA_FINAL_V5.json": "106a0fb10768c669f9da27539bcdf2afdab17dd7674a0ff8ebebbca63bf0b804",
+    "QA_TEORIA_V5.json": "d63f07dabed3a0184ede4f7b41001cc8b880ab3292fc7d747c848804d4e7ddf5",
+    "cs_v5/CS032_v5.0_01.png": "b3654798889835f723426362c48eca4b233606ea67f3cc16882eaaa4318a7fc7",
+    "cs_v5/CS032_v5.0_02.png": "b4c6b6421c08e572cb50e0715d9402f98eb6d67272c7ca3b61e76df4a7cd5035",
+    "cs_v5/CS032_v5.0_03.png": "2955effe6f12647aa3cce270cbb11b3ae474cd1075972a99ce165dadcd7c05aa",
+    "cs_v5/CS032_v5.0_04.png": "fbb13faa54be62fbd61ab5a1a1e9b8f8b05d34936af7d35b092ea3af331515c6",
+    "cs_v5/CS032_v5.0_05.png": "15d5e943746c0806ac38bfb41e66886500549df5f52841725d715af574f4933e",
+    "cs_v5/CAPTION_CS032_V5.txt": "2cb6b81f37cf2a79f4961a1d9fda9cf117b9880980d191d40e61b583de9b66d4"
+  },
+  "size_bytes": {
+    "masters/EP087/EP087_V5_MASTER.mp4": 5544067,
+    "masters/EP087/EP087_V5_PORTADA.png": 315246,
+    "masters/EP087/CAPTION_V5.txt": 1001,
+    "masters/EP087/EP087_V5_FOTOGRAMAS.jpg": 1082361,
+    "masters/EP087/QA_FINAL_V5.json": 18347,
+    "QA_TEORIA_V5.json": 1905,
+    "cs_v5/CS032_v5.0_01.png": 102082,
+    "cs_v5/CS032_v5.0_02.png": 104574,
+    "cs_v5/CS032_v5.0_03.png": 132763,
+    "cs_v5/CS032_v5.0_04.png": 124049,
+    "cs_v5/CS032_v5.0_05.png": 107567,
+    "cs_v5/CAPTION_CS032_V5.txt": 676
+  },
+  "source": {
+    "bibliography": "Lynch & Park, Modern Robotics, Cambridge 2017, ch. 5 section 5.1",
+    "official": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/"
+  },
+  "qa": {
+    "symbolic": "PASS",
+    "temporal_fd_tests": 4000,
+    "decoded_aac_semantic": 8,
+    "decoded_aac_exact_normalized": 6,
+    "new_speech_exact": 2,
+    "sampled_final_frames": 25,
+    "initial_cover_verified": true,
+    "narration_speed": 1,
+    "existing_music_stem": "6b45f7a49e28be382be504b720dd5662ac3b9040124824a64c8e98e35306d9ca"
+  }
+}
