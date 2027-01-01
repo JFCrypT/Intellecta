@@ -1,0 +1,8 @@
+[
+  "¿Dónde termina el brazo si giramos dos articulaciones? Mirá cómo la punta llega al objetivo.",
+  "Los segmentos miden veinte y quince centímetros. Giramos la base sin cambiar el ángulo del codo.",
+  "El segundo giro es relativo al primero. Por eso sumamos los giros. El coseno da la parte horizontal y el seno, la vertical.",
+  "Base a cero grados, codo a noventa. Resultado: veinte centímetros en horizontal. Quince centímetros en vertical.",
+  "El código requiere ángulos en radianes. La salida confirma las dos coordenadas en metros.",
+  "Al cambiar los ángulos, la punta traza una trayectoria. Si conocemos el destino, necesitamos cinemática inversa. Esto no calcula fuerzas."
+]

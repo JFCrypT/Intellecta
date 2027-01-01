@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T22:21:27-03:00",
+  "updated_art": "2026-12-31T23:24:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -68,10 +68,24 @@
         "scope": "EP085, EP086, EP087 y CS032 v3 exactos"
       },
       "active_review": {
-        "status": "benchmark_complete_revision_pending",
+        "status": "v4_technical_QA_pass_pending_exact_owner_approval",
         "benchmark": "docs/editorial/refactor_v3/benchmark/20261231_robotica_I.md",
         "base_preserved": true,
-        "approval": "pending_exact_revised_cycle"
+        "approval": "pending_exact_owner",
+        "version": "v4",
+        "candidate_manifest": "src/editorial/robotica_I/v4/ROBOTICA_I_V4_MANIFEST.json",
+        "candidate_master_sha256": {
+          "EP085": "c932cafccd9e72111eebf59dfe14bbd94ab225f7e58ae572f9183f1cfad7a6ce",
+          "EP086": "ea7ad52f23567a574d2bbf08d93c5abfbad68823b66951c88e06cb140128a0bd",
+          "EP087": "4a4cc619a2373e59e7e9b6ae567f1e7826aab31d9f5dab39e378e5b057b3662b"
+        },
+        "candidate_cs_sha256": [
+          "49001a32a4aec9ad2d90024f7b2092b075331ed42c2ce427d1cb87a08b78bfc9",
+          "42771f755ca77fa5581c0dc43f39c05f642713ad0f18eff67129aae469f7abe0",
+          "78810c8a9d43d6d85d129127e3c2a9e496b3d816d5c1838bcfa687c896e0b461",
+          "d079ce647d5902d77890c167d82c6693ddd0cd4833d4c7f57d0695d05464cdd6"
+        ],
+        "note": "No publicar las versiones v3 anteriores ni la v4 hasta aprobación explícita del propietario. 18/18 escenas semánticamente verificadas por ASR de AAC; revisión perceptual humana pendiente."
       }
     },
     {

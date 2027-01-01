@@ -1,0 +1,410 @@
+{
+  "status": "PASS_THEORY_VISUAL_AUDIO_TEXT_SYNC; HUMAN_PERCEPTUAL_AND_OWNER_APPROVAL_PENDING",
+  "master_sha256": "c932cafccd9e72111eebf59dfe14bbd94ab225f7e58ae572f9183f1cfad7a6ce",
+  "cover_sha256": "d24f202a4f3b5cfea2262cee94080c4ae59748d6e391c893aae99daeb34af246",
+  "cover_frame0": true,
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1080,
+        "height": 1920,
+        "coded_width": 1080,
+        "coded_height": 1920,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 781312,
+        "duration": "50.866667",
+        "bit_rate": "665438",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1526",
+        "extradata_size": 47,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2441568,
+        "duration": "50.866000",
+        "bit_rate": "195077",
+        "nb_frames": "2386",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "50.866667",
+      "size": "5528833",
+      "bit_rate": "869541",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf61.7.103"
+      }
+    }
+  },
+  "narrator_speed": 1,
+  "music_existing_stem_sha256": "15c3612194e901590e780d6ca69eda6148f6e03bebcda8baf1577b991bcc8ffc",
+  "music_reprise_s": 1.8666666666666667,
+  "voice": [
+    {
+      "take": "voz_01_42.wav",
+      "sha256": "375e05d7a91bb669fb52ba0dc70b9393983f7d7f5269b4ea875375448cf09e1a",
+      "pass": true,
+      "review": "ASR exact módulo puntuación/representación numérica"
+    },
+    {
+      "take": "voz_02_99.wav",
+      "sha256": "a430f427574a1e99a08ee82fb67147833ced9365c1f6a9e082d9e652e870865a",
+      "pass": true,
+      "review": "ASR exact módulo puntuación/representación numérica"
+    },
+    {
+      "take": "voz_03_47.wav",
+      "sha256": "bb1d7453180bd827a1b439cd19e87c4ef2fca3ab07516512d40ad4d7ebfcf8b5",
+      "pass": true,
+      "review": "ASR exact módulo puntuación/representación numérica"
+    },
+    {
+      "take": "voz_04_47.wav",
+      "sha256": "27e8cca102dcf65d7f559b202037f6eee75c63cb10f4531068299ff2ec2ea24b",
+      "pass": true,
+      "review": "ASR 0 grados base, 90 codo, 20 cm horizontal, 15 cm vertical: equivalencia textual y numérica verificada"
+    },
+    {
+      "take": "voz_05_43.wav",
+      "sha256": "2ee4d13ad529425317da79bc04bb0f9ac40ed49df21addfa7347789feb413dcf",
+      "pass": true,
+      "review": "ASR exact módulo puntuación/representación numérica"
+    },
+    {
+      "take": "voz_06_43.wav",
+      "sha256": "93b9093a39ac9982279eb03b03adfec4048b540d03b85deee5cadfffb1642313",
+      "pass": true,
+      "review": "ASR exact módulo puntuación/representación numérica"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.14,
+      "end": 2.205,
+      "text": "¿Dónde termina el brazo si giramos dos",
+      "y": 1336
+    },
+    {
+      "start": 2.2150000000000003,
+      "end": 3.29,
+      "text": "articulaciones?",
+      "y": 1336
+    },
+    {
+      "start": 3.915,
+      "end": 6.13,
+      "text": "Mirá cómo la punta llega al objetivo.",
+      "y": 1336
+    },
+    {
+      "start": 6.64,
+      "end": 8.785,
+      "text": "Los segmentos miden 20 y 15",
+      "y": 1328
+    },
+    {
+      "start": 8.795,
+      "end": 9.77,
+      "text": "centímetros.",
+      "y": 1328
+    },
+    {
+      "start": 9.975,
+      "end": 12.184999999999999,
+      "text": "Giramos la base sin cambiar el ángulo",
+      "y": 1328
+    },
+    {
+      "start": 12.195,
+      "end": 13.01,
+      "text": "del codo.",
+      "y": 1328
+    },
+    {
+      "start": 14.473333333333333,
+      "end": 16.523333333333333,
+      "text": "El segundo giro es relativo al primero,",
+      "y": 1328
+    },
+    {
+      "start": 16.72833333333333,
+      "end": 19.298333333333332,
+      "text": "por eso sumamos los giros, el coseno",
+      "y": 1328
+    },
+    {
+      "start": 19.308333333333334,
+      "end": 21.738333333333333,
+      "text": "da la parte horizontal y el seno, la",
+      "y": 1328
+    },
+    {
+      "start": 21.74833333333333,
+      "end": 22.28333333333333,
+      "text": "vertical.",
+      "y": 1328
+    },
+    {
+      "start": 23.706666666666663,
+      "end": 26.256666666666664,
+      "text": "Base a 0 grados, codo a 90.",
+      "y": 1328
+    },
+    {
+      "start": 26.801666666666662,
+      "end": 28.951666666666664,
+      "text": "Resultado, 20 centímetros en",
+      "y": 1328
+    },
+    {
+      "start": 28.961666666666662,
+      "end": 31.856666666666662,
+      "text": "horizontal, 15 centímetros en vertical.",
+      "y": 1328
+    },
+    {
+      "start": 32.37333333333333,
+      "end": 34.743333333333325,
+      "text": "El código requiere ángulos en radianes.",
+      "y": 1660
+    },
+    {
+      "start": 34.98833333333333,
+      "end": 37.05833333333333,
+      "text": "La salida confirma las dos coordenadas",
+      "y": 1660
+    },
+    {
+      "start": 37.06833333333333,
+      "end": 37.78333333333333,
+      "text": "en metros.",
+      "y": 1660
+    },
+    {
+      "start": 41.07333333333332,
+      "end": 43.158333333333324,
+      "text": "Al cambiar los ángulos, la punta traza",
+      "y": 480
+    },
+    {
+      "start": 43.16833333333332,
+      "end": 45.398333333333326,
+      "text": "una trayectoria. Si conocemos el",
+      "y": 480
+    },
+    {
+      "start": 45.408333333333324,
+      "end": 47.41833333333333,
+      "text": "destino, necesitamos cinemática",
+      "y": 480
+    },
+    {
+      "start": 47.42833333333332,
+      "end": 48.30333333333333,
+      "text": "inversa.",
+      "y": 480
+    },
+    {
+      "start": 48.74833333333332,
+      "end": 50.40333333333332,
+      "text": "Esto no calcula fuerzas.",
+      "y": 480
+    }
+  ],
+  "decoded_aac_review": [
+    {
+      "scene": 1,
+      "start_s": 0.0,
+      "duration_s": 6.5,
+      "expected": "¿Dónde termina el brazo si giramos dos articulaciones? Mirá cómo la punta llega al objetivo.",
+      "decoded_aac_asr": "¿Dónde termina el brazo si giramos dos articulaciones? Mirá cómo la punta llega al objetivo.",
+      "normalized_expected": "donde termina el brazo si giramos dos articulaciones mira como la punta llega al objetivo",
+      "normalized_asr": "donde termina el brazo si giramos dos articulaciones mira como la punta llega al objetivo",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.80670166015625,
+      "rms": 0.10026327520608902,
+      "semantic_pass": true
+    },
+    {
+      "scene": 2,
+      "start_s": 6.5,
+      "duration_s": 7.833333333333333,
+      "expected": "Los segmentos miden veinte y quince centímetros. Giramos la base sin cambiar el ángulo del codo.",
+      "decoded_aac_asr": "Los segmentos miden 20 y 15 centímetros. Giramos la base sin cambiar el ángulo del codo.",
+      "normalized_expected": "los segmentos miden veinte y quince centimetros giramos la base sin cambiar el angulo del codo",
+      "normalized_asr": "los segmentos miden veinte y quince centimetros giramos la base sin cambiar el angulo del codo",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.7907419204711914,
+      "rms": 0.08582192659378052,
+      "semantic_pass": true
+    },
+    {
+      "scene": 3,
+      "start_s": 14.333333333333332,
+      "duration_s": 9.233333333333333,
+      "expected": "El segundo giro es relativo al primero. Por eso sumamos los giros. El coseno da la parte horizontal y el seno, la vertical.",
+      "decoded_aac_asr": "El segundo giro es relativo al primero, por eso sumamos los giros. El coseno da la parte horizontal y el seno, la vertical.",
+      "normalized_expected": "el segundo giro es relativo al primero por eso sumamos los giros el coseno da la parte horizontal y el seno la vertical",
+      "normalized_asr": "el segundo giro es relativo al primero por eso sumamos los giros el coseno da la parte horizontal y el seno la vertical",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.805397629737854,
+      "rms": 0.08731269091367722,
+      "semantic_pass": true
+    },
+    {
+      "scene": 4,
+      "start_s": 23.566666666666663,
+      "duration_s": 8.666666666666666,
+      "expected": "Base a cero grados, codo a noventa. Resultado: veinte centímetros en horizontal. Quince centímetros en vertical.",
+      "decoded_aac_asr": "base a 0 grados codo a 90 resultado 20 centímetros en horizontal 15 centímetros en vertical",
+      "normalized_expected": "base a cero grados codo a noventa resultado veinte centimetros en horizontal quince centimetros en vertical",
+      "normalized_asr": "base a cero grados codo a noventa resultado veinte centimetros en horizontal quince centimetros en vertical",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.795555591583252,
+      "rms": 0.0810232013463974,
+      "semantic_pass": true
+    },
+    {
+      "scene": 5,
+      "start_s": 32.23333333333333,
+      "duration_s": 8.7,
+      "expected": "El código requiere ángulos en radianes. La salida confirma las dos coordenadas en metros.",
+      "decoded_aac_asr": "El código requiere ángulos en radianes. La salida confirma las dos coordenadas en metros.",
+      "normalized_expected": "el codigo requiere angulos en radianes la salida confirma las dos coordenadas en metros",
+      "normalized_asr": "el codigo requiere angulos en radianes la salida confirma las dos coordenadas en metros",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.7882844805717468,
+      "rms": 0.09210345149040222,
+      "semantic_pass": true
+    },
+    {
+      "scene": 6,
+      "start_s": 40.93333333333332,
+      "duration_s": 9.933333333333334,
+      "expected": "Al cambiar los ángulos, la punta traza una trayectoria. Si conocemos el destino, necesitamos cinemática inversa. Esto no calcula fuerzas.",
+      "decoded_aac_asr": "Al cambiar los ángulos, la punta traza una trayectoria. Si conocemos el destino, necesitamos cinemática inversa. Esto no calcula fuerzas.",
+      "normalized_expected": "al cambiar los angulos la punta traza una trayectoria si conocemos el destino necesitamos cinematica inversa esto no calcula fuerzas",
+      "normalized_asr": "al cambiar los angulos la punta traza una trayectoria si conocemos el destino necesitamos cinematica inversa esto no calcula fuerzas",
+      "ratio": 1.0,
+      "exact_asr": true,
+      "peak": 0.7934877276420593,
+      "rms": 0.07966773211956024,
+      "semantic_pass": true
+    }
+  ],
+  "contact_sheet_sha256": "9e8a92471bdf0d86927cf82cfd522886235e7f468740dd8901187108d2794f10",
+  "duration_s": 50.866667,
+  "visual_review": "19 fotogramas controlados; código Python indentado correctamente, subtítulo reubicado debajo del bloque, sin tapar import. Definición de 2R y resultados 20/15 cm correctos. Voz sin acelerar.",
+  "qa_theory": "QA_TEORIA_V4.json",
+  "asr_limits": "ASR checks semantic text, not complete perceptual naturalness",
+  "caption_sha256": "76cf47b8faf87ba581319b08be45c4ccc07e0bd9eeb5657c6d4492e5488ffc02",
+  "version": "v4"
+}

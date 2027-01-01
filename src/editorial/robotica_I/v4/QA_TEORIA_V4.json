@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "model": "ideal revolute planar 2R; position and instantaneous kinematics only",
+  "L_m": [
+    0.2,
+    0.15
+  ],
+  "independent_FK_homogeneous_tests": 2000,
+  "FK_max_error_m": 1.1443916996305594e-16,
+  "IK_branch_comparisons": 4000,
+  "IK_max_error_m": 1.7772239894833365e-16,
+  "Jacobian_finite_difference_tests": 2000,
+  "Jacobian_max_abs_error": 6.633782412279743e-11,
+  "determinant_max_error": 2.0816681711721685e-17,
+  "singularity_rank_0_pi": 1,
+  "near_pi_rank": 2,
+  "reachable_radius_m": [
+    0.05,
+    0.35
+  ],
+  "target_m": [
+    0.2,
+    0.15
+  ],
+  "branches_deg": [
+    [
+      0.0,
+      90.00000000000001
+    ],
+    [
+      73.73979529168804,
+      -90.00000000000001
+    ]
+  ],
+  "velocity_m_s": [
+    -0.045,
+    0.019999999999999993
+  ],
+  "trajectory_samples": 100,
+  "trajectory_max_numerical_error_m": 6.938893903907228e-17,
+  "trajectory_min_radius_m": 0.18867962264113208,
+  "trajectory_max_radius_m": 0.2340939982143925,
+  "sources": [
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/inverse-kinematics-of-open-chains/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/",
+    "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-3-singularities/",
+    "https://www.ieee-ras.org/ras-university/?ras_page=docs%2Fchap1_basic_motion_ctrl%2Fkinematics.html"
+  ],
+  "limitation": "numerical checks with double precision not physical experiments"
+}

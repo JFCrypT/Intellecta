@@ -1,0 +1,10 @@
+De los ángulos a la trayectoria de un brazo robótico: cuatro láminas para resolver ejercicios.
+
+1. Cinemática directa: calculá la posición de la punta.
+2. Cinemática inversa: obtené las dos ramas.
+3. Jacobiano: relacioná las velocidades y detectá singularidades.
+4. Trayectoria: verificá el segmento y la continuidad de la rama.
+
+Modelo planar ideal de dos articulaciones rotacionales. Guardá el carrusel para tener a mano fórmulas y ejemplos.
+
+#Intellecta #Robotica #RoboticaMatematica #Cinematica #CinematicaDirecta #CinematicaInversa #Jacobiano #AlgebraLineal #Ingenieria #MatematicaAplicada

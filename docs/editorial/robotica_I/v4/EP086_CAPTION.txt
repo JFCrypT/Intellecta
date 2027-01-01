@@ -1,0 +1,12 @@
+Dos posturas, ¿la misma punta?
+
+En la cinemática inversa conocemos el destino y buscamos los ángulos articulares. Este brazo plano ideal de 20 y 15 cm alcanza radios de 5 a 35 cm con giro libre.
+
+Para p = (0,20; 0,15) m aparecen dos soluciones: (0°, 90°) y (73,74°, −90°), aproximadamente. La ley de cosenos y atan2 resuelven las dos ramas, comprobadas mediante cinemática directa. Los topes y colisiones reales pueden limitar el alcance.
+
+Guardá este ejemplo para practicar ambos casos.
+
+Música: Futility Belt, iamoneabe.
+Voz sintética: Orpheus Rioplatense 1795.
+
+#Intellecta #Robotica #CinematicaInversa #RoboticaMatematica #Ingenieria #MatematicaAplicada #AlgebraLineal #Python #Automatizacion #Cinematica

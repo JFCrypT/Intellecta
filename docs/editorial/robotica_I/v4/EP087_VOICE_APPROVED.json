@@ -1,0 +1,38 @@
+[
+  {
+    "take": "voz_01_47.wav",
+    "sha256": "7a095de7faf7e2ba4f9a13e8b9d4f6207e0a93a2753311937022fd3cd0c1dff5",
+    "pass": true,
+    "review": "ASR textual exact modulo puntuación y números"
+  },
+  {
+    "take": "voz_02_42.wav",
+    "sha256": "f07a1b382a23813eb262a9e6e30e7c0404f420154d428088af74bcf673ed322d",
+    "pass": true,
+    "review": "ASR textual exact modulo puntuación y números"
+  },
+  {
+    "take": "voz_03_42.wav",
+    "sha256": "00329c58ec055dfcabf20a1e25f2253bf705291bf643495ea88ed6fc482bca5e",
+    "pass": true,
+    "review": "ASR textual exact modulo puntuación y números"
+  },
+  {
+    "take": "voz_04_47.wav",
+    "sha256": "0e30fc1170beddf39431d71aadc5b914dddb8d68010f18910e146ea5b84cbdfc",
+    "pass": true,
+    "review": "ASR conserva barras alineadas, columnas sobre una recta, determinante nulo y dirección transversal; preposición en adicional sin alteración conceptual. Aprobación perceptual humana pendiente."
+  },
+  {
+    "take": "voz_05_42.wav",
+    "sha256": "32530dd181c587261283b8dc63bcb93074b8865065457e11d9690f26ef298eea",
+    "pass": true,
+    "review": "ASR textual exact modulo puntuación y números"
+  },
+  {
+    "take": "voz_06_43.wav",
+    "sha256": "2d0128f68dfb83af1a640bc7d1293169129d1925cf43b56845280a4dbe69af1e",
+    "pass": true,
+    "review": "ASR 100 posiciones y 10 elevado a menos 15 metros, equivalencia semántica y numérica verificada; no evaluación humana de dicción"
+  }
+]

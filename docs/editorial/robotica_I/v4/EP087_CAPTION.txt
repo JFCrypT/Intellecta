@@ -1,0 +1,12 @@
+¿Puede un brazo perder una dirección de movimiento sin que falle el motor?
+
+El jacobiano transforma las velocidades articulares en velocidades cartesianas. En el brazo plano ideal 2R, det J = L₁ L₂ sen(q₂). Cuando q₂ = 0 o π módulo 2π, el rango pasa de dos a uno. Al acercarse a la singularidad, el rango todavía es dos, aunque la elipse se estrecha.
+
+No es un bloqueo mecánico: se pierde una dirección instantánea. Validamos además una trayectoria interior mediante 100 muestras y un error de cierre puramente numérico.
+
+Guardá el video para repasar cinemática diferencial.
+
+Música: synthwave, G_P; Night Life, HoliznaCC0.
+Voz sintética: Orpheus Rioplatense 1795.
+
+#Intellecta #Robotica #Jacobiano #Singularidades #Cinematica #RoboticaMatematica #AlgebraLineal #MatematicaAplicada #Ingenieria #Python

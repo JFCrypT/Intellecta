@@ -1,0 +1,10 @@
+Dos ángulos. ¿Dónde llega la punta?
+
+Un brazo robótico plano con dos articulaciones rotacionales (2R) tiene eslabones de 20 y 15 cm. Si conocemos los ángulos, la cinemática directa permite hallar la posición. El giro del codo se mide respecto del primer eslabón.
+
+Con q₁ = 0° y q₂ = 90°, resulta p = (0,20; 0,15) m. Comprobalo en NumPy y guardá el ejemplo para tus ejercicios. Es un modelo geométrico ideal, no una simulación de fuerzas.
+
+Música: Lost in the Snow Wave, hatmix; Eyeless (Retrowave), Never Sleep.
+Voz sintética: Orpheus Rioplatense 1795.
+
+#Intellecta #Robotica #CinematicaDirecta #RoboticaMatematica #Ingenieria #MatematicaAplicada #Python #NumPy #Automatizacion #Cinematica

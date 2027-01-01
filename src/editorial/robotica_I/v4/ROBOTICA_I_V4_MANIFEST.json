@@ -1,0 +1,86 @@
+{
+  "status": "QA técnico, teórico y visual aprobado; revisión perceptual y autorización exacta de José pendientes",
+  "version": "v4",
+  "benchmark": "docs/editorial/refactor_v3/benchmark/20261231_robotica_I.md",
+  "master_files": [
+    {
+      "ep": "EP085",
+      "master_sha256": "c932cafccd9e72111eebf59dfe14bbd94ab225f7e58ae572f9183f1cfad7a6ce",
+      "duration_s": 50.866667,
+      "cover_sha256": "d24f202a4f3b5cfea2262cee94080c4ae59748d6e391c893aae99daeb34af246",
+      "contact_sheet_sha256": "9e8a92471bdf0d86927cf82cfd522886235e7f468740dd8901187108d2794f10",
+      "caption_sha256": "76cf47b8faf87ba581319b08be45c4ccc07e0bd9eeb5657c6d4492e5488ffc02",
+      "decoded_asr_semantic_pass": 6,
+      "exact_asr_normalized": 6,
+      "qa_file_sha256": "42b2aebb3de7083abe8bd9a2bf1918f6ca47dd80fc087f10204deefe9a92cdbe"
+    },
+    {
+      "ep": "EP086",
+      "master_sha256": "ea7ad52f23567a574d2bbf08d93c5abfbad68823b66951c88e06cb140128a0bd",
+      "duration_s": 53.1,
+      "cover_sha256": "bf8cde5a2cce7ae8bf05e6bbc7360ef4c3fbcb39db5028ec7b66dc18934e82f3",
+      "contact_sheet_sha256": "2e5188fa026852fa1d84a652ab77de793e7fbf4e6d3c94be8c3c01c01b9d34cc",
+      "caption_sha256": "51c8db717af9aaef7ef8712ee1a261cde061a98d8058b3a0267d6f0158aeee61",
+      "decoded_asr_semantic_pass": 6,
+      "exact_asr_normalized": 6,
+      "qa_file_sha256": "4e75d3290c3bb0e0765892257daf5ac707553d0267a76ca416cf6e97210470fb"
+    },
+    {
+      "ep": "EP087",
+      "master_sha256": "4a4cc619a2373e59e7e9b6ae567f1e7826aab31d9f5dab39e378e5b057b3662b",
+      "duration_s": 48.966667,
+      "cover_sha256": "7a736e900fb22be991de75e434ed9c29a9c425ff0f8eb013dcdc6c6376093789",
+      "contact_sheet_sha256": "7f8bf366d3fd7958ab1f7e1bf0748d301399edb7c43c608bc5ca051c46744fc4",
+      "caption_sha256": "ad556840a53657cf0a8e9020cfe1ea445e140af99d94a7587244430ea40e5d24",
+      "decoded_asr_semantic_pass": 6,
+      "exact_asr_normalized": 5,
+      "qa_file_sha256": "8489bfaad629dcd6d4906e70faf64ec3340199aa79b2d1bd0e7b37c3ba8431cc"
+    }
+  ],
+  "cs": [
+    {
+      "name": "CS032_v4.0_01.png",
+      "sha256": "49001a32a4aec9ad2d90024f7b2092b075331ed42c2ce427d1cb87a08b78bfc9",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "status": "PASS visual y teoría; sin audio"
+    },
+    {
+      "name": "CS032_v4.0_02.png",
+      "sha256": "42771f755ca77fa5581c0dc43f39c05f642713ad0f18eff67129aae469f7abe0",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "status": "PASS visual y teoría; sin audio"
+    },
+    {
+      "name": "CS032_v4.0_03.png",
+      "sha256": "78810c8a9d43d6d85d129127e3c2a9e496b3d816d5c1838bcfa687c896e0b461",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "status": "PASS visual y teoría; sin audio"
+    },
+    {
+      "name": "CS032_v4.0_04.png",
+      "sha256": "d079ce647d5902d77890c167d82c6693ddd0cd4833d4c7f57d0695d05464cdd6",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "status": "PASS visual y teoría; sin audio"
+    }
+  ],
+  "not_published": true,
+  "theory_qa_sha256": "017a05413b6ad913204e7ee11efbfdda622d7c457ee52ef7c401d3e95d5e05f6",
+  "music_source_sha256": {
+    "EP085": "15c3612194e901590e780d6ca69eda6148f6e03bebcda8baf1577b991bcc8ffc",
+    "EP086": "32ab2f57494450f763fc2cfbb28480319a34f36d3bff5af383d04d88569ffdb8",
+    "EP087": "6b45f7a49e28be382be504b720dd5662ac3b9040124824a64c8e98e35306d9ca"
+  },
+  "cs_caption_sha256": "407cfca1897089eebf80383de1ea5b6abfa453bdc6715a8b860285f31ccb9e17"
+}
