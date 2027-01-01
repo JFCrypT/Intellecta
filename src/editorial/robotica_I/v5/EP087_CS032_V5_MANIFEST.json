@@ -4,7 +4,11 @@
     "EP087 Jacobiano y singularidades",
     "CS032 Robótica matemática, cinco láminas"
   ],
-  "owner_approval": "pending_exact_candidate",
+  "owner_approval": {
+    "status": "approved_exact_owner",
+    "date_art": "2027-01-01T17:04:36-03:00",
+    "scope": "EP087 v5 master and CS032 v5 five exact slides, publish 18:30 and 21:30 ART"
+  },
   "published": false,
   "prior_EP085_EP086": "v4 published mirror, untouched",
   "prior_EP087_CS032": "v4 preserved, not published",
