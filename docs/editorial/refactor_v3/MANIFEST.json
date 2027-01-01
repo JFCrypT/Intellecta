@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T23:24:00-03:00",
+  "updated_art": "2026-12-31T23:47:40-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -23,6 +23,87 @@
       "date_art": "2027-01-01",
       "cycle": "Robótica matemática I · Cinemática planar",
       "pieces": [
+        {
+          "id": "EP085",
+          "title": "Cinemática directa",
+          "status": "master_qa_pass",
+          "qa": "theory_visual_audio_sync_pass",
+          "approval": "approved_exact_2026-12-31T23:47:40-03:00",
+          "published": false,
+          "master_sha256": "c932cafccd9e72111eebf59dfe14bbd94ab225f7e58ae572f9183f1cfad7a6ce",
+          "master_ready": true,
+          "version": "v4"
+        },
+        {
+          "id": "EP086",
+          "title": "Cinemática inversa",
+          "status": "master_qa_pass",
+          "qa": "theory_visual_audio_sync_pass",
+          "approval": "approved_exact_2026-12-31T23:47:40-03:00",
+          "published": false,
+          "master_sha256": "ea7ad52f23567a574d2bbf08d93c5abfbad68823b66951c88e06cb140128a0bd",
+          "master_ready": true,
+          "version": "v4"
+        },
+        {
+          "id": "EP087",
+          "title": "Jacobiano y singularidades",
+          "status": "master_qa_pass",
+          "qa": "theory_visual_audio_sync_pass",
+          "approval": "approved_exact_2026-12-31T23:47:40-03:00",
+          "published": false,
+          "master_sha256": "4a4cc619a2373e59e7e9b6ae567f1e7826aab31d9f5dab39e378e5b057b3662b",
+          "master_ready": true,
+          "version": "v4"
+        },
+        {
+          "id": "CS032",
+          "title": "Robótica",
+          "status": "ready_approved",
+          "qa": "theory_visual_pass_silent",
+          "approval": "approved_exact_2026-12-31T23:47:40-03:00",
+          "published": false,
+          "version": "v4",
+          "slide_sha256": [
+            "49001a32a4aec9ad2d90024f7b2092b075331ed42c2ce427d1cb87a08b78bfc9",
+            "42771f755ca77fa5581c0dc43f39c05f642713ad0f18eff67129aae469f7abe0",
+            "78810c8a9d43d6d85d129127e3c2a9e496b3d816d5c1838bcfa687c896e0b461",
+            "d079ce647d5902d77890c167d82c6693ddd0cd4833d4c7f57d0695d05464cdd6"
+          ]
+        }
+      ],
+      "preliminary_checkpoint_sha256": "569a017ded833727a11d0c455c46039e03ccee9052e5a6cc7ed7e2f55a542cad",
+      "exact_cycle_approval": {
+        "status": "approved_exact_owner",
+        "date_art": "2026-12-31T23:47:40-03:00",
+        "scope": "Robótica matemática I v4: EP085, EP086, EP087 y CS032 cuatro láminas exactas; fusión y publicación espejo el 01/01/2027 en horarios acordados."
+      },
+      "active_review": {
+        "status": "v4_approved_exact_owner_ready_for_scheduled_publication",
+        "benchmark": "docs/editorial/refactor_v3/benchmark/20261231_robotica_I.md",
+        "base_preserved": true,
+        "approval": "approved_exact_owner",
+        "version": "v4",
+        "candidate_manifest": "src/editorial/robotica_I/v4/ROBOTICA_I_V4_MANIFEST.json",
+        "candidate_master_sha256": {
+          "EP085": "c932cafccd9e72111eebf59dfe14bbd94ab225f7e58ae572f9183f1cfad7a6ce",
+          "EP086": "ea7ad52f23567a574d2bbf08d93c5abfbad68823b66951c88e06cb140128a0bd",
+          "EP087": "4a4cc619a2373e59e7e9b6ae567f1e7826aab31d9f5dab39e378e5b057b3662b"
+        },
+        "candidate_cs_sha256": [
+          "49001a32a4aec9ad2d90024f7b2092b075331ed42c2ce427d1cb87a08b78bfc9",
+          "42771f755ca77fa5581c0dc43f39c05f642713ad0f18eff67129aae469f7abe0",
+          "78810c8a9d43d6d85d129127e3c2a9e496b3d816d5c1838bcfa687c896e0b461",
+          "d079ce647d5902d77890c167d82c6693ddd0cd4833d4c7f57d0695d05464cdd6"
+        ],
+        "note": "V4 exacta aprobada por el propietario. V3 preservada como base; publicar solo hashes v4. ASR 18/18 semánticamente correctas, 17/18 exactas normalizadas; no equivale a escucha humana independiente.",
+        "approved_art": "2026-12-31T23:47:40-03:00"
+      },
+      "previous_exact_cycle_approval": {
+        "date_art": "2026-12-31T11:35:37-03:00",
+        "scope": "EP085, EP086, EP087 y CS032 v3 exactos"
+      },
+      "base_v3_pieces": [
         {
           "id": "EP085",
           "title": "Cinemática directa",
@@ -61,32 +142,7 @@
           "approval": "approved_exact_2026-12-31T11:35:37-03:00",
           "published": false
         }
-      ],
-      "preliminary_checkpoint_sha256": "569a017ded833727a11d0c455c46039e03ccee9052e5a6cc7ed7e2f55a542cad",
-      "exact_cycle_approval": {
-        "date_art": "2026-12-31T11:35:37-03:00",
-        "scope": "EP085, EP086, EP087 y CS032 v3 exactos"
-      },
-      "active_review": {
-        "status": "v4_technical_QA_pass_pending_exact_owner_approval",
-        "benchmark": "docs/editorial/refactor_v3/benchmark/20261231_robotica_I.md",
-        "base_preserved": true,
-        "approval": "pending_exact_owner",
-        "version": "v4",
-        "candidate_manifest": "src/editorial/robotica_I/v4/ROBOTICA_I_V4_MANIFEST.json",
-        "candidate_master_sha256": {
-          "EP085": "c932cafccd9e72111eebf59dfe14bbd94ab225f7e58ae572f9183f1cfad7a6ce",
-          "EP086": "ea7ad52f23567a574d2bbf08d93c5abfbad68823b66951c88e06cb140128a0bd",
-          "EP087": "4a4cc619a2373e59e7e9b6ae567f1e7826aab31d9f5dab39e378e5b057b3662b"
-        },
-        "candidate_cs_sha256": [
-          "49001a32a4aec9ad2d90024f7b2092b075331ed42c2ce427d1cb87a08b78bfc9",
-          "42771f755ca77fa5581c0dc43f39c05f642713ad0f18eff67129aae469f7abe0",
-          "78810c8a9d43d6d85d129127e3c2a9e496b3d816d5c1838bcfa687c896e0b461",
-          "d079ce647d5902d77890c167d82c6693ddd0cd4833d4c7f57d0695d05464cdd6"
-        ],
-        "note": "No publicar las versiones v3 anteriores ni la v4 hasta aprobación explícita del propietario. 18/18 escenas semánticamente verificadas por ASR de AAC; revisión perceptual humana pendiente."
-      }
+      ]
     },
     {
       "order": 2,
