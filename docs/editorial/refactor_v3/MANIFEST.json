@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T18:01:00-03:00",
+  "updated_art": "2026-12-31T22:08:39-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -70,7 +70,7 @@
     },
     {
       "order": 2,
-      "date_art": "2027-01-02",
+      "date_art": "2027-01-03",
       "cycle": "MD01 · Fundamentos de grafos",
       "pieces": [
         {
@@ -110,7 +110,7 @@
     },
     {
       "order": 3,
-      "date_art": "2027-01-03",
+      "date_art": "2027-01-05",
       "cycle": "Autovalores y autovectores",
       "pieces": [
         {
@@ -150,7 +150,7 @@
     },
     {
       "order": 4,
-      "date_art": "2027-01-04",
+      "date_art": "2027-01-07",
       "cycle": "MD02 · Representaciones y redes",
       "pieces": [
         {
@@ -190,7 +190,7 @@
     },
     {
       "order": 5,
-      "date_art": "2027-01-05",
+      "date_art": "2027-01-09",
       "cycle": "Matemática de señales y osciloscopio",
       "pieces": [
         {
@@ -230,7 +230,7 @@
     },
     {
       "order": 6,
-      "date_art": "2027-01-06",
+      "date_art": "2027-01-11",
       "cycle": "MD03 · Planaridad y coloración",
       "pieces": [
         {
@@ -270,7 +270,7 @@
     },
     {
       "order": 7,
-      "date_art": "2027-01-07",
+      "date_art": "2027-01-13",
       "cycle": "Comunicaciones digitales",
       "pieces": [
         {
@@ -310,7 +310,7 @@
     },
     {
       "order": 8,
-      "date_art": "2027-01-08",
+      "date_art": "2027-01-15",
       "cycle": "MD04 · Rutas óptimas",
       "pieces": [
         {
@@ -350,7 +350,7 @@
     },
     {
       "order": 9,
-      "date_art": "2027-01-09",
+      "date_art": "2027-01-17",
       "cycle": "Métodos matemáticos",
       "pieces": [
         {
@@ -390,7 +390,7 @@
     },
     {
       "order": 10,
-      "date_art": "2027-01-10",
+      "date_art": "2027-01-19",
       "cycle": "MD05 · Árboles y búsquedas",
       "pieces": [
         {
@@ -430,7 +430,7 @@
     },
     {
       "order": 11,
-      "date_art": "2027-01-11",
+      "date_art": "2027-01-21",
       "cycle": "Integración numérica",
       "pieces": [
         {
@@ -470,7 +470,7 @@
     },
     {
       "order": 12,
-      "date_art": "2027-01-12",
+      "date_art": "2027-01-23",
       "cycle": "MD06 · Optimización de redes",
       "pieces": [
         {
@@ -510,7 +510,7 @@
     },
     {
       "order": 13,
-      "date_art": "2027-01-13",
+      "date_art": "2027-01-25",
       "cycle": "Estimación y algoritmos",
       "pieces": [
         {
@@ -550,7 +550,7 @@
     },
     {
       "order": 14,
-      "date_art": "2027-01-14",
+      "date_art": "2027-01-27",
       "cycle": "MD07 · Aritmética entera",
       "pieces": [
         {
@@ -590,7 +590,7 @@
     },
     {
       "order": 15,
-      "date_art": "2027-01-15",
+      "date_art": "2027-01-29",
       "cycle": "Ingeniería y sistemas",
       "pieces": [
         {
@@ -630,7 +630,7 @@
     },
     {
       "order": 16,
-      "date_art": "2027-01-16",
+      "date_art": "2027-01-31",
       "cycle": "MD08 · Ecuaciones diofánticas",
       "pieces": [
         {
@@ -670,7 +670,7 @@
     },
     {
       "order": 17,
-      "date_art": "2027-01-17",
+      "date_art": "2027-02-02",
       "cycle": "Control y electrónica",
       "pieces": [
         {
@@ -710,7 +710,7 @@
     },
     {
       "order": 18,
-      "date_art": "2027-01-18",
+      "date_art": "2027-02-04",
       "cycle": "MD09 · Aritmética modular",
       "pieces": [
         {
@@ -750,7 +750,7 @@
     },
     {
       "order": 19,
-      "date_art": "2027-01-19",
+      "date_art": "2027-02-06",
       "cycle": "Matemática y circuitos",
       "pieces": [
         {
@@ -790,7 +790,7 @@
     },
     {
       "order": 20,
-      "date_art": "2027-01-20",
+      "date_art": "2027-02-08",
       "cycle": "MD10 · Criptografía clásica",
       "pieces": [
         {
@@ -830,7 +830,7 @@
     },
     {
       "order": 21,
-      "date_art": "2027-01-21",
+      "date_art": "2027-02-10",
       "cycle": "Diseño CAD, IA e impresión 3D",
       "pieces": [
         {
@@ -870,7 +870,7 @@
     },
     {
       "order": 22,
-      "date_art": "2027-01-22",
+      "date_art": "2027-02-12",
       "cycle": "MD11 · Fundamento matemático de RSA",
       "pieces": [
         {
@@ -910,7 +910,7 @@
     },
     {
       "order": 23,
-      "date_art": "2027-01-23",
+      "date_art": "2027-02-14",
       "cycle": "Semiconductores y fabricación de microchips",
       "pieces": [
         {
@@ -950,7 +950,7 @@
     },
     {
       "order": 24,
-      "date_art": "2027-01-24",
+      "date_art": "2027-02-16",
       "cycle": "MD12 · Criptografía simétrica discreta",
       "pieces": [
         {
@@ -990,7 +990,7 @@
     },
     {
       "order": 25,
-      "date_art": "2027-01-25",
+      "date_art": "2027-02-18",
       "cycle": "Control digital y electrónica",
       "pieces": [
         {
@@ -1030,7 +1030,7 @@
     },
     {
       "order": 26,
-      "date_art": "2027-01-26",
+      "date_art": "2027-02-20",
       "cycle": "MD13 · Sucesiones y recurrencias",
       "pieces": [
         {
@@ -1070,7 +1070,7 @@
     },
     {
       "order": 27,
-      "date_art": "2027-01-27",
+      "date_art": "2027-02-22",
       "cycle": "GPU",
       "pieces": [
         {
@@ -1110,7 +1110,7 @@
     },
     {
       "order": 28,
-      "date_art": "2027-01-28",
+      "date_art": "2027-02-24",
       "cycle": "MD14 · Recurrencias y modelos dinámicos",
       "pieces": [
         {
@@ -1150,7 +1150,7 @@
     },
     {
       "order": 29,
-      "date_art": "2027-01-29",
+      "date_art": "2027-02-26",
       "cycle": "Agentes de IA y RAG",
       "pieces": [
         {
@@ -1190,7 +1190,7 @@
     },
     {
       "order": 30,
-      "date_art": "2027-01-30",
+      "date_art": "2027-02-28",
       "cycle": "MD15 · Álgebra de Boole",
       "pieces": [
         {
@@ -1230,7 +1230,7 @@
     },
     {
       "order": 31,
-      "date_art": "2027-01-31",
+      "date_art": "2027-03-02",
       "cycle": "Problemas abiertos",
       "pieces": [
         {
@@ -1270,7 +1270,7 @@
     },
     {
       "order": 32,
-      "date_art": "2027-02-01",
+      "date_art": "2027-03-04",
       "cycle": "MD16 · Diseño lógico digital",
       "pieces": [
         {
@@ -1310,7 +1310,7 @@
     },
     {
       "order": 33,
-      "date_art": "2027-02-02",
+      "date_art": "2027-03-06",
       "cycle": "Agentes de IA por dentro",
       "pieces": [
         {
@@ -1350,7 +1350,7 @@
     },
     {
       "order": 34,
-      "date_art": "2027-02-03",
+      "date_art": "2027-03-08",
       "cycle": "MD17 · Lenguajes formales",
       "pieces": [
         {
@@ -1390,7 +1390,7 @@
     },
     {
       "order": 35,
-      "date_art": "2027-02-04",
+      "date_art": "2027-03-10",
       "cycle": "Autenticación y criptografía en Internet",
       "pieces": [
         {
@@ -1430,7 +1430,7 @@
     },
     {
       "order": 36,
-      "date_art": "2027-02-05",
+      "date_art": "2027-03-12",
       "cycle": "MD18 · Autómatas finitos",
       "pieces": [
         {
@@ -1812,15 +1812,28 @@
     "scope": "Style only; full exact approvals required. Applies as visual floor to future work."
   },
   "publication_pause": {
-    "status": "regular_paused_awaiting_editorial_feedback",
-    "reason": "Tres Especiales narrativos autorizados y publicados; no reactivar ciclos sin decisión de José",
-    "date_art": "2026-12-31T18:01:00-03:00",
-    "scope": "calendario regular, reediciones y nuevos Especiales"
+    "status": "resume_requested_pending_exact_robotics_narrative_qa",
+    "reason": "José indicó seguir; revisar relato y pronunciación, aprobación explícita de máster materialmente revisado antes de publicar. ES001–003 existentes se conservan.",
+    "date_art": "2026-12-31T22:06:02-03:00",
+    "scope": "Sólo publicación condicionada de ciclos regulares; no republicar Especiales."
   },
   "special_publication_31_12": true,
   "special_narrative_close": {
     "status": "all_three_published_verified_both",
     "publications_per_network": 76,
     "date_art": "2026-12-31T18:01:00-03:00"
+  },
+  "cadence": {
+    "frequency_days": 2,
+    "starting_date_art": "2027-01-01",
+    "target_end_date_art": "2027-03-12",
+    "publishing_hours_art": [
+      "09:00",
+      "12:30",
+      "18:30",
+      "21:30"
+    ],
+    "non_publishing_days": "Descanso sin publicaciones regulares; preparación y aprobación privada permitidas",
+    "delay_policy": "Si falta QA/aprobación, desplazar en orden sin comprimir y conservar al menos un día completo sin publicación regular entre ciclos"
   }
 }
