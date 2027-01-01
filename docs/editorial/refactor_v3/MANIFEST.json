@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T23:47:40-03:00",
+  "updated_art": "2027-01-01T09:07:56-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -26,13 +26,25 @@
         {
           "id": "EP085",
           "title": "Cinemática directa",
-          "status": "master_qa_pass",
+          "status": "published_mirror_verified",
           "qa": "theory_visual_audio_sync_pass",
           "approval": "approved_exact_2026-12-31T23:47:40-03:00",
-          "published": false,
+          "published": true,
           "master_sha256": "c932cafccd9e72111eebf59dfe14bbd94ab225f7e58ae572f9183f1cfad7a6ce",
           "master_ready": true,
-          "version": "v4"
+          "version": "v4",
+          "publication": {
+            "date_art": "2027-01-01",
+            "scheduled_time_art": "09:00",
+            "verified_time_art": "09:07",
+            "instagram": "https://www.instagram.com/intellecta.knowledge/reel/Dhpw9DzzoE9/",
+            "tiktok": "https://www.tiktok.com/@intellecta.knowledge/video/7725809644618157330",
+            "instagram_public": true,
+            "tiktok_public": true,
+            "hashtags": 10,
+            "cover": "first_frame_uploaded_both",
+            "sha256": "c932cafccd9e72111eebf59dfe14bbd94ab225f7e58ae572f9183f1cfad7a6ce"
+          }
         },
         {
           "id": "EP086",
