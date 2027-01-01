@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T22:12:12-03:00",
+  "updated_art": "2026-12-31T22:21:27-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -11,9 +11,9 @@
     ]
   },
   "counts": {
-    "cycles": 36,
-    "videos": 108,
-    "cheat_sheets": 36,
+    "cycles": 37,
+    "videos": 111,
+    "cheat_sheets": 37,
     "complete_cycles": 36
   },
   "publication_31_12": false,
@@ -21,7 +21,7 @@
     {
       "order": 1,
       "date_art": "2027-01-01",
-      "cycle": "Robótica matemática",
+      "cycle": "Robótica matemática I · Cinemática planar",
       "pieces": [
         {
           "id": "EP085",
@@ -66,11 +66,59 @@
       "exact_cycle_approval": {
         "date_art": "2026-12-31T11:35:37-03:00",
         "scope": "EP085, EP086, EP087 y CS032 v3 exactos"
+      },
+      "active_review": {
+        "status": "benchmark_complete_revision_pending",
+        "benchmark": "docs/editorial/refactor_v3/benchmark/20261231_robotica_I.md",
+        "base_preserved": true,
+        "approval": "pending_exact_revised_cycle"
       }
     },
     {
       "order": 2,
       "date_art": "2027-01-03",
+      "cycle": "Robótica matemática II · Orientación espacial",
+      "pieces": [
+        {
+          "id": "EP154",
+          "title": "Rotaciones 3D y sistemas de referencia",
+          "status": "planned",
+          "qa": "pending",
+          "approval": "not_presented",
+          "published": false
+        },
+        {
+          "id": "EP155",
+          "title": "Matrices de rotación y ángulos de Euler: bloqueo de cardán",
+          "status": "planned",
+          "qa": "pending",
+          "approval": "not_presented",
+          "published": false
+        },
+        {
+          "id": "EP156",
+          "title": "Cuaterniones unitarios y composición de rotaciones",
+          "status": "planned",
+          "qa": "pending",
+          "approval": "not_presented",
+          "published": false
+        },
+        {
+          "id": "CS055",
+          "title": "Orientación espacial: matrices, Euler y cuaterniones",
+          "status": "planned",
+          "qa": "pending",
+          "approval": "not_presented",
+          "published": false
+        }
+      ],
+      "analysis_date_art": "2027-01-02",
+      "status": "planned_not_produced",
+      "scope": "Rotaciones 3D; sistemas de referencia; matrices SO(3), Euler y bloqueo de cardán; cuaterniones unitarios. Aprobación exacta posterior a QA."
+    },
+    {
+      "order": 3,
+      "date_art": "2027-01-05",
       "cycle": "MD01 · Fundamentos de grafos",
       "pieces": [
         {
@@ -109,8 +157,8 @@
       "preliminary_checkpoint_sha256": "b38e37eec77ca8f4e8609151205fa9e12227f44f4271a5cffc2869c0466a3be1"
     },
     {
-      "order": 3,
-      "date_art": "2027-01-05",
+      "order": 4,
+      "date_art": "2027-01-07",
       "cycle": "Autovalores y autovectores",
       "pieces": [
         {
@@ -149,8 +197,8 @@
       "preliminary_checkpoint_sha256": "4fa993fcf5a01e5d251e1731f5d7ad2c3e17032f6f4c864b124d5de871bcb2d4"
     },
     {
-      "order": 4,
-      "date_art": "2027-01-07",
+      "order": 5,
+      "date_art": "2027-01-09",
       "cycle": "MD02 · Representaciones y redes",
       "pieces": [
         {
@@ -189,8 +237,8 @@
       "preliminary_checkpoint_sha256": "3d49dceca0b82164cedc49333d38ddcd4ea76e709c0306c8dec3c0d49777d990"
     },
     {
-      "order": 5,
-      "date_art": "2027-01-09",
+      "order": 6,
+      "date_art": "2027-01-11",
       "cycle": "Matemática de señales y osciloscopio",
       "pieces": [
         {
@@ -229,8 +277,8 @@
       "preliminary_checkpoint_sha256": "74fc9218aaf14319b2e6cc7be0e938bdd0d4dbcafcfec2decb3ba8fa6e221705"
     },
     {
-      "order": 6,
-      "date_art": "2027-01-11",
+      "order": 7,
+      "date_art": "2027-01-13",
       "cycle": "MD03 · Planaridad y coloración",
       "pieces": [
         {
@@ -269,8 +317,8 @@
       "preliminary_checkpoint_sha256": "7e8dcbe0b830c242add2b422e668e6c44f60a549ac95bfa09f3a6d26adef93bd"
     },
     {
-      "order": 7,
-      "date_art": "2027-01-13",
+      "order": 8,
+      "date_art": "2027-01-15",
       "cycle": "Comunicaciones digitales",
       "pieces": [
         {
@@ -309,8 +357,8 @@
       "preliminary_checkpoint_sha256": "402ca48fd9c07e1fc8bb6342ebfc261b1f6550d0810a36f37ce85ad618c7c921"
     },
     {
-      "order": 8,
-      "date_art": "2027-01-15",
+      "order": 9,
+      "date_art": "2027-01-17",
       "cycle": "MD04 · Rutas óptimas",
       "pieces": [
         {
@@ -349,8 +397,8 @@
       "preliminary_checkpoint_sha256": "0d8aed8b4a6f47e090d97cd89030312475cd07a69af6ff1becfb0d4a984c185c"
     },
     {
-      "order": 9,
-      "date_art": "2027-01-17",
+      "order": 10,
+      "date_art": "2027-01-19",
       "cycle": "Métodos matemáticos",
       "pieces": [
         {
@@ -389,8 +437,8 @@
       "preliminary_checkpoint_sha256": "5910fb6a445c6fbd97af985419edff06f0395ddd9da679a8f0b92117b8be728b"
     },
     {
-      "order": 10,
-      "date_art": "2027-01-19",
+      "order": 11,
+      "date_art": "2027-01-21",
       "cycle": "MD05 · Árboles y búsquedas",
       "pieces": [
         {
@@ -429,8 +477,8 @@
       "preliminary_checkpoint_sha256": "b46138e963c144f346e4802c376b663e7e35296a330d3ab137d1e3038be58328"
     },
     {
-      "order": 11,
-      "date_art": "2027-01-21",
+      "order": 12,
+      "date_art": "2027-01-23",
       "cycle": "Integración numérica",
       "pieces": [
         {
@@ -469,8 +517,8 @@
       "preliminary_checkpoint_sha256": "98c0e8c72e1637965fa08166a330323c3eb19ec43374da264712860152f7128e"
     },
     {
-      "order": 12,
-      "date_art": "2027-01-23",
+      "order": 13,
+      "date_art": "2027-01-25",
       "cycle": "MD06 · Optimización de redes",
       "pieces": [
         {
@@ -509,8 +557,8 @@
       "preliminary_checkpoint_sha256": "0d80f2575c7c56171a3a3043e3a552cb3481c4b6cde6a12936ea8b92209df8f5"
     },
     {
-      "order": 13,
-      "date_art": "2027-01-25",
+      "order": 14,
+      "date_art": "2027-01-27",
       "cycle": "Estimación y algoritmos",
       "pieces": [
         {
@@ -549,8 +597,8 @@
       "preliminary_checkpoint_sha256": "2146acf368bba99b68ec9bf5bc97c3575ab6543b02273a03506e5c478a464611"
     },
     {
-      "order": 14,
-      "date_art": "2027-01-27",
+      "order": 15,
+      "date_art": "2027-01-29",
       "cycle": "MD07 · Aritmética entera",
       "pieces": [
         {
@@ -589,8 +637,8 @@
       "preliminary_checkpoint_sha256": "8d9812ba401412eadd62ac412ad0eecd2d0e5906c892a3d94cdbbfe363938e70"
     },
     {
-      "order": 15,
-      "date_art": "2027-01-29",
+      "order": 16,
+      "date_art": "2027-01-31",
       "cycle": "Ingeniería y sistemas",
       "pieces": [
         {
@@ -629,8 +677,8 @@
       "preliminary_checkpoint_sha256": "c86fd76b0d2ec5208fac0bdcc03711873a04b7abab4410bd00cc1474292044ae"
     },
     {
-      "order": 16,
-      "date_art": "2027-01-31",
+      "order": 17,
+      "date_art": "2027-02-02",
       "cycle": "MD08 · Ecuaciones diofánticas",
       "pieces": [
         {
@@ -669,8 +717,8 @@
       "preliminary_checkpoint_sha256": "71f8202668dc680fdba4fdb9d4d7c4e7fdf2e2c6ac20c06325b159d98f8ffb6a"
     },
     {
-      "order": 17,
-      "date_art": "2027-02-02",
+      "order": 18,
+      "date_art": "2027-02-04",
       "cycle": "Control y electrónica",
       "pieces": [
         {
@@ -709,8 +757,8 @@
       "preliminary_checkpoint_sha256": "7ed40bcd6221f67845e6531298cfdd406609bbd8da6df56e3288343bd5103584"
     },
     {
-      "order": 18,
-      "date_art": "2027-02-04",
+      "order": 19,
+      "date_art": "2027-02-06",
       "cycle": "MD09 · Aritmética modular",
       "pieces": [
         {
@@ -749,8 +797,8 @@
       "preliminary_checkpoint_sha256": "9e4214aa54755df51e64ebdbb6bd80acdbd2c27372c8890106fcccdb715b7f4e"
     },
     {
-      "order": 19,
-      "date_art": "2027-02-06",
+      "order": 20,
+      "date_art": "2027-02-08",
       "cycle": "Matemática y circuitos",
       "pieces": [
         {
@@ -789,8 +837,8 @@
       "preliminary_checkpoint_sha256": "1c504d1f4799e978f3e14111ce2f88feac320f4db66c619776c866a34d16cc15"
     },
     {
-      "order": 20,
-      "date_art": "2027-02-08",
+      "order": 21,
+      "date_art": "2027-02-10",
       "cycle": "MD10 · Criptografía clásica",
       "pieces": [
         {
@@ -829,8 +877,8 @@
       "preliminary_checkpoint_sha256": "5b494c7f262bc71a939865d135a423edce90d993e03b4abf468ef8bef1157c77"
     },
     {
-      "order": 21,
-      "date_art": "2027-02-10",
+      "order": 22,
+      "date_art": "2027-02-12",
       "cycle": "Diseño CAD, IA e impresión 3D",
       "pieces": [
         {
@@ -869,8 +917,8 @@
       "preliminary_checkpoint_sha256": "faef69d4dae30dd72ef2ff17b76d7557cfea5b1b2290dbf753ede9ac77da3d2a"
     },
     {
-      "order": 22,
-      "date_art": "2027-02-12",
+      "order": 23,
+      "date_art": "2027-02-14",
       "cycle": "MD11 · Fundamento matemático de RSA",
       "pieces": [
         {
@@ -909,8 +957,8 @@
       "preliminary_checkpoint_sha256": "ae4b0be57c2b358d45e39848a2ef2ef8a9f80a91073b7832811a46a96f086abd"
     },
     {
-      "order": 23,
-      "date_art": "2027-02-14",
+      "order": 24,
+      "date_art": "2027-02-16",
       "cycle": "Semiconductores y fabricación de microchips",
       "pieces": [
         {
@@ -949,8 +997,8 @@
       "preliminary_checkpoint_sha256": "4adc79b6018c705c10982df070752349423916d1addf2e782695de451929ba2e"
     },
     {
-      "order": 24,
-      "date_art": "2027-02-16",
+      "order": 25,
+      "date_art": "2027-02-18",
       "cycle": "MD12 · Criptografía simétrica discreta",
       "pieces": [
         {
@@ -989,8 +1037,8 @@
       "preliminary_checkpoint_sha256": "b06a7239322fe8c87d637dc9c00f183bd79901a68d30ed676d91fddff1d6b982"
     },
     {
-      "order": 25,
-      "date_art": "2027-02-18",
+      "order": 26,
+      "date_art": "2027-02-20",
       "cycle": "Control digital y electrónica",
       "pieces": [
         {
@@ -1029,8 +1077,8 @@
       "preliminary_checkpoint_sha256": "9dc75e1665c2c81ccd9a1c0e629317b7647bb4d11bfdce3a81e00564d3a159ab"
     },
     {
-      "order": 26,
-      "date_art": "2027-02-20",
+      "order": 27,
+      "date_art": "2027-02-22",
       "cycle": "MD13 · Sucesiones y recurrencias",
       "pieces": [
         {
@@ -1069,8 +1117,8 @@
       "preliminary_checkpoint_sha256": "958034df051b886eecc50eaf1ce8747aa97cd682e6ab444a6d5c3d98c218eb09"
     },
     {
-      "order": 27,
-      "date_art": "2027-02-22",
+      "order": 28,
+      "date_art": "2027-02-24",
       "cycle": "GPU",
       "pieces": [
         {
@@ -1109,8 +1157,8 @@
       "preliminary_checkpoint_sha256": "dd962f3a12b9c682d30f0645bc8649bfa94cdc9bc205561621874d6cbee0d0af"
     },
     {
-      "order": 28,
-      "date_art": "2027-02-24",
+      "order": 29,
+      "date_art": "2027-02-26",
       "cycle": "MD14 · Recurrencias y modelos dinámicos",
       "pieces": [
         {
@@ -1149,8 +1197,8 @@
       "preliminary_checkpoint_sha256": "4c36cc7ccfeadd7c074986560db1b5615371de74d6b1572343702fb637cbd15a"
     },
     {
-      "order": 29,
-      "date_art": "2027-02-26",
+      "order": 30,
+      "date_art": "2027-02-28",
       "cycle": "Agentes de IA y RAG",
       "pieces": [
         {
@@ -1189,8 +1237,8 @@
       "preliminary_checkpoint_sha256": "946bd41c32a5b9de7b1b74ce53601173d4db4c02548c3b1d4692e32f41f6034f"
     },
     {
-      "order": 30,
-      "date_art": "2027-02-28",
+      "order": 31,
+      "date_art": "2027-03-02",
       "cycle": "MD15 · Álgebra de Boole",
       "pieces": [
         {
@@ -1229,8 +1277,8 @@
       "preliminary_checkpoint_sha256": "018b85c26d1800533bcf6b39e0ea879ce2f5693102bde6fe5eb6f6f454db236b"
     },
     {
-      "order": 31,
-      "date_art": "2027-03-02",
+      "order": 32,
+      "date_art": "2027-03-04",
       "cycle": "Problemas abiertos",
       "pieces": [
         {
@@ -1269,8 +1317,8 @@
       "preliminary_checkpoint_sha256": "4f7a2fdac803cf59e1aa0fbfe0d2a56af0f5195d480d9f25881c5ed335378d46"
     },
     {
-      "order": 32,
-      "date_art": "2027-03-04",
+      "order": 33,
+      "date_art": "2027-03-06",
       "cycle": "MD16 · Diseño lógico digital",
       "pieces": [
         {
@@ -1309,8 +1357,8 @@
       "preliminary_checkpoint_sha256": "fbda4c191182e1927d9732f5d2b5ecb8264d82bdfbf01ce7d797d48870031348"
     },
     {
-      "order": 33,
-      "date_art": "2027-03-06",
+      "order": 34,
+      "date_art": "2027-03-08",
       "cycle": "Agentes de IA por dentro",
       "pieces": [
         {
@@ -1349,8 +1397,8 @@
       "preliminary_checkpoint_sha256": "ee2bc822021c5c1ea40dae8e828143da7b702f2d687b453a73dbc3bb5ab4cf53"
     },
     {
-      "order": 34,
-      "date_art": "2027-03-08",
+      "order": 35,
+      "date_art": "2027-03-10",
       "cycle": "MD17 · Lenguajes formales",
       "pieces": [
         {
@@ -1389,8 +1437,8 @@
       "preliminary_checkpoint_sha256": "bf0a5de98aad792ee1d72a663126c0752548f82dce6da3e5bc339d088df90ba1"
     },
     {
-      "order": 35,
-      "date_art": "2027-03-10",
+      "order": 36,
+      "date_art": "2027-03-12",
       "cycle": "Autenticación y criptografía en Internet",
       "pieces": [
         {
@@ -1429,8 +1477,8 @@
       "preliminary_checkpoint_sha256": "158c4f16b057168f46536edbe8dff083b878d2a39baf9496e35a20e1613ac7e8"
     },
     {
-      "order": 36,
-      "date_art": "2027-03-12",
+      "order": 37,
+      "date_art": "2027-03-14",
       "cycle": "MD18 · Autómatas finitos",
       "pieces": [
         {
@@ -1812,8 +1860,8 @@
     "scope": "Style only; full exact approvals required. Applies as visual floor to future work."
   },
   "publication_pause": {
-    "status": "resume_requested_pending_exact_robotics_narrative_qa",
-    "reason": "José indicó seguir; revisar relato y pronunciación, aprobación explícita de máster materialmente revisado antes de publicar. ES001–003 existentes se conservan.",
+    "status": "robotics_I_review_pending_exact_approval",
+    "reason": "José solicitó jornada de análisis previa y revisión de videos y carrusel; conservar v3 como base y presentar candidata exacta después de QA.",
     "date_art": "2026-12-31T22:06:02-03:00",
     "scope": "Sólo publicación condicionada de ciclos regulares; no republicar Especiales."
   },
@@ -1826,18 +1874,18 @@
   "cadence": {
     "frequency_days": 2,
     "starting_date_art": "2027-01-01",
-    "target_end_date_art": "2027-03-12",
+    "target_end_date_art": "2027-03-14",
     "publishing_hours_art": [
       "09:00",
       "12:30",
       "18:30",
       "21:30"
     ],
-    "non_publishing_days": "Jornadas de análisis propio por plataforma, benchmark externo específico de siguiente ciclo, revisión y refinamiento narrativo/visual/oratoria/dicción/voz, QA final y presentación de versión exacta para aprobación. Sin publicaciones regulares.",
+    "non_publishing_days": "Jornadas de análisis propio por plataforma, edad y formato (video y carrusel), benchmark externo específico del siguiente ciclo en ambos formatos y plataformas, revisión y refinamiento narrativo/visual/oratoria/dicción/voz y CS, QA final y presentación de versión exacta para aprobación. Sin publicaciones regulares.",
     "delay_policy": "Si falta QA/aprobación, desplazar en orden sin comprimir y conservar al menos un día completo sin publicación regular entre ciclos",
     "rest_day_workflow": [
       "native_analytics_per_platform_age",
-      "external_topic_benchmark_IG_TT",
+      "external_topic_benchmark_IG_TT_separate_videos_and_carousels",
       "evaluate_patterns_and_limits",
       "refine_next_cycle_visual_script_diction_oratory_voice",
       "theoretical_visual_av_qa",
@@ -1845,8 +1893,8 @@
     ],
     "first_rest_day_example": {
       "date_art": "2027-01-02",
-      "benchmark": "Videos exitosos sobre grafos, Instagram y TikTok",
-      "next_cycle": "MD01 · Fundamentos de grafos",
+      "benchmark": "Videos y carruseles exitosos sobre rotaciones 3D, matrices, Euler y cuaterniones, Instagram y TikTok",
+      "next_cycle": "Robótica matemática II · Orientación espacial",
       "next_publication_date": "2027-01-03"
     },
     "preservation_policy": "Conservar intactas las versiones vigentes. Pulir solo el próximo ciclo en su jornada de análisis, como versión separada; no sobrescribir ni refactorizar anticipadamente todo el calendario."
