@@ -1,5 +1,8 @@
 # Calendario de publicación y reserva
 
+**Aclaración 22:12 ART:** conservar intactas las versiones vigentes, aprobadas o pendientes, como base y respaldo. No realizar refactor masivo ni sustituir candidatos de ciclos futuros de manera anticipada; pulir exclusivamente el ciclo siguiente en su jornada de análisis. Las nuevas versiones se versionan separadamente, se comparan con la base y solo se promueven tras QA y aprobación explícita. Conservar el registro en GitHub sin medios; masters y recursos privados en Drive.
+
+
 **Aclaración 22:11 ART:** El benchmark de la jornada previa debe abordar específicamente el próximo ciclo (p. ej. 02/01: grafos exitosos en ambas plataformas; MD01 previsto 03/01). Mostrar juntos el análisis, los nuevos fotogramas de cada video, los tres videos íntegros finales con audio y todas las láminas de CS; José los aprueba explícitamente antes de publicar. No inferir aprobación a partir del calendario, de versiones previas ni del estilo visual.
 
 

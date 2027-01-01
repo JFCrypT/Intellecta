@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T22:11:40-03:00",
+  "updated_art": "2026-12-31T22:12:12-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1848,6 +1848,7 @@
       "benchmark": "Videos exitosos sobre grafos, Instagram y TikTok",
       "next_cycle": "MD01 · Fundamentos de grafos",
       "next_publication_date": "2027-01-03"
-    }
+    },
+    "preservation_policy": "Conservar intactas las versiones vigentes. Pulir solo el próximo ciclo en su jornada de análisis, como versión separada; no sobrescribir ni refactorizar anticipadamente todo el calendario."
   }
 }
