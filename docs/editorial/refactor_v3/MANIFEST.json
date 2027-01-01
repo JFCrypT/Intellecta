@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2027-01-01T17:04:36-03:00",
+  "updated_art": "2027-01-01T18:31:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -72,13 +72,25 @@
         {
           "id": "EP087",
           "title": "Jacobiano y singularidades",
-          "status": "master_qa_pass",
+          "status": "published_mirror_verified",
           "qa": "theory_visual_audio_sync_pass",
           "approval": "approved_exact_2027-01-01T17:04:36-03:00",
-          "published": false,
+          "published": true,
           "master_sha256": "78741027a879f86cfed9d7701ed05f9caf4c7fcf49111caed34b73711e20c4ef",
           "master_ready": true,
-          "version": "v5"
+          "version": "v5",
+          "publication": {
+            "date_art": "2027-01-01",
+            "scheduled_time_art": "18:30",
+            "verified_time_art": "18:31",
+            "instagram": "https://www.instagram.com/intellecta.knowledge/reel/DhqxccJFuEu/",
+            "tiktok": "https://www.tiktok.com/@intellecta.knowledge/video/7725954836738493717",
+            "instagram_public": true,
+            "tiktok_public": true,
+            "hashtags": 10,
+            "cover": "first_frame_uploaded_both",
+            "sha256": "78741027a879f86cfed9d7701ed05f9caf4c7fcf49111caed34b73711e20c4ef"
+          }
         },
         {
           "id": "CS032",
