@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T22:08:39-03:00",
+  "updated_art": "2026-12-31T22:10:50-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1833,7 +1833,15 @@
       "18:30",
       "21:30"
     ],
-    "non_publishing_days": "Descanso sin publicaciones regulares; preparación y aprobación privada permitidas",
-    "delay_policy": "Si falta QA/aprobación, desplazar en orden sin comprimir y conservar al menos un día completo sin publicación regular entre ciclos"
+    "non_publishing_days": "Jornadas de análisis propio por plataforma, benchmark externo específico de siguiente ciclo, revisión y refinamiento narrativo/visual/oratoria/dicción/voz, QA final y presentación de versión exacta para aprobación. Sin publicaciones regulares.",
+    "delay_policy": "Si falta QA/aprobación, desplazar en orden sin comprimir y conservar al menos un día completo sin publicación regular entre ciclos",
+    "rest_day_workflow": [
+      "native_analytics_per_platform_age",
+      "external_topic_benchmark_IG_TT",
+      "evaluate_patterns_and_limits",
+      "refine_next_cycle_visual_script_diction_oratory_voice",
+      "theoretical_visual_av_qa",
+      "present_exact_versions_for_approval"
+    ]
   }
 }
