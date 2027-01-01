@@ -1,5 +1,8 @@
 # AGENTS.md — reglas de operación de Intellecta
 
+**VIGENTE 31/12/2026 22:16–22:21 ART:** las jornadas de análisis incluyen obligatoriamente videos y carruseles/cheat sheets tanto propios como externos en Instagram y TikTok; identificar métricas separadas y límites, mejorar también primera lámina, flujo de deslizamiento, legibilidad y utilidad para guardar, conservar teoría y versión base. Presentar benchmark, tres videos finales revisados, fotogramas y todas las láminas para aprobación exacta. La jornada del 31/12 se asigna a Robótica I: [benchmark y cambios concretos](docs/editorial/refactor_v3/benchmark/20261231_robotica_I.md), revisión en curso; no publicar versión anterior por inercia. José incorpora Robótica matemática II inmediatamente después de I (01/01 I, 02/01 análisis de orientación 3D/carruseles, 03/01 II EP154–156/CS055, 04/01 análisis de grafos, 05/01 MD01); desplazar los demás dos días. 37 ciclos, 111 EP y 37 CS, objetivo 14/03, preservar todos los originales y descansar día por medio. Robótica II sólo planificada, no producir hasta concluir I; revisar y aprobar exacta antes de publicación. El calendario vigente es MANIFEST.json. No confundir singularidad cinemática con singularidad de representación Euler.
+
+
 **Aclaración 22:12 ART:** conservar intactas las versiones vigentes, aprobadas o pendientes, como base y respaldo. No realizar refactor masivo ni sustituir candidatos de ciclos futuros de manera anticipada; pulir exclusivamente el ciclo siguiente en su jornada de análisis. Las nuevas versiones se versionan separadamente, se comparan con la base y solo se promueven tras QA y aprobación explícita. Conservar el registro en GitHub sin medios; masters y recursos privados en Drive.
 
 

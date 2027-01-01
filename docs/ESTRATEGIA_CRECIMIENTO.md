@@ -1,5 +1,8 @@
 # Crecimiento orgánico en Instagram y TikTok
 
+**Vigente 31/12 22:16 ART:** también evaluar carruseles/cheat sheets en cada jornada de análisis (ambas plataformas, métricas y edad por formato). Analizar portada/primera lámina, promesa de valor, secuencia visual, fórmulas legibles, casos resueltos y utilidad de guardado. No usar likes ni suponer guardados ajenos; si no hay evidencia de carruseles del tema, explicitar N/D y ampliar la búsqueda temática antes de concluir. Conservar versión base y comparar nueva variante completa, aprobar exacta antes de publicar. [Benchmark Robótica I](editorial/refactor_v3/benchmark/20261231_robotica_I.md).
+
+
 **Aclaración 22:12 ART:** conservar intactas las versiones vigentes, aprobadas o pendientes, como base y respaldo. No realizar refactor masivo ni sustituir candidatos de ciclos futuros de manera anticipada; pulir exclusivamente el ciclo siguiente en su jornada de análisis. Las nuevas versiones se versionan separadamente, se comparan con la base y solo se promueven tras QA y aprobación explícita. Conservar el registro en GitHub sin medios; masters y recursos privados en Drive.
 
 

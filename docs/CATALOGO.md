@@ -144,3 +144,10 @@ Antes de los ciclos de esta tabla se publicaron EP001, EP021, EP032, EP030, EP03
 | EP099 | Telecomunicaciones | BER: simulación con ruido | Ciclo prioritario 10; Modulación, constelaciones, bits/símbolo y errores | v1.1 aprobada; QA teórica PASS, runtime listo; QA audiovisual pendiente |
 
 Los ciclos v3.0, FEM v1.0, autovalores/cónicas v1.1 y linealización v1.0 se producen en su turno con QA final. Para modificaciones materiales de la versión aprobada, volver a presentar fotogramas. [Catálogo gráfico](CATALOGO_CHEATSHEETS.md), [publicaciones](PUBLICACIONES.md), [estado](ESTADO.md). No usar secuencias antiguas de la bitácora como cola.
+
+## Ampliación Robótica matemática II (31/12/2026)
+| ID | Área | Nombre | Estado |
+|---|---|---|---|
+| EP154 | Robótica | Rotaciones 3D y sistemas de referencia | Planificado; QA y aprobación pendientes |
+| EP155 | Robótica | Matrices de rotación y ángulos de Euler: bloqueo de cardán | Planificado; QA y aprobación pendientes |
+| EP156 | Robótica | Cuaterniones unitarios y composición de rotaciones | Planificado; QA y aprobación pendientes |

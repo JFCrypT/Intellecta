@@ -46,3 +46,8 @@
 
 ## Orden pendiente
 CS032 → CS022 → CS034 → CS036 → CS012 → CS020 → CS011 → CS010 → CS015 → CS014 → CS030 → CS031 → CS016 → CS026 → CS033 → CS013 → CS029 → CS035. Consultar [calendario vigente](CALENDARIO_PUBLICACION.md). No modificar las versiones aprobadas sin necesidad; cambios materiales requieren nueva aprobación visual. Usar manifiestos específicos de aprobación y comprobar ambas cuentas y Drive antes de cerrar.
+
+## Ampliación Robótica matemática II (31/12/2026)
+| ID | Tema | Contenido | Estado |
+|---|---|---|---|
+| CS055 | Orientación espacial | Matrices SO(3), Euler, cuaterniones; ejemplos y singularidades de representación | Planificada; QA y aprobación pendientes |
