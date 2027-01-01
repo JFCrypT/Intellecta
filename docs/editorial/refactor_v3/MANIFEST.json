@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2027-01-01T16:50:00-03:00",
+  "updated_art": "2027-01-01T17:04:36-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -72,40 +72,29 @@
         {
           "id": "EP087",
           "title": "Jacobiano y singularidades",
-          "status": "revision_v5_in_progress",
+          "status": "master_qa_pass",
           "qa": "theory_visual_audio_sync_pass",
-          "approval": "approved_exact_2026-12-31T23:47:40-03:00",
+          "approval": "approved_exact_2027-01-01T17:04:36-03:00",
           "published": false,
-          "master_sha256": "4a4cc619a2373e59e7e9b6ae567f1e7826aab31d9f5dab39e378e5b057b3662b",
+          "master_sha256": "78741027a879f86cfed9d7701ed05f9caf4c7fcf49111caed34b73711e20c4ef",
           "master_ready": true,
-          "version": "v4",
-          "pending_revision": {
-            "version": "v5",
-            "publication_hold": true,
-            "reason": "Explicar derivación temporal, ángulos y velocidades para utilidad educativa.",
-            "owner_approval": "pending_exact_new_files"
-          }
+          "version": "v5"
         },
         {
           "id": "CS032",
           "title": "Robótica",
-          "status": "revision_v5_in_progress",
+          "status": "ready_approved",
           "qa": "theory_visual_pass_silent",
-          "approval": "approved_exact_2026-12-31T23:47:40-03:00",
+          "approval": "approved_exact_2027-01-01T17:04:36-03:00",
           "published": false,
-          "version": "v4",
+          "version": "v5",
           "slide_sha256": [
-            "49001a32a4aec9ad2d90024f7b2092b075331ed42c2ce427d1cb87a08b78bfc9",
-            "42771f755ca77fa5581c0dc43f39c05f642713ad0f18eff67129aae469f7abe0",
-            "78810c8a9d43d6d85d129127e3c2a9e496b3d816d5c1838bcfa687c896e0b461",
-            "d079ce647d5902d77890c167d82c6693ddd0cd4833d4c7f57d0695d05464cdd6"
-          ],
-          "pending_revision": {
-            "version": "v5",
-            "publication_hold": true,
-            "reason": "Añadir una quinta lámina sobre derivación temporal; conservar las cuatro anteriores.",
-            "owner_approval": "pending_exact_new_files"
-          }
+            "b3654798889835f723426362c48eca4b233606ea67f3cc16882eaaa4318a7fc7",
+            "b4c6b6421c08e572cb50e0715d9402f98eb6d67272c7ca3b61e76df4a7cd5035",
+            "2955effe6f12647aa3cce270cbb11b3ae474cd1075972a99ce165dadcd7c05aa",
+            "fbb13faa54be62fbd61ab5a1a1e9b8f8b05d34936af7d35b092ea3af331515c6",
+            "15d5e943746c0806ac38bfb41e66886500549df5f52841725d715af574f4933e"
+          ]
         }
       ],
       "preliminary_checkpoint_sha256": "569a017ded833727a11d0c455c46039e03ccee9052e5a6cc7ed7e2f55a542cad",
@@ -115,7 +104,7 @@
         "scope": "Robótica matemática I v4: EP085, EP086, EP087 y CS032 cuatro láminas exactas; fusión y publicación espejo el 01/01/2027 en horarios acordados."
       },
       "active_review": {
-        "status": "v5_in_progress_EP087_CS032_hold",
+        "status": "v5_approved_exact_EP087_CS032_ready_for_schedule",
         "benchmark": "docs/editorial/refactor_v3/benchmark/20261231_robotica_I.md",
         "base_preserved": true,
         "approval": "approved_exact_owner",
@@ -124,7 +113,7 @@
         "candidate_master_sha256": {
           "EP085": "c932cafccd9e72111eebf59dfe14bbd94ab225f7e58ae572f9183f1cfad7a6ce",
           "EP086": "ea7ad52f23567a574d2bbf08d93c5abfbad68823b66951c88e06cb140128a0bd",
-          "EP087": "4a4cc619a2373e59e7e9b6ae567f1e7826aab31d9f5dab39e378e5b057b3662b"
+          "EP087": "78741027a879f86cfed9d7701ed05f9caf4c7fcf49111caed34b73711e20c4ef"
         },
         "candidate_cs_sha256": [
           "49001a32a4aec9ad2d90024f7b2092b075331ed42c2ce427d1cb87a08b78bfc9",
@@ -133,7 +122,20 @@
           "d079ce647d5902d77890c167d82c6693ddd0cd4833d4c7f57d0695d05464cdd6"
         ],
         "note": "V4 exacta aprobada por el propietario. V3 preservada como base; publicar solo hashes v4. ASR 18/18 semánticamente correctas, 17/18 exactas normalizadas; no equivale a escucha humana independiente.",
-        "approved_art": "2026-12-31T23:47:40-03:00"
+        "approved_art": "2026-12-31T23:47:40-03:00",
+        "v5_candidate_manifest": "src/editorial/robotica_I/v5/EP087_CS032_V5_MANIFEST.json",
+        "v5_owner_approval": {
+          "status": "approved_exact_owner",
+          "date_art": "2027-01-01T17:04:36-03:00",
+          "scope": "EP087 v5 master and CS032 v5 five exact slides, publish 18:30 and 21:30 ART"
+        },
+        "v5_slide_sha256": [
+          "b3654798889835f723426362c48eca4b233606ea67f3cc16882eaaa4318a7fc7",
+          "b4c6b6421c08e572cb50e0715d9402f98eb6d67272c7ca3b61e76df4a7cd5035",
+          "2955effe6f12647aa3cce270cbb11b3ae474cd1075972a99ce165dadcd7c05aa",
+          "fbb13faa54be62fbd61ab5a1a1e9b8f8b05d34936af7d35b092ea3af331515c6",
+          "15d5e943746c0806ac38bfb41e66886500549df5f52841725d715af574f4933e"
+        ]
       },
       "previous_exact_cycle_approval": {
         "date_art": "2026-12-31T11:35:37-03:00",
@@ -177,6 +179,34 @@
           "qa": "theory_visual_pass_silent",
           "approval": "approved_exact_2026-12-31T11:35:37-03:00",
           "published": false
+        }
+      ],
+      "previous_v4_pieces": [
+        {
+          "id": "EP087",
+          "title": "Jacobiano y singularidades",
+          "status": "superseded_by_v5",
+          "qa": "theory_visual_audio_sync_pass",
+          "approval": "approved_exact_2026-12-31T23:47:40-03:00",
+          "published": false,
+          "master_sha256": "4a4cc619a2373e59e7e9b6ae567f1e7826aab31d9f5dab39e378e5b057b3662b",
+          "master_ready": true,
+          "version": "v4"
+        },
+        {
+          "id": "CS032",
+          "title": "Robótica",
+          "status": "superseded_by_v5",
+          "qa": "theory_visual_pass_silent",
+          "approval": "approved_exact_2026-12-31T23:47:40-03:00",
+          "published": false,
+          "version": "v4",
+          "slide_sha256": [
+            "49001a32a4aec9ad2d90024f7b2092b075331ed42c2ce427d1cb87a08b78bfc9",
+            "42771f755ca77fa5581c0dc43f39c05f642713ad0f18eff67129aae469f7abe0",
+            "78810c8a9d43d6d85d129127e3c2a9e496b3d816d5c1838bcfa687c896e0b461",
+            "d079ce647d5902d77890c167d82c6693ddd0cd4833d4c7f57d0695d05464cdd6"
+          ]
         }
       ]
     },
