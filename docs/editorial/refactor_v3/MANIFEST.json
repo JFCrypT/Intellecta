@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2027-01-01T12:32:00-03:00",
+  "updated_art": "2027-01-01T16:50:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -72,18 +72,24 @@
         {
           "id": "EP087",
           "title": "Jacobiano y singularidades",
-          "status": "master_qa_pass",
+          "status": "revision_v5_in_progress",
           "qa": "theory_visual_audio_sync_pass",
           "approval": "approved_exact_2026-12-31T23:47:40-03:00",
           "published": false,
           "master_sha256": "4a4cc619a2373e59e7e9b6ae567f1e7826aab31d9f5dab39e378e5b057b3662b",
           "master_ready": true,
-          "version": "v4"
+          "version": "v4",
+          "pending_revision": {
+            "version": "v5",
+            "publication_hold": true,
+            "reason": "Explicar derivación temporal, ángulos y velocidades para utilidad educativa.",
+            "owner_approval": "pending_exact_new_files"
+          }
         },
         {
           "id": "CS032",
           "title": "Robótica",
-          "status": "ready_approved",
+          "status": "revision_v5_in_progress",
           "qa": "theory_visual_pass_silent",
           "approval": "approved_exact_2026-12-31T23:47:40-03:00",
           "published": false,
@@ -93,7 +99,13 @@
             "42771f755ca77fa5581c0dc43f39c05f642713ad0f18eff67129aae469f7abe0",
             "78810c8a9d43d6d85d129127e3c2a9e496b3d816d5c1838bcfa687c896e0b461",
             "d079ce647d5902d77890c167d82c6693ddd0cd4833d4c7f57d0695d05464cdd6"
-          ]
+          ],
+          "pending_revision": {
+            "version": "v5",
+            "publication_hold": true,
+            "reason": "Añadir una quinta lámina sobre derivación temporal; conservar las cuatro anteriores.",
+            "owner_approval": "pending_exact_new_files"
+          }
         }
       ],
       "preliminary_checkpoint_sha256": "569a017ded833727a11d0c455c46039e03ccee9052e5a6cc7ed7e2f55a542cad",
@@ -103,7 +115,7 @@
         "scope": "Robótica matemática I v4: EP085, EP086, EP087 y CS032 cuatro láminas exactas; fusión y publicación espejo el 01/01/2027 en horarios acordados."
       },
       "active_review": {
-        "status": "v4_approved_exact_owner_ready_for_scheduled_publication",
+        "status": "v5_in_progress_EP087_CS032_hold",
         "benchmark": "docs/editorial/refactor_v3/benchmark/20261231_robotica_I.md",
         "base_preserved": true,
         "approval": "approved_exact_owner",
