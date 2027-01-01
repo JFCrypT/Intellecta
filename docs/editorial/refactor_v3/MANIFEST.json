@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2026-12-31T22:10:50-03:00",
+  "updated_art": "2026-12-31T22:11:40-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -1841,7 +1841,13 @@
       "evaluate_patterns_and_limits",
       "refine_next_cycle_visual_script_diction_oratory_voice",
       "theoretical_visual_av_qa",
-      "present_exact_versions_for_approval"
-    ]
+      "present_benchmark_new_keyframes_full_narrated_videos_all_CS_then_await_owner_exact_approval"
+    ],
+    "first_rest_day_example": {
+      "date_art": "2027-01-02",
+      "benchmark": "Videos exitosos sobre grafos, Instagram y TikTok",
+      "next_cycle": "MD01 · Fundamentos de grafos",
+      "next_publication_date": "2027-01-03"
+    }
   }
 }

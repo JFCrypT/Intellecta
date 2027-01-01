@@ -1,5 +1,8 @@
 # Crecimiento orgánico en Instagram y TikTok
 
+**Aclaración 22:11 ART:** El benchmark de la jornada previa debe abordar específicamente el próximo ciclo (p. ej. 02/01: grafos exitosos en ambas plataformas; MD01 previsto 03/01). Mostrar juntos el análisis, los nuevos fotogramas de cada video, los tres videos íntegros finales con audio y todas las láminas de CS; José los aprueba explícitamente antes de publicar. No inferir aprobación a partir del calendario, de versiones previas ni del estilo visual.
+
+
 **VIGENTE 31/12/2026 22:10 ART — jornada sin publicación dedicada a análisis y perfeccionamiento:** cada día intermedio se destina a medir rendimiento de las piezas propias por plataforma y antigüedad (vistas, guardados y compartidos cuando estén disponibles, retención como diagnóstico), revisar estrategia, auditar y pulir gráficos/animación, guion, claridad, dicción, oratoria, naturalidad de voz, subtítulos y sincronización. Analizar además publicaciones ajenas exitosas en ambas redes sobre las áreas de Intellecta, con prioridad específica en la temática del ciclo que se publicará al día siguiente. Registrar fuente, fecha, evidencia, límites de datos externos y patrones accionables sin atribuir causalidad a muestras no comparables. No copiar guiones ni recursos ajenos; adaptar patrones a contenido propio, preservando modelo, teoría y fidelidad a fuentes confiables. Refinar el siguiente ciclo y presentarlo completo con QA para aprobación de la versión exacta; no publicar nada en día de descanso ni adelantar/duplicar publicaciones. Mantener calendario día por medio, sin alterar orden ni sacrificar calidad.
 
 
