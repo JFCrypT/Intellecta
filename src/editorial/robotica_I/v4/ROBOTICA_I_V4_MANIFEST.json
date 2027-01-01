@@ -1,5 +1,5 @@
 {
-  "status": "QA técnico, teórico y visual aprobado; revisión perceptual y autorización exacta de José pendientes",
+  "status": "QA técnico, teórico y visual aprobado; autorización explícita del propietario para v4 exacta y publicación programada",
   "version": "v4",
   "benchmark": "docs/editorial/refactor_v3/benchmark/20261231_robotica_I.md",
   "master_files": [
@@ -82,5 +82,10 @@
     "EP086": "32ab2f57494450f763fc2cfbb28480319a34f36d3bff5af383d04d88569ffdb8",
     "EP087": "6b45f7a49e28be382be504b720dd5662ac3b9040124824a64c8e98e35306d9ca"
   },
-  "cs_caption_sha256": "407cfca1897089eebf80383de1ea5b6abfa453bdc6715a8b860285f31ccb9e17"
+  "cs_caption_sha256": "407cfca1897089eebf80383de1ea5b6abfa453bdc6715a8b860285f31ccb9e17",
+  "owner_approval": {
+    "status": "approved_exact_owner",
+    "date_art": "2026-12-31T23:47:40-03:00",
+    "scope": "Robótica matemática I v4: EP085, EP086, EP087 y CS032 cuatro láminas exactas; fusión y publicación espejo el 01/01/2027 en horarios acordados."
+  }
 }
