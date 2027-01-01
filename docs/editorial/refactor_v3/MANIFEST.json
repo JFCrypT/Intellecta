@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2027-01-01T09:07:56-03:00",
+  "updated_art": "2027-01-01T12:32:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -49,13 +49,25 @@
         {
           "id": "EP086",
           "title": "Cinemática inversa",
-          "status": "master_qa_pass",
+          "status": "published_mirror_verified",
           "qa": "theory_visual_audio_sync_pass",
           "approval": "approved_exact_2026-12-31T23:47:40-03:00",
-          "published": false,
+          "published": true,
           "master_sha256": "ea7ad52f23567a574d2bbf08d93c5abfbad68823b66951c88e06cb140128a0bd",
           "master_ready": true,
-          "version": "v4"
+          "version": "v4",
+          "publication": {
+            "date_art": "2027-01-01",
+            "scheduled_time_art": "12:30",
+            "verified_time_art": "12:32",
+            "instagram": "https://www.instagram.com/intellecta.knowledge/reel/DhqIScoh0xF/",
+            "tiktok": "https://www.tiktok.com/@intellecta.knowledge/video/7725862214153850164",
+            "instagram_public": true,
+            "tiktok_public": true,
+            "hashtags": 10,
+            "cover": "first_frame_uploaded_both",
+            "sha256": "ea7ad52f23567a574d2bbf08d93c5abfbad68823b66951c88e06cb140128a0bd"
+          }
         },
         {
           "id": "EP087",
