@@ -30,7 +30,19 @@ class EP154(Timed):
   d=self.beat(0);self.dual(a,b,l,r,lambda u:Rz(u*pi/2),lambda u:Rx(u*pi/2),d*.4);self.dual(a,b,l,r,lambda u:Rx(u*pi/2)@Rz(pi/2),lambda u:Rz(u*pi/2)@Rx(pi/2),d*.4);self.cap("A: y → −x          B: y → +z");self.wait(d*.2)
   d=self.beat(1);self.cap("Marco global fijo","Marco local: gira con la pinza");self.dual(a,b,l,r,lambda u:Rx((1-u)*pi/2)@Rz(pi/2),lambda u:Rz((1-u)*pi/2)@Rx(pi/2),d*.4);self.dual(a,b,l,r,lambda u:Rz((1-u)*pi/2),lambda u:Rx((1-u)*pi/2),d*.4);self.wait(d*.2)
   d=self.beat(2);self.cap("A: primero Z         B: primero X");self.dual(a,b,l,r,lambda u:Rz(u*pi/2),lambda u:Rx(u*pi/2),d*.45);self.cap("A: después X         B: después Z");self.dual(a,b,l,r,lambda u:Rx(u*pi/2)@Rz(pi/2),lambda u:Rz(u*pi/2)@Rx(pi/2),d*.45);self.cap("A: y → −x          B: y → +z");self.wait(d*.10)
-  d=self.beat(3);self.cap("Columnas de R = ejes locales","Expresados en coordenadas globales");self.hold(d)
+  d=self.beat(3);self.cap("Columnas de R = ejes locales","Expresados en coordenadas globales")
+  # Explicit matrix entries; illuminate second column, which is the local y vector.
+  mats=VGroup()
+  for x,mat,name in [(-2.08,Rx(pi/2)@Rz(pi/2),"A"),(2.08,Rz(pi/2)@Rx(pi/2),"B")]:
+   mats.add(tx(name,3.18,35,W).shift(x*RIGHT))
+   for rr in range(3):
+    for cc in range(3):
+     val=int(round(mat[rr,cc]))
+     m=Text(str(val).replace("-","−"),font="DejaVu Sans Mono",font_size=34,color=A if cc==1 else W).move_to([x+(cc-1)*.62,2.55-rr*.48,0]);mats.add(m)
+   for sign in (-1,1):
+    xx=x+sign*1.13
+    mats.add(VMobject(color=W,stroke_width=2).set_points_as_corners([[xx-sign*.15,2.82,0],[xx,2.82,0],[xx,1.35,0],[xx-sign*.15,1.35,0]]))
+  self.add_fixed_in_frame_mobjects(mats);self.wait(d);self.remove_fixed_in_frame_mobjects(mats);self.remove(mats)
   d=self.beat(4);self.cap("A = Rx Rz          B = Rz Rx","El factor derecho actúa primero.");self.hold(d)
   d=self.beat(5);self.cap("R transpuesta · R = I","det(R) = +1","A ≠ B");self.hold(d)
   d=self.beat(6);self.cap("Objetivo: orientación B","La marca amarilla apunta a +Z.");g=VGroup(self.axes_mark(l,Rz(pi/2)@Rx(pi/2)),self.axes_mark(r,Rz(pi/2)@Rx(pi/2)));self.play(Create(g),run_time=d*.4);self.wait(d*.6)
