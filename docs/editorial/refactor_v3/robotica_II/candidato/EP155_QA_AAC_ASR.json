@@ -1,0 +1,63 @@
+{
+  "status": "AAC_ASR_PASS",
+  "tests": [
+    {
+      "expected": "Fijate en la pinza. Dos ángulos están cambiando al mismo tiempo, ¡pero la orientación permanece exactamente igual! ¿Cómo puede ser?",
+      "decoded_aac_transcription": "Fijate en la pinza, dos ángulos están cambiando al mismo tiempo, pero la orientación permanece exactamente igual, como puede ser.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 0,
+      "duration": 9.066666666666666
+    },
+    {
+      "expected": "Describimos la orientación mediante tres giros sucesivos. Cada eje local se mueve junto con el cuerpo.",
+      "decoded_aac_transcription": "describimos la orientación mediante 3 giros sucesivos. Cada eje local se mueve junto con el cuerpo.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 9.066666666666666,
+      "duration": 6.433333333333334
+    },
+    {
+      "expected": "La matriz multiplica las tres rotaciones. El primer ángulo es la guiñada, el segundo el cabeceo y el tercero el alabeo.",
+      "decoded_aac_transcription": "La matriz multiplica las tres rotaciones, el primer ángulo es la guiñada, el segundo el cabeceo y el tercero el alaveo.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 15.5,
+      "duration": 7.333333333333333
+    },
+    {
+      "expected": "Cuando el segundo ángulo vale noventa grados, el primero y el tercero dejan de ser independientes. Si aumentan juntos, su efecto se cancela.",
+      "decoded_aac_transcription": "Cuando el segundo ángulo vale 90 grados, el primero y el tercero dejan de ser independientes. Si aumentan juntos, su efecto se cancela.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 22.833333333333332,
+      "duration": 8.066666666666666
+    },
+    {
+      "expected": "Por ejemplo, cero, noventa, cero y sesenta, noventa, sesenta son dos tripletas diferentes que producen exactamente la misma matriz.",
+      "decoded_aac_transcription": "Por ejemplo, 0, 90, 0 y 60, 90, 60, son dos tripletas diferentes que producen exactamente la misma matriz.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 30.9,
+      "duration": 9.3
+    },
+    {
+      "expected": "Con cabeceo cero, repetimos los dos movimientos. Esta vez la orientación cambia. El problema era la descripción, no un bloqueo físico del robot.",
+      "decoded_aac_transcription": "Con un cabeceo cero repetimos los dos movimientos, esta vez la orientación cambia, el problema era la descripción, no un bloqueo físico del robot.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 40.2,
+      "duration": 9.1
+    },
+    {
+      "expected": "Eso se llama bloqueo de cardán: una singularidad de coordenadas, distinta de una singularidad mecánica. El próximo paso es usar cuaterniones.",
+      "decoded_aac_transcription": "Eso se llama bloqueo de cardán, una singularidad de coordenadas, distinta de una singularidad mecánica. El próximo paso es usar cuaterniones.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 49.300000000000004,
+      "duration": 9.8
+    }
+  ],
+  "sha256": "3cbc14bd94c46bd2a8588c2233bcbb6df6caaeef9e35130d57672f128ba62982",
+  "methodology": "Automated transcription; does not claim human listening or guaranteed pronunciation."
+}
