@@ -35,6 +35,7 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 | ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | v7r2 narrativo publicado en ambas redes; v6r3 retirado y archivado | [Guion](es001/v6/GUION.md), [QA](es001/v6/QA_teorica.md) |
 | ES002 | Paradoja del cumpleaños | v7 narrativo 89,75 s publicado en ambas redes; QA final PASS | [Guion y QA](es002/v6/GUION_QA_ES002_v6.md) |
 | ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v8 narrativo publicado en ambas redes; QA final PASS | [Guion](es003/v7/GUION_ES003_v7.md), [QA visual](es003/v7/qa/QA_VISUAL.md) |
+| ES004 | ¿Rust o Python? ¿En qué lenguaje se construirá la inteligencia artificial? | **Reservado, solo planificado**; no altera el calendario | [Plan](es004/PLAN.md) |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 
