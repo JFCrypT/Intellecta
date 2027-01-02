@@ -1,6 +1,6 @@
 # ES004 — ¿Rust o Python? ¿En qué lenguaje se construirá la inteligencia artificial?
 
-Estado: **RESERVADO (planificación únicamente)**. Alta por José el 01/01/2027 23:26 ART; ampliación en el mismo intercambio. No activar producción, ni generar videos, fotogramas, imágenes, voz o música, ni publicar ni alterar el itinerario hasta orden expresa.
+Estado: **ACTIVADO PARA 02/01/2027, pendiente de análisis, producción, QA y aprobación exacta**. Alta por José el 01/01/2027 23:26 ART; ampliación en el mismo intercambio. A las 23:35 autorizó producir y publicar mañana después de un análisis exhaustivo, como única publicación del 02/01. No iniciar producción el 01/01. Mantener análisis de Robótica II y la cadencia de ciclos regulares. Publicar solo la versión exacta aprobada y con QA PASS.
 
 ## Planteo narrativo
 Gancho: en abril de 2023 Bojan Tunguz sostuvo en Twitter que la inteligencia artificial general (AGI) se construiría con Python; Musk respondió «Rust», según las capturas contemporáneas reproducidas por CNCF. ¿Qué tiene Rust de especial? ¿Es posible que sea más rápido? El intercambio se presenta como opinión, no predicción confirmada ni anuncio. Identificados [mensaje inicial](https://x.com/tunguz/status/1649442898537254914) y [respuesta](https://x.com/elonmusk/status/1649603943033450496); X no fue accesible directamente en la búsqueda, comprobar el original antes de producción o atribuir explícitamente la evidencia a CNCF.
@@ -21,4 +21,4 @@ Visual futuro: Manim dinámico, transición de código a ejecución, gráfico co
 - [NumPy: What is NumPy?](https://numpy.org/doc/2.0/user/whatisnumpy.html)
 - [The Rust Programming Language: Reference Cycles Can Leak Memory](https://doc.rust-lang.org/book/ch15-06-reference-cycles.html)
 
-Al activar: benchmark temático independiente IG/TikTok, validar ejemplos con compilador real, mediciones reproducibles y revisión bibliográfica/técnica íntegra. Presentar versión exacta para aprobación antes de publicar. Mantener el flujo de reservas; no producir por estar registrado.
+Al activar: benchmark temático independiente IG/TikTok, validar ejemplos con compilador real, mediciones reproducibles y revisión bibliográfica/técnica íntegra. Presentar versión exacta para aprobación antes de publicar. Durante 02/01 efectuar el análisis y producción en el orden aprobado. Publicar únicamente ES004 en espejo, sin horario prefijado; no publicar ciclos regulares. Mantener análisis de Robótica II, conservar calendario y no sacrificar calidad. No ejecutar producción anticipada.
