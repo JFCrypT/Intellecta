@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2027-01-01T23:27:00-03:00",
+  "updated_art": "2027-01-01T23:36:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -2025,14 +2025,17 @@
     {
       "id": "ES004",
       "title": "¿Rust o Python? ¿En qué lenguaje se construirá la inteligencia artificial?",
-      "status": "reserved_planning_only",
+      "status": "activated_pending_analysis_production_and_exact_approval",
       "created_art": "2027-01-01T23:26:01-03:00",
       "plan": "docs/specials/es004/PLAN.md",
       "published": false,
-      "activated": false,
-      "production_authorized": false,
+      "activated": true,
+      "production_authorized": true,
       "qa": "preliminary_sources_only_no_benchmark_executed",
-      "note": "No altera itinerario regular; activar solo por orden expresa de José."
+      "note": "Excepción expresa a día de análisis. Robótica II mantiene análisis 02/01 y fecha tentativa 03/01 según QA/aprobación.",
+      "activation_art": "2027-01-01T23:35:44-03:00",
+      "target_date_art": "2027-01-02",
+      "publication_authorization": "única publicación 02/01 tras análisis, QA y aprobación exacta"
     }
   ],
   "cinematic_style_approval": {
