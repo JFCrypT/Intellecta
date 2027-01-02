@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2027-01-01T18:31:00-03:00",
+  "updated_art": "2027-01-01T21:33:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -95,10 +95,10 @@
         {
           "id": "CS032",
           "title": "Robótica",
-          "status": "ready_approved",
+          "status": "published_mirror_verified",
           "qa": "theory_visual_pass_silent",
           "approval": "approved_exact_2027-01-01T17:04:36-03:00",
-          "published": false,
+          "published": true,
           "version": "v5",
           "slide_sha256": [
             "b3654798889835f723426362c48eca4b233606ea67f3cc16882eaaa4318a7fc7",
@@ -106,7 +106,26 @@
             "2955effe6f12647aa3cce270cbb11b3ae474cd1075972a99ce165dadcd7c05aa",
             "fbb13faa54be62fbd61ab5a1a1e9b8f8b05d34936af7d35b092ea3af331515c6",
             "15d5e943746c0806ac38bfb41e66886500549df5f52841725d715af574f4933e"
-          ]
+          ],
+          "publication": {
+            "date_art": "2027-01-01",
+            "scheduled_time_art": "21:30",
+            "verified_time_art": "21:33",
+            "instagram": "https://www.instagram.com/intellecta.knowledge/p/DhrGJUjBdd8/",
+            "tiktok": "https://www.tiktok.com/@intellecta.knowledge/video/7726001470495132980",
+            "instagram_public": true,
+            "tiktok_public": true,
+            "hashtags": 10,
+            "cover": "first_plate_both",
+            "slide_sha256": [
+              "b3654798889835f723426362c48eca4b233606ea67f3cc16882eaaa4318a7fc7",
+              "b4c6b6421c08e572cb50e0715d9402f98eb6d67272c7ca3b61e76df4a7cd5035",
+              "2955effe6f12647aa3cce270cbb11b3ae474cd1075972a99ce165dadcd7c05aa",
+              "fbb13faa54be62fbd61ab5a1a1e9b8f8b05d34936af7d35b092ea3af331515c6",
+              "15d5e943746c0806ac38bfb41e66886500549df5f52841725d715af574f4933e"
+            ],
+            "silent": true
+          }
         }
       ],
       "preliminary_checkpoint_sha256": "569a017ded833727a11d0c455c46039e03ccee9052e5a6cc7ed7e2f55a542cad",
@@ -116,7 +135,7 @@
         "scope": "Robótica matemática I v4: EP085, EP086, EP087 y CS032 cuatro láminas exactas; fusión y publicación espejo el 01/01/2027 en horarios acordados."
       },
       "active_review": {
-        "status": "v5_approved_exact_EP087_CS032_ready_for_schedule",
+        "status": "closed_published_mirror_verified",
         "benchmark": "docs/editorial/refactor_v3/benchmark/20261231_robotica_I.md",
         "base_preserved": true,
         "approval": "approved_exact_owner",
@@ -147,7 +166,14 @@
           "2955effe6f12647aa3cce270cbb11b3ae474cd1075972a99ce165dadcd7c05aa",
           "fbb13faa54be62fbd61ab5a1a1e9b8f8b05d34936af7d35b092ea3af331515c6",
           "15d5e943746c0806ac38bfb41e66886500549df5f52841725d715af574f4933e"
-        ]
+        ],
+        "closed_art": "2027-01-01T21:33:00-03:00",
+        "final_versions": {
+          "EP085": "v4",
+          "EP086": "v4",
+          "EP087": "v5",
+          "CS032": "v5"
+        }
       },
       "previous_exact_cycle_approval": {
         "date_art": "2026-12-31T11:35:37-03:00",
