@@ -1,0 +1,334 @@
+{
+  "arion.ogg": {
+    "range": [
+      115,
+      215
+    ],
+    "results": [
+      {
+        "time": 115,
+        "duration": 10,
+        "margin": 1.7329692840576172,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.312541663646698
+      },
+      {
+        "time": 125,
+        "duration": 10,
+        "margin": 1.9013237953186035,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.3250584304332733
+      },
+      {
+        "time": 135,
+        "duration": 10,
+        "margin": 1.9451003074645996,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.33289510011672974
+      },
+      {
+        "time": 145,
+        "duration": 10,
+        "margin": 1.8682646751403809,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.3388622999191284
+      },
+      {
+        "time": 155,
+        "duration": 10,
+        "margin": 1.2762980461120605,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.34930217266082764
+      },
+      {
+        "time": 165,
+        "duration": 10,
+        "margin": 1.2171707153320312,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.33971649408340454
+      },
+      {
+        "time": 175,
+        "duration": 10,
+        "margin": 1.2105216979980469,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.3333691656589508
+      },
+      {
+        "time": 185,
+        "duration": 10,
+        "margin": 1.3219499588012695,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.33548134565353394
+      },
+      {
+        "time": 195,
+        "duration": 10,
+        "margin": 2.541436195373535,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.3280346393585205
+      },
+      {
+        "time": 205,
+        "duration": 10,
+        "margin": 2.045560359954834,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.32116055488586426
+      }
+    ],
+    "sha256": "427d9ad69cea48f0fbd7cd7324f9b5a4c4f161bc563fcfc381bb1c90d94c8591"
+  },
+  "ganymede.ogg": {
+    "range": [
+      106,
+      176
+    ],
+    "results": [
+      {
+        "time": 106,
+        "duration": 10,
+        "margin": 3.4377851486206055,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.35634684562683105
+      },
+      {
+        "time": 116,
+        "duration": 10,
+        "margin": 3.687368392944336,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.36755213141441345
+      },
+      {
+        "time": 126,
+        "duration": 10,
+        "margin": 3.124084949493408,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.3783133029937744
+      },
+      {
+        "time": 136,
+        "duration": 10,
+        "margin": 2.8159584999084473,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.3802255392074585
+      },
+      {
+        "time": 146,
+        "duration": 10,
+        "margin": 2.6064634323120117,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.3822461664676666
+      },
+      {
+        "time": 156,
+        "duration": 10,
+        "margin": 2.855703830718994,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.346377432346344
+      },
+      {
+        "time": 166,
+        "duration": 10,
+        "margin": 1.421133041381836,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.2914476990699768
+      }
+    ],
+    "sha256": "3955b1e89a5d98957cce95b70a14e92e3abb9c2f058049748413a41c4ee51d8d"
+  },
+  "midnight-drive.ogg": {
+    "range": [
+      86,
+      196
+    ],
+    "results": [
+      {
+        "time": 86,
+        "duration": 10,
+        "margin": 0.6456871032714844,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.257225900888443
+      },
+      {
+        "time": 96,
+        "duration": 10,
+        "margin": 1.4856371879577637,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.27971816062927246
+      },
+      {
+        "time": 106,
+        "duration": 10,
+        "margin": 1.3655729293823242,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.27704373002052307
+      },
+      {
+        "time": 116,
+        "duration": 10,
+        "margin": 1.0042724609375,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.2802930176258087
+      },
+      {
+        "time": 126,
+        "duration": 10,
+        "margin": 1.267643928527832,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.2798953950405121
+      },
+      {
+        "time": 136,
+        "duration": 10,
+        "margin": 1.267932415008545,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.28190532326698303
+      },
+      {
+        "time": 146,
+        "duration": 10,
+        "margin": 0.8553977012634277,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.2880500257015228
+      },
+      {
+        "time": 156,
+        "duration": 10,
+        "margin": 0.702669620513916,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.23766642808914185
+      },
+      {
+        "time": 166,
+        "duration": 10,
+        "margin": 1.112527847290039,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.2932828962802887
+      },
+      {
+        "time": 176,
+        "duration": 10,
+        "margin": 1.1253471374511719,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.2748816907405853
+      },
+      {
+        "time": 186,
+        "duration": 10,
+        "margin": 1.459841251373291,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.25112518668174744
+      }
+    ],
+    "sha256": "0cec2b4468bd7e6ebc9ad0de21cdba7ada6260680d1c9e05bc8f5c733cf3e23f"
+  },
+  "futility-belt.mp3": {
+    "range": [
+      83,
+      143
+    ],
+    "results": [
+      {
+        "time": 83,
+        "duration": 10,
+        "margin": 0.8620100021362305,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.23033836483955383
+      },
+      {
+        "time": 93,
+        "duration": 10,
+        "margin": 0.22646045684814453,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.2079170197248459
+      },
+      {
+        "time": 103,
+        "duration": 10,
+        "margin": 0.2046957015991211,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.23093339800834656
+      },
+      {
+        "time": 113,
+        "duration": 10,
+        "margin": 0.3610525131225586,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.21016304194927216
+      },
+      {
+        "time": 123,
+        "duration": 10,
+        "margin": -0.34545326232910156,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.21927239000797272
+      },
+      {
+        "time": 133,
+        "duration": 10,
+        "margin": 1.0754451751708984,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.22522898018360138
+      }
+    ],
+    "sha256": "aa083d32aff1fdcfd5867cdbb5e040bd90420a92a339d59b912cc7169c375393"
+  },
+  "Futility-tail": {
+    "range": [
+      356,
+      426
+    ],
+    "results": [
+      {
+        "time": 356,
+        "duration": 10,
+        "margin": -0.005085945129394531,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.2327701896429062
+      },
+      {
+        "time": 366,
+        "duration": 10,
+        "margin": 0.8669452667236328,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.2178884744644165
+      },
+      {
+        "time": 376,
+        "duration": 10,
+        "margin": 0.5584783554077148,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.22881488502025604
+      },
+      {
+        "time": 386,
+        "duration": 10,
+        "margin": 2.2431812286376953,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.14961344003677368
+      },
+      {
+        "time": 396,
+        "duration": 10,
+        "margin": 1.727895736694336,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.0705367922782898
+      },
+      {
+        "time": 406,
+        "duration": 10,
+        "margin": 2.1714162826538086,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.022608879953622818
+      },
+      {
+        "time": 416,
+        "duration": 10,
+        "margin": 2.8708553314208984,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.004327606409788132
+      }
+    ],
+    "sha256": "aa083d32aff1fdcfd5867cdbb5e040bd90420a92a339d59b912cc7169c375393"
+  }
+}
