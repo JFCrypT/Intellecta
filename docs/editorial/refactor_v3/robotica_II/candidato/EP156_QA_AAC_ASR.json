@@ -1,0 +1,63 @@
+{
+  "status": "AAC_ASR_PASS",
+  "tests": [
+    {
+      "expected": "Volvamos a las dos pinzas. ¿Podemos combinar sus rotaciones con otra representación? Así evitamos el bloqueo que vimos antes.",
+      "decoded_aac_transcription": "Volvamos a las dos pinzas, podemos combinar sus rotaciones con otra representación, así evitamos el bloqueo que vimos antes.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 0,
+      "duration": 7.766666666666667
+    },
+    {
+      "expected": "Esta representación usa cuaterniones. Tienen cuatro componentes: una escalar y tres vectoriales. El eje y el ángulo fijan sus valores.",
+      "decoded_aac_transcription": "Esta representación usa cuaterniones. Tienen cuatro componentes, un escalar y tres vectoriales. El eje y el ángulo fijan sus valores.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 7.766666666666667,
+      "duration": 9.666666666666666
+    },
+    {
+      "expected": "Para rotar un vector, lo colocamos entre esa expresión y su conjugada. El resultado conserva su longitud y cambia su dirección.",
+      "decoded_aac_transcription": "Para rotar un vector, lo colocamos entre esa expresión y su conjugada. El resultado conserva su longitud y cambia su dirección.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 17.433333333333334,
+      "duration": 8.633333333333333
+    },
+    {
+      "expected": "Para un giro de noventa grados sobre equis o zeta, las componentes no nulas valen seno y coseno de cuarenta y cinco grados.",
+      "decoded_aac_transcription": "para un giro de 90 grados sobre X o Z, las componentes no nulas valen seno y coseno de 45 grados.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 26.066666666666666,
+      "duration": 7.566666666666666
+    },
+    {
+      "expected": "Combinamos primero zeta, después equis. Multiplicamos en el orden equis por zeta. La componente i griega del producto vale menos cero coma cinco.",
+      "decoded_aac_transcription": "Combinamos primero z, después x. Multiplicamos en el orden x por z. La componente y del producto vale menos 0,5.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 33.63333333333333,
+      "duration": 9.833333333333334
+    },
+    {
+      "expected": "Invertimos el orden y esa componente cambia de signo. Las orientaciones coinciden con las dos secuencias que calculamos con matrices.",
+      "decoded_aac_transcription": "Invertimos el orden y esa componente cambia de signo. Las orientaciones coinciden con las dos secuencias que calculamos con matrices.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 43.46666666666667,
+      "duration": 8.4
+    },
+    {
+      "expected": "Cambiar el signo de todas las componentes no cambia la rotación. Podemos componer orientaciones sin aquel bloqueo, pero siguen existiendo las singularidades físicas del robot.",
+      "decoded_aac_transcription": "Cambiar el signo de todas las componentes no cambia la rotación. Podemos componer orientaciones sin aquel bloqueo, pero siguen existiendo las singularidades físicas del robot.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 51.86666666666667,
+      "duration": 10.533333333333333
+    }
+  ],
+  "sha256": "19a4fe663b85309704a0be968083b7024f3ff51a7dfa1e90152802e93888e7ff",
+  "methodology": "Automated transcription; does not claim human listening or guaranteed pronunciation."
+}
