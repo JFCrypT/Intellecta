@@ -24,6 +24,8 @@
 
 **MANDATO 31/12/2026 12:30 ART:** José seleccionó los tres Especiales ES001–003. 36 ciclos de rediseño y Robótica definitiva cerrados 12:40 ART. Luego producir los tres videos preliminares íntegros Manim, sin voz ni música, con auditoría teórica y visual; presentar juntos en chat y esperar aprobación exacta. Solo después producir los tres másteres con voz, synthwave existente autorizado, subtítulos, QA audiovisual y publicar en espejo. Hoy solamente Especiales; Robótica mañana.
 
+**01/01/2027 23:35 ART:** José activa ES004 para mañana, 02/01, como única publicación del día tras un buen análisis. El trabajo de análisis y mejora de Robótica II se mantiene; no publicar ciclos regulares ese día. ES004 requiere revisión técnica, benchmark real y aprobación de la versión exacta. No iniciar producción anticipada.
+
 ## Mandato y flujo
 
 Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas reservadas en cola (no se producen ni pausan el plan hasta que José seleccione una) y especiales espontáneos que José puede activar directamente saltando la cola. Al activar un Especial, se pausa temporalmente la generación y publicación del itinerario regular. Se asignará ID independiente ES001, ES002, etc. No se usan números EP ni CS ni se modifican piezas o secuencias ya aprobadas. El Especial tiene prioridad inmediata: diseñar título, gancho, pregunta conductora, regancho, guion y animación Manim dinámica (3D real donde aporte); cotejar teoría, cálculos y fidelidad contra bibliografía confiable y fuentes técnicas oficiales. Mostrar propuesta y animación preliminar; esperar autorización explícita de José sobre la versión; producir y ejecutar QA final visual, audio, narración, subtítulos, sincronización, pista synthwave existente autorizada, créditos, hashtags por tema y portada primer fotograma. Publicar en espejo IG/TikTok sin horario prefijado tras QA, comprobar ambos recibos y guardar medios en Drive (no GitHub). Al cerrar o cuando José lo indique, reanudar ciclos y preproducción pendientes, preservando orden y ajustes mínimos de fechas. Si un horario se pierde, no agrupar ciclos para compensar.
@@ -35,7 +37,7 @@ Los Especiales son videos independientes de los ciclos. Hay dos vías: ideas res
 | ES001 | ¿Por qué TCP/IP no funciona igual en Marte? | v7r2 narrativo publicado en ambas redes; v6r3 retirado y archivado | [Guion](es001/v6/GUION.md), [QA](es001/v6/QA_teorica.md) |
 | ES002 | Paradoja del cumpleaños | v7 narrativo 89,75 s publicado en ambas redes; QA final PASS | [Guion y QA](es002/v6/GUION_QA_ES002_v6.md) |
 | ES003 | ¿Qué ocurre dentro de un LLM antes de generar el siguiente token? | v8 narrativo publicado en ambas redes; QA final PASS | [Guion](es003/v7/GUION_ES003_v7.md), [QA visual](es003/v7/qa/QA_VISUAL.md) |
-| ES004 | ¿Rust o Python? ¿En qué lenguaje se construirá la inteligencia artificial? | **Reservado, solo planificado**; no altera el calendario | [Plan](es004/PLAN.md) |
+| ES004 | ¿Rust o Python? ¿En qué lenguaje se construirá la inteligencia artificial? | **Activado para 02/01**; única publicación del día después de análisis y QA/aprobación | [Plan](es004/PLAN.md) |
 
 Al consultar «qué hay en Especiales», enumerar todos los que estén reservados/en cola para que José elija uno; no iniciar producción por esa consulta. Un especial espontáneo puede saltar la cola por indicación expresa. ESxxx identifica orden de alta, no orden obligatorio de producción/publicación.
 
