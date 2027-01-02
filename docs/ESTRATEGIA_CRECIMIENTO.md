@@ -151,3 +151,7 @@ La cadencia día por medio reserva una jornada íntegra para investigar, evaluar
 - Verificar rigurosamente teoría contra fuentes bibliográficas y técnicas confiables, ejemplos, cálculos, fidelidad visual y audio. Conservar la versión anterior, registrar cambios y resultados de QA en el repositorio, almacenar medios en Drive privado y presentar los nuevos másteres completos y todas las láminas exactas juntos para aprobación. Publicar sólo las versiones aprobadas que superaron los controles.
 
 Esta regla se aplica a todos los ciclos futuros; la primera jornada corresponde a Robótica matemática II (02/01). Se mantienen calendario, horarios y publicaciones previas intactos.
+
+## Evaluación tipográfica · 01/01/2027
+
+Por indicación de José, evaluar la tipografía anterior y la actual en videos y cheat sheets sin elegir por preferencia subjetiva. Comparar muestras equivalentes con las mismas fórmulas, contenido y escala de visualización móvil: contraste, tamaño aparente, velocidad de lectura, claridad de símbolos y subíndices, ausencia de glifos faltantes, consistencia y estética. Contrastar rendimientos por red, formato y edad; no atribuir causalidad tipográfica a diferencias entre publicaciones con múltiples variables. Incorporar muestras comparativas y una elección fundamentada en el dossier de Robótica II; conservar los históricos. La legibilidad tipográfica queda incorporada a la evaluación editorial de los próximos ciclos.
