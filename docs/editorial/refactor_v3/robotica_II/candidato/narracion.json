@@ -6,24 +6,24 @@
     "La matemática lo explica con dos matrices. Cada columna contiene las coordenadas de un eje local, expresadas respecto del sistema global.",
     "Si usamos vectores columna, el factor derecho actúa primero. Por eso la primera secuencia es equis por zeta y la segunda zeta por equis.",
     "Las dos matrices son rotaciones válidas: conservan longitudes, ángulos y orientación derecha. Pero no son iguales.",
-    "Si buscamos la orientación del caso B, invertir los giros no funciona. Ahora veremos cómo describir cualquier orientación con tres ángulos."
+    "Si buscamos la orientación de la derecha, invertir los giros no funciona. Ahora veremos cómo describir cualquier orientación con tres ángulos."
   ],
   "EP155": [
     "Fijate en la pinza. Dos ángulos están cambiando al mismo tiempo, ¡pero la orientación permanece exactamente igual! ¿Cómo puede ser?",
-    "Una forma de representar una orientación es combinar tres rotaciones: primero alrededor del eje zeta local, después del eje i griega local y finalmente de equis.",
-    "En la matriz escrita, se multiplica zeta por i griega por equis. Llamamos yaw al giro de zeta, pitch al de ye y roll al de equis.",
+    "Describimos la orientación mediante tres giros sucesivos. Cada eje local se mueve junto con el cuerpo.",
+    "La matriz multiplica las tres rotaciones. El primer ángulo es la guiñada, el segundo el cabeceo y el tercero el alabeo.",
     "Cuando el segundo ángulo vale noventa grados, el primero y el tercero dejan de ser independientes. Si aumentan juntos, su efecto se cancela.",
     "Por ejemplo, cero, noventa, cero y sesenta, noventa, sesenta son dos tripletas diferentes que producen exactamente la misma matriz.",
-    "Volvamos a pitch cero y movamos ambos ángulos nuevamente. Ahora la pinza sí gira. El problema era la descripción, no el movimiento del robot.",
+    "Con cabeceo cero, repetimos los dos movimientos. Esta vez la orientación cambia. El problema era la descripción, no un bloqueo físico del robot.",
     "Eso se llama bloqueo de cardán: una singularidad de coordenadas, distinta de una singularidad mecánica. El próximo paso es usar cuaterniones."
   ],
   "EP156": [
-    "Volvamos al problema de las dos pinzas. ¿Podemos combinar esas orientaciones sin depender de tres ángulos de Euler?",
-    "Un cuaternión unitario tiene cuatro componentes. Una parte escalar, coseno de la mitad del ángulo, y una parte vectorial en la dirección del eje.",
-    "Para rotar un vector, lo colocamos entre el cuaternión y su conjugado. El resultado conserva su longitud y cambia su dirección.",
-    "Cada giro de noventa grados alrededor de equis o de zeta tiene dos componentes de raíz de dos sobre dos.",
+    "Volvamos a las dos pinzas. ¿Podemos combinar sus rotaciones con otra representación? Así evitamos el bloqueo que vimos antes.",
+    "Esta representación usa cuaterniones. Tienen cuatro componentes: una escalar y tres vectoriales. El eje y el ángulo fijan sus valores.",
+    "Para rotar un vector, lo colocamos entre esa expresión y su conjugada. El resultado conserva su longitud y cambia su dirección.",
+    "Para un giro de noventa grados sobre equis o zeta, las componentes no nulas valen seno y coseno de cuarenta y cinco grados.",
     "Combinamos primero zeta, después equis. Multiplicamos en el orden equis por zeta. La componente i griega del producto vale menos cero coma cinco.",
     "Invertimos el orden y esa componente cambia de signo. Las orientaciones coinciden con las dos secuencias que calculamos con matrices.",
-    "Un cuaternión y su opuesto representan el mismo giro. Podemos componer orientaciones sin el bloqueo de Euler, pero no eliminamos las singularidades físicas del robot."
+    "Cambiar el signo de todas las componentes no cambia la rotación. Podemos componer orientaciones sin aquel bloqueo, pero siguen existiendo las singularidades físicas del robot."
   ]
 }
