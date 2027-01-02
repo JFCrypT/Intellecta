@@ -1,0 +1,444 @@
+{
+  "05 HoliznaCC0 - Day Dreams.mp3": {
+    "range": [
+      15,
+      185
+    ],
+    "results": [
+      {
+        "time": 15,
+        "duration": 10,
+        "margin": -0.09110546112060547,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.4262835681438446
+      },
+      {
+        "time": 25,
+        "duration": 10,
+        "margin": 0.35944652557373047,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.42268428206443787
+      },
+      {
+        "time": 35,
+        "duration": 10,
+        "margin": 1.019017219543457,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.4208049774169922
+      },
+      {
+        "time": 45,
+        "duration": 10,
+        "margin": 0.7904767990112305,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.4264921247959137
+      },
+      {
+        "time": 55,
+        "duration": 10,
+        "margin": 1.0081586837768555,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.4300444722175598
+      },
+      {
+        "time": 65,
+        "duration": 10,
+        "margin": 1.310434341430664,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.43132901191711426
+      },
+      {
+        "time": 75,
+        "duration": 10,
+        "margin": 0.8032045364379883,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.4350816309452057
+      },
+      {
+        "time": 85,
+        "duration": 10,
+        "margin": 1.006232738494873,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.28004032373428345
+      },
+      {
+        "time": 95,
+        "duration": 10,
+        "margin": 3.045022487640381,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.2217862904071808
+      },
+      {
+        "time": 105,
+        "duration": 10,
+        "margin": 0.21094608306884766,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.427030086517334
+      },
+      {
+        "time": 115,
+        "duration": 10,
+        "margin": 0.7107830047607422,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.4208826720714569
+      },
+      {
+        "time": 125,
+        "duration": 10,
+        "margin": 0.5661840438842773,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.4253017008304596
+      },
+      {
+        "time": 135,
+        "duration": 10,
+        "margin": 0.8867511749267578,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.42351654171943665
+      },
+      {
+        "time": 145,
+        "duration": 10,
+        "margin": 1.0404338836669922,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.43285873532295227
+      },
+      {
+        "time": 155,
+        "duration": 10,
+        "margin": 1.2263240814208984,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.4291538894176483
+      },
+      {
+        "time": 165,
+        "duration": 10,
+        "margin": 0.965336799621582,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.43630555272102356
+      },
+      {
+        "time": 175,
+        "duration": 10,
+        "margin": 0.8984408378601074,
+        "top": "instrumental retrowave outrun synthwave, energetic 1980s electronic beat",
+        "rms": 0.23877596855163574
+      }
+    ],
+    "sha256": "345324857ee7c8ffc6ae15b8d646036f3630fbc7c4470cc633907715bfaad44f"
+  },
+  "good-ending-diamond-dust.wav": {
+    "range": [
+      3,
+      73
+    ],
+    "results": [
+      {
+        "time": 3,
+        "duration": 10,
+        "margin": 1.9489225447177887,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.22339534759521484
+      },
+      {
+        "time": 13,
+        "duration": 10,
+        "margin": 0.5030404925346375,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.23878628015518188
+      },
+      {
+        "time": 23,
+        "duration": 10,
+        "margin": 3.3608609437942505,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.22447633743286133
+      },
+      {
+        "time": 33,
+        "duration": 10,
+        "margin": 2.4431781470775604,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.22814194858074188
+      },
+      {
+        "time": 43,
+        "duration": 10,
+        "margin": 1.0546883344650269,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.23953887820243835
+      },
+      {
+        "time": 53,
+        "duration": 10,
+        "margin": 2.383185863494873,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.24413156509399414
+      },
+      {
+        "time": 63,
+        "duration": 10,
+        "margin": 2.359715461730957,
+        "top": "instrumental synthwave retro electronic music with pulsing synthesizers and driving drum machine",
+        "rms": 0.23589228093624115
+      }
+    ],
+    "sha256": "b360b7a4473c09837a6b17ca6d08520bcee2e7b36409cb67e7c5a70edb46bc7c"
+  },
+  "05 HoliznaCC0 - Fires Uptown.mp3": {
+    "range": [
+      10,
+      180
+    ],
+    "results": [
+      {
+        "time": 10,
+        "duration": 10,
+        "margin": -4.0679826736450195,
+        "top": "instrumental lo-fi hip hop chill beat",
+        "rms": 0.0723814144730568
+      },
+      {
+        "time": 20,
+        "duration": 10,
+        "margin": -2.542806625366211,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.13631349802017212
+      },
+      {
+        "time": 30,
+        "duration": 10,
+        "margin": -2.53182315826416,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.16079726815223694
+      },
+      {
+        "time": 40,
+        "duration": 10,
+        "margin": -2.3021769523620605,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.16657790541648865
+      },
+      {
+        "time": 50,
+        "duration": 10,
+        "margin": -1.9988112449645996,
+        "top": "instrumental lo-fi hip hop chill beat",
+        "rms": 0.1668805629014969
+      },
+      {
+        "time": 60,
+        "duration": 10,
+        "margin": -2.7015466690063477,
+        "top": "instrumental rock music with electric guitars",
+        "rms": 0.20713338255882263
+      },
+      {
+        "time": 70,
+        "duration": 10,
+        "margin": -3.1766858100891113,
+        "top": "instrumental rock music with electric guitars",
+        "rms": 0.2203328013420105
+      },
+      {
+        "time": 80,
+        "duration": 10,
+        "margin": -2.761046886444092,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.14739201962947845
+      },
+      {
+        "time": 90,
+        "duration": 10,
+        "margin": -2.1725893020629883,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.14497847855091095
+      },
+      {
+        "time": 100,
+        "duration": 10,
+        "margin": -2.672341823577881,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.15956106781959534
+      },
+      {
+        "time": 110,
+        "duration": 10,
+        "margin": -2.2266054153442383,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.1704484075307846
+      },
+      {
+        "time": 120,
+        "duration": 10,
+        "margin": -2.325606346130371,
+        "top": "instrumental lo-fi hip hop chill beat",
+        "rms": 0.16805621981620789
+      },
+      {
+        "time": 130,
+        "duration": 10,
+        "margin": -3.9484329223632812,
+        "top": "instrumental rock music with electric guitars",
+        "rms": 0.2151113897562027
+      },
+      {
+        "time": 140,
+        "duration": 10,
+        "margin": -3.5852012634277344,
+        "top": "instrumental rock music with electric guitars",
+        "rms": 0.21867747604846954
+      },
+      {
+        "time": 150,
+        "duration": 10,
+        "margin": -3.1300530433654785,
+        "top": "instrumental rock music with electric guitars",
+        "rms": 0.22146503627300262
+      },
+      {
+        "time": 160,
+        "duration": 10,
+        "margin": -3.900834083557129,
+        "top": "instrumental rock music with electric guitars",
+        "rms": 0.21816092729568481
+      },
+      {
+        "time": 170,
+        "duration": 10,
+        "margin": -1.57680082321167,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.12729796767234802
+      }
+    ],
+    "sha256": "01fc5e02157285c9ceb8f3c2d303768dfb02a43896f9c75a07629628330af126"
+  },
+  "09 HoliznaCC0 - Machines With Feelings.mp3": {
+    "range": [
+      10,
+      180
+    ],
+    "results": [
+      {
+        "time": 10,
+        "duration": 10,
+        "margin": -2.7024145126342773,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.11814557760953903
+      },
+      {
+        "time": 20,
+        "duration": 10,
+        "margin": -2.2693490982055664,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.24839238822460175
+      },
+      {
+        "time": 30,
+        "duration": 10,
+        "margin": -1.9987802505493164,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.25499090552330017
+      },
+      {
+        "time": 40,
+        "duration": 10,
+        "margin": -1.9957613945007324,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.2533687949180603
+      },
+      {
+        "time": 50,
+        "duration": 10,
+        "margin": -2.0791425704956055,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.257253497838974
+      },
+      {
+        "time": 60,
+        "duration": 10,
+        "margin": -2.1668248176574707,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.2572484314441681
+      },
+      {
+        "time": 70,
+        "duration": 10,
+        "margin": -2.6504740715026855,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.2241092324256897
+      },
+      {
+        "time": 80,
+        "duration": 10,
+        "margin": -2.401508092880249,
+        "top": "instrumental cinematic orchestral soundtrack",
+        "rms": 0.08876436948776245
+      },
+      {
+        "time": 90,
+        "duration": 10,
+        "margin": -2.492676258087158,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.17448769509792328
+      },
+      {
+        "time": 100,
+        "duration": 10,
+        "margin": -2.315858840942383,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.25259077548980713
+      },
+      {
+        "time": 110,
+        "duration": 10,
+        "margin": -2.2707395553588867,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.25321465730667114
+      },
+      {
+        "time": 120,
+        "duration": 10,
+        "margin": -2.3999667167663574,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.2616385817527771
+      },
+      {
+        "time": 130,
+        "duration": 10,
+        "margin": -2.4036173820495605,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.2533082365989685
+      },
+      {
+        "time": 140,
+        "duration": 10,
+        "margin": -2.469667911529541,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.2574569582939148
+      },
+      {
+        "time": 150,
+        "duration": 10,
+        "margin": -3.173832893371582,
+        "top": "instrumental electronic dance music EDM with modern festival beat",
+        "rms": 0.17571450769901276
+      },
+      {
+        "time": 160,
+        "duration": 10,
+        "margin": -2.3166916370391846,
+        "top": "instrumental cinematic orchestral soundtrack",
+        "rms": 0.09535637497901917
+      },
+      {
+        "time": 170,
+        "duration": 10,
+        "margin": -0.7652988433837891,
+        "top": "instrumental lo-fi hip hop chill beat",
+        "rms": 0.06559860706329346
+      }
+    ],
+    "sha256": "abe5a49446af9a06514277dd4e585694cd0be70a4191ed9932a419f3086a4930"
+  }
+}
