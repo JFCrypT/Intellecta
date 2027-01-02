@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_art": "2027-01-01T21:33:00-03:00",
+  "updated_art": "2027-01-01T23:27:00-03:00",
   "style_approval": {
     "status": "approved",
     "date_art": "2026-12-31T11:19:19-03:00",
@@ -2021,6 +2021,18 @@
       "master_frames": 2021,
       "receipt": "docs/specials/es003/v8/master/PUBLICACION.json",
       "master_qa": "PASS"
+    },
+    {
+      "id": "ES004",
+      "title": "¿Rust o Python? ¿En qué lenguaje se construirá la inteligencia artificial?",
+      "status": "reserved_planning_only",
+      "created_art": "2027-01-01T23:26:01-03:00",
+      "plan": "docs/specials/es004/PLAN.md",
+      "published": false,
+      "activated": false,
+      "production_authorized": false,
+      "qa": "preliminary_sources_only_no_benchmark_executed",
+      "note": "No altera itinerario regular; activar solo por orden expresa de José."
     }
   ],
   "cinematic_style_approval": {
