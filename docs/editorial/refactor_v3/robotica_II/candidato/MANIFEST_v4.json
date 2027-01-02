@@ -1,0 +1,108 @@
+{
+  "cycle": "Robótica matemática II",
+  "status": "candidate_exact_pending_owner_approval",
+  "version": "v4",
+  "publication_date_art": "2027-01-03",
+  "masters": {
+    "EP154": {
+      "sha256": "669238de60401d869f1420c60ecfae1807bb9db3f9e4e916a7d9f8d9ea0c8436",
+      "first_frame_sha256": "d6d7dc4cee3378f2ab94b9295309c98396bc846b0caf2e662ec212e1d9d42d4e",
+      "contacts_sha256": "a44e9c7f525a7850a53f980d63999244765d6494be0bb5d260ca61be2f14e8fa",
+      "duration_s": 63.1,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "decoded_lufs": -17.6,
+      "true_peak_dbtp": -1.8,
+      "aac_asr_7_of_7": true,
+      "visual_samples": 8,
+      "narration_speed": 1,
+      "music": {
+        "title": "Ganymede",
+        "author": "congusbongus",
+        "source": "https://opengameart.org/content/ganymede",
+        "sha256": "3955b1e89a5d98957cce95b70a14e92e3abb9c2f058049748413a41c4ee51d8d",
+        "license": "CC0 1.0 Universal public domain dedication",
+        "start_s": 106,
+        "end_s": 169.1,
+        "genre_qa": "CLAP actual intervals, no human listening claim"
+      },
+      "caption": "¿Y si dos giros de 90° no llevan a la misma orientación? En el espacio, el orden de las rotaciones importa. Con dos pinzas y sus ejes locales, vemos cómo una matriz permite expresar la orientación respecto de un marco global.\n\nMúsica: Ganymede — congusbongus.\n\n#Intellecta #Robotica #RoboticaMatematica #Matematicas #Ingenieria #Rotaciones3D #AlgebraLineal #Matrices #Cinematica #Automatizacion\n"
+    },
+    "EP155": {
+      "sha256": "3cbc14bd94c46bd2a8588c2233bcbb6df6caaeef9e35130d57672f128ba62982",
+      "first_frame_sha256": "02159f00b61d2584451512404003e58b6127b42beb80e4fa4d1a41ec9bdd4b2b",
+      "contacts_sha256": "7c0f98ddce7817ce37fd4f6cc87370a33f6a8111d29b325dc3b34e2803678120",
+      "duration_s": 59.1,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "decoded_lufs": -17.1,
+      "true_peak_dbtp": -1.7,
+      "aac_asr_7_of_7": true,
+      "visual_samples": 8,
+      "narration_speed": 1,
+      "music": {
+        "title": "Day Dreams",
+        "author": "HoliznaCC0",
+        "source": "https://opengameart.org/content/retro-wave-collection",
+        "sha256": "345324857ee7c8ffc6ae15b8d646036f3630fbc7c4470cc633907715bfaad44f",
+        "license": "CC0 1.0 Universal public domain dedication",
+        "start_s": 25,
+        "end_s": 84.1,
+        "genre_qa": "CLAP actual intervals, no human listening claim"
+      },
+      "caption": "Dos ángulos cambian y la pinza no se mueve. No es una falla del robot: es una singularidad de la representación mediante ángulos de Euler, conocida como bloqueo de cardán. Compará el mismo movimiento con pitch de 90° y con pitch de 0°.\n\nMúsica: Day Dreams — HoliznaCC0.\n\n#Intellecta #Robotica #Matematicas #Ingenieria #AngulosDeEuler #GimbalLock #Rotacion3D #AlgebraLineal #RoboticaMatematica #Automatizacion\n"
+    },
+    "EP156": {
+      "sha256": "19a4fe663b85309704a0be968083b7024f3ff51a7dfa1e90152802e93888e7ff",
+      "first_frame_sha256": "adbd1f466717df684c54128cb891351b748bd188795bca1c5ab1497cbab6cec6",
+      "contacts_sha256": "51c2c6d81324c303ac976ec2b70c9cb5d5152a204084d2b2acaf7fdb95fb5482",
+      "duration_s": 62.4,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "decoded_lufs": -17.5,
+      "true_peak_dbtp": -1.5,
+      "aac_asr_7_of_7": true,
+      "visual_samples": 8,
+      "narration_speed": 1,
+      "music": {
+        "title": "Midnight Drive",
+        "author": "congusbongus",
+        "source": "https://opengameart.org/content/midnight-drive",
+        "sha256": "0cec2b4468bd7e6ebc9ad0de21cdba7ada6260680d1c9e05bc8f5c733cf3e23f",
+        "license": "CC0 1.0 Universal public domain dedication",
+        "start_s": 86,
+        "end_s": 148.4,
+        "genre_qa": "CLAP actual intervals, no human listening claim"
+      },
+      "caption": "¿Cómo combinar rotaciones espaciales sin depender de ángulos de Euler? Los cuaterniones unitarios nos dan una representación distinta de la orientación. Repetimos el ejemplo de los dos giros y comprobamos por qué el orden sigue importando.\n\nMúsica: Midnight Drive — congusbongus.\n\n#Intellecta #Robotica #Cuaterniones #Matematicas #Ingenieria #Rotaciones3D #RoboticaMatematica #AlgebraLineal #Automatizacion #Cinematica\n"
+    }
+  },
+  "cs055": [
+    {
+      "name": "CS055_v4_01.png",
+      "sha256": "23316cca7f97520f8d5e8907c4ba697925b2efab65c17171c53df03897870fdb"
+    },
+    {
+      "name": "CS055_v4_02.png",
+      "sha256": "755196a7804458b134960b0bd19c13dee9d353772c780738d4f1d87246391628"
+    },
+    {
+      "name": "CS055_v4_03.png",
+      "sha256": "e66053ebf1127036874ce735b1134be854cc914d3d35ae95b4f362b23e5383bb"
+    },
+    {
+      "name": "CS055_v4_04.png",
+      "sha256": "d0f23b7d1d9b097297148c78ab67dd0884e6c074a02f639f16bbba03935aa589"
+    },
+    {
+      "name": "CS055_v4_05.png",
+      "sha256": "2af22fc78b3f9b7a70f65666b98922b3eded1fde4128b9e1cf10a3978bbd3d9b"
+    }
+  ],
+  "cs055_caption": "Las cinco láminas de Robótica Matemática II reúnen las matrices de rotación, la convención de ejes, el bloqueo de cardán y los cuaterniones unitarios. Guardalas para resolver ejercicios de orientación espacial.\n\n#Intellecta #Robotica #Matematicas #Ingenieria #Matrices #Cuaterniones #AngulosDeEuler #Rotaciones3D #AlgebraLineal #RoboticaMatematica\n",
+  "qa_theory": "4000 distributions and 2001 gimbal lock cases, analytical matrices and quaternion action matched SciPy with maximal errors 6.7e-16; source Modern Robotics ch3 and SciPy docs, QA file",
+  "limits": "Perceptual human audio review not claimed. Automatic decoded AAC ASR plus audio level checks and actual frame review, no publication before explicit owner approval."
+}
