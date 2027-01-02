@@ -21,7 +21,11 @@ def panel(w,h,y,fill="#102B3A"):
 def header(title,sub):
     return VGroup(at(title,5.66,56,W,True),at(sub,4.5,28,S))
 def code(lines,y,col,sz=29):
-    texts=VGroup(*[txt(s,sz,c,False,font="DejaVu Sans Mono") for s,c in lines]).arrange(DOWN,aligned_edge=LEFT,buff=.13).move_to([0,y,0])
+    rows=[Text(s.lstrip(),font="DejaVu Sans Mono",font_size=sz,color=c,disable_ligatures=True) for s,c in lines]
+    texts=VGroup(*rows).arrange(DOWN,aligned_edge=LEFT,buff=.13)
+    unit=Text("00000000",font="DejaVu Sans Mono",font_size=sz,disable_ligatures=True).width/8
+    for row,(raw,_) in zip(rows,lines): row.shift(RIGHT*unit*(len(raw)-len(raw.lstrip())))
+    texts.move_to([0,y,0])
     if texts.width>7.0:texts.scale_to_fit_width(7.0)
     b=panel(7.6,texts.height+.55,y)
     label=txt(col,28,C if col=="PYTHON" else A,True).next_to(b,UP,buff=.15).align_to(b,LEFT)
@@ -76,15 +80,15 @@ class ES004(Scene):
         b=code([("fn dot(x: &[f64], y: &[f64]) -> f64 {",C),("    assert_eq!(x.len(), y.len());",S),("    let mut s = 0.0;",W),("    for (&a,&b) in x.iter().zip(y) {",W),("        s += a*b;",A),("    }",W),("    s",W),("}",W)],-1.9,"RUST",26)
         self.play(FadeIn(h),FadeIn(a,shift=DOWN*.2),run_time=1)
         self.play(FadeIn(b,shift=UP*.2),run_time=1.2)
-        rect1=SurroundingRectangle(a[1][4],color=A,buff=.05,stroke_width=3)
-        rect2=SurroundingRectangle(b[1][4],color=A,buff=.05,stroke_width=3)
+        rect1=SurroundingRectangle(a[1][4],color=A,buff=.05,stroke_width=0,fill_color=A,fill_opacity=.12)
+        rect2=SurroundingRectangle(b[1][4],color=A,buff=.05,stroke_width=0,fill_color=A,fill_opacity=.12)
         self.play(Create(rect1),Create(rect2),run_time=.8)
         desc=at("&[f64] = referencia a una porción de datos", -4.75,27,S)
         desc2=at("mut = variable modificable", -5.42,31,C,True)
         self.play(FadeIn(desc),FadeIn(desc2),run_time=.8)
-        self.play(rect1.animate.become(SurroundingRectangle(a[1][0],color=C,buff=.05)),rect2.animate.become(SurroundingRectangle(b[1][0],color=C,buff=.05)),run_time=1.2);self.wait(1.0)
-        self.play(rect1.animate.become(SurroundingRectangle(a[1][2],color=A,buff=.05)),rect2.animate.become(SurroundingRectangle(b[1][2],color=A,buff=.05)),run_time=1.2);self.wait(1.0)
-        self.play(rect1.animate.become(SurroundingRectangle(a[1][4],color=P,buff=.05)),rect2.animate.become(SurroundingRectangle(b[1][4],color=P,buff=.05)),run_time=1.2);self.wait(1.5)
+        self.play(rect1.animate.become(SurroundingRectangle(a[1][0],color=C,buff=.05,stroke_width=0,fill_color=C,fill_opacity=.12)),rect2.animate.become(SurroundingRectangle(b[1][0],color=C,buff=.05,stroke_width=0,fill_color=C,fill_opacity=.12)),run_time=1.2);self.wait(1.0)
+        self.play(rect1.animate.become(SurroundingRectangle(a[1][2],color=A,buff=.05,stroke_width=0,fill_color=A,fill_opacity=.12)),rect2.animate.become(SurroundingRectangle(b[1][2],color=A,buff=.05,stroke_width=0,fill_color=A,fill_opacity=.12)),run_time=1.2);self.wait(1.0)
+        self.play(rect1.animate.become(SurroundingRectangle(a[1][4],color=P,buff=.05,stroke_width=0,fill_color=P,fill_opacity=.12)),rect2.animate.become(SurroundingRectangle(b[1][4],color=P,buff=.05,stroke_width=0,fill_color=P,fill_opacity=.12)),run_time=1.2);self.wait(1.5)
         clear(self,VGroup(h,a,b,rect1,rect2,desc,desc2))
         # 4. Bench results; bar lengths proportional to times, no false race.
         h=header("1.000.000 de elementos","Misma CPU / mismo resultado / 1 núcleo")
