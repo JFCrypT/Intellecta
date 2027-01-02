@@ -18,6 +18,7 @@ a=np.pi/2
 A=rx(a)@rz(a); B=rz(a)@rx(a)
 assert np.allclose(A@np.eye(3)[0],[0,0,1])
 assert np.allclose(B@np.eye(3)[0],[0,1,0])
+assert np.allclose(A @ np.eye(3)[1],[-1,0,0]) and np.allclose(B @ np.eye(3)[1],[0,0,1])
 Q=np.sqrt(.5)
 qx=np.array([Q,Q,0,0]); qz=np.array([Q,0,0,Q])
 p=mul(qx,qz); q=mul(qz,qx)
