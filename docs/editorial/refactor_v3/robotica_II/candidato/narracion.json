@@ -1,29 +1,29 @@
 {
- "EP154": [
-  "Dos pinzas hacen los mismos dos giros de noventa grados. Sin embargo, terminan apuntando en direcciones diferentes. ¿Por qué?",
-  "Para entenderlo, fijamos tres ejes en el espacio. La marca amarilla muestra el eje local ye de cada pinza, inicialmente alineado con el eje global ye.",
-  "La primera gira alrededor de zeta y después de equis. La segunda hace lo contrario. Mirá el resultado: una marca apunta hacia menos equis y la otra hacia zeta.",
-  "La matemática lo explica con dos matrices. Cada columna contiene las coordenadas de un eje local, expresadas respecto del sistema global.",
-  "Si usamos vectores columna, el factor derecho actúa primero. Por eso la primera secuencia es equis por zeta y la segunda zeta por equis.",
-  "Las dos matrices son rotaciones válidas: conservan longitudes, ángulos y orientación derecha. Pero no son iguales.",
-  "Si el objetivo es la orientación de la segunda pinza, invertir los giros no funciona. Ahora veremos cómo describir cualquier orientación con tres ángulos."
- ],
- "EP155": [
-  "Fijate en la pinza. Dos ángulos están cambiando al mismo tiempo, ¡pero la orientación permanece exactamente igual! ¿Cómo puede ser?",
-  "Una forma de representar una orientación es combinar tres rotaciones: primero alrededor del eje zeta local, después del eje ye local y finalmente de equis.",
-  "En la matriz escrita, se multiplica zeta por ye por equis. Llamamos yaw al giro de zeta, pitch al de ye y roll al de equis.",
-  "Cuando el segundo ángulo vale noventa grados, el primero y el tercero dejan de ser independientes. Si aumentan juntos, su efecto se cancela.",
-  "Por ejemplo, cero, noventa, cero y sesenta, noventa, sesenta son dos tripletas diferentes que producen exactamente la misma matriz.",
-  "Volvamos a pitch cero y movamos ambos ángulos nuevamente. Ahora la pinza sí gira. El problema era la descripción, no el movimiento del robot.",
-  "Eso se llama bloqueo de cardán: una singularidad de coordenadas, distinta de una singularidad mecánica. El próximo paso es usar cuaterniones."
- ],
- "EP156": [
-  "Volvamos al problema de las dos pinzas. ¿Podemos combinar esas orientaciones sin depender de tres ángulos de Euler?",
-  "Un cuaternión unitario tiene cuatro componentes. Una parte escalar, coseno de la mitad del ángulo, y una parte vectorial en la dirección del eje.",
-  "Para rotar un vector, lo colocamos entre el cuaternión y su conjugado. El resultado conserva su longitud y cambia su dirección.",
-  "Cada giro de noventa grados alrededor de equis o de zeta tiene dos componentes de raíz de dos sobre dos.",
-  "Combinamos primero zeta, después equis. Multiplicamos en el orden equis por zeta. La componente ye del producto vale menos cero coma cinco.",
-  "Invertimos el orden y esa componente cambia de signo. Las orientaciones coinciden con las dos secuencias que calculamos con matrices.",
-  "Un cuaternión y su opuesto representan el mismo giro. Podemos componer orientaciones sin el bloqueo de Euler, pero no eliminamos las singularidades físicas del robot."
- ]
+  "EP154": [
+    "Dos pinzas hacen los mismos dos giros de noventa grados. Sin embargo, terminan apuntando en direcciones diferentes. ¿Por qué?",
+    "Para entenderlo, fijamos tres ejes en el espacio. La marca amarilla muestra el eje local i griega de cada pinza, inicialmente alineado con el eje global i griega.",
+    "La primera gira alrededor de zeta y después de equis. La segunda invierte el orden. Una marca apunta hacia menos equis y la otra hacia zeta.",
+    "La matemática lo explica con dos matrices. Cada columna contiene las coordenadas de un eje local, expresadas respecto del sistema global.",
+    "Si usamos vectores columna, el factor derecho actúa primero. Por eso la primera secuencia es equis por zeta y la segunda zeta por equis.",
+    "Las dos matrices son rotaciones válidas: conservan longitudes, ángulos y orientación derecha. Pero no son iguales.",
+    "Si buscamos la orientación del caso B, invertir los giros no funciona. Ahora veremos cómo describir cualquier orientación con tres ángulos."
+  ],
+  "EP155": [
+    "Fijate en la pinza. Dos ángulos están cambiando al mismo tiempo, ¡pero la orientación permanece exactamente igual! ¿Cómo puede ser?",
+    "Una forma de representar una orientación es combinar tres rotaciones: primero alrededor del eje zeta local, después del eje i griega local y finalmente de equis.",
+    "En la matriz escrita, se multiplica zeta por i griega por equis. Llamamos yaw al giro de zeta, pitch al de ye y roll al de equis.",
+    "Cuando el segundo ángulo vale noventa grados, el primero y el tercero dejan de ser independientes. Si aumentan juntos, su efecto se cancela.",
+    "Por ejemplo, cero, noventa, cero y sesenta, noventa, sesenta son dos tripletas diferentes que producen exactamente la misma matriz.",
+    "Volvamos a pitch cero y movamos ambos ángulos nuevamente. Ahora la pinza sí gira. El problema era la descripción, no el movimiento del robot.",
+    "Eso se llama bloqueo de cardán: una singularidad de coordenadas, distinta de una singularidad mecánica. El próximo paso es usar cuaterniones."
+  ],
+  "EP156": [
+    "Volvamos al problema de las dos pinzas. ¿Podemos combinar esas orientaciones sin depender de tres ángulos de Euler?",
+    "Un cuaternión unitario tiene cuatro componentes. Una parte escalar, coseno de la mitad del ángulo, y una parte vectorial en la dirección del eje.",
+    "Para rotar un vector, lo colocamos entre el cuaternión y su conjugado. El resultado conserva su longitud y cambia su dirección.",
+    "Cada giro de noventa grados alrededor de equis o de zeta tiene dos componentes de raíz de dos sobre dos.",
+    "Combinamos primero zeta, después equis. Multiplicamos en el orden equis por zeta. La componente i griega del producto vale menos cero coma cinco.",
+    "Invertimos el orden y esa componente cambia de signo. Las orientaciones coinciden con las dos secuencias que calculamos con matrices.",
+    "Un cuaternión y su opuesto representan el mismo giro. Podemos componer orientaciones sin el bloqueo de Euler, pero no eliminamos las singularidades físicas del robot."
+  ]
 }
