@@ -1,0 +1,63 @@
+{
+  "status": "AAC_ASR_PASS",
+  "tests": [
+    {
+      "expected": "Dos pinzas hacen los mismos dos giros de noventa grados. Sin embargo, terminan apuntando en direcciones diferentes. ¿Por qué?",
+      "decoded_aac_transcription": "Dos pinzas hacen los mismos dos giros de 90 grados, sin embargo, terminan apuntando en direcciones diferentes. ¿Por qué?",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 0,
+      "duration": 8.066666666666666
+    },
+    {
+      "expected": "Para entenderlo, fijamos tres ejes en el espacio. La marca amarilla muestra el eje local i griega de cada pinza, inicialmente alineado con el eje global i griega.",
+      "decoded_aac_transcription": "Para entenderlo, fijamos tres ejes en el espacio. La marca amarilla muestra el eje local y griega de cada pinza, inicialmente alineado con el eje global y griega.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 8.066666666666666,
+      "duration": 9.866666666666667
+    },
+    {
+      "expected": "La primera gira alrededor de zeta y después de equis. La segunda invierte el orden. Una marca apunta hacia menos equis y la otra hacia zeta.",
+      "decoded_aac_transcription": "La primera gira alrededor de z y después de x, la segunda invierte el orden, una marca apunta hacia menos x y la otra hacia z.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 17.933333333333334,
+      "duration": 10.333333333333334
+    },
+    {
+      "expected": "La matemática lo explica con dos matrices. Cada columna contiene las coordenadas de un eje local, expresadas respecto del sistema global.",
+      "decoded_aac_transcription": "La matemática lo explica con dos matrices. Cada columna contiene las coordenadas de un eje local expresadas respecto del sistema global.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 28.266666666666666,
+      "duration": 9.5
+    },
+    {
+      "expected": "Si usamos vectores columna, el factor derecho actúa primero. Por eso la primera secuencia es equis por zeta y la segunda zeta por equis.",
+      "decoded_aac_transcription": "Si usamos vectores columna, el factor derecho actúa primero. Por eso la primera secuencia es x por z y la segunda z por x.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 37.766666666666666,
+      "duration": 8.733333333333333
+    },
+    {
+      "expected": "Las dos matrices son rotaciones válidas: conservan longitudes, ángulos y orientación derecha. Pero no son iguales.",
+      "decoded_aac_transcription": "Las dos matrices son rotaciones válidas, conservan longitudes, ángulos y orientación derecha, pero no son iguales.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 46.5,
+      "duration": 8.1
+    },
+    {
+      "expected": "Si buscamos la orientación de la derecha, invertir los giros no funciona. Ahora veremos cómo describir cualquier orientación con tres ángulos.",
+      "decoded_aac_transcription": "Si buscamos la orientación de la derecha, invertir los giros no funciona. Ahora veremos cómo describir cualquier orientación con tres ángulos.",
+      "exact_normalized": true,
+      "ratio": 1.0,
+      "start": 54.6,
+      "duration": 8.5
+    }
+  ],
+  "sha256": "669238de60401d869f1420c60ecfae1807bb9db3f9e4e916a7d9f8d9ea0c8436",
+  "methodology": "Automated transcription; does not claim human listening or guaranteed pronunciation."
+}
