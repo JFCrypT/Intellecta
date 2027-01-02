@@ -22,3 +22,7 @@ Visual futuro: Manim dinámico, transición de código a ejecución, gráfico co
 - [The Rust Programming Language: Reference Cycles Can Leak Memory](https://doc.rust-lang.org/book/ch15-06-reference-cycles.html)
 
 Al activar: benchmark temático independiente IG/TikTok, validar ejemplos con compilador real, mediciones reproducibles y revisión bibliográfica/técnica íntegra. Presentar versión exacta para aprobación antes de publicar. Durante 02/01 efectuar el análisis y producción en el orden aprobado. Publicar únicamente ES004 en espejo, sin horario prefijado; no publicar ciclos regulares. Mantener análisis de Robótica II, conservar calendario y no sacrificar calidad. No ejecutar producción anticipada.
+
+## Avance 02/01/2027 08:13 ART
+- [Análisis editorial y QA teórica](ANALISIS_20270102.md) realizado y aplicado; incluye métricas separadas y benchmark externo, caso real y fuentes primarias. Benchmark propio ejecutado y auditable (`bench.py`, `bench.rs`, `benchmark.json`), mediana CPython 39,264228 ms, Rust opt-level=3 0,859186 ms, NumPy 0,187869 ms, resultado exacto en 45 mediciones. Ownership ejemplo compilado y caso inválido rechazado E0382.
+- Candidato preliminar visual v1 Manim CE 0.19.0, 1080×1920, 30fps, 74,033333 s, decodificado sin errores. SHA256 `c099e601ae02bfe7b5bb3c2f764abdaed199c8d3143f0618534b243836d982c2`. Fotogramas y video enviados a revisión explícita, no se autoriza publicar todavía. Fuente `es004.py`, guion `guion.json`. Pendiente locución, synthwave autorizado, QA audiovisual y visto bueno exacto final.
