@@ -11,7 +11,7 @@ class Timed(Base):
  def cap(self,*lines):
   if getattr(self,'labels',None) is not None:
    self.remove_fixed_in_frame_mobjects(self.labels);self.remove(self.labels)
-  self.labels=VGroup(*[tx(c,-3.75-k*.77,37 if k else 43,A if k else C) for k,c in enumerate(lines)])
+  self.labels=VGroup(*[tx(c,-3.05-k*.70,37 if k else 43,A if k else C) for k,c in enumerate(lines)])
   self.add_fixed_in_frame_mobjects(self.labels)
  def detail(self,text,y=3.86):
   if getattr(self,'details',None) is not None:
@@ -45,17 +45,17 @@ class EP154(Timed):
   self.add_fixed_in_frame_mobjects(mats);self.wait(d);self.remove_fixed_in_frame_mobjects(mats);self.remove(mats)
   d=self.beat(4);self.cap("A = Rx Rz          B = Rz Rx","El factor derecho actúa primero.");self.hold(d)
   d=self.beat(5);self.cap("R transpuesta · R = I","det(R) = +1","A ≠ B");self.hold(d)
-  d=self.beat(6);self.cap("Objetivo: orientación B","La marca amarilla apunta a +Z.");g=VGroup(self.axes_mark(l,Rz(pi/2)@Rx(pi/2)),self.axes_mark(r,Rz(pi/2)@Rx(pi/2)));self.play(Create(g),run_time=d*.4);self.wait(d*.6)
+  d=self.beat(6);self.detail("Música: Ganymede · congusbongus · CC0");self.cap("Objetivo: orientación B","La marca amarilla apunta a +Z.");g=VGroup(self.axes_mark(l,Rz(pi/2)@Rx(pi/2)),self.axes_mark(r,Rz(pi/2)@Rx(pi/2)));self.play(Create(g),run_time=d*.4);self.wait(d*.6)
 class EP155(Timed):
  def construct(self):
   self.start("¡Los ángulos cambian!","¿Por qué la pinza sigue inmóvil?")
   c=np.array([0,-.3,0]);g=body(Ry(pi/2),c);self.add(axes(c),g);self.detail("ψ = yaw     θ = pitch     φ = roll")
   def sweep(pitch,start,end,d):
    t=ValueTracker(start)
-   bases=VGroup(Line([-3,-3.1,0],[0,-3.1,0],color=M,stroke_width=2),Line([.1,-3.1,0],[3.1,-3.1,0],color=M,stroke_width=2))
+   bases=VGroup(Line([-3,-2.35,0],[0,-2.35,0],color=M,stroke_width=2),Line([.1,-2.35,0],[3.1,-2.35,0],color=M,stroke_width=2))
    bars=VGroup(*[Rectangle(width=.02,height=.14,stroke_width=0,fill_color=cl,fill_opacity=1) for cl in (C,A)])
    self.add_fixed_in_frame_mobjects(bases,bars)
-   for bar,x in zip(bars,[-3,.1]):bar.add_updater(lambda m,x=x:(m.stretch_to_fit_width(max(.02,t.get_value()/20)),m.move_to([x+max(.02,t.get_value()/20)/2,-3.1,0])))
+   for bar,x in zip(bars,[-3,.1]):bar.add_updater(lambda m,x=x:(m.stretch_to_fit_width(max(.02,t.get_value()/20)),m.move_to([x+max(.02,t.get_value()/20)/2,-2.35,0])))
    g.add_updater(lambda m:m.become(body(Rz(t.get_value()*DEGREES)@Ry(pitch)@Rx(t.get_value()*DEGREES),c)))
    self.play(t.animate.set_value(end),run_time=d,rate_func=linear);g.clear_updaters()
    for bar in bars:bar.clear_updaters()
@@ -66,7 +66,7 @@ class EP155(Timed):
   d=self.beat(3);self.cap("Pitch = 90°","Yaw y Roll aumentan juntos.");R0=Rz(pi/3)@Ry(pi/5)@Rx(pi/4);self.rotate(g,c,lambda u:Rz((1-u)*pi/3)@Ry(pi/5+(pi/2-pi/5)*u)@Rx((1-u)*pi/4),d*.35);sweep(pi/2,0,60,d*.65)
   d=self.beat(4);self.cap("(ψ, θ, φ) = (0°, 90°, 0°)","(ψ, θ, φ) = (60°, 90°, 60°)","La misma matriz R");self.wait(d)
   d=self.beat(5);self.cap("Ahora Pitch = 0°","Yaw y Roll aumentan juntos.");self.rotate(g,c,lambda u:Ry((1-u)*pi/2),d*.35);sweep(0,0,60,d*.65)
-  d=self.beat(6);self.cap("Bloqueo de cardán","Singularidad de coordenadas Euler","No es avería mecánica.");self.hold(d)
+  d=self.beat(6);self.detail("Música: Day Dreams · HoliznaCC0 · CC0");self.cap("Bloqueo de cardán","Singularidad de coordenadas Euler","No es avería mecánica.");self.hold(d)
 class EP156(Timed):
  def construct(self):
   self.start("Cuatro números para girar","Cuaterniones unitarios")
@@ -77,4 +77,4 @@ class EP156(Timed):
   d=self.beat(3);self.cap("qx = (√2/2, √2/2, 0, 0)","qz = (√2/2, 0, 0, √2/2)");self.rotate(g,c,lambda u:Rx((1-u)*pi/2),d*.4);self.rotate(g,c,lambda u:Rz(u*pi/2),d*.4);self.wait(d*.2)
   d=self.beat(4);self.cap("Primero Z, después X","qxqz = (0,5; 0,5; −0,5; 0,5)");self.rotate(g,c,lambda u:Rx(u*pi/2)@Rz(pi/2),d*.6);self.hold(d*.4)
   d=self.beat(5);self.cap("Primero X, después Z","qzqx = (0,5; 0,5; 0,5; 0,5)");self.rotate(g,c,lambda u:Rx((1-u)*pi/2)@Rz(pi/2),d*.18);self.rotate(g,c,lambda u:Rz((1-u)*pi/2),d*.18);self.rotate(g,c,lambda u:Rx(u*pi/2),d*.32);self.rotate(g,c,lambda u:Rz(u*pi/2)@Rx(pi/2),d*.32)
-  d=self.beat(6);self.cap("q y −q: misma orientación","Sin singularidad Euler","No elimina singularidades físicas");self.hold(d)
+  d=self.beat(6);self.detail("Música: Midnight Drive · congusbongus · CC0");self.cap("q y −q: misma orientación","Sin singularidad Euler","No elimina singularidades físicas");self.hold(d)
