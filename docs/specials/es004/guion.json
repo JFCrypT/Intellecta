@@ -1,0 +1,9 @@
+[
+ {"scene":1,"seconds":9,"text":"En 2023, Bojan Tunguz dijo que la inteligencia artificial general se construiría con Python. Elon Musk respondió con una sola palabra: Rust. ¿Por qué? En nuestra prueba, Rust fue casi cuarenta y seis veces más rápido que Python puro."},
+ {"scene":2,"seconds":10,"text":"Para entenderlo, hagamos correr el mismo cálculo en ambos lenguajes. Multiplicamos los elementos de dos vectores y sumamos los productos. Eso es un producto escalar."},
+ {"scene":3,"seconds":12,"text":"En Python, las comprobaciones de tipo ocurren durante la ejecución. En Rust, declaramos que recibimos dos referencias a porciones de números de punto flotante de sesenta y cuatro bits. El acumulador es mutable. Pero la operación es la misma."},
+ {"scene":4,"seconds":12,"text":"Con un millón de elementos por vector, en la misma CPU, Python puro tardó treinta y nueve coma veintiséis milisegundos. Rust optimizado, cero coma ochenta y seis: casi cuarenta y seis veces más rápido. Los resultados son idénticos."},
+ {"scene":5,"seconds":10,"text":"Pero mirá esto. Si Python delega el cálculo a NumPy, baja a cero coma diecinueve milisegundos. La biblioteca ejecuta código nativo especializado. No es el lenguaje por sí solo el que define el rendimiento."},
+ {"scene":6,"seconds":12,"text":"Rust además controla la propiedad de la memoria. Cuando transferís un vector, su variable original deja de ser válida. Podés prestar una referencia sin transferir la propiedad. Así el compilador evita muchos errores de memoria y las carreras de datos en código seguro."},
+ {"scene":7,"seconds":12,"text":"En un caso real, Anthropic migró su API de Python a Rust y reportó setenta por ciento menos CPU por solicitud, y veinte por ciento menos tiempo mediano hasta el primer token. No demuestra qué lenguaje usará una inteligencia general. Muestra que para construir IA, Python y Rust pueden complementarse."}
+]
